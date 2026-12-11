@@ -1,0 +1,3294 @@
+{
+  "metadata": {
+    "id": "surah-007-a",
+    "surahId": 7,
+    "range": [
+      1,
+      30
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s007-revelation-account-adam",
+      "titleTr": "A‘râf: vahiy, hesap, Âdem kıssası ve insanın yönelişi",
+      "questionTr": "Vahye uyma, sorumluluk ve şeytanın iddiaları nasıl ayrılır?",
+      "summaryTr": "Vahyin işlevi, hesap şartları, Âdem kıssasındaki farklı söyleyenler ve insanlığa yönelen uyarılar arasındaki sınırlı anlam bağları.",
+      "searchTermsTr": [
+        "vahiy",
+        "tartı",
+        "Âdem",
+        "İblîs",
+        "şükür",
+        "adalet"
+      ],
+      "mainVerseIds": [
+        "7:1",
+        "7:2",
+        "7:3",
+        "7:4",
+        "7:5",
+        "7:6",
+        "7:7",
+        "7:8",
+        "7:9",
+        "7:10",
+        "7:11",
+        "7:12",
+        "7:13",
+        "7:14",
+        "7:15",
+        "7:16",
+        "7:17",
+        "7:18",
+        "7:19",
+        "7:20",
+        "7:21",
+        "7:22",
+        "7:23",
+        "7:24",
+        "7:25",
+        "7:26",
+        "7:27",
+        "7:28",
+        "7:29",
+        "7:30"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s007-1-letters",
+      "verseId": "7:1",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "الٓمٓصٓ",
+      "statementTr": "Sûre elif-lâm-mîm-sâd ayrık harfleriyle açılır.",
+      "predicate": {
+        "id": "s007_1_letters",
+        "labelTr": "Sûre elif-lâm-mîm-sâd ayrık harfleriyle açılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "unmarked",
+      "modality": "textual_observation",
+      "scopeTr": "Harflerin anlamına dair kesin çözüm iddia edilmez; korpustaki besmele ayrı açılış ibaresidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/955/1-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-2-book",
+      "verseId": "7:2",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "كِتَٰبٌ أُنزِلَ إِلَيْكَ",
+      "statementTr": "Muhatap elçiye bir kitap indirildiği bildirilir.",
+      "predicate": {
+        "id": "s007_2_book",
+        "labelTr": "Muhatap elçiye bir kitap indirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Kitabın indirilmesi bildirilir; bu ibare vahyin bütün ayrıntılarını tarif etmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:2"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-2-no-distress",
+      "verseId": "7:2",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَلَا يَكُن فِى صَدْرِكَ حَرَجٌ مِّنْهُ",
+      "statementTr": "Elçiden bu kitap dolayısıyla göğsünde sıkıntı olmaması istenir.",
+      "predicate": {
+        "id": "s007_2_no_distress",
+        "labelTr": "Elçiden bu kitap dolayısıyla göğsünde sıkıntı olmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Muhatap tekildir; her türlü insani kaygıyı yasaklayan genel hüküm çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:2",
+          "patternAr": "لِتُنذِرَ بِهِۦ",
+          "labelTr": "Kitapla uyarması"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-messenger",
+        "labelTr": "Kitabın muhatabı elçi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:2"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-2-reminder",
+      "verseId": "7:2",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "لِتُنذِرَ بِهِۦ وَذِكْرَىٰ لِلْمُؤْمِنِينَ",
+      "statementTr": "Kitabın uyarma ve müminlere hatırlatma işlevi belirtilir.",
+      "predicate": {
+        "id": "s007_2_reminder",
+        "labelTr": "Kitabın uyarma ve müminlere hatırlatma işlevi belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "purpose",
+      "scopeTr": "Uyarının muhatabı ile hatırlatmanın müminlere yönelmesi ayrıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-messenger",
+        "labelTr": "Kitabın muhatabı elçi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:2"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-3-follow",
+      "verseId": "7:3",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s006-final-command-account"
+      ],
+      "patternAr": "ٱتَّبِعُوا۟ مَآ أُنزِلَ إِلَيْكُم مِّن رَّبِّكُمْ",
+      "statementTr": "Muhataplara Rablerinden indirilene uymaları emredilir.",
+      "predicate": {
+        "id": "s007_3_follow",
+        "labelTr": "Muhataplara Rablerinden indirilene uymaları emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Ölçü Rabden indirilendir; herhangi bir insan sözünün kendiliğinden vahiy sayılması değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:3"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-3-no-other-patrons",
+      "verseId": "7:3",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَلَا تَتَّبِعُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ",
+      "statementTr": "Rab dışında veliler edinip onların peşinden gitmek yasaklanır.",
+      "predicate": {
+        "id": "s007_3_no_other_patrons",
+        "labelTr": "Rab dışında veliler edinip onların peşinden gitmek yasaklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Veli kelimesinin her sosyal ilişkiyi kapsadığı varsayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:3"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-3-little-remembrance",
+      "verseId": "7:3",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَلِيلًا مَّا تَذَكَّرُونَ",
+      "statementTr": "Muhatapların az öğüt aldığı belirtilir.",
+      "predicate": {
+        "id": "s007_3_little_remembrance",
+        "labelTr": "Muhatapların az öğüt aldığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Bu, pasajdaki toplu sitemdir; her birey hakkında nicelik hesabı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:3"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-4-destruction",
+      "verseId": "7:4",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَكَم مِّن قَرْيَةٍ أَهْلَكْنَٰهَا",
+      "statementTr": "Birçok yerleşim topluluğunun helâk edildiği bildirilir.",
+      "predicate": {
+        "id": "s007_4_destruction",
+        "labelTr": "Birçok yerleşim topluluğunun helâk edildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Belirli tarihsel örnekleri tek tek adlandırmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:4"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-4-timing",
+      "verseId": "7:4",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَجَآءَهَا بَأْسُنَا بَيَٰتًا أَوْ هُمْ قَآئِلُونَ",
+      "statementTr": "Azabın geceleyin veya gündüz dinlenirlerken geldiği anlatılır.",
+      "predicate": {
+        "id": "s007_4_timing",
+        "labelTr": "Azabın geceleyin veya gündüz dinlenirlerken geldiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Gece ve gündüz dinlenmesi anlatıdaki iki durumdur; her felâketin bu hükme girdiği çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:4"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-5-confession",
+      "verseId": "7:5",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَمَا كَانَ دَعْوَىٰهُمْ إِذْ جَآءَهُم بَأْسُنَآ إِلَّآ أَن قَالُوٓا۟ إِنَّا كُنَّا ظَٰلِمِينَ",
+      "statementTr": "Azap geldiğinde o toplulukların tek sözünün zulmettiklerini itiraf etmek olduğu aktarılır.",
+      "predicate": {
+        "id": "s007_5_confession",
+        "labelTr": "Azap geldiğinde o toplulukların tek sözünün zulmettiklerini itiraf etmek olduğu aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "İtirafın zamanı azabın gelişidir; bağışlandıkları söylenmez.",
+      "conditions": [
+        {
+          "verseId": "7:5",
+          "patternAr": "إِذْ جَآءَهُم بَأْسُنَآ",
+          "labelTr": "Azabın kendilerine gelmesi"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "7:5",
+          "patternAr": "إِلَّآ أَن قَالُوٓا۟ إِنَّا كُنَّا ظَٰلِمِينَ",
+          "labelTr": "Zulmettiklerini söylemeleri"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-destroyed-people",
+        "labelTr": "Azap gelen topluluklar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:5"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-6-recipients",
+      "verseId": "7:6",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَلَنَسْـَٔلَنَّ ٱلَّذِينَ أُرْسِلَ إِلَيْهِمْ",
+      "statementTr": "Kendilerine elçi gönderilenlerin sorgulanacağı bildirilir.",
+      "predicate": {
+        "id": "s007_6_recipients",
+        "labelTr": "Kendilerine elçi gönderilenlerin sorgulanacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Sorgu, elçilerin muhatabı olanları kapsar; sorgunun ayrıntılı usulü açıklanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:6"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-6-messengers",
+      "verseId": "7:6",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَلَنَسْـَٔلَنَّ ٱلْمُرْسَلِينَ",
+      "statementTr": "Elçilerin de sorgulanacağı bildirilir.",
+      "predicate": {
+        "id": "s007_6_messengers",
+        "labelTr": "Elçilerin de sorgulanacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Elçilerin sorguya dahil olması, muhataplarla aynı kusur veya sorumluluğu taşıdıkları anlamına gelmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:6"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-7-knowledge",
+      "verseId": "7:7",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَلَنَقُصَّنَّ عَلَيْهِم بِعِلْمٍ",
+      "statementTr": "Allah'ın onlara bilgiyle anlatacağı bildirilir.",
+      "predicate": {
+        "id": "s007_7_knowledge",
+        "labelTr": "Allah'ın onlara bilgiyle anlatacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Anlatılanların bilgisi ilâhîdir; soru yoluyla yeni bilgi edinme anlamı çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=7"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:7"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-7-not-absent",
+      "verseId": "7:7",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَمَا كُنَّا غَآئِبِينَ",
+      "statementTr": "Allah'ın olup bitenden uzak olmadığı bildirilir.",
+      "predicate": {
+        "id": "s007_7_not_absent",
+        "labelTr": "Allah'ın olup bitenden uzak olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "İlâhî bilgi ve gözetim bağlamı korunur; mekânsal tasvir üretilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=7"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:7"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-8-just-weight",
+      "verseId": "7:8",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَٱلْوَزْنُ يَوْمَئِذٍ ٱلْحَقُّ",
+      "statementTr": "O günkü tartının hak olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_8_just_weight",
+        "labelTr": "O günkü tartının hak olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Âhiret değerlendirmesi bağlamında; ölçünün fiziksel mahiyeti bu ibareyle belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/962/8-9-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:8"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-8-heavy",
+      "verseId": "7:8",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَمَن ثَقُلَتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+      "statementTr": "Tartıları ağır gelenlerin kurtuluşa erenler olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_8_heavy",
+        "labelTr": "Tartıları ağır gelenlerin kurtuluşa erenler olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_eschatological",
+      "scopeTr": "Şart tartının ağır gelmesidir; amelleri sayısal puanlayan beşerî algoritma kurulmaz.",
+      "conditions": [
+        {
+          "verseId": "7:8",
+          "patternAr": "فَمَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+          "labelTr": "Tartılarının ağır gelmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/962/8-9-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-9-light",
+      "verseId": "7:9",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَمَنْ خَفَّتْ مَوَٰزِينُهُۥ فَأُو۟لَٰٓئِكَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُم",
+      "statementTr": "Tartıları hafif gelenlerin kendilerini kayba uğratanlar olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_9_light",
+        "labelTr": "Tartıları hafif gelenlerin kendilerini kayba uğratanlar olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_eschatological",
+      "scopeTr": "Hükmün şartı hafif tartıdır; yaşayan kişiler hakkında kesin âhiret hükmü verilmez.",
+      "conditions": [
+        {
+          "verseId": "7:9",
+          "patternAr": "وَمَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+          "labelTr": "Tartılarının hafif gelmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/962/8-9-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-9-wrong-signs",
+      "verseId": "7:9",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "بِمَا كَانُوا۟ بِـَٔايَٰتِنَا يَظْلِمُونَ",
+      "statementTr": "Kayıp, Allah'ın ayetlerine karşı zulmetmiş olmalarıyla ilişkilendirilir.",
+      "predicate": {
+        "id": "s007_9_wrong_signs",
+        "labelTr": "Kayıp, Allah'ın ayetlerine karşı zulmetmiş olmalarıyla ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "scopeTr": "Önceki şartlı kayıp yargısının gerekçesidir; her hata için aynı sonuç çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/962/8-9-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-10-settlement",
+      "verseId": "7:10",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَلَقَدْ مَكَّنَّٰكُمْ فِى ٱلْأَرْضِ",
+      "statementTr": "İnsanlara yeryüzünde yerleşme ve imkân verildiği bildirilir.",
+      "predicate": {
+        "id": "s007_10_settlement",
+        "labelTr": "İnsanlara yeryüzünde yerleşme ve imkân verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Temkinin nasıl gerçekleştiği burada ayrıntılandırılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/964/10-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:10"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-10-livelihood",
+      "verseId": "7:10",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَجَعَلْنَا لَكُمْ فِيهَا مَعَٰيِشَ",
+      "statementTr": "Yeryüzünde insanlara geçim imkânları verildiği bildirilir.",
+      "predicate": {
+        "id": "s007_10_livelihood",
+        "labelTr": "Yeryüzünde insanlara geçim imkânları verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Belirli bir gelir türü veya dağıtım kuralı söylenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/964/10-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:10"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-10-little-thanks",
+      "verseId": "7:10",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَلِيلًا مَّا تَشْكُرُونَ",
+      "statementTr": "Muhatapların az şükrettiği belirtilir.",
+      "predicate": {
+        "id": "s007_10_little_thanks",
+        "labelTr": "Muhatapların az şükrettiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Nimetler karşısındaki sitemdir; her bireyin şükrü ölçülmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/964/10-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:10"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-11-create-form",
+      "verseId": "7:11",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَلَقَدْ خَلَقْنَٰكُمْ ثُمَّ صَوَّرْنَٰكُمْ",
+      "statementTr": "İnsanların yaratıldığı ve ardından biçimlendirildiği bildirilir.",
+      "predicate": {
+        "id": "s007_11_create_form",
+        "labelTr": "İnsanların yaratıldığı ve ardından biçimlendirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Bireysel gelişim ve insan türü bağlamlarına ilişkin yorumlar açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/A%27r%C3%A2f-S%C3%BBresi-7/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:11"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-11-prostrate-command",
+      "verseId": "7:11",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "ثُمَّ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ",
+      "statementTr": "Meleklere Âdem'e secde etmelerinin emredildiği anlatılır.",
+      "predicate": {
+        "id": "s007_11_prostrate_command",
+        "labelTr": "Meleklere Âdem'e secde etmelerinin emredildiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Belirli kıssa ve muhataplara ait emirdir; genel ibadet kuralına dönüştürülmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/A%27r%C3%A2f-S%C3%BBresi-7/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:11"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-11-exception",
+      "verseId": "7:11",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ لَمْ يَكُن مِّنَ ٱلسَّٰجِدِينَ",
+      "statementTr": "Meleklerin secde ettiği, İblîs'in ise secde edenlerden olmadığı anlatılır.",
+      "predicate": {
+        "id": "s007_11_exception",
+        "labelTr": "Meleklerin secde ettiği, İblîs'in ise secde edenlerden olmadığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "scopeTr": "İstisna İblîs'tir; istisna yapısı onun varlık türünü tek başına çözmez.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "7:11",
+          "patternAr": "إِلَّآ إِبْلِيسَ لَمْ يَكُن مِّنَ ٱلسَّٰجِدِينَ",
+          "labelTr": "İblîs'in secde edenlerden olmaması"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/A%27r%C3%A2f-S%C3%BBresi-7/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "angels",
+        "labelTr": "Melekler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:11"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-12-question",
+      "verseId": "7:12",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ مَا مَنَعَكَ أَلَّا تَسْجُدَ إِذْ أَمَرْتُكَ",
+      "statementTr": "İblîs'e emredildiği halde secde etmesine neyin engel olduğu sorulur.",
+      "predicate": {
+        "id": "s007_12_question",
+        "labelTr": "İblîs'e emredildiği halde secde etmesine neyin engel olduğu sorulur."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_question",
+      "scopeTr": "Soru önceki emre ilişkindir; ilâhî bilgi eksikliği varsayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:11"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:12",
+          "7:11"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-12-superiority",
+      "verseId": "7:12",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ أَنَا۠ خَيْرٌ مِّنْهُ",
+      "statementTr": "İblîs kendisinin Âdem'den üstün olduğunu ileri sürer.",
+      "predicate": {
+        "id": "s007_12_superiority",
+        "labelTr": "İblîs kendisinin Âdem'den üstün olduğunu ileri sürer."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Bu, İblîs'in iddiasıdır; ilâhî üstünlük ölçüsü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:11"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:12",
+          "7:11"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-12-materials",
+      "verseId": "7:12",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
+      "statementTr": "İblîs kendi ateşten, Âdem'in balçıktan yaratılışını iddiasına gerekçe gösterir.",
+      "predicate": {
+        "id": "s007_12_materials",
+        "labelTr": "İblîs kendi ateşten, Âdem'in balçıktan yaratılışını iddiasına gerekçe gösterir."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Aktarılan gerekçe yaratılış maddesinden ahlâkî üstünlük sonucunu doğrulamaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:12"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-13-descend",
+      "verseId": "7:13",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ فَٱهْبِطْ مِنْهَا",
+      "statementTr": "İblîs'e bulunduğu yerden inmesi emredilir.",
+      "predicate": {
+        "id": "s007_13_descend",
+        "labelTr": "İblîs'e bulunduğu yerden inmesi emredilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Mekân zamiri önceki anlatıya bağlıdır; yerin mahiyeti kesinleştirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:13"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-13-no-arrogance",
+      "verseId": "7:13",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا",
+      "statementTr": "İblîs'in orada büyüklük taslamasının yeri olmadığı bildirilir.",
+      "predicate": {
+        "id": "s007_13_no_arrogance",
+        "labelTr": "İblîs'in orada büyüklük taslamasının yeri olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "negative",
+      "modality": "quoted_rebuke",
+      "scopeTr": "Kınama önceki itaatsizlik ve üstünlük iddiası bağlamındadır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:13"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-13-exit",
+      "verseId": "7:13",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَٱخْرُجْ إِنَّكَ مِنَ ٱلصَّٰغِرِينَ",
+      "statementTr": "İblîs'e çıkması emredilir ve aşağılananlardan olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_13_exit",
+        "labelTr": "İblîs'e çıkması emredilir ve aşağılananlardan olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Yaptırım belirli anlatı kişisine yöneliktir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:13"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-14-request",
+      "verseId": "7:14",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ أَنظِرْنِىٓ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+      "statementTr": "İblîs diriltilecekleri güne kadar mühlet ister.",
+      "predicate": {
+        "id": "s007_14_request",
+        "labelTr": "İblîs diriltilecekleri güne kadar mühlet ister."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "quoted_request",
+      "scopeTr": "Bu yalnız talebin süresidir; cevabın süresi ayrı değerlendirilir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:14"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-15-respite",
+      "verseId": "7:15",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ إِنَّكَ مِنَ ٱلْمُنظَرِينَ",
+      "statementTr": "İblîs'e mühlet verilenlerden olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_15_respite",
+        "labelTr": "İblîs'e mühlet verilenlerden olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_assertion",
+      "scopeTr": "Cevapta kesin bitiş zamanı tekrarlanmaz; 14. ayetteki taleple otomatik eşitlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:15"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-16-blame",
+      "verseId": "7:16",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَبِمَآ أَغْوَيْتَنِى",
+      "statementTr": "İblîs sapmasını Allah'a nispet eden bir gerekçe ileri sürer.",
+      "predicate": {
+        "id": "s007_16_blame",
+        "labelTr": "İblîs sapmasını Allah'a nispet eden bir gerekçe ileri sürer."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "İblîs'in sözüdür; insan iradesi hakkındaki nihai kelâmî hüküm olarak saklanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:16"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-16-ambush",
+      "verseId": "7:16",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "لَأَقْعُدَنَّ لَهُمْ صِرَٰطَكَ ٱلْمُسْتَقِيمَ",
+      "statementTr": "İblîs doğru yol üzerinde insanlara karşı oturacağını bildirir.",
+      "predicate": {
+        "id": "s007_16_ambush",
+        "labelTr": "İblîs doğru yol üzerinde insanlara karşı oturacağını bildirir."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_oath",
+      "scopeTr": "Aktarılan tehdit/niyettir; başarı garantisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:16"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-17-approach",
+      "verseId": "7:17",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "ثُمَّ لَـَٔاتِيَنَّهُم مِّنۢ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَٰنِهِمْ وَعَن شَمَآئِلِهِمْ",
+      "statementTr": "İblîs insanlara dört yönden yaklaşacağını bildirir.",
+      "predicate": {
+        "id": "s007_17_approach",
+        "labelTr": "İblîs insanlara dört yönden yaklaşacağını bildirir."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "scopeTr": "Aktarılan saptırma niyetinin tasviridir; dört yönün anlamı kesinleştirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:17"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-17-ungrateful",
+      "verseId": "7:17",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَلَا تَجِدُ أَكْثَرَهُمْ شَٰكِرِينَ",
+      "statementTr": "İblîs insanların çoğunun şükredenlerden olmayacağını ileri sürer.",
+      "predicate": {
+        "id": "s007_17_ungrateful",
+        "labelTr": "İblîs insanların çoğunun şükredenlerden olmayacağını ileri sürer."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "negative",
+      "modality": "reported_claim",
+      "scopeTr": "Bu İblîs'in öngörüsüdür; her insana veya bütün zamanlara kesin oran olarak uygulanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:17"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-18-expulsion",
+      "verseId": "7:18",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ ٱخْرُجْ مِنْهَا مَذْءُومًا مَّدْحُورًا",
+      "statementTr": "İblîs'e yerilmiş ve kovulmuş olarak çıkması emredilir.",
+      "predicate": {
+        "id": "s007_18_expulsion",
+        "labelTr": "İblîs'e yerilmiş ve kovulmuş olarak çıkması emredilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Muhatap İblîs'tir; insanların tümü hakkında hüküm değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/972/18-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:18"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-18-hell",
+      "verseId": "7:18",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "لَّمَن تَبِعَكَ مِنْهُمْ لَأَمْلَأَنَّ جَهَنَّمَ مِنكُمْ أَجْمَعِينَ",
+      "statementTr": "İblîs'e uyanlarla birlikte cehennemin doldurulacağı bildirilir.",
+      "predicate": {
+        "id": "s007_18_hell",
+        "labelTr": "İblîs'e uyanlarla birlikte cehennemin doldurulacağı bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "scopeTr": "İnsanlara ilişkin takip şartı korunur; her insan koşulsuz dahil edilmez.",
+      "conditions": [
+        {
+          "verseId": "7:18",
+          "patternAr": "لَّمَن تَبِعَكَ مِنْهُمْ",
+          "labelTr": "İnsanlardan İblîs'e uyanlar"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:16",
+        "7:17"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/972/18-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:18",
+          "7:16",
+          "7:17"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-19-dwell",
+      "verseId": "7:19",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "وَيَٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ",
+      "statementTr": "Âdem ve eşine cennette yerleşmeleri söylenir.",
+      "predicate": {
+        "id": "s007_19_dwell",
+        "labelTr": "Âdem ve eşine cennette yerleşmeleri söylenir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Muhatap iki kişidir; cennetin yeri hakkında kesin hüküm verilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "adam_and_spouse",
+        "labelTr": "Âdem ve eşi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:19"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-19-eat",
+      "verseId": "7:19",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "فَكُلَا مِنْ حَيْثُ شِئْتُمَا",
+      "statementTr": "Âdem ve eşine diledikleri yerden yemeleri söylenir.",
+      "predicate": {
+        "id": "s007_19_eat",
+        "labelTr": "Âdem ve eşine diledikleri yerden yemeleri söylenir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Ağaç sınırıyla birlikte okunur; sınırsız izin değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "adam_and_spouse",
+        "labelTr": "Âdem ve eşi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:19"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-19-tree",
+      "verseId": "7:19",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "وَلَا تَقْرَبَا هَٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّٰلِمِينَ",
+      "statementTr": "İki kişiye belirtilen ağaca yaklaşmamaları, aksi halde zalimlerden olacakları bildirilir.",
+      "predicate": {
+        "id": "s007_19_tree",
+        "labelTr": "İki kişiye belirtilen ağaca yaklaşmamaları, aksi halde zalimlerden olacakları bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "scopeTr": "Yasak belirli ağaca yöneliktir; türü bu ibarede belirtilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "7:19",
+          "patternAr": "فَتَكُونَا مِنَ ٱلظَّٰلِمِينَ",
+          "labelTr": "Zalimlerden olmaları"
+        }
+      ],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "adam_and_spouse",
+        "labelTr": "Âdem ve eşi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:19"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-20-whisper",
+      "verseId": "7:20",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَوَسْوَسَ لَهُمَا ٱلشَّيْطَٰنُ لِيُبْدِىَ لَهُمَا مَا وُۥرِىَ عَنْهُمَا مِن سَوْءَٰتِهِمَا",
+      "statementTr": "Şeytan iki kişiye, örtülü mahrem yerlerini açığa çıkarmak amacıyla vesvese verir.",
+      "predicate": {
+        "id": "s007_20_whisper",
+        "labelTr": "Şeytan iki kişiye, örtülü mahrem yerlerini açığa çıkarmak amacıyla vesvese verir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Amaç şeytana aittir; ilâhî emir olarak aktarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:20",
+          "patternAr": "لِيُبْدِىَ لَهُمَا مَا وُۥرِىَ عَنْهُمَا مِن سَوْءَٰتِهِمَا",
+          "labelTr": "Örtülü mahrem yerlerini açığa çıkarma"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:20"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-20-false-reason",
+      "verseId": "7:20",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَقَالَ مَا نَهَىٰكُمَا رَبُّكُمَا عَنْ هَٰذِهِ ٱلشَّجَرَةِ إِلَّآ أَن تَكُونَا مَلَكَيْنِ أَوْ تَكُونَا مِنَ ٱلْخَٰلِدِينَ",
+      "statementTr": "Şeytan yasağın iki kişinin melek veya ebedî kalanlardan olmaması için konulduğunu iddia eder.",
+      "predicate": {
+        "id": "s007_20_false_reason",
+        "labelTr": "Şeytan yasağın iki kişinin melek veya ebedî kalanlardan olmaması için konulduğunu iddia eder."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Bu, şeytanın yasağı açıklama iddiasıdır; yasağın gerçek gerekçesi olarak kabul edilmez.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "7:20",
+          "patternAr": "إِلَّآ أَن تَكُونَا مَلَكَيْنِ أَوْ تَكُونَا مِنَ ٱلْخَٰلِدِينَ",
+          "labelTr": "Melek ya da ebedî kalanlardan olmaları iddiası"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:20"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-21-oath",
+      "verseId": "7:21",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَقَاسَمَهُمَآ إِنِّى لَكُمَا لَمِنَ ٱلنَّٰصِحِينَ",
+      "statementTr": "Şeytan iki kişiye kendisinin öğüt verenlerden olduğuna yemin eder.",
+      "predicate": {
+        "id": "s007_21_oath",
+        "labelTr": "Şeytan iki kişiye kendisinin öğüt verenlerden olduğuna yemin eder."
+      },
+      "speaker": {
+        "id": "reported_iblis",
+        "labelTr": "İblîs’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_oath",
+      "scopeTr": "Yemin, sözün doğruluğunu kanıtlamaz; sonraki anlatı aldatmayı bildirir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:21"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-22-deception",
+      "verseId": "7:22",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَدَلَّىٰهُمَا بِغُرُورٍ",
+      "statementTr": "Şeytanın iki kişiyi aldatmayla düşürdüğü anlatılır.",
+      "predicate": {
+        "id": "s007_22_deception",
+        "labelTr": "Şeytanın iki kişiyi aldatmayla düşürdüğü anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Önceki öğüt iddiasının gerçek niteliğini anlatı açıklar.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:22"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-22-exposure",
+      "verseId": "7:22",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَلَمَّا ذَاقَا ٱلشَّجَرَةَ بَدَتْ لَهُمَا سَوْءَٰتُهُمَا",
+      "statementTr": "Ağacı tattıklarında iki kişinin mahrem yerleri görünür olur.",
+      "predicate": {
+        "id": "s007_22_exposure",
+        "labelTr": "Ağacı tattıklarında iki kişinin mahrem yerleri görünür olur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_description",
+      "scopeTr": "Sonuç ağacı tatma anına bağlanır; ağacın botanik türü belirlenmez.",
+      "conditions": [
+        {
+          "verseId": "7:22",
+          "patternAr": "فَلَمَّا ذَاقَا ٱلشَّجَرَةَ",
+          "labelTr": "İki kişinin ağacı tatması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "adam_and_spouse",
+        "labelTr": "Âdem ve eşi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:22"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-22-cover",
+      "verseId": "7:22",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ ٱلْجَنَّةِ",
+      "statementTr": "İki kişi cennet yapraklarıyla üzerlerini örtmeye başlar.",
+      "predicate": {
+        "id": "s007_22_cover",
+        "labelTr": "İki kişi cennet yapraklarıyla üzerlerini örtmeye başlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Anlatıdaki fiildir; tek başına evrensel kıyafet ölçüsü belirlemez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "adam_and_spouse",
+        "labelTr": "Âdem ve eşi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:22"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-22-remind-tree",
+      "verseId": "7:22",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَنَادَىٰهُمَا رَبُّهُمَآ أَلَمْ أَنْهَكُمَا عَن تِلْكُمَا ٱلشَّجَرَةِ",
+      "statementTr": "Rableri iki kişiye ağacı yasakladığını hatırlatır.",
+      "predicate": {
+        "id": "s007_22_remind_tree",
+        "labelTr": "Rableri iki kişiye ağacı yasakladığını hatırlatır."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_question",
+      "scopeTr": "Soru önceki belirli ağaç emrine dönüktür.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:22",
+          "7:19"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-22-enemy",
+      "verseId": "7:22",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَأَقُل لَّكُمَآ إِنَّ ٱلشَّيْطَٰنَ لَكُمَا عَدُوٌّ مُّبِينٌ",
+      "statementTr": "Rableri şeytanın iki kişiye apaçık düşman olduğunu hatırlatır.",
+      "predicate": {
+        "id": "s007_22_enemy",
+        "labelTr": "Rableri şeytanın iki kişiye apaçık düşman olduğunu hatırlatır."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_assertion",
+      "scopeTr": "Anlatıda öğüt iddiasının karşısındaki ilâhî uyarıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:22"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-23-conditional-loss",
+      "verseId": "7:23",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
+      "statementTr": "Âdem ve eşi bağış ve rahmet olmazsa kaybedenlerden olacaklarını dile getirir.",
+      "predicate": {
+        "id": "s007_23_conditional_loss",
+        "labelTr": "Âdem ve eşi bağış ve rahmet olmazsa kaybedenlerden olacaklarını dile getirir."
+      },
+      "speaker": {
+        "id": "reported_adam_spouse",
+        "labelTr": "Âdem ve eşinin duası"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "scopeTr": "Duanın şartlı yargısıdır; kabul sonucu bu ibarede bildirilmez.",
+      "conditions": [
+        {
+          "verseId": "7:23",
+          "patternAr": "وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا",
+          "labelTr": "Rablerinin bağışlamaması ve merhamet etmemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "adam_and_spouse",
+        "labelTr": "Âdem ve eşi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:23"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-24-descend",
+      "verseId": "7:24",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ ٱهْبِطُوا۟",
+      "statementTr": "İniş hitabının muhataplarına inmeleri emredilir.",
+      "predicate": {
+        "id": "s007_24_descend",
+        "labelTr": "İniş hitabının muhataplarına inmeleri emredilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Muhatapların tam kümesi ve mekânın mahiyeti hakkında yorum ayrımı korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/978/24-25-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-descent-addressed",
+        "labelTr": "İniş hitabının muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:24"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-24-enmity",
+      "verseId": "7:24",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ",
+      "statementTr": "İniş hitabının muhataplarının birbirine düşman olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_24_enmity",
+        "labelTr": "İniş hitabının muhataplarının birbirine düşman olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_assertion",
+      "scopeTr": "Her iki insanın birbirine düşmanlığı şeklinde daraltılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/978/24-25-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-descent-addressed",
+        "labelTr": "İniş hitabının muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:24"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-24-earth-term",
+      "verseId": "7:24",
+      "familyIds": [
+        "s007-revelation-account-adam",
+        "s002a-adam"
+      ],
+      "patternAr": "وَلَكُمْ فِى ٱلْأَرْضِ مُسْتَقَرٌّ وَمَتَٰعٌ إِلَىٰ حِينٍ",
+      "statementTr": "Muhataplara yeryüzünde belirli bir süre yerleşme ve yararlanma imkânı bildirilir.",
+      "predicate": {
+        "id": "s007_24_earth_term",
+        "labelTr": "Muhataplara yeryüzünde belirli bir süre yerleşme ve yararlanma imkânı bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_assertion",
+      "scopeTr": "Süre sınırlıdır; kıssa güncel arazi mülkiyeti hükmü kurmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/978/24-25-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-descent-addressed",
+        "labelTr": "İniş hitabının muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:24"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-25-life",
+      "verseId": "7:25",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قَالَ فِيهَا تَحْيَوْنَ",
+      "statementTr": "Muhatapların yeryüzünde yaşayacağı bildirilir.",
+      "predicate": {
+        "id": "s007_25_life",
+        "labelTr": "Muhatapların yeryüzünde yaşayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_assertion",
+      "scopeTr": "Yer zamiri 24. ayetteki yeryüzüne döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/978/24-25-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-descent-addressed",
+        "labelTr": "İniş hitabının muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:25",
+          "7:24"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-25-death",
+      "verseId": "7:25",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَفِيهَا تَمُوتُونَ",
+      "statementTr": "Muhatapların yeryüzünde öleceği bildirilir.",
+      "predicate": {
+        "id": "s007_25_death",
+        "labelTr": "Muhatapların yeryüzünde öleceği bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_assertion",
+      "scopeTr": "Yer zamiri önceki yeryüzü hitabına bağlıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/978/24-25-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-descent-addressed",
+        "labelTr": "İniş hitabının muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:25",
+          "7:24"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-25-resurrection",
+      "verseId": "7:25",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَمِنْهَا تُخْرَجُونَ",
+      "statementTr": "Muhatapların yeryüzünden çıkarılacağı bildirilir.",
+      "predicate": {
+        "id": "s007_25_resurrection",
+        "labelTr": "Muhatapların yeryüzünden çıkarılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "reported_divine_speech",
+        "labelTr": "Anlatıda aktarılan ilâhî söz"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Ölümden sonraki çıkarılma bağlamıdır; zaman ve biçim ayrıntısı verilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/978/24-25-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-descent-addressed",
+        "labelTr": "İniş hitabının muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:25",
+          "7:24"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-26-clothes",
+      "verseId": "7:26",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "يَٰبَنِىٓ ءَادَمَ قَدْ أَنزَلْنَا عَلَيْكُمْ لِبَاسًا يُوَٰرِى سَوْءَٰتِكُمْ وَرِيشًا",
+      "statementTr": "Âdemoğullarına mahrem yerlerini örten ve süs sağlayan giysi verildiği bildirilir.",
+      "predicate": {
+        "id": "s007_26_clothes",
+        "labelTr": "Âdemoğullarına mahrem yerlerini örten ve süs sağlayan giysi verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Hitap insanlığa açılır; tek bir giyim biçimi belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/980/26-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:26"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-26-piety",
+      "verseId": "7:26",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَلِبَاسُ ٱلتَّقْوَىٰ ذَٰلِكَ خَيْرٌ",
+      "statementTr": "Takvâ elbisesinin daha hayırlı olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_26_piety",
+        "labelTr": "Takvâ elbisesinin daha hayırlı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Takvâ elbisesinin tefsirî karşılıkları açık tutulur; maddî örtünmeyi geçersiz kıldığı çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/980/26-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:26"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-26-sign",
+      "verseId": "7:26",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "ذَٰلِكَ مِنْ ءَايَٰتِ ٱللَّهِ لَعَلَّهُمْ يَذَّكَّرُونَ",
+      "statementTr": "Bunların Allah'ın ayetlerinden olduğu, öğüt alma umuduyla bildirilir.",
+      "predicate": {
+        "id": "s007_26_sign",
+        "labelTr": "Bunların Allah'ın ayetlerinden olduğu, öğüt alma umuduyla bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İşaretin amacı hatırlamadır; her muhatabın öğüt alacağı garantilenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:26",
+          "patternAr": "لَعَلَّهُمْ يَذَّكَّرُونَ",
+          "labelTr": "Öğüt almaları umudu"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/980/26-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:26"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-27-warning",
+      "verseId": "7:27",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "يَٰبَنِىٓ ءَادَمَ لَا يَفْتِنَنَّكُمُ ٱلشَّيْطَٰنُ كَمَآ أَخْرَجَ أَبَوَيْكُم مِّنَ ٱلْجَنَّةِ يَنزِعُ عَنْهُمَا لِبَاسَهُمَا لِيُرِيَهُمَا سَوْءَٰتِهِمَآ",
+      "statementTr": "Âdemoğulları şeytanın onları da anne babaları örneğindeki gibi fitneye düşürmesine karşı uyarılır.",
+      "predicate": {
+        "id": "s007_27_warning",
+        "labelTr": "Âdemoğulları şeytanın onları da anne babaları örneğindeki gibi fitneye düşürmesine karşı uyarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Önceki kıssa örnektir; bütün insanların aynı olayı yaşayacağı söylenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:27"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-27-seeing",
+      "verseId": "7:27",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "إِنَّهُۥ يَرَىٰكُمْ هُوَ وَقَبِيلُهُۥ مِنْ حَيْثُ لَا تَرَوْنَهُمْ",
+      "statementTr": "Şeytan ve topluluğunun insanları, insanların onları görmedikleri yerden gördüğü bildirilir.",
+      "predicate": {
+        "id": "s007_27_seeing",
+        "labelTr": "Şeytan ve topluluğunun insanları, insanların onları görmedikleri yerden gördüğü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Görüşün niteliği ve kapsamı hakkında fiziksel mekanizma iddia edilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:27"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-27-patrons",
+      "verseId": "7:27",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "إِنَّا جَعَلْنَا ٱلشَّيَٰطِينَ أَوْلِيَآءَ لِلَّذِينَ لَا يُؤْمِنُونَ",
+      "statementTr": "Şeytanların iman etmeyenlere veliler kılındığı bildirilir.",
+      "predicate": {
+        "id": "s007_27_patrons",
+        "labelTr": "Şeytanların iman etmeyenlere veliler kılındığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Niteleme iman etmeyenler grubuna bağlıdır; her sosyal dostluk hakkında hüküm değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:27"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-28-ancestral-claim",
+      "verseId": "7:28",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَإِذَا فَعَلُوا۟ فَٰحِشَةً قَالُوا۟ وَجَدْنَا عَلَيْهَآ ءَابَآءَنَا",
+      "statementTr": "Çirkin bir fiil yaptıklarında bazı insanlar atalarını o fiil üzerinde bulduklarını söyler.",
+      "predicate": {
+        "id": "s007_28_ancestral_claim",
+        "labelTr": "Çirkin bir fiil yaptıklarında bazı insanlar atalarını o fiil üzerinde bulduklarını söyler."
+      },
+      "speaker": {
+        "id": "reported_human_claim",
+        "labelTr": "İnsanların aktarılan iddiası"
+      },
+      "polarity": "positive",
+      "modality": "conditional_reported_assertion",
+      "scopeTr": "Aktarılan savdır; geçmişte yapılması doğruluk kanıtı değildir.",
+      "conditions": [
+        {
+          "verseId": "7:28",
+          "patternAr": "وَإِذَا فَعَلُوا۟ فَٰحِشَةً",
+          "labelTr": "Çirkin fiil işlemeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-indecency-claimants",
+        "labelTr": "Çirkin fiili savunanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:28"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-28-divine-claim",
+      "verseId": "7:28",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَٱللَّهُ أَمَرَنَا بِهَا",
+      "statementTr": "Bu kişiler ayrıca Allah'ın kendilerine o fiili emrettiğini ileri sürer.",
+      "predicate": {
+        "id": "s007_28_divine_claim",
+        "labelTr": "Bu kişiler ayrıca Allah'ın kendilerine o fiili emrettiğini ileri sürer."
+      },
+      "speaker": {
+        "id": "reported_human_claim",
+        "labelTr": "İnsanların aktarılan iddiası"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "İnsanların aktarılan iddiasıdır, sonraki açık redle birlikte okunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-indecency-claimants",
+        "labelTr": "Çirkin fiili savunanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:28"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-28-denial",
+      "verseId": "7:28",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قُلْ إِنَّ ٱللَّهَ لَا يَأْمُرُ بِٱلْفَحْشَآءِ",
+      "statementTr": "Elçiye Allah'ın çirkin fiili emretmediğini söylemesi emredilir.",
+      "predicate": {
+        "id": "s007_28_denial",
+        "labelTr": "Elçiye Allah'ın çirkin fiili emretmediğini söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "commanded_prophetic_speech",
+        "labelTr": "Elçiye söylemesi emredilen söz"
+      },
+      "polarity": "negative",
+      "modality": "commanded_assertion",
+      "scopeTr": "İlâhî reddiye önceki aktarılan iddiaya yöneliktir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:28"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-28-no-knowledge",
+      "verseId": "7:28",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "أَتَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعْلَمُونَ",
+      "statementTr": "Allah hakkında bilinmeyeni söyleme tutumu sorgulanır.",
+      "predicate": {
+        "id": "s007_28_no_knowledge",
+        "labelTr": "Allah hakkında bilinmeyeni söyleme tutumu sorgulanır."
+      },
+      "speaker": {
+        "id": "commanded_prophetic_speech",
+        "labelTr": "Elçiye söylemesi emredilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_question",
+      "scopeTr": "Bilgisiz isnat eleştirilir; belirli bir hukukî delil standardı kurulmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-indecency-claimants",
+        "labelTr": "Çirkin fiili savunanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:28"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-29-justice",
+      "verseId": "7:29",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "قُلْ أَمَرَ رَبِّى بِٱلْقِسْطِ",
+      "statementTr": "Elçiye Rabbinin adaleti emrettiğini söylemesi buyurulur.",
+      "predicate": {
+        "id": "s007_29_justice",
+        "labelTr": "Elçiye Rabbinin adaleti emrettiğini söylemesi buyurulur."
+      },
+      "speaker": {
+        "id": "commanded_prophetic_speech",
+        "labelTr": "Elçiye söylemesi emredilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "scopeTr": "Adalet emri önceki çirkin fiil iddiasından ayrıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:29"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-29-faces",
+      "verseId": "7:29",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَأَقِيمُوا۟ وُجُوهَكُمْ عِندَ كُلِّ مَسْجِدٍ",
+      "statementTr": "Her mescitte yüzlerin doğrultulması istenir.",
+      "predicate": {
+        "id": "s007_29_faces",
+        "labelTr": "Her mescitte yüzlerin doğrultulması istenir."
+      },
+      "speaker": {
+        "id": "commanded_prophetic_speech",
+        "labelTr": "Elçiye söylemesi emredilen söz"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "İbadet bağlamı korunur; kıble ve ibadet biçimi ayrıntıları açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:29"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-29-sincerity",
+      "verseId": "7:29",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَٱدْعُوهُ مُخْلِصِينَ لَهُ ٱلدِّينَ",
+      "statementTr": "Dinin Allah'a has kılınmasıyla O'na dua edilmesi istenir.",
+      "predicate": {
+        "id": "s007_29_sincerity",
+        "labelTr": "Dinin Allah'a has kılınmasıyla O'na dua edilmesi istenir."
+      },
+      "speaker": {
+        "id": "commanded_prophetic_speech",
+        "labelTr": "Elçiye söylemesi emredilen söz"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "İhlâs dua ve kulluğun niteliğidir; başka varlıklara dua izni çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:29"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-29-return",
+      "verseId": "7:29",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "كَمَا بَدَأَكُمْ تَعُودُونَ",
+      "statementTr": "İlk yaratış gibi bir dönüş bildirilmektedir.",
+      "predicate": {
+        "id": "s007_29_return",
+        "labelTr": "İlk yaratış gibi bir dönüş bildirilmektedir."
+      },
+      "speaker": {
+        "id": "commanded_prophetic_speech",
+        "labelTr": "Elçiye söylemesi emredilen söz"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Benzetme başlangıç ve dönüş arasındadır; dirilişin biçimini ayrıntılandırmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:29"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-30-guided",
+      "verseId": "7:30",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "فَرِيقًا هَدَىٰ",
+      "statementTr": "Allah'ın bir grubu doğru yola ilettiği bildirilir.",
+      "predicate": {
+        "id": "s007_30_guided",
+        "labelTr": "Allah'ın bir grubu doğru yola ilettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Grup ayrımı belirtilir; bireylerin kimliği belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/984/30-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:30"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-30-misguided",
+      "verseId": "7:30",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَفَرِيقًا حَقَّ عَلَيْهِمُ ٱلضَّلَٰلَةُ",
+      "statementTr": "Bir grup üzerinde dalâletin hak olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_30_misguided",
+        "labelTr": "Bir grup üzerinde dalâletin hak olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Sonraki gerekçe ile birlikte okunur; tek başına irade tartışmasını çözmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/984/30-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-misguided",
+        "labelTr": "Dalâletin hak olduğu grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:30"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-30-adopt-patrons",
+      "verseId": "7:30",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "إِنَّهُمُ ٱتَّخَذُوا۟ ٱلشَّيَٰطِينَ أَوْلِيَآءَ مِن دُونِ ٱللَّهِ",
+      "statementTr": "Bu grubun Allah dışında şeytanları veliler edinmesi gerekçe olarak belirtilir.",
+      "predicate": {
+        "id": "s007_30_adopt_patrons",
+        "labelTr": "Bu grubun Allah dışında şeytanları veliler edinmesi gerekçe olarak belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "scopeTr": "Gönderge dalâletin hak olduğu gruptur; bütün insanlara genellenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/984/30-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-misguided",
+        "labelTr": "Dalâletin hak olduğu grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:30"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    },
+    {
+      "id": "s007-30-self-assessment",
+      "verseId": "7:30",
+      "familyIds": [
+        "s007-revelation-account-adam"
+      ],
+      "patternAr": "وَيَحْسَبُونَ أَنَّهُم مُّهْتَدُونَ",
+      "statementTr": "Bu grubun kendisini doğru yolda sandığı bildirilir.",
+      "predicate": {
+        "id": "s007_30_self_assessment",
+        "labelTr": "Bu grubun kendisini doğru yolda sandığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Kişinin kanaati gerçek hidayetle eşitlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/984/30-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007-a-misguided",
+        "labelTr": "Dalâletin hak olduğu grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:30"
+        ],
+        "resolutionNoteTr": "Gönderge yalnız ilgili ibare ve belirtilen anlatı bağlamıyla sınırlıdır."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "s007-a-r-book-follow",
+      "from": "s007-2-book",
+      "to": "s007-3-follow",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "İndirilen kitabın bildirimi muhataplara indirilene uyma emriyle birlikte okunur.",
+      "contributionTr": "Vahyin varlığı ile ona yönelme yükümlülüğü ayrılır.",
+      "differenceTr": "İkinci ayet tekil elçiye, üçüncü çoğul muhataplara yönelir.",
+      "scopeTr": "Her iki hitabın muhatabı birbirine karıştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-account-knowledge",
+      "from": "s007-6-recipients",
+      "to": "s007-7-knowledge",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Sorgulanacak kişilerin bildirimi bilgiye dayalı anlatımla tamamlanır.",
+      "contributionTr": "Sorgulama ile ilâhî bilgi ilişkisi görünür olur.",
+      "differenceTr": "Altıncı ayet sorguyu, yedinci bilgiyle anlatımı bildirir.",
+      "scopeTr": "Sorgu Allah'ın bilmediğini öğrenmesi anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-heavy-light",
+      "from": "s007-8-heavy",
+      "to": "s007-9-light",
+      "type": "contrasted_with",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Ağır ve hafif tartıya bağlanan iki farklı sonuç karşılaştırılır.",
+      "contributionTr": "Karşıt şartların farklı akıbetleri görülür.",
+      "differenceTr": "Kurtuluş ve kayıp ayrı gruplara ilişkin sonuçlardır.",
+      "scopeTr": "Tartının nasıl yapıldığına dair yeni fiziksel hüküm çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-weight-justice",
+      "from": "s007-8-just-weight",
+      "to": "s006-160-no-wrong",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Âhiretteki hak tartı, karşılıklarda zulmedilmeyeceği bildirimiyle birlikte okunur.",
+      "contributionTr": "Ölçünün hakkaniyeti ile karşılığın haksızlıktan uzaklığı ayrıştırılır.",
+      "differenceTr": "A‘râf ölçüyü, En‘âm karşılık bağlamındaki zulüm yokluğunu vurgular.",
+      "scopeTr": "Tartının biçimi veya sevap hesabı algoritmaya dönüştürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-follow-book",
+      "from": "s007-3-follow",
+      "to": "s006-155-follow",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Rabden indirilene uyma emri kitap, takvâ ve rahmet umudu bağlamıyla karşılaştırılır.",
+      "contributionTr": "Uyma emrinin ek ahlâkî yönü görünür olur.",
+      "differenceTr": "A‘râf başka velileri izlememe; En‘âm takvâ ve rahmet umudu bağlamındadır.",
+      "scopeTr": "İki ayetin bütün hitap şartları özdeş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-command-question",
+      "from": "s007-11-prostrate-command",
+      "to": "s007-12-question",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Secde emri, emre rağmen secde etmeme üzerine sorulan soruyla birlikte okunur.",
+      "contributionTr": "Soru önceki emrin bağlamına bağlanır.",
+      "differenceTr": "İlk ayet meleklere emir, ikinci İblîs'e sorudur.",
+      "scopeTr": "Muhataplar ve söz edimleri birbirine eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-pride",
+      "from": "s007-12-superiority",
+      "to": "s007-13-no-arrogance",
+      "type": "contrasted_with",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "İblîs'in üstünlük iddiası büyüklük taslamasının reddiyle karşılaştırılır.",
+      "contributionTr": "Aktarılan öz-değerlendirme ile ilâhî kınama ayrılır.",
+      "differenceTr": "İddianın sahibi İblîs, reddin sahibi Allah'tır.",
+      "scopeTr": "Yaratılış maddesinden üstünlük hükmü türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-request-answer",
+      "from": "s007-14-request",
+      "to": "s007-15-respite",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Mühlet talebini mühlet verildiğine ilişkin cevap izler.",
+      "contributionTr": "Talep ile cevabın söz edimi ve kapsamı ayrılır.",
+      "differenceTr": "Talep diriliş gününü zikreder, cevap son tarihi söylemez.",
+      "scopeTr": "Cevabın talep edilen süreyi aynen onayladığı varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-threat-warning",
+      "from": "s007-16-ambush",
+      "to": "s007-18-hell",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "İblîs'in yoldan saptırma niyeti ona uyanlara ilişkin sonuçla birlikte okunur.",
+      "contributionTr": "Saptırma niyeti ile takip şartına bağlanan sonuç ayrılır.",
+      "differenceTr": "İlk söz İblîs'e, ikinci ilâhî hitaba aittir.",
+      "scopeTr": "Niyet, bütün insanların onu izleyeceğini kanıtlamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-tree-reason",
+      "from": "s007-19-tree",
+      "to": "s007-20-false-reason",
+      "type": "contrasted_with",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Belirli ağaca ilişkin ilâhî yasak şeytanın yasağa yüklediği gerekçeyle karşılaştırılır.",
+      "contributionTr": "Gerçek buyruk ile manipülatif yorum ayrılır.",
+      "differenceTr": "Birincisi yasak ve sonuç; ikincisi melek veya ebedî olma iddiasıdır.",
+      "scopeTr": "Şeytanın gerekçesi ilâhî hükmün gerekçesi sayılamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-oath-deception",
+      "from": "s007-21-oath",
+      "to": "s007-22-deception",
+      "type": "contrasted_with",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Öğüt veren olma yemini anlatıda aldatma olarak nitelenen fiille karşılaştırılır.",
+      "contributionTr": "Güven iddiası ile anlatıcının fiil değerlendirmesi ayrılır.",
+      "differenceTr": "İlk ayet aktarılan yemin, ikinci anlatıcı bildirimidir.",
+      "scopeTr": "Yemin etmek doğru sözlülüğü tek başına ispatlamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-tree-reminder",
+      "from": "s007-19-tree",
+      "to": "s007-22-remind-tree",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Ağaç yasağı daha sonraki ilâhî hatırlatmayla birlikte okunur.",
+      "contributionTr": "Önceki emir ile ihlal sonrasındaki sorgu bağı korunur.",
+      "differenceTr": "İlk ayet yasak, ikinci yasağı hatırlatan sorudur.",
+      "scopeTr": "Ağacın türü veya başka yasaklar bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-loss-prayer",
+      "from": "s007-22-exposure",
+      "to": "s007-23-conditional-loss",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Ağacı tatma sonucu ile çiftin bağış ve rahmet olmazsa kayıp yaşayacağına dair duası birlikte okunur.",
+      "contributionTr": "Olayın ardından gelen sorumluluk bilinci görünür olur.",
+      "differenceTr": "İlk ayet anlatılan sonuç, ikinci aktarılan şartlı duadır.",
+      "scopeTr": "Dua kabulünün sonucu bu iki önermede bildirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-earth-life",
+      "from": "s007-24-earth-term",
+      "to": "s007-25-life",
+      "type": "specified_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Yeryüzünde süreli yerleşme, orada yaşama bildirimiyle ayrıntılanır.",
+      "contributionTr": "İkametin hayat bağlamı açıklanır.",
+      "differenceTr": "İlki geçici yerleşme ve yararlanma, ikincisi hayat bildirir.",
+      "scopeTr": "Yeryüzündeki sürenin kesin uzunluğu belirtilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-earth-death",
+      "from": "s007-24-earth-term",
+      "to": "s007-25-death",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Geçici yeryüzü ikameti, orada ölüm bildirimiyle birlikte okunur.",
+      "contributionTr": "Dünya ikametinin sona erme yönü görünür olur.",
+      "differenceTr": "İlki ikamet süresini, ikincisi ölümü vurgular.",
+      "scopeTr": "Ölüm zamanı veya sebebi belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-example-warning",
+      "from": "s007-22-exposure",
+      "to": "s007-27-warning",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Ağacı tatma ve mahrem yerlerin açılması, sonraki nesle yönelen fitne uyarısının kıssa bağlamıdır.",
+      "contributionTr": "Belirli olayın daha genel uyarıdaki örnek işlevi görülür.",
+      "differenceTr": "İlk ayet iki kişi hakkında olay; ikinci insanlığa sakındırmadır.",
+      "scopeTr": "Her nesilde olayın birebir tekrarlanacağı iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-patrons",
+      "from": "s007-3-no-other-patrons",
+      "to": "s007-30-adopt-patrons",
+      "type": "contrasted_with",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Allah dışında velilere uymama emri, dalâlete düşen grubun şeytanları veli edinmesiyle karşılaştırılır.",
+      "contributionTr": "Emrin karşısındaki belirli davranış görünür olur.",
+      "differenceTr": "İlki normatif çağrı, ikincisi bir grubun davranışına dair açıklamadır.",
+      "scopeTr": "Her türlü dünyevî dostluk bu kapsama taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-false-command",
+      "from": "s007-28-denial",
+      "to": "s007-29-justice",
+      "type": "complemented_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "Çirkin fiili emretmeme bildirimi, Rabbin adaleti emretmesi bildirimiyle birlikte okunur.",
+      "contributionTr": "Reddedilen isnat ile olumlu ilâhî norm ayrılır.",
+      "differenceTr": "İlk yargı olumsuz, ikinci olumlu buyruk bildirimidir.",
+      "scopeTr": "Her adalet uygulamasının ayrıntısı bu bağda çözülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-adam-command",
+      "from": "s007-11-prostrate-command",
+      "to": "s002a-034-command",
+      "type": "reformulated_by",
+      "familyId": "s002a-adam",
+      "bridgeTr": "Âdem'e secde emri iki kıssa anlatımında ortak muhatapla ifade edilir.",
+      "contributionTr": "Aynı kıssadaki emrin bağlamı iki sûreden izlenebilir.",
+      "differenceTr": "A‘râf emri yaratma ve biçimlendirme ardından; Bakara farklı anlatı sırası içinde verir.",
+      "scopeTr": "Olayın ayrıntıları birbirine otomatik taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-adam-tree",
+      "from": "s007-19-tree",
+      "to": "s002a-035-tree-boundary",
+      "type": "reformulated_by",
+      "familyId": "s002a-adam",
+      "bridgeTr": "Belirli ağaca yaklaşmama buyruğu iki anlatımda da sonuç uyarısıyla yer alır.",
+      "contributionTr": "Aynı sınır ve sonuç bağlamı karşılıklı okunur.",
+      "differenceTr": "A‘râf önceki İblîs diyaloğu; Bakara kendi anlatı akışı içindedir.",
+      "scopeTr": "Ağacın türü iki ibarede de kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-a-r-adam-earth",
+      "from": "s007-24-earth-term",
+      "to": "s002a-036-earthly-term",
+      "type": "reformulated_by",
+      "familyId": "s002a-adam",
+      "bridgeTr": "İniş bağlamındaki yeryüzü ikameti ve süreli yararlanma iki sûrede ifade edilir.",
+      "contributionTr": "İkametin süre sınırı ortak anlatı unsurudur.",
+      "differenceTr": "A‘râf sonraki ayette hayat ve ölüm; Bakara kendi kıssa bağlamını sürdürür.",
+      "scopeTr": "İniş hitabının tüm muhatapları bu ortak ifadeden kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerden editoryal karşılaştırma; açık tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "7:14",
+      "toVerse": "7:15",
+      "reasonTr": "Mühlet talebindeki bitiş zamanı cevapta açıkça belirtilmediğinden sürelerin özdeş olduğu çıkarılmaz."
+    },
+    {
+      "fromVerse": "7:19",
+      "toVerse": "7:20",
+      "reasonTr": "Şeytanın yasağa dair gerekçe iddiası ilâhî yasağın gerçek maksadı olarak saklanamaz."
+    },
+    {
+      "fromVerse": "7:9",
+      "toVerse": "7:23",
+      "reasonTr": "Kayıp kelimesinin ortaklığı farklı şartların ve söyleyenlerin özdeşliği değildir."
+    }
+  ]
+}
