@@ -1,0 +1,3077 @@
+{
+  "metadata": {
+    "id": "surah-006-b",
+    "surahId": 6,
+    "range": [
+      13,
+      32
+    ],
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr"
+  },
+  "families": [
+    {
+      "id": "s006-witness-account",
+      "titleTr": "En‘âm: tevhid, tanıklık ve hesap",
+      "questionTr": "İlâhî yetki, vahyin uyarısı ve âhiretteki söylemler nasıl birbirini açıklar?",
+      "summaryTr": "Tevhid beyanı, muhaliflerin iddiaları, karşıolgusal değerlendirmeler ve hesap sahneleri ayrı söyleyen ve şartlarla incelenir.",
+      "searchTermsTr": [
+        "tevhid",
+        "şahitlik",
+        "vahiy",
+        "hesap",
+        "pişmanlık"
+      ],
+      "mainVerseIds": [
+        "6:13",
+        "6:14",
+        "6:15",
+        "6:16",
+        "6:17",
+        "6:18",
+        "6:19",
+        "6:20",
+        "6:21",
+        "6:22",
+        "6:23",
+        "6:24",
+        "6:25",
+        "6:26",
+        "6:27",
+        "6:28",
+        "6:29",
+        "6:30",
+        "6:31",
+        "6:32"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s006-013-ownership",
+      "verseId": "6:13",
+      "familyIds": [
+        "s006-witness-account",
+        "s006-opening"
+      ],
+      "statementTr": "Gece ve gündüzde barınanların Allah'a ait olduğu bildirilir.",
+      "patternAr": "وَلَهُۥ مَا سَكَنَ فِى ٱلَّيْلِ وَٱلنَّهَارِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:13",
+          "6:12"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "ownership",
+        "labelTr": "Gece ve gündüzde barınanların Allah'a ait olduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:12"
+      ],
+      "scopeTr": "Önceki ayetin mülk beyanı zaman kapsamıyla okunur; fiziksel bir teori kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/802/13-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "patient": {
+        "id": "s006-night-day-inhabitants",
+        "labelTr": "Gece ve gündüzde barınanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:13",
+          "6:12"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      }
+    },
+    {
+      "id": "s006-013-hear-know",
+      "verseId": "6:13",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah işiten ve bilen olarak nitelenir.",
+      "patternAr": "وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:13"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "hear-know",
+        "labelTr": "Allah işiten ve bilen olarak nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Niteliklerin keyfiyeti hakkında insan duyusuyla özdeşlik kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/802/13-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-014-guardian",
+      "verseId": "6:14",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere Allah'tan başkasını velî edinme fikrini soru yoluyla reddetmesi söylenir.",
+      "patternAr": "أَغَيْرَ ٱللَّهِ أَتَّخِذُ وَلِيًّا",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:14"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "guardian",
+        "labelTr": "Peygambere Allah'tan başkasını velî edinme fikrini soru yoluyla reddetmesi söylenir."
+      },
+      "polarity": "unmarked",
+      "modality": "commanded_question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî velâyet bağlamıdır; her insanî yardım veya dostluk yasağı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/803/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-014-origin",
+      "verseId": "6:14",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah gökleri ve yeri var eden olarak nitelenir.",
+      "patternAr": "فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:14"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "origin",
+        "labelTr": "Allah gökleri ve yeri var eden olarak nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Velî sorusunun gerekçesindeki yaratıcı niteliğidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/803/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-014-feeds",
+      "verseId": "6:14",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah'ın rızık sağladığı bildirilir.",
+      "patternAr": "وَهُوَ يُطْعِمُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:14"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "feeds",
+        "labelTr": "Allah'ın rızık sağladığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Rızık sağlayan nihai fail vurgulanır; insan aracılığı dışlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/803/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-014-not-fed",
+      "verseId": "6:14",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah'ın beslenmeye muhtaç olmadığı belirtilir.",
+      "patternAr": "وَلَا يُطْعَمُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:14"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "not-fed",
+        "labelTr": "Allah'ın beslenmeye muhtaç olmadığı belirtilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Besleme fiilinin edilgeni reddedilir; yaratılanlara ilişkin beslenme hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/803/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-014-first-submit",
+      "verseId": "6:14",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere teslim olanların önünde yer almasının emredildiğini bildirmesi söylenir.",
+      "patternAr": "إِنِّىٓ أُمِرْتُ أَنْ أَكُونَ أَوَّلَ مَنْ أَسْلَمَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:14"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "first-submit",
+        "labelTr": "Peygambere teslim olanların önünde yer almasının emredildiğini bildirmesi söylenir."
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlk olma ifadesi bu hitap ve risâlet bağlamında okunur; önceki peygamberlerin teslimiyeti inkâr edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/803/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-014-no-association",
+      "verseId": "6:14",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere ortak koşanlardan olmaması emredilir.",
+      "patternAr": "وَلَا تَكُونَنَّ مِنَ ٱلْمُشْرِكِينَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:14"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "no-association",
+        "labelTr": "Peygambere ortak koşanlardan olmaması emredilir."
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İkinci şahıs hitabı ayrı saklanır; gerçekleşmiş şirk iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/803/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-015-fear",
+      "verseId": "6:15",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere, rabbine isyan etmesi halinde büyük günün azabından korktuğunu söylemesi emredilir.",
+      "patternAr": "إِنِّىٓ أَخَافُ إِنْ عَصَيْتُ رَبِّى عَذَابَ يَوْمٍ عَظِيمٍ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:15"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "fear",
+        "labelTr": "Peygambere, rabbine isyan etmesi halinde büyük günün azabından korktuğunu söylemesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [
+        {
+          "labelTr": "Rabbine isyan etmesi",
+          "verseId": "6:15",
+          "patternAr": "إِنْ عَصَيْتُ رَبِّى"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şartlı beyan gerçekleşmiş isyan değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/804/15-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-016-mercy",
+      "verseId": "6:16",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "O gün azabı kendisinden uzaklaştırılan kişinin Allah'ın rahmetine eriştiği bildirilir.",
+      "patternAr": "مَّن يُصْرَفْ عَنْهُ يَوْمَئِذٍ فَقَدْ رَحِمَهُۥ",
+      "actor": {
+        "id": "s006-conditional-person",
+        "labelTr": "Şartta belirtilen kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:16",
+          "6:15"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "mercy",
+        "labelTr": "O gün azabı kendisinden uzaklaştırılan kişinin Allah'ın rahmetine eriştiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "O gün azabın kişiden çevrilmesi",
+          "verseId": "6:16",
+          "patternAr": "مَّن يُصْرَفْ عَنْهُ يَوْمَئِذٍ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:15"
+      ],
+      "scopeTr": "Azabın göndergesi önceki ayettendir; bütün insanların kurtuluşu bildirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/805/16-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-016-success",
+      "verseId": "6:16",
+      "familyIds": [
+        "s006-witness-account",
+        "s003-judgment"
+      ],
+      "statementTr": "Bu esirgenme apaçık başarı olarak nitelenir.",
+      "patternAr": "وَذَٰلِكَ ٱلْفَوْزُ ٱلْمُبِينُ",
+      "actor": {
+        "id": "s006-conditional-person",
+        "labelTr": "Şartta belirtilen kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:16"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "success",
+        "labelTr": "Bu esirgenme apaçık başarı olarak nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İşaret edilen, önceki şartlı rahmet yargısıdır; başka başarı ölçütü eklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/805/16-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-017-harm",
+      "verseId": "6:17",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah muhataba zarar dokundurursa onu giderecek nihai merci yalnız O'dur.",
+      "patternAr": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:17"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "harm",
+        "labelTr": "Allah muhataba zarar dokundurursa onu giderecek nihai merci yalnız O'dur."
+      },
+      "polarity": "unmarked",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah'ın zarar dokundurması",
+          "verseId": "6:17",
+          "patternAr": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Giderici olarak yalnız O",
+          "verseId": "6:17",
+          "patternAr": "إِلَّا هُوَ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî yetki beyanı tedavi ve insanî yardımı yasaklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-017-good",
+      "verseId": "6:17",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Muhataba hayır dokundurması bağlamında Allah'ın her şeye gücü yettiği bildirilir.",
+      "patternAr": "وَإِن يَمْسَسْكَ بِخَيْرٍ فَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:17"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "good",
+        "labelTr": "Muhataba hayır dokundurması bağlamında Allah'ın her şeye gücü yettiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Hayır dokundurması",
+          "verseId": "6:17",
+          "patternAr": "وَإِن يَمْسَسْكَ بِخَيْرٍ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zarar cümlesinin istisnası hayır cümlesine aynen taşınmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-018-sovereignty",
+      "verseId": "6:18",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah kulları üzerinde mutlak hâkim olarak nitelenir.",
+      "patternAr": "وَهُوَ ٱلْقَاهِرُ فَوْقَ عِبَادِهِۦ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:18"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "sovereignty",
+        "labelTr": "Allah kulları üzerinde mutlak hâkim olarak nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Üstünlük ifadesinden mekânsal yerleşim modeli türetilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-018-wise-aware",
+      "verseId": "6:18",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah hikmet ve haberdarlıkla nitelenir.",
+      "patternAr": "وَهُوَ ٱلْحَكِيمُ ٱلْخَبِيرُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:18"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "wise-aware",
+        "labelTr": "Allah hikmet ve haberdarlıkla nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hâkimiyetin yanı sıra ayrı nitelikler bildirilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-019-witness-question",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere en büyük tanıklığın ne olduğunu sorması emredilir.",
+      "patternAr": "أَىُّ شَىْءٍ أَكْبَرُ شَهَٰدَةً",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "witness-question",
+        "labelTr": "Peygambere en büyük tanıklığın ne olduğunu sorması emredilir."
+      },
+      "polarity": "unmarked",
+      "modality": "commanded_question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Risâlet tartışmasının sorusu; usul hukuku standardı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-019-witness-answer",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere Allah'ın kendisiyle muhatapları arasında şahit olduğunu bildirmesi söylenir.",
+      "patternAr": "ٱللَّهُ شَهِيدٌۢ بَيْنِى وَبَيْنَكُمْ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "witness-answer",
+        "labelTr": "Peygambere Allah'ın kendisiyle muhatapları arasında şahit olduğunu bildirmesi söylenir."
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tanıklık bu söz ve muhatap ilişkisi bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-019-warning-revelation",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Kur’an'ın peygambere, mevcut muhatapları ve ulaştığı kimseleri uyarması için vahyedildiği bildirilir.",
+      "patternAr": "وَأُوحِىَ إِلَىَّ هَٰذَا ٱلْقُرْءَانُ لِأُنذِرَكُم بِهِۦ وَمَنۢ بَلَغَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "warning-revelation",
+        "labelTr": "Kur’an'ın peygambere, mevcut muhatapları ve ulaştığı kimseleri uyarması için vahyedildiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Muhatapları ve vahyin ulaştığı kimseleri uyarmak",
+          "verseId": "6:19",
+          "patternAr": "لِأُنذِرَكُم بِهِۦ وَمَنۢ بَلَغَ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ulaşma kapsamı korunur; fiilen her insana ulaştığı iddia edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "patient": {
+        "id": "quran",
+        "labelTr": "Kur’an",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      }
+    },
+    {
+      "id": "s006-019-partners-question",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Muhataplara Allah ile başka ilâhların varlığına tanıklık edip etmedikleri sorulur.",
+      "patternAr": "أَئِنَّكُمْ لَتَشْهَدُونَ أَنَّ مَعَ ٱللَّهِ ءَالِهَةً أُخْرَىٰ",
+      "actor": {
+        "id": "s006-addressed-audience",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "partners-question",
+        "labelTr": "Muhataplara Allah ile başka ilâhların varlığına tanıklık edip etmedikleri sorulur."
+      },
+      "polarity": "unmarked",
+      "modality": "quoted_question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru içindeki iddia doğrulanmış gerçek sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-019-refuse-testimony",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere bu tanıklığı reddetmesi emredilir.",
+      "patternAr": "قُل لَّآ أَشْهَدُ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "refuse-testimony",
+        "labelTr": "Peygambere bu tanıklığı reddetmesi emredilir."
+      },
+      "polarity": "negative",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Reddedilen, hemen önce sorulan ortak ilâh tanıklığıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-019-one-god",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere Allah'ın tek ilâh olduğunu ilan etmesi emredilir.",
+      "patternAr": "إِنَّمَا هُوَ إِلَٰهٌ وَٰحِدٌ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "one-god",
+        "labelTr": "Peygambere Allah'ın tek ilâh olduğunu ilan etmesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hasr ilâhlık hakkındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-019-disavow",
+      "verseId": "6:19",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere muhatapların ortak koştuklarından uzak olduğunu beyan etmesi söylenir.",
+      "patternAr": "وَإِنَّنِى بَرِىٓءٌ مِّمَّا تُشْرِكُونَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:19"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "disavow",
+        "labelTr": "Peygambere muhatapların ortak koştuklarından uzak olduğunu beyan etmesi söylenir."
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ortak koşulan şeylere ilişkin reddiye; kişilere ilişkin her sosyal ilişkiyi kapsamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/808/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-020-recognition",
+      "verseId": "6:20",
+      "familyIds": [
+        "s006-witness-account",
+        "s002b-qibla"
+      ],
+      "statementTr": "Kitap verilenlerin onu oğullarını tanır gibi tanıdığı bildirilir.",
+      "patternAr": "ٱلَّذِينَ ءَاتَيْنَٰهُمُ ٱلْكِتَٰبَ يَعْرِفُونَهُۥ كَمَا يَعْرِفُونَ أَبْنَآءَهُمُ",
+      "actor": {
+        "id": "s006-book-recipients",
+        "labelTr": "Kendilerine kitap verilenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:20"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "recognition",
+        "labelTr": "Kitap verilenlerin onu oğullarını tanır gibi tanıdığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "simile",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Nesne zamiri kesin tek varlığa bağlanmaz; tanıma ile iman ayrı yargıdır.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu: Hz. Muhammed ve Kur’an yorumlarını kaydeder; iki görüş birlikte korunur."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/809/20-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-020-loss",
+      "verseId": "6:20",
+      "familyIds": [
+        "s006-witness-account",
+        "s006-opening"
+      ],
+      "statementTr": "Kendilerini kayba uğratanların iman etmedikleri bildirilir.",
+      "patternAr": "ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُمْ فَهُمْ لَا يُؤْمِنُونَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:20"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "loss",
+        "labelTr": "Kendilerini kayba uğratanların iman etmedikleri bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlk cümledeki kitap verilenlerin tamamı bu grupla özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/809/20-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-021-injustice",
+      "verseId": "6:21",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah'a iftira eden veya ayetlerini yalanlayandan daha zalim kim olduğu sorularak iki davranış kınanır.",
+      "patternAr": "وَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَوْ كَذَّبَ بِـَٔايَٰتِهِۦٓ",
+      "actor": {
+        "id": "s006-conditional-person",
+        "labelTr": "Şartta belirtilen kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:21"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "injustice",
+        "labelTr": "Allah'a iftira eden veya ayetlerini yalanlayandan daha zalim kim olduğu sorularak iki davranış kınanır."
+      },
+      "polarity": "unmarked",
+      "modality": "rhetorical_rebuke",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Veya bağlacı iki davranışı alternatif olarak korur; bütün zalim kategorisi bu ikisine indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/810/21-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-021-no-success",
+      "verseId": "6:21",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Zalimlerin kurtuluşa eremeyeceği bildirilir.",
+      "patternAr": "إِنَّهُۥ لَا يُفْلِحُ ٱلظَّٰلِمُونَ",
+      "actor": {
+        "id": "s006-conditional-person",
+        "labelTr": "Şartta belirtilen kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:21"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "no-success",
+        "labelTr": "Zalimlerin kurtuluşa eremeyeceği bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki iftira ve yalanlama kınaması bağlamında okunur; dünya başarısı ölçütü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/810/21-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-022-gather",
+      "verseId": "6:22",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bahsedilen kişilerin topluca bir araya getirileceği gün anılır.",
+      "patternAr": "وَيَوْمَ نَحْشُرُهُمْ جَمِيعًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:22"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "gather",
+        "labelTr": "Bahsedilen kişilerin topluca bir araya getirileceği gün anılır."
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Pasajdaki hesap sahnesi; toplananların tüm ayrıntıları bu ibareden belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/811/22-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-022-partner-question",
+      "verseId": "6:22",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah ortak koşanlara iddia ettikleri ortakların nerede olduğunu soracaktır.",
+      "patternAr": "أَيْنَ شُرَكَآؤُكُمُ ٱلَّذِينَ كُنتُمْ تَزْعُمُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:22"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "partner-question",
+        "labelTr": "Allah ortak koşanlara iddia ettikleri ortakların nerede olduğunu soracaktır."
+      },
+      "polarity": "unmarked",
+      "modality": "reported_question",
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah’ın anlatıda aktarılan hitabı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru 6:22'deki mahşer bağlamındadır; iddia edilen ortakların gerçek ilâh olduğunu kabul etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/811/22-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-023-denial-oath",
+      "verseId": "6:23",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Ortak koşanlar, rabbimiz Allah'a yemin ederek müşrik olmadıklarını ileri sürerler.",
+      "patternAr": "وَٱللَّهِ رَبِّنَا مَا كُنَّا مُشْرِكِينَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:23",
+          "6:22",
+          "6:24"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "denial-oath",
+        "labelTr": "Ortak koşanlar, rabbimiz Allah'a yemin ederek müşrik olmadıklarını ileri sürerler."
+      },
+      "polarity": "negative",
+      "modality": "reported_oath",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:22",
+        "6:24"
+      ],
+      "scopeTr": "Yemin alıntıdır; anlatıcının doğruladığı bir masumiyet değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/811/22-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-023-only-plea",
+      "verseId": "6:23",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "O sahnedeki mazeretlerinin bu sözü söylemekle sınırlı olduğu anlatılır.",
+      "patternAr": "ثُمَّ لَمْ تَكُن فِتْنَتُهُمْ إِلَّآ أَن قَالُوا۟",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:23"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "only-plea",
+        "labelTr": "O sahnedeki mazeretlerinin bu sözü söylemekle sınırlı olduğu anlatılır."
+      },
+      "polarity": "unmarked",
+      "modality": "narrative_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hasr, 6:22 sorgusuna verilen alıntı cevabı sınırlar; bütün fitne kullanımları mazeret demek değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/811/22-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-024-self-lie",
+      "verseId": "6:24",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Önceki yeminli iddianın kendilerine karşı yalan olduğu dikkat çekilerek bildirilir.",
+      "patternAr": "ٱنظُرْ كَيْفَ كَذَبُوا۟ عَلَىٰٓ أَنفُسِهِمْ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:24",
+          "6:23"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "self-lie",
+        "labelTr": "Önceki yeminli iddianın kendilerine karşı yalan olduğu dikkat çekilerek bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "corrective_rebuke",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:23"
+      ],
+      "scopeTr": "Değerlendirme 6:23'teki sözü yanlışlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/811/22-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-024-lost-inventions",
+      "verseId": "6:24",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Uydurdukları şeylerin kendilerinden uzaklaşıp kaybolduğu bildirilir.",
+      "patternAr": "وَضَلَّ عَنْهُم مَّا كَانُوا۟ يَفْتَرُونَ",
+      "actor": {
+        "id": "s006-alleged-partners",
+        "labelTr": "İddia edilen ortaklar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:24",
+          "6:22"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "lost-inventions",
+        "labelTr": "Uydurdukları şeylerin kendilerinden uzaklaşıp kaybolduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:22"
+      ],
+      "scopeTr": "İddia edilen ortakların faydasızlığı sahneye aittir; başka olayın ayrıntıları eklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/811/22-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-025-listen",
+      "verseId": "6:25",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Onların bir kısmının peygamberi dinlediği bildirilir.",
+      "patternAr": "وَمِنْهُم مَّن يَسْتَمِعُ إِلَيْكَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "listen",
+        "labelTr": "Onların bir kısmının peygamberi dinlediği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Minhum alt grup bildirir; dinleme tek başına tasdik değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-025-hearts",
+      "verseId": "6:25",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah'ın bu grubun anlamasına engel olacak örtüler kıldığı bildirilir.",
+      "patternAr": "وَجَعَلْنَا عَلَىٰ قُلُوبِهِمْ أَكِنَّةً أَن يَفْقَهُوهُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "hearts",
+        "labelTr": "Allah'ın bu grubun anlamasına engel olacak örtüler kıldığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Onu anlamaya engel olma",
+          "verseId": "6:25",
+          "patternAr": "أَن يَفْقَهُوهُ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kur’an Yolu irade ve sorumluluk konusunda farklı kelâmî okumaları aktarır; fiziksel kalp örtüsü teşhisi değildir.",
+      "interpretationNotesTr": [
+        "Kaynak, tutum ve önyargının sonucu olarak duyarsızlaşma yorumunu sunar; Ehl-i sünnet ve Mu‘tezile ayrımı ayrıca zikredilir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-025-ears",
+      "verseId": "6:25",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Kulaklarında ağırlık bulunduğu bildirilir.",
+      "patternAr": "وَفِىٓ ءَاذَانِهِمْ وَقْرًا",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "ears",
+        "labelTr": "Kulaklarında ağırlık bulunduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "metaphorical_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tefsirde duyarsızlık olarak okunur; işitme engelliliğini imanla eşitlemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-025-reject-signs",
+      "verseId": "6:25",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu grubun her türlü ayeti görse bile ona inanmayacağı bildirilir.",
+      "patternAr": "وَإِن يَرَوْا۟ كُلَّ ءَايَةٍ لَّا يُؤْمِنُوا۟ بِهَا",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "reject-signs",
+        "labelTr": "Bu grubun her türlü ayeti görse bile ona inanmayacağı bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Her türlü ayeti görmeleri",
+          "verseId": "6:25",
+          "patternAr": "وَإِن يَرَوْا۟ كُلَّ ءَايَةٍ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Koşullu direnç bu pasajdaki gruba aittir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-025-tales-claim",
+      "verseId": "6:25",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "İnkârcılar tartışmaya geldiklerinde bunun eskilerin masalları olduğunu ileri sürerler.",
+      "patternAr": "إِنْ هَٰذَآ إِلَّآ أَسَٰطِيرُ ٱلْأَوَّلِينَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "tales-claim",
+        "labelTr": "İnkârcılar tartışmaya geldiklerinde bunun eskilerin masalları olduğunu ileri sürerler."
+      },
+      "polarity": "unmarked",
+      "modality": "reported_claim",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [
+        {
+          "labelTr": "Peygamberle tartışmaya gelmeleri",
+          "verseId": "6:25",
+          "patternAr": "إِذَا جَآءُوكَ يُجَٰدِلُونَكَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Alıntı iddia, Kur’an'ın niteliğine dair ilâhî onay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-026-prevent",
+      "verseId": "6:26",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Onların başkalarını ondan uzak tutmaya çalıştığı bildirilir.",
+      "patternAr": "وَهُمْ يَنْهَوْنَ عَنْهُ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:26",
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "prevent",
+        "labelTr": "Onların başkalarını ondan uzak tutmaya çalıştığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:25"
+      ],
+      "scopeTr": "Zamir için peygamber ve Kur’an bağlamları korunur; kesin ayrı nesne ataması yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-026-distance",
+      "verseId": "6:26",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Kendilerinin de ondan uzak durduğu bildirilir.",
+      "patternAr": "وَيَنْـَٔوْنَ عَنْهُ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:26",
+          "6:25"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "distance",
+        "labelTr": "Kendilerinin de ondan uzak durduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:25"
+      ],
+      "scopeTr": "Başkalarını engellemeden ayrı davranıştır; zamir bağlamla sınırlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-026-self-destruction",
+      "verseId": "6:26",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu tutumla ancak kendilerini mahvettikleri bildirilir.",
+      "patternAr": "وَإِن يُهْلِكُونَ إِلَّآ أَنفُسَهُمْ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:26"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "self-destruction",
+        "labelTr": "Bu tutumla ancak kendilerini mahvettikleri bildirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hasr ebedî akıbet bağlamındadır; başkalarına dünyevî zarar veremeyecekleri anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-026-unaware",
+      "verseId": "6:26",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu akıbetin farkında olmadıkları bildirilir.",
+      "patternAr": "وَمَا يَشْعُرُونَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:26"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "unaware",
+        "labelTr": "Bu akıbetin farkında olmadıkları bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Fark edilmeyen önceki kendi kayıplarıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/814/25-26-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-027-fire-scene",
+      "verseId": "6:27",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Ateş karşısında durduruldukları sahne muhatabın dikkatine sunulur.",
+      "patternAr": "وَلَوْ تَرَىٰٓ إِذْ وُقِفُوا۟ عَلَى ٱلنَّارِ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:27"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "fire-scene",
+        "labelTr": "Ateş karşısında durduruldukları sahne muhatabın dikkatine sunulur."
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Levhada anlatılan âhiret sahnesidir; dünyada gözlenmiş olay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/816/27-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-027-wish",
+      "verseId": "6:27",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Ateş karşısındaki kişiler geri dönmeyi, rablerinin ayetlerini yalanlamamayı ve mümin olmayı dilerler.",
+      "patternAr": "يَٰلَيْتَنَا نُرَدُّ وَلَا نُكَذِّبَ بِـَٔايَٰتِ رَبِّنَا وَنَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:27",
+          "6:28"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "wish",
+        "labelTr": "Ateş karşısındaki kişiler geri dönmeyi, rablerinin ayetlerini yalanlamamayı ve mümin olmayı dilerler."
+      },
+      "polarity": "positive",
+      "modality": "reported_hope",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:28"
+      ],
+      "scopeTr": "Dönüş ve iki dilek birlikte aktarılan temennidir; gerçekleşmiş iman değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/816/27-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-028-hidden",
+      "verseId": "6:28",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Önceden gizledikleri şeylerin kendilerine görünür olduğu bildirilir.",
+      "patternAr": "بَلْ بَدَا لَهُم مَّا كَانُوا۟ يُخْفُونَ مِن قَبْلُ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:28"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "hidden",
+        "labelTr": "Önceden gizledikleri şeylerin kendilerine görünür olduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gizlenen nesne tek bir kesin kimliğe bağlanmaz.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu: kötülükler, saklanan inkâr veya bilgiler ve içten düşünülen hakikat ihtimali gibi yorumları ayırır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/817/28-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-028-return-counterfactual",
+      "verseId": "6:28",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Geri gönderilseler yine yasaklandıkları şeye dönecekleri bildirilir.",
+      "patternAr": "وَلَوْ رُدُّوا۟ لَعَادُوا۟ لِمَا نُهُوا۟ عَنْهُ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:28"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "return-counterfactual",
+        "labelTr": "Geri gönderilseler yine yasaklandıkları şeye dönecekleri bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "counterfactual",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Geri gönderilmeleri varsayımı",
+          "verseId": "6:28",
+          "patternAr": "وَلَوْ رُدُّوا۟"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu belirli grup için karşıolgusal değerlendirme; fiilen geri dönmüş değillerdir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/817/28-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-028-liars",
+      "verseId": "6:28",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu kişilerin yalancı oldukları bildirilir.",
+      "patternAr": "وَإِنَّهُمْ لَكَٰذِبُونَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:28"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "liars",
+        "labelTr": "Bu kişilerin yalancı oldukları bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki dönüş dileği ve değerlendirmesi bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/817/28-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-029-world-only",
+      "verseId": "6:29",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu kişiler hayatın dünya hayatından ibaret olduğunu ileri sürmüşlerdir.",
+      "patternAr": "إِنْ هِىَ إِلَّا حَيَاتُنَا ٱلدُّنْيَا",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:29"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "world-only",
+        "labelTr": "Bu kişiler hayatın dünya hayatından ibaret olduğunu ileri sürmüşlerdir."
+      },
+      "polarity": "unmarked",
+      "modality": "reported_claim",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hasr muhaliflerin iddiasıdır, ilâhî gerçek değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/818/29-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-029-no-resurrection",
+      "verseId": "6:29",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu kişiler yeniden diriltilmeyeceklerini ileri sürmüşlerdir.",
+      "patternAr": "وَمَا نَحْنُ بِمَبْعُوثِينَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:29"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "no-resurrection",
+        "labelTr": "Bu kişiler yeniden diriltilmeyeceklerini ileri sürmüşlerdir."
+      },
+      "polarity": "negative",
+      "modality": "reported_claim",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Alıntı inkâr, 30. ayetteki kabulden ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/818/29-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-030-before-lord",
+      "verseId": "6:30",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Rablerinin huzurunda durduruldukları sahne muhatabın dikkatine sunulur.",
+      "patternAr": "وَلَوْ تَرَىٰٓ إِذْ وُقِفُوا۟ عَلَىٰ رَبِّهِمْ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:30"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "before-lord",
+        "labelTr": "Rablerinin huzurunda durduruldukları sahne muhatabın dikkatine sunulur."
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Geçmiş kip, âhiret sahnesini aktarır; tefsirde ölüm sonrası/kıyamet yorumları bulunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-030-truth-question",
+      "verseId": "6:30",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah'ın bu gerçeğin hak olup olmadığını soracağı anlatılır.",
+      "patternAr": "أَلَيْسَ هَٰذَا بِٱلْحَقِّ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:30",
+          "6:29"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "truth-question",
+        "labelTr": "Allah'ın bu gerçeğin hak olup olmadığını soracağı anlatılır."
+      },
+      "polarity": "unmarked",
+      "modality": "reported_question",
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah’ın anlatıda aktarılan hitabı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:29"
+      ],
+      "scopeTr": "İşaret, 29. ayette reddedilen yeniden diriliş ve karşılaşma sahnesi bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-030-admission",
+      "verseId": "6:30",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu kişiler rablerine yeminle hakikati kabul ederler.",
+      "patternAr": "بَلَىٰ وَرَبِّنَا",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:30",
+          "6:29",
+          "6:30"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "admission",
+        "labelTr": "Bu kişiler rablerine yeminle hakikati kabul ederler."
+      },
+      "polarity": "positive",
+      "modality": "reported_admission",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:29",
+        "6:30"
+      ],
+      "scopeTr": "Âhiretteki kabul, dünyadaki iman veya kurtuluşla eşitlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-030-punishment",
+      "verseId": "6:30",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah inkârları nedeniyle azabı tatmalarını söyleyecektir.",
+      "patternAr": "فَذُوقُوا۟ ٱلْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:30"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "punishment",
+        "labelTr": "Allah inkârları nedeniyle azabı tatmalarını söyleyecektir."
+      },
+      "polarity": "positive",
+      "modality": "reported_sanction",
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah’ın anlatıda aktarılan hitabı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Azabın gerekçesi ayetin kendi inkâr ifadesidir; başka ceza hükmü eklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-031-denial-loss",
+      "verseId": "6:31",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah ile karşılaşmayı yalanlayanların kayba uğradığı bildirilir.",
+      "patternAr": "قَدْ خَسِرَ ٱلَّذِينَ كَذَّبُوا۟ بِلِقَآءِ ٱللَّهِ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:31"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "denial-loss",
+        "labelTr": "Allah ile karşılaşmayı yalanlayanların kayba uğradığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kaybın açık muhatabı karşılaşmayı yalanlayanlardır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-031-regret",
+      "verseId": "6:31",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Saat ansızın gelince ihmallerinden dolayı pişmanlıklarını ifade edecekleri anlatılır.",
+      "patternAr": "حَتَّىٰٓ إِذَا جَآءَتْهُمُ ٱلسَّاعَةُ بَغْتَةً قَالُوا۟ يَٰحَسْرَتَنَا عَلَىٰ مَا فَرَّطْنَا فِيهَا",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:31"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "regret",
+        "labelTr": "Saat ansızın gelince ihmallerinden dolayı pişmanlıklarını ifade edecekleri anlatılır."
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "Pasajdaki inkârcıların aktarılan sözü"
+      },
+      "conditions": [
+        {
+          "labelTr": "Saatin ansızın gelmesi",
+          "verseId": "6:31",
+          "patternAr": "إِذَا جَآءَتْهُمُ ٱلسَّاعَةُ بَغْتَةً"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tefsirde saat ölüm veya kıyamet olarak ele alınır; zamir kesin ek nesneye bağlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-031-burdens",
+      "verseId": "6:31",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Bu kişilerin veballerini sırtlarında taşıdığı tasvir edilir.",
+      "patternAr": "وَهُمْ يَحْمِلُونَ أَوْزَارَهُمْ عَلَىٰ ظُهُورِهِمْ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:31"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "burdens",
+        "labelTr": "Bu kişilerin veballerini sırtlarında taşıdığı tasvir edilir."
+      },
+      "polarity": "positive",
+      "modality": "metaphorical_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Vebal ve sorumluluk tasviridir; yükün fiziksel niteliği hakkında iddia kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-031-burden-rebuke",
+      "verseId": "6:31",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Yüklendikleri vebalin kötülüğü vurgulanır.",
+      "patternAr": "أَلَا سَآءَ مَا يَزِرُونَ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "Bu pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:31"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "burden-rebuke",
+        "labelTr": "Yüklendikleri vebalin kötülüğü vurgulanır."
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Değerlendirme önceki yük ve inkâr sahnesine bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/819/30-31-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-032-world-play",
+      "verseId": "6:32",
+      "familyIds": [
+        "s006-witness-account",
+        "s003-judgment"
+      ],
+      "statementTr": "Dünya hayatı oyun ve oyalanma olarak nitelenir.",
+      "patternAr": "وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَعِبٌ وَلَهْوٌ",
+      "actor": {
+        "id": "worldly_life",
+        "labelTr": "Dünya hayatı",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:32"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "world-play",
+        "labelTr": "Dünya hayatı oyun ve oyalanma olarak nitelenir."
+      },
+      "polarity": "unmarked",
+      "modality": "evaluation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tefsir, âhiret kaygısı olmadan dünyaya kapanmayı ele alır; dünyadaki hayırlı işlerin değersizliği çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/821/32-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-032-better-hereafter",
+      "verseId": "6:32",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Âhiret yurdunun takvâ sahipleri için daha hayırlı olduğu bildirilir.",
+      "patternAr": "وَلَلدَّارُ ٱلْـَٔاخِرَةُ خَيْرٌ لِّلَّذِينَ يَتَّقُونَ",
+      "actor": {
+        "id": "hereafter",
+        "labelTr": "Âhiret yurdu",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:32"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "better-hereafter",
+        "labelTr": "Âhiret yurdunun takvâ sahipleri için daha hayırlı olduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "comparison",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Karşılaştırmanın muhatap kaydı takvâ sahipleridir; kayıtsız başarı vaadi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/821/32-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "patient": {
+        "id": "s006-god-conscious",
+        "labelTr": "Takvâ sahipleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:32"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      }
+    },
+    {
+      "id": "s006-032-reason",
+      "verseId": "6:32",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Muhataplar akıllarını kullanmaya çağrılır.",
+      "patternAr": "أَفَلَا تَعْقِلُونَ",
+      "actor": {
+        "id": "s006-addressed-audience",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:32"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "reason",
+        "labelTr": "Muhataplar akıllarını kullanmaya çağrılır."
+      },
+      "polarity": "unmarked",
+      "modality": "rhetorical_argument",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki dünya-âhiret değerlendirmesi bağlamında çağrıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/821/32-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-39-13-fear",
+      "verseId": "39:13",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere isyan halinde büyük günün azabından korktuğunu söylemesi emredilir.",
+      "patternAr": "إِنِّىٓ أَخَافُ إِنْ عَصَيْتُ رَبِّى عَذَابَ يَوْمٍ عَظِيمٍ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "39:13"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "fear",
+        "labelTr": "Peygambere isyan halinde büyük günün azabından korktuğunu söylemesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [
+        {
+          "labelTr": "Rabbine isyan etmesi",
+          "verseId": "39:13",
+          "patternAr": "إِنْ عَصَيْتُ رَبِّى"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zümer'deki ayrı hitap bağlamı; gerçekleşmiş isyan değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-10-107-harm",
+      "verseId": "10:107",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah zarar dokundurursa onu giderecek olanın yalnız O olduğu bildirilir.",
+      "patternAr": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:107"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "harm",
+        "labelTr": "Allah zarar dokundurursa onu giderecek olanın yalnız O olduğu bildirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah'ın zarar dokundurması",
+          "verseId": "10:107",
+          "patternAr": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Yalnız O giderir",
+          "verseId": "10:107",
+          "patternAr": "إِلَّا هُوَ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî yetki vurgusu; ayetin sonraki hayır ve irade hükümleri ayrı kalır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-51-57-not-fed",
+      "verseId": "51:57",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah onlardan rızık veya kendisini beslemelerini istemediğini bildirir.",
+      "patternAr": "مَآ أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَآ أُرِيدُ أَن يُطْعِمُونِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "51:57",
+          "51:56"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "not-fed",
+        "labelTr": "Allah onlardan rızık veya kendisini beslemelerini istemediğini bildirir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "51:56"
+      ],
+      "scopeTr": "Bir önceki ayetteki cinler ve insanlar bağlamındadır; beşerî sorumluluklara ilişkin genel muafiyet değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-7-158-mission",
+      "verseId": "7:158",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Peygambere bütün muhatapların Allah elçisi olduğunu söylemesi emredilir.",
+      "patternAr": "إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُمْ جَمِيعًا",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "7:158"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "mission",
+        "labelTr": "Peygambere bütün muhatapların Allah elçisi olduğunu söylemesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bütün insanlara yönelen hitap; tebliğin fiilen herkese ulaştığı iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-10-17-injustice",
+      "verseId": "10:17",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah'a iftira eden veya ayetlerini yalanlayandan daha zalim kim olduğu sorularak kınama yapılır.",
+      "patternAr": "فَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَوْ كَذَّبَ بِـَٔايَٰتِهِۦٓ",
+      "actor": {
+        "id": "s006-conditional-person",
+        "labelTr": "Şartta belirtilen kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:17"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "injustice",
+        "labelTr": "Allah'a iftira eden veya ayetlerini yalanlayandan daha zalim kim olduğu sorularak kınama yapılır."
+      },
+      "polarity": "unmarked",
+      "modality": "rhetorical_rebuke",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yûnus'taki bağlam ve sonraki mücrimler yargısı ayrı tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-28-62-partner-question",
+      "verseId": "28:62",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Allah iddia edilen ortaklarının nerede olduğunu soracaktır.",
+      "patternAr": "أَيْنَ شُرَكَآءِىَ ٱلَّذِينَ كُنتُمْ تَزْعُمُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "28:62"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "partner-question",
+        "labelTr": "Allah iddia edilen ortaklarının nerede olduğunu soracaktır."
+      },
+      "polarity": "unmarked",
+      "modality": "reported_question",
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah’ın anlatıda aktarılan hitabı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kasas'ın kendi hesap sahnesi; önceki ve sonraki diyalog En‘âm'a taşınmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-anchor-16-87-lost-inventions",
+      "verseId": "16:87",
+      "familyIds": [
+        "s006-witness-account"
+      ],
+      "statementTr": "Uydurdukları şeylerin kendilerinden uzaklaşıp kaybolduğu bildirilir.",
+      "patternAr": "وَضَلَّ عَنْهُم مَّا كَانُوا۟ يَفْتَرُونَ",
+      "actor": {
+        "id": "s006-alleged-partners",
+        "labelTr": "İddia edilen ortaklar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "16:87"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve belirtilen pasaj bağlamıyla sınırlı rol; farklı bağlama otomatik taşınmaz."
+      },
+      "predicate": {
+        "id": "lost-inventions",
+        "labelTr": "Uydurdukları şeylerin kendilerinden uzaklaşıp kaybolduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Nahl'daki teslim olma sahnesine aittir; ayrı olay ayrıntıları korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s006-b-r-12-13",
+      "from": "s006-012-ownership",
+      "to": "s006-013-ownership",
+      "type": "specified_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Göklerde ve yerdeki aidiyet, gece ve gündüzdeki varlıkların aidiyetiyle genişletilir.",
+      "contributionTr": "Mekân ve zaman kapsamları ayrı görünür.",
+      "differenceTr": "12. ayette soru-cevap; 13. ayette zaman kapsamındaki doğrudan bildirim vardır.",
+      "scopeTr": "İki ayet fiziksel zaman teorisi kurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/802/13-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Tefsir kontrolü bağlamı destekler; bağın türü ve yönü editoryal değerlendirmedir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-14-51",
+      "from": "s006-014-not-fed",
+      "to": "s006-anchor-51-57-not-fed",
+      "type": "complemented_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Beslenmeye ihtiyaç duymama, kullardan rızık veya beslenme istememe beyanıyla okunur.",
+      "contributionTr": "İlâhî ihtiyaçsızlığın iki farklı ifadesi anlaşılır.",
+      "differenceTr": "En‘âm edilgen beslenmeyi, Zâriyât yaratılanlardan talebi reddeder.",
+      "scopeTr": "Kulların birbirine rızık sağlaması dışlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-15-16",
+      "from": "s006-015-fear",
+      "to": "s006-016-mercy",
+      "type": "complemented_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "İsyan halinde korkulan azap, o gün azaptan esirgenmenin rahmet oluşuyla okunur.",
+      "contributionTr": "Korku beyanının âhiret bağlamı ile kurtuluşun rahmet niteliği ayrılır.",
+      "differenceTr": "15. ayet peygambere söyletilen şartlı korku; 16. ayet kişinin esirgenmesi hakkındadır.",
+      "scopeTr": "İsyanın gerçekleştiği veya herkesin kurtulduğu sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-15-39",
+      "from": "s006-015-fear",
+      "to": "s006-anchor-39-13-fear",
+      "type": "reformulated_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "İsyan şartına bağlı büyük gün azabı korkusu iki risâlet hitabında aynı yargıyla ifade edilir.",
+      "contributionTr": "Aynı sınırlı koşullu beyanın farklı sûre bağlamlarında korunduğu görülür.",
+      "differenceTr": "Ayrı sûrelerdeki hitap bağlamları birbirine eklenmez.",
+      "scopeTr": "Şart cümlesi fiilen işlenen isyan değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-16-3",
+      "from": "s006-016-success",
+      "to": "s003-185-success",
+      "type": "complemented_by",
+      "familyId": "s003-judgment",
+      "bridgeTr": "Azaptan esirgenmenin başarı olması, ateşten uzaklaştırılma ve cennete konmanın başarı sayılmasıyla okunur.",
+      "contributionTr": "Başarı ifadesinin âhiret kurtuluşu bağlamı belirginleşir.",
+      "differenceTr": "En‘âm esirgenmeyi, Âl-i İmrân esirgenme ile cennete girişi birlikte söyler.",
+      "scopeTr": "6:16 tek başına cennete girişin tüm ayrıntısını bildirmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-17-10",
+      "from": "s006-017-harm",
+      "to": "s006-anchor-10-107-harm",
+      "type": "reformulated_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Zarar dokunması halinde giderme yetkisi iki ayette aynı şart ve hasırla bildirilir.",
+      "contributionTr": "Ortak yargı, iki ayetin farklı hayır cümlelerinden ayrılır.",
+      "differenceTr": "Yûnus hayır iradesi ve lütfu, En‘âm kudreti ekler.",
+      "scopeTr": "Tıbbî yardım veya beşerî aracılık yasağı türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-19-7",
+      "from": "s006-019-warning-revelation",
+      "to": "s006-anchor-7-158-mission",
+      "type": "complemented_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Vahyin ulaştığı kişilere yönelik uyarı, elçiliğin bütün insanlara yönelmesiyle okunur.",
+      "contributionTr": "Görevin genel muhatap alanı ile uyarının ulaşma koşulu ayrılır.",
+      "differenceTr": "En‘âm vahiy ve uyarma amacı; A‘râf elçilik ilanı.",
+      "scopeTr": "Fiilî erişim ile genel görev alanı özdeş değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-12-20",
+      "from": "s006-012-loss",
+      "to": "s006-020-loss",
+      "type": "reformulated_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Kendilerini kayba uğratanların iman etmediği yargısı iki ayrı bağlamda tekrarlanır.",
+      "contributionTr": "Hesap ve rahmet bağlamındaki ifade, tanıma ile iman ayrımının ardından yeniden görülür.",
+      "differenceTr": "12 mülk ve hesap; 20 kitap verilenlerin tanıması bağlamı.",
+      "scopeTr": "İki pasajdaki tüm grup kimlikleri otomatik birleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-20-2",
+      "from": "s006-020-recognition",
+      "to": "s002b-146-recognition",
+      "type": "reformulated_by",
+      "familyId": "s002b-qibla",
+      "bridgeTr": "Tanımanın oğulları tanımaya benzetilmesi iki hitapta aynı yargı olarak yer alır.",
+      "contributionTr": "Tanıma ifadesi ve farklı bağlamları karşılaştırılır.",
+      "differenceTr": "Bakara kıble tartışması ve bir grubun hakkı gizlemesi; En‘âm risâlet tanıklığı.",
+      "scopeTr": "Zamirlerin kesin tek referenti veya tüm kitap ehlinin inkârı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/809/20-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Tefsir kontrolü bağlamı destekler; bağın türü ve yönü editoryal değerlendirmedir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-21-10",
+      "from": "s006-021-injustice",
+      "to": "s006-anchor-10-17-injustice",
+      "type": "reformulated_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "İftira ve ayet yalanlama iki pasajda aynı retorik kınamayla ele alınır.",
+      "contributionTr": "Kınamanın iki alternatif eyleme yönelik oluşu görünür.",
+      "differenceTr": "Sonraki yargılarda En‘âm zalimler, Yûnus mücrimler ifadesini kullanır.",
+      "scopeTr": "İki terimin bütün kullanımları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-22-28",
+      "from": "s006-022-partner-question",
+      "to": "s006-anchor-28-62-partner-question",
+      "type": "reformulated_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Hesapta iddia edilen ortakların nerede olduğuna yönelik soru iki anlatıda da bulunur.",
+      "contributionTr": "Ortaklık iddialarının sorgulanması ayrı sahnelerde izlenir.",
+      "differenceTr": "En‘âm muhatapların ortakları, Kasas Allah'a nispet edilen ortaklar ifadesini taşır.",
+      "scopeTr": "Sahne ve muhatapların tüm ayrıntıları özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-23-24",
+      "from": "s006-023-denial-oath",
+      "to": "s006-024-self-lie",
+      "type": "narrative_resolved_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Yeminli şirk inkârı bir sonraki ayette yalan olarak nitelendirilir.",
+      "contributionTr": "Alıntı iddia ile anlatıcının değerlendirmesi ayrılır.",
+      "differenceTr": "23. ayet mazeret, 24. ayet düzeltici değerlendirme.",
+      "scopeTr": "İlk uç ilâhî onay veya gerçek masumiyet değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-24-16",
+      "from": "s006-024-lost-inventions",
+      "to": "s006-anchor-16-87-lost-inventions",
+      "type": "reformulated_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Uydurulanların kaybolması iki hesap anlatısında aynı sınırlı bildirimle yer alır.",
+      "contributionTr": "İddia edilen ortakların fayda sağlamaması farklı sahnelerde okunur.",
+      "differenceTr": "Nahl teslimiyet bağlamı; En‘âm mazeret ve sorgu bağlamı.",
+      "scopeTr": "Bütün olay dizileri aynılaştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-25-27",
+      "from": "s006-025-reject-signs",
+      "to": "s006-027-wish",
+      "type": "contrasted_with",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Ayet görse bile inanmayanların tutumu ateş karşısındaki inanmaya dönük dilekle karşılaştırılır.",
+      "contributionTr": "Dünya tutumu ve sonradan aktarılan temenni ayrılır.",
+      "differenceTr": "25. ayette bir grubun koşullu direnci; 27. ayette âhiretteki dilek.",
+      "scopeTr": "Her grubun birebir aynı kişiler olduğu veya dileğin gerçekleştiği iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-27-28",
+      "from": "s006-027-wish",
+      "to": "s006-028-return-counterfactual",
+      "type": "narrative_resolved_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Geri dönüp inanmaya ilişkin temenni, geri gönderilseler önceki davranışa dönecekleri değerlendirmesiyle cevaplanır.",
+      "contributionTr": "Temenni ile gerçekleşmemiş koşula dair ilâhî değerlendirme ayrılır.",
+      "differenceTr": "27. ayet onların sözüdür; 28. ayet ilâhî karşıolgusal bildirimdir.",
+      "scopeTr": "Dünyadaki bütün tövbeler hakkında genelleme yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-29-30",
+      "from": "s006-029-no-resurrection",
+      "to": "s006-030-admission",
+      "type": "contrasted_with",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Yeniden diriliş inkârı ile rab huzurundaki yeminli kabul karşı karşıya getirilir.",
+      "contributionTr": "Dünya söylemi ve hesap sahnesindeki kabulün farkı görünür.",
+      "differenceTr": "29. ayet dünya iddiası; 30. ayet sonraki karşılaşmadaki söz.",
+      "scopeTr": "Kabulün kurtuluş veya dünya imanı hükmünü sağladığı söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-29-32",
+      "from": "s006-029-world-only",
+      "to": "s006-032-world-play",
+      "type": "contrasted_with",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Hayatı dünyaya hasreden iddia, dünya hayatının oyalanma olarak değerlendirilmesiyle karşılaştırılır.",
+      "contributionTr": "Aynı dünya kavramının alıntı iddia ve ilâhî değerlendirmede farklı işlevi görünür.",
+      "differenceTr": "29. ayet inkârcı sözü; 32. ayet âhiretin değerini açıklayan hitap.",
+      "scopeTr": "Dünya hayatındaki sorumluluk ve iyilikler gereksiz sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-b-r-32-3",
+      "from": "s006-032-world-play",
+      "to": "s003-185-deceptive-world",
+      "type": "complemented_by",
+      "familyId": "s003-judgment",
+      "bridgeTr": "Dünya hayatının oyalanma niteliği, aldatıcı geçimlik olarak değerlendirilmesiyle okunur.",
+      "contributionTr": "Dünya nimetlerini nihai amaç edinmeme vurgusu belirginleşir.",
+      "differenceTr": "En‘âm oyun ve eğlence; Âl-i İmrân aldatıcı geçimlik ifadesi.",
+      "scopeTr": "Dünya hayatındaki tüm faaliyetler yasaklanmış değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "İki özgün Arapça önermenin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:23",
+      "toVerse": "6:24",
+      "reasonTr": "Müşriklerin yeminli sözü anlatıcının doğruladığı masumiyet sayılmaz."
+    },
+    {
+      "fromVerse": "6:27",
+      "toVerse": "6:28",
+      "reasonTr": "Temenni ve karşıolgusal değerlendirme gerçekleşmiş dönüş olayı değildir."
+    },
+    {
+      "fromVerse": "6:17",
+      "toVerse": "10:107",
+      "reasonTr": "Ortak zarar cümlesinden insanî tedavi yasağı veya farklı hayır şartlarının özdeşliği çıkarılmaz."
+    }
+  ]
+}

@@ -1,15 +1,7 @@
 # En‘âm · devam durumu
 
-10 Aralık 2026 V7 kaynak checkpoint'i. Durum: **araştırma hazır, etkin ayet incelemesi başlamadı**.
+11 Aralık 2026. Etkin kaynak: 6:1–12 paketi `0e326e2e6bc5f726a1a89240b5ba843053e77c2a` üzerinde CI 48802138124 ile npm test, build, Worker ve progress adımlarını geçti. Eski generated manifest 789 ayeti gösterdiğinden HEAD kaynak review manifestleri esas alınır; derleme yeniden üretir.
 
-Üç araştırma dosyası birlikte 6:1–165 aralığını kapsar:
+Bu tur 6:13–32: 59 iç önerme, 7 dış çapa, 18 anlamsal ve 6 analitik bağ; 20 ilk inceleme kaydı, 5 açık kapsam. Dış çapalar incelenmiş ayet sayılmaz. Kaynak kontrolü 14 indekslenmiş Kur’an Yolu sayfası (17–18 portal kabuğu; doğrulanmış sayılmadı). Açık 6:20–2:146 atfı araştırma notunda korunur; denetimli atıf siciline eklenmediğinden ilişki editorial_reasoned kalır. Kaynak paketlerinde mükerrer önerme ve bağ kontrolü, iki uçlu Arapça ibare kontrolü, ikinci yön/kapsam editoryal geçişi yapıldı. Bağımsız uzman onayı yok.
 
-- `RESEARCH_001_055.md`: 12 dar aday, gerçekten erişilen 16 kaynak kaydı, 34 birebir Arapça ibare kontrolü.
-- `RESEARCH_056_110.md`: 11 yeni aday ve 1 mevcut bağın yeniden kullanım notu, 13 erişim kaydı, 24 birebir Arapça ibare kontrolü.
-- `RESEARCH_111_165.md`: 12 dar aday, 8 erişim kaydı, 24 birebir Arapça ibare kontrolü.
-
-Kaynak sayıları ayrı araştırma dosyalarındaki erişim kayıtlarıdır; benzersiz tefsir belgesi veya bütün ayetlerde tamamlanmış kaynak kontrolü sayısı değildir. Bu belgeler hiçbir ayeti `reviewed` veya `complete` yapmaz.
-
-Önce `docs/SURAH_PROGRAM.md` ve V5 veri sözleşmesini oku. Ardından 6:1'den başlayarak uygun pasaj gruplarının tam önerme kayıtlarını hazırla. Belgelerdeki açık konuşmacı, gönderge ve tefsir erişimi notlarını devral. Dış sûre uçlarında aynı sınırlı önermeler varsa mevcut kanonik kayıtları kullan. Her yeni bağın türünü ve yönünü ikinci editoryal gözle denetle. Tüm mevcut En‘âm önerme ve ilişkilerini önce indeksle; bu dosyalardaki adayları körlemesine çoğaltma.
-
-Etkin veri dosyası, review manifesti ve derlenmiş ilerleme bu araştırma checkpoint'i tarafından değiştirilmedi.
+Sonraki tur önce bu commit'in CI sonucunu kontrol et; hata varsa düzelt. Sonra **6:33** itibarıyla 33–55 araştırma checkpoint'ini kullan; önceki 1–12 ve 13–32 manifestlerini tekrar üretme. Eski RESEARCH dosyaları tarihsel taslaktır. GitHub tek kalıcı kaynak; canlı Sites yazma/yayın erişimi bu tur mevcut değil. CI derlenmiş snapshot ve sûreler arası grafı üretir, kaynak içindeki eski generated kopyalar elle değiştirilmedi.
