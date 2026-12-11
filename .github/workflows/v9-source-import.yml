@@ -1,0 +1,60 @@
+name: Restore verified V9 source archive
+on:
+  push:
+    branches: [main]
+    paths: [v9-source-import.zip]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v9-source-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and unpack the exact prepared archive
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, stat, subprocess, zipfile
+          archive = pathlib.Path("v9-source-import.zip")
+          if hashlib.sha256(archive.read_bytes()).hexdigest() != "85abc0201a8c02dc001d26a95ee482fea880a41249d8a28707f2cd42ffc6fde6":
+              raise SystemExit("Unexpected archive SHA256; nothing imported")
+          with zipfile.ZipFile(archive) as z:
+              infos = z.infolist()
+              if len(infos) != 426 or len({i.filename for i in infos}) != 426 or z.testzip():
+                  raise SystemExit("Archive count or CRC mismatch")
+              manifest = json.loads(z.read("docs/V9_SOURCE_IMPORT_MANIFEST.json"))
+              expected = {item["repo_path"]: item["import_sha256"] for item in manifest["files"]}
+              if len(expected) != 425 or manifest["original_commit"] != "564e2bcc0ca069c625d92bb9042e1233bce8158b" or set(z.namelist()) != set(expected) | {"docs/V9_SOURCE_IMPORT_MANIFEST.json"}:
+                  raise SystemExit("Manifest mismatch")
+              verified = []
+              for i in infos:
+                  p = pathlib.PurePosixPath(i.filename)
+                  if p.is_absolute() or ".." in p.parts or ".git" in p.parts or p.parts[0] == ".github" or i.is_dir() or stat.S_ISLNK(i.external_attr >> 16) or "\\" in i.filename:
+                      raise SystemExit("Unsafe archive entry")
+                  data = z.read(i)
+                  if i.filename in expected and hashlib.sha256(data).hexdigest() != expected[i.filename]:
+                      raise SystemExit("File hash mismatch: " + i.filename)
+                  target = pathlib.Path(*p.parts)
+                  if any(q.is_symlink() for q in [target, *target.parents]):
+                      raise SystemExit("Symlink collision")
+                  if target.exists() and target.read_bytes() != data:
+                      raise SystemExit("Existing file differs: " + str(target))
+                  verified.append((target, data))
+              for target, data in verified:
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(data)
+              subprocess.run(["git", "add", "-f", "--", *[str(p) for p, _ in verified]], check=True)
+          PY
+      - name: Commit sources without overwriting history
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -- v9-source-import.zip
+          git commit -m "Restore 425 V9 source files with verified hashes"
+          git push origin HEAD:refs/heads/main
