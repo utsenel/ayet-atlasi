@@ -1,20 +1,17 @@
-# En‘âm 6:33–55 · editoryal inceleme
+# En‘âm 6:56–73 · editoryal inceleme
 
-11 Aralık 2026. Önceki HEAD 3af2a447979965a3d6f3db92124413393e98dfe5: CI 48805985074 test, build, Worker ve progress adımları başarılı. 1–12 için CI 48802138124 da başarılı. Generated manifest depoda eski (789); etkin review kayıtları esas alınır.
+11 Aralık 2026. Önceki HEAD 7605bc1393d230a82eceab549dd631a74a737c8f; CI 48815892159 başarılı, önceki 1–12 ve 13–32 paketleri de başarılı. Derlenmiş progress manifesti depoda eski; etkin review kayıtları esas alınır.
 
-Bu paket 23 ayet, 62 önerme, 18 anlam bağı ve 6 analitik ilişki içerir; 12 ayet partial. Arapça ibareler doğrudan korpus sözcük aralıklarından alındı; kanonik 6:12, 1:2 ve 4:17 önermeleri kullanıldı. İkinci yön/kapsam geçişinde 42–43 amaç/tepki karşıtlığı, 48–51 genel görevden uygulamaya, 40–41 sorudan cevaba ve 53–54 farklı konuşmacılar ayrıldı. 6:38 kitap, 6:52 zamirler ve 6:54 cehalet yorumu tek görüşe indirgenmedi.
+18 ayet, 63 yeni önerme, 16 anlam bağı, 4 analitik ilişki; 7 partial. 6:59 kanonik nar-6-59-unseen, 4:140 ve 5:105 mevcut uçları kullanıldı. Korpus ibareleri doğrudan kelime aralıklarından alındı. Yön/kapsam ikinci editoryal geçişinde 57→58 faraziye, 63→64 söz/cevap ayrımı, 68→69 tamamlayıcı okuma, 71→72 genel emir/ayrıntı ayrıldı. 68→4:140 Diyanet'te açık atıf görüldü; atıf sicili ayrıca güncellenmediğinden bağ editorial_reasoned. 6:60→39:42 ve 61→82:10 adayları sonraki kapsam turuna bırakıldı. 74'te başlayan İbrâhim pasajı bölünmedi.
 
-## Kur’an Yolu erişilen indeksli metinler
-- 33: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/822/33-ayet-tefsiri — Peygamberin üzüntüsü ve teselli; Şuarâ 26:3 atfı.
-- 35, 36: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri — Elçinin sınırlı yetkisi; iradeye dayalı kabul ve ölüm benzetmesi (portal indeksindeki 35–36 açıklaması da okundu).
-- 38: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/827/38-ayet-tefsiri — Canlı toplulukları; kitap için alternatif yorumlar önceki checkpoint'te kayıtlı.
-- 39, 43: https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1 — 39'da mecaz ve irade; 43'te katılaşma ve şeytanın süslemesi.
-- 40, 41: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/829/40-41-ayet-tefsiri — Olağanüstü sıkıntıda yöneliş ve giderme yetkisi; olağan tedbirler dışlanmaz.
-- 44, 45: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri — Bollukla sınanma ve zulmeden topluluğun sonu; A‘râf 7:182 atfı.
-- 46, 47: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/835/46-47-ayet-tefsiri — İlâhî kudretin soru yoluyla hatırlatılması.
-- 52: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/841/52-ayet-tefsiri — Nüzul rivayeti tartışmalı; müminlere gönderim ağırlıklı, müşrikler görüşü ve hesap/rızık yorumu da var.
+## Erişilen Kur’an Yolu kaynakları
+- 56, 57: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/845/56-ayet-tefsiri — Tevhid tavizi; farazî sapma; delilin kesin bilgi veya Kur’an yorumu.
+- 60, 61, 62, 65, 66, 67, 68: https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BBresi-6/ayet-60/kuran-yolu-meali-5 — Uyku ve ölüm ayrımı, koruyucu yorumları, gerçek mevlâ, kudret ve uyarı; 66 zamir seçenekleri; 68 meclis sınırı.
+- 63, 64: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/852/63-64-ayet-tefsiri — Kara ve deniz karanlıkları tehlike bağlamında.
+- 68: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/857/68-ayet-tefsiri — Alay sürerken uzaklaşma ve bitiş şartı.
+- 69: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/858/69-ayet-tefsiri — Zorunlu beraberlik yorumu; kendi hesabı ve hatırlatma.
 
-33'te 26:3, 44–45'te 7:182, 46'da 23:84–89, 39'da 10:44, 43'te 17:67/29:65/31:32 açık atıfları görüldü. Bunlar atıf siciline henüz taşınmadı; etkin bağlar editorial_reasoned. 50, 53, 54, 42 özel sayfaları portal kabuğu veya okunamayan sonuç verdi; önceki checkpoint kayıtları ayrı, yeni kaynak kontrolü iddia edilmedi. Bağımsız uzman onayı yok.
+57–59 özel sayfası metin yerine portal kabuğu verdi. 70–73 için özel tefsir açıklaması doğrulanmadı; partial. Bağımsız uzman onayı yok.
 
-## Sonraki iş
-6:56 itibarıyla RESEARCH_056_110.md checkpoint'inden ilerle; önce bu commit CI sonucunu kontrol et. 6:50–11:31 ve 6:52–18:28 adayları açık kapsam turuna kalır. 6:33–55 tekrar üretilmez. Canlı Site yayın erişimi mevcut değil; GitHub kaynak ve CI üzerinden devam. Derlenmiş dosyalar elle değiştirilmez.
+## Devam
+6:74 itibarıyla RESEARCH_056_110.md üzerinden İbrâhim pasajı (74–90), mümkünse 91 ve devamı; önce bu commit CI sonucunu doğrula. Canlı Sites yayın erişimi yok; GitHub üzerinden devam. Derlenmiş dosyalar elle değiştirilmez.

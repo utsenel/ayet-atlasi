@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "id": "surah-006-d",
+    "surahId": 6,
+    "range": [
+      56,
+      73
+    ],
+    "status": "editorial_analytical_draft",
+    "source": "original_arabic",
+    "presentationLanguage": "tr",
+    "automaticLogicalInference": false,
+    "expertReviewed": false,
+    "methodTr": "Şart, amaç, zaman ve söyleyen ayrımı."
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s006-d-a-56-58",
+      "fromVerseId": "6:56",
+      "toVerseId": "6:58",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Farazî sonuç",
+      "fromPatternAr": "قَدْ ضَلَلْتُ إِذًا وَمَآ أَنَا۠ مِنَ ٱلْمُهْتَدِينَ",
+      "toPatternAr": "لَّوْ أَنَّ عِندِى مَا تَسْتَعْجِلُونَ بِهِۦ لَقُضِىَ ٱلْأَمْرُ بَيْنِى وَبَيْنَكُمْ",
+      "bridgeTr": "56 örtük şart, 58 açık karşı-olgusal şart.",
+      "contributionTr": "Gerçekleşmiş olay ile varsayım ayrılır.",
+      "differenceTr": "Şart ifadeleri farklı.",
+      "scopeTr": "İki şart birbirine taşınmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-d-a-63-64",
+      "fromVerseId": "6:63",
+      "toVerseId": "6:64",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söz ve bildirim",
+      "fromPatternAr": "لَّئِنْ أَنجَىٰنَا مِنْ هَٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
+      "toPatternAr": "ثُمَّ أَنتُمْ تُشْرِكُونَ",
+      "bridgeTr": "Aktarılan şartlı taahhüt ve sonraki tutum farklı işlev taşır.",
+      "contributionTr": "Konuşmacı ayrılır.",
+      "differenceTr": "63 insan sözü, 64 peygambere söylettirilen eleştiri.",
+      "scopeTr": "Taahhüt garanti değildir.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-d-a-68-69",
+      "fromVerseId": "6:68",
+      "toVerseId": "6:69",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Zaman ve amaç",
+      "fromPatternAr": "حَتَّىٰ يَخُوضُوا۟ فِى حَدِيثٍ غَيْرِهِۦ",
+      "toPatternAr": "لَعَلَّهُمْ يَتَّقُونَ",
+      "bridgeTr": "Meclisten ayrılmanın bitişi ile hatırlatma amacı farklı işlev taşır.",
+      "contributionTr": "Zaman sınırı ve amaç ayrılır.",
+      "differenceTr": "68 kadar kaydı, 69 umulan sonuç.",
+      "scopeTr": "Amaç bitiş şartını değiştirmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-d-a-65-69",
+      "fromVerseId": "6:65",
+      "toVerseId": "6:69",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Amaç karşılaştırması",
+      "fromPatternAr": "لَعَلَّهُمْ يَفْقَهُونَ",
+      "toPatternAr": "لَعَلَّهُمْ يَتَّقُونَ",
+      "bridgeTr": "Açıklamanın anlama hedefi ile hatırlatmanın sakınma hedefi farklıdır.",
+      "contributionTr": "Aynı edat farklı yüklemleri bağlar.",
+      "differenceTr": "65 anlamak, 69 sakınmak.",
+      "scopeTr": "Anlama takvâ ile özdeş değildir.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "id": "s006-d-g-conditional",
+      "titleTr": "Şartlı söz ve gerçekleşmiş olay ayrımı",
+      "detailTr": "56 ve 58 faraziye, 63 aktarılmış taahhüt; hiçbiri gerçekleşmiş olay veya ilâhî garanti değildir.",
+      "verseIds": [
+        "6:56",
+        "6:58",
+        "6:63",
+        "6:64"
+      ]
+    }
+  ]
+}
