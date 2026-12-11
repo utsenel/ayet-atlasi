@@ -1,0 +1,3543 @@
+{
+  "metadata": {
+    "id": "surah-006-h",
+    "surahId": 6,
+    "range": [
+      141,
+      165
+    ],
+    "status": "editorial_semantic_draft",
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr"
+  },
+  "families": [
+    {
+      "id": "s006-final-command-account",
+      "titleTr": "En‘âm: gerçek buyruklar, vahiy ve kişisel sorumluluk",
+      "questionTr": "İnsanların yasak iddiaları, ilâhî buyruklar ve hesap nasıl ayrılır?",
+      "summaryTr": "Ürün, delil, buyruk, vahiy, kişisel sorumluluk ve sınama yargılarının sınırlı karşılaştırması.",
+      "searchTermsTr": [
+        "hasat",
+        "delil",
+        "tevhid",
+        "yetim",
+        "vahiy",
+        "sorumluluk"
+      ],
+      "mainVerseIds": [
+        "6:141",
+        "6:142",
+        "6:143",
+        "6:144",
+        "6:145",
+        "6:146",
+        "6:147",
+        "6:148",
+        "6:149",
+        "6:150",
+        "6:151",
+        "6:152",
+        "6:153",
+        "6:154",
+        "6:155",
+        "6:156",
+        "6:157",
+        "6:158",
+        "6:159",
+        "6:160",
+        "6:161",
+        "6:162",
+        "6:163",
+        "6:164",
+        "6:165"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s006-141-plants",
+      "verseId": "6:141",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَهُوَ ٱلَّذِىٓ أَنشَأَ جَنَّٰتٍ مَّعْرُوشَٰتٍ وَغَيْرَ مَعْرُوشَٰتٍ وَٱلنَّخْلَ وَٱلزَّرْعَ مُخْتَلِفًا أُكُلُهُۥ وَٱلزَّيْتُونَ وَٱلرُّمَّانَ مُتَشَٰبِهًا وَغَيْرَ مُتَشَٰبِهٍ",
+      "statementTr": "Allah'ın çeşitli bahçe ve bitkileri meydana getirdiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:141"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "plants_141",
+        "labelTr": "Allah'ın çeşitli bahçe ve bitkileri meydana getirdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Ürün çeşitliliği ve benzerlik/farklılık tasviridir; botanik sınıflandırma iddiası değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-141-eat",
+      "verseId": "6:141",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "كُلُوا۟ مِن ثَمَرِهِۦٓ إِذَآ أَثْمَرَ",
+      "statementTr": "Ürün verdiğinde meyvesinden yenilmesine izin verilir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:141"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "eat_141",
+        "labelTr": "Ürün verdiğinde meyvesinden yenilmesine izin verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_permission",
+      "scopeTr": "Ürün bağlamındadır; bütün gıdalar için sınırsız izin değildir.",
+      "conditions": [
+        {
+          "verseId": "6:141",
+          "patternAr": "إِذَآ أَثْمَرَ",
+          "labelTr": "Ürün vermesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-141-harvest-right",
+      "verseId": "6:141",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَءَاتُوا۟ حَقَّهُۥ يَوْمَ حَصَادِهِۦ",
+      "statementTr": "Hasat günü ürünün hakkının verilmesi istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:141"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "harvest-right_141",
+        "labelTr": "Hasat günü ürünün hakkının verilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Hak oranı ayette sayısal olarak belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu farklı mali ve toplumsal hakları birlikte anar."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-141-no-waste",
+      "verseId": "6:141",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تُسْرِفُوٓا۟",
+      "statementTr": "İsraf yasaklanır.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:141"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-waste_141",
+        "labelTr": "İsraf yasaklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Ürün ve yararlanma bağlamında israf yasağıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-141-not-love-waste",
+      "verseId": "6:141",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+      "statementTr": "Allah'ın israf edenleri sevmediği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:141"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "not-love-waste_141",
+        "labelTr": "Allah'ın israf edenleri sevmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "İsrafın eleştirisi; belirli miktarda hasat payı türetilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-142-livestock",
+      "verseId": "6:142",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَمِنَ ٱلْأَنْعَٰمِ حَمُولَةً وَفَرْشًا",
+      "statementTr": "Hayvanlardan yük taşıyanlar ve diğer kullanım biçimleri zikredilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:142"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "livestock_142",
+        "labelTr": "Hayvanlardan yük taşıyanlar ve diğer kullanım biçimleri zikredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yaratma yüklemi 141'den devam eder; ferş kelimesinin tek fiziksel tür karşılığı zorlanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:141"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-142-eat-provision",
+      "verseId": "6:142",
+      "familyIds": [
+        "s006-final-command-account",
+        "s006-account-food-claims"
+      ],
+      "patternAr": "كُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ",
+      "statementTr": "Allah'ın verdiği rızıktan yenmesi istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:142"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "eat-provision_142",
+        "labelTr": "Allah'ın verdiği rızıktan yenmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "136–140'taki uydurma yasaklarla karşıt bağlam; gerçek yasaklar saklıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-142-no-satan",
+      "verseId": "6:142",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَٰنِ",
+      "statementTr": "Şeytanın adımlarına uyulmaması istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:142"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-satan_142",
+        "labelTr": "Şeytanın adımlarına uyulmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Rızık hakkındaki uydurma yasaklar bağlamı da korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-142-enemy",
+      "verseId": "6:142",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّهُۥ لَكُمْ عَدُوٌّ مُّبِينٌ",
+      "statementTr": "Şeytanın muhatapların açık düşmanı olduğu bildirilir.",
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:142"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "enemy_142",
+        "labelTr": "Şeytanın muhatapların açık düşmanı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Zamir şeytana döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/930/141-142-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-143-sheep-goats",
+      "verseId": "6:143",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ثَمَٰنِيَةَ أَزْوَٰجٍ مِّنَ ٱلضَّأْنِ ٱثْنَيْنِ وَمِنَ ٱلْمَعْزِ ٱثْنَيْنِ",
+      "statementTr": "Sekiz eşin içinde koyun ve keçiden ikişer sayılır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:143"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "sheep-goats_143",
+        "labelTr": "Sekiz eşin içinde koyun ve keçiden ikişer sayılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "144'te deve ve sığırla sayı tamamlanır; sekiz ayrı çift anlamına zorlanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:142",
+        "6:144"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-143-prohibition-question",
+      "verseId": "6:143",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ءَآلذَّكَرَيْنِ حَرَّمَ أَمِ ٱلْأُنثَيَيْنِ أَمَّا ٱشْتَمَلَتْ عَلَيْهِ أَرْحَامُ ٱلْأُنثَيَيْنِ",
+      "statementTr": "Erkeklerin, dişilerin veya rahimlerdekilerin hangisinin yasaklandığı sorgulanır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:143"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "prohibition-question_143",
+        "labelTr": "Erkeklerin, dişilerin veya rahimlerdekilerin hangisinin yasaklandığı sorgulanır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Soru seçenekleri ilâhî yasakların onaylanması değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-143-knowledge",
+      "verseId": "6:143",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "نَبِّـُٔونِى بِعِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
+      "statementTr": "Doğru olduklarını ileri sürenlerden bilgiyle cevap vermeleri istenir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:143"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "knowledge_143",
+        "labelTr": "Doğru olduklarını ileri sürenlerden bilgiyle cevap vermeleri istenir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "Hayvan yasaklarının dayanağı sorgulanır.",
+      "conditions": [
+        {
+          "verseId": "6:143",
+          "patternAr": "إِن كُنتُمْ صَٰدِقِينَ",
+          "labelTr": "Doğru söylüyor olmaları"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-144-camels-cattle",
+      "verseId": "6:144",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَمِنَ ٱلْإِبِلِ ٱثْنَيْنِ وَمِنَ ٱلْبَقَرِ ٱثْنَيْنِ",
+      "statementTr": "Deve ve sığırdan da ikişer sayılır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:144"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "camels-cattle_144",
+        "labelTr": "Deve ve sığırdan da ikişer sayılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "143'teki sekiz eş listesinin devamıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:143"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-144-prohibition-question",
+      "verseId": "6:144",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ءَآلذَّكَرَيْنِ حَرَّمَ أَمِ ٱلْأُنثَيَيْنِ أَمَّا ٱشْتَمَلَتْ عَلَيْهِ أَرْحَامُ ٱلْأُنثَيَيْنِ",
+      "statementTr": "Deve ve sığır için erkek, dişi ve rahimdekilere dair yasak iddiası sorgulanır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:144"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "prohibition-question_144",
+        "labelTr": "Deve ve sığır için erkek, dişi ve rahimdekilere dair yasak iddiası sorgulanır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Soru yasak ihdas etmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-144-witness-question",
+      "verseId": "6:144",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "أَمْ كُنتُمْ شُهَدَآءَ إِذْ وَصَّىٰكُمُ ٱللَّهُ بِهَٰذَا",
+      "statementTr": "Allah'ın bu buyruğuna tanıklık edip etmedikleri sorgulanır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:144"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "witness-question_144",
+        "labelTr": "Allah'ın bu buyruğuna tanıklık edip etmedikleri sorgulanır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "İddia edilen tanıklık fiilen gerçekleşmiş kabul edilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-144-slander",
+      "verseId": "6:144",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا لِّيُضِلَّ ٱلنَّاسَ بِغَيْرِ عِلْمٍ",
+      "statementTr": "Bilgisizce insanları saptırmak için Allah'a yalan isnat edenin zulmü kınanır.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:144"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "slander_144",
+        "labelTr": "Bilgisizce insanları saptırmak için Allah'a yalan isnat edenin zulmü kınanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "Belirli iftira ve saptırma kınamasıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:144",
+          "patternAr": "لِّيُضِلَّ ٱلنَّاسَ بِغَيْرِ عِلْمٍ",
+          "labelTr": "İnsanları bilgisizce saptırma"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-144-no-guidance",
+      "verseId": "6:144",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+      "statementTr": "Allah'ın zalimler topluluğunu hidayete erdirmediği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:144"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-guidance_144",
+        "labelTr": "Allah'ın zalimler topluluğunu hidayete erdirmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Zulüm bağlamı korunur; tövbenin imkânsızlığı sonucu çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-145-food-list",
+      "verseId": "6:145",
+      "familyIds": [
+        "s006-final-command-account",
+        "s002b-food"
+      ],
+      "patternAr": "لَّآ أَجِدُ فِى مَآ أُوحِىَ إِلَىَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُۥٓ إِلَّآ أَن يَكُونَ مَيْتَةً أَوْ دَمًا مَّسْفُوحًا أَوْ لَحْمَ خِنزِيرٍ فَإِنَّهُۥ رِجْسٌ أَوْ فِسْقًا أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ",
+      "statementTr": "Peygambere, kendisine vahyolunan içinde leş, akıtılmış kan, domuz eti ve Allah'tan başkası adına anılan dışında yiyecek yasağı bulmadığını söylemesi emredilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:145"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "food-list_145",
+        "labelTr": "Peygambere, kendisine vahyolunan içinde leş, akıtılmış kan, domuz eti ve Allah'tan başkası adına anılan dışında yiyecek yasağı bulmadığını söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "assertion_with_exception",
+      "scopeTr": "Bu vahiy pasajındaki sayım; bütün hukukî kaynakların tüketildiği iddia edilmez.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:145",
+          "patternAr": "إِلَّآ أَن يَكُونَ مَيْتَةً أَوْ دَمًا مَّسْفُوحًا أَوْ لَحْمَ خِنزِيرٍ فَإِنَّهُۥ رِجْسٌ أَوْ فِسْقًا أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ",
+          "labelTr": "Sayılan yasaklar; domuz eti için rics nitelemesi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu 2:173 ve 5:3'e yönlendirir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-143/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-145-impure",
+      "verseId": "6:145",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَإِنَّهُۥ رِجْسٌ",
+      "statementTr": "Rics nitelemesi domuz eti ifadesini izler.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:145"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "impure_145",
+        "labelTr": "Rics nitelemesi domuz eti ifadesini izler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Zamirin kapsamı ve ricsin fıkhî sonucu ayrıca incelenmeli.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-143/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-146-claw",
+      "verseId": "6:146",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَعَلَى ٱلَّذِينَ هَادُوا۟ حَرَّمْنَا كُلَّ ذِى ظُفُرٍ",
+      "statementTr": "Yahudilere her zıfir sahibinin yasaklandığı bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:146"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "claw_146",
+        "labelTr": "Yahudilere her zıfir sahibinin yasaklandığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Belirtilen topluluğa özgü hükümdür; zıfirin zoolojik karşılığı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-143/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-146-fat",
+      "verseId": "6:146",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَمِنَ ٱلْبَقَرِ وَٱلْغَنَمِ حَرَّمْنَا عَلَيْهِمْ شُحُومَهُمَآ إِلَّا مَا حَمَلَتْ ظُهُورُهُمَآ أَوِ ٱلْحَوَايَآ أَوْ مَا ٱخْتَلَطَ بِعَظْمٍ",
+      "statementTr": "Sığır ve koyun yağları, sırt, bağırsak ve kemiğe karışanlar hariç, onlara yasaklanmıştır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:146"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "fat_146",
+        "labelTr": "Sığır ve koyun yağları, sırt, bağırsak ve kemiğe karışanlar hariç, onlara yasaklanmıştır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "scopeTr": "145'in bütün muhataplarına aktarılmaz.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:146",
+          "patternAr": "إِلَّا مَا حَمَلَتْ ظُهُورُهُمَآ أَوِ ٱلْحَوَايَآ أَوْ مَا ٱخْتَلَطَ بِعَظْمٍ",
+          "labelTr": "Yağa ilişkin üç istisna"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-143/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-146-recompense",
+      "verseId": "6:146",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ذَٰلِكَ جَزَيْنَٰهُم بِبَغْيِهِمْ",
+      "statementTr": "Bu karşılığın onların taşkınlığı sebebiyle verildiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:146"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "recompense_146",
+        "labelTr": "Bu karşılığın onların taşkınlığı sebebiyle verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Belirtilen tarihsel hüküm ve sebep; bugünkü bireyler hakkında genelleme değildir.",
+      "conditions": [
+        {
+          "verseId": "6:146",
+          "patternAr": "بِبَغْيِهِمْ",
+          "labelTr": "Onların taşkınlığı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-143/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-146-truthful",
+      "verseId": "6:146",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَإِنَّا لَصَٰدِقُونَ",
+      "statementTr": "İlâhî bildirimin doğruluğu vurgulanır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:146"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "truthful_146",
+        "labelTr": "İlâhî bildirimin doğruluğu vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Önceki hükmün anlatımına bağlıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-143/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-147-mercy",
+      "verseId": "6:147",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "رَّبُّكُمْ ذُو رَحْمَةٍ وَٰسِعَةٍ",
+      "statementTr": "Rabbin geniş rahmet sahibi olduğu söyletilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:147"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "mercy_147",
+        "labelTr": "Rabbin geniş rahmet sahibi olduğu söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Yalanlama durumunda verilmesi emredilen cevap.",
+      "conditions": [
+        {
+          "verseId": "6:147",
+          "patternAr": "فَإِن كَذَّبُوكَ",
+          "labelTr": "Peygamberi yalanlamaları"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-147-punishment",
+      "verseId": "6:147",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا يُرَدُّ بَأْسُهُۥ عَنِ ٱلْقَوْمِ ٱلْمُجْرِمِينَ",
+      "statementTr": "Suçlular topluluğundan azabın geri çevrilmeyeceği söyletilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:147"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "punishment_147",
+        "labelTr": "Suçlular topluluğundan azabın geri çevrilmeyeceği söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Rahmetle birlikte ifade edilir; şahıslar hakkında kesin ceza tayin edilmez.",
+      "conditions": [
+        {
+          "verseId": "6:147",
+          "patternAr": "فَإِن كَذَّبُوكَ",
+          "labelTr": "Peygamberi yalanlamaları"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-148-excuse",
+      "verseId": "6:148",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "لَوْ شَآءَ ٱللَّهُ مَآ أَشْرَكْنَا وَلَآ ءَابَآؤُنَا وَلَا حَرَّمْنَا مِن شَىْءٍ",
+      "statementTr": "Müşriklerin, Allah dileseydi kendilerinin ve atalarının şirk koşmayacağı ve yasak koymayacağı savını ileri sürecekleri bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:148"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "excuse_148",
+        "labelTr": "Müşriklerin, Allah dileseydi kendilerinin ve atalarının şirk koşmayacağı ve yasak koymayacağı savını ileri sürecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Müşriklerin aktarılacağı bildirilen sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Aktarılacak insan savıdır, ilâhî tasdik değildir.",
+      "conditions": [
+        {
+          "verseId": "6:148",
+          "patternAr": "لَوْ شَآءَ ٱللَّهُ",
+          "labelTr": "İddiadaki karşı-olgusal dileme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-148-prior-denial",
+      "verseId": "6:148",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "كَذَٰلِكَ كَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ حَتَّىٰ ذَاقُوا۟ بَأْسَنَا",
+      "statementTr": "Öncekilerin de benzer biçimde yalanlayıp azabı tattığı bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:148"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "prior-denial_148",
+        "labelTr": "Öncekilerin de benzer biçimde yalanlayıp azabı tattığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "scopeTr": "Önceki topluluklarla örnek karşılaştırmadır; güncel kişiler için ceza hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-148-evidence",
+      "verseId": "6:148",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "هَلْ عِندَكُم مِّنْ عِلْمٍ فَتُخْرِجُوهُ لَنَآ",
+      "statementTr": "Ortaya koyabilecekleri bir bilginin olup olmadığı sorulur.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:148"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "evidence_148",
+        "labelTr": "Ortaya koyabilecekleri bir bilginin olup olmadığı sorulur."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Öne sürülen dinî iddia için bilgi talebidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-148-conjecture",
+      "verseId": "6:148",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِن تَتَّبِعُونَ إِلَّا ٱلظَّنَّ",
+      "statementTr": "Yalnız zanna uydukları bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:148"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "conjecture_148",
+        "labelTr": "Yalnız zanna uydukları bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_rebuke",
+      "scopeTr": "Bu savın epistemik eleştirisidir; her olasılık hesabı yasaklanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-148-guess",
+      "verseId": "6:148",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَإِنْ أَنتُمْ إِلَّا تَخْرُصُونَ",
+      "statementTr": "Tahminle konuştukları eleştirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:148"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "guess_148",
+        "labelTr": "Tahminle konuştukları eleştirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_rebuke",
+      "scopeTr": "Önceki gerekçesiz sav bağlamındadır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-149-proof",
+      "verseId": "6:149",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَلِلَّهِ ٱلْحُجَّةُ ٱلْبَٰلِغَةُ",
+      "statementTr": "Kesin hüccetin Allah'a ait olduğu söyletilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:149"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "proof_149",
+        "labelTr": "Kesin hüccetin Allah'a ait olduğu söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "148'deki delilsiz savın karşısında yer alır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-149-will",
+      "verseId": "6:149",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَلَوْ شَآءَ لَهَدَىٰكُمْ أَجْمَعِينَ",
+      "statementTr": "Allah dileseydi hepsini hidayete erdireceği söyletilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:149"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "will_149",
+        "labelTr": "Allah dileseydi hepsini hidayete erdireceği söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_assertion",
+      "scopeTr": "Farazî ifade; herkesin fiilen hidayete erdiğini veya sorumluluğun kalktığını söylemez.",
+      "conditions": [
+        {
+          "verseId": "6:149",
+          "patternAr": "فَلَوْ شَآءَ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-150-bring-witness",
+      "verseId": "6:150",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "هَلُمَّ شُهَدَآءَكُمُ ٱلَّذِينَ يَشْهَدُونَ أَنَّ ٱللَّهَ حَرَّمَ هَٰذَا",
+      "statementTr": "Allah'ın bu yasağı koyduğuna şahitlik edecek kişileri getirmeleri istenir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:150"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "bring-witness_150",
+        "labelTr": "Allah'ın bu yasağı koyduğuna şahitlik edecek kişileri getirmeleri istenir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Şahitlik talebi iddiayı doğrulamış sayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-150-no-join-witness",
+      "verseId": "6:150",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَإِن شَهِدُوا۟ فَلَا تَشْهَدْ مَعَهُمْ",
+      "statementTr": "Şahitlik etseler bile Peygamberin onlara katılmaması istenir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:150"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-join-witness_150",
+        "labelTr": "Şahitlik etseler bile Peygamberin onlara katılmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "conditional_command",
+      "scopeTr": "Belirli dayanaksız yasak iddiası; her şahitlik için genel ret kuralı değildir.",
+      "conditions": [
+        {
+          "verseId": "6:150",
+          "patternAr": "فَإِن شَهِدُوا۟",
+          "labelTr": "Onların şahitlik etmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-150-no-desires",
+      "verseId": "6:150",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تَتَّبِعْ أَهْوَآءَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا وَٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ وَهُم بِرَبِّهِمْ يَعْدِلُونَ",
+      "statementTr": "Ayetleri yalanlayan ve ahirete inanmayanların arzularına uyulmaması istenir; Rablerine eş tutmaları belirtilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:150"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-desires_150",
+        "labelTr": "Ayetleri yalanlayan ve ahirete inanmayanların arzularına uyulmaması istenir; Rablerine eş tutmaları belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Belirtilen tutum ve arzular bağlamı; tüm sosyal temaslara genellenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-recite",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "قُلْ تَعَالَوْا۟ أَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمْ",
+      "statementTr": "Peygambere Rabbin buyruklarını okumak üzere muhatapları çağırması emredilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "recite_151",
+        "labelTr": "Peygambere Rabbin buyruklarını okumak üzere muhatapları çağırması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "151–153'ün girişidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-no-shirk",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "أَلَّا تُشْرِكُوا۟ بِهِۦ شَيْـًٔا",
+      "statementTr": "Allah'a hiçbir şey ortak koşulmaması istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-shirk_151",
+        "labelTr": "Allah'a hiçbir şey ortak koşulmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Tevhid buyruğudur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-parents",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا",
+      "statementTr": "Anne babaya iyilik edilmesi istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "parents_151",
+        "labelTr": "Anne babaya iyilik edilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Anne babaya iyilik; sınırsız itaat hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-children",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account",
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَلَا تَقْتُلُوٓا۟ أَوْلَٰدَكُم مِّنْ إِمْلَٰقٍ",
+      "statementTr": "Yoksulluk sebebiyle çocukların öldürülmesi yasaklanır.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "children_151",
+        "labelTr": "Yoksulluk sebebiyle çocukların öldürülmesi yasaklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Belirtilen gerekçe yasağın diğer sebeplerde geçersiz olduğunu göstermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-provide",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "نَّحْنُ نَرْزُقُكُمْ وَإِيَّاهُمْ",
+      "statementTr": "Allah'ın muhatapların ve çocuklarının rızkını verdiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "provide_151",
+        "labelTr": "Allah'ın muhatapların ve çocuklarının rızkını verdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yoksulluk gerekçeli öldürme yasağının bağlamı; dünyevî gelir garantisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-no-indecency",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تَقْرَبُوا۟ ٱلْفَوَٰحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ",
+      "statementTr": "Açık ve gizli çirkin fiillere yaklaşılmaması istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-indecency_151",
+        "labelTr": "Açık ve gizli çirkin fiillere yaklaşılmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Açık/gizli kapsam korunur; tek fiile indirgenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-life",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ",
+      "statementTr": "Allah'ın dokunulmaz kıldığı cana haklı sebep dışında kıyılmaması emredilir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "life_151",
+        "labelTr": "Allah'ın dokunulmaz kıldığı cana haklı sebep dışında kıyılmaması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Hak istisnası bireysel ceza yetkisi vermez.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:151",
+          "patternAr": "إِلَّا بِٱلْحَقِّ",
+          "labelTr": "Haklı sebep istisnası"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-151-counsel",
+      "verseId": "6:151",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+      "statementTr": "Bu buyrukların akletme amacıyla tavsiye edildiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:151"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "counsel_151",
+        "labelTr": "Bu buyrukların akletme amacıyla tavsiye edildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Önceki bütün buyrukları kapsar.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:151",
+          "patternAr": "لَعَلَّكُمْ تَعْقِلُونَ",
+          "labelTr": "Akletmeleri"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-152-orphan",
+      "verseId": "6:152",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تَقْرَبُوا۟ مَالَ ٱلْيَتِيمِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُۥ",
+      "statementTr": "Yetim malına en iyi biçim dışında, olgunluğa erişene kadar yaklaşılmaması istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:152"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "orphan_152",
+        "labelTr": "Yetim malına en iyi biçim dışında, olgunluğa erişene kadar yaklaşılmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "restriction_until_condition",
+      "scopeTr": "Yetimin menfaati ve süre sınırı korunur; süre dolunca haksızlık izni doğmaz.",
+      "conditions": [
+        {
+          "verseId": "6:152",
+          "patternAr": "حَتَّىٰ يَبْلُغَ أَشُدَّهُۥ",
+          "labelTr": "Olgunluğa erişinceye dek"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "6:152",
+          "patternAr": "إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ",
+          "labelTr": "En iyi biçimde yaklaşma"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-152-capacity",
+      "verseId": "6:152",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "لَا نُكَلِّفُ نَفْسًا إِلَّا وُسْعَهَا",
+      "statementTr": "Allah'ın kişiye yalnız gücü ölçüsünde yükümlülük yüklediği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:152"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "capacity_152",
+        "labelTr": "Allah'ın kişiye yalnız gücü ölçüsünde yükümlülük yüklediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion_with_exception",
+      "scopeTr": "Ölçü/tartı bağlamı; kasıtlı hileyi haklı çıkarmaz.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:152",
+          "patternAr": "إِلَّا وُسْعَهَا",
+          "labelTr": "Kapasitesi ölçüsünde"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-152-covenant",
+      "verseId": "6:152",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَبِعَهْدِ ٱللَّهِ أَوْفُوا۟",
+      "statementTr": "Allah'ın ahdinin yerine getirilmesi istenir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:152"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "covenant_152",
+        "labelTr": "Allah'ın ahdinin yerine getirilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Kur’an Yolu Allah'ın yüklediği vazifeleri ve meşru taahhütleri kapsayan yorum verir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-152-counsel",
+      "verseId": "6:152",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَذَكَّرُونَ",
+      "statementTr": "Bu buyruklar hatırlayıp öğüt alma amacıyla bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:152"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "counsel_152",
+        "labelTr": "Bu buyruklar hatırlayıp öğüt alma amacıyla bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "152'deki yükümlülükleri kapsar.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:152",
+          "patternAr": "لَعَلَّكُمْ تَذَكَّرُونَ",
+          "labelTr": "Öğüt almaları"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-153-counsel",
+      "verseId": "6:153",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَتَّقُونَ",
+      "statementTr": "Bu yol buyruklarının sakınma amacıyla bildirildiği söylenir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:153"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "counsel_153",
+        "labelTr": "Bu yol buyruklarının sakınma amacıyla bildirildiği söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "151–153 bütünlüğü korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:153",
+          "patternAr": "لَعَلَّكُمْ تَتَّقُونَ",
+          "labelTr": "Sakınmaları"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:151",
+        "6:152"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-154-moses-book",
+      "verseId": "6:154",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ثُمَّ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ تَمَامًا عَلَى ٱلَّذِىٓ أَحْسَنَ وَتَفْصِيلًا لِّكُلِّ شَىْءٍ وَهُدًى وَرَحْمَةً",
+      "statementTr": "Mûsâ'ya kitabın tamamlama, ayrıntılandırma, hidayet ve rahmet nitelikleriyle verildiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:154"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "moses-book_154",
+        "labelTr": "Mûsâ'ya kitabın tamamlama, ayrıntılandırma, hidayet ve rahmet nitelikleriyle verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Tamamlamanın muhatabı ve her şey ifadesinin kapsamı açık yorum notudur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:154",
+          "patternAr": "تَمَامًا عَلَى ٱلَّذِىٓ أَحْسَنَ وَتَفْصِيلًا لِّكُلِّ شَىْءٍ وَهُدًى وَرَحْمَةً",
+          "labelTr": "Tamamlama, açıklama, hidayet ve rahmet"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "154'teki tamamlamanın kime ilişkin olduğu ayrıca incelenmeli."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/943/154-155-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-154-meeting-belief",
+      "verseId": "6:154",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "لَّعَلَّهُم بِلِقَآءِ رَبِّهِمْ يُؤْمِنُونَ",
+      "statementTr": "Rableriyle buluşmaya inanmaları amaç olarak belirtilir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:154"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "meeting-belief_154",
+        "labelTr": "Rableriyle buluşmaya inanmaları amaç olarak belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Önceki kitap verme bağlamındaki amaçtır; her muhatabın fiilî imanına dair iddia değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:154"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/943/154-155-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-155-book",
+      "verseId": "6:155",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَهَٰذَا كِتَٰبٌ أَنزَلْنَٰهُ مُبَارَكٌ",
+      "statementTr": "Bu kitabın Allah tarafından indirilmiş mübarek kitap olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:155"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "book_155",
+        "labelTr": "Bu kitabın Allah tarafından indirilmiş mübarek kitap olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "154'teki kitaptan ayrı gönderge: Kur’an.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/943/154-155-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-155-follow",
+      "verseId": "6:155",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+      "statementTr": "Kitaba uyma ve sakınma emredilir; rahmet umudu bildirilir.",
+      "actor": {
+        "id": "s006-h-addressed",
+        "labelTr": "Pasajdaki muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:155"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "follow_155",
+        "labelTr": "Kitaba uyma ve sakınma emredilir; rahmet umudu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Rahmet umudu otomatik mekanik sonuç değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:155",
+          "patternAr": "لَعَلَّكُمْ تُرْحَمُونَ",
+          "labelTr": "Rahmete erişmeleri"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/943/154-155-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-156-excuse",
+      "verseId": "6:156",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "أَن تَقُولُوٓا۟ إِنَّمَآ أُنزِلَ ٱلْكِتَٰبُ عَلَىٰ طَآئِفَتَيْنِ مِن قَبْلِنَا وَإِن كُنَّا عَن دِرَاسَتِهِمْ لَغَٰفِلِينَ",
+      "statementTr": "Kitabın yalnız önceki iki topluluğa indirildiği ve onların okuyuşundan habersiz kalındığı şeklindeki muhtemel mazeret aktarılır.",
+      "actor": {
+        "id": "s006-h-hypothetical-speakers",
+        "labelTr": "Muhtemel mazeret sözünün sahipleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:156"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "excuse_156",
+        "labelTr": "Kitabın yalnız önceki iki topluluğa indirildiği ve onların okuyuşundan habersiz kalındığı şeklindeki muhtemel mazeret aktarılır."
+      },
+      "speaker": {
+        "id": "s006-h-hypothetical-speakers",
+        "labelTr": "Muhtemel mazeret olarak aktarılan söz"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "155'teki kitap indirme bağlamında mazeretin önünü kesme; fiilen söylenmiş bir haber değil.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:155",
+        "6:157"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-157-excuse",
+      "verseId": "6:157",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "لَوْ أَنَّآ أُنزِلَ عَلَيْنَا ٱلْكِتَٰبُ لَكُنَّآ أَهْدَىٰ مِنْهُمْ",
+      "statementTr": "Kendilerine kitap indirilse daha doğru yolda olacakları savı muhtemel mazeret olarak aktarılır.",
+      "actor": {
+        "id": "s006-h-hypothetical-speakers",
+        "labelTr": "Muhtemel mazeret sözünün sahipleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:157"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "excuse_157",
+        "labelTr": "Kendilerine kitap indirilse daha doğru yolda olacakları savı muhtemel mazeret olarak aktarılır."
+      },
+      "speaker": {
+        "id": "s006-h-hypothetical-speakers",
+        "labelTr": "Muhtemel mazeret olarak aktarılan söz"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Farazî insan sözü; daha üstün hidayet fiilen tasdik edilmez.",
+      "conditions": [
+        {
+          "verseId": "6:157",
+          "patternAr": "لَوْ أَنَّآ أُنزِلَ عَلَيْنَا ٱلْكِتَٰبُ",
+          "labelTr": "İddiadaki kitap indirilmesi şartı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:156"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-157-clear-proof",
+      "verseId": "6:157",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَقَدْ جَآءَكُم بَيِّنَةٌ مِّن رَّبِّكُمْ وَهُدًى وَرَحْمَةٌ",
+      "statementTr": "Muhataplara Rablerinden açık delil, hidayet ve rahmet geldiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:157"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "clear-proof_157",
+        "labelTr": "Muhataplara Rablerinden açık delil, hidayet ve rahmet geldiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Önceki mazeretlere cevap bağlamı.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-157-reject",
+      "verseId": "6:157",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَمَنْ أَظْلَمُ مِمَّن كَذَّبَ بِـَٔايَٰتِ ٱللَّهِ وَصَدَفَ عَنْهَا",
+      "statementTr": "Allah'ın ayetlerini yalanlayıp onlardan yüz çevirenlerin zulmü kınanır.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:157"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "reject_157",
+        "labelTr": "Allah'ın ayetlerini yalanlayıp onlardan yüz çevirenlerin zulmü kınanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "Belirtilen birleşik davranış kınanır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-157-recompense",
+      "verseId": "6:157",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "سَنَجْزِى ٱلَّذِينَ يَصْدِفُونَ عَنْ ءَايَٰتِنَا سُوٓءَ ٱلْعَذَابِ بِمَا كَانُوا۟ يَصْدِفُونَ",
+      "statementTr": "Ayetlerden yüz çevirenlere bu davranışları sebebiyle kötü azap karşılığı bildirileceği söylenir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:157"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "recompense_157",
+        "labelTr": "Ayetlerden yüz çevirenlere bu davranışları sebebiyle kötü azap karşılığı bildirileceği söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Belirtilen yüz çevirme davranışına bağlıdır.",
+      "conditions": [
+        {
+          "verseId": "6:157",
+          "patternAr": "بِمَا كَانُوا۟ يَصْدِفُونَ",
+          "labelTr": "Yüz çevirmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-158-wait-question",
+      "verseId": "6:158",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "هَلْ يَنظُرُونَ إِلَّآ أَن تَأْتِيَهُمُ ٱلْمَلَٰٓئِكَةُ أَوْ يَأْتِىَ رَبُّكَ أَوْ يَأْتِىَ بَعْضُ ءَايَٰتِ رَبِّكَ",
+      "statementTr": "Meleklerin, Rabbin veya bazı işaretlerin gelmesinin mi beklendiği sorgulanır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:158"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "wait-question_158",
+        "labelTr": "Meleklerin, Rabbin veya bazı işaretlerin gelmesinin mi beklendiği sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Rabbin gelmesi hakkında azap/hüküm yorumları vardır; fiziksel hareket iddiası kurulmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu bazı işaretler için kıyamet ve ölüm yorumlarını anar."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/947/158-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-158-faith-limit",
+      "verseId": "6:158",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "يَوْمَ يَأْتِى بَعْضُ ءَايَٰتِ رَبِّكَ لَا يَنفَعُ نَفْسًا إِيمَٰنُهَا لَمْ تَكُنْ ءَامَنَتْ مِن قَبْلُ أَوْ كَسَبَتْ فِىٓ إِيمَٰنِهَا خَيْرًا",
+      "statementTr": "Rabbin bazı işaretleri geldiği gün, önceki iman veya imanda hayır kazanma kaydı eksik kişinin imanının fayda sağlamayacağı bildirilir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:158"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "faith-limit_158",
+        "labelTr": "Rabbin bazı işaretleri geldiği gün, önceki iman veya imanda hayır kazanma kaydı eksik kişinin imanının fayda sağlamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "conditional_warning",
+      "scopeTr": "İki eksiklik seçeneği ve zaman kaydı korunur; belirli güncel olay işaret ilan edilmez.",
+      "conditions": [
+        {
+          "verseId": "6:158",
+          "patternAr": "يَوْمَ يَأْتِى بَعْضُ ءَايَٰتِ رَبِّكَ",
+          "labelTr": "Rabbin bazı işaretlerinin geldiği gün"
+        },
+        {
+          "verseId": "6:158",
+          "patternAr": "لَمْ تَكُنْ ءَامَنَتْ مِن قَبْلُ أَوْ كَسَبَتْ فِىٓ إِيمَٰنِهَا خَيْرًا",
+          "labelTr": "Önceden iman veya imanda hayır kazanma eksikliği"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu mezhep yorum ayrılıklarını ve sorumluluk zamanının geçmesini aktarır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/947/158-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-158-wait",
+      "verseId": "6:158",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ٱنتَظِرُوٓا۟ إِنَّا مُنتَظِرُونَ",
+      "statementTr": "Muhataplara beklemeleri, konuşan tarafın da beklediği söyletilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:158"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "wait_158",
+        "labelTr": "Muhataplara beklemeleri, konuşan tarafın da beklediği söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "quoted_warning",
+      "scopeTr": "Tehdit/uyarı bağlamı; iman geciktirme önerisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/947/158-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-159-separation",
+      "verseId": "6:159",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًا لَّسْتَ مِنْهُمْ فِى شَىْءٍ",
+      "statementTr": "Dinlerini bölüp gruplara ayrılanlarla Peygamberin ilişkisizliği bildirilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:159"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "separation_159",
+        "labelTr": "Dinlerini bölüp gruplara ayrılanlarla Peygamberin ilişkisizliği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Belirli modern mezhep veya kişiye otomatik uygulanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu Yahudi/Hıristiyan, müşrik ve sonraki ümmet içi ayrılıklar yorumlarını ayırır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/948/159-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-159-affair",
+      "verseId": "6:159",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّمَآ أَمْرُهُمْ إِلَى ٱللَّهِ",
+      "statementTr": "Onların işinin Allah'a kaldığı bildirilir.",
+      "actor": {
+        "id": "s006-h-divided",
+        "labelTr": "Dinlerini bölenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:159"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "affair_159",
+        "labelTr": "Onların işinin Allah'a kaldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Hükmün Allah'a bırakılmasıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/948/159-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-159-inform",
+      "verseId": "6:159",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ثُمَّ يُنَبِّئُهُم بِمَا كَانُوا۟ يَفْعَلُونَ",
+      "statementTr": "Allah'ın yaptıklarını kendilerine bildireceği söylenir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:159"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "inform_159",
+        "labelTr": "Allah'ın yaptıklarını kendilerine bildireceği söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Belirtilen grubun eylemlerine ilişkin hesap bağlamıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/948/159-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-160-good",
+      "verseId": "6:160",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ عَشْرُ أَمْثَالِهَا",
+      "statementTr": "İyilikle gelene onun on katı karşılık bildirilmektedir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:160"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "good_160",
+        "labelTr": "İyilikle gelene onun on katı karşılık bildirilmektedir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Hasene yalnız bir inanç sözüne daraltılmaz; dünyevî getiri hesabı değildir.",
+      "conditions": [
+        {
+          "verseId": "6:160",
+          "patternAr": "مَن جَآءَ بِٱلْحَسَنَةِ",
+          "labelTr": "İyilikle gelme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/949/160-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-160-bad",
+      "verseId": "6:160",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَمَن جَآءَ بِٱلسَّيِّئَةِ فَلَا يُجْزَىٰٓ إِلَّا مِثْلَهَا",
+      "statementTr": "Kötülükle gelene yalnız dengiyle karşılık verileceği bildirilir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:160"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "bad_160",
+        "labelTr": "Kötülükle gelene yalnız dengiyle karşılık verileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Karşılık denkliği; dünyevî ceza kanunu olarak doğrudan aktarılmaz.",
+      "conditions": [
+        {
+          "verseId": "6:160",
+          "patternAr": "وَمَن جَآءَ بِٱلسَّيِّئَةِ",
+          "labelTr": "Kötülükle gelme"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "6:160",
+          "patternAr": "إِلَّا مِثْلَهَا",
+          "labelTr": "Yalnız dengi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/949/160-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-160-no-wrong",
+      "verseId": "6:160",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَهُمْ لَا يُظْلَمُونَ",
+      "statementTr": "Onlara haksızlık edilmeyeceği bildirilir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:160"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-wrong_160",
+        "labelTr": "Onlara haksızlık edilmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "İki karşılık bildirimini izler.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/949/160-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-161-guided",
+      "verseId": "6:161",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّنِى هَدَىٰنِى رَبِّىٓ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ دِينًا قِيَمًا مِّلَّةَ إِبْرَٰهِيمَ حَنِيفًا",
+      "statementTr": "Peygambere Rabbinin kendisini dosdoğru yola, İbrâhim'in hanif yoluna ilettiğini söylemesi emredilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:161"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "guided_161",
+        "labelTr": "Peygambere Rabbinin kendisini dosdoğru yola, İbrâhim'in hanif yoluna ilettiğini söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Birinci şahıs Peygamberdir; yolun din ve haniflik niteliği korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-161-abraham-not-shirk",
+      "verseId": "6:161",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ",
+      "statementTr": "İbrâhim'in müşriklerden olmadığı bildirilir.",
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:161"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "abraham-not-shirk_161",
+        "labelTr": "İbrâhim'in müşriklerden olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Önceki İbrâhim ifadesi göndergeyi belirler.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-163-no-partner",
+      "verseId": "6:163",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "لَا شَرِيكَ لَهُۥ",
+      "statementTr": "Allah'ın ortağı olmadığı ilan edilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:163"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "no-partner_163",
+        "labelTr": "Allah'ın ortağı olmadığı ilan edilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "162'deki birinci şahıs bildiriminin devamı.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:162"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-163-commanded",
+      "verseId": "6:163",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَبِذَٰلِكَ أُمِرْتُ",
+      "statementTr": "Peygamber kendisine bunun emredildiğini söyler.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:163"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "commanded_163",
+        "labelTr": "Peygamber kendisine bunun emredildiğini söyler."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "162–163'teki Allah'a adanma ve ortak koşmama bağlamı.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:162"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-163-first",
+      "verseId": "6:163",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَأَنَا۠ أَوَّلُ ٱلْمُسْلِمِينَ",
+      "statementTr": "Peygamber kendisinin Müslümanların ilki olduğunu söyler.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:163"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "first_163",
+        "labelTr": "Peygamber kendisinin Müslümanların ilki olduğunu söyler."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Bütün tarih boyunca ilk Müslüman şeklinde kesin kronoloji kurulmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-164-lord-question",
+      "verseId": "6:164",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّا وَهُوَ رَبُّ كُلِّ شَىْءٍ",
+      "statementTr": "Allah her şeyin Rabbi iken başka rab aranması sorgulanır.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Muhammed (Peygamber)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:164"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "lord-question_164",
+        "labelTr": "Allah her şeyin Rabbi iken başka rab aranması sorgulanır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Tevhid sorusudur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-164-own-gain",
+      "verseId": "6:164",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَلَا تَكْسِبُ كُلُّ نَفْسٍ إِلَّا عَلَيْهَا",
+      "statementTr": "Her nefsin kazanımının kendi aleyhine olduğu bildirilir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:164"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "own-gain_164",
+        "labelTr": "Her nefsin kazanımının kendi aleyhine olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Sorumluluğun kişiselliği; başkalarına zarar verme sonuçlarını ortadan kaldırmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-164-return",
+      "verseId": "6:164",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "ثُمَّ إِلَىٰ رَبِّكُم مَّرْجِعُكُمْ",
+      "statementTr": "Muhatapların dönüşünün Rablerine olduğu bildirilir.",
+      "actor": {
+        "id": "s006-h-general-person",
+        "labelTr": "Belirtilen şartı taşıyan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:164"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "return_164",
+        "labelTr": "Muhatapların dönüşünün Rablerine olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Hesap bağlamıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-164-disagreements",
+      "verseId": "6:164",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+      "statementTr": "Rabbin ayrılığa düştükleri hususları kendilerine bildireceği söylenir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:164"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "disagreements_164",
+        "labelTr": "Rabbin ayrılığa düştükleri hususları kendilerine bildireceği söylenir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Belirli tartışmalarda insanın peşinen haklı sayılması değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-165-successors",
+      "verseId": "6:165",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَهُوَ ٱلَّذِى جَعَلَكُمْ خَلَٰٓئِفَ ٱلْأَرْضِ",
+      "statementTr": "Allah'ın muhatapları yeryüzünün halifeleri kıldığı bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:165"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "successors_165",
+        "labelTr": "Allah'ın muhatapları yeryüzünün halifeleri kıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Halife kavramından sınırsız egemenlik veya ilâhî temsil yetkisi türetilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-165-degrees",
+      "verseId": "6:165",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَرَفَعَ بَعْضَكُمْ فَوْقَ بَعْضٍ دَرَجَٰتٍ لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ",
+      "statementTr": "Allah'ın kimilerini derecelerle yükselttiği ve verdikleriyle sınadığı bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:165"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "degrees_165",
+        "labelTr": "Allah'ın kimilerini derecelerle yükselttiği ve verdikleriyle sınadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İmkân farkı ahlâkî üstünlüğün otomatik delili değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:165",
+          "patternAr": "لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ",
+          "labelTr": "Verdikleriyle sınaması"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-165-swift",
+      "verseId": "6:165",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ سَرِيعُ ٱلْعِقَابِ",
+      "statementTr": "Rabbin cezasının hızlı olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:165"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "swift_165",
+        "labelTr": "Rabbin cezasının hızlı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Belirli kişinin cezası için zaman hesabı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-165-forgive",
+      "verseId": "6:165",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "patternAr": "وَإِنَّهُۥ لَغَفُورٌ رَّحِيمٌۢ",
+      "statementTr": "Rabbin bağışlayan ve merhametli olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:165"
+        ],
+        "resolutionNoteTr": "Rol, ibare ve pasaj bağlamıyla sınırlı; belirsiz gruplar özdeşleştirilmez."
+      },
+      "predicate": {
+        "id": "forgive_165",
+        "labelTr": "Rabbin bağışlayan ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Ceza bildirimiyle birlikte okunur; koşulsuz sonuç çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s006-h-r-food-contrast",
+      "from": "s006-142-eat-provision",
+      "to": "s006-140-loss",
+      "type": "contrasted_with",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Rızıktan yararlanma çağrısı ile rızkı Allah'a iftira ederek yasaklamanın kınanması karşılaştırılır.",
+      "contributionTr": "Meşru yararlanma ile insanın uydurduğu yasak ayrılır.",
+      "differenceTr": "142 çağrı; 140 geçmiş davranış ve kayıp.",
+      "scopeTr": "145'teki gerçek yasaklar korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-knowledge",
+      "from": "s006-143-knowledge",
+      "to": "s006-148-evidence",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Hayvan yasaklarına bilgiyle cevap talebi, irade savına yönelik bilgi sorusuyla birlikte okunur.",
+      "contributionTr": "İki farklı dinî iddia için bilgi dayanağı sorgulanır.",
+      "differenceTr": "143 hayvan yasağı; 148 şirk ve yasakları gerekçelendiren sav.",
+      "scopeTr": "Her bilgi iddiası için tek hukukî delil standardı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-questions",
+      "from": "s006-143-prohibition-question",
+      "to": "s006-144-prohibition-question",
+      "type": "reformulated_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Aynı üç soru seçeneği ikinci hayvan grubuna yöneltilir.",
+      "contributionTr": "Yasak iddialarının iki hayvan grubu için sorgulanması görülür.",
+      "differenceTr": "Koyun/keçi ile deve/sığır.",
+      "scopeTr": "Soru seçenekleri kabul edilen yasaklar değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-food-list",
+      "from": "s006-119-forbidden",
+      "to": "s006-145-food-list",
+      "type": "specified_by",
+      "familyId": "s002b-food",
+      "bridgeTr": "119'daki açıklanan yasaklar bildirimi 145'teki sayımla somut okunur.",
+      "contributionTr": "Genel ifade ile belirli yasakların listesi ayrılır.",
+      "differenceTr": "119 zaruret istisnasını genel bildirir; 145 sayar.",
+      "scopeTr": "145 listesi diğer vahiy hükümlerini geçersiz saymaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-necessity",
+      "from": "s006-119-forbidden",
+      "to": "s002b-ext-6-145-necessity",
+      "type": "specified_by",
+      "familyId": "s002b-food",
+      "bridgeTr": "119'daki zaruret istisnası 145'te sınır aşmama ve bağy etmeme kayıtlarıyla açıklanır.",
+      "contributionTr": "Ruhsatın sınırlı oluşu görünür.",
+      "differenceTr": "119 genel istisna; 145 iki nitelik kaydı.",
+      "scopeTr": "Zaruret eşiği hakkında yeni fetva çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-different-addressees",
+      "from": "s006-145-food-list",
+      "to": "s006-146-fat",
+      "type": "contrasted_with",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Vahiyde bildirilen yiyecek yasakları ile belirli topluluğa yönelik yağ yasağı karşılaştırılır.",
+      "contributionTr": "Hüküm muhatabının önemi görülür.",
+      "differenceTr": "145 genel yiyecek bağlamı; 146 Yahudilere özgü hüküm ve istisnalar.",
+      "scopeTr": "Hükümler birbirine taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-will",
+      "from": "s006-148-excuse",
+      "to": "s006-149-will",
+      "type": "contrasted_with",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "İnsanların ileri süreceği dileme savı ile Peygambere söyletilen karşı-olgusal bildirim ayrılır.",
+      "contributionTr": "İnsan mazereti ilâhî irade bildirimiyle özdeşleştirilmez.",
+      "differenceTr": "148 şirk/yasak savı; 149 hidayet faraziyesi.",
+      "scopeTr": "Sorumluluğu kaldıran mantıksal sonuç kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-witness",
+      "from": "s006-144-witness-question",
+      "to": "s006-150-bring-witness",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "İlâhî buyruğa tanıklık sorusu, şahit getirme çağrısıyla birlikte okunur.",
+      "contributionTr": "Tanıklık iddiasının kendisinin doğrulama olmadığını gösterir.",
+      "differenceTr": "144 soru; 150 çağrı ve devamında katılmama.",
+      "scopeTr": "Bütün şahitlikler geçersiz sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-children",
+      "from": "s006-151-children",
+      "to": "s006-137-adorn-kill",
+      "type": "contrasted_with",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Çocuk öldürme yasağı, önceki pasajda bu eylemin hoş gösterilmesiyle karşılaştırılır.",
+      "contributionTr": "İnsan telkini ile ilâhî yasak ayrılır.",
+      "differenceTr": "151 yoksulluk gerekçesi; 137 ortakların telkini.",
+      "scopeTr": "İki pasajın gerekçeleri özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-book",
+      "from": "s006-154-moses-book",
+      "to": "s006-155-book",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Mûsâ'ya kitap verilişi ile Kur’an'ın indirilmesi ardışık okunur.",
+      "contributionTr": "İki vahiy bildiriminin bağlamı görülür.",
+      "differenceTr": "154 kitap ve nitelikleri; 155 bu kitabın mübarek oluşu.",
+      "scopeTr": "Her iki kitabın tüm hükümleri özdeş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-excuses",
+      "from": "s006-156-excuse",
+      "to": "s006-157-clear-proof",
+      "type": "contrasted_with",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Önceki kitaplara dair mazeret ihtimali, muhataplara delil geldiği bildirimiyle karşılaştırılır.",
+      "contributionTr": "Mazeretin karşısındaki cevap görünür.",
+      "differenceTr": "156 aktarılan varsayım; 157 ilâhî bildirim.",
+      "scopeTr": "Mazeretin fiilen söylenmiş olduğu iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-follow",
+      "from": "s006-155-follow",
+      "to": "s006-161-guided",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Kitaba uyma çağrısı ile Peygamberin hidayet bildirimi birlikte okunur.",
+      "contributionTr": "Muhataplara yönelik buyruk ve Peygamberin kendi yol bildirimi ayrılır.",
+      "differenceTr": "155 emir; 161 birinci şahıs bildirim.",
+      "scopeTr": "Her muhatabın fiilî hidayeti çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-account",
+      "from": "s006-159-inform",
+      "to": "s006-164-disagreements",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Yapılanların bildirilmesi ile ihtilaf edilenlerin bildirilmesi karşılaştırılır.",
+      "contributionTr": "İki hesap yargısının kapsamı ayrışır.",
+      "differenceTr": "159 ayrılan grubun eylemleri; 164 muhatapların ihtilafları.",
+      "scopeTr": "Belirli bir tarafın haklılığı önceden tayin edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-recompense",
+      "from": "s006-157-recompense",
+      "to": "s006-160-bad",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Yüz çevirme sebebiyle karşılık ile kötülüğün dengi karşılık bildirimi birlikte okunur.",
+      "contributionTr": "Belirli eylem karşılığı ve genel denklik ayrılır.",
+      "differenceTr": "157 özel davranış; 160 genel karşılık.",
+      "scopeTr": "Azabın ölçüsü matematiksel olarak tayin edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-lord",
+      "from": "s006-151-no-shirk",
+      "to": "s006-163-no-partner",
+      "type": "supported_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Ortak koşmama buyruğu Allah'ın ortağının olmadığı bildirimiyle temellendirilir.",
+      "contributionTr": "Buyruk ve inanç bildirimi ayrılır.",
+      "differenceTr": "151 muhataba yasak; 163 Peygamberin ilanı.",
+      "scopeTr": "Tek başına kişi hakkında hüküm kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-h-r-responsibility",
+      "from": "s006-164-own-gain",
+      "to": "s006-160-bad",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "Kişisel kazanım sorumluluğu kötülük karşılığının denkliğiyle okunur.",
+      "contributionTr": "Sorumluluk sahibi ve karşılık ölçüsü ayrışır.",
+      "differenceTr": "164 kimin kazanımı; 160 karşılık sınırı.",
+      "scopeTr": "Başkalarına verilen zarar yok sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal karşılaştırması; tefsir atfı olarak sunulmaz.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:145",
+      "toVerse": "6:146",
+      "reasonTr": "Farklı muhataba ait özel yasağın bütün insanlara taşınması yasaktır."
+    },
+    {
+      "fromVerse": "6:148",
+      "toVerse": "6:149",
+      "reasonTr": "Aktarılan insan mazereti ile ilâhî karşı-olgusal bildirim aynı doğruluk statüsünde değildir."
+    },
+    {
+      "fromVerse": "6:159",
+      "toVerse": "6:165",
+      "reasonTr": "Derece farklılığı belirli dinî gruplara üstünlük veya mahkûmiyet tayin etmez."
+    }
+  ]
+}
