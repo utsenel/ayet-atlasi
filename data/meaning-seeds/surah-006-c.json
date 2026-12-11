@@ -1,0 +1,2919 @@
+{
+  "metadata": {
+    "id": "surah-006-c",
+    "surahId": 6,
+    "range": [
+      33,
+      55
+    ],
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr"
+  },
+  "families": [
+    {
+      "id": "s006-response-mercy",
+      "titleTr": "En‘âm: elçinin sınırı, uyarıya tepki ve rahmet",
+      "questionTr": "İlâhî kudret, uyarıya verilen cevap ve inananlarla ilişki hangi bağlamlarda açıklanır?",
+      "summaryTr": "Elçi görevi, muhalif söylem, önceki topluluklar, şartlı ilâhî yetki ve merhamet ayrı kapsamlarla okunur.",
+      "searchTermsTr": [
+        "hidayet",
+        "uyarı",
+        "rahmet",
+        "tövbe",
+        "elçi"
+      ],
+      "mainVerseIds": [
+        "6:33",
+        "6:34",
+        "6:35",
+        "6:36",
+        "6:37",
+        "6:38",
+        "6:39",
+        "6:40",
+        "6:41",
+        "6:42",
+        "6:43",
+        "6:44",
+        "6:45",
+        "6:46",
+        "6:47",
+        "6:48",
+        "6:49",
+        "6:50",
+        "6:51",
+        "6:52",
+        "6:53",
+        "6:54",
+        "6:55"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s006-033-grief",
+      "verseId": "6:33",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah, muhaliflerin sözlerinin peygamberi üzdüğünü bildiğini bildirir.",
+      "patternAr": "قَدْ نَعْلَمُ إِنَّهُۥ لَيَحْزُنُكَ ٱلَّذِى يَقُولُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:33"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "grief",
+        "labelTr": "Allah, muhaliflerin sözlerinin peygamberi üzdüğünü bildiğini bildirir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Üzüntü belirli muhalefet bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/822/33-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-033-not-personal",
+      "verseId": "6:33",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Muhaliflerin yalanlamasının peygamberin şahsına yönelik olmadığı vurgulanır.",
+      "patternAr": "فَإِنَّهُمْ لَا يُكَذِّبُونَكَ",
+      "actor": {
+        "id": "s006-deniers-33-39",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:33"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "not-personal",
+        "labelTr": "Muhaliflerin yalanlamasının peygamberin şahsına yönelik olmadığı vurgulanır."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sonraki karşıt cümleyle okunur; hiçbir sözlü suçlama yapılmadığı anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/822/33-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-033-reject-signs",
+      "verseId": "6:33",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Zalimlerin Allah'ın ayetlerini inkâr ettiği bildirilir.",
+      "patternAr": "وَلَٰكِنَّ ٱلظَّٰلِمِينَ بِـَٔايَٰتِ ٱللَّهِ يَجْحَدُونَ",
+      "actor": {
+        "id": "s006-deniers-33-39",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:33"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "reject-signs",
+        "labelTr": "Zalimlerin Allah'ın ayetlerini inkâr ettiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki şahıs vurgusunu düzeltir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/822/33-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-034-earlier-rejected",
+      "verseId": "6:34",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Önceki elçiler de yalanlanmıştır.",
+      "patternAr": "وَلَقَدْ كُذِّبَتْ رُسُلٌ مِّن قَبْلِكَ",
+      "actor": {
+        "id": "s006-earlier-messengers",
+        "labelTr": "Önceki elçiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:34"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "earlier-rejected",
+        "labelTr": "Önceki elçiler de yalanlanmıştır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tek tek elçi ve olaylar belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-034-patience-help",
+      "verseId": "6:34",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Önceki elçiler yalanlama ve eziyete ilâhî yardım gelene kadar sabretmiştir.",
+      "patternAr": "فَصَبَرُوا۟ عَلَىٰ مَا كُذِّبُوا۟ وَأُوذُوا۟ حَتَّىٰٓ أَتَىٰهُمْ نَصْرُنَا",
+      "actor": {
+        "id": "s006-earlier-messengers",
+        "labelTr": "Önceki elçiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:34"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "patience-help",
+        "labelTr": "Önceki elçiler yalanlama ve eziyete ilâhî yardım gelene kadar sabretmiştir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Anlatı sırası; her sabreden için dünyevî yardım zamanı verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-034-words",
+      "verseId": "6:34",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah'ın sözlerini değiştirecek kimse yoktur.",
+      "patternAr": "وَلَا مُبَدِّلَ لِكَلِمَٰتِ ٱللَّهِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:34"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "words",
+        "labelTr": "Allah'ın sözlerini değiştirecek kimse yoktur."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yardım bağlamındaki ilâhî sözler; metin aktarımı hakkında ayrı tarihsel tez kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-034-reports",
+      "verseId": "6:34",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygambere önceki elçilerin haberlerinden gelmiştir.",
+      "patternAr": "وَلَقَدْ جَآءَكَ مِن نَّبَإِى۟ ٱلْمُرْسَلِينَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:34"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "reports",
+        "labelTr": "Peygambere önceki elçilerin haberlerinden gelmiştir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Min kaydı korunur; bütün haberler denmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-035-hypothetical-sign",
+      "verseId": "6:35",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Yüz çevirmeleri ağır gelirse ve gücü yetiyorsa tünel ya da merdiven yoluyla ayet getirme faraziyesi peygambere yöneltilir.",
+      "patternAr": "وَإِن كَانَ كَبُرَ عَلَيْكَ إِعْرَاضُهُمْ فَإِنِ ٱسْتَطَعْتَ أَن تَبْتَغِىَ نَفَقًا فِى ٱلْأَرْضِ أَوْ سُلَّمًا فِى ٱلسَّمَآءِ فَتَأْتِيَهُم بِـَٔايَةٍ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:35"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "hypothetical-sign",
+        "labelTr": "Yüz çevirmeleri ağır gelirse ve gücü yetiyorsa tünel ya da merdiven yoluyla ayet getirme faraziyesi peygambere yöneltilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Yüz çevirmelerinin ağır gelmesi",
+          "verseId": "6:35",
+          "patternAr": "وَإِن كَانَ كَبُرَ عَلَيْكَ إِعْرَاضُهُمْ"
+        },
+        {
+          "labelTr": "Gücü yetmesi",
+          "verseId": "6:35",
+          "patternAr": "فَإِنِ ٱسْتَطَعْتَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Onlara bir ayet getirme",
+          "verseId": "6:35",
+          "patternAr": "فَتَأْتِيَهُم بِـَٔايَةٍ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Fiilî yolculuk veya bağımsız mucize yetkisi değil, sınırı gösteren hitap.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-035-guidance-will",
+      "verseId": "6:35",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah dileseydi onları hidayet üzerinde toplardı.",
+      "patternAr": "وَلَوْ شَآءَ ٱللَّهُ لَجَمَعَهُمْ عَلَى ٱلْهُدَىٰ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:35"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "guidance-will",
+        "labelTr": "Allah dileseydi onları hidayet üzerinde toplardı."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah'ın dilemesi",
+          "verseId": "6:35",
+          "patternAr": "وَلَوْ شَآءَ ٱللَّهُ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gerçekleşmiş toplu iman değil, karşıolgusal kudret beyanı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-035-ignorance",
+      "verseId": "6:35",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygambere bilgisizlerden olmaması ikazı verilir.",
+      "patternAr": "فَلَا تَكُونَنَّ مِنَ ٱلْجَٰهِلِينَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:35"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "ignorance",
+        "labelTr": "Peygambere bilgisizlerden olmaması ikazı verilir."
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Peygamberin fiilen bilgisiz olduğu iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-036-respond",
+      "verseId": "6:36",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Davete karşılık verenler işitenlerle sınırlandırılır.",
+      "patternAr": "إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ",
+      "actor": {
+        "id": "s006-generic-person",
+        "labelTr": "İlgili nitelikteki kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:36"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "respond",
+        "labelTr": "Davete karşılık verenler işitenlerle sınırlandırılır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tefsirde gönülden dinleme; fiziksel işitme engeli ölçüt değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-036-resurrect",
+      "verseId": "6:36",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah'ın ölüleri dirilteceği bildirilir.",
+      "patternAr": "وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:36"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "resurrect",
+        "labelTr": "Allah'ın ölüleri dirilteceği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tefsir bağlamda inkâra kapananlar için ölüm benzetmesini de açıklar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-036-return",
+      "verseId": "6:36",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Ardından Allah'a döndürülecekleri bildirilir.",
+      "patternAr": "ثُمَّ إِلَيْهِ يُرْجَعُونَ",
+      "actor": {
+        "id": "s006-generic-person",
+        "labelTr": "İlgili nitelikteki kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:36"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "return",
+        "labelTr": "Ardından Allah'a döndürülecekleri bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki diriltme cümlesine bağlı sıra.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-037-sign-demand",
+      "verseId": "6:37",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Muhalifler peygambere Rabbinden bir ayet indirilmesini talep eder.",
+      "patternAr": "وَقَالُوا۟ لَوْلَا نُزِّلَ عَلَيْهِ ءَايَةٌ مِّن رَّبِّهِۦ",
+      "actor": {
+        "id": "s006-deniers-33-39",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:37"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "sign-demand",
+        "labelTr": "Muhalifler peygambere Rabbinden bir ayet indirilmesini talep eder."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "s006-quoted-opponents",
+        "labelTr": "Aktarılan muhalif sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Alıntı talep; gerçekleşmiş olay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-037-sign-power",
+      "verseId": "6:37",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygambere Allah'ın ayet indirmeye gücü yettiğini söylemesi emredilir.",
+      "patternAr": "قُلْ إِنَّ ٱللَّهَ قَادِرٌ عَلَىٰٓ أَن يُنَزِّلَ ءَايَةً",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:37"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "sign-power",
+        "labelTr": "Peygambere Allah'ın ayet indirmeye gücü yettiğini söylemesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kudret beyanı belirli talebin karşılanacağı vaadi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-037-not-know",
+      "verseId": "6:37",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Talep sahiplerinin çoğunun bilmediği bildirilir.",
+      "patternAr": "وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+      "actor": {
+        "id": "s006-deniers-33-39",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:37"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "not-know",
+        "labelTr": "Talep sahiplerinin çoğunun bilmediği bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Çoğunluk kaydı korunur; bilginin nesnesi açık değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-038-communities",
+      "verseId": "6:38",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Yerdeki canlılar ve kanatlarıyla uçan kuşlar insanlar gibi topluluklardır.",
+      "patternAr": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ وَلَا طَٰٓئِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّآ أُمَمٌ أَمْثَالُكُم",
+      "actor": {
+        "id": "s006-creatures",
+        "labelTr": "Yerdeki canlılar ve kuşlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:38"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "communities",
+        "labelTr": "Yerdeki canlılar ve kanatlarıyla uçan kuşlar insanlar gibi topluluklardır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Topluluk benzerliği bütün biyolojik veya hukukî özelliklerin özdeşliği değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/827/38-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-038-book",
+      "verseId": "6:38",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Kitapta hiçbir şeyin eksik bırakılmadığı bildirilir.",
+      "patternAr": "مَّا فَرَّطْنَا فِى ٱلْكِتَٰبِ مِن شَىْءٍ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:38"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "book",
+        "labelTr": "Kitapta hiçbir şeyin eksik bırakılmadığı bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kitabın gönderimi tek yoruma indirgenmez; bilimsel ayrıntıların Kur’an'da listelendiği sonucu çıkmaz.",
+      "interpretationNotesTr": [
+        "Önceki kaynak checkpoint'i levh-i mahfûz ve Kur’an yorumu ayrımını kaydeder."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/827/38-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-038-gather",
+      "verseId": "6:38",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Anılan canlılar Rablerine toplanacaktır.",
+      "patternAr": "ثُمَّ إِلَىٰ رَبِّهِمْ يُحْشَرُونَ",
+      "actor": {
+        "id": "s006-creatures",
+        "labelTr": "Yerdeki canlılar ve kuşlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:38"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "gather",
+        "labelTr": "Anılan canlılar Rablerine toplanacaktır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Haşrin keyfiyeti veya insanlarla aynı sorumluluk rejimi belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/827/38-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-039-darkness",
+      "verseId": "6:39",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Ayetleri yalanlayanlar karanlıklarda sağır ve dilsiz olarak betimlenir.",
+      "patternAr": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا صُمٌّ وَبُكْمٌ فِى ٱلظُّلُمَٰتِ",
+      "actor": {
+        "id": "s006-deniers-33-39",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:39"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "darkness",
+        "labelTr": "Ayetleri yalanlayanlar karanlıklarda sağır ve dilsiz olarak betimlenir."
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hakka kapanma benzetmesi; fiziksel engel ile iman durumu eşitlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-039-misguidance",
+      "verseId": "6:39",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah dilediğini saptırır.",
+      "patternAr": "مَن يَشَإِ ٱللَّهُ يُضْلِلْهُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:39"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "misguidance",
+        "labelTr": "Allah dilediğini saptırır."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah'ın dilemesi",
+          "verseId": "6:39",
+          "patternAr": "مَن يَشَإِ ٱللَّهُ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İrade ve inkâr bağlamı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-039-guidance",
+      "verseId": "6:39",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah dilediğini doğru yol üzerinde kılar.",
+      "patternAr": "وَمَن يَشَأْ يَجْعَلْهُ عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:39"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "guidance",
+        "labelTr": "Allah dilediğini doğru yol üzerinde kılar."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah'ın dilemesi",
+          "verseId": "6:39",
+          "patternAr": "وَمَن يَشَأْ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnsan iradesine ilişkin tüm ihtilafları çözmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-040-question",
+      "verseId": "6:40",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Azap yahut saat gelirse Allah'tan başkasına mı yalvaracakları muhataplara sorulur.",
+      "patternAr": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ أَوْ أَتَتْكُمُ ٱلسَّاعَةُ أَغَيْرَ ٱللَّهِ تَدْعُونَ إِن كُنتُمْ صَٰدِقِينَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:40"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "question",
+        "labelTr": "Azap yahut saat gelirse Allah'tan başkasına mı yalvaracakları muhataplara sorulur."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [
+        {
+          "labelTr": "Azabın veya saatin gelmesi",
+          "verseId": "6:40",
+          "patternAr": "إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ أَوْ أَتَتْكُمُ ٱلسَّاعَةُ"
+        },
+        {
+          "labelTr": "Doğru sözlü olmaları",
+          "verseId": "6:40",
+          "patternAr": "إِن كُنتُمْ صَٰدِقِينَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Varsayımsal soru; gerçekleşmiş olay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/829/40-41-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-041-invoke",
+      "verseId": "6:41",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Önceki soruya cevap olarak yalnız Allah'a yalvaracakları bildirilir.",
+      "patternAr": "بَلْ إِيَّاهُ تَدْعُونَ",
+      "actor": {
+        "id": "s006-addressed-40-47",
+        "labelTr": "Pasaj muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:41",
+          "6:40"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "invoke",
+        "labelTr": "Önceki soruya cevap olarak yalnız Allah'a yalvaracakları bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Azap veya saat gelmesi",
+          "verseId": "6:40",
+          "patternAr": "إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ أَوْ أَتَتْكُمُ ٱلسَّاعَةُ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:40"
+      ],
+      "scopeTr": "40'ın olağanüstü sıkıntı faraziyesine bağlı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/829/40-41-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-041-relief",
+      "verseId": "6:41",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah yalvarmaya konu olan sıkıntıyı dilerse giderir.",
+      "patternAr": "فَيَكْشِفُ مَا تَدْعُونَ إِلَيْهِ إِن شَآءَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:41"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "relief",
+        "labelTr": "Allah yalvarmaya konu olan sıkıntıyı dilerse giderir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah'ın dilemesi",
+          "verseId": "6:41",
+          "patternAr": "إِن شَآءَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Her duanın zorunlu karşılanması vaadi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/829/40-41-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-041-forget-partners",
+      "verseId": "6:41",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Muhatapların ortak koştuklarını unutacağı bildirilir.",
+      "patternAr": "وَتَنسَوْنَ مَا تُشْرِكُونَ",
+      "actor": {
+        "id": "s006-addressed-40-47",
+        "labelTr": "Pasaj muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:41",
+          "6:40"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "forget-partners",
+        "labelTr": "Muhatapların ortak koştuklarını unutacağı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:40"
+      ],
+      "scopeTr": "Sıkıntı bağlamı; kalıcı tövbe zorunlu sonuç değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/829/40-41-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-042-sent",
+      "verseId": "6:42",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah'ın daha önceki ümmetlere elçiler gönderdiği bildirilir.",
+      "patternAr": "وَلَقَدْ أَرْسَلْنَآ إِلَىٰٓ أُمَمٍ مِّن قَبْلِكَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:42"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "sent",
+        "labelTr": "Allah'ın daha önceki ümmetlere elçiler gönderdiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tekil toplum kimliği verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-042-hardship",
+      "verseId": "6:42",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Önceki ümmetler yalvarıp yönelsinler diye darlık ve sıkıntıya uğratılmıştır.",
+      "patternAr": "فَأَخَذْنَٰهُم بِٱلْبَأْسَآءِ وَٱلضَّرَّآءِ لَعَلَّهُمْ يَتَضَرَّعُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:42"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "hardship",
+        "labelTr": "Önceki ümmetler yalvarıp yönelsinler diye darlık ve sıkıntıya uğratılmıştır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Yalvarıp yönelmeleri",
+          "verseId": "6:42",
+          "patternAr": "لَعَلَّهُمْ يَتَضَرَّعُونَ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli anlatı amacı; her hastalık için ahlâkî teşhis değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-043-not-humble",
+      "verseId": "6:43",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Azap geldiğinde yalvarmamaları kınayıcı soruyla dile getirilir.",
+      "patternAr": "فَلَوْلَآ إِذْ جَآءَهُم بَأْسُنَا تَضَرَّعُوا۟",
+      "actor": {
+        "id": "s006-earlier-communities",
+        "labelTr": "Anlatılan önceki ümmetler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:43",
+          "6:42"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "not-humble",
+        "labelTr": "Azap geldiğinde yalvarmamaları kınayıcı soruyla dile getirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:42"
+      ],
+      "scopeTr": "42'de amaçlanan tepkinin gerçekleşmediği sahne.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-043-hard-hearts",
+      "verseId": "6:43",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Önceki toplulukların kalplerinin katılaştığı bildirilir.",
+      "patternAr": "وَلَٰكِن قَسَتْ قُلُوبُهُمْ",
+      "actor": {
+        "id": "s006-earlier-communities",
+        "labelTr": "Anlatılan önceki ümmetler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:43",
+          "6:42"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "hard-hearts",
+        "labelTr": "Önceki toplulukların kalplerinin katılaştığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:42"
+      ],
+      "scopeTr": "Belirli tarihî anlatı, herkes için psikolojik teşhis değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-043-adorn",
+      "verseId": "6:43",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Şeytanın onların yaptıklarını cazip gösterdiği bildirilir.",
+      "patternAr": "وَزَيَّنَ لَهُمُ ٱلشَّيْطَٰنُ مَا كَانُوا۟ يَعْمَلُونَ",
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:43",
+          "6:42"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "adorn",
+        "labelTr": "Şeytanın onların yaptıklarını cazip gösterdiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:42"
+      ],
+      "scopeTr": "İnsanların sorumluluğunu kaldıran önerme değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-044-open",
+      "verseId": "6:44",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Topluluklar uyarıları unutunca üzerlerine her şeyin kapıları açılmıştır.",
+      "patternAr": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦ فَتَحْنَا عَلَيْهِمْ أَبْوَٰبَ كُلِّ شَىْءٍ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:44"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "open",
+        "labelTr": "Topluluklar uyarıları unutunca üzerlerine her şeyin kapıları açılmıştır."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Hatırlatılanı unutmaları",
+          "verseId": "6:44",
+          "patternAr": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bolluk belirli anlatıda sınama; bütün nimetler ceza delili değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-044-seize",
+      "verseId": "6:44",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Verilenlerle sevindikleri sırada ansızın yakalanmışlardır.",
+      "patternAr": "حَتَّىٰٓ إِذَا فَرِحُوا۟ بِمَآ أُوتُوٓا۟ أَخَذْنَٰهُم بَغْتَةً",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:44",
+          "6:42",
+          "6:43"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "seize",
+        "labelTr": "Verilenlerle sevindikleri sırada ansızın yakalanmışlardır."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Verilenlere sevinmeleri",
+          "verseId": "6:44",
+          "patternAr": "إِذَا فَرِحُوا۟ بِمَآ أُوتُوٓا۟"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:42",
+        "6:43"
+      ],
+      "scopeTr": "42–44 uyarıyı unutma bağlamı; her sevinç suç değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-044-despair",
+      "verseId": "6:44",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Ansızın yakalananların ümitlerini yitirdiği bildirilir.",
+      "patternAr": "فَإِذَا هُم مُّبْلِسُونَ",
+      "actor": {
+        "id": "s006-earlier-communities",
+        "labelTr": "Anlatılan önceki ümmetler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:44"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "despair",
+        "labelTr": "Ansızın yakalananların ümitlerini yitirdiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yakalanmanın ardından gelen anlatı sonucu.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-045-end",
+      "verseId": "6:45",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Zulmeden topluluğun sonunun getirildiği bildirilir.",
+      "patternAr": "فَقُطِعَ دَابِرُ ٱلْقَوْمِ ٱلَّذِينَ ظَلَمُوا۟",
+      "actor": {
+        "id": "s006-earlier-communities",
+        "labelTr": "Anlatılan önceki ümmetler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:45",
+          "6:44"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "end",
+        "labelTr": "Zulmeden topluluğun sonunun getirildiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:44"
+      ],
+      "scopeTr": "44'teki topluluk; insanlara cezalandırma yetkisi veren hüküm değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-045-praise",
+      "verseId": "6:45",
+      "familyIds": [
+        "s006-response-mercy",
+        "s001-foundation"
+      ],
+      "statementTr": "Hamd âlemlerin Rabbi Allah'a aittir.",
+      "patternAr": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:45"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "praise",
+        "labelTr": "Hamd âlemlerin Rabbi Allah'a aittir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki anlatıyı izleyen hamd; insan şiddetine onay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-046-restore-question",
+      "verseId": "6:46",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah işitme ve görmeyi alıp kalpleri mühürlese bunları başka hangi ilâhın geri vereceği sorulur.",
+      "patternAr": "قُلْ أَرَءَيْتُمْ إِنْ أَخَذَ ٱللَّهُ سَمْعَكُمْ وَأَبْصَٰرَكُمْ وَخَتَمَ عَلَىٰ قُلُوبِكُم مَّنْ إِلَٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِهِ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:46"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "restore-question",
+        "labelTr": "Allah işitme ve görmeyi alıp kalpleri mühürlese bunları başka hangi ilâhın geri vereceği sorulur."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [
+        {
+          "labelTr": "Duyuların alınması ve kalplerin mühürlenmesi",
+          "verseId": "6:46",
+          "patternAr": "إِنْ أَخَذَ ٱللَّهُ سَمْعَكُمْ وَأَبْصَٰرَكُمْ وَخَتَمَ عَلَىٰ قُلُوبِكُم"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Varsayımsal kudret sorgusu; engellilik hakkında sebep isnadı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/835/46-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-046-explain",
+      "verseId": "6:46",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Ayetlerin çeşitli biçimlerde açıklanışına bakılması istenir.",
+      "patternAr": "ٱنظُرْ كَيْفَ نُصَرِّفُ ٱلْـَٔايَٰتِ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:46"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "explain",
+        "labelTr": "Ayetlerin çeşitli biçimlerde açıklanışına bakılması istenir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî hitap delillerin sunuluşuna dikkat çeker.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/835/46-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-046-turn",
+      "verseId": "6:46",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Muhaliflerin buna rağmen yüz çevirdikleri bildirilir.",
+      "patternAr": "ثُمَّ هُمْ يَصْدِفُونَ",
+      "actor": {
+        "id": "s006-addressed-40-47",
+        "labelTr": "Pasaj muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:46"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "turn",
+        "labelTr": "Muhaliflerin buna rağmen yüz çevirdikleri bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Delillerin açıklanmasına karşıt tepki.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/835/46-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-047-destruction-question",
+      "verseId": "6:47",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Allah'ın azabı ansızın veya açıkça gelse zalim topluluktan başkasının helâk olup olmayacağı sorulur.",
+      "patternAr": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ بَغْتَةً أَوْ جَهْرَةً هَلْ يُهْلَكُ إِلَّا ٱلْقَوْمُ ٱلظَّٰلِمُونَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:47"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "destruction-question",
+        "labelTr": "Allah'ın azabı ansızın veya açıkça gelse zalim topluluktan başkasının helâk olup olmayacağı sorulur."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [
+        {
+          "labelTr": "Azabın ansızın veya açıkça gelmesi",
+          "verseId": "6:47",
+          "patternAr": "إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ بَغْتَةً أَوْ جَهْرَةً"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Zulmeden topluluk",
+          "verseId": "6:47",
+          "patternAr": "إِلَّا ٱلْقَوْمُ ٱلظَّٰلِمُونَ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî azap faraziyesi; her afetin kurbanları hakkında yargı değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/835/46-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-048-mission",
+      "verseId": "6:48",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Elçiler müjdeleyici ve uyarıcı olarak gönderilir.",
+      "patternAr": "وَمَا نُرْسِلُ ٱلْمُرْسَلِينَ إِلَّا مُبَشِّرِينَ وَمُنذِرِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:48"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "mission",
+        "labelTr": "Elçiler müjdeleyici ve uyarıcı olarak gönderilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Müjdeleyici ve uyarıcı olmak",
+          "verseId": "6:48",
+          "patternAr": "إِلَّا مُبَشِّرِينَ وَمُنذِرِينَ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gönderiliş görevi; diğer faaliyetlerin tamamını dışlayan liste değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-048-no-fear",
+      "verseId": "6:48",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "İman edip ıslah olanlara korku ve üzüntü bulunmadığı bildirilir.",
+      "patternAr": "فَمَنْ ءَامَنَ وَأَصْلَحَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "actor": {
+        "id": "s006-generic-person",
+        "labelTr": "İlgili nitelikteki kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:48"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "no-fear",
+        "labelTr": "İman edip ıslah olanlara korku ve üzüntü bulunmadığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "İman ve ıslah",
+          "verseId": "6:48",
+          "patternAr": "فَمَنْ ءَامَنَ وَأَصْلَحَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İman ve ıslah birlikte; dünyevî bütün duyguların yokluğu vaadi değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-049-punishment",
+      "verseId": "6:49",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Ayetleri yalanlayanlara yoldan çıkmaları sebebiyle azap dokunacağı bildirilir.",
+      "patternAr": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا يَمَسُّهُمُ ٱلْعَذَابُ بِمَا كَانُوا۟ يَفْسُقُونَ",
+      "actor": {
+        "id": "s006-deniers-33-39",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:49"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "punishment",
+        "labelTr": "Ayetleri yalanlayanlara yoldan çıkmaları sebebiyle azap dokunacağı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yalanlayanlar ve fısk gerekçesi birlikte; her günahı aynı sonuca indirgemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-050-no-treasures",
+      "verseId": "6:50",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygamber Allah'ın hazinelerinin kendisinde olduğunu söylemediğini bildirir.",
+      "patternAr": "قُل لَّآ أَقُولُ لَكُمْ عِندِى خَزَآئِنُ ٱللَّهِ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "no-treasures",
+        "labelTr": "Peygamber Allah'ın hazinelerinin kendisinde olduğunu söylemediğini bildirir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bağımsız tasarruf iddiası reddedilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-050-no-unseen",
+      "verseId": "6:50",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygamber gaybı bilmediğini bildirir.",
+      "patternAr": "وَلَآ أَعْلَمُ ٱلْغَيْبَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "no-unseen",
+        "labelTr": "Peygamber gaybı bilmediğini bildirir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bağımsız gayb bilgisi iddiası; vahiy ile bildirilenleri reddetmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-050-no-angel",
+      "verseId": "6:50",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygamber melek olduğunu söylemediğini bildirir.",
+      "patternAr": "وَلَآ أَقُولُ لَكُمْ إِنِّى مَلَكٌ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "no-angel",
+        "labelTr": "Peygamber melek olduğunu söylemediğini bildirir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Peygamberlik ile melek olma iddiası ayrıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-050-follow-revelation",
+      "verseId": "6:50",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygamber yalnız kendisine vahyedilene uyduğunu bildirir.",
+      "patternAr": "إِنْ أَتَّبِعُ إِلَّا مَا يُوحَىٰٓ إِلَىَّ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "follow-revelation",
+        "labelTr": "Peygamber yalnız kendisine vahyedilene uyduğunu bildirir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Kendisine vahyedilen",
+          "verseId": "6:50",
+          "patternAr": "إِلَّا مَا يُوحَىٰٓ إِلَىَّ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Elçilik cevabındaki hasır; önceki retlerle okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-050-seeing-question",
+      "verseId": "6:50",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Kör ile görenin eşit olup olmadığı sorulur.",
+      "patternAr": "قُلْ هَلْ يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "seeing-question",
+        "labelTr": "Kör ile görenin eşit olup olmadığı sorulur."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bağlamsal benzetme; fiziksel engeli ahlâkî kusur yapmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-050-reflect",
+      "verseId": "6:50",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Muhataplar düşünmeye çağrılır.",
+      "patternAr": "أَفَلَا تَتَفَكَّرُونَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "reflect",
+        "labelTr": "Muhataplar düşünmeye çağrılır."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki karşılaştırma üzerine düşünmeye davet.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-051-warn",
+      "verseId": "6:51",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Rablerine toplanmaktan korkanları vahiy ile uyarması peygambere emredilir.",
+      "patternAr": "وَأَنذِرْ بِهِ ٱلَّذِينَ يَخَافُونَ أَن يُحْشَرُوٓا۟ إِلَىٰ رَبِّهِمْ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:51",
+          "6:50"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "warn",
+        "labelTr": "Rablerine toplanmaktan korkanları vahiy ile uyarması peygambere emredilir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Takvâya yönelmeleri",
+          "verseId": "6:51",
+          "patternAr": "لَّعَلَّهُمْ يَتَّقُونَ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:50"
+      ],
+      "scopeTr": "Bu özel muhatap tanımı diğer uyarı ayetlerini iptal etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-051-no-protector",
+      "verseId": "6:51",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Anılanların Allah dışında velî ve şefaatçisi olmadığı bildirilir.",
+      "patternAr": "لَيْسَ لَهُم مِّن دُونِهِۦ وَلِىٌّ وَلَا شَفِيعٌ",
+      "actor": {
+        "id": "s006-generic-person",
+        "labelTr": "İlgili nitelikteki kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:51"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "no-protector",
+        "labelTr": "Anılanların Allah dışında velî ve şefaatçisi olmadığı bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bağımsız yetki reddi; diğer ayetlerdeki izin kayıtlarını iptal etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-052-do-not-expel",
+      "verseId": "6:52",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Rablerinin rızasını isteyerek sabah akşam dua edenleri kovmaması peygambere emredilir.",
+      "patternAr": "وَلَا تَطْرُدِ ٱلَّذِينَ يَدْعُونَ رَبَّهُم بِٱلْغَدَوٰةِ وَٱلْعَشِىِّ يُرِيدُونَ وَجْهَهُۥ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:52"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "do-not-expel",
+        "labelTr": "Rablerinin rızasını isteyerek sabah akşam dua edenleri kovmaması peygambere emredilir."
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Muhatap niteliği ve maksat birlikte; rivayetin tarihsel kesinliği iddia edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/841/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-052-their-account",
+      "verseId": "6:52",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Onların hesabından peygambere sorumluluk olmadığı bildirilir.",
+      "patternAr": "مَا عَلَيْكَ مِنْ حِسَابِهِم مِّن شَىْءٍ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:52"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "their-account",
+        "labelTr": "Onların hesabından peygambere sorumluluk olmadığı bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ağırlıklı gönderge dua edenler; müşrikler ve maişet yorumu da kayıtta korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/841/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-052-your-account",
+      "verseId": "6:52",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Peygamberin hesabından onlara sorumluluk olmadığı bildirilir.",
+      "patternAr": "وَمَا مِنْ حِسَابِكَ عَلَيْهِم مِّن شَىْءٍ",
+      "actor": {
+        "id": "s006-praying-believers",
+        "labelTr": "Rablerine yönelen müminler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:52"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "your-account",
+        "labelTr": "Peygamberin hesabından onlara sorumluluk olmadığı bildirilir."
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Her türlü toplumsal sorumluluğu reddetmez; zamir alternatifi korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/841/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-052-wrong-expel",
+      "verseId": "6:52",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Onları kovmanın peygamberi zalimlerden kılacağı uyarısı yapılır.",
+      "patternAr": "فَتَطْرُدَهُمْ فَتَكُونَ مِنَ ٱلظَّٰلِمِينَ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:52"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "wrong-expel",
+        "labelTr": "Onları kovmanın peygamberi zalimlerden kılacağı uyarısı yapılır."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Onları kovma",
+          "verseId": "6:52",
+          "patternAr": "فَتَطْرُدَهُمْ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gerçekleşmiş kovma değil, farazî sonuç.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/841/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-053-test",
+      "verseId": "6:53",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "İnsanların bir kısmının diğerleriyle sınandığı bildirilir.",
+      "patternAr": "وَكَذَٰلِكَ فَتَنَّا بَعْضَهُم بِبَعْضٍ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:53"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "test",
+        "labelTr": "İnsanların bir kısmının diğerleriyle sınandığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Toplumsal sınama; küçümseme emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-053-scorn",
+      "verseId": "6:53",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Bir grubun Allah'ın aralarından bu kişilere mi lütfettiğini sorguladığı aktarılır.",
+      "patternAr": "لِّيَقُولُوٓا۟ أَهَٰٓؤُلَآءِ مَنَّ ٱللَّهُ عَلَيْهِم مِّنۢ بَيْنِنَآ",
+      "actor": {
+        "id": "s006-53-questioners",
+        "labelTr": "Küçümseyici sorunun sahipleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:53",
+          "6:52"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "scorn",
+        "labelTr": "Bir grubun Allah'ın aralarından bu kişilere mi lütfettiğini sorguladığı aktarılır."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "s006-quoted-opponents",
+        "labelTr": "Aktarılan muhalif sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:52"
+      ],
+      "scopeTr": "Alıntı soru, Allah'ın küçümsemesi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-053-knows-thankful",
+      "verseId": "6:53",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Şükredenleri en iyi Allah'ın bildiği soru yoluyla vurgulanır.",
+      "patternAr": "أَلَيْسَ ٱللَّهُ بِأَعْلَمَ بِٱلشَّٰكِرِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:53"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "knows-thankful",
+        "labelTr": "Şükredenleri en iyi Allah'ın bildiği soru yoluyla vurgulanır."
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki toplumsal değer yargısına cevap.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-054-greet",
+      "verseId": "6:54",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Ayetlere inananlar geldiğinde peygambere onlara selâm söylemesi emredilir.",
+      "patternAr": "وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤْمِنُونَ بِـَٔايَٰتِنَا فَقُلْ سَلَٰمٌ عَلَيْكُمْ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:54"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "greet",
+        "labelTr": "Ayetlere inananlar geldiğinde peygambere onlara selâm söylemesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Ayetlere inananların gelmesi",
+          "verseId": "6:54",
+          "patternAr": "وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤْمِنُونَ بِـَٔايَٰتِنَا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Geliş şartı ve inanan muhatap korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-054-mercy",
+      "verseId": "6:54",
+      "familyIds": [
+        "s006-response-mercy",
+        "s006-opening"
+      ],
+      "statementTr": "Rablerinin rahmeti kendisine yazdığı bildirilir.",
+      "patternAr": "كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:54"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "mercy",
+        "labelTr": "Rablerinin rahmeti kendisine yazdığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tövbe ve ıslah ayrı kayıt; hesap ortadan kalkmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-054-repent-reform",
+      "verseId": "6:54",
+      "familyIds": [
+        "s006-response-mercy",
+        "eth-repentance"
+      ],
+      "statementTr": "Muhataplardan cehaletle kötülük yapıp sonra tövbe ve ıslah edenler için Allah'ın bağışlayan ve merhamet eden olduğu bildirilir.",
+      "patternAr": "أَنَّهُۥ مَنْ عَمِلَ مِنكُمْ سُوٓءًۢا بِجَهَٰلَةٍ ثُمَّ تَابَ مِنۢ بَعْدِهِۦ وَأَصْلَحَ فَأَنَّهُۥ غَفُورٌ رَّحِيمٌ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:54"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "repent-reform",
+        "labelTr": "Muhataplardan cehaletle kötülük yapıp sonra tövbe ve ıslah edenler için Allah'ın bağışlayan ve merhamet eden olduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygambere söyletilen söz"
+      },
+      "conditions": [
+        {
+          "labelTr": "Cehaletle kötülük yapma",
+          "verseId": "6:54",
+          "patternAr": "مَنْ عَمِلَ مِنكُمْ سُوٓءًۢا بِجَهَٰلَةٍ"
+        },
+        {
+          "labelTr": "Ardından tövbe ve ıslah",
+          "verseId": "6:54",
+          "patternAr": "ثُمَّ تَابَ مِنۢ بَعْدِهِۦ وَأَصْلَحَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Cehalet, tövbe ve ıslah birlikte; özel yorum ayrımı açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-055-detail",
+      "verseId": "6:55",
+      "familyIds": [
+        "s006-response-mercy"
+      ],
+      "statementTr": "Suçluların yolu belirginleşsin diye ayetler ayrıntılandırılır.",
+      "patternAr": "وَكَذَٰلِكَ نُفَصِّلُ ٱلْـَٔايَٰتِ وَلِتَسْتَبِينَ سَبِيلُ ٱلْمُجْرِمِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:55"
+        ],
+        "resolutionNoteTr": "İlgili ibare ve pasajla sınırlı rol çözümlemesi."
+      },
+      "predicate": {
+        "id": "detail",
+        "labelTr": "Suçluların yolu belirginleşsin diye ayetler ayrıntılandırılır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Suçluların yolunun belirginleşmesi",
+          "verseId": "6:55",
+          "patternAr": "وَلِتَسْتَبِينَ سَبِيلُ ٱلْمُجْرِمِينَ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Amaç kaydı; kişileri otomatik suçlu ilan etme kuralı değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s006-c-r-33-34",
+      "from": "s006-033-grief",
+      "to": "s006-034-patience-help",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Peygamberin üzüntüsü önceki elçilerin sabrı ve yardımın gelişiyle okunur.",
+      "contributionTr": "Tesellinin geçmiş örnekleri görünür.",
+      "differenceTr": "33 mevcut üzüntü, 34 geçmiş sabır ve yardım.",
+      "scopeTr": "Her olay için aynı sonuç tayin edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-35-37",
+      "from": "s006-035-hypothetical-sign",
+      "to": "s006-037-sign-power",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Mucize getirme faraziyesi Allah'ın ayet indirme kudretiyle okunur.",
+      "contributionTr": "Elçinin gücü ve ilâhî kudret ayrılır.",
+      "differenceTr": "35 faraziye, 37 kudret cevabı.",
+      "scopeTr": "Belirli mucize vaadi yoktur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-35-36",
+      "from": "s006-035-guidance-will",
+      "to": "s006-036-respond",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Toplu hidayet Allah'ın iradesine, davete cevap işitenlere bağlanır.",
+      "contributionTr": "İki düzey birlikte görünür.",
+      "differenceTr": "35 karşıolgusal, 36 kabul edenleri sınırlar.",
+      "scopeTr": "Kader-irade ihtilafının tümü çözülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-36-39",
+      "from": "s006-036-respond",
+      "to": "s006-039-darkness",
+      "type": "contrasted_with",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Davete açık işitenlerle ayetleri yalanlayanların duyusal mecazı karşılaştırılır.",
+      "contributionTr": "Kabul ve inkâr karşıtlığı görünür.",
+      "differenceTr": "36 kabul, 39 karanlıkta sağırlık ve dilsizlik imgesi.",
+      "scopeTr": "Fiziksel engellilik hakkında ahlâkî yargı yoktur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-36-38",
+      "from": "s006-036-return",
+      "to": "s006-038-gather",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Allah'a döndürülme hayvan topluluklarının Rablerine toplanmasıyla okunur.",
+      "contributionTr": "Haşir dilindeki farklı varlık kapsamları görünür.",
+      "differenceTr": "36 ölüm ve dirilme; 38 yerdeki canlılar ve kuşlar.",
+      "scopeTr": "Aynı hesap rejimi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-40-41",
+      "from": "s006-040-question",
+      "to": "s006-041-invoke",
+      "type": "explained_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Sıkıntıda kime yalvarılacağı sorusu yalnız Allah'a yöneliş cevabıyla açıklanır.",
+      "contributionTr": "Soru ve cevap söylemleri ayrılır.",
+      "differenceTr": "40 farazî soru, 41 doğrudan cevap.",
+      "scopeTr": "Giderme hükmü ayrı ve irade kayıtlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-41-43",
+      "from": "s006-041-invoke",
+      "to": "s006-043-not-humble",
+      "type": "contrasted_with",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Farazî sıkıntıda yöneliş cevabı geçmiş ümmetlerin yönelmemesini kınayan soruyla okunur.",
+      "contributionTr": "Farklı muhatap ve tepki bağlamları görülür.",
+      "differenceTr": "41 muhataplara cevap, 43 geçmiş ümmetlerin tepkisi.",
+      "scopeTr": "Aynı olayda mantıksal çelişki kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-42-43",
+      "from": "s006-042-hardship",
+      "to": "s006-043-hard-hearts",
+      "type": "contrasted_with",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Yöneliş amaçlı sıkıntı anlatısı katılaşan kalplerle karşıtlık oluşturur.",
+      "contributionTr": "Amaç ile gerçekleşen tepki ayrılır.",
+      "differenceTr": "42 amaç, 43 anlatılan tepki.",
+      "scopeTr": "Her musibetin amacı hakkında teşhis çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-44-45",
+      "from": "s006-044-seize",
+      "to": "s006-045-end",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Ansızın yakalanma anlatısının devamında zulmeden topluluğun sonu bildirilir.",
+      "contributionTr": "Anlatının sonucu belirginleşir.",
+      "differenceTr": "44 yakalanma, 45 topluluğun sonu.",
+      "scopeTr": "Başka topluluklara hüküm taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-46-40",
+      "from": "s006-046-restore-question",
+      "to": "s006-040-question",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Duyuları kimin geri vereceği ve azapta kime yalvarılacağı soruları ilâhî yetkiyi iki yönden açar.",
+      "contributionTr": "Geri verme ve yardım isteme eylemleri ayrılır.",
+      "differenceTr": "46 duyular/kalp; 40 azap/saat.",
+      "scopeTr": "Faraziyeler gerçekleşmiş olay değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-48-49",
+      "from": "s006-048-no-fear",
+      "to": "s006-049-punishment",
+      "type": "contrasted_with",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "İman ve ıslahın olumlu karşılığı yalanlayanların fısk gerekçeli azabıyla karşılaştırılır.",
+      "contributionTr": "Karşılıkların farklı muhatapları görülür.",
+      "differenceTr": "48 iman+ıslah, 49 yalanlama+fısk.",
+      "scopeTr": "Bütün ara durumlar otomatik sınıflandırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-48-51",
+      "from": "s006-048-mission",
+      "to": "s006-051-warn",
+      "type": "principle_applied_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Elçilerin uyarma görevi haşirden korkanlara vahiy ile uyarma emrinde somutlaşır.",
+      "contributionTr": "Genel görev ve belirli uygulama ayrılır.",
+      "differenceTr": "48 elçiler, 51 peygambere belirli muhatap emri.",
+      "scopeTr": "Uyarı yalnız bu muhataplarla sınırlı sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-50-37",
+      "from": "s006-050-no-treasures",
+      "to": "s006-037-sign-power",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Elçinin hazine iddiasını reddetmesi Allah'ın ayet indirme kudretiyle okunur.",
+      "contributionTr": "Elçinin bağımsız tasarrufu ve ilâhî kudret ayrılır.",
+      "differenceTr": "50 hazine iddiası, 37 ayet indirme kudreti.",
+      "scopeTr": "Hazine ve mucize aynı kavram değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-52-54",
+      "from": "s006-052-do-not-expel",
+      "to": "s006-054-greet",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Rablerine yönelenleri kovmama ile inananlara selâmla karşılık verme birbirini tamamlar.",
+      "contributionTr": "Dışlamama ve olumlu karşılama ayrı davranışlardır.",
+      "differenceTr": "52 dua/rıza niteliği, 54 gelen inananlar.",
+      "scopeTr": "Gruplar otomatik olarak özdeş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-53-54",
+      "from": "s006-053-scorn",
+      "to": "s006-054-greet",
+      "type": "contrasted_with",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Aktarılan küçümseyici soru inananları selâmla karşılama talimatıyla karşılaştırılır.",
+      "contributionTr": "Muhalif alıntı ile ilâhî talimat ayrılır.",
+      "differenceTr": "53 soru, 54 şartlı emir.",
+      "scopeTr": "Allah'a küçümseme isnat edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-12-54",
+      "from": "s006-012-mercy",
+      "to": "s006-054-mercy",
+      "type": "reformulated_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Rahmetin Allah tarafından kendisine yazılması gelen inananlara hitapta yeniden ifade edilir.",
+      "contributionTr": "Genel rahmet beyanı ile hitap bağlamı birlikte okunur.",
+      "differenceTr": "12 mülkiyet ve hesap, 54 selâm ve tövbe-ıslah.",
+      "scopeTr": "Hesap veya tövbe şartları silinmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-1-45",
+      "from": "s001-praise",
+      "to": "s006-045-praise",
+      "type": "reformulated_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Fâtiha'daki Allah'a hamd En‘âm'daki topluluk anlatısında tekrarlanır.",
+      "contributionTr": "Hamd farklı bağlamlarda görünür.",
+      "differenceTr": "Fâtiha açılış, En‘âm geçmiş topluluk anlatısıdır.",
+      "scopeTr": "İnsanların cezalandırma yetkisi çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-c-r-4-54",
+      "from": "eth-4-17-prompt-return",
+      "to": "s006-054-repent-reform",
+      "type": "complemented_by",
+      "familyId": "eth-repentance",
+      "bridgeTr": "Cehaletle kötülük sonrası tövbenin kabulü tövbe ve ıslah ile bağışlanma beyanıyla okunur.",
+      "contributionTr": "Tövbenin zaman ve ıslah nitelikleri ayrı görünür.",
+      "differenceTr": "4:17 yakın zamanda dönüş, 6:54 ıslah.",
+      "scopeTr": "Bir ayetin şartı öbürünün lafzına eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Özgün Arapça önermelerin editoryal birlikte okunması.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:36",
+      "toVerse": "6:39",
+      "reasonTr": "Fiziksel işitme engelini inkârla özdeşleştirmek mecaz kapsamını ihlal eder."
+    },
+    {
+      "fromVerse": "6:38",
+      "toVerse": "6:55",
+      "reasonTr": "Kitap ve ayetlerin açıklanması bütün bilimsel ayrıntıların metinde listelendiği sonucunu vermez."
+    },
+    {
+      "fromVerse": "6:41",
+      "toVerse": "6:42",
+      "reasonTr": "Her duanın zorunlu karşılanması veya her hastalığın suç delili olması çıkarılamaz."
+    },
+    {
+      "fromVerse": "6:44",
+      "toVerse": "6:45",
+      "reasonTr": "Bolluk tek başına bütün zenginlerin suçlu olduğu anlamına gelmez."
+    },
+    {
+      "fromVerse": "6:53",
+      "toVerse": "6:54",
+      "reasonTr": "Alıntı küçümseme Allah'ın yargısı olarak sunulamaz."
+    }
+  ]
+}

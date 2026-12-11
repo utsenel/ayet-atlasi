@@ -1,7 +1,20 @@
-# En‘âm · devam durumu
+# En‘âm 6:33–55 · editoryal inceleme
 
-11 Aralık 2026. Etkin kaynak: 6:1–12 paketi `0e326e2e6bc5f726a1a89240b5ba843053e77c2a` üzerinde CI 48802138124 ile npm test, build, Worker ve progress adımlarını geçti. Eski generated manifest 789 ayeti gösterdiğinden HEAD kaynak review manifestleri esas alınır; derleme yeniden üretir.
+11 Aralık 2026. Önceki HEAD 3af2a447979965a3d6f3db92124413393e98dfe5: CI 48805985074 test, build, Worker ve progress adımları başarılı. 1–12 için CI 48802138124 da başarılı. Generated manifest depoda eski (789); etkin review kayıtları esas alınır.
 
-Bu tur 6:13–32: 59 iç önerme, 7 dış çapa, 18 anlamsal ve 6 analitik bağ; 20 ilk inceleme kaydı, 5 açık kapsam. Dış çapalar incelenmiş ayet sayılmaz. Kaynak kontrolü 14 indekslenmiş Kur’an Yolu sayfası (17–18 portal kabuğu; doğrulanmış sayılmadı). Açık 6:20–2:146 atfı araştırma notunda korunur; denetimli atıf siciline eklenmediğinden ilişki editorial_reasoned kalır. Kaynak paketlerinde mükerrer önerme ve bağ kontrolü, iki uçlu Arapça ibare kontrolü, ikinci yön/kapsam editoryal geçişi yapıldı. Bağımsız uzman onayı yok.
+Bu paket 23 ayet, 62 önerme, 18 anlam bağı ve 6 analitik ilişki içerir; 12 ayet partial. Arapça ibareler doğrudan korpus sözcük aralıklarından alındı; kanonik 6:12, 1:2 ve 4:17 önermeleri kullanıldı. İkinci yön/kapsam geçişinde 42–43 amaç/tepki karşıtlığı, 48–51 genel görevden uygulamaya, 40–41 sorudan cevaba ve 53–54 farklı konuşmacılar ayrıldı. 6:38 kitap, 6:52 zamirler ve 6:54 cehalet yorumu tek görüşe indirgenmedi.
 
-Sonraki tur önce bu commit'in CI sonucunu kontrol et; hata varsa düzelt. Sonra **6:33** itibarıyla 33–55 araştırma checkpoint'ini kullan; önceki 1–12 ve 13–32 manifestlerini tekrar üretme. Eski RESEARCH dosyaları tarihsel taslaktır. GitHub tek kalıcı kaynak; canlı Sites yazma/yayın erişimi bu tur mevcut değil. CI derlenmiş snapshot ve sûreler arası grafı üretir, kaynak içindeki eski generated kopyalar elle değiştirilmedi.
+## Kur’an Yolu erişilen indeksli metinler
+- 33: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/822/33-ayet-tefsiri — Peygamberin üzüntüsü ve teselli; Şuarâ 26:3 atfı.
+- 35, 36: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/824/35-36-ayet-tefsiri — Elçinin sınırlı yetkisi; iradeye dayalı kabul ve ölüm benzetmesi (portal indeksindeki 35–36 açıklaması da okundu).
+- 38: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/827/38-ayet-tefsiri — Canlı toplulukları; kitap için alternatif yorumlar önceki checkpoint'te kayıtlı.
+- 39, 43: https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-36/diyanet-isleri-baskanligi-meali-1 — 39'da mecaz ve irade; 43'te katılaşma ve şeytanın süslemesi.
+- 40, 41: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/829/40-41-ayet-tefsiri — Olağanüstü sıkıntıda yöneliş ve giderme yetkisi; olağan tedbirler dışlanmaz.
+- 44, 45: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/833/44-45-ayet-tefsiri — Bollukla sınanma ve zulmeden topluluğun sonu; A‘râf 7:182 atfı.
+- 46, 47: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/835/46-47-ayet-tefsiri — İlâhî kudretin soru yoluyla hatırlatılması.
+- 52: https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/841/52-ayet-tefsiri — Nüzul rivayeti tartışmalı; müminlere gönderim ağırlıklı, müşrikler görüşü ve hesap/rızık yorumu da var.
+
+33'te 26:3, 44–45'te 7:182, 46'da 23:84–89, 39'da 10:44, 43'te 17:67/29:65/31:32 açık atıfları görüldü. Bunlar atıf siciline henüz taşınmadı; etkin bağlar editorial_reasoned. 50, 53, 54, 42 özel sayfaları portal kabuğu veya okunamayan sonuç verdi; önceki checkpoint kayıtları ayrı, yeni kaynak kontrolü iddia edilmedi. Bağımsız uzman onayı yok.
+
+## Sonraki iş
+6:56 itibarıyla RESEARCH_056_110.md checkpoint'inden ilerle; önce bu commit CI sonucunu kontrol et. 6:50–11:31 ve 6:52–18:28 adayları açık kapsam turuna kalır. 6:33–55 tekrar üretilmez. Canlı Site yayın erişimi mevcut değil; GitHub kaynak ve CI üzerinden devam. Derlenmiş dosyalar elle değiştirilmez.
