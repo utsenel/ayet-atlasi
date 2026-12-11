@@ -1,0 +1,1152 @@
+{
+  "metadata": {
+    "id": "surah-006-a-001-012",
+    "surahId": 6,
+    "range": [
+      1,
+      12
+    ],
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "noteTr": "Kurtarma çalışma paketi; üretim derleyicisi ve tam kapsam incelemesi henüz yapılmadı. 6:1 ve 6:12 mevcut önermeleri aşağıdaki devir kaydında yeniden kullanılmalıdır."
+  },
+  "families": [
+    {
+      "id": "s006-opening",
+      "titleTr": "En‘âm: yaratma, hakka tepki ve hesap",
+      "questionTr": "Yaratma, inkârcıların tepkileri ve akıbet nasıl ayrı önermelerle okunur?",
+      "summaryTr": "İlk pasajda Allah'ın yaratması, bilmesi, rahmeti, muhaliflerin tepkileri ve tarihsel uyarılar bağlamları korunarak incelenir.",
+      "searchTermsTr": [
+        "yaratma",
+        "ecel",
+        "hak",
+        "alay",
+        "melek",
+        "rahmet"
+      ],
+      "mainVerseIds": [
+        "6:1",
+        "6:2",
+        "6:3",
+        "6:4",
+        "6:5",
+        "6:6",
+        "6:7",
+        "6:8",
+        "6:9",
+        "6:10",
+        "6:11",
+        "6:12"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s006-001-equal",
+      "verseId": "6:1",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "İnkâr edenlerin rablerine denk tuttukları bildirilir.",
+      "patternAr": "ثُمَّ ٱلَّذِينَ كَفَرُوا۟ بِرَبِّهِمْ يَعْدِلُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkâr edenler",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "equal",
+        "labelTr": "İnkâr edenlerin rablerine denk tuttukları bildirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnkârcıların tutumu aktarılır; denk tutulan nesne bu ibarede açık isimle verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/790/1-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-002-clay",
+      "verseId": "6:2",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Allah muhatapların yaratılışını balçıkla ilişkilendirir.",
+      "patternAr": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "clay",
+        "labelTr": "Allah muhatapların yaratılışını balçıkla ilişkilendirir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bireysel biyolojik gelişimin bütün aşamaları bu ibareden çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-002-term",
+      "verseId": "6:2",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Allah'ın bir ecel belirlediği bildirilir.",
+      "patternAr": "ثُمَّ قَضَىٰٓ أَجَلًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "term",
+        "labelTr": "Allah'ın bir ecel belirlediği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlk ecelin kesin türü için kaynak açıklaması açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-002-appointed",
+      "verseId": "6:2",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Belirlenmiş başka bir ecelin O'nun katında olduğu ifade edilir.",
+      "patternAr": "وَأَجَلٌ مُّسَمًّى عِندَهُۥ",
+      "actor": {
+        "id": "appointed_term",
+        "labelTr": "Belirlenmiş ecel",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "appointed",
+        "labelTr": "Belirlenmiş başka bir ecelin O'nun katında olduğu ifade edilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İki ecelin ayrımına dair özel tefsir kontrolü henüz eksik.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-002-doubt",
+      "verseId": "6:2",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Muhatapların buna rağmen kuşku duyduğu bildirilir.",
+      "patternAr": "ثُمَّ أَنتُمْ تَمْتَرُونَ",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Muhataplar",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "doubt",
+        "labelTr": "Muhatapların buna rağmen kuşku duyduğu bildirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kuşkunun nesnesini metinde olmayan tek bir açıklamaya indirgeme.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-003-divine",
+      "verseId": "6:3",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Göklerde ve yerde Allah oluşu bildirilir.",
+      "patternAr": "وَهُوَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ وَفِى ٱلْأَرْضِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "divine",
+        "labelTr": "Göklerde ve yerde Allah oluşu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Mekânsal yerleşim veya fiziksel yayılma çıkarımı yapılmaz; özel tefsir kontrolü açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-003-secret",
+      "verseId": "6:3",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Allah muhatapların gizli ve açık olanlarını bilir.",
+      "patternAr": "يَعْلَمُ سِرَّكُمْ وَجَهْرَكُمْ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "secret",
+        "labelTr": "Allah muhatapların gizli ve açık olanlarını bilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gizli ve açık olanlar bu hitabın kapsamıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-003-deeds",
+      "verseId": "6:3",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Allah muhatapların kazandıklarını bilir.",
+      "patternAr": "وَيَعْلَمُ مَا تَكْسِبُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "deeds",
+        "labelTr": "Allah muhatapların kazandıklarını bilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bilme yargısı tek başına beşerî fiillerin zorunluluğu hakkında hüküm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-004-turn",
+      "verseId": "6:4",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Anılan grup rablerinin ayetleri geldiğinde onlardan yüz çevirir.",
+      "patternAr": "وَمَا تَأْتِيهِم مِّنْ ءَايَةٍ مِّنْ ءَايَٰتِ رَبِّهِمْ إِلَّا كَانُوا۟ عَنْهَا مُعْرِضِينَ",
+      "actor": {
+        "id": "rejecting_group",
+        "labelTr": "Yüz çeviren grup",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "turn",
+        "labelTr": "Anılan grup rablerinin ayetleri geldiğinde onlardan yüz çevirir."
+      },
+      "polarity": "unmarked",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:5"
+      ],
+      "scopeTr": "Olumsuzluk-istisna yapısı tekrarlanan tutumu vurgular; tüm insanlara genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/793/4-5-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-005-deny",
+      "verseId": "6:5",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Hak kendilerine geldiğinde anılan grup onu yalanlamıştır.",
+      "patternAr": "فَقَدْ كَذَّبُوا۟ بِٱلْحَقِّ لَمَّا جَآءَهُمْ",
+      "actor": {
+        "id": "rejecting_group",
+        "labelTr": "Yüz çeviren grup",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "deny",
+        "labelTr": "Hak kendilerine geldiğinde anılan grup onu yalanlamıştır."
+      },
+      "polarity": "unmarked",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:4"
+      ],
+      "scopeTr": "Zaman kaydı korunur; 4. ayetteki grubun bağlamında okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/793/4-5-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-005-news",
+      "verseId": "6:5",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Alay ettikleri şeyin haberlerinin onlara geleceği bildirilir.",
+      "patternAr": "فَسَوْفَ يَأْتِيهِمْ أَنۢبَٰٓؤُا۟ مَا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+      "actor": {
+        "id": "news_of_mockery",
+        "labelTr": "Alay edilen şeyin haberleri",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "news",
+        "labelTr": "Alay ettikleri şeyin haberlerinin onlara geleceği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:4"
+      ],
+      "scopeTr": "Gelecekteki bildirimin zamanını veya ayrıntısını bu ibare belirlemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/793/4-5-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-006-power",
+      "verseId": "6:6",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Önceki nesillere mevcut muhataplara verilmeyen imkânlar verilmiştir.",
+      "patternAr": "مَّكَّنَّٰهُمْ فِى ٱلْأَرْضِ مَا لَمْ نُمَكِّن لَّكُمْ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "power",
+        "labelTr": "Önceki nesillere mevcut muhataplara verilmeyen imkânlar verilmiştir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli geçmiş nesiller hakkında karşılaştırma yapılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/795/6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-006-rain",
+      "verseId": "6:6",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Önceki nesillere bol yağış gönderildiği bildirilir.",
+      "patternAr": "وَأَرْسَلْنَا ٱلسَّمَآءَ عَلَيْهِم مِّدْرَارًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "rain",
+        "labelTr": "Önceki nesillere bol yağış gönderildiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Nimetin bolluğu tek başına ahlâkî onay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/795/6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-006-rivers",
+      "verseId": "6:6",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Önceki nesillerin altlarından ırmaklar akıtıldığı bildirilir.",
+      "patternAr": "وَجَعَلْنَا ٱلْأَنْهَٰرَ تَجْرِى مِن تَحْتِهِمْ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "rivers",
+        "labelTr": "Önceki nesillerin altlarından ırmaklar akıtıldığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Anlatının nimet bağlamı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/795/6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-006-destroy",
+      "verseId": "6:6",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Anlatılan geçmiş nesiller günahları sebebiyle helâk edilmiştir.",
+      "patternAr": "فَأَهْلَكْنَٰهُم بِذُنُوبِهِمْ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "destroy",
+        "labelTr": "Anlatılan geçmiş nesiller günahları sebebiyle helâk edilmiştir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli anlatıdaki neden; güncel afetlerin sebebi hakkında genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/795/6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-006-replace",
+      "verseId": "6:6",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Helâk edilenlerin ardından başka nesiller meydana getirilmiştir.",
+      "patternAr": "وَأَنشَأْنَا مِنۢ بَعْدِهِمْ قَرْنًا ءَاخَرِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "replace",
+        "labelTr": "Helâk edilenlerin ardından başka nesiller meydana getirilmiştir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yeni nesiller öncekilerle özdeş değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/795/6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-007-counterfactual",
+      "verseId": "6:7",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Yazılı kitap indirilip elle dokunulsa bile anılan inkârcıların büyü diyecekleri bildirilir.",
+      "patternAr": "وَلَوْ نَزَّلْنَا عَلَيْكَ كِتَٰبًا فِى قِرْطَاسٍ فَلَمَسُوهُ بِأَيْدِيهِمْ لَقَالَ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ هَٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkâr edenler",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "counterfactual",
+        "labelTr": "Yazılı kitap indirilip elle dokunulsa bile anılan inkârcıların büyü diyecekleri bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Karşıolgusal anlatımdır; büyü iddiası ilâhî onay veya gerçekleşen olay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/796/7-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-008-request",
+      "verseId": "6:8",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Muhaliflerin peygambere melek indirilmesini istedikleri aktarılır.",
+      "patternAr": "لَوْلَآ أُنزِلَ عَلَيْهِ مَلَكٌ",
+      "actor": {
+        "id": "opponents",
+        "labelTr": "Muhalifler",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "request",
+        "labelTr": "Muhaliflerin peygambere melek indirilmesini istedikleri aktarılır."
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "speaker": {
+        "id": "opponents",
+        "labelTr": "Muhaliflerin aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:9"
+      ],
+      "scopeTr": "Talep muhaliflere aittir; ilâhî emir veya gerçekleşen iniş değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-008-decision",
+      "verseId": "6:8",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Melek indirilmesi varsayımında işin karara bağlanacağı bildirilir.",
+      "patternAr": "وَلَوْ أَنزَلْنَا مَلَكًا لَّقُضِىَ ٱلْأَمْرُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "decision",
+        "labelTr": "Melek indirilmesi varsayımında işin karara bağlanacağı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:9"
+      ],
+      "scopeTr": "Varsayımsal şart korunur; karara bağlanan işin ayrıntısı açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-008-respite",
+      "verseId": "6:8",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Bu varsayımda onlara mühlet verilmeyeceği bildirilir.",
+      "patternAr": "ثُمَّ لَا يُنظَرُونَ",
+      "actor": {
+        "id": "opponents",
+        "labelTr": "Muhalifler",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "respite",
+        "labelTr": "Bu varsayımda onlara mühlet verilmeyeceği bildirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "conditional",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:9"
+      ],
+      "scopeTr": "8. ayetin melek indirilmesi şartından koparılamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-009-human",
+      "verseId": "6:9",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Elçinin melek kılınması varsayımında erkek insan suretinde kılınacağı bildirilir.",
+      "patternAr": "وَلَوْ جَعَلْنَٰهُ مَلَكًا لَّجَعَلْنَٰهُ رَجُلًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "human",
+        "labelTr": "Elçinin melek kılınması varsayımında erkek insan suretinde kılınacağı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:8"
+      ],
+      "scopeTr": "Varsayım gerçekleşmiş elçi değişimi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-009-confusion",
+      "verseId": "6:9",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Bu varsayımda onların karıştırdıkları şeyin kendilerine karışık kılınacağı ifade edilir.",
+      "patternAr": "وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "confusion",
+        "labelTr": "Bu varsayımda onların karıştırdıkları şeyin kendilerine karışık kılınacağı ifade edilir."
+      },
+      "polarity": "positive",
+      "modality": "conditional",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:8"
+      ],
+      "scopeTr": "Gönderge ve karıştırma kapsamı için tefsir ayrıntısı açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-010-mocked",
+      "verseId": "6:10",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Daha önceki elçilerle de alay edildiği bildirilir.",
+      "patternAr": "وَلَقَدِ ٱسْتُهْزِئَ بِرُسُلٍ مِّن قَبْلِكَ",
+      "actor": {
+        "id": "previous_messengers",
+        "labelTr": "Önceki elçiler",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "mocked",
+        "labelTr": "Daha önceki elçilerle de alay edildiği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki elçilerin her biri hakkında aynı tarihsel ayrıntı kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-010-encompassed",
+      "verseId": "6:10",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Alay edenleri alay ettikleri şeyin kuşattığı bildirilir.",
+      "patternAr": "فَحَاقَ بِٱلَّذِينَ سَخِرُوا۟ مِنْهُم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+      "actor": {
+        "id": "mockers",
+        "labelTr": "Alay edenler",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "encompassed",
+        "labelTr": "Alay edenleri alay ettikleri şeyin kuşattığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Anlatılan önceki gruplara ilişkin sonuçtur; güncel kişilere kesin hüküm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-011-travel",
+      "verseId": "6:11",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Muhataplara yeryüzünde dolaşmaları söylenir.",
+      "patternAr": "سِيرُوا۟ فِى ٱلْأَرْضِ",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Muhataplar",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "travel",
+        "labelTr": "Muhataplara yeryüzünde dolaşmaları söylenir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İzleyen gözlem buyruğu ile birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-011-observe",
+      "verseId": "6:11",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Yalanlayanların akıbetine bakmaları istenir.",
+      "patternAr": "ثُمَّ ٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Muhataplar",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "observe",
+        "labelTr": "Yalanlayanların akıbetine bakmaları istenir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gözlem çağrısı tarihsel anlatının bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-012-question",
+      "verseId": "6:12",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Peygambere göklerde ve yerde olanların kime ait olduğunu sorması emredilir.",
+      "patternAr": "قُل لِّمَن مَّا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "actor": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "question",
+        "labelTr": "Peygambere göklerde ve yerde olanların kime ait olduğunu sorması emredilir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru ile izleyen cevap ayrı söylem işlevleridir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-012-ownership",
+      "verseId": "6:12",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Peygambere bunların Allah'a ait olduğunu söylemesi emredilir.",
+      "patternAr": "قُل لِّلَّهِ",
+      "actor": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "ownership",
+        "labelTr": "Peygambere bunların Allah'a ait olduğunu söylemesi emredilir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Aidiyetin nesnesi önceki soru bağlamından alınır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-012-mercy",
+      "verseId": "6:12",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Allah'ın rahmeti kendisine yazdığı bildirilir.",
+      "patternAr": "كَتَبَ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "mercy",
+        "labelTr": "Allah'ın rahmeti kendisine yazdığı bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu beyan izleyen hesap ve toplanma yargısını kaldırmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-012-loss",
+      "verseId": "6:12",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Kendilerini kayba uğratanların iman etmedikleri bildirilir.",
+      "patternAr": "ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُمْ فَهُمْ لَا يُؤْمِنُونَ",
+      "actor": {
+        "id": "self_losing_group",
+        "labelTr": "Kendilerini kayba uğratanlar",
+        "resolution": "contextual"
+      },
+      "predicate": {
+        "id": "loss",
+        "labelTr": "Kendilerini kayba uğratanların iman etmedikleri bildirilir."
+      },
+      "polarity": "unmarked",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirtilen grup hakkındaki yargı bütün insanların durumunu ifade etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s006-r-4-5",
+      "from": "s006-004-turn",
+      "to": "s006-005-deny",
+      "type": "specified_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Yüz çevirme tutumu hak geldiğinde onu yalanlama davranışıyla belirginleşir.",
+      "contributionTr": "Ayet karşısındaki genel tutum ile hakka verilen somut tepki birlikte görülebilir.",
+      "differenceTr": "4. ayet tekrar eden yüz çevirme, 5. ayet gerçekleşmiş yalanlama bildirir.",
+      "scopeTr": "İki davranış her bağlamda özdeş değildir; aynı pasajdaki grup ile sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermeler üzerinden editoryal bağ; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-r-8-9",
+      "from": "s006-008-request",
+      "to": "s006-009-human",
+      "type": "explained_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Melek indirilmesi talebi, melek elçi varsayımında insan görünümüne ilişkin cevapla okunur.",
+      "contributionTr": "Talep ile varsayılan çözümün görünüm bakımından sınırı anlaşılır.",
+      "differenceTr": "8. ayette muhaliflerin talebi, 9. ayette ilâhî karşıolgusal açıklama bulunur.",
+      "scopeTr": "Meleğin fiilen indirildiği veya elçinin değiştirildiği ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermeler üzerinden editoryal bağ; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-r-5-10",
+      "from": "s006-005-news",
+      "to": "s006-010-encompassed",
+      "type": "illustrated_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Alay edilen şeyin haberlerinin geleceği uyarısı geçmiş alaycıların akıbetiyle örneklenir.",
+      "contributionTr": "Geleceğe dönük uyarının geçmiş anlatıdaki karşılığı görülebilir.",
+      "differenceTr": "5. ayet mevcut gruba yönelik gelecek bildirimi, 10. ayet önceki elçilerin alaycıları hakkındadır.",
+      "scopeTr": "Her iki grup özdeş değildir; gelecekteki olayın ayrıntısı geçmişten kopyalanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermeler üzerinden editoryal bağ; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-r-10-11",
+      "from": "s006-010-encompassed",
+      "to": "s006-011-observe",
+      "type": "complemented_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Önceki alaycıların akıbetinin anlatılması, yalanlayanların akıbetini gözlemleme çağrısıyla birlikte okunur.",
+      "contributionTr": "Anlatı ile muhataba yöneltilen araştırıcı gözlem buyruğu birbirini tamamlar.",
+      "differenceTr": "10. ayet tarihsel sonuç bildirirken 11. ayet bir emir içerir.",
+      "scopeTr": "Her yalanlayanın her zaman aynı akıbete uğrayacağı sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermeler üzerinden editoryal bağ; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:7",
+      "toVerse": "6:9",
+      "reasonTr": "İki karşıolgusal şartın benzerliği kitap ve melek senaryolarını aynı olay yapmaz."
+    },
+    {
+      "fromVerse": "6:6",
+      "toVerse": "6:11",
+      "reasonTr": "Geçmiş anlatıda günah nedeniyle helâk bildirilmesi güncel olayların belirli günahlara kesin bağlanmasına izin vermez."
+    }
+  ]
+}
