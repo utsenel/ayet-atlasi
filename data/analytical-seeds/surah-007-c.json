@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "id": "surah-007-c",
+    "surahId": 7,
+    "range": [
+      54,
+      79
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_analytical_draft",
+    "source": "original_arabic"
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s007-c-a-cosmos",
+      "fromVerseId": "2:164",
+      "toVerseId": "7:54",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Yüklem ve bağlam",
+      "fromPatternAr": "ان في خلق السموت والارض واختلف اليل والنهار",
+      "toPatternAr": "خلق السموت والارض في ستة ايام",
+      "bridgeTr": "Yaratma ifadesinin delil listesinde ve rubûbiyet bildirimindeki işlevi karşılaştırılır.",
+      "contributionTr": "Delil örneği ile doğrudan yaratma yüklemi ayrılır.",
+      "differenceTr": "2:164 akletmeye delil; 7:54 yaratma süresi.",
+      "scopeTr": "Bütün içerikler eşitlenmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-c-a-purpose",
+      "fromVerseId": "7:63",
+      "toVerseId": "7:69",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Maksat kapsamı",
+      "fromPatternAr": "لينذركم ولتتقوا ولعلكم ترحمون",
+      "toPatternAr": "لينذركم",
+      "bridgeTr": "İnsan aracılığıyla mesaj gelmesinin maksat dizileri karşılaştırılır.",
+      "contributionTr": "Uyarma ile ek sakınma ve rahmet ümidi ayrılır.",
+      "differenceTr": "63 üç ifade; 69 uyarma.",
+      "scopeTr": "Eksik lafız diğer ayetten tamamlanmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-c-a-accusation",
+      "fromVerseId": "7:60",
+      "toVerseId": "7:66",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söyleyen karşılaştırması",
+      "fromPatternAr": "انا لنريك في ضلل مبين",
+      "toPatternAr": "انا لنريك في سفاهة وانا لنظنك من الكذبين",
+      "bridgeTr": "İleri gelenlerin elçilerine yönelttikleri ithamlar karşılaştırılır.",
+      "contributionTr": "Sapma, akılsızlık ve yalancılık ithamları ayrılır.",
+      "differenceTr": "60 Nûh'a; 66 Hûd'a yöneliktir.",
+      "scopeTr": "İthamlar gerçek nitelik sayılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-c-a-challenge",
+      "fromVerseId": "7:70",
+      "toVerseId": "7:77",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Şart karşılaştırması",
+      "fromPatternAr": "فاتنا بما تعدنا ان كنت من الصدقين",
+      "toPatternAr": "ائتنا بما تعدنا ان كنت من المرسلين",
+      "bridgeTr": "İki kavmin meydan okuma ifadeleri farklı koşullarla kurulur.",
+      "contributionTr": "Doğruluk ve elçilik şartları alıntı sahiplerinde kalır.",
+      "differenceTr": "70 doğrulardan; 77 elçilerden olma.",
+      "scopeTr": "İlâhî delil standardına dönüştürülmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-c-a-recipients",
+      "fromVerseId": "7:75",
+      "toVerseId": "7:76",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Gönderge ve tutum",
+      "fromPatternAr": "لمن امن منهم",
+      "toPatternAr": "انا بالذي امنتم به كفرون",
+      "bridgeTr": "İman eden soru muhatapları ile büyüklük taslayanlar ayrılır.",
+      "contributionTr": "Zayıf görülenlerin tümü yerine içindeki müminler belirlenir.",
+      "differenceTr": "75 soru muhatabı; 76 karşı grubun sözü.",
+      "scopeTr": "Sosyal sınıflara otomatik inanç yüklenmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-c-a-warning",
+      "fromVerseId": "7:73",
+      "toVerseId": "7:78",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Uyarı ve sonuç",
+      "fromPatternAr": "ولا تمسوها بسوء فياخذكم عذاب اليم",
+      "toPatternAr": "فاخذتهم الرجفة فاصبحوا في دارهم جثمين",
+      "bridgeTr": "Şartlı uyarı ile gerçekleşen sarsıntı anlatımı karşılaştırılır.",
+      "contributionTr": "Önceden bildirilen yaptırım ve olay ayrı söz edimleridir.",
+      "differenceTr": "73 Sâlih'in uyarısı; 78 ilâhî anlatı.",
+      "scopeTr": "Modern afetlere hüküm taşınmaz.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "titleTr": "Söyleyen ayrımı",
+      "detailTr": "Elçilere yönelik ithamlar ve meydan okumalar kendi söyleyenlerinde kalır; ilâhî hüküm sayılmaz.",
+      "verseIds": [
+        "7:60",
+        "7:66",
+        "7:70",
+        "7:75",
+        "7:76",
+        "7:77"
+      ]
+    },
+    {
+      "titleTr": "Özel kıssa sınırı",
+      "detailTr": "Kıssa akıbetleri güncel afetlerin nedenini belirlemez; tevhid çağrılarının ortaklığı olay eşitliği değildir.",
+      "verseIds": [
+        "7:59",
+        "7:64",
+        "7:65",
+        "7:72",
+        "7:73",
+        "7:78"
+      ]
+    }
+  ]
+}
