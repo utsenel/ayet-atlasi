@@ -15,3 +15,6 @@ Diğer özel tefsirler için açık kapsam tutuldu. Özellikle 46–49 zamir ve 
 
 ## Sonraki iş
 A‘râf 54 itibarıyla devam; önce yeni HEAD CI. İlk editoryal toplam 1007/6236, A‘râf 53/206. Açık kapsam kuyruğu korunur. Canlı Site güncel gösterilmez.
+
+## 12 Aralık CI düzeltmesi
+CI 48892224589 npm test aşamasında `reported_statement` Türkçe kip etiketi eksik olduğu için başarısız; build ve Worker çalışmadı. `domain/meaning.mjs` içine özel Türkçe etiket eklendi; testler ve veri kapsamı değiştirilmedi. Düzeltme CI sonucu bekleniyor.

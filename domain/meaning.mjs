@@ -53,7 +53,7 @@ const MODALITY_LABELS = {
   eschatological_prediction: 'Âhirete ilişkin bildirim', conditional_eschatological: 'Şartlı âhiret bildirimi',
   volitional_qualification: 'İrade bakımından sınırlandırma', divine_intention: 'İlâhî irade bildirimi', sign_prediction: 'İşaret bildirimi',
   supplication_specification: 'Duanın belirli isteği', supplication_purpose: 'Duanın amacı', supplication_acknowledgment: 'Duada teslimiyet bildirimi',
-  reported_speech: 'Aktarılan söz', reported_claim: 'Aktarılan iddia', reported_command: 'Aktarılan istek',
+  reported_statement: 'Aktarılan bildirim', reported_speech: 'Aktarılan söz', reported_claim: 'Aktarılan iddia', reported_command: 'Aktarılan istek',
   reported_prohibition: 'Aktarılan sakındırma', reported_advice: 'Aktarılan öğüt', reported_assertion: 'Aktarılan bildirim',
   reported_declaration: 'Aktarılan beyan', reported_belief: 'Aktarılan inanç', reported_question: 'Aktarılan soru',
   reported_objection: 'Aktarılan itiraz', reported_evaluation: 'Aktarılan değerlendirme', reported_intention: 'Aktarılan niyet',
