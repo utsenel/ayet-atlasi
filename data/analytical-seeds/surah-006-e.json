@@ -1,0 +1,123 @@
+{
+  "metadata": {
+    "id": "surah-006-e",
+    "surahId": 6,
+    "range": [
+      74,
+      94
+    ],
+    "status": "editorial_analytical_draft",
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "source": "original_arabic",
+    "methodTr": "Alıntı, şart, istisna ve gönderge ayrımları."
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s006-e-a-77-88",
+      "fromVerseId": "6:77",
+      "toVerseId": "6:88",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Şart ve faraziye",
+      "fromPatternAr": "لَئِن لَّمْ يَهْدِنِى رَبِّى لَأَكُونَنَّ مِنَ ٱلْقَوْمِ ٱلضَّآلِّينَ",
+      "toPatternAr": "وَلَوْ أَشْرَكُوا۟ لَحَبِطَ عَنْهُم مَّا كَانُوا۟ يَعْمَلُونَ",
+      "bridgeTr": "77 hidayet verilmemesi şartı; 88 farazî şirk şartı.",
+      "contributionTr": "Şart cümlesinin gerçekleşmiş olaydan farklı olduğu görülür.",
+      "differenceTr": "77 birinci tekil konuşmacı; 88 çoğul kişiler.",
+      "scopeTr": "Şartlar veya sonuçlar birbirinin yerine geçirilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-e-a-80-81",
+      "fromVerseId": "6:80",
+      "toVerseId": "6:81",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "İstisna ve soru kaydı",
+      "fromPatternAr": "إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًٔا",
+      "toPatternAr": "إِن كُنتُمْ تَعْلَمُونَ",
+      "bridgeTr": "80 korku beyanının istisnası, 81 güven sorusunun bilgi kaydı.",
+      "contributionTr": "İki farklı kapsam operatörü ayrılır.",
+      "differenceTr": "İlâhî dileme ve muhatapların bilmesi ayrı niteliklerdir.",
+      "scopeTr": "81'in bilgi şartı 80'in korku istisnasına taşınmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-e-a-81-82",
+      "fromVerseId": "6:81",
+      "toVerseId": "6:82",
+      "type": "speaker_scope_comparison",
+      "typeLabelTr": "Soru ve nitelikli özne",
+      "fromPatternAr": "فَأَىُّ ٱلْفَرِيقَيْنِ أَحَقُّ بِٱلْأَمْنِ",
+      "toPatternAr": "ٱلَّذِينَ ءَامَنُوا۟ وَلَمْ يَلْبِسُوٓا۟ إِيمَٰنَهُم بِظُلْمٍ",
+      "bridgeTr": "81 soru, 82 cevabın nitelikli öznesini belirler.",
+      "contributionTr": "Soru-cevapta güvenin kime ait olduğu açıklık kazanır.",
+      "differenceTr": "82 konuşmacısı bağlamdan çözümlenir.",
+      "scopeTr": "Özne niteliği silinmez; konuşmacı mutlak kesinlikte gösterilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-e-a-88-89",
+      "fromVerseId": "6:88",
+      "toVerseId": "6:89",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "İki şartın ayrımı",
+      "fromPatternAr": "وَلَوْ أَشْرَكُوا۟",
+      "toPatternAr": "فَإِن يَكْفُرْ بِهَا هَٰٓؤُلَآءِ",
+      "bridgeTr": "88 peygamberler hakkında faraziye, 89 işaret edilen inkârcılar hakkında şart.",
+      "contributionTr": "Özne ve kip farklılıkları korunur.",
+      "differenceTr": "Şirk ve inkârın seçili yüklemleri farklıdır.",
+      "scopeTr": "Bir grubun farazî şartı öbür grubun gerçekleşmiş eylemi yapılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s006-e-a-91-93",
+      "fromVerseId": "6:91",
+      "toVerseId": "6:93",
+      "type": "speaker_scope_comparison",
+      "typeLabelTr": "Aktarılan iddialar",
+      "fromPatternAr": "مَآ أَنزَلَ ٱللَّهُ عَلَىٰ بَشَرٍ مِّن شَىْءٍ",
+      "toPatternAr": "أَوْ قَالَ أُوحِىَ إِلَىَّ وَلَمْ يُوحَ إِلَيْهِ شَىْءٌ",
+      "bridgeTr": "91 vahyi reddeden söz; 93 sahte vahiy iddiası.",
+      "contributionTr": "Alıntı ile anlatıcının değerlendirmesi ayrılır.",
+      "differenceTr": "Biri vahyi tümden reddeder, diğeri kendine isnat eder.",
+      "scopeTr": "İki iddianın sahibi otomatik aynı kişi yapılmaz.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "id": "s006-e-g-farazi",
+      "titleTr": "Farazî şirk gerçekleşmiş olay değildir",
+      "detailTr": "77 ve 88 şartlı cümlelerdir; 76–78'in sözleri anlatı bağlamıyla birlikte okunur.",
+      "verseIds": [
+        "6:76",
+        "6:77",
+        "6:78",
+        "6:88"
+      ]
+    },
+    {
+      "id": "s006-e-g-lineage",
+      "titleTr": "Liste soy ağacı değildir",
+      "detailTr": "84–87'nin soy zamiri ve seçilen yakınları kesin akrabalık grafına çevrilmez.",
+      "verseIds": [
+        "6:84",
+        "6:85",
+        "6:86",
+        "6:87"
+      ]
+    },
+    {
+      "id": "s006-e-g-quote",
+      "titleTr": "İddia anlatıcı hükmü değildir",
+      "detailTr": "91 ve 93'te aktarılan inkâr ve sahte vahiy sözleri ayrı tutulur.",
+      "verseIds": [
+        "6:91",
+        "6:93"
+      ]
+    }
+  ]
+}
