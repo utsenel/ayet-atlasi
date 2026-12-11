@@ -1,0 +1,862 @@
+{
+  "metadata": {
+    "id": "surah-001",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s001-foundation",
+      "titleTr": "Fâtiha: hamdden hidayet duasına",
+      "questionTr": "Allah’ı tanıma, yalnız O’na yönelme ve yol isteme nasıl birleşir?",
+      "summaryTr": "İlâhî nitelemeler, kulluk beyanı ve hidayet duası ayrı önermeler olarak ilişkilendirilir.",
+      "searchTermsTr": [
+        "fatiha",
+        "hamd",
+        "rahmet",
+        "hesap",
+        "yardım",
+        "hidayet"
+      ],
+      "mainVerseIds": [
+        "1:1",
+        "1:2",
+        "1:3",
+        "1:4",
+        "1:5",
+        "1:6",
+        "1:7"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s001-name",
+      "verseId": "1:1",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Allah’ın adı rahmân ve rahîm nitelemeleriyle anılır.",
+      "patternAr": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "actor": {
+        "id": "praying_servants",
+        "labelTr": "Dua edenler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "invoke_divine_name",
+        "labelTr": "Allah’ın adı rahmân ve rahîm nitelemeleriyle anılır."
+      },
+      "polarity": "positive",
+      "modality": "invocation",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İbare isimle başlama formülüdür; metinde açık olmayan başlama/okuma fiili kesin sözdizimsel veri olarak eklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=1"
+      ],
+      "patient": {
+        "id": "divine_name",
+        "labelTr": "Allah’ın adı"
+      }
+    },
+    {
+      "id": "s001-praise",
+      "verseId": "1:2",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Hamd Allah’a yöneltilir.",
+      "patternAr": "الحمد لله",
+      "actor": {
+        "id": "praying_servants",
+        "labelTr": "Dua edenler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "direct_praise_to_god",
+        "labelTr": "Hamd Allah’a yöneltilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Övgü ve kulluk dilidir; her insanî teşekkür biçiminin yasaklanması bu ifadeden çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=2&mode=tefsir&sure=1"
+      ],
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah"
+      }
+    },
+    {
+      "id": "s001-lord",
+      "verseId": "1:2",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Allah âlemlerin Rabbi olarak nitelenir.",
+      "patternAr": "رب العلمين",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_lord_of_worlds",
+        "labelTr": "Allah âlemlerin Rabbi olarak nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Rab niteliği âlemleri kapsar; âlemlerin tek bir sayımı veya kozmolojik modeli ayete eklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=2&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-mercy",
+      "verseId": "1:3",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Allah rahmân ve rahîm olarak anılır.",
+      "patternAr": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "be_rahman_and_rahim",
+        "labelTr": "Allah rahmân ve rahîm olarak anılır."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "1:2"
+      ],
+      "scopeTr": "İki isim birlikte korunur; aralarındaki yorum farklılıkları tek zorunlu tanıma indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=3&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-judgment",
+      "verseId": "1:4",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Allah hesap gününün sahibi olarak nitelenir.",
+      "patternAr": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "possess_judgment_day",
+        "labelTr": "Allah hesap gününün sahibi olarak nitelenir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "1:2"
+      ],
+      "scopeTr": "Saklanan Uthmani metin mâlik okuyuşudur; melik kıraati ve tefsir açıklaması kaynak notu olabilir, özgün metnin yerine yazılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=4&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-worship",
+      "verseId": "1:5",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Dua eden topluluk kulluğunu yalnız Allah’a yönelttiğini bildirir.",
+      "patternAr": "اياك نعبد",
+      "actor": {
+        "id": "praying_servants",
+        "labelTr": "Dua edenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "worship_god_exclusively",
+        "labelTr": "Dua eden topluluk kulluğunu yalnız Allah’a yönelttiğini bildirir."
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "1:2"
+      ],
+      "scopeTr": "Muhataba yöneltilen kulluk beyanıdır. Bir emir cümlesi veya her sosyal yardım ilişkisine ilişkin yasak olarak kaydedilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=5&mode=tefsir&sure=1"
+      ],
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah"
+      }
+    },
+    {
+      "id": "s001-favored-path",
+      "verseId": "1:7",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Dua edenler Allah’ın nimet verdiklerinin yoluna iletilmeyi ister.",
+      "patternAr": "صرط الذين انعمت عليهم",
+      "actor": {
+        "id": "praying_servants",
+        "labelTr": "Dua edenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "request_favored_path",
+        "labelTr": "Dua edenler Allah’ın nimet verdiklerinin yoluna iletilmeyi ister."
+      },
+      "polarity": "positive",
+      "modality": "supplication",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "1:6"
+      ],
+      "scopeTr": "İstemek fiili 1:6’dan gelir. Nimet verilenlerin yolu talep edilir; bütün nimet türleri veya tarihî topluluklar özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=7&mode=tefsir&sure=1"
+      ],
+      "patient": {
+        "id": "favored_path",
+        "labelTr": "Nimet verilenlerin yolu"
+      }
+    },
+    {
+      "id": "s001-excluded-path",
+      "verseId": "1:7",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Dua edenler gazaba uğrayanların ve sapanların yoluna iletilmeyi istemez.",
+      "patternAr": "غير المغضوب عليهم ولا الضالين",
+      "actor": {
+        "id": "praying_servants",
+        "labelTr": "Dua edenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "request_misguided_path",
+        "labelTr": "Dua edenler gazaba uğrayanların ve sapanların yoluna iletilmeyi istemez."
+      },
+      "polarity": "negative",
+      "modality": "supplication",
+      "speaker": {
+        "id": "taught_servant_speech",
+        "labelTr": "Öğretilen dua ve kulun beyanı"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "1:6"
+      ],
+      "scopeTr": "İki olumsuz niteleme dua edilen yolu sınırlar. Bütün zamanlardaki bir kimlik grubuna otomatik hüküm olarak yayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=7&mode=tefsir&sure=1"
+      ],
+      "patient": {
+        "id": "excluded_paths",
+        "labelTr": "Gazaba uğrayanların ve sapanların yolu"
+      }
+    },
+    {
+      "id": "s001-letter",
+      "verseId": "27:30",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Kraliçe, Süleyman’dan gelen mektubun Allah’ın rahmân ve rahîm adıyla başladığını aktarır.",
+      "patternAr": "انه من سليمن وانه بسم الله الرحمن الرحيم",
+      "actor": {
+        "id": "queen_in_solomon_narrative",
+        "labelTr": "Kıssadaki kraliçe",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "report_letter_invocation",
+        "labelTr": "Kraliçe, Süleyman’dan gelen mektubun Allah’ın rahmân ve rahîm adıyla başladığını aktarır."
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "speaker": {
+        "id": "quoted_queen",
+        "labelTr": "Kıssada aktarılan söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "27:29"
+      ],
+      "scopeTr": "Aktarılan mektubun başlığıdır; Fâtiha’daki dua söyleyeni ile kraliçenin anlatı rolü aynı sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=30&mode=tefsir&sure=27"
+      ]
+    },
+    {
+      "id": "s001-creation-praise",
+      "verseId": "6:1",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Hamd, gökleri ve yeri yaratan, karanlıkları ve nuru var eden Allah’a yöneltilir.",
+      "patternAr": "الحمد لله الذي خلق السموت والارض وجعل الظلمت والنور",
+      "actor": {
+        "id": "praising_voice",
+        "labelTr": "Hamdi bildiren sözün söyleyeni",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "praise_creator",
+        "labelTr": "Hamd, gökleri ve yeri yaratan, karanlıkları ve nuru var eden Allah’a yöneltilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yaratma nitelemesi hamdin muhatabını açıklar; karanlık ve nurun tefsirî anlamları tek maddî yoruma indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=6"
+      ]
+    },
+    {
+      "id": "s001-day-authority",
+      "verseId": "82:19",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Hesap gününde emir ve hükmün Allah’a ait olduğu bildirilir.",
+      "patternAr": "والامر يومئذ لله",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "hold_judgment_authority",
+        "labelTr": "Hesap gününde emir ve hükmün Allah’a ait olduğu bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:17",
+        "82:18"
+      ],
+      "scopeTr": "Zaman kaydı hesap günüdür; ayetin ilk cümlesindeki kişilerin birbirine sahip olamamasıyla birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=19&mode=tefsir&sure=82"
+      ]
+    },
+    {
+      "id": "s001-favored-company",
+      "verseId": "4:69",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Allah’a ve elçiye itaat edenlerin, nimet verilen peygamberler, sıddıklar, şehidler ve salihlerle beraberliği bildirilir.",
+      "patternAr": "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ وَحَسُنَ أُو۟لَٰٓئِكَ رَفِيقًا",
+      "actor": {
+        "id": "obedient_people",
+        "labelTr": "Allah’a ve elçiye itaat edenler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "join_favored_company",
+        "labelTr": "Allah’a ve elçiye itaat edenlerin, nimet verilen peygamberler, sıddıklar, şehidler ve salihlerle beraberliği bildirilir."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "4:69",
+          "patternAr": "ومن يطع الله والرسول",
+          "labelTr": "Allah’a ve elçiye itaat"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Beraberlik vaadi itaat şartına bağlıdır; Fâtiha’daki her nimetin tek anlamının bu dört sınıf olduğu şeklinde mantıksal eşitlik kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=69&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "s001-trust",
+      "verseId": "11:123",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Muhataptan Allah’a kulluk etmesi ve O’na dayanması istenir.",
+      "patternAr": "فاعبده وتوكل عليه",
+      "actor": {
+        "id": "addressed_messenger",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "worship_and_trust",
+        "labelTr": "Muhataptan Allah’a kulluk etmesi ve O’na dayanması istenir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tekil emir, Fâtiha’daki çoğul kulluk beyanıyla karşılaştırılır. Sebeplere başvurmayı veya insanlardan olağan yardım almayı kendiliğinden yasaklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=123&mode=tefsir&sure=11"
+      ],
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah"
+      }
+    },
+    {
+      "id": "s001-straight-worship",
+      "verseId": "3:51",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Îsâ, kendisinin ve muhataplarının Rabbi olan Allah’a kulluğu doğru yol olarak bildirir.",
+      "patternAr": "إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+      "actor": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "identify_worship_as_straight_path",
+        "labelTr": "Îsâ, kendisinin ve muhataplarının Rabbi olan Allah’a kulluğu doğru yol olarak bildirir."
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "speaker": {
+        "id": "quoted_isa",
+        "labelTr": "Kıssada aktarılan söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "3:49",
+        "3:50"
+      ],
+      "scopeTr": "Kıssada Îsâ’nın sözü aktarılır. Doğru yol ifadesi yalnız soyut bir yol adı değil Allah’a kulluk yönelişidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=51&mode=tefsir&sure=3"
+      ]
+    },
+    {
+      "id": "s001-follow-path",
+      "verseId": "6:153",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Muhatapların Allah’ın doğru yoluna uymaları istenir.",
+      "patternAr": "وان هذا صرطي مستقيما فاتبعوه",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen topluluk",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "follow_divine_path",
+        "labelTr": "Muhatapların Allah’ın doğru yoluna uymaları istenir."
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:151",
+        "6:152"
+      ],
+      "scopeTr": "İşaret edilen yol, önceki 151–152’deki öğütlerden koparılmaz; herhangi bir çağdaş grup adına otomatik sahiplenilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=153&mode=tefsir&sure=6"
+      ],
+      "patient": {
+        "id": "divine_straight_path",
+        "labelTr": "Allah’ın doğru yolu"
+      }
+    },
+    {
+      "id": "s001-avoid-paths",
+      "verseId": "6:153",
+      "familyIds": [
+        "s001-foundation",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Muhatapların kendilerini Allah’ın yolundan ayıracak yollara uymamaları istenir.",
+      "patternAr": "ولا تتبعوا السبل فتفرق بكم عن سبيله",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen topluluk",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "follow_dividing_paths",
+        "labelTr": "Muhatapların kendilerini Allah’ın yolundan ayıracak yollara uymamaları istenir."
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "patternAr": "فتفرق بكم عن سبيله",
+          "labelTr": "Allah’ın yolundan ayrılma"
+        }
+      ],
+      "contextVerseIds": [
+        "6:151",
+        "6:152"
+      ],
+      "scopeTr": "Olumsuz buyruk, yoldan ayırma sonucuyla gerekçelendirilir; farklılığın bütün türlerine sınırsız yasak değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=153&mode=tefsir&sure=6"
+      ],
+      "patient": {
+        "id": "dividing_paths",
+        "labelTr": "Allah’ın yolundan ayıran yollar"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "s001-r-name-letter",
+      "from": "s001-name",
+      "to": "s001-letter",
+      "type": "illustrated_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Allah’ın rahmân ve rahîm adıyla yöneliş, Süleyman mektubunun anlatıdaki başlangıcında somutlaşır.",
+      "contributionTr": "Aynı formülün dua başlangıcı ile mektup içinde aktarılan kullanımı birlikte görülür.",
+      "differenceTr": "1:1 dua/başlangıç formülü, 27:30 kraliçenin aktardığı mektuptur.",
+      "scopeTr": "İbare aynılığı iki bağlamın söyleyenini veya bütün hükümlerini özdeşleştirmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-praise-creation",
+      "from": "s001-praise",
+      "to": "s001-creation-praise",
+      "type": "explained_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Allah’a hamd, yaratma nitelemesiyle verilen hamd ifadesiyle açıklanır.",
+      "contributionTr": "Övgünün muhatabı ile yaratma fiilleri arasındaki ilişki görünür olur.",
+      "differenceTr": "1:2 kısa hamd cümlesi, 6:1 gökler, yer, karanlık ve nur yaratılışını anar.",
+      "scopeTr": "Bu bağ bütün hamd ifadelerinin yalnız kozmolojik gerekçeye dayandığı anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-lord-mercy",
+      "from": "s001-lord",
+      "to": "s001-mercy",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Âlemlerin Rabbi nitelemesi rahmân ve rahîm nitelemeleriyle birlikte sunulur.",
+      "contributionTr": "Rab tasavvurunun rahmet isimleriyle aynı dua içinde kurulduğu görülür.",
+      "differenceTr": "1:2 âlemlerle rab ilişkisini, 1:3 iki rahmet ismini bildirir.",
+      "scopeTr": "İsimler tek bir sözlük anlamına veya birbirinden otomatik türetilen sıfatlara dönüştürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-mercy-judgment",
+      "from": "s001-mercy",
+      "to": "s001-judgment",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Rahmet isimleri ile hesap gününün sahipliği aynı ilahî muhatabın nitelemeleridir.",
+      "contributionTr": "Duanın ümit ve hesap sorumluluğunu birlikte taşıması incelenebilir.",
+      "differenceTr": "1:3 rahmeti, 1:4 hesap gününün sahipliğini belirtir.",
+      "scopeTr": "Rahmetin hesap sorumluluğunu kaldırdığı veya hesabın rahmeti dışladığı sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-judgment-day",
+      "from": "s001-judgment",
+      "to": "s001-day-authority",
+      "type": "explained_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Hesap gününün sahipliği, o gün emrin Allah’a ait olduğunun bildirimiyle açıklanır.",
+      "contributionTr": "Zaman ve yetki ilişkisi daha açık bir cümleyle karşılaştırılır.",
+      "differenceTr": "1:4 bir isim tamlaması; 82:19 o güne ilişkin emir ve yetki bildirimidir.",
+      "scopeTr": "Malik ile emir sözcükleri aynı kök değildir; bağ anlam önermesinden kurulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-worship-trust",
+      "from": "s001-worship",
+      "to": "s001-trust",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Yalnız Allah’a kulluk beyanı, O’na kulluk ve tevekkül emriyle birlikte okunur.",
+      "contributionTr": "Dua edenlerin beyanı ile elçiye yöneltilen davranış emri ilişkilendirilir.",
+      "differenceTr": "1:5 çoğul beyan; 11:123 tekil emir ve tevekküldür.",
+      "scopeTr": "Beyan ile emir kipleri, muhatapları ve tevekkül/yardım isteme kavramları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-help-trust",
+      "from": "nar-1-5-exclusive-help",
+      "to": "s001-trust",
+      "type": "complemented_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Allah’tan yardım isteme, O’na dayanma buyruğuyla karşılaştırılır.",
+      "contributionTr": "Kullukta ihtiyaç ve güven yönelişinin iki ifadesi görülebilir.",
+      "differenceTr": "1:5 yardım talebi beyanı; 11:123 tevekkül emridir.",
+      "scopeTr": "Her türlü insanî yardımlaşmanın yasaklandığı sonucu bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-guidance-detail",
+      "from": "nar-1-6-guidance-request",
+      "to": "s001-favored-path",
+      "type": "specified_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Doğru yol duasının hangi yol için yapıldığı sonraki ayette nimet verilenlerin yoluyla açıklanır.",
+      "contributionTr": "Ayet sınırını aşan tek dua cümlesinin olumlu nitelemesi korunur.",
+      "differenceTr": "1:6 istek fiili ve yol; 1:7 yolun açıklayıcı nitelemesidir.",
+      "scopeTr": "Bu ilişki belirli bir çağdaş topluluğun doğruluğunu kendiliğinden onaylamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-guidance-limit",
+      "from": "nar-1-6-guidance-request",
+      "to": "s001-excluded-path",
+      "type": "conditioned_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Hidayet talep edilen yol, gazaba uğrama ve sapma yollarının dışlanmasıyla sınırlanır.",
+      "contributionTr": "Duanın olumlu isteği ile olumsuz sınırı beraber okunur.",
+      "differenceTr": "1:6 istek; 1:7 dışlanan yol nitelikleridir.",
+      "scopeTr": "Nitelikler herhangi bir yaşayan kişiye bilgisizce etiket olarak atanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-favor-company",
+      "from": "s001-favored-path",
+      "to": "s001-favored-company",
+      "type": "explained_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Nimet verilenlerin yolu, nimet verilen kimseleri ve onlarla beraberliğin şartını açıklayan ayetle okunur.",
+      "contributionTr": "Nimet verilenlere ilişkin somut nitelikler ve itaat şartı karşılaştırılabilir.",
+      "differenceTr": "1:7 yol talebi; 4:69 itaat edenlere beraberlik bildirimidir.",
+      "scopeTr": "Nimet kavramı her ayette aynı kapsama sahip kabul edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-guidance-worship",
+      "from": "nar-1-6-guidance-request",
+      "to": "s001-straight-worship",
+      "type": "explained_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Doğru yol talebi, Allah’a kulluğun doğru yol olarak bildirildiği sözle açıklanır.",
+      "contributionTr": "Yol mecazının bir kulluk yönelişiyle somut bağlantısı görünür olur.",
+      "differenceTr": "1:6 dua edenlerin isteği; 3:51 Îsâ’nın muhataplarına bildirimidir.",
+      "scopeTr": "Farklı söyleyenler ve söz edimleri tek düğümde eritilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-guidance-follow",
+      "from": "nar-1-6-guidance-request",
+      "to": "s001-follow-path",
+      "type": "complemented_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Doğru yola iletilme isteği, gösterilen yola uyma buyruğuyla birlikte okunur.",
+      "contributionTr": "Duanın yanında davranış ve rehberliğe uyma boyutu ortaya çıkar.",
+      "differenceTr": "1:6 Allah’a yönelen istek; 6:153 insanlara yönelen emir ve önceki öğütlerdir.",
+      "scopeTr": "Hidayet talebi ile insanın davranış sorumluluğu arasında otomatik nedensellik hesaplanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    },
+    {
+      "id": "s001-r-exclusion-paths",
+      "from": "s001-excluded-path",
+      "to": "s001-avoid-paths",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Yanlış yollardan uzak olma duası, ayıran yollara uymama buyruğuyla karşılaştırılır.",
+      "contributionTr": "Duanın yol ayrımı, davranış düzeyindeki yol ayrımıyla açıklanır.",
+      "differenceTr": "1:7 gazap ve sapma nitelikleri; 6:153 ayrılma sonucu olan yolları izlememe buyruğudur.",
+      "scopeTr": "Her iki ayetin yanlış yol listelerinin özdeş ve tüketici olduğu varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça ibareler arasında editoryal karşılaştırma; kaynak sayfası bu biçimsel kenarın onayı sayılmaz."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "1:4",
+      "toVerse": "109:6",
+      "reasonTr": "Dîn kelimesinin hesap günü ile dinî aidiyet bağlamları ortak kelimeden dolayı aynı kavram olarak eşitlenmez."
+    },
+    {
+      "fromVerse": "1:5",
+      "toVerse": "18:95",
+      "reasonTr": "Allah’tan yardım isteme beyanı ile Zülkarneyn’in insanlardan güç yardımı istemesi, bütün beşerî yardımı yasaklama sonucuna dönüştürülmez."
+    },
+    {
+      "fromVerse": "1:7",
+      "toVerse": "4:69",
+      "reasonTr": "Nimet verilenleri açıklayan karşılaştırma, her nimet ayetini bu gruplarla tüketici biçimde özdeşleştirme dayanağı olamaz."
+    }
+  ]
+}

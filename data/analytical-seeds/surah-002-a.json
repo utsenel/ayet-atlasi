@@ -1,0 +1,436 @@
+{
+  "metadata": {
+    "id": "surah-002-a",
+    "status": "editorial_analytical_draft",
+    "source": "original_arabic",
+    "presentationLanguage": "tr",
+    "automaticLogicalInference": false,
+    "expertReviewed": false,
+    "methodTr": "Konuşmacı, olumlama/olumsuzlama, koşul, istisna, zamir, sayı ve temsil kapsamı Arapça metin üzerinde ayrı karşılaştırılır.",
+    "sourceDataset": "data/corpus.json",
+    "sourceId": "tanzil"
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s002a-an-letters",
+      "fromVerseId": "2:1",
+      "toVerseId": "3:1",
+      "type": "opening_letters",
+      "typeLabelTr": "Ayrık harflerin tekrarı",
+      "fromPatternAr": "الٓمٓ",
+      "toPatternAr": "الٓمٓ",
+      "bridgeTr": "İki sûre aynı ayrık harf dizisiyle açılır.",
+      "contributionTr": "Yazı ve açılış yapısı karşılaştırılabilir.",
+      "differenceTr": "Aynı harflerden sonra sûrelerin metin ve bağlamları farklılaşır.",
+      "scopeTr": "Bu analitik eşleşme harflerin gizli anlamının çözüldüğü veya sûrelerin aynı anlamı taşıdığı iddiası değildir.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-warning-alternative",
+      "fromVerseId": "2:6",
+      "toVerseId": "36:10",
+      "type": "parallel_condition",
+      "typeLabelTr": "Alternatiflerin aynı sonucu",
+      "fromPatternAr": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+      "toPatternAr": "وَسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+      "bridgeTr": "Uyarma ve uyarmama seçenekleri sevâün ile aynı sonuç altında toplanır.",
+      "contributionTr": "Olumsuz iman sonucunun hangi alternatiflere bağlı anlatıldığı görülür.",
+      "differenceTr": "Bakara cümlesi inkârcı grubu başta adlandırır; Yâsîn önceki grup bağlamını sürdürür.",
+      "scopeTr": "Alternatif yapısı bütün insanların sonsuza kadar değişmez inanç durumuna genellenmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-quoted-negation",
+      "fromVerseId": "2:8",
+      "toVerseId": "4:94",
+      "type": "speech_scope",
+      "typeLabelTr": "Bildirim ile yasaklanan söz",
+      "fromPatternAr": "وَمَا هُم بِمُؤْمِنِينَ",
+      "toPatternAr": "وَلَا تَقُولُوا۟ لِمَنْ أَلْقَىٰٓ إِلَيْكُمُ ٱلسَّلَٰمَ لَسْتَ مُؤْمِنًا",
+      "bridgeTr": "İman olumsuzlaması bir ayette anlatıcı hükmü, diğerinde söylenmesi yasaklanan ifadedir.",
+      "contributionTr": "Olumsuz cümlenin kimin sözü ve hangi söz edimi olduğu ayrılır.",
+      "differenceTr": "2:8 doğrudan değerlendirme; 4:94 nehiy içindeki aktarılan cümledir.",
+      "scopeTr": "İki olumsuz ifade aynı iman reddi yetkisi olarak modellenmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-reform-reversal",
+      "fromVerseId": "2:11",
+      "toVerseId": "2:12",
+      "type": "speaker_reversal",
+      "typeLabelTr": "İddia ve anlatıcı düzeltmesi",
+      "fromPatternAr": "قَالُوٓا۟ إِنَّمَا نَحْنُ مُصْلِحُونَ",
+      "toPatternAr": "أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ وَلَٰكِن لَّا يَشْعُرُونَ",
+      "bridgeTr": "İnnemâ ile ıslah iddiası ile innahum hum vurgulu fesat değerlendirmesi karşılaşır.",
+      "contributionTr": "Aynı grubun kendi etiketi ve dış değerlendirmesi ayrı konuşmacı katmanları olur.",
+      "differenceTr": "İlk söz grubun savunması; sonraki söz ilahî anlatıcı değerlendirmesidir.",
+      "scopeTr": "Islah ve fesat aynı olayda geçse de eşanlamlı ilişki kurulmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-mockery-agency",
+      "fromVerseId": "2:14",
+      "toVerseId": "2:15",
+      "type": "predicate_agency",
+      "typeLabelTr": "Benzer fiil, farklı özne",
+      "fromPatternAr": "وَإِذَا خَلَوْا۟ إِلَىٰ شَيَٰطِينِهِمْ قَالُوٓا۟ إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِءُونَ",
+      "toPatternAr": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ",
+      "bridgeTr": "Alay sözü münafıkların ağzından gelir; sonraki cümlede Allah’a karşılık nispet edilir.",
+      "contributionTr": "Özne ve söz türü değişiminin aynı kökün yorumunu etkilediği görülür.",
+      "differenceTr": "14 özel konuşma; 15 anlatıcı karşılık bildirimidir.",
+      "scopeTr": "Fiil benzerliği insan alayı ile ilahî karşılığı aynı ahlâkî türde eşitlemez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-alternative-parables",
+      "fromVerseId": "2:17",
+      "toVerseId": "2:19",
+      "type": "discourse_alternative",
+      "typeLabelTr": "İki temsil arasında ev",
+      "fromPatternAr": "مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًا",
+      "toPatternAr": "أَوْ كَصَيِّبٍ مِّنَ ٱلسَّمَآءِ فِيهِ ظُلُمَٰتٌ وَرَعْدٌ وَبَرْقٌ",
+      "bridgeTr": "Ev bağlacı aynı grubun başka bir temsilini açar.",
+      "contributionTr": "Metinsel alternatif, tarihî olay sırasından ayrılır.",
+      "differenceTr": "Bir sahnede ateş, diğerinde sağanak vardır.",
+      "scopeTr": "Temsiller gerçek hayatta art arda yaşanmış iki olay varsayımına çevrilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-conditional-actions",
+      "fromVerseId": "2:20",
+      "toVerseId": "2:20",
+      "type": "condition_contrast",
+      "typeLabelTr": "Şart değişince hareket",
+      "fromPatternAr": "كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ",
+      "toPatternAr": "وَإِذَآ أَظْلَمَ عَلَيْهِمْ قَامُوا۟",
+      "bridgeTr": "Küllemâ aydınlanma ile yürümeyi, izâ kararma ile durmayı eşler.",
+      "contributionTr": "İki koşulun iki ayrı eylemi yönettiği görülür.",
+      "differenceTr": "Birinci tekrarlı aydınlanma; ikinci kararma durumudur.",
+      "scopeTr": "Koşulların nesnesi temsil kişileri olduğundan bütün muhataplara sınırsız davranış kuralı yapılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-challenge-triggers",
+      "fromVerseId": "2:23",
+      "toVerseId": "10:38",
+      "type": "conditional_challenge",
+      "typeLabelTr": "Meydan okumanın tetikleyicisi",
+      "fromPatternAr": "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ",
+      "toPatternAr": "قُلْ فَأْتُوا۟ بِسُورَةٍ مِّثْلِهِۦ وَٱدْعُوا۟ مَنِ ٱسْتَطَعْتُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَٰدِقِينَ",
+      "bridgeTr": "Benzer sûre talebi iki ayrı iddia bağlamında kurulur.",
+      "contributionTr": "Talep aynı olsa da şart cümlesinin ve konuşma bağlamının farkı korunur.",
+      "differenceTr": "Bakara şüpheyi, Yûnus uydurma isnadını ele alır.",
+      "scopeTr": "Bir isteğin benzer biçimde bulunması bütün ayetlerin eşanlamlılığı değildir.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-hasr-reference",
+      "fromVerseId": "2:26",
+      "toVerseId": "2:27",
+      "type": "restriction_and_relative",
+      "typeLabelTr": "Hasr ve ilgi cümlesi",
+      "fromPatternAr": "وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَٰسِقِينَ",
+      "toPatternAr": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ",
+      "bridgeTr": "Mâ…illâ ile sınırlanan fâsıklar, sonraki ellezîne cümlesiyle nitelenir.",
+      "contributionTr": "Ayet sınırının ilişki cümlesini koparmadığı görülebilir.",
+      "differenceTr": "26 sınırlandırma; 27 davranış nitelemesidir.",
+      "scopeTr": "Sonraki niteleme ayetten koparılıp her farklı gruba aynı etiket verilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-dialogue-knowledge",
+      "fromVerseId": "2:30",
+      "toVerseId": "2:32",
+      "type": "speaker_epistemics",
+      "typeLabelTr": "Bilgi ve konuşmacı sınırı",
+      "fromPatternAr": "إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ",
+      "toPatternAr": "لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ",
+      "bridgeTr": "Allah’ın bilirim cevabı ile meleklerin ancak öğrettiklerini biliriz cevabı karşılaştırılır.",
+      "contributionTr": "Bilmek fiilinin öznesi ve sınırının ontolojide ayrı taşınması sağlanır.",
+      "differenceTr": "İlki ilahî bilgi; ikincisi yaratılmış bilgi itirafıdır.",
+      "scopeTr": "Melek sözü Allah’ın bilgisine sınır koyan önerme yapılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-exception-taxonomy",
+      "fromVerseId": "2:34",
+      "toVerseId": "18:50",
+      "type": "exception_scope",
+      "typeLabelTr": "İstisna ve tür kimliği",
+      "fromPatternAr": "ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ",
+      "toPatternAr": "إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ",
+      "bridgeTr": "İblîs istisnada anılırken Kehf onun cinlerden olduğunu açıkça bildirir.",
+      "contributionTr": "İstisnanın olay kapsamıyla tür sınıflandırmasının aynı şey olmadığı görülür.",
+      "differenceTr": "Bakara secde edenler; Kehf İblîs’in türü hakkındadır.",
+      "scopeTr": "İllâ bir varlığın önceki ismin ontolojik alt sınıfı olduğunu tek başına kanıtlamaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-dual-agents",
+      "fromVerseId": "2:36",
+      "toVerseId": "20:121",
+      "type": "grammatical_number",
+      "typeLabelTr": "İkili zamir ve ortak eylem",
+      "fromPatternAr": "فَأَزَلَّهُمَا ٱلشَّيْطَٰنُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ",
+      "toPatternAr": "فَأَكَلَا مِنْهَا",
+      "bridgeTr": "Bakara’daki humâ zamirleri Tâhâ’daki ikili yeme fiiliyle karşılaştırılır.",
+      "contributionTr": "Kıssanın iki insan katılımcısı ayrı ve birlikte izlenebilir.",
+      "differenceTr": "Birinde şeytanın etkisinin nesnesi, diğerinde yeme fiilinin öznesi çifttir.",
+      "scopeTr": "İkili sayı tek kadın fail modeline indirgenmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-repentance-subject",
+      "fromVerseId": "2:37",
+      "toVerseId": "2:54",
+      "type": "verb_subject",
+      "typeLabelTr": "Tâbe fiilinde kabul eden",
+      "fromPatternAr": "فَتَابَ عَلَيْهِ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+      "toPatternAr": "فَتَابَ عَلَيْكُمْ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+      "bridgeTr": "Fetâbe aleyhi ve fetâbe aleyküm biçimlerinde tövbeyi kabul eden ilahî özne ile yararlanan zamir ayrılır.",
+      "contributionTr": "Türkçe çeviride tövbe eden ile kabul edenin karışması önlenir.",
+      "differenceTr": "37 tekil Âdem, 54 çoğul muhatap gruptur.",
+      "scopeTr": "Aynı kök yüzünden Âdem veya kavim Allah’ın yerine kabul eden aktör yapılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-prayer-modality",
+      "fromVerseId": "2:3",
+      "toVerseId": "2:43",
+      "type": "modality_contrast",
+      "typeLabelTr": "Niteleme ve emir",
+      "fromPatternAr": "وَيُقِيمُونَ ٱلصَّلَوٰةَ",
+      "toPatternAr": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ",
+      "bridgeTr": "Yukīmûne haber biçimi ile ekīmû emir biçimi aynı namaz eylemini farklı söz edimlerinde kullanır.",
+      "contributionTr": "Betimlenen davranış ile yüklenen sorumluluk ayrılır.",
+      "differenceTr": "2:3 takvâ sahiplerini betimler; 2:43 muhataplara emreder.",
+      "scopeTr": "Fiil ve nesne aynı diye iki ayetin bütün bağlamı özdeşleştirilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-humble-relative",
+      "fromVerseId": "2:45",
+      "toVerseId": "2:46",
+      "type": "exception_and_relative",
+      "typeLabelTr": "İstisna grubunun açılması",
+      "fromPatternAr": "وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ",
+      "toPatternAr": "ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَٰجِعُونَ",
+      "bridgeTr": "Hâşiîn istisnasını ellezîne ilgi cümlesi tanımlar.",
+      "contributionTr": "Ayetler arası dilsel bağlılık, huşû niteliğine içerik kazandırır.",
+      "differenceTr": "45 yükümlülüğün ağırlığı; 46 istisna grubunun bilinç niteliğidir.",
+      "scopeTr": "İlgi cümlesi yalnız kelime ortaklığına dayalı bağımsız benzerlik sayılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-forty-composition",
+      "fromVerseId": "2:51",
+      "toVerseId": "7:142",
+      "type": "quantity_composition",
+      "typeLabelTr": "Toplam ve süre bileşimi",
+      "fromPatternAr": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "toPatternAr": "وَوَٰعَدْنَا مُوسَىٰ ثَلَٰثِينَ لَيْلَةً وَأَتْمَمْنَٰهَا بِعَشْرٍ فَتَمَّ مِيقَٰتُ رَبِّهِۦٓ أَرْبَعِينَ لَيْلَةً",
+      "bridgeTr": "Kırk gece ifadesi otuz gece ve on gecelik tamamlama cümlesiyle karşılaştırılır.",
+      "contributionTr": "Niceliklerin bütün–parça ilişkisi görünür olur.",
+      "differenceTr": "Bakara toplam süreyi, A‘râf eklenme işlemini bildirir.",
+      "scopeTr": "Bu aritmetik ilişki ilgisiz kırk sayılarından gizli hesap üretmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-chronology-death",
+      "fromVerseId": "2:55",
+      "toVerseId": "2:56",
+      "type": "sequence_reference",
+      "typeLabelTr": "Sonra ve önceki ölüm",
+      "fromPatternAr": "فَأَخَذَتْكُمُ ٱلصَّٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+      "toPatternAr": "ثُمَّ بَعَثْنَٰكُم مِّنۢ بَعْدِ مَوْتِكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+      "bridgeTr": "Sümme ve min ba‘di mevtiküm, diriltilmeyi önceki yakalanma sahnesine bağlar.",
+      "contributionTr": "Zaman sırası ile olay göndergesi birlikte taşınır.",
+      "differenceTr": "55 yakalanma; 56 ölümün ardından diriltilmedir.",
+      "scopeTr": "Ardışıklık, her doğal yıldırım olayına aynı sonucu veren evrensel nedensellik kuralı değildir.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-phrase-order",
+      "fromVerseId": "2:58",
+      "toVerseId": "7:161",
+      "type": "clause_order",
+      "typeLabelTr": "İfade sırasının değişmesi",
+      "fromPatternAr": "وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًا وَقُولُوا۟ حِطَّةٌ نَّغْفِرْ لَكُمْ خَطَٰيَٰكُمْ",
+      "toPatternAr": "وَقُولُوا۟ حِطَّةٌ وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًا نَّغْفِرْ لَكُمْ خَطِيٓـَٰٔتِكُمْ",
+      "bridgeTr": "Hıtta sözü ve kapıdan secdeli giriş iki anlatımda farklı sırada zikredilir.",
+      "contributionTr": "Söylem sırası ile ortak eylem kümesi ayrılır.",
+      "differenceTr": "Bakara’da giriş sözü önce, A‘râf’ta hıtta sözü öncedir.",
+      "scopeTr": "Zikrediş sırasındaki farktan hüküm çelişkisi veya zorunlu icra sırası çıkarılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-water-verb",
+      "fromVerseId": "2:60",
+      "toVerseId": "7:160",
+      "type": "lexical_event_variation",
+      "typeLabelTr": "Aynı olayın fiil anlatımı",
+      "fromPatternAr": "فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ فَٱنفَجَرَتْ مِنْهُ ٱثْنَتَا عَشْرَةَ عَيْنًا",
+      "toPatternAr": "فَٱنۢبَجَسَتْ مِنْهُ ٱثْنَتَا عَشْرَةَ عَيْنًا قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ",
+      "bridgeTr": "İnfecere ve inbecese kökleri, on iki pınarın aynı anlatıdaki çıkışını betimler.",
+      "contributionTr": "Fiil farkı, ortak sayı ve olay rolleriyle kontrol edilir.",
+      "differenceTr": "Bakara vurma buyruğu ve fışkırmayı; A‘râf topluluk bölünmesi bağlamını vurgular.",
+      "scopeTr": "Benzer olay rolü fiillerin bütün sözlük anlamlarını özdeşleştirmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-qualified-condition",
+      "fromVerseId": "2:62",
+      "toVerseId": "5:69",
+      "type": "condition_result_parallel",
+      "typeLabelTr": "Aynı şart ve sonuç kalıbı",
+      "fromPatternAr": "وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "toPatternAr": "مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَعَمِلَ صَٰلِحًا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "bridgeTr": "Men âmene ve amile sâlihan koşulu, korku ve üzüntü olumsuzlamasıyla iki ayette bağlanır.",
+      "contributionTr": "Topluluk adları ile koşulun kapsamı ayrı alanlar olur.",
+      "differenceTr": "Sıralama ve mükâfat ayrıntıları farklıdır.",
+      "scopeTr": "Aynı şart kalıbından bütün mezhep tartışmalarını çözen otomatik kurtuluş hükmü çıkarılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-covenant-repetition",
+      "fromVerseId": "2:63",
+      "toVerseId": "7:171",
+      "type": "purpose_parallel",
+      "typeLabelTr": "Emir ve takvâ amacı",
+      "fromPatternAr": "خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ وَٱذْكُرُوا۟ مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ",
+      "toPatternAr": "خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ وَٱذْكُرُوا۟ مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ",
+      "bridgeTr": "Kitaba sarılma ve hatırlama emirleri lealleküm tettekūn amacıyla tekrarlanır.",
+      "contributionTr": "Emir, nesne ve maksat birlikte izlenir.",
+      "differenceTr": "Birinde Tûr adı, diğerinde dağın gölgelik tasviri vardır.",
+      "scopeTr": "Amaç cümlesi gerçekleşmiş takvâ garantisi olarak yorumlanmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-specified-cow",
+      "fromVerseId": "2:68",
+      "toVerseId": "2:71",
+      "type": "nominal_negation",
+      "typeLabelTr": "Nesne niteliğinde olumsuzlama",
+      "fromPatternAr": "إِنَّهَا بَقَرَةٌ لَّا فَارِضٌ وَلَا بِكْرٌ عَوَانٌۢ بَيْنَ ذَٰلِكَ",
+      "toPatternAr": "إِنَّهَا بَقَرَةٌ لَّا ذَلُولٌ تُثِيرُ ٱلْأَرْضَ وَلَا تَسْقِى ٱلْحَرْثَ مُسَلَّمَةٌ لَّا شِيَةَ فِيهَا",
+      "bridgeTr": "Sığırın yaş ve çalışma özellikleri isim nitelemeleri içinde olumsuzlanır.",
+      "contributionTr": "Bir nesneye ait nitelik, insanlara emir/yasak kipinden ayrılır.",
+      "differenceTr": "68 yaş aralığını, 71 işte kullanılma ve alacayı niteler.",
+      "scopeTr": "Lâ kelimesi görüldüğü için her cümle hukukî yasak sayılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-guidance-sense",
+      "fromVerseId": "2:70",
+      "toVerseId": "2:2",
+      "type": "contextual_word_sense",
+      "typeLabelTr": "Hidayetin bağlamsal anlamı",
+      "fromPatternAr": "وَإِنَّآ إِن شَآءَ ٱللَّهُ لَمُهْتَدُونَ",
+      "toPatternAr": "هُدًى لِّلْمُتَّقِينَ",
+      "bridgeTr": "Aranan sığırı bulma ümidi ile kitabın rehberliği aynı kökün farklı bağlamlarıdır.",
+      "contributionTr": "Sözcük anlamını nesne ve konuşmacıyla çözme ihtiyacı görünür olur.",
+      "differenceTr": "70 kavmin sığırı belirleme sözü; 2 kitabın niteliğidir.",
+      "scopeTr": "Bu analitik karşılaştırma iki önermeyi eşanlamlı yapmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-pronoun-chain",
+      "fromVerseId": "2:72",
+      "toVerseId": "2:73",
+      "type": "cross_verse_reference",
+      "typeLabelTr": "Eril ve dişil gönderge",
+      "fromPatternAr": "وَإِذْ قَتَلْتُمْ نَفْسًا فَٱدَّٰرَْٰٔتُمْ فِيهَا",
+      "toPatternAr": "فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا",
+      "bridgeTr": "Vurun emrindeki eril nesne ve dişil parça zamiri önceki öldürülen kişi ile sığır bağlamına döner.",
+      "contributionTr": "Bir ayetin tek başına çözülemeyen katılımcıları bağlam üzerinden izlenir.",
+      "differenceTr": "72 öldürme olayını, 73 eylem buyruğunu taşır.",
+      "scopeTr": "Hangi uzvun kullanıldığı veya katilin kimliği zamirlerden türetilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s002a-an-stone-partitives",
+      "fromVerseId": "2:74",
+      "toVerseId": "2:74",
+      "type": "partitive_quantification",
+      "typeLabelTr": "Bütün değil bir kısmı",
+      "fromPatternAr": "وَإِنَّ مِنَ ٱلْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ ٱلْأَنْهَٰرُ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ ٱلْمَآءُ",
+      "toPatternAr": "وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ ٱللَّهِ",
+      "bridgeTr": "Min el-hicâreti ve minhâ yapıları farklı taş alt kümelerini niteler.",
+      "contributionTr": "Kısmî niceleme ile bütün taşlara genelleme ayrılır.",
+      "differenceTr": "Birinde su çıkarma, diğerinde haşyetle inme vardır.",
+      "scopeTr": "Bütün taşların aynı fiili gösterdiği veya insan psikolojisi taşıdığı sonucu kurulmaz.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "id": "s002a-guard-letters",
+      "titleTr": "Bilinmeyen harflerden anlam uydurulmaz",
+      "detailTr": "Ayrık harfler metin gözlemi olarak saklanır; çözülmüş sır, tarih veya kişi adı diye sunulmaz.",
+      "verseIds": [
+        "2:1",
+        "3:1"
+      ]
+    },
+    {
+      "id": "s002a-guard-speech",
+      "titleTr": "Aktarılan iddia anlatıcı hükmü değildir",
+      "detailTr": "Münafıkların iman, ıslah ve alay beyanları onların konuşma katmanında kalır.",
+      "verseIds": [
+        "2:8",
+        "2:11",
+        "2:13",
+        "2:14"
+      ]
+    },
+    {
+      "id": "s002a-guard-groups",
+      "titleTr": "Yerel grup bütün soya yayılmaz",
+      "detailTr": "Minkum ve ellezîne zalemû gibi alt-grup sınırları korunur; tarihî eleştiri güncel topluluğun değişmez özü yapılmaz.",
+      "verseIds": [
+        "2:59",
+        "2:65"
+      ]
+    },
+    {
+      "id": "s002a-guard-hurt",
+      "titleTr": "Tarihî hitap uygulama talimatı değildir",
+      "detailTr": "2:54’teki tartışmalı hitap tarihî bağlam ve yorum farklarıyla gösterilir; güncel kendine veya başkasına zarar verme talimatına çevrilmez.",
+      "verseIds": [
+        "2:54"
+      ]
+    },
+    {
+      "id": "s002a-guard-parable",
+      "titleTr": "Temsil fiziksel teşhis değildir",
+      "detailTr": "Duyular ve kalp benzetmeleri bedensel engelli kişilere ahlâkî değersizlik atamaz.",
+      "verseIds": [
+        "2:17",
+        "2:18",
+        "2:19",
+        "2:20",
+        "2:74"
+      ]
+    },
+    {
+      "id": "s002a-guard-scope",
+      "titleTr": "Kurtuluş şartları kimlikten ayrılmaz",
+      "detailTr": "2:62’deki iman ve salih amel koşulu korunur; gruba mensubiyet tek başına otomatik sonuç üretmez.",
+      "verseIds": [
+        "2:62",
+        "5:69"
+      ]
+    },
+    {
+      "id": "s002a-guard-story",
+      "titleTr": "Anlatım sırası olay sırası değildir",
+      "detailTr": "Sığır buyruğunun öldürme olayından önce anlatılması olayların aynı kronolojide gerçekleştiği iddiası olmaz.",
+      "verseIds": [
+        "2:67",
+        "2:72",
+        "2:73"
+      ]
+    }
+  ]
+}

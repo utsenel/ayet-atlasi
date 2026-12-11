@@ -1,0 +1,846 @@
+{
+  "metadata": {
+    "id": "surah-004",
+    "method": "bounded_arabic_proposition_v1",
+    "status": "editorial_analytical_draft",
+    "scopeTr": "Nisâ bağlam ve yapı karşılaştırmaları; anlam eşitliği veya otomatik hukuk çıkarımı değildir."
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s004-an-001",
+      "fromVerseId": "4:3",
+      "toVerseId": "4:3",
+      "fromPatternAr": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا۟ فِى ٱلْيَتَٰمَىٰ فَٱنكِحُوا۟ مَا طَابَ لَكُم مِّنَ ٱلنِّسَآءِ مَثْنَىٰ وَثُلَٰثَ وَرُبَٰعَ",
+      "toPatternAr": "فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا۟ فَوَٰحِدَةً",
+      "type": "nested_conditions",
+      "typeLabelTr": "İki adalet şartının ayrımı",
+      "bridgeTr": "İn hiftum ile kurulan iki şart, farklı adalet nesnelerine bağlıdır.",
+      "contributionTr": "Yetim adaleti ile eşler arasındaki adalet tek belirsiz koşul olmaz.",
+      "differenceTr": "İlk dal çoklu seçenek; ikinci dal tek eş sınırı.",
+      "scopeTr": "Sayılar koşulsuz evlenme buyruğu olarak sunulmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/496/3-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%83%C2%A2-suresi/622/129-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-002",
+      "fromVerseId": "4:6",
+      "toVerseId": "4:6",
+      "fromPatternAr": "وَمَن كَانَ غَنِيًّا فَلْيَسْتَعْفِفْ",
+      "toPatternAr": "وَمَن كَانَ فَقِيرًا فَلْيَأْكُلْ بِٱلْمَعْرُوفِ",
+      "type": "parallel_condition_branches",
+      "typeLabelTr": "Varlık durumuna göre iki dal",
+      "bridgeTr": "Men kâne yapısı varlıklı ve yoksul vasi için karşıt koşullar kurar.",
+      "contributionTr": "Aynı vasî rolünün ekonomik duruma göre farklı davranışı görünür.",
+      "differenceTr": "Varlıklı el çeker; yoksul mâruf ölçüde yararlanır.",
+      "scopeTr": "İzin, yetim malının mülkiyetini vasiye taşımaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-003",
+      "fromVerseId": "4:11",
+      "toVerseId": "4:176",
+      "fromPatternAr": "يُوصِيكُمُ ٱللَّهُ فِىٓ أَوْلَٰدِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ",
+      "toPatternAr": "وَإِن كَانُوٓا۟ إِخْوَةً رِّجَالًا وَنِسَآءً فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ",
+      "type": "same_ratio_different_heirs",
+      "typeLabelTr": "Aynı oran, farklı mirasçı",
+      "bridgeTr": "Erkeğe iki kadın payı formülü iki farklı akrabalık senaryosunda geçer.",
+      "contributionTr": "Oranın aynı olması nesne ve koşulu birleştirmez.",
+      "differenceTr": "11 çocuklar; 176 kelâlede kardeşler.",
+      "scopeTr": "Bütün kadın-erkek mirasçıların oranı bu formüle indirgenmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/504/11-12-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-176/diyanet-isleri-baskanligi-meali-1"
+      ]
+    },
+    {
+      "id": "s004-an-004",
+      "fromVerseId": "4:11",
+      "toVerseId": "4:12",
+      "fromPatternAr": "وَلِأَبَوَيْهِ لِكُلِّ وَٰحِدٍ مِّنْهُمَا ٱلسُّدُسُ مِمَّا تَرَكَ إِن كَانَ لَهُۥ وَلَدٌ",
+      "toPatternAr": "وَإِن كَانَ رَجُلٌ يُورَثُ كَلَٰلَةً أَوِ ٱمْرَأَةٌ وَلَهُۥٓ أَخٌ أَوْ أُخْتٌ فَلِكُلِّ وَٰحِدٍ مِّنْهُمَا ٱلسُّدُسُ",
+      "type": "same_fraction_different_role",
+      "typeLabelTr": "Altıda birin farklı sahipleri",
+      "bridgeTr": "Altıda bir her iki ibarede ayrı hak sahiplerine bağlanır.",
+      "contributionTr": "Sayısal benzerliğin miras senaryosu eşitliği olmadığı görülür.",
+      "differenceTr": "11 çocuk varken ebeveyn; 12 kelâlede kardeş.",
+      "scopeTr": "Ön yükümlülük ve akrabalık şartları korunur.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/504/11-12-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-005",
+      "fromVerseId": "4:12",
+      "toVerseId": "4:12",
+      "fromPatternAr": "وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَٰجُكُمْ إِن لَّمْ يَكُن لَّهُنَّ وَلَدٌ",
+      "toPatternAr": "فَإِن كَانَ لَهُنَّ وَلَدٌ فَلَكُمُ ٱلرُّبُعُ مِمَّا تَرَكْنَ",
+      "type": "child_presence_branches",
+      "typeLabelTr": "Çocuk yokluğu ve varlığı",
+      "bridgeTr": "Çocuğun bulunmaması ile bulunması karşıt şart dallarıdır.",
+      "contributionTr": "Koca payının hangi değişkene göre farklılaştığı açıklaşır.",
+      "differenceTr": "Yoklukta yarım; varlıkta dörtte bir.",
+      "scopeTr": "Çocuğun yalnız bu evlilikten olduğu eklenmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/504/11-12-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-006",
+      "fromVerseId": "4:12",
+      "toVerseId": "4:12",
+      "fromPatternAr": "وَلَهُنَّ ٱلرُّبُعُ مِمَّا تَرَكْتُمْ إِن لَّمْ يَكُن لَّكُمْ وَلَدٌ",
+      "toPatternAr": "فَإِن كَانَ لَكُمْ وَلَدٌ فَلَهُنَّ ٱلثُّمُنُ مِمَّا تَرَكْتُم",
+      "type": "child_presence_branches",
+      "typeLabelTr": "Eş payında çocuk şartı",
+      "bridgeTr": "Aynı eşler grubu çocuk yokluğu ve varlığına göre iki oran alır.",
+      "contributionTr": "Oran tek eşe ayrı ayrı çoğaltılmaz.",
+      "differenceTr": "Yoklukta dörtte bir; varlıkta sekizde bir.",
+      "scopeTr": "Pay grubu ve vasiyet/borç sınırı aynen korunur.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/504/11-12-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-007",
+      "fromVerseId": "4:12",
+      "toVerseId": "4:176",
+      "fromPatternAr": "فَإِن كَانُوٓا۟ أَكْثَرَ مِن ذَٰلِكَ فَهُمْ شُرَكَآءُ فِى ٱلثُّلُثِ",
+      "toPatternAr": "وَإِن كَانُوٓا۟ إِخْوَةً رِّجَالًا وَنِسَآءً فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ",
+      "type": "kinship_scope_comparison",
+      "typeLabelTr": "Kelâlede kardeş kapsamı",
+      "bridgeTr": "İki kardeş düzenlemesinin farklı oranları kapsamı incelemeyi gerektirir.",
+      "contributionTr": "Kur’an Yolu’nun ana bir ve baba tarafı kardeş ayrımı görünür olur.",
+      "differenceTr": "12 ortak üçte bir; 176 karma grupta ikiye bir.",
+      "scopeTr": "Kardeş türü lafızda ayrıca adlandırılmadığı için tefsir kaydı açık tutulur.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/504/11-12-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-176/diyanet-isleri-baskanligi-meali-1"
+      ]
+    },
+    {
+      "id": "s004-an-008",
+      "fromVerseId": "4:15",
+      "toVerseId": "4:16",
+      "fromPatternAr": "فَإِن شَهِدُوا۟ فَأَمْسِكُوهُنَّ فِى ٱلْبُيُوتِ حَتَّىٰ يَتَوَفَّىٰهُنَّ ٱلْمَوْتُ أَوْ يَجْعَلَ ٱللَّهُ لَهُنَّ سَبِيلًا",
+      "toPatternAr": "فَإِن تَابَا وَأَصْلَحَا فَأَعْرِضُوا۟ عَنْهُمَآ إِنَّ ٱللَّهَ كَانَ تَوَّابًا رَّحِيمًا",
+      "type": "distinct_end_conditions",
+      "typeLabelTr": "Yaptırımın son bulma şartları",
+      "bridgeTr": "Hattâ/ev ve in/fâ yapıları farklı sona erme yolları kurar.",
+      "contributionTr": "Yaptırımlar süre ve onarım sınırlarından koparılmaz.",
+      "differenceTr": "15 ölüm veya açılan yol; 16 tövbe ve ıslah.",
+      "scopeTr": "Bu yapı karşılaştırması kendiliğinden nesih kararı değildir.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=15&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "s004-an-009",
+      "fromVerseId": "4:17",
+      "toVerseId": "4:18",
+      "fromPatternAr": "لِلَّذِينَ يَعْمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٍ ثُمَّ يَتُوبُونَ مِن قَرِيبٍ فَأُو۟لَٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيْهِمْ",
+      "toPatternAr": "وَلَيْسَتِ ٱلتَّوْبَةُ لِلَّذِينَ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلْمَوْتُ قَالَ إِنِّى تُبْتُ ٱلْـَٰٔنَ",
+      "type": "repentance_time_boundary",
+      "typeLabelTr": "Dönüşün zaman sınırı",
+      "bridgeTr": "Yakın dönüş ile ölüm gelince söylenen dönüş beyanı ayrılır.",
+      "contributionTr": "Ölüm eşiği bir süre sayısı uydurulmadan görünür.",
+      "differenceTr": "17 kabul vaadi; 18 sona bırakılan sözün dışlanması.",
+      "scopeTr": "Her yaşayan kişi hakkında kabul/ret kararı üretilemez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=15&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "s004-an-010",
+      "fromVerseId": "4:23",
+      "toVerseId": "4:23",
+      "fromPatternAr": "وَرَبَٰٓئِبُكُمُ ٱلَّٰتِى فِى حُجُورِكُم مِّن نِّسَآئِكُمُ ٱلَّٰتِى دَخَلْتُم بِهِنَّ",
+      "toPatternAr": "فَإِن لَّمْ تَكُونُوا۟ دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ",
+      "type": "condition_and_negation",
+      "typeLabelTr": "Birleşme şartının olumsuz dalı",
+      "bridgeTr": "Duhûl niteliği ve gerçekleşmemiş olması birbirini sınırlar.",
+      "contributionTr": "Yakın listedeki kayınvalide unsuruna şartın yayılması önlenir.",
+      "differenceTr": "İlk cümle engel; ikinci cümle şart yokluğunda sakınca yokluğu.",
+      "scopeTr": "Nikâhın sona ermesi Diyanet’in açıklayıcı kapsam notudur; yeni Arapça facet değildir.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/516/23-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-011",
+      "fromVerseId": "4:34",
+      "toVerseId": "4:128",
+      "fromPatternAr": "وَٱلَّٰتِى تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ",
+      "toPatternAr": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًا وَٱلصُّلْحُ خَيْرٌ",
+      "type": "same_term_role_reversal",
+      "typeLabelTr": "Nüşûzda değişen endişe sahibi",
+      "bridgeTr": "Nüşûz kaygısında eşlerin rolü iki pasajda değişir.",
+      "contributionTr": "Terim yalnız kadına özgü ontolojik özellik yapılmaz.",
+      "differenceTr": "34 erkek muhatabın endişesi; 128 kadının eşinden endişesi.",
+      "scopeTr": "Farklı çözüm yolları taraf rolleri korunarak incelenir.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%EF%BF%BD-suresi/527/34-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-34/kuran-yolu-meali-5"
+      ]
+    },
+    {
+      "id": "s004-an-012",
+      "fromVerseId": "4:43",
+      "toVerseId": "4:43",
+      "fromPatternAr": "وَلَا جُنُبًا إِلَّا عَابِرِى سَبِيلٍ حَتَّىٰ تَغْتَسِلُوا۟",
+      "toPatternAr": "وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءً فَتَيَمَّمُوا۟ صَعِيدًا طَيِّبًا",
+      "type": "purification_limits",
+      "typeLabelTr": "Temizlikte istisna ve alternatif",
+      "bridgeTr": "Gusle kadar sınır ile su yokluğunda alternatif ayrı yapılar kurar.",
+      "contributionTr": "İstisna ve mazeret tek sınırsız izin olmaz.",
+      "differenceTr": "İlkinde âbirî sebîl; ikincide su yokluğu ve temiz toprak.",
+      "scopeTr": "İki tartışmalı ifade tek mezhep yorumuna kapatılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/536/43-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-013",
+      "fromVerseId": "4:46",
+      "toVerseId": "2:285",
+      "fromPatternAr": "وَيَقُولُونَ سَمِعْنَا وَعَصَيْنَا وَٱسْمَعْ غَيْرَ مُسْمَعٍ وَرَٰعِنَا لَيًّۢا بِأَلْسِنَتِهِمْ وَطَعْنًا فِى ٱلدِّينِ",
+      "toPatternAr": "وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+      "type": "quoted_response_contrast",
+      "typeLabelTr": "Aktarılan itaat ve itaatsizlik",
+      "bridgeTr": "İşitme sonrası iki farklı söz, kendi konuşmacılarıyla karşılaştırılır.",
+      "contributionTr": "Aynı işitme fiili aynı kabul tutumuna işaret etmez.",
+      "differenceTr": "4:46 dil bükülen itaatsizlik; 2:285 mümin kabulü.",
+      "scopeTr": "Konuşmacı değiştirilip sözler ilâhî emir yapılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=253&mode=tefsir&sure=2",
+        "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/291/284-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-014",
+      "fromVerseId": "4:48",
+      "toVerseId": "4:116",
+      "fromPatternAr": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ",
+      "toPatternAr": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ",
+      "type": "repeated_boundary",
+      "typeLabelTr": "Aynı sınırın bağlam değişimi",
+      "bridgeTr": "Aynı şirk bağış sınırı farklı sonuç cümleleri çevresinde geçer.",
+      "contributionTr": "Tekrarlanan önerme ile yakın bağlam farkı birlikte gösterilir.",
+      "differenceTr": "48 büyük iftira; 116 uzak sapma.",
+      "scopeTr": "Aynı ibare başka bütün bağlamların özdeşliği değildir.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-015",
+      "fromVerseId": "4:53",
+      "toVerseId": "4:66",
+      "fromPatternAr": "أَمْ لَهُمْ نَصِيبٌ مِّنَ ٱلْمُلْكِ فَإِذًا لَّا يُؤْتُونَ ٱلنَّاسَ نَقِيرًا",
+      "toPatternAr": "وَلَوْ أَنَّا كَتَبْنَا عَلَيْهِمْ أَنِ ٱقْتُلُوٓا۟ أَنفُسَكُمْ أَوِ ٱخْرُجُوا۟ مِن دِيَٰرِكُم مَّا فَعَلُوهُ إِلَّا قَلِيلٌ مِّنْهُمْ",
+      "type": "counterfactual_forms",
+      "typeLabelTr": "Varsayılan güç ve ağır yük",
+      "bridgeTr": "Gerçekleşmemiş seçenek üzerinden davranış sorgulaması yapılır.",
+      "contributionTr": "Varsayılan içerik fiilî emir veya gerçekleşmiş olay sayılmaz.",
+      "differenceTr": "53 farazî iktidarda esirgeme; 66 farazî yükte az itaat.",
+      "scopeTr": "İki varsayımın fail ve sonuçları birleştirilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-016",
+      "fromVerseId": "4:59",
+      "toVerseId": "4:59",
+      "fromPatternAr": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ",
+      "toPatternAr": "فَإِن تَنَٰزَعْتُمْ فِى شَىْءٍ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ",
+      "type": "authority_and_reference",
+      "typeLabelTr": "İtaat ve ihtilaf mercii",
+      "bridgeTr": "İtaat emrinin ardından ihtilaf halinde başvurulacak merci yeniden belirtilir.",
+      "contributionTr": "Ululemre itaat ile son ölçü aynı liste sanılmaz.",
+      "differenceTr": "İlk cümlede ululemr de var; başvuruda Allah ve elçi açıkça tekrar edilir.",
+      "scopeTr": "Yapıdan sınırsız siyasal itaat sonucu çıkarılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%83%C2%A2-suresi/552/59-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-017",
+      "fromVerseId": "4:66",
+      "toVerseId": "4:29",
+      "fromPatternAr": "وَلَوْ أَنَّا كَتَبْنَا عَلَيْهِمْ أَنِ ٱقْتُلُوٓا۟ أَنفُسَكُمْ أَوِ ٱخْرُجُوا۟ مِن دِيَٰرِكُم مَّا فَعَلُوهُ إِلَّا قَلِيلٌ مِّنْهُمْ",
+      "toPatternAr": "وَلَا تَقْتُلُوٓا۟ أَنفُسَكُمْ إِنَّ ٱللَّهَ كَانَ بِكُمْ رَحِيمًا",
+      "type": "counterfactual_vs_prohibition",
+      "typeLabelTr": "Farazî öldürme ile gerçek yasak",
+      "bridgeTr": "İktulû içeren lev şartı ile doğrudan lâ taktulû yasağı farklı söz edimleridir.",
+      "contributionTr": "Kelime ortaklığı fiilî çelişki veya yeni öldürme emri oluşturmaz.",
+      "differenceTr": "66 gerçekleşmemiş yük varsayımı; 29 doğrudan can yasağı.",
+      "scopeTr": "Karşı-olgusal kip açıkça korunur.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-018",
+      "fromVerseId": "4:67",
+      "toVerseId": "4:68",
+      "fromPatternAr": "وَإِذًا لَّـَٔاتَيْنَٰهُم مِّن لَّدُنَّآ أَجْرًا عَظِيمًا",
+      "toPatternAr": "وَلَهَدَيْنَٰهُمْ صِرَٰطًا مُّسْتَقِيمًا",
+      "type": "cross_verse_ellipsis",
+      "typeLabelTr": "Devam ayetlerinde ortak öncül",
+      "bridgeTr": "İki kısa vaat 66’daki öğüdü uygulama varsayımını sürdürür.",
+      "contributionTr": "Ayet sınırı koşulu görünmez kılmaz.",
+      "differenceTr": "67 büyük ödül; 68 doğru yola iletme.",
+      "scopeTr": "Devam cümleleri koşulsuz vaat olarak çıkarılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-019",
+      "fromVerseId": "4:72",
+      "toVerseId": "4:73",
+      "fromPatternAr": "فَإِنْ أَصَٰبَتْكُم مُّصِيبَةٌ قَالَ قَدْ أَنْعَمَ ٱللَّهُ عَلَىَّ إِذْ لَمْ أَكُن مَّعَهُمْ شَهِيدًا",
+      "toPatternAr": "وَلَئِنْ أَصَٰبَكُمْ فَضْلٌ مِّنَ ٱللَّهِ لَيَقُولَنَّ كَأَن لَّمْ تَكُنۢ بَيْنَكُمْ وَبَيْنَهُۥ مَوَدَّةٌ يَٰلَيْتَنِى كُنتُ مَعَهُمْ فَأَفُوزَ فَوْزًا عَظِيمًا",
+      "type": "outcome_dependent_speech",
+      "typeLabelTr": "Sonuca göre değişen söylem",
+      "bridgeTr": "Musibet ve lütuf iki şart dalında aynı kişinin tutumunu gösterir.",
+      "contributionTr": "İki söz arasındaki motivasyon değişimi görünür olur.",
+      "differenceTr": "72 bulunmamaya sevinme; 73 bulunmuş olmayı dileme.",
+      "scopeTr": "Bu karşılaştırma herhangi bir kişiye otomatik nifak teşhisi değildir.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-020",
+      "fromVerseId": "4:78",
+      "toVerseId": "4:79",
+      "fromPatternAr": "قُلْ كُلٌّ مِّنْ عِندِ ٱللَّهِ",
+      "toPatternAr": "وَمَآ أَصَابَكَ مِن سَيِّئَةٍ فَمِن نَّفْسِكَ",
+      "type": "attribution_levels",
+      "typeLabelTr": "Takdir ve sorumluluk düzlemi",
+      "bridgeTr": "Min indillâh ile min nefsik atıfları farklı açıklama düzlemlerinde korunur.",
+      "contributionTr": "Yüzeysel çelişki veya tek neden zinciri önlenir.",
+      "differenceTr": "78 karşı grubun suçlamasına cevap; 79 ahlâkî sorumluluk.",
+      "scopeTr": "Her mağduriyet kişisel kusur sonucu sayılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/571/78-79-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-021",
+      "fromVerseId": "4:80",
+      "toVerseId": "4:80",
+      "fromPatternAr": "مَّن يُطِعِ ٱلرَّسُولَ فَقَدْ أَطَاعَ ٱللَّهَ",
+      "toPatternAr": "وَمَن تَوَلَّىٰ فَمَآ أَرْسَلْنَٰكَ عَلَيْهِمْ حَفِيظًا",
+      "type": "parallel_conditional_roles",
+      "typeLabelTr": "İtaat sonucu ve elçi sınırı",
+      "bridgeTr": "İtaat eden ve yüz çeviren iki men şartı farklı sorumluluk uçları kurar.",
+      "contributionTr": "Elçiye itaat bağı ile onun gözetici olmaması çelişki sayılmaz.",
+      "differenceTr": "Birinde mümin eylemi; diğerinde elçinin görevi.",
+      "scopeTr": "Fail ve muhatap rolleri yer değiştirilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-022",
+      "fromVerseId": "4:82",
+      "toVerseId": "4:82",
+      "fromPatternAr": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ",
+      "toPatternAr": "وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًا كَثِيرًا",
+      "type": "question_and_counterfactual",
+      "typeLabelTr": "Düşünme çağrısı ve tutarlılık gerekçesi",
+      "bridgeTr": "Soru, ardından başka kaynaktan olma varsayımıyla gerekçelendirilir.",
+      "contributionTr": "Retorik soru ile karşı-olgusal delil ayrı görünür.",
+      "differenceTr": "İlkinde okuma çağrısı; ikincide farklılık beklentisi.",
+      "scopeTr": "Her yorum farkı metinde çelişki sayılmaz veya önceden çözülmüş ilan edilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-023",
+      "fromVerseId": "4:83",
+      "toVerseId": "4:83",
+      "fromPatternAr": "وَإِذَا جَآءَهُمْ أَمْرٌ مِّنَ ٱلْأَمْنِ أَوِ ٱلْخَوْفِ أَذَاعُوا۟ بِهِۦ",
+      "toPatternAr": "وَلَوْ رَدُّوهُ إِلَى ٱلرَّسُولِ وَإِلَىٰٓ أُو۟لِى ٱلْأَمْرِ مِنْهُمْ لَعَلِمَهُ ٱلَّذِينَ يَسْتَنۢبِطُونَهُۥ مِنْهُمْ",
+      "type": "actual_vs_counterfactual",
+      "typeLabelTr": "Haber yayma ve değerlendirmeye götürme",
+      "bridgeTr": "İzâ ile anlatılan davranış, lev ile gerçekleşmemiş daha iyi seçenekle karşılaştırılır.",
+      "contributionTr": "Haber dolaşımıyla içyüzünü anlama ayrılır.",
+      "differenceTr": "İlkinde yayma; ikincide uzman çıkarımına götürme.",
+      "scopeTr": "Bu yapı her haberi gizleme emri değildir.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-80/kuran-yolu-meali-5"
+      ]
+    },
+    {
+      "id": "s004-an-024",
+      "fromVerseId": "4:84",
+      "toVerseId": "2:286",
+      "fromPatternAr": "فَقَٰتِلْ فِى سَبِيلِ ٱللَّهِ لَا تُكَلَّفُ إِلَّا نَفْسَكَ",
+      "toPatternAr": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+      "type": "distinct_restrictions",
+      "typeLabelTr": "Sorumlunun kimliği ve gücü",
+      "bridgeTr": "İllâ ile sınırlama iki farklı yüklem nesnesine uygulanır.",
+      "contributionTr": "Kişinin kendisiyle sorumlu olması, kapasite sınırıyla eşitlenmez.",
+      "differenceTr": "4:84 kim sorumlu; 2:286 ne kadar yük.",
+      "scopeTr": "Ortak hasr kalıbı tek hukukî kural yapılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-025",
+      "fromVerseId": "4:85",
+      "toVerseId": "4:85",
+      "fromPatternAr": "مَّن يَشْفَعْ شَفَٰعَةً حَسَنَةً يَكُن لَّهُۥ نَصِيبٌ مِّنْهَا",
+      "toPatternAr": "وَمَن يَشْفَعْ شَفَٰعَةً سَيِّئَةً يَكُن لَّهُۥ كِفْلٌ مِّنْهَا",
+      "type": "parallel_moral_valence",
+      "typeLabelTr": "İki aracılık ve iki pay",
+      "bridgeTr": "Aynı şart yapısında iyi ve kötü aracılık ayrı karşılıklara bağlanır.",
+      "contributionTr": "Katkı sorumluluğu iki yönde görünür.",
+      "differenceTr": "İyi için nasîb; kötü için kifl.",
+      "scopeTr": "Kelime farkından ölçülmemiş sayısal yük çıkarılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-026",
+      "fromVerseId": "4:86",
+      "toVerseId": "4:94",
+      "fromPatternAr": "وَإِذَا حُيِّيتُم بِتَحِيَّةٍ فَحَيُّوا۟ بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَآ",
+      "toPatternAr": "وَلَا تَقُولُوا۟ لِمَنْ أَلْقَىٰٓ إِلَيْكُمُ ٱلسَّلَٰمَ لَسْتَ مُؤْمِنًا تَبْتَغُونَ عَرَضَ ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+      "type": "greeting_context_difference",
+      "typeLabelTr": "Selâmda farklı eylem bağlamı",
+      "bridgeTr": "Selâm ifadesi gündelik karşılık ve seferde can güvenliği bağlamlarında ayrılır.",
+      "contributionTr": "Selâmın anlamı yalnız ortak kelimeyle daraltılmaz.",
+      "differenceTr": "86 karşılık verme; 94 iman beyanını reddetmeme.",
+      "scopeTr": "86’daki nezaket yükümlülüğü 94’ün güvenlik sınırının yerine geçmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-027",
+      "fromVerseId": "4:95",
+      "toVerseId": "4:98",
+      "fromPatternAr": "لَّا يَسْتَوِى ٱلْقَٰعِدُونَ مِنَ ٱلْمُؤْمِنِينَ غَيْرُ أُو۟لِى ٱلضَّرَرِ وَٱلْمُجَٰهِدُونَ فِى سَبِيلِ ٱللَّهِ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ",
+      "toPatternAr": "إِلَّا ٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ لَا يَسْتَطِيعُونَ حِيلَةً وَلَا يَهْتَدُونَ سَبِيلًا",
+      "type": "capacity_exception_comparison",
+      "typeLabelTr": "Gerçek mazeret biçimleri",
+      "bridgeTr": "Özür kaydı ile çare/yol yokluğu iki farklı eylemin istisnalarıdır.",
+      "contributionTr": "Mazeret terimleri eylemden koparılmaz.",
+      "differenceTr": "95 mücadelede özür; 98 hicrette imkânsızlık.",
+      "scopeTr": "Bir bağlamdaki bütün istisnalar diğerine otomatik taşınmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/588/95-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-028",
+      "fromVerseId": "4:97",
+      "toVerseId": "4:98",
+      "fromPatternAr": "قَالُوا۟ كُنَّا مُسْتَضْعَفِينَ فِى ٱلْأَرْضِ",
+      "toPatternAr": "إِلَّا ٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ لَا يَسْتَطِيعُونَ حِيلَةً وَلَا يَهْتَدُونَ سَبِيلًا",
+      "type": "reported_claim_vs_defined_exception",
+      "typeLabelTr": "İleri sürülen ve tanımlanan güçsüzlük",
+      "bridgeTr": "Müstazaflık sözü önce kişi iddiası, sonra açık şartlı istisna olarak geçer.",
+      "contributionTr": "Aynı kelime farklı kanıt statüsünü gizlemez.",
+      "differenceTr": "97 sorgulanan söylem; 98 çare ve yol yokluğu.",
+      "scopeTr": "Şikâyet edenin imkânı araştırılmadan hüküm verilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/588/95-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-029",
+      "fromVerseId": "4:102",
+      "toVerseId": "4:102",
+      "fromPatternAr": "وَلَا جُنَاحَ عَلَيْكُمْ إِن كَانَ بِكُمْ أَذًى مِّن مَّطَرٍ أَوْ كُنتُم مَّرْضَىٰٓ أَن تَضَعُوٓا۟ أَسْلِحَتَكُمْ",
+      "toPatternAr": "وَخُذُوا۟ حِذْرَكُمْ",
+      "type": "permission_with_remaining_duty",
+      "typeLabelTr": "Araç ruhsatı ve süren tedbir",
+      "bridgeTr": "Silah bırakma izninin ardından tedbir emri sürer.",
+      "contributionTr": "Bir araçtaki kolaylık bütün yükümlülüğün düşmesi değildir.",
+      "differenceTr": "İzin yağmur/hastalık için; tedbir ayrıca emredilir.",
+      "scopeTr": "Ruhsatı kullanmak sorumsuzluk olarak etiketlenmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-102/diyanet-isleri-baskanligi-meali-1"
+      ]
+    },
+    {
+      "id": "s004-an-030",
+      "fromVerseId": "4:111",
+      "toVerseId": "4:112",
+      "fromPatternAr": "وَمَن يَكْسِبْ إِثْمًا فَإِنَّمَا يَكْسِبُهُۥ عَلَىٰ نَفْسِهِۦ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا",
+      "toPatternAr": "وَمَن يَكْسِبْ خَطِيٓـَٔةً أَوْ إِثْمًا ثُمَّ يَرْمِ بِهِۦ بَرِيٓـًٔا فَقَدِ ٱحْتَمَلَ بُهْتَٰنًا وَإِثْمًا مُّبِينًا",
+      "type": "agent_and_false_patient",
+      "typeLabelTr": "Failin yükü ve sahte isnat",
+      "bridgeTr": "Kendi kazanımı ile suçsuz kişiye yöneltilen isnat farklı rol ağı kurar.",
+      "contributionTr": "İftirada yükün gerçekte failde kaldığı görünür.",
+      "differenceTr": "111 kendi eylemi; 112 suçsuzu nesne yapan söz.",
+      "scopeTr": "İsnat edilen kişi otomatik gerçek fail yapılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-031",
+      "fromVerseId": "4:118",
+      "toVerseId": "4:119",
+      "fromPatternAr": "وَقَالَ لَأَتَّخِذَنَّ مِنْ عِبَادِكَ نَصِيبًا مَّفْرُوضًا",
+      "toPatternAr": "وَلَـَٔامُرَنَّهُمْ فَلَيُغَيِّرُنَّ خَلْقَ ٱللَّهِ",
+      "type": "quoted_plan_continuation",
+      "typeLabelTr": "Ayet sınırını aşan şeytan sözü",
+      "bridgeTr": "Kâle ile açılan şeytan sözü sonraki ayetin pekiştirmeli tasarılarıyla sürer.",
+      "contributionTr": "Konuşmacı ayet değişince ilâhî hitaba çevrilmez.",
+      "differenceTr": "118 pay alma; 119 belirli yönlendirmeler.",
+      "scopeTr": "119 sonundaki ilâhî kayıp değerlendirmesi alıntıdan ayrı tutulur.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/611/118-121-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-032",
+      "fromVerseId": "4:120",
+      "toVerseId": "4:122",
+      "fromPatternAr": "يَعِدُهُمْ وَيُمَنِّيهِمْ وَمَا يَعِدُهُمُ ٱلشَّيْطَٰنُ إِلَّا غُرُورًا",
+      "toPatternAr": "وَعْدَ ٱللَّهِ حَقًّا وَمَنْ أَصْدَقُ مِنَ ٱللَّهِ قِيلًا",
+      "type": "promise_truth_contrast",
+      "typeLabelTr": "Vaatlerin farklı doğruluk statüsü",
+      "bridgeTr": "Vaat kelimesi şeytan ve Allah için aynı doğruluk statüsü taşımaz.",
+      "contributionTr": "Söyleyen ve değerlendirme yüklemi birlikte incelenir.",
+      "differenceTr": "120 aldatma; 122 gerçeklik.",
+      "scopeTr": "Kelime veya fiil eşleşmesi anlam eşitliği üretmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/611/118-121-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-033",
+      "fromVerseId": "4:129",
+      "toVerseId": "4:3",
+      "fromPatternAr": "وَلَن تَسْتَطِيعُوٓا۟ أَن تَعْدِلُوا۟ بَيْنَ ٱلنِّسَآءِ وَلَوْ حَرَصْتُمْ",
+      "toPatternAr": "فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا۟ فَوَٰحِدَةً",
+      "type": "justice_scope_comparison",
+      "typeLabelTr": "Adaletin iki kapsamı",
+      "bridgeTr": "Adaleti sağlayamama korkusu ile tam eşitliğe güç yetirememe farklı kapsamda açıklanır.",
+      "contributionTr": "Duygu eşitliği ve haklarda adalet ayrımı görünür olur.",
+      "differenceTr": "3 sayısal tercih şartı; 129 eğilim ve askıda bırakma çevresi.",
+      "scopeTr": "Tefsir açıklaması otomatik norm iptaline dönüşmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%83%C2%A2-suresi/622/129-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-034",
+      "fromVerseId": "4:131",
+      "toVerseId": "4:131",
+      "fromPatternAr": "وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
+      "toPatternAr": "وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَكَانَ ٱللَّهُ غَنِيًّا حَمِيدًا",
+      "type": "repetition_with_condition",
+      "typeLabelTr": "Aynı sahipliğin şart içinde tekrarı",
+      "bridgeTr": "İlk sahiplik bildirimi inkâr varsayımı içinde tekrar edilir.",
+      "contributionTr": "Koşulun Allah’ın mülkünü değiştirmediği retorik olarak görünür.",
+      "differenceTr": "İlk cümle bağımsız; ikinci inkâra cevaptır.",
+      "scopeTr": "Tekrardan yeni iki ayrı ilâhî mülkiyet sınıfı üretilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [],
+      "fromOccurrence": 0
+    },
+    {
+      "id": "s004-an-035",
+      "fromVerseId": "4:133",
+      "toVerseId": "4:66",
+      "fromPatternAr": "إِن يَشَأْ يُذْهِبْكُمْ أَيُّهَا ٱلنَّاسُ وَيَأْتِ بِـَٔاخَرِينَ وَكَانَ ٱللَّهُ عَلَىٰ ذَٰلِكَ قَدِيرًا",
+      "toPatternAr": "وَلَوْ أَنَّا كَتَبْنَا عَلَيْهِمْ أَنِ ٱقْتُلُوٓا۟ أَنفُسَكُمْ أَوِ ٱخْرُجُوا۟ مِن دِيَٰرِكُم مَّا فَعَلُوهُ إِلَّا قَلِيلٌ مِّنْهُمْ",
+      "type": "conditional_vs_counterfactual",
+      "typeLabelTr": "Mümkün şart ve gerçekleşmemiş varsayım",
+      "bridgeTr": "İn yeşe’ ile lev ketebnâ aynı kip değildir.",
+      "contributionTr": "İrade şartı ve farazî karşılaştırma ayrı saklanır.",
+      "differenceTr": "133 değiştirmenin kudreti; 66 ağır yükümlülük varsayımı.",
+      "scopeTr": "Her şart cümlesi gerçekleşmiş olay kabul edilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-036",
+      "fromVerseId": "4:140",
+      "toVerseId": "4:140",
+      "fromPatternAr": "وَقَدْ نَزَّلَ عَلَيْكُمْ فِى ٱلْكِتَٰبِ أَنْ إِذَا سَمِعْتُمْ ءَايَٰتِ ٱللَّهِ يُكْفَرُ بِهَا وَيُسْتَهْزَأُ بِهَا فَلَا تَقْعُدُوا۟ مَعَهُمْ حَتَّىٰ يَخُوضُوا۟ فِى حَدِيثٍ غَيْرِهِۦٓ",
+      "toPatternAr": "إِنَّكُمْ إِذًا مِّثْلُهُمْ",
+      "type": "duration_and_consequence",
+      "typeLabelTr": "Süre sınırı ve ortaklaşma sonucu",
+      "bridgeTr": "Başka söze geçinceye kadar kalmama ile o halde benzer olma birlikte okunur.",
+      "contributionTr": "İzen zamansal/şartlı dönüşünün önceki eyleme bağı görünür.",
+      "differenceTr": "İlk cümle davranış; ikinci sonuç değerlendirmesi.",
+      "scopeTr": "Zorunlu fizikî beraberlik otomatik inanç eşitliği değildir.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-037",
+      "fromVerseId": "4:145",
+      "toVerseId": "4:146",
+      "fromPatternAr": "إِنَّ ٱلْمُنَٰفِقِينَ فِى ٱلدَّرْكِ ٱلْأَسْفَلِ مِنَ ٱلنَّارِ وَلَن تَجِدَ لَهُمْ نَصِيرًا",
+      "toPatternAr": "إِلَّا ٱلَّذِينَ تَابُوا۟ وَأَصْلَحُوا۟ وَٱعْتَصَمُوا۟ بِٱللَّهِ وَأَخْلَصُوا۟ دِينَهُمْ لِلَّهِ فَأُو۟لَٰٓئِكَ مَعَ ٱلْمُؤْمِنِينَ",
+      "type": "cross_verse_exception",
+      "typeLabelTr": "Sonraki ayette gelen istisna",
+      "bridgeTr": "Ağır tehdidin ardından illâ ile tövbe ve onarım grubu ayrılır.",
+      "contributionTr": "Kesilmiş ayet gösterimi istisnayı saklamaz.",
+      "differenceTr": "145 tehdit; 146 dört dönüş niteliği.",
+      "scopeTr": "İstisna yalnız sözlü iddia düzeyine indirgenmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-038",
+      "fromVerseId": "4:150",
+      "toVerseId": "4:152",
+      "fromPatternAr": "وَيَقُولُونَ نُؤْمِنُ بِبَعْضٍ وَنَكْفُرُ بِبَعْضٍ",
+      "toPatternAr": "وَٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ وَلَمْ يُفَرِّقُوا۟ بَيْنَ أَحَدٍ مِّنْهُمْ أُو۟لَٰٓئِكَ سَوْفَ يُؤْتِيهِمْ أُجُورَهُمْ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا",
+      "type": "reported_vs_endorsed_belief",
+      "typeLabelTr": "Seçmeci söz ve olumlu iman ölçüsü",
+      "bridgeTr": "Bazı elçileri reddetme sözü ile ayrım yapmama ölçüsü farklı söyleyen katmanındadır.",
+      "contributionTr": "Aktarılan inanç beyanı kaynak onayı sayılmaz.",
+      "differenceTr": "150 seçmeci grup; 152 ilâhî vaat.",
+      "scopeTr": "Derece farkı iman inkârıyla karıştırılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-039",
+      "fromVerseId": "4:154",
+      "toVerseId": "4:21",
+      "fromPatternAr": "وَأَخَذْنَا مِنْهُم مِّيثَٰقًا غَلِيظًا",
+      "toPatternAr": "وَأَخَذْنَ مِنكُم مِّيثَٰقًا غَلِيظًا",
+      "type": "same_covenant_phrase_different_parties",
+      "typeLabelTr": "Sağlam sözün farklı tarafları",
+      "bridgeTr": "Mîsâkan galîzâ iki ilişkide geçse de taraflar ve yükümlülükler farklıdır.",
+      "contributionTr": "Ortak tamlama iki sözleşmeyi aynı hukuk nesnesi yapmaz.",
+      "differenceTr": "154 ahid topluluğu; 21 eşler arası evlilik sözü.",
+      "scopeTr": "Aile ahdi ile Tûr sahnesi özdeşleştirilmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-040",
+      "fromVerseId": "4:157",
+      "toVerseId": "4:157",
+      "fromPatternAr": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ",
+      "toPatternAr": "وَمَا قَتَلُوهُ",
+      "type": "quoted_claim_and_negation",
+      "typeLabelTr": "Aktarılan iddia ve açık ret",
+      "bridgeTr": "İnnâ katelnâ iddiası, mâ katelûhu reddinden ayrılır.",
+      "contributionTr": "Aynı öldürme fiili zıt doğruluk ve söyleyen statüsüne sahiptir.",
+      "differenceTr": "İlkinde grubun iddiası; ikincide ilâhî ret.",
+      "scopeTr": "Alıntı tek başına olay kaydı veya kanıtlı tarihsel fiil sayılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/651/157-158-ayet-tefsiri"
+      ],
+      "toOccurrence": 0
+    },
+    {
+      "id": "s004-an-041",
+      "fromVerseId": "4:168",
+      "toVerseId": "4:169",
+      "fromPatternAr": "وَلَا لِيَهْدِيَهُمْ طَرِيقًا",
+      "toPatternAr": "إِلَّا طَرِيقَ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أَبَدًا وَكَانَ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرًا",
+      "type": "cross_verse_path_exception",
+      "typeLabelTr": "Yol kelimesinin olumsuz istisnası",
+      "bridgeTr": "Yol gösterilmeme cümlesi sonraki cehennem yolu istisnasıyla tamamlanır.",
+      "contributionTr": "Hidayet/yol fiilinin her kullanımında olumlu sonuç varsayılmaz.",
+      "differenceTr": "168 nefy; 169 olumsuz varış yolu.",
+      "scopeTr": "İstisna ayet numarası yüzünden koparılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": []
+    },
+    {
+      "id": "s004-an-042",
+      "fromVerseId": "4:176",
+      "toVerseId": "4:127",
+      "fromPatternAr": "يَسْتَفْتُونَكَ قُلِ ٱللَّهُ يُفْتِيكُمْ فِى ٱلْكَلَٰلَةِ",
+      "toPatternAr": "وَيَسْتَفْتُونَكَ فِى ٱلنِّسَآءِ قُلِ ٱللَّهُ يُفْتِيكُمْ فِيهِنَّ وَمَا يُتْلَىٰ عَلَيْكُمْ فِى ٱلْكِتَٰبِ",
+      "type": "fatwa_question_and_answer",
+      "typeLabelTr": "İki fetva sorusunun farklı nesnesi",
+      "bridgeTr": "Yesteftûneke ve Allah’ın cevap vermesi iki ayrı hukuk sorusunda kullanılır.",
+      "contributionTr": "Soru biçimi aynı olsa da inceleme nesnesi korunur.",
+      "differenceTr": "127 kadın ve yetim hakları; 176 kelâle payları.",
+      "scopeTr": "Aynı kalıptan aynı hüküm veya pay çıkarılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-176/diyanet-isleri-baskanligi-meali-1",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/620/127-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "s004-an-043",
+      "fromVerseId": "4:55",
+      "toVerseId": "4:162",
+      "fromPatternAr": "فَمِنْهُم مَّنْ ءَامَنَ بِهِۦ وَمِنْهُم مَّن صَدَّ عَنْهُ",
+      "toPatternAr": "لَّٰكِنِ ٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ مِنْهُمْ وَٱلْمُؤْمِنُونَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ",
+      "type": "group_scope_comparison",
+      "typeLabelTr": "Topluluk içinde ayrılan gruplar",
+      "bridgeTr": "Bir kısmı inanır ifadesi ile olumlu grubun ayrıca ayrılması kapsam bakımından karşılaştırılır; aynı kişiler olduğu iddia edilmez.",
+      "contributionTr": "Aynı sözcük veya kişi sınıfı görülse de iki önermenin rol ve kapsam farkı korunur.",
+      "differenceTr": "55 zamiri ihtilaflı grup; 162 açık olumlu istisna.",
+      "scopeTr": "İki pasajdaki kişilerin aynı olduğu varsayılmaz.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=157&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "s004-an-044",
+      "fromVerseId": "4:156",
+      "toVerseId": "4:112",
+      "fromPatternAr": "وَبِكُفْرِهِمْ وَقَوْلِهِمْ عَلَىٰ مَرْيَمَ بُهْتَٰنًا عَظِيمًا",
+      "toPatternAr": "وَمَن يَكْسِبْ خَطِيٓـَٔةً أَوْ إِثْمًا ثُمَّ يَرْمِ بِهِۦ بَرِيٓـًٔا فَقَدِ ٱحْتَمَلَ بُهْتَٰنًا وَإِثْمًا مُّبِينًا",
+      "type": "accusation_role_comparison",
+      "typeLabelTr": "İftiranın farklı isnat yapıları",
+      "bridgeTr": "Meryem hakkındaki iftira ile kendi suçunu masuma yükleme iki farklı isnat yapısıdır; birincide kendi suçunu aktarma şartı yazmaz.",
+      "contributionTr": "Aynı sözcük veya kişi sınıfı görülse de iki önermenin rol ve kapsam farkı korunur.",
+      "differenceTr": "156 Meryem hakkında söz; 112 kendi suçunu masuma atma.",
+      "scopeTr": "Meryem kıssasında ayetin vermediği ayrıntılı suç cümlesi eklenmez.",
+      "status": "analytical_comparison",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/651/157-158-ayet-tefsiri"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "titleTr": "İlk editoryal geçiş",
+      "detailTr": "Kayıtlar Arapça ibareler üzerinde ilk anlam incelemesidir. Bağımsız tefsir heyeti onayı ve bütün yorumların tüketildiği iddiası yoktur.",
+      "verseIds": [
+        "4:1",
+        "4:176"
+      ]
+    },
+    {
+      "titleTr": "Miras oranı şartıyla okunur",
+      "detailTr": "Hak sahibi, çocuk varlığı, kardeş türü, vasiyet/borç ve zarar vermeme kayıtları oranla birlikte gösterilir. Bu veri tek başına bütün miras vakalarını hesaplayan bir fetva motoru değildir.",
+      "verseIds": [
+        "4:7",
+        "4:11",
+        "4:12",
+        "4:176"
+      ]
+    },
+    {
+      "titleTr": "Nikâhta metin ve tefsir ayrımı",
+      "detailTr": "4:23’te anneyle nikâhın sona ermesi Diyanet’in açıklayıcı notudur; Arapça ibarede yeni yazılı şart gibi gösterilmez. Tarihî statü ve yorum ihtilafları korunur.",
+      "verseIds": [
+        "4:23",
+        "4:24",
+        "4:25"
+      ]
+    },
+    {
+      "titleTr": "Aile uyuşmazlığında farklı roller",
+      "detailTr": "4:34’te hitap edilen erkek eş ile kadın zamiri ayrıdır. 4:128’de kaygı duyan kadın, hakkında kaygı duyulan erkek eştir. Nüşûz tek cinsin değişmez özelliği yapılmaz.",
+      "verseIds": [
+        "4:34",
+        "4:35",
+        "4:128",
+        "4:129"
+      ]
+    },
+    {
+      "titleTr": "Aktarılan söz kaynağın onayı değildir",
+      "detailTr": "İddia, itiraz, melek sorusu, mağdur duası ve şeytan tasarısı kendi söyleyeninde kalır. Kur’an’ın cevabı ayrıca modellenir.",
+      "verseIds": [
+        "4:51",
+        "4:62",
+        "4:75",
+        "4:97",
+        "4:118",
+        "4:119",
+        "4:157"
+      ]
+    },
+    {
+      "titleTr": "Farazî içerik gerçek emir olmaz",
+      "detailTr": "4:66’daki lev cümlesi gerçekleşmemiş ağır yük varsayımıdır. Bir ayeti bağlamından çıkararak öldürme veya göç talimatı üretilmez.",
+      "verseIds": [
+        "4:29",
+        "4:53",
+        "4:66",
+        "4:133"
+      ]
+    },
+    {
+      "titleTr": "Takdir ve sorumluluk",
+      "detailTr": "4:78–79 farklı atıf düzlemleriyle incelenir. Hastalık, afet ve mağduriyetlerden kişinin günahkâr olduğu sonucu çıkarılmaz.",
+      "verseIds": [
+        "4:78",
+        "4:79"
+      ]
+    },
+    {
+      "titleTr": "Gerçek mazeret ve tedbir",
+      "detailTr": "Güçsüzlük iddiası ile gerçek imkânsızlık ayrıdır. Hastalıkta silah ruhsatı tedbirin tamamen bırakılması değildir.",
+      "verseIds": [
+        "4:95",
+        "4:97",
+        "4:98",
+        "4:102",
+        "4:103"
+      ]
+    },
+    {
+      "titleTr": "Topluluklar tekleştirilmez",
+      "detailTr": "Min, ferîk, tâife ve minhum kayıtları belirli davranış gruplarını sınırlar. Sonraki olumlu istisnalar korunur; tarihî fiiller bütün sonraki kuşaklara aktarılmaz.",
+      "verseIds": [
+        "4:46",
+        "4:77",
+        "4:81",
+        "4:113",
+        "4:155",
+        "4:161",
+        "4:162"
+      ]
+    },
+    {
+      "titleTr": "Îsâ pasajında bilgi sınırı",
+      "detailTr": "Öldürme iddiası, iki açık ret, şubbihe ifadesi, yükseltme ve ölüm zamiri ayrı tutulur. Metinde bulunmayan kişinin adı, fizikî koordinat veya kesin tarih eklenmez.",
+      "verseIds": [
+        "4:157",
+        "4:158",
+        "4:159",
+        "4:171",
+        "4:172"
+      ]
+    },
+    {
+      "titleTr": "Anlam bağı mantıksal çıkarım değildir",
+      "detailTr": "Birlikte okumayı sağlayan yönlü bağlar her ayetin şartını korur. İki kenarın birleşmesi kendiliğinden yeni hüküm veya otomatik tefsir üretmez.",
+      "verseIds": [
+        "4:58",
+        "4:59",
+        "4:105",
+        "4:135"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+@prefix aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# Vocabulary for domain/ontology.mjs exportGraph() (Turtle and JSON-LD).
+# These definitions describe annotations; they do not certify an interpretation.
+# Import this vocabulary, ontology-shapes.ttl and an exported graph separately.
+# SHACL checks structure. The application additionally verifies the original
+# Arabic corpus SHA-256 and exact UTF-16 evidence slices before accepting data.
+
+aa: a owl:Ontology ;
+    rdfs:label "Âyet Atlası anlam anotasyonu ontolojisi"@tr ;
+    owl:versionInfo "3.0.0-schema.1" ;
+    rdfs:comment "Arapça ayet metnine dayanan, sürümlü ve incelenebilir anlam taslakları. Bir anlam kaydı ayetin bütün anlamının çözüldüğünü göstermez. Kişisel inceleme, kaynak statüsünü veya asıl metni değiştirmez."@tr ;
+    rdfs:seeAlso <https://www.w3.org/TR/rdf-schema/>,
+        <https://www.w3.org/TR/shacl/> .
+
+aa:Verse a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Ayet"@tr ;
+    rdfs:comment "Sûre:ayet kimliği taşıyan kaynak düğümü. Kapsam durumu, metnin anlamının eksiksiz çözüldüğü yönünde bir iddia değildir."@tr .
+
+aa:Concept a owl:Class ;
+    owl:equivalentClass skos:Concept ;
+    rdfs:label "Kavram"@tr ;
+    rdfs:comment "SKOS kavramının yerel adlandırması. Dışa aktarılan kavramlar doğrudan skos:Concept tipindedir; Türkçe ve varsa Arapça tercih edilen etiketler taşır."@tr .
+
+aa:Predicate a owl:Class ;
+    rdfs:subClassOf rdf:Property ;
+    rdfs:label "Anlam yüklemi"@tr ;
+    rdfs:comment "Anlam kaydında rdf:predicate rolünde kullanılan kontrollü yüklem. Bu yüklemi bir kayıtta anmak, kavramlar arasında doğrudan olgusal üçlü kurmaz."@tr .
+
+aa:SemanticClaim a owl:Class ;
+    rdfs:subClassOf rdf:Statement, prov:Entity ;
+    owl:disjointWith aa:LexicalCandidate, aa:PersonalReview ;
+    rdfs:label "Yapılandırılmış anlam kaydı"@tr ;
+    rdfs:comment "Özne, yüklem, nesne, olumlama/olumsuzlama ve sözün işlevini kaynak ifadesiyle birlikte kaydeden kısmi anotasyon. Bilinmeyen özne ve nesne rolleri yazılmaz. RDF reification, açıklanan üçlüyü doğru kabul ederek ileri sürmez; olumsuz, şartlı veya alıntılanan ifadeler doğrudan olumlu olgu üçlülerine dönüştürülmez."@tr .
+
+aa:LexicalCandidate a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    owl:disjointWith aa:SemanticClaim ;
+    rdfs:label "Sözcük tespiti"@tr ;
+    rdfs:comment "Arapça yüzey biçimi ile kavram sözlüğü arasındaki aday eşleşme. Kendi başına anlam iddiası, özne-yüklem-nesne çözümlemesi veya ayetler arası anlam ilişkisi değildir."@tr .
+
+aa:SemanticRelation a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Anlam kayıtlarından türetilen ayet karşılaştırması"@tr ;
+    rdfs:comment "İki ayetteki açık anlam kayıtlarını dayanak gösteren karşılaştırma adayı. Ayetlerin bütün anlamlarının veya hükümlerinin eşitliği iddia edilmez. Simetri, geçişlilik ya da owl:sameAs aksiyomu tanımlanmaz."@tr .
+
+aa:Snapshot a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Ontoloji sürümü"@tr ;
+    rdfs:comment "Bir kez üretilip saklanan kaynak ontoloji sürümü ve değişmez Arapça korpus özeti. Kişisel kararlar bu kaynak sürümünü değiştirmez."@tr .
+
+aa:PersonalReview a owl:Class ;
+    rdfs:subClassOf prov:Activity ;
+    owl:disjointWith aa:SemanticClaim ;
+    rdfs:label "Kişisel inceleme olayı"@tr ;
+    rdfs:comment "Bir anlam kaydına ilişkin gerekçeli, eklemeli inceleme geçmişinin olayı. Kabul kişisel kabul anlamına gelir; ilmî doğrulama veya yayımlanmış tefsir statüsü vermez. reset geçmişi silmez."@tr .
+
+# Snapshot and inventory. Original Arabic is held in the immutable corpus;
+# these hashes and evidence spans preserve the source binding in RDF exports.
+aa:version a owl:DatatypeProperty ;
+    rdfs:domain aa:Snapshot ; rdfs:range xsd:string ;
+    rdfs:label "Ontoloji sürüm etiketi"@tr .
+aa:arabicSourceHash a owl:DatatypeProperty ;
+    rdfs:domain aa:Snapshot ; rdfs:range xsd:string ;
+    rdfs:label "Arapça korpus SHA-256 özeti"@tr ;
+    rdfs:comment "Kanonik ayet sırasındaki kimlik, sekme ve değiştirilmemiş Arapça metin satırlarının satır sonuyla birleştirilmiş UTF-8 SHA-256 özeti."@tr .
+aa:extractionInput a owl:DatatypeProperty ;
+    rdfs:domain aa:Snapshot ; rdfs:range xsd:string ;
+    rdfs:label "Anlam çıkarımı girdisi"@tr ;
+    rdfs:comment "Bu şemada arabic_only. Türkçe sunum ve meal, kaynak Arapça metnin yerine geçmez."@tr .
+aa:verseId a owl:DatatypeProperty ;
+    rdfs:domain aa:Verse ; rdfs:range xsd:string ;
+    rdfs:label "Sûre:ayet kimliği"@tr .
+aa:coverage a owl:DatatypeProperty ;
+    rdfs:domain aa:Verse ; rdfs:range xsd:string ;
+    rdfs:label "Anotasyon kapsamı"@tr ;
+    rdfs:comment "semantic_draft: kısmi anlam taslağı; mentions_only: yalnız sözcük tespiti; pending: anlam anotasyonu bekliyor. Tamamlandı anlamına gelen bir değer yoktur."@tr .
+aa:arabicHash a owl:DatatypeProperty ;
+    rdfs:domain aa:Verse ; rdfs:range xsd:string ;
+    rdfs:label "Ayetin değiştirilmemiş Arapça metninin SHA-256 özeti"@tr .
+aa:kind a owl:DatatypeProperty ;
+    rdfs:domain skos:Concept ; rdfs:range xsd:string ;
+    rdfs:label "Kavram türü"@tr .
+
+# Do not redeclare the global domain/range of rdf:subject, rdf:predicate,
+# rdf:object, skos:prefLabel, skos:broader or prov:wasDerivedFrom.
+# Their local cardinalities are constrained only by the accompanying SHACL.
+aa:inVerse a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:SemanticClaim aa:LexicalCandidate) ] ;
+    rdfs:range aa:Verse ; rdfs:label "Dayanak ayeti"@tr .
+aa:sourceStatus a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticClaim ; rdfs:range xsd:string ;
+    rdfs:label "Anlam kaydının kaynak statüsü"@tr ;
+    rdfs:comment "editorial_draft, rule_candidate, needs_review veya user_draft. Kişisel incelemenin sonucu bu alanı değiştirmez."@tr .
+aa:reviewStatus a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticClaim ; rdfs:range xsd:string ;
+    rdfs:label "Kişisel incelemenin güncel durumu"@tr ;
+    rdfs:comment "pending, proposed, user_accepted, user_rejected veya flagged. aa:sourceStatus alanından bağımsızdır; bir kişisel kabul doğrulanmış tefsir anlamına gelmez."@tr .
+aa:polarity a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticClaim ; rdfs:range xsd:string ;
+    rdfs:label "Olumlama / olumsuzlama"@tr .
+aa:modality a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticClaim ; rdfs:range xsd:string ;
+    rdfs:label "Sözün işlevi"@tr .
+aa:context a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticClaim ; rdfs:range xsd:string ;
+    rdfs:label "Yapılandırılmış bağlamın JSON gösterimi"@tr ;
+    rdfs:comment "Söyleyen, muhatap, kapsam, kıssa ve varsa şart/alıntı bağlamını kayıptan koruyan JSON dizesi. JSON içeriği bu sürümde ayrı RDF rol üçlülerine dönüştürülmez; çözülmemiş roller çözümlenmiş sayılmaz."@tr .
+aa:summaryTr a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticClaim ; rdfs:range xsd:string ;
+    rdfs:label "Anlam kaydının Türkçe açıklaması"@tr .
+
+aa:arabicEvidence a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:SemanticClaim aa:LexicalCandidate) ] ;
+    rdfs:range rdf:langString ; rdfs:label "Asıl Arapça metinden birebir dayanak"@tr ;
+    rdfs:comment "ar dil etiketi taşıyan, Arapça ayetin değiştirilmemiş alt dizgesi. Türkçe meal veya normalleştirilmiş Arapça bu alana yazılmaz."@tr .
+aa:startUtf16 a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:SemanticClaim aa:LexicalCandidate) ] ;
+    rdfs:range xsd:integer ; rdfs:label "Arapça dayanağın UTF-16 başlangıcı"@tr ;
+    rdfs:comment "Sıfır tabanlı, dahil başlangıç. JavaScript String.slice ile aynı UTF-16 kod birimi ölçüsü kullanılır; Unicode kod noktası veya bayt sayısı değildir."@tr .
+aa:endUtf16 a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:SemanticClaim aa:LexicalCandidate) ] ;
+    rdfs:range xsd:integer ; rdfs:label "Arapça dayanağın UTF-16 bitişi"@tr ;
+    rdfs:comment "Hariç bitiş. startUtf16 değerinden büyük olmalıdır. Kaynak metin sınırı ve birebir alt dizge uygulamadaki korpus doğrulayıcısında denetlenir."@tr .
+aa:sourceId a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:SemanticClaim aa:LexicalCandidate) ] ;
+    rdfs:range xsd:string ; rdfs:label "Arapça metin kaynağı kimliği"@tr .
+
+aa:concept a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:LexicalCandidate aa:SemanticRelation) ] ;
+    rdfs:range skos:Concept ; rdfs:label "İlgili kavram"@tr .
+aa:from a owl:ObjectProperty ;
+    rdfs:domain aa:SemanticRelation ; rdfs:range aa:Verse ;
+    rdfs:label "Karşılaştırmanın birinci ayeti"@tr .
+aa:to a owl:ObjectProperty ;
+    rdfs:domain aa:SemanticRelation ; rdfs:range aa:Verse ;
+    rdfs:label "Karşılaştırmanın ikinci ayeti"@tr .
+aa:relationType a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticRelation ; rdfs:range xsd:string ;
+    rdfs:label "Anlam karşılaştırmasının türü"@tr .
+aa:claimEvidence a owl:ObjectProperty ;
+    rdfs:domain aa:SemanticRelation ; rdfs:range aa:SemanticClaim ;
+    rdfs:label "Karşılaştırmanın açık anlam dayanağı"@tr ;
+    rdfs:comment "İki uç ayetin her birinde en az bir anlam kaydı bulunmalıdır. Sözcük adayları bu alanın değerleri olamaz."@tr .
+aa:reasonTr a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticRelation ; rdfs:range xsd:string ;
+    rdfs:label "Karşılaştırmanın Türkçe gerekçesi"@tr .
+aa:status a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf (aa:LexicalCandidate aa:SemanticRelation) ] ;
+    rdfs:range xsd:string ; rdfs:label "Sözcük veya ilişki adayının statüsü"@tr ;
+    rdfs:comment "Sözcükte lexical_candidate; ilişkide derived_candidate veya user_derived_candidate. Anlam kaydındaki kaynak ve kişisel inceleme statülerinin yerine kullanılmaz."@tr .
+aa:derivation a owl:DatatypeProperty ;
+    rdfs:domain aa:SemanticRelation ; rdfs:range xsd:string ;
+    rdfs:label "İlişki türetme yönteminin JSON gösterimi"@tr .
+
+aa:claim a owl:ObjectProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range aa:SemanticClaim ;
+    rdfs:label "İncelenen anlam kaydı"@tr .
+aa:action a owl:DatatypeProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range xsd:string ;
+    rdfs:label "Kişisel inceleme eylemi"@tr .
+aa:reason a owl:DatatypeProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range xsd:string ;
+    rdfs:label "Kişisel inceleme gerekçesi"@tr .
+aa:actor a owl:DatatypeProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range xsd:string ;
+    rdfs:label "Dışa aktarımda anonimleştirilmiş inceleyen"@tr ;
+    rdfs:comment "Dışa aktarım local-user etiketini kullanır. Hesabın platform kimliği dışa aktarılmaz; sunucuda kayıt sahipliği ayrıca korunur."@tr .
+aa:createdAt a owl:DatatypeProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range xsd:string ;
+    rdfs:label "İnceleme zamanının UTC ISO 8601 gösterimi"@tr ;
+    rdfs:comment "Mevcut Turtle/JSON-LD sözleşmesinde xsd:string olarak dışa aktarılır; xsd:dateTime olduğu varsayılmaz."@tr .
+aa:baseRevision a owl:DatatypeProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range xsd:integer ;
+    rdfs:label "Olayın uygulandığı önceki kişisel inceleme sürümü"@tr .
+aa:proposal a owl:DatatypeProperty ;
+    rdfs:domain aa:PersonalReview ; rdfs:range xsd:string ;
+    rdfs:label "Önerilen anlamın veya düzeltmenin JSON gösterimi"@tr ;
+    rdfs:comment "Öneri kaynak sürümüne kendiliğinden uygulanmaz. propose eylemi kişisel user_draft kaydı üretir; flag önerisi inceleme geçmişinde kalır."@tr .

@@ -1,0 +1,628 @@
+{
+  "metadata": {
+    "id": "nisa-87-94",
+    "status": "editorial_analytical_draft",
+    "source": "original_arabic",
+    "presentationLanguage": "tr",
+    "automaticLogicalInference": false,
+    "expertReviewed": false,
+    "methodTr": "Özgün Arapça ibarelerden konuşmacı, kapsam, şart, istisna, kasıt ve tekrar karşılaştırması; dil gözlemi anlam veya hüküm eşitliği sayılmaz.",
+    "sourceDataset": "data/corpus.json",
+    "sourceId": "tanzil",
+    "reviewTr": "Editoryal analitik örneklemdir; bağımsız ilmî hakem onayı verilmiş değildir."
+  },
+  "verseNotes": [
+    {
+      "verseId": "4:87",
+      "titleTr": "Birlik, toplanma ve sözün doğruluğu",
+      "summaryTr": "Ayet üç ayrı yargıyı birleştirir: tek ilâh bildirimi, kıyamette kesin toplanma ve Allah’ın sözünün doğruluğunu vurgulayan soru. Tek konu etiketi bu yargıların farklı işlevlerini örter.",
+      "clauses": [
+        {
+          "id": "na-87-oneness",
+          "labelTr": "Tek ilâh bildirimi",
+          "patternAr": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ"
+        },
+        {
+          "id": "na-87-gather",
+          "labelTr": "Kesin toplanma bildirimi",
+          "patternAr": "لَيَجْمَعَنَّكُمْ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ لَا رَيْبَ فِيهِ"
+        },
+        {
+          "id": "na-87-truth",
+          "labelTr": "Doğruluğu vurgulayan soru",
+          "patternAr": "وَمَنْ أَصْدَقُ مِنَ ٱللَّهِ حَدِيثًا"
+        }
+      ],
+      "scopeTr": "Toplanma bildirimindeki pekiştirme, sorunun retorik işlevi ve tek ilâh bildirimindeki hasr ayrı gözlemlerdir. Aynı pasajda yer almaları, bunlardan birbirini otomatik ispat eden mantıksal kurallar üretmez."
+    },
+    {
+      "verseId": "4:88",
+      "titleTr": "Grup, gerekçe ve retorik soru",
+      "summaryTr": "Muhatapların ikiye ayrılması sorgulanır; anlatılan grubun durumu kendi yaptıklarıyla ilişkilendirilir. Ardından hidayet verme isteği ve yol bulamama yargısı gelir. Kişi rolleri ve gerekçe ayrı tutulmalıdır.",
+      "clauses": [
+        {
+          "id": "na-88-division",
+          "labelTr": "Muhatapların iki gruba ayrılması",
+          "patternAr": "فَمَا لَكُمْ فِى ٱلْمُنَٰفِقِينَ فِئَتَيْنِ"
+        },
+        {
+          "id": "na-88-reason",
+          "labelTr": "Eylem ile belirtilen sonuç arasındaki gerekçe",
+          "patternAr": "وَٱللَّهُ أَرْكَسَهُم بِمَا كَسَبُوٓا۟"
+        },
+        {
+          "id": "na-88-question",
+          "labelTr": "Hidayet isteğini sorgulayan hitap",
+          "patternAr": "أَتُرِيدُونَ أَن تَهْدُوا۟ مَنْ أَضَلَّ ٱللَّهُ"
+        },
+        {
+          "id": "na-88-result",
+          "labelTr": "Şartı izleyen olumsuz sonuç",
+          "patternAr": "وَمَن يُضْلِلِ ٱللَّهُ فَلَن تَجِدَ لَهُۥ سَبِيلًا"
+        }
+      ],
+      "scopeTr": "Buradaki grup zamirleri pasajın yerel göndergeleridir. Bir gruba ait değerlendirme bütün kişilere aktarılmaz; soruda geçen fiil olumlu emir gibi kaydedilmez."
+    },
+    {
+      "verseId": "4:89",
+      "titleTr": "Hicret sınırı ve sonraki ayetin istisnası",
+      "summaryTr": "İlk cümlede anlatılan grubun isteği, muhataplara verilen emir değildir. Velâyet yasağı hicret sınırıyla, sonraki eylem hitabı bir şartla kaydedilir. 4:90’ın istisnası bu ayetin ilgili kapsamıyla birlikte görünmelidir.",
+      "clauses": [
+        {
+          "id": "na-89-reported-desire",
+          "labelTr": "Anlatılan grubun isteği",
+          "patternAr": "وَدُّوا۟ لَوْ تَكْفُرُونَ كَمَا كَفَرُوا۟ فَتَكُونُونَ سَوَآءً"
+        },
+        {
+          "id": "na-89-boundary",
+          "labelTr": "Velâyet yasağının hicret sınırı",
+          "patternAr": "فَلَا تَتَّخِذُوا۟ مِنْهُمْ أَوْلِيَآءَ حَتَّىٰ يُهَاجِرُوا۟ فِى سَبِيلِ ٱللَّهِ"
+        },
+        {
+          "id": "na-89-conditional",
+          "labelTr": "Şartı içinde eylem hitabı",
+          "patternAr": "فَإِن تَوَلَّوْا۟ فَخُذُوهُمْ وَٱقْتُلُوهُمْ حَيْثُ وَجَدتُّمُوهُمْ"
+        },
+        {
+          "id": "na-89-alliance",
+          "labelTr": "Velî ve yardımcı edinmeme",
+          "patternAr": "وَلَا تَتَّخِذُوا۟ مِنْهُمْ وَلِيًّا وَلَا نَصِيرًا"
+        }
+      ],
+      "scopeTr": "4:88’deki grup bağlamı ve 4:90’daki istisna korunmadan emirler tek başına gösterilmez. Hicrete kadar sınırı, ayetin bütün önermelerine uygulanmış küresel bir zaman koşulu değildir."
+    },
+    {
+      "verseId": "4:90",
+      "titleTr": "İstisna, alternatif gruplar ve barış şartı",
+      "summaryTr": "Başlangıçtaki istisna iki grubu “veya” ile ayırır. Ayetin sonundaki uzak durma, savaşmama ve barış sunma birlikte zikredilir; bunları onlara karşı yol/yetki verilmediği sonucu izler. Ortadaki varsayımsal cümle yaşanmış olay kaydı değildir.",
+      "clauses": [
+        {
+          "id": "na-90-treaty",
+          "labelTr": "Antlaşmalı topluma ulaşan istisna grubu",
+          "patternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ"
+        },
+        {
+          "id": "na-90-other",
+          "labelTr": "Savaşmak istemeyen diğer istisna grubu",
+          "patternAr": "أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ"
+        },
+        {
+          "id": "na-90-counterfactual",
+          "labelTr": "Varsayımsal savaş cümlesi",
+          "patternAr": "وَلَوْ شَآءَ ٱللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَٰتَلُوكُمْ"
+        },
+        {
+          "id": "na-90-peace",
+          "labelTr": "Birlikte okunan uzaklaşma, savaşmama ve barış şartı",
+          "patternAr": "فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ"
+        },
+        {
+          "id": "na-90-no-authority",
+          "labelTr": "Onlara karşı yol/yetki verilmemesi",
+          "patternAr": "فَمَا جَعَلَ ٱللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا"
+        }
+      ],
+      "scopeTr": "İstisnanın hangi önceki hitabı sınırladığı ve şartın hangi sonucu taşıdığı ayrı kenarlardır. “Veya” ile belirtilen gruplar tek zorunlu koşul yapılmaz; varsayımsal savaş ifadesi gerçekleşmiş savaş diye kaydedilmez."
+    },
+    {
+      "verseId": "4:91",
+      "titleTr": "Farklı grup ve koordineli olumsuz şart",
+      "summaryTr": "“Diğerleri” ifadesi yeni bir grup betimlemesini başlatır. Sonraki hitap, uzak durma, barış sunma ve elleri çekme fiillerini içeren koordineli olumsuz şartla birlikte okunur. Tek tek fiillerin sözlük olumlu/olumsuz etiketleri cümle kapsamını temsil etmez.",
+      "clauses": [
+        {
+          "id": "na-91-distinct",
+          "labelTr": "Yeni grup ve çift yönlü güvenlik isteği",
+          "patternAr": "سَتَجِدُونَ ءَاخَرِينَ يُرِيدُونَ أَن يَأْمَنُوكُمْ وَيَأْمَنُوا۟ قَوْمَهُمْ"
+        },
+        {
+          "id": "na-91-passive",
+          "labelTr": "Tekrarlanan edilgen olay betimi",
+          "patternAr": "كُلَّ مَا رُدُّوٓا۟ إِلَى ٱلْفِتْنَةِ أُرْكِسُوا۟ فِيهَا"
+        },
+        {
+          "id": "na-91-condition",
+          "labelTr": "Koordineli olumsuz şartın bütünü",
+          "patternAr": "فَإِن لَّمْ يَعْتَزِلُوكُمْ وَيُلْقُوٓا۟ إِلَيْكُمُ ٱلسَّلَمَ وَيَكُفُّوٓا۟ أَيْدِيَهُمْ"
+        },
+        {
+          "id": "na-91-result",
+          "labelTr": "Bu şartı izleyen hitap",
+          "patternAr": "فَخُذُوهُمْ وَٱقْتُلُوهُمْ حَيْثُ ثَقِفْتُمُوهُمْ"
+        },
+        {
+          "id": "na-91-authority",
+          "labelTr": "Anlatılan gruba bağlı yetki bildirimi",
+          "patternAr": "وَأُو۟لَٰٓئِكُمْ جَعَلْنَا لَكُمْ عَلَيْهِمْ سُلْطَٰنًا مُّبِينًا"
+        }
+      ],
+      "scopeTr": "Tam şart ibaresi tek kapsam olarak korunur. Olumsuzluk yalnız ilk fiile hapsedilmez; buradan otomatik Boolean dönüşüm, 4:90’ın mantıksal tersi veya genel saldırı yetkisi türetilmez. “Diğerleri” 4:90’daki grupla özdeşleştirilmez."
+    },
+    {
+      "verseId": "4:92",
+      "titleTr": "Hata, hak sahipleri ve yükümlülük dalları",
+      "summaryTr": "Hata niteliği, ölen kişinin toplumsal ilişkisi, hak sahiplerinin bağışı ve imkân bulunamaması farklı değişkenlerdir. Diyet ve özgürleştirme tek sonuç düğümüne sıkıştırılmamalıdır; her istisna kendi sonucuna bağlanmalıdır.",
+      "clauses": [
+        {
+          "id": "na-92-norm",
+          "labelTr": "Hata durumunu ayıran başlangıç",
+          "patternAr": "وَمَا كَانَ لِمُؤْمِنٍ أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَـًٔا"
+        },
+        {
+          "id": "na-92-base",
+          "labelTr": "Hatayla öldürme halinde açıklanan yükümlülükler",
+          "patternAr": "وَمَن قَتَلَ مُؤْمِنًا خَطَـًٔا فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦٓ"
+        },
+        {
+          "id": "na-92-waiver",
+          "labelTr": "Hak sahiplerinin diyet bağışı",
+          "patternAr": "وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦٓ إِلَّآ أَن يَصَّدَّقُوا۟"
+        },
+        {
+          "id": "na-92-hostile",
+          "labelTr": "Düşman topluluktan olan mümin için dal",
+          "patternAr": "فَإِن كَانَ مِن قَوْمٍ عَدُوٍّ لَّكُمْ وَهُوَ مُؤْمِنٌ فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ"
+        },
+        {
+          "id": "na-92-covenant",
+          "labelTr": "Antlaşmalı toplulukla ilgili dal",
+          "patternAr": "وَإِن كَانَ مِن قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ فَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦ وَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ"
+        },
+        {
+          "id": "na-92-fallback",
+          "labelTr": "İmkân bulamama halinde oruç dalı",
+          "patternAr": "فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ"
+        }
+      ],
+      "scopeTr": "“Hata dışında” ifadesi öldürmeye izin veren bir önerme değildir. Bağış istisnası diyet dalına bağlanır; bütün yükümlülükleri kaldırmaz. Antlaşmalı topluluk cümlesindeki yorum ayrıntıları yalnız sözdiziminden kesinleştirilmez; imkânsızlık dalına başka ayetlerdeki alternatifler eklenmez."
+    },
+    {
+      "verseId": "4:93",
+      "titleTr": "Kasıt niteliği ve uhrevî sonuç",
+      "summaryTr": "Öldürme fiili “kasten” niteliğiyle koşula yerleştirilir; belirtilen sonuç ağır uhrevî tehdittir. 4:92 ile karşılaştırma, olayın kasıt niteliğinin ve açıklanan sonuç türünün değişmesini gösterir.",
+      "clauses": [
+        {
+          "id": "na-93-intent",
+          "labelTr": "Kasıt içeren şart",
+          "patternAr": "وَمَن يَقْتُلْ مُؤْمِنًا مُّتَعَمِّدًا"
+        },
+        {
+          "id": "na-93-consequence",
+          "labelTr": "Belirtilen uhrevî sonuç",
+          "patternAr": "فَجَزَآؤُهُۥ جَهَنَّمُ خَٰلِدًا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيْهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمًا"
+        }
+      ],
+      "scopeTr": "Bu ayette açıklanan uhrevî sonuç ile önceki ayetteki diyet ve kefaret aynı sonuç türü değildir. Tövbe ve bağışlanma tartışması salt kasıt etiketiyle çözülemez; tefsir değerlendirmesi ayrı tutulmalıdır."
+    },
+    {
+      "verseId": "4:94",
+      "titleTr": "Araştırma, aktarılan söz ve çıkar gerekçesi",
+      "summaryTr": "“İzâ” sefer şartını açar. Araştırma emri iki kez gelir. “Sen mümin değilsin” ayetin kişiye verdiği hüküm olarak değil, söylenmesi yasaklanan sözün içeriği olarak kaydedilir. Çıkar arayışı ve geçmişe hatırlatma ayrı gerekçe katmanlarıdır.",
+      "clauses": [
+        {
+          "id": "na-94-condition",
+          "labelTr": "Sefer şartı",
+          "patternAr": "إِذَا ضَرَبْتُمْ فِى سَبِيلِ ٱللَّهِ"
+        },
+        {
+          "id": "na-94-verify-first",
+          "labelTr": "İlk araştırma emri",
+          "patternAr": "فَتَبَيَّنُوا۟",
+          "occurrence": 0
+        },
+        {
+          "id": "na-94-prohibited-speech",
+          "labelTr": "Söylenmesi yasaklanan sözün bütünü",
+          "patternAr": "وَلَا تَقُولُوا۟ لِمَنْ أَلْقَىٰٓ إِلَيْكُمُ ٱلسَّلَٰمَ لَسْتَ مُؤْمِنًا"
+        },
+        {
+          "id": "na-94-quotation",
+          "labelTr": "Yasak kapsamındaki aktarılan ifade",
+          "patternAr": "لَسْتَ مُؤْمِنًا"
+        },
+        {
+          "id": "na-94-interest",
+          "labelTr": "Dünyevî çıkar arayışı",
+          "patternAr": "تَبْتَغُونَ عَرَضَ ٱلْحَيَوٰةِ ٱلدُّنْيَا"
+        },
+        {
+          "id": "na-94-reminder",
+          "labelTr": "Muhatapların geçmişine hatırlatma",
+          "patternAr": "كَذَٰلِكَ كُنتُم مِّن قَبْلُ فَمَنَّ ٱللَّهُ عَلَيْكُمْ"
+        },
+        {
+          "id": "na-94-verify-second",
+          "labelTr": "Tekrarlanan araştırma emri",
+          "patternAr": "فَتَبَيَّنُوٓا۟",
+          "occurrence": 1
+        }
+      ],
+      "scopeTr": "İki araştırma emri ayrı Arapça aralıklara bağlanır. Aktarılan inkâr cümlesi konuşmacının olumladığı önerme yapılmaz. Kayıt bu korpustaki selâm okuyuşunu korur; diğer kıraatler bu metne sessizce karıştırılmaz. Görünür beyana ilişkin davranış sınırı, kişinin iç inancını bilme yetkisi değildir."
+    }
+  ],
+  "relations": [
+    {
+      "id": "na-gathering-forms",
+      "fromVerseId": "4:87",
+      "toVerseId": "3:9",
+      "type": "parallel_proposition_forms",
+      "typeLabelTr": "Bildirim ve dua biçimi",
+      "fromPatternAr": "لَيَجْمَعَنَّكُمْ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ لَا رَيْبَ فِيهِ",
+      "toPatternAr": "إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ",
+      "bridgeTr": "Her iki ibare toplanmayı ve o gün hakkında şüphe bulunmayışını bildirir; biri fiil cümlesi, diğeri dua içindeki isim yüklemidir.",
+      "contributionTr": "Toplanma yargısı korunurken konuşma konumu ve cümle biçiminin değişmesi görülebilir.",
+      "differenceTr": "4:87 ilâhî hitapta muhataplara yönelir; 3:9 dua içinde Allah’a hitap eder.",
+      "scopeTr": "Yargı paralelliği bütün iki ayetin eş anlamlı olduğu veya aynı konuşmacıya ait bulunduğu anlamına gelmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-truth-question",
+      "fromVerseId": "4:87",
+      "toVerseId": "4:122",
+      "type": "rhetorical_parallel",
+      "typeLabelTr": "Retorik soru paralelliği",
+      "fromPatternAr": "وَمَنْ أَصْدَقُ مِنَ ٱللَّهِ حَدِيثًا",
+      "toPatternAr": "وَمَنْ أَصْدَقُ مِنَ ٱللَّهِ قِيلًا",
+      "bridgeTr": "İki ayet de Allah’tan daha doğru sözlü kim bulunduğunu soran aynı retorik yapıyı kullanır.",
+      "contributionTr": "Doğruluk vurgusunun toplanma bildirimi ve mükâfat vaadi içinde nasıl işlediği karşılaştırılır.",
+      "differenceTr": "4:87 toplanma bildiriminin; 4:122 cennet vaadinin ardından gelir. Son kelimeler de aynı değildir.",
+      "scopeTr": "Retorik benzerlik, iki pasajdaki bütün vaad ve sonuçları tek önerme yapmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-local-referent",
+      "fromVerseId": "4:88",
+      "toVerseId": "4:89",
+      "type": "reference_continuity",
+      "typeLabelTr": "Yerel gönderge sürekliliği",
+      "fromPatternAr": "فَمَا لَكُمْ فِى ٱلْمُنَٰفِقِينَ فِئَتَيْنِ",
+      "toPatternAr": "وَدُّوا۟ لَوْ تَكْفُرُونَ كَمَا كَفَرُوا۟ فَتَكُونُونَ سَوَآءً",
+      "bridgeTr": "4:89’un çoğul öznesi önceki ayette ele alınan grup bağlamıyla okunur; ilk cümle bu grubun isteğini aktarır.",
+      "contributionTr": "“Onlar” zamirinin yerel kapsamı ve aktarılan istek ile muhataba verilen emir arasındaki fark açılır.",
+      "differenceTr": "4:88 muhatapların grup hakkındaki ayrılığını sorgular; 4:89 grubun isteğini betimler.",
+      "scopeTr": "Yerel gönderge bütün inanmayanlarla özdeşleştirilmez; istek içindeki fiil muhataba verilmiş emir gibi kodlanmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-arkasa-voice",
+      "fromVerseId": "4:88",
+      "toVerseId": "4:91",
+      "type": "voice_comparison",
+      "typeLabelTr": "Etken ve edilgen anlatım",
+      "fromPatternAr": "وَٱللَّهُ أَرْكَسَهُم بِمَا كَسَبُوٓا۟",
+      "toPatternAr": "كُلَّ مَا رُدُّوٓا۟ إِلَى ٱلْفِتْنَةِ أُرْكِسُوا۟ فِيهَا",
+      "bridgeTr": "Aynı kökün 4:88’de etken ve gerekçesi belirtilen, 4:91’de edilgen ve tekrarlanan durum içindeki kullanımı karşılaştırılır.",
+      "contributionTr": "Kök eşleşmesinin tek başına aynı olay veya aynı grup demek olmadığı, çatı ve gerekçeyle görünür olur.",
+      "differenceTr": "4:88 yaptıklarıyla bağlantı kurar; 4:91 “diğerleri” diye başlayan grubun tekrar eden davranışını anlatır.",
+      "scopeTr": "Bu dil gözlemi iki grubu birleştirmez ve iki ayeti eşdeğer hüküm olarak sunmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-cross-verse-exception",
+      "fromVerseId": "4:89",
+      "toVerseId": "4:90",
+      "type": "cross_verse_exception",
+      "typeLabelTr": "Sonraki ayetteki istisna",
+      "fromPatternAr": "فَإِن تَوَلَّوْا۟ فَخُذُوهُمْ وَٱقْتُلُوهُمْ حَيْثُ وَجَدتُّمُوهُمْ",
+      "toPatternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ",
+      "bridgeTr": "4:90’ın başındaki istisna, önceki ayetin ilgili hitabını sınırlayan bir devam olarak görünür tutulur.",
+      "contributionTr": "Bir ayetin satır sınırı, önceki hitabın anlam ve kapsam sınırı sanılmaz.",
+      "differenceTr": "4:89 şartlı hitabı; 4:90 bu kapsamın dışında tutulan grupları açar.",
+      "scopeTr": "İstisna bütün diğer ayetlere yayılmaz; 4:90’ın devamındaki alternatif grup ve barış şartı da ayrıca okunur.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-emigration-boundary",
+      "fromVerseId": "4:89",
+      "toVerseId": "8:72",
+      "type": "temporal_boundary_parallel",
+      "typeLabelTr": "Hicrete kadar sınırı",
+      "fromPatternAr": "فَلَا تَتَّخِذُوا۟ مِنْهُمْ أَوْلِيَآءَ حَتَّىٰ يُهَاجِرُوا۟ فِى سَبِيلِ ٱللَّهِ",
+      "toPatternAr": "مَا لَكُم مِّن وَلَٰيَتِهِم مِّن شَىْءٍ حَتَّىٰ يُهَاجِرُوا۟",
+      "bridgeTr": "İki pasajda velâyetle ilgili ifade hicrete kadar süren bir sınırla birlikte kurulmuştur.",
+      "contributionTr": "Hicret kelimesinin ortaklığına ek olarak aynı sınırlayıcı yapının hangi ilişkiyi etkilediği görülebilir.",
+      "differenceTr": "4:89 önceki bağlamdaki gruba dair yasak içerir; 8:72 iman edip hicret etmeyenlerle ilgili velâyet ve yardım bağlamındadır.",
+      "scopeTr": "Velâyetin bütün anlamları ve tarihî şartlar eşitlenmez; kişiler aynı grup kabul edilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-exception-alternatives",
+      "fromVerseId": "4:90",
+      "toVerseId": "4:90",
+      "type": "alternative_groups",
+      "typeLabelTr": "İki alternatif istisna grubu",
+      "fromPatternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ",
+      "toPatternAr": "أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ",
+      "bridgeTr": "İstisna bölümünde “veya” antlaşmalı topluma ulaşma ile savaşmaya gönlü elvermeyerek gelme durumlarını ayırır.",
+      "contributionTr": "İki ayrı tanımlama yanlışlıkla aynı kişinin birlikte taşıması gereken tek koşula dönüştürülmez.",
+      "differenceTr": "İlk dal antlaşma ilişkisine; ikinci dal savaşmak istememe betimine dayanır.",
+      "scopeTr": "Ayetin sonraki barış şartı ve sonuç cümlesi bu iki spanın yerine geçmez; ayrıca korunur.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-peace-conditions",
+      "fromVerseId": "4:90",
+      "toVerseId": "4:91",
+      "type": "condition_bundle_contrast",
+      "typeLabelTr": "Birleşik şartların karşılaştırılması",
+      "fromPatternAr": "فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ",
+      "toPatternAr": "فَإِن لَّمْ يَعْتَزِلُوكُمْ وَيُلْقُوٓا۟ إِلَيْكُمُ ٱلسَّلَمَ وَيَكُفُّوٓا۟ أَيْدِيَهُمْ",
+      "bridgeTr": "Uzak durma ve barış ifadeleri iki ayette farklı grup betimleri ve farklı şart kapsamları içinde yer alır.",
+      "contributionTr": "4:91’de olumsuzluğun yalnız ilk fiile bağlanmasının doğuracağı anlam kaybı, tam cümle karşılaştırmasıyla önlenir.",
+      "differenceTr": "4:90 uzaklaşma, savaşmama ve barış sunmayı; 4:91 başka grubun koordineli olumsuz şartını taşır.",
+      "scopeTr": "4:91 tam bir şart ibaresi olarak saklanır; 4:90’ın otomatik mantıksal tersi yapılmaz, Boolean dönüşüm veya hüküm üretimi uygulanmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-covenant-functions",
+      "fromVerseId": "4:90",
+      "toVerseId": "4:92",
+      "type": "shared_parameter_different_effect",
+      "typeLabelTr": "Antlaşmanın farklı işlevleri",
+      "fromPatternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ",
+      "toPatternAr": "وَإِن كَانَ مِن قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ فَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦ وَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ",
+      "bridgeTr": "Antlaşmalı topluluk ilişkisi iki ayette de kapsamı etkileyen bir değişkendir; bağlandığı sonuç farklıdır.",
+      "contributionTr": "Aynı ilişki niteliğinin saldırı kapsamı ve ölüm sonrası yükümlülük gibi farklı olay çerçevelerinde kullanıldığı görülür.",
+      "differenceTr": "4:90 istisna grubunu; 4:92 diyet ve özgürleştirme yükümlülüğünün bir dalını belirler.",
+      "scopeTr": "Ortak antlaşma ifadesi kişi statülerini ve bütün hukukî sonuçları aynılaştırmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-covenant-assistance",
+      "fromVerseId": "4:90",
+      "toVerseId": "8:72",
+      "type": "exception_scope_parallel",
+      "typeLabelTr": "Antlaşma ile kapsam sınırı",
+      "fromPatternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ",
+      "toPatternAr": "إِلَّا عَلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ",
+      "bridgeTr": "Antlaşma ilişkisi iki ayrı hitapta istisna ve sınır kuran öğe olarak yer alır.",
+      "contributionTr": "Sadece “antlaşma” etiketi yerine, antlaşmanın hangi eylem veya yükümlülüğün kapsamına bağlandığı incelenir.",
+      "differenceTr": "4:90 önceki eylem hitabının istisnasındadır; 8:72 yardım yükümlülüğünün sınırındadır.",
+      "scopeTr": "İki istisnanın muhatabı ve etki alanı korunur; aynı soyut kavramdan yeni genel hüküm çıkarılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-intention-contrast",
+      "fromVerseId": "4:92",
+      "toVerseId": "4:93",
+      "type": "intent_contrast",
+      "typeLabelTr": "Hata ve kasıt ayrımı",
+      "fromPatternAr": "وَمَن قَتَلَ مُؤْمِنًا خَطَـًٔا",
+      "toPatternAr": "وَمَن يَقْتُلْ مُؤْمِنًا مُّتَعَمِّدًا",
+      "bridgeTr": "Öldürme olayı ve mağdur niteliği benzer çerçevede görünürken hata ile kasıt belirleyici ayrım olarak değiştirilir.",
+      "contributionTr": "Fiilin kökü üzerinden kurulan yüzey eşleşmesi yerine olayın niyet niteliği ve açıklanan sonuç türü karşılaştırılır.",
+      "differenceTr": "4:92 hatayla öldürme için yükümlülük dalları; 4:93 kasten öldürme için uhrevî tehdit bildirir.",
+      "scopeTr": "İki sonuç türü birbiri yerine konmaz; bir ayette belirtilmeyen dünyevî yaptırımlar diğerinden otomatik türetilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-error-intent-domains",
+      "fromVerseId": "4:92",
+      "toVerseId": "33:5",
+      "type": "intent_dimension_comparison",
+      "typeLabelTr": "Hata ve kasıt farklı alanlarda",
+      "fromPatternAr": "وَمَا كَانَ لِمُؤْمِنٍ أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَـًٔا",
+      "toPatternAr": "وَلَيْسَ عَلَيْكُمْ جُنَاحٌ فِيمَآ أَخْطَأْتُم بِهِۦ وَلَٰكِن مَّا تَعَمَّدَتْ قُلُوبُكُمْ",
+      "bridgeTr": "İki pasajda hata niteliği eylemin değerlendirilmesinde rol oynar; 33:5 ayrıca kalbin kastını açıkça karşılaştırır.",
+      "contributionTr": "Hata–kasıt ayrımının ortak bir inceleme boyutu olduğu, olay türü değiştirilmeden gösterilir.",
+      "differenceTr": "4:92 öldürme ve buna bağlı yükümlülükler; 33:5 soy nispeti bağlamındaki hata ve kasıtla ilgilidir.",
+      "scopeTr": "Bir alandaki sorumluluk veya yaptırım başka alana taşınmaz. 4:92’deki istisna öldürmeye izin sayılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-waiver-scope",
+      "fromVerseId": "4:92",
+      "toVerseId": "4:92",
+      "type": "local_exception_scope",
+      "typeLabelTr": "Diyet bağışının kapsamı",
+      "fromPatternAr": "وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦٓ",
+      "toPatternAr": "إِلَّآ أَن يَصَّدَّقُوا۟",
+      "bridgeTr": "Hak sahiplerinin bağışı, ayette diyetin aileye verilmesi ifadesinin ardından gelen istisna olarak bağlanır.",
+      "contributionTr": "Bağışın hangi yükümlülüğü etkilediği görünür olur; özgürleştirme gibi başka dallar kendiliğinden silinmez.",
+      "differenceTr": "İlk ibare ödeme ve alıcıları; ikinci ibare bu haktan vazgeçme istisnasını belirtir.",
+      "scopeTr": "İstisna bütün ayetin yükümlülüklerine uygulanmaz. Buradaki kişiler diyet hakkının sahipleri bağlamında okunur.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-fallback-parallel",
+      "fromVerseId": "4:92",
+      "toVerseId": "58:4",
+      "type": "fallback_structure_parallel",
+      "typeLabelTr": "İmkânsızlık halinde alternatif",
+      "fromPatternAr": "فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ",
+      "toPatternAr": "فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ",
+      "bridgeTr": "İki ayette imkân bulamama şartını iki ay peş peşe oruç yükümlülüğü izleyen aynı yapı bulunur.",
+      "contributionTr": "Alternatif yükümlülük yapısı karşılaştırılırken bu yapının hangi olay ve önceki yükümlülükle ilişkili olduğu sorgulanır.",
+      "differenceTr": "4:92 hatayla öldürme bağlamındadır; 58:4 önceki ayetteki zıhâr bağlamını sürdürür ve başka bir alternatif daha içerir.",
+      "scopeTr": "58:4’teki yoksul doyurma dalı 4:92’ye eklenmez; benzer ifade bütün kefaret ağacını aynılaştırmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-verification-repeat",
+      "fromVerseId": "4:94",
+      "toVerseId": "4:94",
+      "type": "repetition",
+      "typeLabelTr": "Araştırma emrinin tekrarı",
+      "fromPatternAr": "فَتَبَيَّنُوا۟",
+      "fromOccurrence": 0,
+      "toPatternAr": "فَتَبَيَّنُوٓا۟",
+      "toOccurrence": 1,
+      "bridgeTr": "Aynı emir ayetin başında sefer şartından sonra, sonunda ise geçmişe hatırlatmanın ardından tekrar edilir.",
+      "contributionTr": "Tekrarın iki ayrı bağlam noktasına yerleştiği ve araştırma vurgusunu ayet boyunca taşıdığı görülebilir.",
+      "differenceTr": "İlk kullanım sefer şartını izler; ikinci kullanım muhatapların geçmişi ve ilâhî lütuf hatırlatmasını izler.",
+      "scopeTr": "İki konum aynı kanıt aralığına düşürülmez; tekrardan yeni veya birbirinden bağımsız hukukî prosedürler türetilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-verification-triggers",
+      "fromVerseId": "4:94",
+      "toVerseId": "49:6",
+      "type": "conditional_command_parallel",
+      "typeLabelTr": "Aynı emir, farklı şart",
+      "fromPatternAr": "إِذَا ضَرَبْتُمْ فِى سَبِيلِ ٱللَّهِ فَتَبَيَّنُوا۟",
+      "toPatternAr": "إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟",
+      "bridgeTr": "İki ayette araştırma emri bir tetikleyici şartı izler; araştırılacak durum aynı değildir.",
+      "contributionTr": "Ortak fiilin ötesinde şart, muhatap ve sonraki davranışın dayanağı birlikte karşılaştırılır.",
+      "differenceTr": "4:94 seferde karşılaşılan kişinin durumu; 49:6 belirli nitelikteki haber kaynağından gelen haber hakkındadır.",
+      "scopeTr": "Haber kaynağının niteliği karşılaşılan kişiye aktarılmaz; farklı şartlar tek olaya veya tek ispat usulüne indirgenmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-travel-word-sense",
+      "fromVerseId": "4:94",
+      "toVerseId": "4:101",
+      "type": "contextual_word_sense",
+      "typeLabelTr": "Fiil ve tümleçle anlam seçimi",
+      "fromPatternAr": "إِذَا ضَرَبْتُمْ فِى سَبِيلِ ٱللَّهِ",
+      "toPatternAr": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ",
+      "bridgeTr": "Her iki ibarede fiil, tümleci ve sefer/yolculuk bağlamıyla okunur; çıplak kök için verilen genel sözlük etiketi yeterli değildir.",
+      "contributionTr": "“Vurmak / örnek vermek” biçimindeki genel etiketin bu bağlamları açıklamadığı ve ibare düzeyinde inceleme gerektiği görünür olur.",
+      "differenceTr": "4:94 karşılaşmada araştırma; 4:101 yolculukta namaz bağlamına açılan şarttır.",
+      "scopeTr": "Dilsel karşılaştırma araştırma ve namaz hükümlerini birleştirmez; bir fiilin bütün kullanımları için tek anlam seçilmez.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "na-prohibited-quotation",
+      "fromVerseId": "4:94",
+      "toVerseId": "4:94",
+      "type": "quotation_scope",
+      "typeLabelTr": "Yasaklanan sözün kapsamı",
+      "fromPatternAr": "وَلَا تَقُولُوا۟ لِمَنْ أَلْقَىٰٓ إِلَيْكُمُ ٱلسَّلَٰمَ",
+      "toPatternAr": "لَسْتَ مُؤْمِنًا",
+      "bridgeTr": "İkinci ibare, ilk ibarede söylenmesi yasaklanan sözün içeriğidir; ayetin karşılaşılan kişiye verdiği bağımsız hüküm değildir.",
+      "contributionTr": "Bir metinde geçen söz ile metnin onayladığı yargı arasındaki ayrım, açık konuşma kapsamıyla korunur.",
+      "differenceTr": "İlk ibare muhatapların konuşmasını sınırlar; ikinci ibare bu sınırın içinde aktarılan ifadedir.",
+      "scopeTr": "Aktarılan inkâr cümlesi olumlanmış ilâhî önerme veya kişinin iç inancını belirleyen otomatik sınıflandırma yapılmaz.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "id": "na-guard-local-group",
+      "titleTr": "Yerel grup bütün insanlara genişletilmez",
+      "detailTr": "4:88–89’daki yerel zamir zinciri ile 4:91’deki “diğerleri” ayrımı korunur. Kaynak anotasyonunda kullanılan geniş sınıf adları aynı kişi veya aynı grup eşitliği sayılmaz.",
+      "verseIds": [
+        "4:88",
+        "4:89",
+        "4:90",
+        "4:91"
+      ]
+    },
+    {
+      "id": "na-guard-exception-context",
+      "titleTr": "4:89, 4:90’ın istisnasıyla görünür",
+      "detailTr": "Koşullu eylem hitabı tek başına bir komut kartına dönüşmez. Sonraki ayetin antlaşma ve barışla ilgili sınırları doğrudan bağlı tutulur.",
+      "verseIds": [
+        "4:89",
+        "4:90"
+      ]
+    },
+    {
+      "id": "na-guard-negation",
+      "titleTr": "Olumsuzluk tek fiille sınırlanmaz",
+      "detailTr": "4:91’deki üç koordineli fiil tam şart ibaresi içinde sunulur. Sözcük düzeyindeki olumlu/olumsuz etiketler tam cümle anlamı değildir. Otomatik Boolean dönüşüm ve hüküm üretimi uygulanmaz.",
+      "verseIds": [
+        "4:90",
+        "4:91"
+      ]
+    },
+    {
+      "id": "na-guard-counterfactual",
+      "titleTr": "Varsayımsal olay yaşanmış olay değildir",
+      "detailTr": "4:90’daki “Allah dileseydi” ile başlayan cümle gerçekleşmiş savaş veya verilmiş saldırı emri olarak kaydedilmez.",
+      "verseIds": [
+        "4:90"
+      ]
+    },
+    {
+      "id": "na-guard-error-not-permission",
+      "titleTr": "Hata istisnası izin kaydı değildir",
+      "detailTr": "4:92’de hata durumunun ayrılması, hataen öldürmenin istenen veya izin verilen eylem olduğu anlamına gelmez. Olayın niteliği ile normatif izin ayrı tutulur.",
+      "verseIds": [
+        "4:92"
+      ]
+    },
+    {
+      "id": "na-guard-waiver",
+      "titleTr": "Diyet bağışı bütün yükümlülükleri kaldırmaz",
+      "detailTr": "Hak sahiplerinin bağışı diyet dalına bağlanır. Metinde ayrıca belirtilen özgürleştirme veya imkânsızlık dalları sırf bu istisnayla silinmez.",
+      "verseIds": [
+        "4:92"
+      ]
+    },
+    {
+      "id": "na-guard-intent",
+      "titleTr": "Hata ve kasıt aynı olay sınıfı değildir",
+      "detailTr": "Aynı öldürme kökü 4:92 ile 4:93’ü eş hüküm yapmaz. Niyet niteliği ve dünyevî yükümlülük/uhrevî sonuç ayrımı açık tutulur; tövbe meselesi bu dil karşılaştırmasıyla sonuçlandırılmaz.",
+      "verseIds": [
+        "4:92",
+        "4:93"
+      ]
+    },
+    {
+      "id": "na-guard-fallback",
+      "titleTr": "Benzer kefaret yapısına yeni dal eklenmez",
+      "detailTr": "58:4’te bulunan yoksul doyurma seçeneği 4:92’nin metnine aktarılmaz. Aynı iki ay oruç ifadesi olayın sebebini ve bütün alternatifleri aynılaştırmaz.",
+      "verseIds": [
+        "4:92",
+        "58:3",
+        "58:4"
+      ]
+    },
+    {
+      "id": "na-guard-condition-repeat",
+      "titleTr": "Sefer şartı ve iki tekrar korunur",
+      "detailTr": "4:94’te “izâ” ile başlayan şart açıkça anotasyonlanır. Araştırma emrinin iki geçişi farklı metin aralıkları olarak saklanır; genel morfoloji taramasının şartı atlaması bu örneklemin kapsamını belirlemez.",
+      "verseIds": [
+        "4:94"
+      ]
+    },
+    {
+      "id": "na-guard-quoted-denial",
+      "titleTr": "Aktarılan inkâr, ayetin verdiği hüküm değildir",
+      "detailTr": "4:94’te “Sen mümin değilsin” sözü yasak kapsamındaki alıntıdır. 49:14’teki farklı konuşmacı ve bağlamla mekanik çelişki veya eş hüküm oluşturulmaz.",
+      "verseIds": [
+        "4:94",
+        "49:14"
+      ]
+    },
+    {
+      "id": "na-guard-word-sense",
+      "titleTr": "Kök etiketi bağlamın yerine geçmez",
+      "detailTr": "4:94, 4:101 ve 5:106’daki darabe kullanımları sefer/yolculuk ibareleriyle incelenir. Genel “vurmak / örnek vermek” etiketi bu pasajların anlam açıklaması olarak gösterilmez.",
+      "verseIds": [
+        "4:94",
+        "4:101",
+        "5:106"
+      ]
+    },
+    {
+      "id": "na-guard-no-hidden-belief",
+      "titleTr": "Görünür beyan iç inanç ölçümü değildir",
+      "detailTr": "Selâm veya barış beyanına yönelik davranış sınırı ile kişinin kalbindeki inancın kesin bilgisi ayrı konulardır. Bu örneklem otomatik kişi inancı sınıflandırması yapmaz.",
+      "verseIds": [
+        "4:94",
+        "49:6"
+      ]
+    }
+  ]
+}

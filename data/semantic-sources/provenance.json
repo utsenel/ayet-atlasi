@@ -1,0 +1,1194 @@
+{
+  "upstream": "https://github.com/karimouda/qurananalysis",
+  "sources": [
+    {
+      "id": "quranic-corpus-morphology-0.4.txt",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quranic-corpus-morphology-0.4.txt",
+      "sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "gitBlob": "b91cec6e95d5e0306550b4aedacc7380dc71152a",
+      "bytes": 6309503,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qa.ontology.v1.owl",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/ontology/qa.ontology.v1.owl",
+      "sha256": "a049ae75adfe4a13690263df1dea7c7661c5ac3ccd07af6f4a908008507c2753",
+      "gitBlob": "a25708c596867207559ce6772c59c9edc06615c0",
+      "bytes": 2117429,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qa-qac-qurana-segment-mapping-v1.csv",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/downloads/qa-qac-qurana-segment-mapping-v1.csv",
+      "sha256": "5e7ac933682aeca955ba9ad602aef63889f1b47af086dc1f909c2a8e4e6c2ef7",
+      "gitBlob": "76bf4355d779dcf2ab8c3e5c3b027ef9c7a5704a",
+      "bytes": 1567153,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-1.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-1.xml",
+      "sha256": "f6b4aa095822fa22f4d2461df351cea64f58c690625672495b25ebf973769813",
+      "gitBlob": "0ba7bf776d711adcb26c0b3f400739889ffd03cc",
+      "bytes": 3127,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-2.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-2.xml",
+      "sha256": "8cb5d1f3d219e3febf7fe689f0ef2032bf51696efdc442bf3b875a4159d70f0a",
+      "gitBlob": "588527d46b598654e69b4b9ae93231185fa01e07",
+      "bytes": 451709,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-3.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-3.xml",
+      "sha256": "0d5f4bf4a3074d62974e0ee705938d4bfb1337399c28d197e2d396f340421231",
+      "gitBlob": "8570f2bb92642456690d4a52ac948a00f0d9f4e6",
+      "bytes": 257256,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-4.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-4.xml",
+      "sha256": "fe29f13457506bf51a183d9ef2af2a4a6901b2833b1a357ae8e3a1ae6255ba0d",
+      "gitBlob": "d1a52f5b1eba1d7049853721e8c54f5981b247eb",
+      "bytes": 274416,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-5.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-5.xml",
+      "sha256": "58c08631c0d8784e7b5b7a78e6aec3ae758178a1b723756bf414e65ae5560314",
+      "gitBlob": "0fb97165cc22a811768eca06375496771c453104",
+      "bytes": 211618,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-6.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-6.xml",
+      "sha256": "a9908906e5b0e0c046219919fe2f2c2caba0ed0755711a956a2934732fec2212",
+      "gitBlob": "3270281ebf863cd4c2c8cfd27f53d495711ac539",
+      "bytes": 228102,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-7.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-7.xml",
+      "sha256": "8d713ab2d5c0522aa6e79305c805ccd4f0484fb210b2e5bbb2ea5218cf2a7dd8",
+      "gitBlob": "97d9f158192daf437fde597c6f56cdcd235c136c",
+      "bytes": 269901,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-8.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-8.xml",
+      "sha256": "89a342c0f0106df0a9676b199b8aa7a35269510d0725cc3226ea5175dd617504",
+      "gitBlob": "8dcb1c42bf2ba35867dacfa50e854103af287ca7",
+      "bytes": 94096,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-9.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-9.xml",
+      "sha256": "3d787ca1e64b9c2cf4acb5fc454420105f526bed8b86dded5d64cc07e87ab316",
+      "gitBlob": "41b2efd9f803f6913c3b8c4c29fbf880307ced28",
+      "bytes": 189717,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-10.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-10.xml",
+      "sha256": "290a9313125f60d299c523fbc88dfed8edffaa69b8b6732283a972cb8b8ab587",
+      "gitBlob": "e00d87d4a2fb31e9ed035d340f97d75db450b7bf",
+      "bytes": 135170,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-11.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-11.xml",
+      "sha256": "9a8de786e22f5cc40289d5c2ffe5a7d3cc17f69b9ca9452cc43033e238eab5a9",
+      "gitBlob": "f26de070bdac8963bbeaece83945ea673bbf1c09",
+      "bytes": 145874,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-12.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-12.xml",
+      "sha256": "f67e4b442c5e41bbf1e04d1dfeba99f4089e20121f12c01ae8a1587a384c4cb3",
+      "gitBlob": "81e1b216a6f993f644da6ffcc685d6fb836f3b46",
+      "bytes": 137046,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-13.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-13.xml",
+      "sha256": "bb3df61642a9512ecd215e4c41daaba1aa7e2f84dc2edaf5272199bf1edab19c",
+      "gitBlob": "799fa286ea9030567794e2308c9442168bc51b69",
+      "bytes": 61326,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-14.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-14.xml",
+      "sha256": "260a05dcc91df61923ff3f70b007264527167f44bd0356b200d980c773f53142",
+      "gitBlob": "40c10daaf69c197804cb6faace219f74d797135e",
+      "bytes": 63683,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-15.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-15.xml",
+      "sha256": "9fed6c395cf0e5217eb37fc4b35e72878cb34c1a71a097dfe3d0302163fbd437",
+      "gitBlob": "c62f2e1f600fdf8de6d3a7e8803005f83b44f729",
+      "bytes": 54499,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-16.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-16.xml",
+      "sha256": "811ca81edeac6878a773bd7a05cd2d74a3fb836207c66cc89d090fb6442a74c1",
+      "gitBlob": "6e4cd0471b296f0c1b1aa912388ecebc5da7a739",
+      "bytes": 137787,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-17.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-17.xml",
+      "sha256": "4d1e2b12a553400f789b1dd9097e945e850d7a1dbb7454a1303243ed691498e7",
+      "gitBlob": "388df7940406910bda9b5e7273171cf5d9138aa3",
+      "bytes": 116643,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-18.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-18.xml",
+      "sha256": "f92b2828e85d6c944a77901e4b5b003844a400f8c66cd63ad1e8790a98affbae",
+      "gitBlob": "dc57d23b69d935f295592fb05a3299c270043d2a",
+      "bytes": 120215,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-19.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-19.xml",
+      "sha256": "bef556f0e4d6646657d53e9a53a3641c532fd8f22a7646ef7052ebe99b42a61d",
+      "gitBlob": "ea1cfb2b5ffb8da9d022447cd945812e8dc92d68",
+      "bytes": 70941,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-20.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-20.xml",
+      "sha256": "4eccbbc942de52fbec26495c3261fa5261c50d72e43eb3f10d6ee8e78b9148ad",
+      "gitBlob": "b1ae9b86364b12a30a6657323431de89f4b3fc5a",
+      "bytes": 105029,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-21.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-21.xml",
+      "sha256": "915155e62042adaa5a540a8bd1da44575d23df7dff34a1979a236168baa91b84",
+      "gitBlob": "822115747b7dc0207bc96228b869c9dffdf0cd21",
+      "bytes": 96885,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-22.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-22.xml",
+      "sha256": "d0c52ca76e953ddc90f23befb7a5487c44f3270d66a9c97fff337182809a1381",
+      "gitBlob": "ed8ae8f4baab9be5af32cd782e133a98030f66ac",
+      "bytes": 90472,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-23.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-23.xml",
+      "sha256": "7c8af40e88c26629a14d774b74aa82c0c272e99c6d641de2468bc6223243cc0c",
+      "gitBlob": "cc127b94db8337a0ceb75ec9d8f6f54e0066acaf",
+      "bytes": 84849,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-24.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-24.xml",
+      "sha256": "78d96ffb3ba91bbda59d9772e96ec487f2094e689292c3571da9e0a1b241c223",
+      "gitBlob": "6ebc1793d5a4c1a793760b9fd600d0f6608ca6bf",
+      "bytes": 97576,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-25.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-25.xml",
+      "sha256": "b29cca0dc5e33d03cdb5a33fbe6f03674ba15cf5b8958754cb814156fec74441",
+      "gitBlob": "e7e1559362409db54260f1967e04c60eacf00494",
+      "bytes": 66017,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-26.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-26.xml",
+      "sha256": "d27b3d13f0cf13a4c73cfe5ae287e9f5338e03551b2941509888d0fe5081efdc",
+      "gitBlob": "d62af536068d2fc8df5864bd667c4f429ceb77f3",
+      "bytes": 107636,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-27.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-27.xml",
+      "sha256": "47bbcf72a545c14e0d7e3b0fe38562c750199d0e37ccc61995842415f1cba003",
+      "gitBlob": "f2de354dde8150ed214d2fc109685c647d94f30e",
+      "bytes": 87279,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-28.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-28.xml",
+      "sha256": "2708fc820fba7f20ef3a208db741801cc9cdd41508088c8cc28dc55dd811282d",
+      "gitBlob": "1864d30468bd807ea0cad5fc3afa389905fa8b30",
+      "bytes": 107301,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-29.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-29.xml",
+      "sha256": "548dbf2bcd6993d873acc8a63f178575b70ec57297f2073bbec25f6d18d257de",
+      "gitBlob": "8a085b8e9dbe552a4f104d3a40baf37c11cf57f5",
+      "bytes": 77423,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-30.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-30.xml",
+      "sha256": "9577d7bcc1162aeba59d2b5bc6aeb2596e0e29794da2061d54d35e99ee2a4d5e",
+      "gitBlob": "44476239814e1e1502bc2d71bd630a740e08d99f",
+      "bytes": 61003,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-31.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-31.xml",
+      "sha256": "5f36f7bc254650d5551c0786be0bf23aeaa61178cf76cce2ae1c6e7fe468056a",
+      "gitBlob": "aa5e874ab7d374a8599301818e00dc2f7ceccc22",
+      "bytes": 37282,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-32.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-32.xml",
+      "sha256": "932ac601594d3338202759f39754c98354c81a17cca2da508b4be92adbc22b01",
+      "gitBlob": "472c865e744715b70a736d41db848ea40b9aaa64",
+      "bytes": 29570,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-33.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-33.xml",
+      "sha256": "ffe043d9abfc5b8cbf6591f6aee8682b48695583dd8c152f40d6bad6f58ff2fb",
+      "gitBlob": "543d02c8875475f80254aa304507de53e2521973",
+      "bytes": 95465,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-34.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-34.xml",
+      "sha256": "7cd97aad6d2d21abbabd30e0f4a7ba1969716f87a2bdcde9eb1d389c85c3e19c",
+      "gitBlob": "866fb99697501027f82154b012e54d4c979077fa",
+      "bytes": 64439,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-35.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-35.xml",
+      "sha256": "a2c617924a4fbea74bd374d9b7c4d7a548b5955d5c685449ec12ddbef8732db8",
+      "gitBlob": "027fe7c7b48766f87d58f2759c1a55b205511f83",
+      "bytes": 55392,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-36.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-36.xml",
+      "sha256": "c0b55a847ef4f0013ab619d64783e7e56928a52430f0489117df862b134bb123",
+      "gitBlob": "17dc4b3f94eeabeb969c25a4bc6ea4c1d347a390",
+      "bytes": 58044,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-37.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-37.xml",
+      "sha256": "f35150261078899e49343248c5a90375df8f120a24391673a250107090a1e8c2",
+      "gitBlob": "95eeecb30e00c37f397f336ff7825e28c619ec32",
+      "bytes": 73472,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-38.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-38.xml",
+      "sha256": "8f65eaad3b4d7afd1c2a4184d3bc9300af5e66106fca62d59ec399ff4294098d",
+      "gitBlob": "8811ed5d916ed3aa1bd55ccbbd780af2218c0b86",
+      "bytes": 56127,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-39.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-39.xml",
+      "sha256": "81c238ca1111d1783ee31490e39b76754de9c1a2be9632afd29eacdc2e9154c6",
+      "gitBlob": "1b75c384fc555e32693e9c06d74ce6e2761a677a",
+      "bytes": 84829,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-40.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-40.xml",
+      "sha256": "baaa04d64e5c125fb87b76b18847d52ff6e0ef107663a0f066b74e3a3666a04d",
+      "gitBlob": "e243526f29d54f7a9f1cf7050f7c2f4e599c8cfa",
+      "bytes": 91558,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-41.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-41.xml",
+      "sha256": "4d9734a39c5f09dd70f021a39991ff59ac6bc119fb27aedd00abca20224101d1",
+      "gitBlob": "db061a5ad51b3e0516b0ac5a98cc110024628edb",
+      "bytes": 64243,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-42.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-42.xml",
+      "sha256": "d6faadef730ab076ef557b7de6eb0af1e7b7f7d65e535dfc40d03deb896b229c",
+      "gitBlob": "808c17133b14340de3390d97af854d365de831b3",
+      "bytes": 63107,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-43.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-43.xml",
+      "sha256": "c14f5fc516737011fb650f8fefa120eee4211187a7eda5ec524d2917fd6c38e5",
+      "gitBlob": "5f78b745ccc6e3a453c832ba9e047692ef32fbfb",
+      "bytes": 70596,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-44.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-44.xml",
+      "sha256": "a46ed61b71939796405dae3f39bedcb2f81cfeb707f45c625b6d977d32177e5e",
+      "gitBlob": "55791b827b79a12c7b5d67e0310ae4b984549166",
+      "bytes": 28561,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-45.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-45.xml",
+      "sha256": "96ebd056105c9352f274f6bcc6cb3605a18363ee89764607cf997bf0493dd888",
+      "gitBlob": "51d86063e808f791b0fd0f879ec790c7f481fca2",
+      "bytes": 38304,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-46.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-46.xml",
+      "sha256": "8a8acb854f0581fb7b35c32d0ffb52b6957b3da6e4a902230f0bd28380a08be0",
+      "gitBlob": "044988878da3139bd4e2ccc5ced95da98d14afbb",
+      "bytes": 50324,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-47.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-47.xml",
+      "sha256": "ce34a859bdaa623d5ae0f57685bc5b040c6ff94fdbb57ec3125e025fc8ce0b11",
+      "gitBlob": "4043d1a7abe8b2dab40e78022bd64fd0b668d22c",
+      "bytes": 44664,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-48.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-48.xml",
+      "sha256": "613265df4d0acc5fc76df8ab3e3b27c1b3a47b23bb75b4c55932c08405cc6d87",
+      "gitBlob": "fbac7be538be23222c0f4cd11805313a300a570d",
+      "bytes": 43335,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-49.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-49.xml",
+      "sha256": "0f85e171b32bface30937047650478d353825184a2cf506acc85d178433af0e3",
+      "gitBlob": "e0b7f76b7b02583cc36b1951c7a56f999ed939f6",
+      "bytes": 27307,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-50.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-50.xml",
+      "sha256": "0c0721afb4836fed0b5a3a8450599386ee4cb9caddb227bf42f4f9e513a46879",
+      "gitBlob": "6ca6c4637f9d829346c5fe59bb424da71f169fff",
+      "bytes": 28250,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-51.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-51.xml",
+      "sha256": "a37fe251a87d4324ab89c1655b246151750de677fb8a38f42df3595ebb0ee90f",
+      "gitBlob": "c842decacaf676de70516f0b665a6b7fdc114599",
+      "bytes": 30282,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-52.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-52.xml",
+      "sha256": "5e285becd9a9a6b21a6b8904c0f9bea07808f56c61536e04cbdcddabefb01221",
+      "gitBlob": "76a10c7c8e695ca769a19c2091ef4966b7f33eac",
+      "bytes": 26369,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-53.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-53.xml",
+      "sha256": "79753fd6866642fc183d15072bacbf8949403d56bf77f81b22f70146b12032d0",
+      "gitBlob": "0ea84f6491fee0a869a96deabe0676b1c53142f6",
+      "bytes": 26767,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-54.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-54.xml",
+      "sha256": "562833c49fbb38d12ea2ffacb9dc4d4662b21cccc19b09b5c06d58ab86f23557",
+      "gitBlob": "57ca21fd387d6c80b933f95c410b5b74ec5ef5e2",
+      "bytes": 28040,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-55.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-55.xml",
+      "sha256": "802d74608a833e5098064e45f50aed2e4f3d7d2eb2f204eda31a257492680b57",
+      "gitBlob": "18fd86a3f6881c339c47c33809b5e2b44d8d9dbd",
+      "bytes": 30991,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-56.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-56.xml",
+      "sha256": "da48b013b286d0ff435aece9626dad4869af6325a9c8bd4469a07b5ea1614a38",
+      "gitBlob": "d358e3198f41557787417cdc58f87f195198c6ac",
+      "bytes": 31362,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-57.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-57.xml",
+      "sha256": "0eaa132543f888b838b49693ba4af99eddc79d415ba94e5a3f82e8fb166e8659",
+      "gitBlob": "adb0dc0b46b8e76ab6ee3d116828e3b54bc72b26",
+      "bytes": 45474,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-58.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-58.xml",
+      "sha256": "0d4c20eecd8964dbed9fd272361615843b906eca2d94efa4cc82270ec85e598f",
+      "gitBlob": "dbf311dbce052c06afc53407e7164b430895dd4e",
+      "bytes": 37025,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-59.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-59.xml",
+      "sha256": "bfccfa6072cdad4e1e150c52c1c629cbb90a9ee0c5001618850374cc70439be9",
+      "gitBlob": "9c0ca99b2a454b2bd2d5b178a72c5815daf536c5",
+      "bytes": 35477,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-60.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-60.xml",
+      "sha256": "ab6ecef779fa9b50d63aae1e525af835225cb9c106f6e57b05f77c413eaefa5e",
+      "gitBlob": "c72c1f3495e8f24477278d3839affe06b043b9d2",
+      "bytes": 30970,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-61.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-61.xml",
+      "sha256": "acb28ba5346b0bc8d809f3105d859262d526bf881e0957ba0be65ede7895993d",
+      "gitBlob": "d56f3a702a1fe1028e3138c42d1740598fe3ba35",
+      "bytes": 17167,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-62.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-62.xml",
+      "sha256": "6842beaf484f576a8d1528c3262d0cbb4203d51e4cb095aff9ae3feec43c0e03",
+      "gitBlob": "771226974d4539aedbab36adb909f1688dafa066",
+      "bytes": 14249,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-63.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-63.xml",
+      "sha256": "4520d8359fd3d510bc99571b773bfe7f014144123822121b687a1bb2e5a395b2",
+      "gitBlob": "c36cc16fed5e2a452bdfc414e59e6ca0b177dbdd",
+      "bytes": 15712,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-64.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-64.xml",
+      "sha256": "3bbb316807d9e2404e9d468e7a3786ae84b622ee9976074aab65f8e75ca29251",
+      "gitBlob": "8ebaae92e1b55918ad11a630c90a1754e9728109",
+      "bytes": 20245,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-65.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-65.xml",
+      "sha256": "05e1b106285cde0cf122614ab6cd4070f7dd1861d69c1a9dd9df6cc79d9ba867",
+      "gitBlob": "59517c8b348fd327f13e2c64935fdb63ae3b9ed0",
+      "bytes": 22555,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-66.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-66.xml",
+      "sha256": "be254585e28b6857814ea6f336ab53645e6a6a49eece2950de12a282873d37f9",
+      "gitBlob": "4814b079ab46edbbb25d48b6925373b8f40aa1be",
+      "bytes": 20033,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-67.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-67.xml",
+      "sha256": "9e022abb9bed536262a5cb95fb61822912c6c27ab4ac093932e1644f9f980c7f",
+      "gitBlob": "e3d8ef027c846117d20680928f1d7ecd93980230",
+      "bytes": 25523,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-68.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-68.xml",
+      "sha256": "9c6c67edb5e2307cf7e390a482e5229c32ac96da6fc5db5b279139e20d221a11",
+      "gitBlob": "3931a6046db8e583a5719cf17b9db32811670f85",
+      "bytes": 25937,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-69.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-69.xml",
+      "sha256": "06ab1a6b040161307764cf36cc98f1574421e43e68917e29662d04f04f0d9b4c",
+      "gitBlob": "ff56048609b5a3501db440dedcd8e323040c116c",
+      "bytes": 22019,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-70.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-70.xml",
+      "sha256": "61e1fe2849bb766838599a411ec8ad41d786ff9d07ac26c833aabcef5602246a",
+      "gitBlob": "5420c5fdb56d6dd16351406b5a5b7b33b7f51682",
+      "bytes": 18115,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-71.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-71.xml",
+      "sha256": "273dd5aa9d85d571a07ad14836fa1026a80811551c2fc3abbf9b858f9b556440",
+      "gitBlob": "c5bd44ae46ddfb64c3e885d40e13022b0efd3c54",
+      "bytes": 19597,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-72.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-72.xml",
+      "sha256": "04d49ea8f5159d5e7dabcfa47058e3ec16bfee03cff0a29e06f677b1fac49ae6",
+      "gitBlob": "2bcfeb300f593d34f13ce6b6d79bb34f730b6502",
+      "bytes": 22149,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-73.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-73.xml",
+      "sha256": "5b73a2b7aa5ad10b46b4a3cc04bdc1778239b3d1f5bd7cef0805fc5f175d6a42",
+      "gitBlob": "43be31d751eefe8802960c25abbc59cb587ee595",
+      "bytes": 15377,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-74.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-74.xml",
+      "sha256": "1c1f8428eaf60b232c3b103b8e4a5c6fbfc03afc30453c34d35eaf36e8b1ec90",
+      "gitBlob": "16745562d93778a48636bca9f67ff05bce39ff38",
+      "bytes": 18674,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-75.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-75.xml",
+      "sha256": "66a8738eca3d23c9687f14c681dfb25137fda17bc5991db26516760fe0e70e6d",
+      "gitBlob": "8d57274aa2bbd274e84ef2df5c479936740a4141",
+      "bytes": 12688,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-76.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-76.xml",
+      "sha256": "44b54cb68e77ecc591121c72bf9fce2ff42e14bd8ef442f5c25e881c2fa695ba",
+      "gitBlob": "db40b8784f1fd0d8f9c3f6d59be5e3bfe621079f",
+      "bytes": 19664,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-77.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-77.xml",
+      "sha256": "7df0cd78ec6a7962098a76016b8dc30e6b8c49f0377d46bcf5f8f9e09e658516",
+      "gitBlob": "5089127fde2bc943e55eff479a70a104c58a21e3",
+      "bytes": 15346,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-78.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-78.xml",
+      "sha256": "c7c10f3ff1e4d5ec7143012b439bc97286438e25cc7d97849243521f01d7370a",
+      "gitBlob": "edfa7421cbc604987c2a9474e6040577539fd923",
+      "bytes": 14431,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-79.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-79.xml",
+      "sha256": "d7e3aac86869653a80b41c119179c5a98f5d849454a3605d53491fbe56d41e5a",
+      "gitBlob": "f08b981a9f0281068936440bd9dfd9cce0373df9",
+      "bytes": 15604,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-80.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-80.xml",
+      "sha256": "569ef393f03641d9274c3b0aa946ed3d131d5e5a391455801e7444c8813dbc16",
+      "gitBlob": "54b4c805d4808bdb6df18a2d72f1078efe3b55dd",
+      "bytes": 11862,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-81.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-81.xml",
+      "sha256": "410733b4a67f16e4b0b7ff44103ef1677b98d8cdb1d5d02c3d38627e37579ba4",
+      "gitBlob": "b5502285c2e69ed8333fd57afd1e5678f6332415",
+      "bytes": 8183,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-82.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-82.xml",
+      "sha256": "46486da31870c0940963fcc71e7793644ce46dc2963a7f1777de850f684e4a45",
+      "gitBlob": "0e1141f0123923e532e0ce88b9e7e1234a05d3e0",
+      "bytes": 6973,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-83.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-83.xml",
+      "sha256": "9aa3074f501dff0ee91d5bbaf9a83670b0bf9b3d295b194e93aa0c25b320c8f2",
+      "gitBlob": "bef9cdc6be0402ac2509decdd46664cd7e6eecf3",
+      "bytes": 14266,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-84.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-84.xml",
+      "sha256": "ee0d5b456a22c9191fcdf4e0bc026522390f7cb90ff1f0268ac2bc3c41d83471",
+      "gitBlob": "c33a22c44289fd68e1353d191b01c23f0d7c3f9c",
+      "bytes": 9292,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-85.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-85.xml",
+      "sha256": "0cac287b505ec61fd5c853f707d1d0e870d259c80f6ac6d0b35d1ce98d8abc10",
+      "gitBlob": "e229c9f099abaf717d4ed648787df2bd4c396aa5",
+      "bytes": 9103,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-86.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-86.xml",
+      "sha256": "1568c1a62bc5414db685bf3ae7a9cc0b64d2a2bbb19aa6ae53934d33a44d13ab",
+      "gitBlob": "5bfb48c2878b66aba3862ce8307249a9b8d1084c",
+      "bytes": 5629,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-87.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-87.xml",
+      "sha256": "01cdde2799dff3b8244ced31c9155427e35f3c4e299a060825eef55160f344d9",
+      "gitBlob": "89dcae24125e20a15e73bc7b784bcc8b0cf3df62",
+      "bytes": 6160,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-88.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-88.xml",
+      "sha256": "0ba842147dfa378b719ff6bd8794b87ac31d11dbcc7e12765e44fcc5448b920a",
+      "gitBlob": "1fcfbd114ec42ff3c48e3001d482717b4d8a122f",
+      "bytes": 7258,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-89.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-89.xml",
+      "sha256": "02c1abee6bd47aff7c1092b5d0840622270abc0f6386518561b578496371b77d",
+      "gitBlob": "dcb74d505bd070862cf2896985c2eac2c07ea752",
+      "bytes": 12085,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-90.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-90.xml",
+      "sha256": "a6fd6de28fe7de8e7e49b7f5c7833cae449dbd031bf23037a4c313c74284288c",
+      "gitBlob": "757170c840123862347c8eeb6dc70332deaa798c",
+      "bytes": 6981,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-91.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-91.xml",
+      "sha256": "4a6b0aba687e571e5f0d62579f7f92ea88644d991850d8698c001177644d8b32",
+      "gitBlob": "73a77e30663e6e37e7d7773dd703784004a5ee40",
+      "bytes": 6539,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-92.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-92.xml",
+      "sha256": "8b27b0ebed9cb1ca5bbe67762b1778ff07f6658d3aad7afef82f9668d01bef7e",
+      "gitBlob": "0a73ea5d6cf5da7054b93ac7155d7d2a90769758",
+      "bytes": 6992,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-93.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-93.xml",
+      "sha256": "479d163123b65f211d77d1fbad84f22fb3c42917843cd15d49461f9b566e02ab",
+      "gitBlob": "b13539f9bb23808259f7fa5c86f53a874506e172",
+      "bytes": 4393,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-94.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-94.xml",
+      "sha256": "e8b041f4ec00c589bea86a022c86b6e8c478d021c2d3ba21c156582517fc5895",
+      "gitBlob": "3f209fe4584383f75054a4a098cff7f07ba70e40",
+      "bytes": 3389,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-95.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-95.xml",
+      "sha256": "6ab6e87c40a83380036c1c6050b122ac6c8d6e1c1f9e7866da2e2c5963790c1e",
+      "gitBlob": "5de81c8a027f217064ca729514b93f47fc2d5013",
+      "bytes": 3802,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-96.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-96.xml",
+      "sha256": "f2ad4de6d16d20d4e7a692b4acbcb7578c3f7ff37db53e0bdd52b8610765a2fa",
+      "gitBlob": "455d3c186169408edcdee39cea65a3ec6914f5d4",
+      "bytes": 5995,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-97.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-97.xml",
+      "sha256": "9ab41fb9d3b8f35e9a2ea3b46dc6de4884586ba83ad982489a1d4cbf61741e3c",
+      "gitBlob": "519c3a537ef858f4985dbc336224137650758e6d",
+      "bytes": 3177,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-98.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-98.xml",
+      "sha256": "ab41596b503395e380149702ed57e2bcf7ca436659c866163d66e344b0a7ed03",
+      "gitBlob": "c0583dc7d90ff5db5d2d7f2bca8a91e56108f1ee",
+      "bytes": 7775,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-99.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-99.xml",
+      "sha256": "6e30fec498ebcfae5b8c2bf34c7db61c16bb012d8b55536775e6aef856f8f90d",
+      "gitBlob": "cfd6b488afb28bec01b5516a7a18495ffa53cacd",
+      "bytes": 3855,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-100.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-100.xml",
+      "sha256": "6f191ed21ddf2acb0cedc9f4808ae6c5f09efedec6a4d1394eae7e54cffa344c",
+      "gitBlob": "185467091f22c809bb708807441dc8eee434cb12",
+      "bytes": 4370,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-101.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-101.xml",
+      "sha256": "4ab97e9f8c2c1701785d136c614f473d63387df717f9685f70585267f5444fd9",
+      "gitBlob": "ff1b009f73c1f80b69177126b10d0ccdfa3e86e3",
+      "bytes": 3839,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-102.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-102.xml",
+      "sha256": "17a6059829739ec5d9befdd447f1b2f813af88ebf5142da05bf48a02d5189e78",
+      "gitBlob": "bd09b0282484f502dbef75c48971717129922b7b",
+      "bytes": 3173,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-103.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-103.xml",
+      "sha256": "45228adbb669b708d4628356a86d2597f24a7fa29ed576e517724ab991234d9a",
+      "gitBlob": "609fa793e000d902e67eb779d0faa4df73387285",
+      "bytes": 2414,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-104.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-104.xml",
+      "sha256": "7f9f35c7a1bf4a37d67d4ef94734d8fbaa7efff5eb176c1222e678106031a39a",
+      "gitBlob": "2fe00cc75b6eed227620c8807acc3c23946f621d",
+      "bytes": 3387,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-105.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-105.xml",
+      "sha256": "1a29edd47d5b3c1be334e8b5bf34a3e596f17464fd247a8f7edcc1ecbd8c5a64",
+      "gitBlob": "43cc22dc87cf163f5a04f79ffef23c9f483bfc13",
+      "bytes": 2800,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-106.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-106.xml",
+      "sha256": "9b427e1c486619e020396ce884e9495d49b69e1a4e45ccfa8e382063dc3baa04",
+      "gitBlob": "9370ed467a85215e39ee5f262d1047d35d862b99",
+      "bytes": 2475,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-107.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-107.xml",
+      "sha256": "c54c44ddcc812cc8dfff2f1e971efc8abc4ec0bfd49182c2560fd174ad43a8dc",
+      "gitBlob": "6a15ec742eef9595889f25eac5816691170eb78b",
+      "bytes": 3053,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-108.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-108.xml",
+      "sha256": "33568a67070b8704da6896efc47f194b8474a7361722288d645f7b9db8ace91b",
+      "gitBlob": "4cf7663f19d5ab5f3f17ec68672294faacbdc335",
+      "bytes": 2126,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-109.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-109.xml",
+      "sha256": "febd20d732418dc0fe9b9e34773feb5c6d445af873d7622c69a72b391c065adf",
+      "gitBlob": "8dd7b0368fa67a3bb39a193a49177205f43cf899",
+      "bytes": 3011,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-110.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-110.xml",
+      "sha256": "320af2311378cd90ccde0eff111a456f1beba2ce1f1a8af83f7ade9c99c29af3",
+      "gitBlob": "6c58a579e2334cfc8559f814f15c809d57718b10",
+      "bytes": 2536,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-111.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-111.xml",
+      "sha256": "661e59f509c7d31a8720f081ee28268000bb11674d14d67afcb3639eb4b0e89a",
+      "gitBlob": "3487b0c3df691243bd37a49eb0ac1df951daf74a",
+      "bytes": 2598,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-112.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-112.xml",
+      "sha256": "8fc89570438783be91967f03c663487a04a919d6f2e29b9ec79533e854293cb7",
+      "gitBlob": "37a1fc71a65a1c5d0c61270fef979d0992cb9701",
+      "bytes": 1989,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-113.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-113.xml",
+      "sha256": "677bcf845535dd052af5af1a51bc33643438a09ee0c4273f5ab9f9212887b3f6",
+      "gitBlob": "9c3fc8005a18629ac9ca144f096e621bbd359bee",
+      "bytes": 2302,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/pronxml-114.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-114.xml",
+      "sha256": "624a8a49da3dfa319cc7433676f751c4a1c36fc0c76260e01fbbee4145be005a",
+      "gitBlob": "bdb28bf37a050dae18e600784e97b893f7f9154d",
+      "bytes": 2342,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "qurana/concepts.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/concepts.xml",
+      "sha256": "2616a1741333b4618d333e1c484304647308a5792f9813d9c416aabd76d2d743",
+      "gitBlob": "6244759ad5e194ee11c4cb131f0e3048613cf9d0",
+      "bytes": 121069,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    },
+    {
+      "id": "tanzil-quran-data.xml",
+      "url": "https://raw.githubusercontent.com/karimouda/qurananalysis/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-data.xml",
+      "sha256": "0640f2ede4cbfa6aab5b0109f72206615ebf8f5b812030fbf941ad4424f9bfd9",
+      "bytes": 75644,
+      "commit": "0911a9fc213eb1ba2681a95394be67c1ed116e56",
+      "retrievedAt": "2026-12-10",
+      "preservation": "verbatim"
+    }
+  ]
+}

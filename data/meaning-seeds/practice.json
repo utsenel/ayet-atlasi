@@ -1,0 +1,2970 @@
+{
+  "metadata": {
+    "id": "practice",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "pr-prayer",
+      "titleTr": "Namazın amacı ve davranış",
+      "questionTr": "Namazın devamlılığı, bilinç ve davranışla nasıl birlikte okunur?",
+      "summaryTr": "Namazı anma, vakit, süreklilik, bilinç ve ahlâkî davranış boyutlarıyla birlikte incele.",
+      "searchTermsTr": [
+        "namaz",
+        "ibadet",
+        "huşu",
+        "anmak",
+        "davranış"
+      ],
+      "mainVerseIds": [
+        "20:14",
+        "29:45",
+        "107:4"
+      ]
+    },
+    {
+      "id": "pr-fasting",
+      "titleTr": "Orucun maksadı ve sınırları",
+      "questionTr": "Oruç hangi amaç, süre ve kolaylık kayıtlarıyla anlatılıyor?",
+      "summaryTr": "Oruç emrinin takvâ amacı, ramazan, günün sınırı ve hastalık/yolculuk kayıtlarını ayrı yargılar olarak oku.",
+      "searchTermsTr": [
+        "oruç",
+        "ramazan",
+        "takva",
+        "kolaylık"
+      ],
+      "mainVerseIds": [
+        "2:183",
+        "2:185",
+        "2:187"
+      ]
+    },
+    {
+      "id": "pr-purification",
+      "titleTr": "Temizlik ve bilinçli ibadet",
+      "questionTr": "Namaza hazırlığın maddî ve bilinçle ilgili şartları nelerdir?",
+      "summaryTr": "Yıkama, su bulunmaması ve ne söylendiğinin bilinmesi farklı hazırlık koşullarıdır.",
+      "searchTermsTr": [
+        "abdest",
+        "teyemmüm",
+        "su",
+        "temizlik",
+        "bilinç"
+      ],
+      "mainVerseIds": [
+        "5:6",
+        "4:43"
+      ]
+    },
+    {
+      "id": "pr-pilgrimage",
+      "titleTr": "Hac, kurban ve takvâ",
+      "questionTr": "Haccın davranış kuralları, paylaşma ve kurbanın anlamı nasıl birleşiyor?",
+      "summaryTr": "Hac ve kurbanı anma, ihtiyaç sahiplerini doyurma ve takvâ yönleriyle incele; biçimi veya maksadı tek başına bütüne dönüştürme.",
+      "searchTermsTr": [
+        "hac",
+        "kurban",
+        "kan",
+        "et",
+        "takva",
+        "paylaşmak"
+      ],
+      "mainVerseIds": [
+        "2:197",
+        "22:28",
+        "22:37"
+      ]
+    },
+    {
+      "id": "pr-capacity",
+      "titleTr": "Yükümlülük, güç ve kolaylık",
+      "questionTr": "Güç yetirme ilkesi belirli ibadet düzenlemelerinde nasıl görünür?",
+      "summaryTr": "Genel kapasite ifadelerini, hastalık, yolculuk, korku ve gece ibadetine ilişkin somut kayıtlarla karşılaştır.",
+      "searchTermsTr": [
+        "kolaylık",
+        "güç",
+        "yükümlülük",
+        "hastalık",
+        "yolculuk"
+      ],
+      "mainVerseIds": [
+        "2:286",
+        "2:185",
+        "73:20"
+      ]
+    },
+    {
+      "id": "pr-form-purpose",
+      "titleTr": "İbadetin biçimi ve amacı",
+      "questionTr": "İbadetin biçimi ile ahlâkî ve yöneliş boyutu nasıl birlikte korunur?",
+      "summaryTr": "Kıble, namaz ve kurbanın biçimsel yönleri ile doğruluk, niyet, yardım ve yöneliş boyutlarını birlikte oku.",
+      "searchTermsTr": [
+        "niyet",
+        "ihlas",
+        "kıble",
+        "iyilik",
+        "ibadet",
+        "ahlak"
+      ],
+      "mainVerseIds": [
+        "2:177",
+        "2:144",
+        "6:162"
+      ]
+    },
+    {
+      "id": "pr-provision",
+      "titleTr": "Nimetten yararlanma ve ölçü",
+      "questionTr": "Nimetten yararlanma, şükür ve israf sınırı nasıl ilişkilidir?",
+      "summaryTr": "İzin verilen rızıktan yararlanmayı şükür ve ölçülü tüketimle birlikte incele.",
+      "searchTermsTr": [
+        "rızık",
+        "yemek",
+        "israf",
+        "şükür",
+        "helal"
+      ],
+      "mainVerseIds": [
+        "7:31",
+        "7:32",
+        "16:114"
+      ]
+    },
+    {
+      "id": "pr-accountability",
+      "titleTr": "Çaba ve davranışın karşılığı",
+      "questionTr": "Küçük davranışların değeri ile kişinin çabasının hesabı nasıl birlikte okunur?",
+      "summaryTr": "İyilik ve kötülüğün görünür karşılığı ile insanın çabasının değerlendirilmesi arasında bağ kur; dünyevî kazancı garanti sayma.",
+      "searchTermsTr": [
+        "çaba",
+        "emek",
+        "hesap",
+        "iyilik",
+        "kötülük"
+      ],
+      "mainVerseIds": [
+        "99:7",
+        "99:8",
+        "53:39"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "pr-prayer-remembrance",
+      "verseId": "20:14",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Mûsâ’ya namazı Allah’ı anmak için yerine getirmesi bildirilir.",
+      "patternAr": "واقم الصلوة لذكري",
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "establish_for_remembrance",
+        "labelTr": "Mûsâ’ya namazı Allah’ı anmak için yerine getirmesi bildirilir."
+      },
+      "patient": {
+        "id": "prayer",
+        "labelTr": "Namaz",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_speech_to_moses",
+        "labelTr": "Mûsâ’ya aktarılan ilâhî söz"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Allah’ı anma",
+          "patternAr": "لذكري"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "20:11",
+        "20:12"
+      ],
+      "scopeTr": "Söz Mûsâ’ya hitap edilen sahnededir; namazın anma maksadını gösterir, bütün hükümlerini sıralamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-restraint",
+      "verseId": "29:45",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Namazın hayâsızlık ve kötülükten alıkoyma yönü belirtilir.",
+      "patternAr": "ان الصلوة تنهي عن الفحشاء والمنكر",
+      "actor": {
+        "id": "prayer",
+        "labelTr": "Namaz",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "restrains",
+        "labelTr": "Namazın hayâsızlık ve kötülükten alıkoyma yönü belirtilir."
+      },
+      "patient": {
+        "id": "pr_hayasizlik_ve_kotuluk",
+        "labelTr": "Hayâsızlık ve kötülük"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Namazın işlevi belirtilir; her namaz kılanın fiilen bütün kötülüklerden uzak olduğu sonucu kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-times",
+      "verseId": "4:103",
+      "familyIds": [
+        "pr-prayer",
+        "pr-capacity"
+      ],
+      "statementTr": "Namazın müminler üzerine vakitleri belirlenmiş bir yükümlülük olduğu bildirilir.",
+      "patternAr": "ان الصلوة كانت علي المؤمنين كتبا موقوتا",
+      "actor": {
+        "id": "prayer",
+        "labelTr": "Namaz",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "scheduled_obligation",
+        "labelTr": "Namazın müminler üzerine vakitleri belirlenmiş bir yükümlülük olduğu bildirilir."
+      },
+      "patient": {
+        "id": "pr_muminler_icin_vakitli_yukumluluk",
+        "labelTr": "Müminler için vakitli yükümlülük"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:102"
+      ],
+      "scopeTr": "Bu cümle vakit bağlılığını belirtir; bütün vakitlerin ayrıntılarını bu cümleden üretmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-guard",
+      "verseId": "2:238",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Muhataplardan namazları korumaları istenir.",
+      "patternAr": "حفظوا علي الصلوت والصلوة الوسطي",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "guard_prayers",
+        "labelTr": "Muhataplardan namazları korumaları istenir."
+      },
+      "patient": {
+        "id": "pr_namazlar",
+        "labelTr": "Namazlar"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Orta namazın kimliğiyle ilgili yorum farklılıkları bu önerme tarafından çözülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-negligence",
+      "verseId": "107:5",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Uyarılan namaz kılanlar, namazlarından gaflet edenler olarak nitelenir.",
+      "patternAr": "الذين هم عن صلاتهم ساهون",
+      "actor": {
+        "id": "warned_praying_people",
+        "labelTr": "Uyarılan namaz kılan grup",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "neglect_prayer",
+        "labelTr": "Uyarılan namaz kılanlar, namazlarından gaflet edenler olarak nitelenir."
+      },
+      "patient": {
+        "id": "pr_namazdan_gaflet",
+        "labelTr": "Namazdan gaflet"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "107:4",
+        "107:6",
+        "107:7"
+      ],
+      "scopeTr": "Niteleme önceki ayetteki uyarının muhatabını sınırlar; bütün namaz kılanlara yayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-show",
+      "verseId": "107:6",
+      "familyIds": [
+        "pr-prayer",
+        "pr-form-purpose"
+      ],
+      "statementTr": "Aynı uyarı bağlamındaki grup gösteriş yapanlar olarak nitelenir.",
+      "patternAr": "الذين هم يراءون",
+      "actor": {
+        "id": "warned_praying_people",
+        "labelTr": "Uyarılan namaz kılan grup",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "display_piety",
+        "labelTr": "Aynı uyarı bağlamındaki grup gösteriş yapanlar olarak nitelenir."
+      },
+      "patient": {
+        "id": "pr_gosteris",
+        "labelTr": "Gösteriş"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "107:4",
+        "107:5",
+        "107:7"
+      ],
+      "scopeTr": "Gösteriş nitelemesi belirli uyarı pasajına bağlıdır; bir insanın iç niyeti sırf dış görünüşten belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-withholding",
+      "verseId": "107:7",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Aynı grup küçük yardımı esirgeyenler olarak anlatılır.",
+      "patternAr": "ويمنعون الماعون",
+      "actor": {
+        "id": "warned_praying_people",
+        "labelTr": "Uyarılan namaz kılan grup",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "withhold_assistance",
+        "labelTr": "Aynı grup küçük yardımı esirgeyenler olarak anlatılır."
+      },
+      "patient": {
+        "id": "pr_yardimin_esirgenmesi",
+        "labelTr": "Yardımın esirgenmesi"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "107:4",
+        "107:5",
+        "107:6"
+      ],
+      "scopeTr": "Mâûn kelimesinin kapsamına ilişkin yorumlar vardır; burada yardımı esirgeme yönü modellenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-continuity",
+      "verseId": "70:23",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Övülen namaz kılanlar, namazlarında devamlı olanlar olarak tanımlanır.",
+      "patternAr": "الذين هم علي صلاتهم دائمون",
+      "actor": {
+        "id": "described_praying_people",
+        "labelTr": "Pasajda tanımlanan namaz kılanlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "continue_prayer",
+        "labelTr": "Övülen namaz kılanlar, namazlarında devamlı olanlar olarak tanımlanır."
+      },
+      "patient": {
+        "id": "pr_namazda_devamlilik",
+        "labelTr": "Namazda devamlılık"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "70:22",
+        "70:24",
+        "70:25"
+      ],
+      "scopeTr": "Sıfat önceki istisna grubuna aittir; namazın dışındaki bütün nitelikleri tek başına temsil etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-wealth-share",
+      "verseId": "70:24",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Pasajda tanımlanan kimselerin mallarında belirli bir hak bulunduğu belirtilir.",
+      "patternAr": "والذين في امولهم حق معلوم",
+      "actor": {
+        "id": "described_praying_people",
+        "labelTr": "Pasajda tanımlanan müminler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "recognize_share",
+        "labelTr": "Aynı ahlâkî portrede malda isteyen ve yoksun için belirli bir hak bulunur."
+      },
+      "patient": {
+        "id": "right_in_wealth",
+        "labelTr": "Malda belirli bir hak",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "70:22",
+        "70:23",
+        "70:25"
+      ],
+      "scopeTr": "24–25 birlikte okunur; hak sahibi 25. ayette belirtilir. Payın hukukî miktarı bu önermede hesaplanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-humility",
+      "verseId": "23:2",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Başarıyla anılan müminler namazlarında huşû duyanlar olarak nitelenir.",
+      "patternAr": "الذين هم في صلاتهم خشعون",
+      "actor": {
+        "id": "successful_believers",
+        "labelTr": "Başarıyla anılan müminler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "pray_humbly",
+        "labelTr": "Başarıyla anılan müminler namazlarında huşû duyanlar olarak nitelenir."
+      },
+      "patient": {
+        "id": "pr_namazda_husu",
+        "labelTr": "Namazda huşû"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "23:1",
+        "23:8",
+        "23:9"
+      ],
+      "scopeTr": "Huşû, 1–9. ayetlerdeki portrenin bir niteliğidir; diğer davranışlardan kopuk başarı formülü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-prayer-trust",
+      "verseId": "23:8",
+      "familyIds": [
+        "pr-prayer",
+        "pr-form-purpose"
+      ],
+      "statementTr": "Aynı mümin portresinde emanet ve ahitleri gözetme yer alır.",
+      "patternAr": "والذين هم لامنتهم وعهدهم رعون",
+      "actor": {
+        "id": "successful_believers",
+        "labelTr": "Başarıyla anılan müminler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "observe_trusts",
+        "labelTr": "Aynı mümin portresinde emanet ve ahitleri gözetme yer alır."
+      },
+      "patient": {
+        "id": "pr_emanetler_ve_ahitler",
+        "labelTr": "Emanetler ve ahitler"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "23:1",
+        "23:2",
+        "23:9"
+      ],
+      "scopeTr": "Bu nitelik namaz ve diğer özelliklerle birlikte anılır; belirli bir akdin bütün hükümlerini açıklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-purpose",
+      "verseId": "2:183",
+      "familyIds": [
+        "pr-fasting",
+        "pr-form-purpose"
+      ],
+      "statementTr": "İman edenlere oruç yükümlülüğü takvâ amacıyla bildirilir.",
+      "patternAr": "كتب عليكم الصيام كما كتب علي الذين من قبلكم لعلكم تتقون",
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "fast_for_god_consciousness",
+        "labelTr": "İman edenlere oruç yükümlülüğü takvâ amacıyla bildirilir."
+      },
+      "patient": {
+        "id": "pr_takva_amaci_tasiyan_oruc",
+        "labelTr": "Takvâ amacı taşıyan oruç"
+      },
+      "polarity": "positive",
+      "modality": "obligation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Takvâ yönünde gelişme",
+          "patternAr": "لعلكم تتقون"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki topluluklarla ortaklık belirtilir; onların bütün oruç biçimlerinin aynı olduğu varsayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-month",
+      "verseId": "2:185",
+      "familyIds": [
+        "pr-fasting"
+      ],
+      "statementTr": "Ramazan ayına erişen muhatabın o ayı oruçla geçirmesi istenir.",
+      "patternAr": "فمن شهد منكم الشهر فليصمه",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "fast_ramadan",
+        "labelTr": "Ramazan ayına erişen muhatabın o ayı oruçla geçirmesi istenir."
+      },
+      "patient": {
+        "id": "pr_ramazan_ayinda_oruc",
+        "labelTr": "Ramazan ayında oruç"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Aya erişme",
+          "patternAr": "فمن شهد منكم الشهر"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Hastalık veya yolculuk",
+          "patternAr": "ومن كان مريضا او علي سفر فعدة من ايام اخر"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayetin hastalık ve yolculuk kaydı aynı anda korunur; cümle bağlamından koparılıp mutlaklaştırılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-compensation",
+      "verseId": "2:185",
+      "familyIds": [
+        "pr-fasting",
+        "pr-capacity"
+      ],
+      "statementTr": "Hasta veya yolcu olanlar için sayıyı başka günlerde tamamlama kaydı verilir.",
+      "patternAr": "ومن كان مريضا او علي سفر فعدة من ايام اخر",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "complete_on_other_days",
+        "labelTr": "Hasta veya yolcu olanlar için sayıyı başka günlerde tamamlama kaydı verilir."
+      },
+      "patient": {
+        "id": "pr_baska_gunlerde_oruc_sayisini_tamamlama",
+        "labelTr": "Başka günlerde oruç sayısını tamamlama"
+      },
+      "polarity": "positive",
+      "modality": "conditional_statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Hastalık veya yolculuk",
+          "patternAr": "ومن كان مريضا او علي سفر"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Sayıyı tamamlama",
+          "patternAr": "ولتكملوا العدة"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Metindeki iki koşul modellenir; bütün hastalık türleri ve uygulama ayrıntıları otomatik belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-ease",
+      "verseId": "2:185",
+      "familyIds": [
+        "pr-fasting",
+        "pr-capacity"
+      ],
+      "statementTr": "Oruç düzenlemesi içinde Allah’ın muhataplar için kolaylık istediği bildirilir.",
+      "patternAr": "يريد الله بكم اليسر",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "wills_ease",
+        "labelTr": "Kolaylık isteme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "ease_for_addressees",
+        "labelTr": "Muhataplar için kolaylık",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu ifade orucun sayı, vakit ve muafiyet düzenlemesinin içindedir; bütün sınırları kaldıran serbestlik cümlesi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-day",
+      "verseId": "2:187",
+      "familyIds": [
+        "pr-fasting"
+      ],
+      "statementTr": "Yeme ve içmenin fecrin ayırt edilmesine kadar, orucun geceye kadar sürdüğü açıklanır.",
+      "patternAr": "وكلوا واشربوا حتي يتبين لكم الخيط الابيض من الخيط الاسود من الفجر ثم اتموا الصيام الي اليل",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "bound_fasting_period",
+        "labelTr": "Yeme ve içmenin fecrin ayırt edilmesine kadar, orucun geceye kadar sürdüğü açıklanır."
+      },
+      "patient": {
+        "id": "pr_fecrin_baslangici_ve_gece_siniri",
+        "labelTr": "Fecrin başlangıcı ve gece sınırı"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Fecrin ayırt edilmesi",
+          "patternAr": "حتي يتبين لكم الخيط الابيض من الخيط الاسود من الفجر"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Günün başlangıç ve bitiş sınırı belirtilir; takvim ve gözlem yöntemleri bu önermede kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-wash-before-prayer",
+      "verseId": "5:6",
+      "familyIds": [
+        "pr-purification"
+      ],
+      "statementTr": "Namaza kalkarken yüz ve kolları yıkama ile baş ve ayaklara ilişkin temizlik talimatı verilir.",
+      "patternAr": "اذا قمتم الي الصلوة فاغسلوا وجوهكم وايديكم الي المرافق وامسحوا برءوسكم وارجلكم الي الكعبين",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "prepare_for_prayer",
+        "labelTr": "Namaza kalkarken yüz ve kolları yıkama ile baş ve ayaklara ilişkin temizlik talimatı verilir."
+      },
+      "patient": {
+        "id": "pr_namaz_oncesi_temizlik",
+        "labelTr": "Namaz öncesi temizlik"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Namaza kalkma",
+          "patternAr": "اذا قمتم الي الصلوة"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayaklara ilişkin kıraat ve fıkhî yorum farklılıkları tek bir otomatik yorumla kapatılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-tayammum",
+      "verseId": "5:6",
+      "familyIds": [
+        "pr-purification",
+        "pr-capacity"
+      ],
+      "statementTr": "Belirtilen durumlarda su bulunmazsa temiz toprakla teyemmüm yolu bildirilir.",
+      "patternAr": "فلم تجدوا ماء فتيمموا صعيدا طيبا فامسحوا بوجوهكم وايديكم منه",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "alternate_purification",
+        "labelTr": "Belirtilen durumlarda su bulunmazsa temiz toprakla teyemmüm yolu bildirilir."
+      },
+      "patient": {
+        "id": "pr_temiz_toprakla_teyemmum",
+        "labelTr": "Temiz toprakla teyemmüm"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Su bulunmaması",
+          "patternAr": "فلم تجدوا ماء"
+        },
+        {
+          "labelTr": "Öncesinde sayılan hastalık, yolculuk ve diğer durumlar",
+          "patternAr": "وان كنتم مرضي او علي سفر او جاء احد منكم من الغائط او لمستم النساء"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Su bulamama, ayette öncesinde sayılan durumlarla birlikte okunur; her şart için bağımsız hukuk hükmü üretilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-purification-purpose",
+      "verseId": "5:6",
+      "familyIds": [
+        "pr-purification",
+        "pr-capacity"
+      ],
+      "statementTr": "Temizlik hükümlerinde Allah’ın muhatapları arındırmak istediği bildirilir.",
+      "patternAr": "ولكن يريد ليطهركم",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "wills_purification",
+        "labelTr": "Arındırmayı isteme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "purification_of_addressees",
+        "labelTr": "Muhatapların arınması",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Maksat açıklaması temizlik talimatlarını kaldırmaz; uygulama ve amaç birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-conscious-prayer",
+      "verseId": "4:43",
+      "familyIds": [
+        "pr-purification"
+      ],
+      "statementTr": "Sarhoşken ne söylendiği bilininceye kadar namaza yaklaşmama istenir.",
+      "patternAr": "لا تقربوا الصلوة وانتم سكري حتي تعلموا ما تقولون",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "approaches_prayer",
+        "labelTr": "Namaza yaklaşma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "prayer",
+        "labelTr": "Namaz",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Sarhoşluk hali",
+          "patternAr": "وانتم سكري"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Ne söylendiğinin bilinmesiyle belirtilen sınır",
+          "patternAr": "حتي تعلموا ما تقولون"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu pasajdaki yasak ve sınır modellenir; içkiyle ilgili bütün nüzul ve fıkıh düzeni bu kayıtta çözülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-pilgrim-conduct",
+      "verseId": "2:197",
+      "familyIds": [
+        "pr-pilgrimage",
+        "pr-form-purpose"
+      ],
+      "statementTr": "Hacca niyet eden için cinsel davranış, günah ve çekişmeden sakınma bildirilir.",
+      "patternAr": "فمن فرض فيهن الحج فلا رفث ولا فسوق ولا جدال في الحج",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "engages_listed_pilgrimage_conduct",
+        "labelTr": "Hac bağlamında sayılan davranışlarda bulunma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "rafath_fusuq_jidal",
+        "labelTr": "Refes, füsûk ve cidâl",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "conditional_prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Belirli aylarda haccı üstlenme",
+          "patternAr": "فمن فرض فيهن الحج"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Refes ve cidalin hukukî kapsamı ayrıntılı inceleme gerektirir; burada hac bağlamındaki sakınma yönü korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-pilgrim-provision",
+      "verseId": "2:197",
+      "familyIds": [
+        "pr-pilgrimage"
+      ],
+      "statementTr": "Yol azığıyla birlikte en hayırlı azığın takvâ olduğu belirtilir.",
+      "patternAr": "وتزودوا فان خير الزاد التقوي",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "prepare_with_piety",
+        "labelTr": "Yol azığıyla birlikte en hayırlı azığın takvâ olduğu belirtilir."
+      },
+      "patient": {
+        "id": "pr_yol_hazirligi_ve_takva",
+        "labelTr": "Yol hazırlığı ve takvâ"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Mecazî takvâ azığı maddî yol hazırlığını ortadan kaldıran bir emir gibi yorumlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-pilgrim-call",
+      "verseId": "22:27",
+      "familyIds": [
+        "pr-pilgrimage"
+      ],
+      "statementTr": "İbrâhim’e insanlar arasında haccı ilan etmesi bildirilir.",
+      "patternAr": "واذن في الناس بالحج",
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "announce_pilgrimage",
+        "labelTr": "İbrâhim’e insanlar arasında haccı ilan etmesi bildirilir."
+      },
+      "patient": {
+        "id": "pr_hac_cagrisi",
+        "labelTr": "Hac çağrısı"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:26",
+        "22:28"
+      ],
+      "scopeTr": "Hitap önceki ayetteki İbrâhim ve ev bağlamına aittir; tarihsel sahne korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-pilgrim-benefits",
+      "verseId": "22:28",
+      "familyIds": [
+        "pr-pilgrimage"
+      ],
+      "statementTr": "Hacca gelişin yararları görme ve Allah’ın adını anma yönü açıklanır.",
+      "patternAr": "ليشهدوا منفع لهم ويذكروا اسم الله في ايام معلومت",
+      "actor": {
+        "id": "pilgrims",
+        "labelTr": "Hacca gelenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "pilgrimage_benefits",
+        "labelTr": "Hacca gelişin yararları görme ve Allah’ın adını anma yönü açıklanır."
+      },
+      "patient": {
+        "id": "pr_yararlar_ve_allahi_anma",
+        "labelTr": "Yararlar ve Allah’ı anma"
+      },
+      "polarity": "positive",
+      "modality": "purpose",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:27"
+      ],
+      "scopeTr": "Menfaatler burada sınırlı tek bir ekonomik veya manevî listeye indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-sacrifice-share",
+      "verseId": "22:28",
+      "familyIds": [
+        "pr-pilgrimage"
+      ],
+      "statementTr": "Kurbanlardan yeme ve yoksulu doyurma istenir.",
+      "patternAr": "فكلوا منها واطعموا البائس الفقير",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "share_sacrifice",
+        "labelTr": "Kurbanlardan yeme ve yoksulu doyurma istenir."
+      },
+      "patient": {
+        "id": "pr_yoksulun_doyurulmasi",
+        "labelTr": "Yoksulun doyurulması"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Paylaşma çağrısı kurban bağlamındadır; bütün pay oranları burada belirtilmiş sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-sacrifice-value",
+      "verseId": "22:37",
+      "familyIds": [
+        "pr-pilgrimage",
+        "pr-form-purpose"
+      ],
+      "statementTr": "Kurban bağlamında Allah’a ulaşan değer olarak muhatapların takvâsı belirtilir.",
+      "patternAr": "ولكن يناله التقوي منكم",
+      "actor": {
+        "id": "piety_from_addressees",
+        "labelTr": "Muhatapların takvâsı",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "reaches",
+        "labelTr": "Ulaşma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ulaşma ifadesi kurbanın değeri bağlamındadır; fiziksel mekân veya maddî taşıma tasviri değildir. Takvâ vurgusu ibadetin diğer şartlarını kaldırmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-capacity-limit",
+      "verseId": "2:286",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Allah’ın kişiyi gücünü aşan bir yükümlülükle sorumlu tutmadığı bildirilir.",
+      "patternAr": "لا يكلف الله نفسا الا وسعها",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "imposes_obligation_beyond_capacity",
+        "labelTr": "Gücü aşan yükümlülükle sorumlu tutma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "person_under_obligation",
+        "labelTr": "Yükümlülük altındaki kişi",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Güç yetirme sınırı",
+          "patternAr": "الا وسعها"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yükümlülük ilkesi ile her sıkıntının nedenini açıklayan bir iddia farklıdır; kişisel kapasite ölçümü burada yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-piety-capacity",
+      "verseId": "64:16",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Allah’a karşı sorumluluk bilinci güç yettiğince gözetilmek üzere emredilir.",
+      "patternAr": "فاتقوا الله ما استطعتم",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "piety_with_capacity",
+        "labelTr": "Allah’a karşı sorumluluk bilinci güç yettiğince gözetilmek üzere emredilir."
+      },
+      "patient": {
+        "id": "pr_guc_yettigince_takva",
+        "labelTr": "Güç yettiğince takvâ"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Güç yetirme kaydı",
+          "patternAr": "ما استطعتم"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Güç yetirme kaydı, dinleme, itaat ve harcama çağrılarıyla aynı ayettedir; keyfî sorumsuzluk yetkisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-piety-seriousness",
+      "verseId": "3:102",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "İman edenlere Allah’a karşı gereğince sorumluluk bilinciyle davranma çağrısı yapılır.",
+      "patternAr": "اتقوا الله حق تقاته",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "piety_seriousness",
+        "labelTr": "İman edenlere Allah’a karşı gereğince sorumluluk bilinciyle davranma çağrısı yapılır."
+      },
+      "patient": {
+        "id": "pr_takvanin_geregi",
+        "labelTr": "Takvânın gereği"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "64:16 ile birlikte okunması otomatik nesih kararı değildir; farklı açıklamalar ayrıca değerlendirilmelidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-night-ease",
+      "verseId": "73:20",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Gece ibadetindeki güçlükler gözetilerek Kur’an’dan kolay gelenin okunması bildirilir.",
+      "patternAr": "علم ان لن تحصوه فتاب عليكم فاقرءوا ما تيسر من القران",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "read_what_is_manageable",
+        "labelTr": "Gece ibadetindeki güçlükler gözetilerek Kur’an’dan kolay gelenin okunması bildirilir."
+      },
+      "patient": {
+        "id": "pr_gece_ibadetinde_kolay_gelen_kiraat",
+        "labelTr": "Gece ibadetinde kolay gelen kıraat"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "73:1",
+        "73:2",
+        "73:3",
+        "73:4"
+      ],
+      "scopeTr": "Ayet gece ibadeti, hastalık, geçim için yolculuk ve mücadele bağlamındadır; bütün ibadet yükümlülüklerini keyfî azaltmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-travel-prayer",
+      "verseId": "4:101",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Yolculuk ve saldırı korkusu bağlamında namazı kısaltmada sakınca bulunmadığı belirtilir.",
+      "patternAr": "فليس عليكم جناح ان تقصروا من الصلوة ان خفتم ان يفتنكم الذين كفروا",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "shorten_under_conditions",
+        "labelTr": "Yolculuk ve saldırı korkusu bağlamında namazı kısaltmada sakınca bulunmadığı belirtilir."
+      },
+      "patient": {
+        "id": "pr_namazi_kisaltma_ruhsati",
+        "labelTr": "Namazı kısaltma ruhsatı"
+      },
+      "polarity": "positive",
+      "modality": "conditional_permission",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Yolculuğa çıkma",
+          "patternAr": "واذا ضربتم في الارض"
+        },
+        {
+          "labelTr": "Saldırı korkusu",
+          "patternAr": "ان خفتم ان يفتنكم الذين كفروا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yolculuk namazına ilişkin hadis ve fıkıh açıklamalarının bütünü bu ayet cümlesiyle tüketilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fear-prayer",
+      "verseId": "4:102",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Tehlike ortamında namazın gruplarla ve tedbirle yerine getirilmesi tarif edilir.",
+      "patternAr": "فلتقم طائفة منهم معك ولياخذوا اسلحتهم",
+      "actor": {
+        "id": "prophet_and_praying_groups",
+        "labelTr": "Elçi ve namaz için düzenlenen gruplar",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "organizes_prayer_with_precaution",
+        "labelTr": "Tedbirle gruplar hâlinde namaz kılma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "pr_grup_duzeni_ve_korunma_tedbiri",
+        "labelTr": "Grup düzeni ve korunma tedbiri"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Elçinin toplulukla namazı kıldırması",
+          "patternAr": "واذا كنت فيهم فاقمت لهم الصلوة"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli korku namazı sahnesidir; her ibadetin askerî düzenle yapılacağı genellemesi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-religion-ease",
+      "verseId": "22:78",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Allah’ın dinde muhataplara darlık yüklemediği ifade edilir.",
+      "patternAr": "وما جعل عليكم في الدين من حرج",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "imposes_religious_hardship",
+        "labelTr": "Dinde darlık yükleme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "pr_dinde_darlik_yuklenmemesi",
+        "labelTr": "Dinde darlık yüklenmemesi"
+      },
+      "polarity": "negative",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Aynı ayette çaba, namaz, zekât ve Allah’a bağlılık vardır; kolaylık ifadesi bu çağrıları hükümsüz kılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-human-weakness",
+      "verseId": "4:28",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "Allah’ın insanın yükünü hafifletmek istediği bildirilir.",
+      "patternAr": "يريد الله ان يخفف عنكم",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "wills_alleviation",
+        "labelTr": "Hafifletmeyi isteme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "burden_on_addressees",
+        "labelTr": "Muhatapların yükü",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:26",
+        "4:27"
+      ],
+      "scopeTr": "İfade Nisâ sûresinin evlilik ve yükümlülük düzenlemeleri bağlamındadır. Sonraki zayıflık cümlesi aynı ayette bulunur; tek tek bütün ruhsatlar bu cümleden türetilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-form-comprehensive-good",
+      "verseId": "2:177",
+      "familyIds": [
+        "pr-form-purpose"
+      ],
+      "statementTr": "Birr yalnız yüzü doğuya veya batıya çevirmeye indirgenmez.",
+      "patternAr": "ليس البر ان تولوا وجوهكم قبل المشرق والمغرب",
+      "actor": {
+        "id": "righteousness",
+        "labelTr": "Birr; kapsamlı iyilik",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "reduces_righteousness_to_orientation",
+        "labelTr": "İyiliği yalnız bir yöne dönmeye indirgeme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "pr_birrin_kapsami",
+        "labelTr": "Birrin kapsamı"
+      },
+      "polarity": "negative",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayetin devamı iman, yardım, namaz, zekât, ahit ve sabrı birlikte sayar; yöneliş emirlerini iptal ettiği söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-form-qibla",
+      "verseId": "2:144",
+      "familyIds": [
+        "pr-form-purpose"
+      ],
+      "statementTr": "Muhataplara Mescid-i Harâm yönüne dönmeleri emredilir.",
+      "patternAr": "وحيث ما كنتم فولوا وجوهكم شطره",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "face_qibla",
+        "labelTr": "Muhataplara Mescid-i Harâm yönüne dönmeleri emredilir."
+      },
+      "patient": {
+        "id": "pr_mescid_i_haram_yonu",
+        "labelTr": "Mescid-i Harâm yönü"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yön belirleyen emirle birrin bütününü anlatan ifade farklı kapsamda okunur; biri diğerine karşı iptal delili yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-life-devotion",
+      "verseId": "6:162",
+      "familyIds": [
+        "pr-form-purpose"
+      ],
+      "statementTr": "Namaz, kurban, hayat ve ölümün âlemlerin Rabbi Allah’a ait olduğu ilan edilir.",
+      "patternAr": "ان صلاتي ونسكي ومحياي ومماتي لله رب العلمين",
+      "actor": {
+        "id": "addressed_messenger",
+        "labelTr": "Söylemesi emredilen elçi",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "devote_life_to_allah",
+        "labelTr": "Namaz, kurban, hayat ve ölümün âlemlerin Rabbi Allah’a ait olduğu ilan edilir."
+      },
+      "patient": {
+        "id": "pr_namaz_kurban_ve_hayatin_yonelisi",
+        "labelTr": "Namaz, kurban ve hayatın yönelişi"
+      },
+      "polarity": "positive",
+      "modality": "reported_declaration",
+      "speaker": {
+        "id": "commanded_prophetic_declaration",
+        "labelTr": "Elçiye söylemesi emredilen bildirim"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Söyleme emri içindeki birinci şahıs bildirimi modellenir; bütün fiillerin fiilen doğru olduğu gibi bir sonuç kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-eat-without-excess",
+      "verseId": "7:31",
+      "familyIds": [
+        "pr-provision"
+      ],
+      "statementTr": "Yeme ve içme bağlamında muhatapların israf etmesi yasaklanır.",
+      "patternAr": "ولا تسرفوا",
+      "actor": {
+        "id": "children_of_adam",
+        "labelTr": "Âdemoğulları",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "exceeds_measure",
+        "labelTr": "İsraf etme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "consumption",
+        "labelTr": "Tüketim",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İsrafın her durumdaki nicel eşiği bu önermede sayıya çevrilmez; izin ve sınır birlikte korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-adornment-permission",
+      "verseId": "7:32",
+      "familyIds": [
+        "pr-provision"
+      ],
+      "statementTr": "Allah’ın kulları için çıkardığı süs ve temiz rızıkları kimin yasakladığı sorulur.",
+      "patternAr": "قل من حرم زينة الله التي اخرج لعباده والطيبت من الرزق",
+      "actor": {
+        "id": "claimant_of_prohibition",
+        "labelTr": "Nimeti yasaklayan olduğu varsayılan kişi",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "prohibits_adornment_and_provision",
+        "labelTr": "Süs ve temiz rızıkları yasaklama",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "pr_sus_ve_temiz_riziklar",
+        "labelTr": "Süs ve temiz rızıklar"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "speaker": {
+        "id": "prophet_in_commanded_question",
+        "labelTr": "Söylemesi emredilen elçinin sorusu"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Retorik soru keyfî haramlaştırmayı sorgular; diğer ayetlerin belirttiği sınırlar kaldırılmış sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-provision-gratitude",
+      "verseId": "16:114",
+      "familyIds": [
+        "pr-provision"
+      ],
+      "statementTr": "Helâl ve temiz rızıktan yeme ile Allah’ın nimetine şükretme birlikte istenir.",
+      "patternAr": "فكلوا مما رزقكم الله حللا طيبا واشكروا نعمت الله ان كنتم اياه تعبدون",
+      "actor": {
+        "id": "addressed_people",
+        "labelTr": "Hitap edilen muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "consume_and_thank",
+        "labelTr": "Helâl ve temiz rızıktan yeme ile Allah’ın nimetine şükretme birlikte istenir."
+      },
+      "patient": {
+        "id": "pr_helal_ve_temiz_rizik_sukur",
+        "labelTr": "Helâl ve temiz rızık; şükür"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Yalnız O’na kulluk etme hitabı",
+          "patternAr": "ان كنتم اياه تعبدون"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yararlanma helâl ve temiz olma nitelemeleriyle birlikte verilir; her elde edilen mal otomatik helâl sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-believer-gratitude",
+      "verseId": "2:172",
+      "familyIds": [
+        "pr-provision"
+      ],
+      "statementTr": "İman edenlere verilen temiz rızıklardan yiyip Allah’a şükretme çağrısı yapılır.",
+      "patternAr": "كلوا من طيبت ما رزقنكم واشكروا لله ان كنتم اياه تعبدون",
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "thank_for_provision",
+        "labelTr": "İman edenlere verilen temiz rızıklardan yiyip Allah’a şükretme çağrısı yapılır."
+      },
+      "patient": {
+        "id": "pr_temiz_rizik_karsisinda_sukur",
+        "labelTr": "Temiz rızık karşısında şükür"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "O’na kulluk etme hitabı",
+          "patternAr": "ان كنتم اياه تعبدون"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hitap iman edenleredir; cümle sonraki yiyecek sınırlarıyla da birlikte okunabilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-small-good",
+      "verseId": "99:7",
+      "familyIds": [
+        "pr-accountability"
+      ],
+      "statementTr": "Zerre ağırlığınca iyilik yapanın onu göreceği bildirilir.",
+      "patternAr": "فمن يعمل مثقال ذرة خيرا يره",
+      "actor": {
+        "id": "person_who_does_good",
+        "labelTr": "İyilik yapan kişi",
+        "resolution": "explicit_relative"
+      },
+      "predicate": {
+        "id": "see_small_good",
+        "labelTr": "Zerre ağırlığınca iyilik yapanın onu göreceği bildirilir."
+      },
+      "patient": {
+        "id": "pr_kucuk_iyiligin_karsiligi",
+        "labelTr": "Küçük iyiliğin karşılığı"
+      },
+      "polarity": "positive",
+      "modality": "conditional_statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Zerre ağırlığınca iyilik yapma",
+          "patternAr": "فمن يعمل مثقال ذرة خيرا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "99:6"
+      ],
+      "scopeTr": "Görme ve hesap sahnesi sûre bağlamındadır; dünyada derhal maddî ödül vaadi yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-small-evil",
+      "verseId": "99:8",
+      "familyIds": [
+        "pr-accountability"
+      ],
+      "statementTr": "Zerre ağırlığınca kötülük yapanın onu göreceği bildirilir.",
+      "patternAr": "ومن يعمل مثقال ذرة شرا يره",
+      "actor": {
+        "id": "person_who_does_evil",
+        "labelTr": "Kötülük yapan kişi",
+        "resolution": "explicit_relative"
+      },
+      "predicate": {
+        "id": "see_small_evil",
+        "labelTr": "Zerre ağırlığınca kötülük yapanın onu göreceği bildirilir."
+      },
+      "patient": {
+        "id": "pr_kucuk_kotulugun_karsiligi",
+        "labelTr": "Küçük kötülüğün karşılığı"
+      },
+      "polarity": "positive",
+      "modality": "conditional_statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Zerre ağırlığınca kötülük yapma",
+          "patternAr": "ومن يعمل مثقال ذرة شرا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "99:6",
+        "99:7"
+      ],
+      "scopeTr": "Bir önceki ayetin olumlu tarafını tamamlar; tövbe ve bağışlanma hakkındaki diğer metinleri iptal etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-personal-striving",
+      "verseId": "53:39",
+      "familyIds": [
+        "pr-accountability"
+      ],
+      "statementTr": "İnsan için kendi çabasından başkasının bulunmadığı bildirilir.",
+      "patternAr": "وان ليس للانسن الا ما سعي",
+      "actor": {
+        "id": "human",
+        "labelTr": "İnsan",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "has_what_is_not_own_striving",
+        "labelTr": "Kendi çabası dışındakine sahip olma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "what_is_not_own_striving",
+        "labelTr": "Kendi çabası dışındaki",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Kendi çabası kaydı",
+          "patternAr": "إِلَّا مَا سَعَىٰ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "53:38",
+        "53:40",
+        "53:41"
+      ],
+      "scopeTr": "Pasajda kişisel sorumluluk ve çaba vurgulanır. Hasır ifadesi korunur; başkasının duası, yardım veya sevap bağışlamasına ilişkin bütün tefsir tartışmaları burada çözümlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-striving-seen",
+      "verseId": "53:40",
+      "familyIds": [
+        "pr-accountability"
+      ],
+      "statementTr": "İnsanın çabasının görüleceği bildirilir.",
+      "patternAr": "وان سعيه سوف يري",
+      "actor": {
+        "id": "human_striving",
+        "labelTr": "İnsanın çabası",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "striving_becomes_seen",
+        "labelTr": "İnsanın çabasının görüleceği bildirilir."
+      },
+      "patient": {
+        "id": "pr_cabanin_gorulmesi",
+        "labelTr": "Çabanın görülmesi"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "53:39",
+        "53:41"
+      ],
+      "scopeTr": "Önceki ayetin insan ve çaba göndergesi korunur; yalnız sonucu başarılı olan işler sayılmış gibi okunmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-striving-recompense",
+      "verseId": "53:41",
+      "familyIds": [
+        "pr-accountability"
+      ],
+      "statementTr": "Çabanın ardından eksiksiz karşılık verileceği bildirilir.",
+      "patternAr": "ثم يجزيه الجزاء الاوفي",
+      "actor": {
+        "id": "accounted_person",
+        "labelTr": "Hesabı görülen insan",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "full_recompense",
+        "labelTr": "Çabanın ardından eksiksiz karşılık verileceği bildirilir."
+      },
+      "patient": {
+        "id": "pr_cabanin_karsiligi",
+        "labelTr": "Çabanın karşılığı"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "53:39",
+        "53:40"
+      ],
+      "scopeTr": "Sıralama hesap pasajına aittir; dünyevî servet veya sağlık garantisine dönüştürülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-counted-days",
+      "verseId": "2:184",
+      "familyIds": [
+        "pr-fasting"
+      ],
+      "statementTr": "Önceki ayette bildirilen oruç, sayılı günler olarak nitelenir.",
+      "patternAr": "أَيَّامًا مَّعْدُودَٰتٍ",
+      "actor": {
+        "id": "fasting",
+        "labelTr": "Önceki ayetteki oruç yükümlülüğü",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "has_limited_days",
+        "labelTr": "Sayılı günlerde olma"
+      },
+      "patient": {
+        "id": "counted_days",
+        "labelTr": "Sayılı günler"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "2:183",
+        "2:185"
+      ],
+      "scopeTr": "Yargı önceki ayetin oruç emrini niteler; günlerin ramazanla açıklanması sonraki ayetle birlikte okunur. Fidye ile ilgili bütün yorumlar bu kısa önerme içinde çözülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/192/185-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "pr-wealth-beneficiaries",
+      "verseId": "70:25",
+      "familyIds": [
+        "pr-prayer"
+      ],
+      "statementTr": "Önceki ayetteki hakkın isteyen ve yoksun kalan kimselere ait olduğu açıklanır.",
+      "patternAr": "للسائل والمحروم",
+      "actor": {
+        "id": "right_in_wealth",
+        "labelTr": "Önceki ayetteki mal hakkı",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "is_due_to",
+        "labelTr": "Hak sahibi olarak belirtilme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "requester_and_deprived",
+        "labelTr": "İsteyen ve yoksun kalan",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "70:24"
+      ],
+      "scopeTr": "Önerme önceki ayetin hak kaydını tamamlar; hak miktarının hukukî ayrıntısını bu ifade belirlemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-fasting-no-hardship",
+      "verseId": "2:185",
+      "familyIds": [
+        "pr-fasting",
+        "pr-capacity"
+      ],
+      "statementTr": "Aynı oruç düzenlemesinde Allah’ın muhataplar için zorluk istemediği bildirilir.",
+      "patternAr": "ولا يريد بكم العسر",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "wills_hardship",
+        "labelTr": "Zorluk isteme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "hardship_for_addressees",
+        "labelTr": "Muhataplar için zorluk",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu ifade orucun sayı, vakit ve muafiyet düzenlemesinin içindedir; bütün sınırları kaldıran serbestlik cümlesi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-purification-no-hardship",
+      "verseId": "5:6",
+      "familyIds": [
+        "pr-purification",
+        "pr-capacity"
+      ],
+      "statementTr": "Temizlik düzenlemesinde Allah’ın muhataplara darlık yüklemek istemediği bildirilir.",
+      "patternAr": "ما يريد الله ليجعل عليكم من حرج",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "wills_hardship",
+        "labelTr": "Darlık yüklemeyi isteme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "hardship_for_addressees",
+        "labelTr": "Muhataplar için darlık",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Maksat açıklaması temizlik talimatlarını kaldırmaz; uygulama ve amaç birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-sacrifice-no-material",
+      "verseId": "22:37",
+      "familyIds": [
+        "pr-pilgrimage",
+        "pr-form-purpose"
+      ],
+      "statementTr": "Kurbanın etlerinin ve kanlarının Allah’a ulaşmayacağı bildirilir.",
+      "patternAr": "لن ينال الله لحومها ولا دماؤها",
+      "actor": {
+        "id": "meat_and_blood",
+        "labelTr": "Kurbanın etleri ve kanları",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "reaches",
+        "labelTr": "Ulaşma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "negative",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Maddî unsurların Allah’a ulaşması olumsuzlanır; ayet yoksula yedirme buyruğunu veya kurbanın biçimini geçersizleştirmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-eat-permission",
+      "verseId": "7:31",
+      "familyIds": [
+        "pr-provision"
+      ],
+      "statementTr": "Âdemoğullarına yeme ve içme çağrısı yapılır.",
+      "patternAr": "وكلوا واشربوا",
+      "actor": {
+        "id": "children_of_adam",
+        "labelTr": "Âdemoğulları",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "eat_and_drink",
+        "labelTr": "Yeme ve içme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "food_and_drink",
+        "labelTr": "Yiyecek ve içecek",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu kısa izin/çağrı kendi ayetindeki israf yasağı ve başka hükümlerin kapsamıyla birlikte okunur; her şeyin koşulsuz helâl olduğu söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-human-created-weak",
+      "verseId": "4:28",
+      "familyIds": [
+        "pr-capacity"
+      ],
+      "statementTr": "İnsanın zayıf yaratıldığı bildirilir.",
+      "patternAr": "وخلق الانسن ضعيفا",
+      "actor": {
+        "id": "human",
+        "labelTr": "İnsan",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "is_created_weak",
+        "labelTr": "Zayıf yaratılma",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "weakness",
+        "labelTr": "Zayıflık",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "statement",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:26",
+        "4:27"
+      ],
+      "scopeTr": "Ayet insanın zayıflığını belirtir. Bu niteleme insanın sorumluluğunun kalktığı veya belirli bir fiilin meşru olduğu sonucuna çevrilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "pr-form-keep-covenant",
+      "verseId": "2:177",
+      "familyIds": [
+        "pr-form-purpose"
+      ],
+      "statementTr": "Kapsamlı iyilik portresinde, ahit yaptıklarında ahitlerini yerine getirenler anılır.",
+      "patternAr": "والموفون بعهدهم اذا عهدوا",
+      "actor": {
+        "id": "covenant_keepers",
+        "labelTr": "Ahitlerini yerine getirenler",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "fulfills_covenant",
+        "labelTr": "Ahdi yerine getirme",
+        "resolution": "explicit_clause"
+      },
+      "patient": {
+        "id": "their_covenant",
+        "labelTr": "Yapılan ahit",
+        "resolution": "explicit_clause"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Ahit yapma durumu",
+          "patternAr": "اذا عهدوا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ahitlerini yerine getirme kapsamlı iyilik anlatısındaki bir niteliktir. Bu kısa önerme bütün ahit türlerini veya uyuşmazlıklarının hükmünü belirlemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "pr-prayer-goal",
+      "from": "pr-prayer-remembrance",
+      "to": "pr-prayer-restraint",
+      "familyId": "pr-prayer",
+      "type": "complemented_by",
+      "bridgeTr": "Namazın Allah’ı anma amacı, kötülükten alıkoyma işleviyle birlikte okunur.",
+      "contributionTr": "İbadetin iç yönelişi ile davranış üzerindeki işlevi aynı incelemede görünür.",
+      "differenceTr": "20:14 Mûsâ’ya namaz emrinin maksadını, 29:45 namazın ahlâkî işlevini belirtir.",
+      "scopeTr": "İki işlevin bulunması her bireyde aynı sonucun fiilen gerçekleştiğini kanıtlamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-time-guard",
+      "from": "pr-prayer-times",
+      "to": "pr-prayer-guard",
+      "familyId": "pr-prayer",
+      "type": "complemented_by",
+      "bridgeTr": "Namazın vakitli yükümlülük oluşu, namazları koruma çağrısının süreklilik yönünü açar.",
+      "contributionTr": "Vakit bağlılığı ile gözetme davranışı birlikte anlaşılır.",
+      "differenceTr": "4:103 yükümlülüğün niteliğini bildirir; 2:238 gözetme emri verir.",
+      "scopeTr": "Vakitlerin ayrıntılı belirlenmesi bu iki cümleden otomatik hesaplanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-continuity-guard",
+      "from": "pr-prayer-guard",
+      "to": "pr-prayer-continuity",
+      "familyId": "pr-prayer",
+      "type": "illustrated_by",
+      "bridgeTr": "Namazları koruma emri, namazda devamlılıkla tanımlanan insan portresiyle somutlaşır.",
+      "contributionTr": "Emredilen davranışın bir kişilik niteliği olarak nasıl anlatıldığı görülür.",
+      "differenceTr": "2:238 emir, 70:23 ise övülen grubun niteliğidir.",
+      "scopeTr": "Nitelemenin bütün insanlara gerçekleşmiş olgu diye yüklenmesi doğru değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-negligence-contrast",
+      "from": "pr-prayer-continuity",
+      "to": "pr-prayer-negligence",
+      "familyId": "pr-prayer",
+      "type": "contrasted_with",
+      "bridgeTr": "Devamlılıkla nitelenen namaz, namazdan gaflet nitelemesiyle karşılaştırılır.",
+      "contributionTr": "İbadetin yalnız adının bulunmasıyla bilinç ve devamlılığının aynı olmadığı anlaşılır.",
+      "differenceTr": "70:23 övgü pasajında süreklilik; 107:5 uyarı pasajında gaflet bildirir.",
+      "scopeTr": "Belirli kişilerin iç durumuna otomatik hüküm verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-show-withhold",
+      "from": "pr-prayer-show",
+      "to": "pr-prayer-withholding",
+      "familyId": "pr-prayer",
+      "type": "complemented_by",
+      "bridgeTr": "Gösteriş nitelemesinin hemen ardından yardımın esirgenmesi aynı uyarı portresine eklenir.",
+      "contributionTr": "Uyarının ibadet görünüşü kadar toplumsal davranışa da yöneldiği görünür.",
+      "differenceTr": "107:6 gösterişi, 107:7 yardımı esirgemeyi söyler; iki fiil özdeş değildir.",
+      "scopeTr": "Bir fiilden diğerinin her kişide kesin bulunduğu türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-restraint-contrast",
+      "from": "pr-prayer-restraint",
+      "to": "pr-prayer-show",
+      "familyId": "pr-prayer",
+      "type": "contrasted_with",
+      "bridgeTr": "Kötülükten alıkoyma yönü, gösterişe dönüşen ibadet görünüşüyle karşılaştırılır.",
+      "contributionTr": "İbadetin hedefi ile hedefinden uzaklaşmış insan portresi arasındaki fark incelenir.",
+      "differenceTr": "29:45 namazın işlevi; 107:6 belirli kişilerin gösterişi hakkındadır.",
+      "scopeTr": "İki ayet çelişki diye sunulmaz; işlev bildirimi ile davranış betimlemesi ayrıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-sharing",
+      "from": "pr-prayer-continuity",
+      "to": "pr-wealth-share",
+      "familyId": "pr-prayer",
+      "type": "complemented_by",
+      "bridgeTr": "Aynı insan portresinde namazda devamlılık ile malda yoksula hak ayırma birlikte anılır.",
+      "contributionTr": "Namazın, toplumsal yükümlülüklerden kopuk tek nitelik olarak sunulmadığı görülür.",
+      "differenceTr": "70:23 ibadetin sürekliliğini, 70:24–25 mali sorumluluğu anlatır.",
+      "scopeTr": "Her iki niteliğin birlikte anılması hukukî miktarların eşitlendiği anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-prayer-trust-pair",
+      "from": "pr-prayer-humility",
+      "to": "pr-prayer-trust",
+      "familyId": "pr-prayer",
+      "type": "complemented_by",
+      "bridgeTr": "Mümin portresi namazdaki huşû ile emanet ve ahitlere bağlılığı birlikte içerir.",
+      "contributionTr": "İç yöneliş ile güvenilir davranışın beraber değerlendirildiği görülür.",
+      "differenceTr": "23:2 namazın niteliğini; 23:8 emanet ve ahitleri gözetmeyi belirtir.",
+      "scopeTr": "Bir niteliği bulmak diğerinin her kişide gerçekleştiğini kanıtlamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-fasting-specification",
+      "from": "pr-fasting-purpose",
+      "to": "pr-fasting-month",
+      "familyId": "pr-fasting",
+      "type": "specified_by",
+      "bridgeTr": "Oruç yükümlülüğünün genel çağrısı, ramazan ayına ilişkin uygulama cümlesiyle ayrıntılanır.",
+      "contributionTr": "Emrin maksadı ile uygulanacağı zaman aynı okuma alanında buluşur.",
+      "differenceTr": "2:183 yükümlülük ve takvâ amacı; 2:185 ramazan ve muafiyetler bağlamıdır.",
+      "scopeTr": "Bütün oruç türleri yalnız ramazan hükmüyle eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-fasting-ease-goal",
+      "from": "pr-fasting-purpose",
+      "to": "pr-fasting-ease",
+      "familyId": "pr-fasting",
+      "type": "complemented_by",
+      "bridgeTr": "Takvâ amacı, oruç düzenlemesindeki kolaylık iradesiyle birlikte okunur.",
+      "contributionTr": "Maksadın güçlük üretmek olmadığı, yükümlülüğün kendi kolaylık kayıtlarıyla bulunduğu görülür.",
+      "differenceTr": "2:183 ahlâkî maksadı; 2:185 belirli düzenleme içinde kolaylığı söyler.",
+      "scopeTr": "Kolaylık, oruç emrinin keyfî biçimde kaldırılması olarak yorumlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-fasting-days",
+      "from": "pr-fasting-month",
+      "to": "pr-fasting-day",
+      "familyId": "pr-fasting",
+      "type": "specified_by",
+      "bridgeTr": "Ramazan orucu emri, gün içinde yeme-içme ve orucun bitiş sınırını açıklayan ifadeyle ayrıntılanır.",
+      "contributionTr": "Ay ölçeği ile gün ölçeği birbirine bağlanır.",
+      "differenceTr": "2:185 ayı, 2:187 günün fecrinden geceye uzanan sınırını konu edinir.",
+      "scopeTr": "Sınırların takvim veya gözlem ayrıntısı ayrıca incelenmelidir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-fasting-capacity",
+      "from": "pr-capacity-limit",
+      "to": "pr-fasting-compensation",
+      "familyId": "pr-capacity",
+      "type": "illustrated_by",
+      "bridgeTr": "Güç yetirme ilkesi, hastalık veya yolculukta sayının başka günlerde tamamlanması düzenlemesiyle birlikte incelenir.",
+      "contributionTr": "Soyut kapasite ifadesinin belirli bir yükümlülükte nasıl gözetildiği görünür.",
+      "differenceTr": "2:286 genel yükümlülük sınırı; 2:185 belirli iki durum ve başka günler kaydıdır.",
+      "scopeTr": "Genel ilkeden ayette sayılmayan bütün durumlar için otomatik muafiyet üretilmez. Yolculuk kaydı ayrıca fiilî güç yetirememe kanıtı olarak yorumlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-purification-fasting-ease",
+      "from": "pr-purification-no-hardship",
+      "to": "pr-fasting-no-hardship",
+      "familyId": "pr-capacity",
+      "type": "reformulated_by",
+      "bridgeTr": "Temizlik hükümlerindeki darlık yüklememe ifadesi, oruç düzenlemesindeki zorluk istememe yargısıyla birlikte okunur.",
+      "contributionTr": "İki farklı yükümlülükte zorluğun amaçlanmadığı görünür; her kolaylık kendi somut düzenlemesine bağlı kalır.",
+      "differenceTr": "5:6 arınma ve temizlik yolları; 2:185 oruç sayısı ve hastalık/yolculuk hakkındadır.",
+      "scopeTr": "Bir ibadetin somut ruhsatı diğerine doğrudan taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-purification-conscious",
+      "from": "pr-wash-before-prayer",
+      "to": "pr-conscious-prayer",
+      "familyId": "pr-purification",
+      "type": "complemented_by",
+      "bridgeTr": "Namaza maddî hazırlık, namazda ne söylendiğinin bilinmesini isteyen sınırla birlikte incelenir.",
+      "contributionTr": "Hazırlığın bedenle ve bilinçle ilgili farklı yönleri açılır.",
+      "differenceTr": "5:6 yıkama/mesh talimatı; 4:43 sarhoşluk hali ve bilme sınırıdır.",
+      "scopeTr": "İki ayetten bütün bilinç hallerinin fıkhî hükmü otomatik çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-tayammum-ease",
+      "from": "pr-tayammum",
+      "to": "pr-fasting-compensation",
+      "familyId": "pr-capacity",
+      "type": "complemented_by",
+      "bridgeTr": "Su bulunmamasında alternatif temizlik ile hastalık/yolculukta başka günlerde oruç, farklı koşullara farklı çözümler gösterir.",
+      "contributionTr": "Kolaylığın tek biçimli olmadığını; birinde yöntem, diğerinde zaman düzenlemesi bulunduğunu ayırır.",
+      "differenceTr": "Teyemmüm yöntem değişikliği; oruçta başka günler zaman düzenlemesidir.",
+      "scopeTr": "İki düzenleme birbirinin yerine geçmez; koşulları karıştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-pilgrim-benefit",
+      "from": "pr-pilgrim-call",
+      "to": "pr-pilgrim-benefits",
+      "familyId": "pr-pilgrimage",
+      "type": "supported_by",
+      "bridgeTr": "Hac ilanına çağrıdan sonra, gelişin yararları ve Allah’ı anma yönü açıklanır.",
+      "contributionTr": "Çağrı ile amaç cümlesi birbirine bağlanır.",
+      "differenceTr": "22:27 İbrâhim’e ilan emrini; 22:28 gelenlerin yararlarını ve anmasını anlatır.",
+      "scopeTr": "Amaçlar yalnız ekonomik yarar veya yalnız bireysel duyguya indirgenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-pilgrim-share-value",
+      "from": "pr-sacrifice-share",
+      "to": "pr-sacrifice-value",
+      "familyId": "pr-pilgrimage",
+      "type": "complemented_by",
+      "bridgeTr": "Kurbanı yeme ve yoksula yedirme çağrısı, Allah’a ulaşan unsurun takvâ olarak belirtilmesiyle birlikte okunur.",
+      "contributionTr": "Maddî paylaşma ile ibadetin yöneliş boyutu beraber korunur.",
+      "differenceTr": "22:28 paylaşılacak davranışı; 22:37 Allah katındaki değer yönünü vurgular.",
+      "scopeTr": "Takvâ vurgusu paylaşma ve uygulama çağrısını iptal etmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-pilgrim-fasting-purpose",
+      "from": "pr-fasting-purpose",
+      "to": "pr-sacrifice-value",
+      "familyId": "pr-form-purpose",
+      "type": "complemented_by",
+      "bridgeTr": "Oruçta takvâ amacı ile kurbanda takvânın değer ölçüsü oluşu farklı ibadetleri yöneliş bakımından birlikte düşündürür.",
+      "contributionTr": "İki ibadetin ortak yönelişi, farklı uygulamalarını silmeden görünür.",
+      "differenceTr": "2:183 orucun hedefini; 22:37 kurbanın değer boyutunu söyler.",
+      "scopeTr": "Orucun ve kurbanın şartları, uygulanışı veya hükümleri birbirine eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-pilgrim-self-restraint",
+      "from": "pr-fasting-purpose",
+      "to": "pr-pilgrim-conduct",
+      "familyId": "pr-form-purpose",
+      "type": "complemented_by",
+      "bridgeTr": "Takvâ amacı, hac sırasında açıkça sayılan davranış sınırlarıyla karşılaştırıldığında ibadet ve özdenetim ilişkisi görünür.",
+      "contributionTr": "Bir ayette maksadın adı, diğerinde belirli bağlamdaki davranış sınırları bulunur.",
+      "differenceTr": "2:183 oruç; 2:197 hac bağlamındadır ve sınırlar bu bağlama aittir.",
+      "scopeTr": "Hacca özgü yasaklar sırf bu bağ sebebiyle orucun bütün hukukuna aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-capacity-piety",
+      "from": "pr-piety-seriousness",
+      "to": "pr-piety-capacity",
+      "familyId": "pr-capacity",
+      "type": "complemented_by",
+      "bridgeTr": "Takvânın gereğince gözetilmesi çağrısı, güç yetirme kaydıyla birlikte okunur.",
+      "contributionTr": "Çağrının ciddiyeti ile insanın kapasitesi aynı araştırmada korunur.",
+      "differenceTr": "3:102 gereğince sakınmayı; 64:16 güç yettiğince davranmayı ifade eder.",
+      "scopeTr": "Bağlantı kendi başına nesih kararı veya bütün yorumların birleştirilmesi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-capacity-night",
+      "from": "pr-capacity-limit",
+      "to": "pr-night-ease",
+      "familyId": "pr-capacity",
+      "type": "illustrated_by",
+      "bridgeTr": "Güç yetirme ilkesi, gece ibadetinin ölçüsündeki kolaylaştırmayla somut bir düzenleme üzerinden incelenir.",
+      "contributionTr": "Genel sınır ile metindeki belirli kolaylaştırma birlikte görünür.",
+      "differenceTr": "2:286 yükümlülüğün sınırı; 73:20 gece ibadetindeki ölçme güçlüğü ve kolay kıraat hakkındadır.",
+      "scopeTr": "Bundan her ibadeti istenen miktara indirme yetkisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-travel-duty",
+      "from": "pr-prayer-times",
+      "to": "pr-travel-prayer",
+      "familyId": "pr-capacity",
+      "type": "complemented_by",
+      "bridgeTr": "Vakitli yükümlülük bildirimi, yolculuk ve korku bağlamındaki kısaltma düzenlemesiyle birlikte okunur.",
+      "contributionTr": "Yükümlülüğün varlığı ile uygulanışındaki belirli kolaylık ayrı tutulur.",
+      "differenceTr": "4:103 genel vakit bağlılığı; 4:101 belirli durumdaki kısaltma hakkındadır.",
+      "scopeTr": "Kısaltmanın ayrıntıları yalnız bu graf kenarıyla belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-travel-fear-prayer",
+      "from": "pr-travel-prayer",
+      "to": "pr-fear-prayer",
+      "familyId": "pr-capacity",
+      "type": "complemented_by",
+      "bridgeTr": "Tehlike bağlamında kısaltma ile gruplar halinde tedbirli kılma aynı soruna farklı düzenlemeler sunar.",
+      "contributionTr": "Vakit, biçim ve güvenlik tedbirinin birbirinden farklı boyutlar olduğu görülür.",
+      "differenceTr": "4:101 kısaltmaya; 4:102 cemaatin gruplarla ve tedbirle düzenlenmesine ilişkindir.",
+      "scopeTr": "İki ayetteki koşul kümeleri otomatik aynı hukukî durum sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-capacity-general-ease",
+      "from": "pr-capacity-limit",
+      "to": "pr-religion-ease",
+      "familyId": "pr-capacity",
+      "type": "complemented_by",
+      "bridgeTr": "Gücün aşılmaması ile dinde darlık yüklenmemesi ifadeleri yükümlülüğün insanla ilişkisini iki yönden açar.",
+      "contributionTr": "Kapasite sınırı ve darlık çıkarmama birlikte görünür.",
+      "differenceTr": "2:286 kişi ve güç; 22:78 din, çaba ve topluluk çağrıları bağlamıdır.",
+      "scopeTr": "Kolaylık iddiası aynı ayetlerdeki namaz, zekât ve sorumluluk çağrılarını silmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-capacity-weakness",
+      "from": "pr-human-weakness",
+      "to": "pr-capacity-limit",
+      "familyId": "pr-capacity",
+      "type": "supported_by",
+      "bridgeTr": "İnsanın zayıflığının gözetilmesi, gücünü aşan yükümlülükle sorumlu tutulmaması ilkesiyle birlikte okunur.",
+      "contributionTr": "Hafifletme iradesi ile kapasite sınırı arasındaki anlam ilişkisi görünür.",
+      "differenceTr": "4:28 önceki hukukî düzenlemelere bağlı hafifletme; 2:286 yükümlülük sınırı bildirir.",
+      "scopeTr": "Zayıflık, insanın bütün fiillerindeki sorumluluğunu kaldırmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-form-qibla-good",
+      "from": "pr-form-qibla",
+      "to": "pr-form-comprehensive-good",
+      "familyId": "pr-form-purpose",
+      "type": "complemented_by",
+      "bridgeTr": "Yöneliş emri, birri yalnız yön değiştirmeye indirgemeyen ifadeyle birlikte okunur.",
+      "contributionTr": "İbadetin biçimi korunurken iyiliğin iman ve davranıştan oluşan daha geniş kapsamı görülür.",
+      "differenceTr": "2:144 kıbleyi belirler; 2:177 birrin kapsamını geniş bir portreyle açıklar.",
+      "scopeTr": "2:177 kıble emrinin iptali diye okunmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-form-prayer-trust",
+      "from": "pr-form-keep-covenant",
+      "to": "pr-prayer-trust",
+      "familyId": "pr-form-purpose",
+      "type": "illustrated_by",
+      "bridgeTr": "Kapsamlı iyilik portresindeki ahitleri yerine getirme niteliği, mümin portresinde emanet ve ahitleri gözetmeyle birlikte okunur.",
+      "contributionTr": "Ahde sadakat iki farklı ahlâkî kişi tasvirinde görünür; ikinci ayet buna emanet sorumluluğunu da ekler.",
+      "differenceTr": "2:177 verilen ahdin yerine getirilmesini, 23:8 emanet ve ahitlerin gözetilmesini niteler.",
+      "scopeTr": "Bütün hukukî borç türleri tek nitelik altında çözümlenmiş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-form-devotion",
+      "from": "pr-life-devotion",
+      "to": "pr-sacrifice-value",
+      "familyId": "pr-form-purpose",
+      "type": "specified_by",
+      "bridgeTr": "Kurban ve hayatın Allah’a yönelişi, kurbanda esas değerin takvâ olmasıyla anlam bakımından ayrıntılanır.",
+      "contributionTr": "Yöneliş bildiriminin yalnız maddî sunu olarak düşünülmemesi sağlanır.",
+      "differenceTr": "6:162 namaz, kurban, hayat ve ölümü kapsar; 22:37 yalnız kurbanın değer yönünü açar.",
+      "scopeTr": "Kurban hakkındaki ayrıntı bütün hayat fiillerine mekanik biçimde aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-form-sincerity-contrast",
+      "from": "pr-life-devotion",
+      "to": "pr-prayer-show",
+      "familyId": "pr-form-purpose",
+      "type": "contrasted_with",
+      "bridgeTr": "İbadetin Allah’a yönelişi, insanlara gösteriş amacıyla yapılan davranış portresiyle karşılaştırılır.",
+      "contributionTr": "Yönelişin muhatabı ile dışarıya sergilenen ibadet görünüşü ayrılır.",
+      "differenceTr": "6:162 söylemesi emredilen yöneliş bildirimi; 107:6 uyarılan grubun gösterişidir.",
+      "scopeTr": "Bir insanın niyetini yalnız dış davranışından kesin belirleyen araç haline getirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-provision-limit",
+      "from": "pr-adornment-permission",
+      "to": "pr-eat-without-excess",
+      "familyId": "pr-provision",
+      "type": "conditioned_by",
+      "bridgeTr": "Temiz rızık ve süsün keyfî yasaklanmasının sorgulanması, tüketimde israf sınırıyla birlikte okunur.",
+      "contributionTr": "İzin ile ölçü arasındaki ilişki görünür; yararlanma sınırsız tüketimle eşitlenmez.",
+      "differenceTr": "7:32 retorik soru ile yasaklamayı sorgular; 7:31 yeme-içme çağrısına sınır ekler.",
+      "scopeTr": "Buradaki conditioned_by okuma ilişkisi bütün yiyeceklerin hukukî hükmünü tek başına belirlemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-provision-thanks",
+      "from": "pr-eat-without-excess",
+      "to": "pr-provision-gratitude",
+      "familyId": "pr-provision",
+      "type": "complemented_by",
+      "bridgeTr": "Ölçülü tüketim, rızık karşısında şükür çağrısıyla birlikte okunur.",
+      "contributionTr": "Nimetten yararlanmanın davranış ve yöneliş boyutu birlikte görülür.",
+      "differenceTr": "7:31 israfı sınırlar; 16:114 helâl-temiz olmayı ve şükrü vurgular.",
+      "scopeTr": "Şükür ifadesi ölçü ve helâl nitelemelerinin yerine geçmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-provision-reformulation",
+      "from": "pr-provision-gratitude",
+      "to": "pr-believer-gratitude",
+      "familyId": "pr-provision",
+      "type": "reformulated_by",
+      "bridgeTr": "Temiz rızık ve şükür ilişkisi iman edenlere hitapta yeniden görünür.",
+      "contributionTr": "Kulluk iddiasının nimete şükür çağrısıyla ilişkilendirildiği iki ifade birlikte izlenir.",
+      "differenceTr": "16:114 helâl ve temiz nitelemesini; 2:172 iman edenlere doğrudan hitabı öne çıkarır.",
+      "scopeTr": "İki kullanımın bütün bağlam ve hukuk sonuçları özdeş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-accountability-two-sides",
+      "from": "pr-small-good",
+      "to": "pr-small-evil",
+      "familyId": "pr-accountability",
+      "type": "contrasted_with",
+      "bridgeTr": "En küçük iyilik ve kötülüğün görülmesi, hesap temasının iki yönünü birlikte belirtir.",
+      "contributionTr": "Yalnız olumlu veya yalnız olumsuz davranışlara odaklanmayan bir karşılık çerçevesi görünür.",
+      "differenceTr": "99:7 iyiliği; 99:8 kötülüğü konu edinir.",
+      "scopeTr": "Karşıt değerlendirme, tövbe ve bağışlanma açıklamalarını dışlama gerekçesi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-effort-seen",
+      "from": "pr-personal-striving",
+      "to": "pr-striving-seen",
+      "familyId": "pr-accountability",
+      "type": "complemented_by",
+      "bridgeTr": "Kişinin çabasına ilişkin sorumluluk, çabasının görüleceği bildirimiyle devam eder.",
+      "contributionTr": "Çaba ile değerlendirilme sahnesi metnin kendi sıralaması içinde bağlanır.",
+      "differenceTr": "53:39 sorumluluk/çaba sınırını; 53:40 çabanın görünür olmasını bildirir.",
+      "scopeTr": "Bu devam, hemen dünyada ödüllendirilme garantisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-effort-recompense",
+      "from": "pr-striving-seen",
+      "to": "pr-striving-recompense",
+      "familyId": "pr-accountability",
+      "type": "complemented_by",
+      "bridgeTr": "Çabanın görülmesini eksiksiz karşılık verilmesi izler.",
+      "contributionTr": "Pasajdaki değerlendirme ve karşılık aşamaları ayırt edilir.",
+      "differenceTr": "53:40 görünürlük; 53:41 karşılığın verilmesi aşamasıdır.",
+      "scopeTr": "Bu sıralama, çabanın görülmesi ile karşılığının verilmesini aynı hesap anlatımında birleştirir; bağımsız bir nedensellik kanunu veya dünyevî başarı garantisi üretmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-effort-small-act",
+      "from": "pr-personal-striving",
+      "to": "pr-small-good",
+      "familyId": "pr-accountability",
+      "type": "illustrated_by",
+      "bridgeTr": "Kişinin çabasına ilişkin sorumluluk, en küçük iyiliğin bile görüleceği örneğiyle birlikte okunur.",
+      "contributionTr": "Çabanın değerlendirilmesinde küçük davranışların da görünür olduğu anlaşılır.",
+      "differenceTr": "53:39 kişinin çabasını genel biçimde; 99:7 küçük iyilik ölçeğini belirtir.",
+      "scopeTr": "Kişinin maddî başarısı ile ahlâkî değeri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-fasting-days-ramadan",
+      "from": "pr-fasting-counted-days",
+      "to": "pr-fasting-month",
+      "type": "specified_by",
+      "familyId": "pr-fasting",
+      "bridgeTr": "Sayılı günler olarak nitelenen oruç, sonraki ayette ramazan ayına ulaşanların o ayda oruç tutmasıyla ayrıntılandırılır.",
+      "contributionTr": "İlk ifade sürenin sınırlılığını, ikinci ifade hangi ayın söz konusu olduğunu gösterir; iki yargı aynı düzenlemenin farklı ayrıntılarını taşır.",
+      "differenceTr": "2:184 günlerin sayılı oluşunu ve kolaylık kayıtlarını; 2:185 ramazanı ve bu aya ulaşanların yükümlülüğünü belirtir.",
+      "scopeTr": "Kur’an Yolu bu pasajların tamamlayıcı oluşuna açıkça işaret eder. Bütün nafile veya kefaret oruçları bu ramazan düzenlemesiyle özdeş sayılmaz.",
+      "evidenceStatus": "source_attributed",
+      "sourceAttribution": {
+        "insightId": "tafsir-v4-sayili-gunler"
+      },
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/192/185-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu, Bakara 185’te önceki ayetlerde tanıtılan orucun ayrıntılarının tamamlandığını belirtir."
+    },
+    {
+      "id": "pr-wealth-right-beneficiary",
+      "from": "pr-wealth-share",
+      "to": "pr-wealth-beneficiaries",
+      "type": "specified_by",
+      "familyId": "pr-prayer",
+      "bridgeTr": "Malda belirli hak bulunması, sonraki ayette hak sahiplerinin belirtilmesiyle ayrıntılanır.",
+      "contributionTr": "Hak bildirimi ve kime yönelik olduğu ayrı önermelerle görülebilir.",
+      "differenceTr": "70:24 hakkın varlığını, 70:25 isteyen ve yoksun kalan kimseleri belirtir.",
+      "scopeTr": "Bu okuma hak miktarını hesaplamaz veya yalnız başvurana yardım edilmesi hükmünü üretmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-material-form-value",
+      "from": "pr-sacrifice-no-material",
+      "to": "pr-form-comprehensive-good",
+      "type": "complemented_by",
+      "familyId": "pr-form-purpose",
+      "bridgeTr": "Kurbanın maddî unsurlarının Allah’a ulaşmadığı yargısı, iyiliğin yalnız yönelmeye indirgenmemesiyle birlikte incelenir.",
+      "contributionTr": "İki farklı ibadet görünümünde değer ile dış biçim özdeş tutulmaz; biçimsel hükümlerin varlığı da korunur.",
+      "differenceTr": "22:37 kurbanın et ve kanı, 2:177 yönelme ve kapsamlı iyilik hakkındadır.",
+      "scopeTr": "Bu bağ namazın kıblesini veya kurbanın maddî edimini hükümsüzleştirmez; iki ibadet aynı yükümlülük değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-provision-positive",
+      "from": "pr-eat-permission",
+      "to": "pr-adornment-permission",
+      "type": "supported_by",
+      "familyId": "pr-provision",
+      "bridgeTr": "Yeme içme çağrısı, Allah’ın verdiği süs ve temiz rızıkları kimin yasakladığını soran ifadeyle birlikte değerlendirilir.",
+      "contributionTr": "Nimetten yararlanma çağrısının sebepsiz yasaklamayla sınırlanmaması aynı pasajda görünür.",
+      "differenceTr": "7:31 çağrı ve israf sınırı içerir; 7:32 yasaklama iddiasını soru biçiminde ele alır.",
+      "scopeTr": "Sorunun retorik işlevi editoryal yorum olarak korunur; başka ayetlerdeki somut haramlar kaldırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "pr-weakness-capacity",
+      "from": "pr-human-created-weak",
+      "to": "pr-capacity-limit",
+      "type": "complemented_by",
+      "familyId": "pr-capacity",
+      "bridgeTr": "İnsanın zayıflık niteliği, yükümlülüğün güç sınırıyla birlikte incelenir.",
+      "contributionTr": "İnsan tasviri ile sorumluluğun sınırı beraber görünür; zayıflık sorumsuzluk hâline getirilmez.",
+      "differenceTr": "4:28 yaratılıştaki zayıflığı; 2:286 yükümlülüğün kapsamını bildirir.",
+      "scopeTr": "Bu iki ifade bireyin hangi görevi yapamayacağını kendiliğinden belirleyen hukukî karar üretmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": ""
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "107:4",
+      "toVerse": "2:238",
+      "reasonTr": "Yalnız namaz kelimesinin ortaklığından bütün namaz kılanların uyarıldığı sonucu çıkarılamaz; 107:5–7 nitelemeleri korunmalıdır.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "2:187",
+      "toVerse": "19:26",
+      "reasonTr": "Oruç sözcüğü her bağlamda aynı uygulamayı bildirmez; Meryem’in konuşmama adağı bu günlük yeme-içme sınırıyla otomatik özdeşleşmez.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "22:37",
+      "toVerse": "5:3",
+      "reasonTr": "Kan kelimesinin ortaklığı kurbanın değer boyutuyla yiyecek sınırını aynı önerme yapmaz.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "2:286",
+      "toVerse": "94:5",
+      "reasonTr": "Güç yetirme sınırı ile zorlukla beraber kolaylık ayrı yargılardır; her sıkıntının sebebi veya kesin süresi buradan bulunmaz.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "99:7",
+      "toVerse": "7:31",
+      "reasonTr": "Küçük iyiliğin görüleceği bildirimiyle yeme-içme izni arasında sırf insan fiili ortaklığıyla doğrudan önerme bağı kurulmaz.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "4:43",
+      "toVerse": "12:43",
+      "reasonTr": "Namazda ne söylendiğini bilme sınırı ile hükümdarın rüyası, bilme veya görme fiilleriyle aynı bilinç hükmüne dönüştürülemez.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "5:6",
+      "toVerse": "2:164",
+      "reasonTr": "Su kelimesi, temizlenme talimatıyla yaratılış işareti olan yağmuru aynı şartlı yargıya dönüştürmez.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    },
+    {
+      "fromVerse": "22:27",
+      "toVerse": "4:101",
+      "reasonTr": "Yolculuk ortaklığı hac ilanı ile korku/yolculuk namazının bütün şartlarını birbirine taşımaz.",
+      "forbiddenBasis": "surface_word_or_actor_overlap"
+    }
+  ]
+}

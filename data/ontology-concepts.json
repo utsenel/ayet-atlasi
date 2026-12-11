@@ -1,0 +1,5679 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "version": "2026.12.10.3",
+    "nameTr": "Âyet Atlası Arapça Anlam Ontolojisi",
+    "languageOfAnalysis": "ar",
+    "languageOfPresentation": "tr",
+    "status": "editable_research_schema",
+    "source": "Application-authored conceptual vocabulary; Quranic Arabic Corpus used only as an architectural research reference, not imported.",
+    "lexicalPolicyTr": "Sözlük biçimleri yalnız aday kavram değinilerini bulur. Bunlar önerme değildir ve ayetler arası anlam kenarı üretmez."
+  },
+  "concepts": [
+    {
+      "id": "concept",
+      "labelTr": "Kavram",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [],
+      "lexicalForms": []
+    },
+    {
+      "id": "divine",
+      "labelTr": "İlâhî varlık ve nitelik",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "person",
+      "labelTr": "Kişi",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "people_group",
+      "labelTr": "İnsan topluluğu",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "ethical_value",
+      "labelTr": "Ahlâkî değer",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "practice",
+      "labelTr": "İbadet ve davranış",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "epistemic",
+      "labelTr": "Bilgi ve inanç",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "event",
+      "labelTr": "Olay",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "natural_entity",
+      "labelTr": "Tabiat varlığı",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "social_relation",
+      "labelTr": "Toplumsal ilişki",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "eschatology",
+      "labelTr": "Âhiret",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "material",
+      "labelTr": "Maddî varlık",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "time",
+      "labelTr": "Zaman",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "communication",
+      "labelTr": "Söz ve iletişim",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "state",
+      "labelTr": "Durum",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "place",
+      "labelTr": "Yer",
+      "labelAr": "",
+      "kind": "category",
+      "parentIds": [
+        "concept"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "allah",
+      "labelTr": "Allah",
+      "labelAr": "الله",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "الله",
+        "بالله",
+        "لله"
+      ]
+    },
+    {
+      "id": "lord",
+      "labelTr": "Rab",
+      "labelAr": "رب",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "رب",
+        "ربكم",
+        "ربك",
+        "ربنا",
+        "ربه"
+      ]
+    },
+    {
+      "id": "mercy",
+      "labelTr": "Rahmet",
+      "labelAr": "رحمة",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "رحمة",
+        "رحمت",
+        "رحمته",
+        "رحمتي"
+      ]
+    },
+    {
+      "id": "merciful",
+      "labelTr": "Rahîm",
+      "labelAr": "رحيم",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "الرحيم",
+        "رحيم",
+        "رحيما"
+      ]
+    },
+    {
+      "id": "all_merciful",
+      "labelTr": "Rahmân",
+      "labelAr": "رحمن",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "الرحمن"
+      ]
+    },
+    {
+      "id": "forgiveness",
+      "labelTr": "Bağışlama",
+      "labelAr": "مغفرة",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "مغفرة",
+        "غفرانك"
+      ]
+    },
+    {
+      "id": "forgiving",
+      "labelTr": "Çok bağışlayan",
+      "labelAr": "غفور",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "غفور",
+        "الغفور",
+        "غفارا"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "labelTr": "Bilgi",
+      "labelAr": "علم",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "علم",
+        "العلم",
+        "علما"
+      ]
+    },
+    {
+      "id": "knowing",
+      "labelTr": "Her şeyi bilen",
+      "labelAr": "عليم",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "عليم",
+        "عليما",
+        "العليم"
+      ]
+    },
+    {
+      "id": "wisdom",
+      "labelTr": "Hikmet",
+      "labelAr": "حكمة",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الحكمة",
+        "حكمة",
+        "بالحكمة"
+      ]
+    },
+    {
+      "id": "wise",
+      "labelTr": "Hikmet sahibi",
+      "labelAr": "حكيم",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "حكيم",
+        "حكيما",
+        "الحكيم"
+      ]
+    },
+    {
+      "id": "power",
+      "labelTr": "Güç",
+      "labelAr": "قدرة",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "قدير",
+        "قديرا",
+        "قادرون",
+        "قوة"
+      ]
+    },
+    {
+      "id": "hearing",
+      "labelTr": "İşitme",
+      "labelAr": "سمع",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "السمع",
+        "سمعهم",
+        "سميع",
+        "سميعا"
+      ]
+    },
+    {
+      "id": "sight",
+      "labelTr": "Görme",
+      "labelAr": "بصر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "الابصر",
+        "البصر",
+        "بصير",
+        "بصيرا"
+      ]
+    },
+    {
+      "id": "life",
+      "labelTr": "Hayat",
+      "labelAr": "حياة",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "الحيوة",
+        "حيوة",
+        "حي"
+      ]
+    },
+    {
+      "id": "death",
+      "labelTr": "Ölüm",
+      "labelAr": "موت",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "الموت",
+        "موت",
+        "موتكم"
+      ]
+    },
+    {
+      "id": "oneness",
+      "labelTr": "Birlik",
+      "labelAr": "توحيد",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "اله وحد",
+        "احد"
+      ]
+    },
+    {
+      "id": "eternal_support",
+      "labelTr": "Samed",
+      "labelAr": "الصمد",
+      "kind": "entity",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": [
+        "الصمد"
+      ]
+    },
+    {
+      "id": "sleep",
+      "labelTr": "Uyku",
+      "labelAr": "نوم",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "نوم"
+      ]
+    },
+    {
+      "id": "slumber",
+      "labelTr": "Uyuklama",
+      "labelAr": "سنة",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "سنة ولا نوم"
+      ]
+    },
+    {
+      "id": "quran",
+      "labelTr": "Kur’an",
+      "labelAr": "قرآن",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "القران",
+        "قران",
+        "القرءان"
+      ]
+    },
+    {
+      "id": "book",
+      "labelTr": "Kitap",
+      "labelAr": "كتاب",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الكتب",
+        "كتب",
+        "كتبا",
+        "الكتاب"
+      ]
+    },
+    {
+      "id": "revelation",
+      "labelTr": "Vahiy",
+      "labelAr": "وحي",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "وحي",
+        "نوحي",
+        "اوحي",
+        "يوحي"
+      ]
+    },
+    {
+      "id": "guidance",
+      "labelTr": "Hidayet",
+      "labelAr": "هدى",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "هدي",
+        "الهدي",
+        "يهدي"
+      ]
+    },
+    {
+      "id": "straight_path",
+      "labelTr": "Dosdoğru yol",
+      "labelAr": "الصراط المستقيم",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الصرط المستقيم",
+        "صرط مستقيم"
+      ]
+    },
+    {
+      "id": "truth",
+      "labelTr": "Hak / doğruluk",
+      "labelAr": "حق",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "الحق",
+        "بالحق",
+        "حقا"
+      ]
+    },
+    {
+      "id": "falsehood",
+      "labelTr": "Bâtıl",
+      "labelAr": "باطل",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "البطل",
+        "بالبطل",
+        "باطلا"
+      ]
+    },
+    {
+      "id": "belief",
+      "labelTr": "İman",
+      "labelAr": "إيمان",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "ايمان",
+        "ايمن",
+        "الايمن",
+        "امنوا",
+        "يؤمنون"
+      ]
+    },
+    {
+      "id": "unbelief",
+      "labelTr": "İnkâr",
+      "labelAr": "كفر",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "كفروا",
+        "الكفر",
+        "كفر",
+        "يكفر"
+      ]
+    },
+    {
+      "id": "unseen",
+      "labelTr": "Gayb",
+      "labelAr": "غيب",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الغيب",
+        "بالغيب"
+      ]
+    },
+    {
+      "id": "polytheism",
+      "labelTr": "Şirk",
+      "labelAr": "شرك",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الشرك",
+        "يشرك",
+        "تشرك",
+        "تشركوا",
+        "المشركين"
+      ]
+    },
+    {
+      "id": "justice",
+      "labelTr": "Adalet",
+      "labelAr": "عدل",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "العدل",
+        "بالعدل",
+        "القسط",
+        "بالقسط",
+        "اعدلوا"
+      ]
+    },
+    {
+      "id": "injustice",
+      "labelTr": "Zulüm",
+      "labelAr": "ظلم",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "ظلم",
+        "بظلم",
+        "الظلم",
+        "ظلموا"
+      ]
+    },
+    {
+      "id": "righteousness",
+      "labelTr": "İyilik",
+      "labelAr": "بر",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "البر",
+        "بالبر",
+        "برا"
+      ]
+    },
+    {
+      "id": "goodness",
+      "labelTr": "İhsan",
+      "labelAr": "إحسان",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "الاحسن",
+        "احسانا",
+        "احسنا",
+        "بالاحسن"
+      ]
+    },
+    {
+      "id": "patience",
+      "labelTr": "Sabır",
+      "labelAr": "صبر",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "الصبر",
+        "بالصبر",
+        "صبرا",
+        "اصبروا",
+        "صبروا"
+      ]
+    },
+    {
+      "id": "god_consciousness",
+      "labelTr": "Takvâ",
+      "labelAr": "تقوى",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "التقوي",
+        "للتقوي",
+        "اتقوا",
+        "تتقون",
+        "يتقون"
+      ]
+    },
+    {
+      "id": "gratitude",
+      "labelTr": "Şükür",
+      "labelAr": "شكر",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "شكر",
+        "اشكر",
+        "اشكروا",
+        "تشكرون",
+        "شكورا"
+      ]
+    },
+    {
+      "id": "repentance",
+      "labelTr": "Tövbe",
+      "labelAr": "توبة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "توبة",
+        "توبوا",
+        "تابوا",
+        "يتوب",
+        "التوبين"
+      ]
+    },
+    {
+      "id": "trust",
+      "labelTr": "Tevekkül",
+      "labelAr": "توكل",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "توكل",
+        "توكلوا",
+        "يتوكل",
+        "المتوكلين"
+      ]
+    },
+    {
+      "id": "humility",
+      "labelTr": "Tevazu",
+      "labelAr": "تواضع",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "هونا",
+        "خشعون",
+        "الخشعين"
+      ]
+    },
+    {
+      "id": "arrogance",
+      "labelTr": "Kibir",
+      "labelAr": "كبر",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "استكبر",
+        "يستكبرون",
+        "مستكبرين",
+        "مختال",
+        "فخورا"
+      ]
+    },
+    {
+      "id": "prayer",
+      "labelTr": "Namaz",
+      "labelAr": "صلاة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الصلوة",
+        "الصلاة",
+        "صلاتك",
+        "صلاتهم",
+        "صلاتهم",
+        "صلوتهم"
+      ]
+    },
+    {
+      "id": "almsgiving",
+      "labelTr": "Zekât",
+      "labelAr": "زكاة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الزكوة",
+        "الزكاة"
+      ]
+    },
+    {
+      "id": "spending",
+      "labelTr": "İnfak",
+      "labelAr": "إنفاق",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "انفقوا",
+        "ينفقون",
+        "ينفق",
+        "تنفقوا"
+      ]
+    },
+    {
+      "id": "fasting",
+      "labelTr": "Oruç",
+      "labelAr": "صيام",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الصيام",
+        "صيام",
+        "فليصمه"
+      ]
+    },
+    {
+      "id": "pilgrimage",
+      "labelTr": "Hac",
+      "labelAr": "حج",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الحج",
+        "بالحج",
+        "حج"
+      ]
+    },
+    {
+      "id": "supplication",
+      "labelTr": "Dua",
+      "labelAr": "دعاء",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "دعوة",
+        "الدعاء",
+        "دعاء",
+        "ادعوا",
+        "ادعوني"
+      ]
+    },
+    {
+      "id": "worship",
+      "labelTr": "İbadet",
+      "labelAr": "عبادة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اعبدوا",
+        "نعبد",
+        "اعبد",
+        "يعبدون",
+        "ليعبدون",
+        "عبادة",
+        "عبادتي"
+      ]
+    },
+    {
+      "id": "remembrance",
+      "labelTr": "Zikir",
+      "labelAr": "ذكر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "بذكر",
+        "ذكر",
+        "الذكر",
+        "اذكروا",
+        "فاذكروني"
+      ]
+    },
+    {
+      "id": "purification",
+      "labelTr": "Arınma",
+      "labelAr": "طهارة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "فاطهروا",
+        "فطهر",
+        "يطهركم",
+        "المتطهرين",
+        "تزكي"
+      ]
+    },
+    {
+      "id": "prostration",
+      "labelTr": "Secde",
+      "labelAr": "سجود",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اسجدوا",
+        "سجدا",
+        "يسجدون",
+        "السجود"
+      ]
+    },
+    {
+      "id": "bowing",
+      "labelTr": "Rükû",
+      "labelAr": "ركوع",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اركعوا",
+        "ركعا",
+        "الركعين"
+      ]
+    },
+    {
+      "id": "charity",
+      "labelTr": "Sadaka",
+      "labelAr": "صدقة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "صدقة",
+        "الصدقت",
+        "صدقتكم",
+        "المصدقين",
+        "المصدقت"
+      ]
+    },
+    {
+      "id": "promise",
+      "labelTr": "Ahit / sözleşme",
+      "labelAr": "عهد",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "العقود",
+        "بالعقود",
+        "عهد",
+        "بعهد",
+        "عهدهم",
+        "ميثق",
+        "ميثاق"
+      ]
+    },
+    {
+      "id": "trusts_held",
+      "labelTr": "Emanetler",
+      "labelAr": "أمانات",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "الامنت",
+        "امنتهم"
+      ]
+    },
+    {
+      "id": "kinship",
+      "labelTr": "Akrabalık",
+      "labelAr": "قربى",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "القربي",
+        "الارحام"
+      ]
+    },
+    {
+      "id": "parents",
+      "labelTr": "Anne baba",
+      "labelAr": "والدان",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الولدين",
+        "بولديه",
+        "ولديك",
+        "ولدي",
+        "ولديك",
+        "لوالديه"
+      ]
+    },
+    {
+      "id": "mother",
+      "labelTr": "Anne",
+      "labelAr": "أم",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "امه",
+        "امك",
+        "امهاتكم",
+        "امهتكم"
+      ]
+    },
+    {
+      "id": "father",
+      "labelTr": "Baba",
+      "labelAr": "أب",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "ابيه",
+        "ابوه",
+        "اباكم",
+        "ياابت",
+        "يابت"
+      ]
+    },
+    {
+      "id": "orphans",
+      "labelTr": "Yetimler",
+      "labelAr": "يتامى",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "اليتيم",
+        "اليتمي",
+        "يتيما",
+        "اليتامي"
+      ]
+    },
+    {
+      "id": "poor",
+      "labelTr": "Yoksullar",
+      "labelAr": "مسكين",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المسكين",
+        "مسكينا",
+        "المسكين",
+        "مساكين",
+        "الفقراء"
+      ]
+    },
+    {
+      "id": "needy_requester",
+      "labelTr": "İhtiyaç isteyen",
+      "labelAr": "سائل",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "السائل",
+        "للسائل",
+        "السائلين"
+      ]
+    },
+    {
+      "id": "deprived",
+      "labelTr": "Mahrum",
+      "labelAr": "محروم",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المحروم"
+      ]
+    },
+    {
+      "id": "traveler",
+      "labelTr": "Yolcu",
+      "labelAr": "ابن السبيل",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "ابن السبيل"
+      ]
+    },
+    {
+      "id": "captives",
+      "labelTr": "Esirler",
+      "labelAr": "أسير",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "اسيرا",
+        "اسري"
+      ]
+    },
+    {
+      "id": "enslaved_person",
+      "labelTr": "Kölelik altındaki insan",
+      "labelAr": "رقبة",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "رقبة",
+        "الرقاب"
+      ]
+    },
+    {
+      "id": "neighbors",
+      "labelTr": "Komşular",
+      "labelAr": "جار",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الجار",
+        "الجار الجنب"
+      ]
+    },
+    {
+      "id": "human",
+      "labelTr": "İnsan",
+      "labelAr": "إنسان",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الانسن",
+        "انسن",
+        "الانس",
+        "الانسان"
+      ]
+    },
+    {
+      "id": "people",
+      "labelTr": "İnsanlar",
+      "labelAr": "ناس",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الناس",
+        "للناس",
+        "بالناس"
+      ]
+    },
+    {
+      "id": "believers",
+      "labelTr": "İman edenler",
+      "labelAr": "مؤمنون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المؤمنون",
+        "المؤمنين",
+        "المؤمنت",
+        "المؤمنات",
+        "الذين امنوا"
+      ]
+    },
+    {
+      "id": "disbelievers",
+      "labelTr": "İnkâr edenler",
+      "labelAr": "كافرون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الكفرون",
+        "الكفرين",
+        "الكافرون",
+        "الكافرين",
+        "الذين كفروا"
+      ]
+    },
+    {
+      "id": "hypocrites",
+      "labelTr": "Münafıklar",
+      "labelAr": "منافقون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المنفقون",
+        "المنفقين",
+        "المنافقون",
+        "المنافقين"
+      ]
+    },
+    {
+      "id": "patient_people",
+      "labelTr": "Sabredenler",
+      "labelAr": "صابرون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الصبرين",
+        "الصابرين",
+        "الصبرون"
+      ]
+    },
+    {
+      "id": "god_conscious_people",
+      "labelTr": "Takvâ sahipleri",
+      "labelAr": "متقون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المتقين",
+        "للمتقين",
+        "المتقون"
+      ]
+    },
+    {
+      "id": "good_doers",
+      "labelTr": "İyilik yapanlar",
+      "labelAr": "محسنون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المحسنين",
+        "المحسنون"
+      ]
+    },
+    {
+      "id": "just_people",
+      "labelTr": "Adaletli davrananlar",
+      "labelAr": "مقسطون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المقسطين"
+      ]
+    },
+    {
+      "id": "transgressors",
+      "labelTr": "Haddi aşanlar",
+      "labelAr": "معتدون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المعتدين",
+        "معتد"
+      ]
+    },
+    {
+      "id": "corruptors",
+      "labelTr": "Bozguncular",
+      "labelAr": "مفسدون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المفسدين",
+        "مفسدين",
+        "المفسدون"
+      ]
+    },
+    {
+      "id": "wrongdoers",
+      "labelTr": "Zalimler",
+      "labelAr": "ظالمون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الظلمين",
+        "الظلمون",
+        "للظلمين"
+      ]
+    },
+    {
+      "id": "wasteful_people",
+      "labelTr": "İsraf edenler",
+      "labelAr": "مسرفون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المسرفين",
+        "المسرفون"
+      ]
+    },
+    {
+      "id": "repentant_people",
+      "labelTr": "Tövbe edenler",
+      "labelAr": "توابون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "التوبين",
+        "التوابين"
+      ]
+    },
+    {
+      "id": "pure_people",
+      "labelTr": "Temizlenenler",
+      "labelAr": "متطهرون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المتطهرين"
+      ]
+    },
+    {
+      "id": "trusting_people",
+      "labelTr": "Tevekkül edenler",
+      "labelAr": "متوكلون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المتوكلين"
+      ]
+    },
+    {
+      "id": "angels",
+      "labelTr": "Melekler",
+      "labelAr": "ملائكة",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الملئكة",
+        "الملائكة",
+        "ملئكته"
+      ]
+    },
+    {
+      "id": "jinn",
+      "labelTr": "Cinler",
+      "labelAr": "جن",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الجن",
+        "الجان",
+        "جن"
+      ]
+    },
+    {
+      "id": "satan",
+      "labelTr": "Şeytan",
+      "labelAr": "شيطان",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "الشيطن",
+        "الشيطان",
+        "الشيطين"
+      ]
+    },
+    {
+      "id": "iblis",
+      "labelTr": "İblîs",
+      "labelAr": "إبليس",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "ابليس"
+      ]
+    },
+    {
+      "id": "adam",
+      "labelTr": "Âdem",
+      "labelAr": "آدم",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "ادم"
+      ]
+    },
+    {
+      "id": "noah",
+      "labelTr": "Nûh",
+      "labelAr": "نوح",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "نوح",
+        "نوحا"
+      ]
+    },
+    {
+      "id": "abraham",
+      "labelTr": "İbrâhim",
+      "labelAr": "إبراهيم",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "ابرهيم",
+        "ابراهيم"
+      ]
+    },
+    {
+      "id": "ishmael",
+      "labelTr": "İsmâil",
+      "labelAr": "إسماعيل",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "اسمعيل",
+        "اسماعيل"
+      ]
+    },
+    {
+      "id": "isaac",
+      "labelTr": "İshak",
+      "labelAr": "إسحاق",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "اسحق",
+        "اسحاق"
+      ]
+    },
+    {
+      "id": "jacob",
+      "labelTr": "Ya‘kūb",
+      "labelAr": "يعقوب",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "يعقوب"
+      ]
+    },
+    {
+      "id": "joseph",
+      "labelTr": "Yûsuf",
+      "labelAr": "يوسف",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "يوسف"
+      ]
+    },
+    {
+      "id": "moses",
+      "labelTr": "Mûsâ",
+      "labelAr": "موسى",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "موسي"
+      ]
+    },
+    {
+      "id": "aaron",
+      "labelTr": "Hârûn",
+      "labelAr": "هارون",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "هرون",
+        "هارون"
+      ]
+    },
+    {
+      "id": "david",
+      "labelTr": "Dâvûd",
+      "labelAr": "داود",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "داود"
+      ]
+    },
+    {
+      "id": "solomon",
+      "labelTr": "Süleyman",
+      "labelAr": "سليمان",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "سليمن",
+        "سليمان"
+      ]
+    },
+    {
+      "id": "job",
+      "labelTr": "Eyyûb",
+      "labelAr": "أيوب",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "ايوب"
+      ]
+    },
+    {
+      "id": "jonah",
+      "labelTr": "Yûnus",
+      "labelAr": "يونس",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "يونس",
+        "ذا النون"
+      ]
+    },
+    {
+      "id": "jesus",
+      "labelTr": "Îsâ",
+      "labelAr": "عيسى",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "عيسي"
+      ]
+    },
+    {
+      "id": "mary",
+      "labelTr": "Meryem",
+      "labelAr": "مريم",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "مريم"
+      ]
+    },
+    {
+      "id": "muhammad",
+      "labelTr": "Muhammed",
+      "labelAr": "محمد",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "محمد",
+        "احمد"
+      ]
+    },
+    {
+      "id": "luqman",
+      "labelTr": "Lokman",
+      "labelAr": "لقمان",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "لقمن",
+        "لقمان"
+      ]
+    },
+    {
+      "id": "pharaoh",
+      "labelTr": "Firavun",
+      "labelAr": "فرعون",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "فرعون"
+      ]
+    },
+    {
+      "id": "abu_lahab",
+      "labelTr": "Ebû Leheb",
+      "labelAr": "أبو لهب",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "ابي لهب"
+      ]
+    },
+    {
+      "id": "israelites",
+      "labelTr": "İsrâiloğulları",
+      "labelAr": "بني إسرائيل",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "بني اسرءيل",
+        "بني اسرائيل"
+      ]
+    },
+    {
+      "id": "messenger",
+      "labelTr": "Peygamber / elçi",
+      "labelAr": "رسول",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "الرسول",
+        "رسول",
+        "رسولنا",
+        "رسولكم",
+        "رسله",
+        "رسلنا"
+      ]
+    },
+    {
+      "id": "prophets",
+      "labelTr": "Peygamberler",
+      "labelAr": "نبيون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "النبين",
+        "الانبياء",
+        "نبيا",
+        "النبي"
+      ]
+    },
+    {
+      "id": "heavens",
+      "labelTr": "Gökler",
+      "labelAr": "سماوات",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "السموت",
+        "السموات",
+        "السماء"
+      ]
+    },
+    {
+      "id": "earth",
+      "labelTr": "Yeryüzü",
+      "labelAr": "أرض",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "الارض",
+        "ارض"
+      ]
+    },
+    {
+      "id": "heavens_and_earth",
+      "labelTr": "Gökler ve yer",
+      "labelAr": "السماوات والأرض",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "السموت والارض",
+        "السموات والارض"
+      ]
+    },
+    {
+      "id": "sun",
+      "labelTr": "Güneş",
+      "labelAr": "شمس",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "الشمس"
+      ]
+    },
+    {
+      "id": "moon",
+      "labelTr": "Ay",
+      "labelAr": "قمر",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "القمر"
+      ]
+    },
+    {
+      "id": "stars",
+      "labelTr": "Yıldızlar",
+      "labelAr": "نجوم",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "النجوم",
+        "نجوم",
+        "كوكب"
+      ]
+    },
+    {
+      "id": "water",
+      "labelTr": "Su",
+      "labelAr": "ماء",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "ماء",
+        "الماء",
+        "بالماء"
+      ]
+    },
+    {
+      "id": "rain",
+      "labelTr": "Yağmur",
+      "labelAr": "مطر",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "مطر",
+        "مطرا",
+        "وابل",
+        "الغيث"
+      ]
+    },
+    {
+      "id": "fire",
+      "labelTr": "Ateş",
+      "labelAr": "نار",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "نار",
+        "نارا",
+        "النار",
+        "بالنار"
+      ]
+    },
+    {
+      "id": "mountains",
+      "labelTr": "Dağlar",
+      "labelAr": "جبال",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "الجبال",
+        "جبالا"
+      ]
+    },
+    {
+      "id": "sea",
+      "labelTr": "Deniz",
+      "labelAr": "بحر",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "البحر",
+        "البحرين"
+      ]
+    },
+    {
+      "id": "animals",
+      "labelTr": "Hayvanlar",
+      "labelAr": "دواب",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "دابة",
+        "الدواب",
+        "الانعم"
+      ]
+    },
+    {
+      "id": "birds",
+      "labelTr": "Kuşlar",
+      "labelAr": "طير",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "الطير",
+        "طير",
+        "طيرا"
+      ]
+    },
+    {
+      "id": "camel",
+      "labelTr": "Deve",
+      "labelAr": "إبل",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "الابل"
+      ]
+    },
+    {
+      "id": "plants",
+      "labelTr": "Bitkiler",
+      "labelAr": "نبات",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "نبات",
+        "نباتا",
+        "زرع",
+        "زرعا"
+      ]
+    },
+    {
+      "id": "tree",
+      "labelTr": "Ağaç",
+      "labelAr": "شجرة",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "شجرة",
+        "الشجرة",
+        "الشجر"
+      ]
+    },
+    {
+      "id": "fruits",
+      "labelTr": "Meyveler",
+      "labelAr": "ثمرات",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "الثمرت",
+        "ثمرت",
+        "ثمره",
+        "الثمرات"
+      ]
+    },
+    {
+      "id": "food",
+      "labelTr": "Yiyecek",
+      "labelAr": "طعام",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "الطعام",
+        "طعام",
+        "طعامه"
+      ]
+    },
+    {
+      "id": "wealth",
+      "labelTr": "Mal",
+      "labelAr": "مال",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "امول",
+        "الامول",
+        "امولكم",
+        "امولهم",
+        "مال",
+        "ماله",
+        "المال"
+      ]
+    },
+    {
+      "id": "trade",
+      "labelTr": "Ticaret",
+      "labelAr": "بيع",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "البيع",
+        "بيع",
+        "تجرة",
+        "تجارة"
+      ]
+    },
+    {
+      "id": "usury",
+      "labelTr": "Ribâ",
+      "labelAr": "ربا",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "الربوا",
+        "ربا",
+        "الربا"
+      ]
+    },
+    {
+      "id": "debt",
+      "labelTr": "Borç",
+      "labelAr": "دين",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "بدين",
+        "دين الي اجل",
+        "الغرمين"
+      ]
+    },
+    {
+      "id": "measure",
+      "labelTr": "Ölçü ve tartı",
+      "labelAr": "ميزان",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "الميزان",
+        "الكيل",
+        "الوزن"
+      ]
+    },
+    {
+      "id": "alcohol",
+      "labelTr": "Sarhoş edici içki",
+      "labelAr": "خمر",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "الخمر"
+      ]
+    },
+    {
+      "id": "gambling",
+      "labelTr": "Kumar",
+      "labelAr": "ميسر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الميسر"
+      ]
+    },
+    {
+      "id": "adultery",
+      "labelTr": "Zina",
+      "labelAr": "زنا",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الزني",
+        "الزنا"
+      ]
+    },
+    {
+      "id": "killing",
+      "labelTr": "Öldürme",
+      "labelAr": "قتل",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "قتل",
+        "قتلت",
+        "يقتل",
+        "تقتلوا"
+      ]
+    },
+    {
+      "id": "aggression",
+      "labelTr": "Saldırganlık",
+      "labelAr": "عدوان",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "العدون",
+        "العدوان",
+        "تعتدوا"
+      ]
+    },
+    {
+      "id": "corruption",
+      "labelTr": "Bozgunculuk",
+      "labelAr": "فساد",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الفساد",
+        "فساد",
+        "تفسدوا"
+      ]
+    },
+    {
+      "id": "indecency",
+      "labelTr": "Hayâsızlık",
+      "labelAr": "فحشاء",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الفحشاء",
+        "الفوحش",
+        "فحشة"
+      ]
+    },
+    {
+      "id": "wrong_action",
+      "labelTr": "Kötülük",
+      "labelAr": "منكر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "المنكر",
+        "منكرا"
+      ]
+    },
+    {
+      "id": "sin",
+      "labelTr": "Günah",
+      "labelAr": "إثم",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اثم",
+        "اثما",
+        "الاثم",
+        "بالاثم",
+        "ذنوب",
+        "الذنوب"
+      ]
+    },
+    {
+      "id": "good_deeds",
+      "labelTr": "İyi işler",
+      "labelAr": "عمل صالح",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "عملوا الصلحت",
+        "عملا صلحا",
+        "الصلحت",
+        "حسنة",
+        "الحسنت"
+      ]
+    },
+    {
+      "id": "evil_deeds",
+      "labelTr": "Kötü işler",
+      "labelAr": "سيئات",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "السيئات",
+        "السيات",
+        "سيئة",
+        "سوا"
+      ]
+    },
+    {
+      "id": "backbiting",
+      "labelTr": "Gıybet",
+      "labelAr": "غيبة",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "يغتب"
+      ]
+    },
+    {
+      "id": "spying",
+      "labelTr": "Gizli kusur araştırma",
+      "labelAr": "تجسس",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "تجسسوا"
+      ]
+    },
+    {
+      "id": "suspicion",
+      "labelTr": "Zan",
+      "labelAr": "ظن",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الظن",
+        "ظنا"
+      ]
+    },
+    {
+      "id": "mockery",
+      "labelTr": "Alay",
+      "labelAr": "سخرية",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "يسخر",
+        "يسخرون"
+      ]
+    },
+    {
+      "id": "insult",
+      "labelTr": "Ayıplama ve kötü lakap",
+      "labelAr": "لمز",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "تلمزوا",
+        "تنابزوا",
+        "همزة",
+        "لمزة"
+      ]
+    },
+    {
+      "id": "news",
+      "labelTr": "Haber",
+      "labelAr": "نبأ",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "نبا",
+        "بنبا",
+        "انباء",
+        "النبإ"
+      ]
+    },
+    {
+      "id": "verification",
+      "labelTr": "Haberin araştırılması",
+      "labelAr": "تبين",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "فتبينوا",
+        "تبينوا"
+      ]
+    },
+    {
+      "id": "speech",
+      "labelTr": "Söz",
+      "labelAr": "قول",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "قولا",
+        "قول",
+        "القول"
+      ]
+    },
+    {
+      "id": "gentle_speech",
+      "labelTr": "Yumuşak söz",
+      "labelAr": "قول لين",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "قولا لينا"
+      ]
+    },
+    {
+      "id": "truthful_speech",
+      "labelTr": "Doğru söz",
+      "labelAr": "قول سديد",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "قولا سديدا"
+      ]
+    },
+    {
+      "id": "honorable_speech",
+      "labelTr": "Saygılı söz",
+      "labelAr": "قول كريم",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "قولا كريما"
+      ]
+    },
+    {
+      "id": "good_speech",
+      "labelTr": "Güzel söz",
+      "labelAr": "قول معروف",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "قول معروف",
+        "للناس حسنا"
+      ]
+    },
+    {
+      "id": "testimony",
+      "labelTr": "Şahitlik",
+      "labelAr": "شهادة",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "شهداء",
+        "شهدة",
+        "شهدين",
+        "شهيدا"
+      ]
+    },
+    {
+      "id": "consultation",
+      "labelTr": "İstişare",
+      "labelAr": "شورى",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "شوري",
+        "شاورهم"
+      ]
+    },
+    {
+      "id": "brotherhood",
+      "labelTr": "Kardeşlik",
+      "labelAr": "أخوة",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "اخوة",
+        "اخونا",
+        "اخويكم"
+      ]
+    },
+    {
+      "id": "reconciliation",
+      "labelTr": "Barıştırma",
+      "labelAr": "إصلاح",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اصلحوا",
+        "اصلح",
+        "اصلحا"
+      ]
+    },
+    {
+      "id": "marriage",
+      "labelTr": "Eşlik",
+      "labelAr": "أزواج",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "ازوجا",
+        "ازوجكم",
+        "ازوجهم",
+        "زوجها",
+        "زوجك"
+      ]
+    },
+    {
+      "id": "love",
+      "labelTr": "Sevgi",
+      "labelAr": "مودة",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "مودة",
+        "يحب",
+        "تحبون",
+        "احب"
+      ]
+    },
+    {
+      "id": "security",
+      "labelTr": "Güven",
+      "labelAr": "أمن",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "الامن",
+        "امنهم",
+        "امنا"
+      ]
+    },
+    {
+      "id": "fear",
+      "labelTr": "Korku",
+      "labelAr": "خوف",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "خوف",
+        "الخوف",
+        "خوفا"
+      ]
+    },
+    {
+      "id": "hunger",
+      "labelTr": "Açlık",
+      "labelAr": "جوع",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "الجوع",
+        "جوع",
+        "مسغبة"
+      ]
+    },
+    {
+      "id": "hardship",
+      "labelTr": "Zorluk",
+      "labelAr": "عسر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "العسر",
+        "عسر",
+        "عسرة"
+      ]
+    },
+    {
+      "id": "ease",
+      "labelTr": "Kolaylık",
+      "labelAr": "يسر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "اليسر",
+        "يسرا",
+        "ميسرة",
+        "اليسري"
+      ]
+    },
+    {
+      "id": "hope",
+      "labelTr": "Ümit",
+      "labelAr": "رجاء",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "يرجوا",
+        "ترجون",
+        "طمعا"
+      ]
+    },
+    {
+      "id": "despair",
+      "labelTr": "Ümitsizlik",
+      "labelAr": "قنوط",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "تقنطوا",
+        "يايس",
+        "تايسوا"
+      ]
+    },
+    {
+      "id": "peace",
+      "labelTr": "Esenlik",
+      "labelAr": "سلام",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "سلم",
+        "سلما",
+        "السلام",
+        "سلام"
+      ]
+    },
+    {
+      "id": "success",
+      "labelTr": "Kurtuluş",
+      "labelAr": "فلاح",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "افلح",
+        "المفلحون",
+        "تفلحون",
+        "فاز"
+      ]
+    },
+    {
+      "id": "loss",
+      "labelTr": "Hüsran",
+      "labelAr": "خسر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "خسر",
+        "الخسرون",
+        "خسرانا"
+      ]
+    },
+    {
+      "id": "accountability",
+      "labelTr": "Hesap ve sorumluluk",
+      "labelAr": "حساب",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "الحساب",
+        "حساب",
+        "حسيبا",
+        "مسولا"
+      ]
+    },
+    {
+      "id": "resurrection",
+      "labelTr": "Diriliş",
+      "labelAr": "بعث",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "يبعثون",
+        "بعث",
+        "البعث"
+      ]
+    },
+    {
+      "id": "judgment_day",
+      "labelTr": "Hesap günü",
+      "labelAr": "يوم الدين",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "يوم الدين",
+        "يوم القيمة",
+        "يوم الحساب",
+        "اليوم الاخر"
+      ]
+    },
+    {
+      "id": "paradise",
+      "labelTr": "Cennet",
+      "labelAr": "جنة",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "الجنة",
+        "جنة",
+        "جنت",
+        "جنات"
+      ]
+    },
+    {
+      "id": "hell",
+      "labelTr": "Cehennem",
+      "labelAr": "جهنم",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "جهنم",
+        "الجحيم",
+        "السعير"
+      ]
+    },
+    {
+      "id": "reward",
+      "labelTr": "Karşılık / ecir",
+      "labelAr": "أجر",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "اجر",
+        "اجرا",
+        "اجرهم",
+        "اجورهم"
+      ]
+    },
+    {
+      "id": "punishment",
+      "labelTr": "Azap",
+      "labelAr": "عذاب",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "عذاب",
+        "عذابا",
+        "العذاب"
+      ]
+    },
+    {
+      "id": "night",
+      "labelTr": "Gece",
+      "labelAr": "ليل",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "الليل",
+        "ليلة",
+        "ليل"
+      ]
+    },
+    {
+      "id": "day",
+      "labelTr": "Gündüz / gün",
+      "labelAr": "يوم",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "النهار",
+        "يوم",
+        "يوما"
+      ]
+    },
+    {
+      "id": "ramadan",
+      "labelTr": "Ramazan",
+      "labelAr": "رمضان",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "رمضان"
+      ]
+    },
+    {
+      "id": "night_of_decree",
+      "labelTr": "Kadir gecesi",
+      "labelAr": "ليلة القدر",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "ليلة القدر"
+      ]
+    },
+    {
+      "id": "blessed_night",
+      "labelTr": "Mübarek gece",
+      "labelAr": "ليلة مباركة",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "ليلة مبركة"
+      ]
+    },
+    {
+      "id": "friday",
+      "labelTr": "Cuma günü",
+      "labelAr": "يوم الجمعة",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "يوم الجمعة"
+      ]
+    },
+    {
+      "id": "mosque",
+      "labelTr": "Mescit",
+      "labelAr": "مسجد",
+      "kind": "entity",
+      "parentIds": [
+        "place"
+      ],
+      "lexicalForms": [
+        "المسجد",
+        "المسجد الحرام",
+        "مسجد",
+        "المسجد"
+      ]
+    },
+    {
+      "id": "kaaba",
+      "labelTr": "Kâbe",
+      "labelAr": "الكعبة",
+      "kind": "entity",
+      "parentIds": [
+        "place"
+      ],
+      "lexicalForms": [
+        "الكعبة",
+        "البيت الحرام",
+        "هذا البيت"
+      ]
+    },
+    {
+      "id": "sinai",
+      "labelTr": "Tûr",
+      "labelAr": "طور",
+      "kind": "entity",
+      "parentIds": [
+        "place"
+      ],
+      "lexicalForms": [
+        "الطور",
+        "طور"
+      ]
+    },
+    {
+      "id": "egypt",
+      "labelTr": "Mısır",
+      "labelAr": "مصر",
+      "kind": "entity",
+      "parentIds": [
+        "place"
+      ],
+      "lexicalForms": [
+        "مصر"
+      ]
+    },
+    {
+      "id": "heart",
+      "labelTr": "Kalp",
+      "labelAr": "قلب",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "قلوب",
+        "قلوبهم",
+        "القلب",
+        "قلب",
+        "الفؤاد",
+        "الافدة"
+      ]
+    },
+    {
+      "id": "soul",
+      "labelTr": "Nefis",
+      "labelAr": "نفس",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "نفس",
+        "نفسا",
+        "النفس",
+        "انفسكم",
+        "انفسهم"
+      ]
+    },
+    {
+      "id": "pen",
+      "labelTr": "Kalem",
+      "labelAr": "قلم",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "القلم",
+        "بالقلم"
+      ]
+    },
+    {
+      "id": "clinging_substance",
+      "labelTr": "Alak",
+      "labelAr": "علق",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "علق"
+      ]
+    },
+    {
+      "id": "names",
+      "labelTr": "İsimler",
+      "labelAr": "أسماء",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الاسماء",
+        "اسماء"
+      ]
+    },
+    {
+      "id": "patience_and_prayer",
+      "labelTr": "Sabır ve namaz",
+      "labelAr": "الصبر والصلاة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "بالصبر والصلوة"
+      ]
+    },
+    {
+      "id": "neighbors_rights",
+      "labelTr": "Komşu hakkı",
+      "labelAr": "حق الجار",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "family",
+      "labelTr": "Aile",
+      "labelAr": "أهل",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "اهله",
+        "اهليكم",
+        "اهلك",
+        "اهل"
+      ]
+    },
+    {
+      "id": "offspring",
+      "labelTr": "Soy / çocuklar",
+      "labelAr": "ذرية",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "ذرية",
+        "ذريتهم",
+        "ذريتي",
+        "اولدكم"
+      ]
+    },
+    {
+      "id": "living_things",
+      "labelTr": "Canlılar",
+      "labelAr": "حي",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "كل شيء حي"
+      ]
+    },
+    {
+      "id": "divine_favor",
+      "labelTr": "Nimet",
+      "labelAr": "نعمة",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "نعمة",
+        "نعمت",
+        "نعمتك",
+        "نعمته"
+      ]
+    },
+    {
+      "id": "human_effort",
+      "labelTr": "İnsanın çabası",
+      "labelAr": "سعي",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "سعي",
+        "سعيه",
+        "السعي"
+      ]
+    },
+    {
+      "id": "personal_burden",
+      "labelTr": "Kişinin yükü",
+      "labelAr": "وزر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "وزر",
+        "وازرة"
+      ]
+    },
+    {
+      "id": "innocent_life",
+      "labelTr": "Korunan insan hayatı",
+      "labelAr": "نفس",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "ostentation",
+      "labelTr": "Gösteriş",
+      "labelAr": "رياء",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "رئاء",
+        "يراءون"
+      ]
+    },
+    {
+      "id": "hurtful_reminder",
+      "labelTr": "Başa kakma ve incitme",
+      "labelAr": "من وأذى",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "بالمن والاذي",
+        "منا ولا اذي"
+      ]
+    },
+    {
+      "id": "power_to_act",
+      "labelTr": "Güç yetirme",
+      "labelAr": "وسع",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "وسعها",
+        "استطعتم",
+        "طاقة"
+      ]
+    },
+    {
+      "id": "selfless_giving",
+      "labelTr": "Îsâr / başkasını önceleme",
+      "labelAr": "إيثار",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "يؤثرون"
+      ]
+    },
+    {
+      "id": "modesty",
+      "labelTr": "İffet",
+      "labelAr": "عفة",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "فروجهم",
+        "فروجهن"
+      ]
+    },
+    {
+      "id": "learning",
+      "labelTr": "Öğrenme",
+      "labelAr": "تعلم",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "علم",
+        "علمنا",
+        "يعلمكم"
+      ]
+    },
+    {
+      "id": "reminder",
+      "labelTr": "Hatırlatma",
+      "labelAr": "ذكرى",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الذكري",
+        "ذكري",
+        "للذكر"
+      ]
+    },
+    {
+      "id": "recitation",
+      "labelTr": "Okuma / tilâvet",
+      "labelAr": "تلاوة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اقرا",
+        "اتل",
+        "رتل",
+        "يتلون"
+      ]
+    },
+    {
+      "id": "deliverance",
+      "labelTr": "Kurtarma",
+      "labelAr": "نجاة",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "انجينهم",
+        "انجينا",
+        "نجينا",
+        "ننجي"
+      ]
+    },
+    {
+      "id": "creation",
+      "labelTr": "Yaratma",
+      "labelAr": "خلق",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "خلق",
+        "خلقنا",
+        "خلقكم",
+        "خلقنكم"
+      ]
+    },
+    {
+      "id": "return_to_god",
+      "labelTr": "Allah’a dönüş",
+      "labelAr": "رجوع",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "رجعون",
+        "ترجعون",
+        "مرجعكم"
+      ]
+    },
+    {
+      "id": "human_dignity",
+      "labelTr": "İnsan onuru",
+      "labelAr": "كرامة",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "accounting_record",
+      "labelTr": "Amel kaydı",
+      "labelAr": "كتاب",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "weighing_deeds",
+      "labelTr": "Amellerin tartılması",
+      "labelAr": "موازين",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "موزينه",
+        "الموازين"
+      ]
+    },
+    {
+      "id": "spiritual_purity",
+      "labelTr": "Nefsin arınması",
+      "labelAr": "تزكية",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "زكيها",
+        "دسيها"
+      ]
+    },
+    {
+      "id": "refuge",
+      "labelTr": "Sığınma",
+      "labelAr": "عوذ",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اعوذ",
+        "فاعوذ",
+        "استعذ"
+      ]
+    },
+    {
+      "id": "whispering",
+      "labelTr": "Vesvese",
+      "labelAr": "وسوسة",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "يوسوس",
+        "توسوس",
+        "الوسواس"
+      ]
+    },
+    {
+      "id": "praying_people",
+      "labelTr": "Namaz kılanlar",
+      "labelAr": "مصلون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "المصلين"
+      ]
+    },
+    {
+      "id": "people_of_elephant",
+      "labelTr": "Fil ashâbı",
+      "labelAr": "أصحاب الفيل",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "اصحب الفيل"
+      ]
+    },
+    {
+      "id": "disputed_worship_objects",
+      "labelTr": "Muhatapların taptıkları",
+      "labelAr": "ما تعبدون",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "ما تعبدون"
+      ]
+    },
+    {
+      "id": "human_worshippers",
+      "labelTr": "Dua eden konuşan topluluk",
+      "labelAr": "نعبد",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "نعبد"
+      ]
+    },
+    {
+      "id": "recipient",
+      "labelTr": "Ayette hitap edilen kişi veya topluluk",
+      "labelAr": "مخاطب",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "informed_people",
+      "labelTr": "Bilgi sahipleri",
+      "labelAr": "أهل الذكر",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "اهل الذكر",
+        "اولوا العلم",
+        "العلمؤا"
+      ]
+    },
+    {
+      "id": "repentance_return",
+      "labelTr": "Allah’a yönelme",
+      "labelAr": "إنابة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "انيبوا",
+        "اناب"
+      ]
+    },
+    {
+      "id": "days_counted",
+      "labelTr": "Sayılı günler",
+      "labelAr": "أيام معدودات",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "اياما معدودت",
+        "ايام معدودات"
+      ]
+    },
+    {
+      "id": "moon_month",
+      "labelTr": "Ay / takvim ayı",
+      "labelAr": "شهر",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "الشهر",
+        "شهر"
+      ]
+    },
+    {
+      "id": "thousand_months",
+      "labelTr": "Bin ay",
+      "labelAr": "ألف شهر",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "الف شهر"
+      ]
+    },
+    {
+      "id": "good_morals",
+      "labelTr": "Güzel ahlâk",
+      "labelAr": "خلق عظيم",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "خلق عظيم"
+      ]
+    },
+    {
+      "id": "cooperation",
+      "labelTr": "Yardımlaşma",
+      "labelAr": "تعاون",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "تعاونوا"
+      ]
+    },
+    {
+      "id": "freedom_of_belief",
+      "labelTr": "İnançta zorlama meselesi",
+      "labelAr": "إكراه",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "اكراه",
+        "تكره"
+      ]
+    },
+    {
+      "id": "coercion",
+      "labelTr": "Zorlama",
+      "labelAr": "إكراه",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اكراه",
+        "تكره"
+      ]
+    },
+    {
+      "id": "religion",
+      "labelTr": "Din",
+      "labelAr": "دين",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الدين",
+        "دينكم",
+        "ديني",
+        "دين"
+      ]
+    },
+    {
+      "id": "grief",
+      "labelTr": "Üzüntü",
+      "labelAr": "حزن",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "يحزنون",
+        "تحزن",
+        "حزن"
+      ]
+    },
+    {
+      "id": "generosity",
+      "labelTr": "Verme",
+      "labelAr": "عطاء",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "اعطي",
+        "اعطينا",
+        "اعطينك"
+      ]
+    },
+    {
+      "id": "abundant_good",
+      "labelTr": "Kevser",
+      "labelAr": "كوثر",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "الكوثر"
+      ]
+    },
+    {
+      "id": "sacrifice",
+      "labelTr": "Kurban kesme",
+      "labelAr": "نحر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "انحر"
+      ]
+    },
+    {
+      "id": "divine_help",
+      "labelTr": "İlâhî yardım",
+      "labelAr": "نصر الله",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "نصر الله",
+        "نصرنا"
+      ]
+    },
+    {
+      "id": "conquest",
+      "labelTr": "Fetih",
+      "labelAr": "فتح",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "الفتح",
+        "فتحا"
+      ]
+    },
+    {
+      "id": "night_dawn",
+      "labelTr": "Tan yeri / fecir",
+      "labelAr": "فجر",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "الفجر",
+        "الفلق"
+      ]
+    },
+    {
+      "id": "reproachful_speech",
+      "labelTr": "Azarlama",
+      "labelAr": "نهر",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "تنهر",
+        "تنهرهما"
+      ]
+    },
+    {
+      "id": "harm",
+      "labelTr": "Zarar",
+      "labelAr": "ضرر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "اذي",
+        "ضر",
+        "ضرا"
+      ]
+    },
+    {
+      "id": "ego_desire",
+      "labelTr": "Hevâ",
+      "labelAr": "هوى",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "الهوي",
+        "اهواء"
+      ]
+    },
+    {
+      "id": "limits",
+      "labelTr": "Sınırlar",
+      "labelAr": "حدود",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "حدود",
+        "الحدود"
+      ]
+    },
+    {
+      "id": "feeling_of_safety",
+      "labelTr": "Emniyet",
+      "labelAr": "أمن",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "good_loan",
+      "labelTr": "Güzel borç",
+      "labelAr": "قرض حسن",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "قرضا حسنا"
+      ]
+    },
+    {
+      "id": "divine_signs",
+      "labelTr": "Âyetler / deliller",
+      "labelAr": "آيات",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "ايتنا",
+        "ايات",
+        "الايت",
+        "اية",
+        "ايت"
+      ]
+    },
+    {
+      "id": "intellect",
+      "labelTr": "Akletme",
+      "labelAr": "عقل",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "تعقلون",
+        "يعقلون",
+        "تعقل",
+        "يعقل"
+      ]
+    },
+    {
+      "id": "reflection",
+      "labelTr": "Tefekkür",
+      "labelAr": "تفكر",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "يتفكرون",
+        "تتفكرون",
+        "تدبرون",
+        "يتدبرون"
+      ]
+    },
+    {
+      "id": "birth",
+      "labelTr": "Doğum",
+      "labelAr": "ولادة",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "يلد",
+        "يولد",
+        "ولد"
+      ]
+    },
+    {
+      "id": "equal_peer",
+      "labelTr": "Denk / eş",
+      "labelAr": "كفؤ",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "كفوا",
+        "اندادا"
+      ]
+    },
+    {
+      "id": "accountable_actions",
+      "labelTr": "Yapılan işler",
+      "labelAr": "عمل",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "تعملون",
+        "يعملون",
+        "عملهم",
+        "اعمل"
+      ]
+    },
+    {
+      "id": "gratitude_failure",
+      "labelTr": "Nankörlük",
+      "labelAr": "كنود",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "لكنود",
+        "كفورا"
+      ]
+    },
+    {
+      "id": "many_possessions",
+      "labelTr": "Çokluk yarışı",
+      "labelAr": "تكاثر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "التكاثر"
+      ]
+    },
+    {
+      "id": "anger",
+      "labelTr": "Öfke",
+      "labelAr": "غيظ",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "الغيظ",
+        "مغضبا"
+      ]
+    },
+    {
+      "id": "permission",
+      "labelTr": "İzin",
+      "labelAr": "إذن",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "باذن",
+        "اذنه",
+        "باذنه"
+      ]
+    },
+    {
+      "id": "greeting",
+      "labelTr": "Selâm / selâmlama",
+      "labelAr": "تحية",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "بتحية",
+        "فحيوا",
+        "تسلموا"
+      ]
+    },
+    {
+      "id": "property_rights",
+      "labelTr": "Mal hakkı",
+      "labelAr": "حق المال",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "evidence",
+      "labelTr": "Delil",
+      "labelAr": "بينة",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "بينة",
+        "بينت",
+        "البينت"
+      ]
+    },
+    {
+      "id": "benefit",
+      "labelTr": "Fayda",
+      "labelAr": "نفع",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "نفع",
+        "نفعهما",
+        "منفع"
+      ]
+    },
+    {
+      "id": "harmful_action",
+      "labelTr": "Zararlı davranış",
+      "labelAr": "أذى",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اذي"
+      ]
+    },
+    {
+      "id": "believer_reward",
+      "labelTr": "İman ve iyi işlere karşılık",
+      "labelAr": "أجر",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "faith_and_good_deeds",
+      "labelTr": "İman ve iyi işler",
+      "labelAr": "إيمان وعمل صالح",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "امنوا وعملوا الصلحت"
+      ]
+    },
+    {
+      "id": "justice_witness",
+      "labelTr": "Adaletli şahitlik",
+      "labelAr": "شهادة بالقسط",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "شهداء بالقسط"
+      ]
+    },
+    {
+      "id": "news_bearer",
+      "labelTr": "Haber getiren kişi",
+      "labelAr": "فاسق بنبإ",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "family_of_moses",
+      "labelTr": "Mûsâ’nın ailesi",
+      "labelAr": "أهل موسى",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "son_of_luqman",
+      "labelTr": "Lokman’ın oğlu",
+      "labelAr": "ابن لقمان",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "father_and_mother",
+      "labelTr": "Anne ve baba",
+      "labelAr": "والدان",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "end_of_life",
+      "labelTr": "Ölümün gelişi",
+      "labelAr": "موت",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "recording_angels",
+      "labelTr": "Kayıt tutanlar",
+      "labelAr": "كاتبين",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "كتبين",
+        "كراما كتبين"
+      ]
+    },
+    {
+      "id": "mountain_pegs",
+      "labelTr": "Dağların kazık benzetmesi",
+      "labelAr": "أوتاد",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "اوتادا"
+      ]
+    },
+    {
+      "id": "earth_cradle",
+      "labelTr": "Yerin döşek benzetmesi",
+      "labelAr": "مهاد",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "مهدا",
+        "فرشا"
+      ]
+    },
+    {
+      "id": "good_form",
+      "labelTr": "Güzel kıvam",
+      "labelAr": "أحسن تقويم",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "احسن تقويم"
+      ]
+    },
+    {
+      "id": "slaves_of_merciful",
+      "labelTr": "Rahmân’ın kulları",
+      "labelAr": "عباد الرحمن",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "عباد الرحمن"
+      ]
+    },
+    {
+      "id": "parents_goodness",
+      "labelTr": "Anne babaya iyilik",
+      "labelAr": "إحسان للوالدين",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "بالولدين احسنا",
+        "بالولدين احسانا"
+      ]
+    },
+    {
+      "id": "orphan_abuse",
+      "labelTr": "Yetime kötü davranma",
+      "labelAr": "قهر اليتيم",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "aid",
+      "labelTr": "Yardım",
+      "labelAr": "عون",
+      "kind": "entity",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "عون"
+      ]
+    },
+    {
+      "id": "sermon",
+      "labelTr": "Güzel öğüt",
+      "labelAr": "موعظة حسنة",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "الموعظة الحسنة"
+      ]
+    },
+    {
+      "id": "best_response",
+      "labelTr": "Güzel karşılık",
+      "labelAr": "التي هي أحسن",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "بالتي هي احسن"
+      ]
+    },
+    {
+      "id": "beneficiaries",
+      "labelTr": "İyilik yapılan kişiler",
+      "labelAr": "مخاطب",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "pledge_fulfillment",
+      "labelTr": "Ahde vefa",
+      "labelAr": "وفاء",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اوفوا",
+        "الموفون"
+      ]
+    },
+    {
+      "id": "extravagance",
+      "labelTr": "İsraf",
+      "labelAr": "إسراف",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "تسرفوا",
+        "يسرفوا",
+        "تبذر",
+        "تبذيرا"
+      ]
+    },
+    {
+      "id": "stinginess",
+      "labelTr": "Cimrilik",
+      "labelAr": "شح",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "شح",
+        "يقتروا",
+        "البخل"
+      ]
+    },
+    {
+      "id": "accounted_self",
+      "labelTr": "Kendi nefsi",
+      "labelAr": "نفس",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "all_creation",
+      "labelTr": "Bütün yaratılmışlar",
+      "labelAr": "العالمين",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "العلمين",
+        "العالمين"
+      ]
+    },
+    {
+      "id": "gods",
+      "labelTr": "İlâh edinilenler",
+      "labelAr": "آلهة",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الهة",
+        "الها",
+        "اله"
+      ]
+    },
+    {
+      "id": "anger_restraint",
+      "labelTr": "Öfkeyi tutma",
+      "labelAr": "كظم الغيظ",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "الكظمين الغيظ"
+      ]
+    },
+    {
+      "id": "forgiving_people",
+      "labelTr": "İnsanları affetme",
+      "labelAr": "العفو",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "العافين عن الناس",
+        "فاعف",
+        "عفا",
+        "العفو"
+      ]
+    },
+    {
+      "id": "social_diversity",
+      "labelTr": "Halklar ve kabileler",
+      "labelAr": "شعوب وقبائل",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "شعوبا وقبائل"
+      ]
+    },
+    {
+      "id": "knowing_each_other",
+      "labelTr": "Tanışma",
+      "labelAr": "تعارف",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "لتعارفوا"
+      ]
+    },
+    {
+      "id": "language_diversity",
+      "labelTr": "Dil farklılığı",
+      "labelAr": "اختلاف ألسنة",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "اختلف السنتكم"
+      ]
+    },
+    {
+      "id": "color_diversity",
+      "labelTr": "Renk farklılığı",
+      "labelAr": "اختلاف ألوان",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ],
+      "lexicalForms": [
+        "الونكم",
+        "الونه"
+      ]
+    },
+    {
+      "id": "calm_hearts",
+      "labelTr": "Kalplerin huzuru",
+      "labelAr": "طمأنينة",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "تطمئن"
+      ]
+    },
+    {
+      "id": "time_period",
+      "labelTr": "Zaman / asr",
+      "labelAr": "عصر",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ],
+      "lexicalForms": [
+        "العصر"
+      ]
+    },
+    {
+      "id": "obedience",
+      "labelTr": "İtaat",
+      "labelAr": "طاعة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "اطيعوا",
+        "تطع",
+        "تطعهما",
+        "اطيعون"
+      ]
+    },
+    {
+      "id": "message_reading",
+      "labelTr": "Kur’an üzerinde düşünme",
+      "labelAr": "تدبر",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "يتدبرون القران"
+      ]
+    },
+    {
+      "id": "book_people",
+      "labelTr": "Ehl-i kitap",
+      "labelAr": "أهل الكتاب",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "اهل الكتب",
+        "اهل الكتاب"
+      ]
+    },
+    {
+      "id": "cleansing_clothes",
+      "labelTr": "Elbiseyi temizleme",
+      "labelAr": "تطهير الثياب",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "ثيابك فطهر"
+      ]
+    },
+    {
+      "id": "prisoner",
+      "labelTr": "Tutsak",
+      "labelAr": "أسير",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "اسيرا"
+      ]
+    },
+    {
+      "id": "good_intention",
+      "labelTr": "Allah’ın rızasını isteme",
+      "labelAr": "مرضات الله",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "مرضات الله",
+        "لوجه الله"
+      ]
+    },
+    {
+      "id": "crowds",
+      "labelTr": "Topluluklar",
+      "labelAr": "أفواج",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "افواجا"
+      ]
+    },
+    {
+      "id": "living_sustenance",
+      "labelTr": "Rızık",
+      "labelAr": "رزق",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ],
+      "lexicalForms": [
+        "رزق",
+        "رزقا",
+        "رزقها",
+        "رزقكم",
+        "رزقنكم"
+      ]
+    },
+    {
+      "id": "fear_of_god",
+      "labelTr": "Allah karşısında saygı / korku",
+      "labelAr": "خشية",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "يخشي",
+        "خشية",
+        "خشي"
+      ]
+    },
+    {
+      "id": "human_origin",
+      "labelTr": "İnsanın başlangıcı",
+      "labelAr": "خلق الإنسان",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "respite",
+      "labelTr": "Mühlet",
+      "labelAr": "إنظار",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "فنظرة",
+        "اخرتني"
+      ]
+    },
+    {
+      "id": "incidental_failures",
+      "labelTr": "Unutma ve hata",
+      "labelAr": "نسيان وخطأ",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "نسينا او اخطانا"
+      ]
+    },
+    {
+      "id": "supplicant",
+      "labelTr": "Dua eden",
+      "labelAr": "داع",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": [
+        "الداع"
+      ]
+    },
+    {
+      "id": "prayer_negligence",
+      "labelTr": "Namazdan gaflet",
+      "labelAr": "سهو",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "عن صلاتهم ساهون"
+      ]
+    },
+    {
+      "id": "negative_accusation",
+      "labelTr": "İftira",
+      "labelAr": "إفك",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "افك",
+        "الافك",
+        "بهتن"
+      ]
+    },
+    {
+      "id": "help_in_goodness",
+      "labelTr": "İyilikte yardımlaşma",
+      "labelAr": "تعاون على البر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "تعاونوا علي البر"
+      ]
+    },
+    {
+      "id": "good_people",
+      "labelTr": "İyiler",
+      "labelAr": "أبرار",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": [
+        "الابرار",
+        "الصالحين",
+        "الصلحين"
+      ]
+    },
+    {
+      "id": "committing_wrong",
+      "labelTr": "Yanlış yapan kişi",
+      "labelAr": "ظالم",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "night_rest",
+      "labelTr": "Gece dinlenmesi",
+      "labelAr": "سكن",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "سكنا"
+      ]
+    },
+    {
+      "id": "rebellion",
+      "labelTr": "Azgınlık",
+      "labelAr": "بغي",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "البغي",
+        "بغيا"
+      ]
+    },
+    {
+      "id": "restrained_self",
+      "labelTr": "Hevâdan alıkonan nefis",
+      "labelAr": "نفس",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "people_in_story",
+      "labelTr": "Kıssadaki muhataplar",
+      "labelAr": "مخاطبون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "work_after_completion",
+      "labelTr": "İş bitince yönelme",
+      "labelAr": "نصب",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "holy_spirit",
+      "labelTr": "Ruh",
+      "labelAr": "روح",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الروح",
+        "روح"
+      ]
+    },
+    {
+      "id": "night_peace",
+      "labelTr": "Gecenin esenliği",
+      "labelAr": "سلام",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "reward_unending",
+      "labelTr": "Kesintisiz karşılık",
+      "labelAr": "أجر غير ممنون",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "اجر غير ممنون"
+      ]
+    },
+    {
+      "id": "good_atoms",
+      "labelTr": "En küçük iyilik",
+      "labelAr": "مثقال ذرة خير",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "مثقال ذرة خيرا"
+      ]
+    },
+    {
+      "id": "evil_atoms",
+      "labelTr": "En küçük kötülük",
+      "labelAr": "مثقال ذرة شر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "مثقال ذرة شرا"
+      ]
+    },
+    {
+      "id": "lament",
+      "labelTr": "Yazıklar olsun hitabı",
+      "labelAr": "ويل",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": [
+        "ويل",
+        "فويل"
+      ]
+    },
+    {
+      "id": "injustice_in_trade",
+      "labelTr": "Eksik ölçme",
+      "labelAr": "تطفيف",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "للمطففين"
+      ]
+    },
+    {
+      "id": "known_due",
+      "labelTr": "Belirli hak",
+      "labelAr": "حق معلوم",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ],
+      "lexicalForms": [
+        "حق معلوم"
+      ]
+    },
+    {
+      "id": "meeting_god",
+      "labelTr": "Rabbe kavuşma",
+      "labelAr": "لقاء الرب",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ],
+      "lexicalForms": [
+        "فملقيه",
+        "لقاء ربه"
+      ]
+    },
+    {
+      "id": "good_life",
+      "labelTr": "Hoş yaşayış",
+      "labelAr": "عيشة راضية",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "عيشة راضية"
+      ]
+    },
+    {
+      "id": "lower_state",
+      "labelTr": "Aşağıların aşağısı",
+      "labelAr": "أسفل سافلين",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "اسفل سفلين"
+      ]
+    },
+    {
+      "id": "revelation_recipient",
+      "labelTr": "Vahyin muhatabı",
+      "labelAr": "مخاطب",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "abandonment_of_trade",
+      "labelTr": "Alışverişe ara verme",
+      "labelAr": "ذروا البيع",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "ذروا البيع"
+      ]
+    },
+    {
+      "id": "attend_remembrance",
+      "labelTr": "Zikre yönelme",
+      "labelAr": "سعي إلى ذكر الله",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": [
+        "فاسعوا الي ذكر الله"
+      ]
+    },
+    {
+      "id": "divine_worship_purpose",
+      "labelTr": "İbadet amacı",
+      "labelAr": "ليعبدون",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "ليعبدون"
+      ]
+    },
+    {
+      "id": "protection_of_family",
+      "labelTr": "Aileyi koruma",
+      "labelAr": "قوا أهليكم",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "purified_self",
+      "labelTr": "Arınan nefis",
+      "labelAr": "تزكية",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "ruined_self",
+      "labelTr": "Kirletilen nefis",
+      "labelAr": "تدسية",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "goodness_in_return",
+      "labelTr": "İyiliğe karşılık",
+      "labelAr": "إحسان",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "future_knowledge",
+      "labelTr": "Gelecekte görme",
+      "labelAr": "يرى",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "ignorance",
+      "labelTr": "Bilgisizlik",
+      "labelAr": "جهل",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "جهلة",
+        "الجهلين",
+        "لا تعلمون"
+      ]
+    },
+    {
+      "id": "harm_from_created",
+      "labelTr": "Yaratılanların şerri",
+      "labelAr": "شر ما خلق",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": [
+        "شر ما خلق"
+      ]
+    },
+    {
+      "id": "status_before_god",
+      "labelTr": "Allah katındaki değer",
+      "labelAr": "كرامة",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": [
+        "اكرمكم"
+      ]
+    },
+    {
+      "id": "heeding_advice",
+      "labelTr": "Öğüt alma",
+      "labelAr": "تذكر",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "يتذكر",
+        "تذكرون",
+        "مدكر"
+      ]
+    },
+    {
+      "id": "intention_of_sacrifice",
+      "labelTr": "Kurban niyeti",
+      "labelAr": "ذبح",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "اذبحك"
+      ]
+    },
+    {
+      "id": "dream",
+      "labelTr": "Rüya",
+      "labelAr": "منام",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": [
+        "المنام"
+      ]
+    },
+    {
+      "id": "islam",
+      "labelTr": "İslâm",
+      "labelAr": "إسلام",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الاسلام",
+        "مسلما",
+        "المسلمين"
+      ]
+    },
+    {
+      "id": "torah",
+      "labelTr": "Tevrat",
+      "labelAr": "توراة",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "التورية"
+      ]
+    },
+    {
+      "id": "gospel",
+      "labelTr": "İncil",
+      "labelAr": "إنجيل",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": [
+        "الانجيل"
+      ]
+    },
+    {
+      "id": "harmful_speech",
+      "labelTr": "Boş / faydasız söz",
+      "labelAr": "لغو",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "other_homes",
+      "labelTr": "Başkasına ait evler",
+      "labelAr": "بيوت غير بيوتكم",
+      "kind": "concept",
+      "parentIds": [
+        "place"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "believing_women",
+      "labelTr": "İman eden kadınlar",
+      "labelAr": "مؤمنات",
+      "kind": "concept",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "light",
+      "labelTr": "Nur",
+      "labelAr": "نور",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "harm_prevention",
+      "labelTr": "Zarar vermekten sakınma",
+      "labelAr": "تجنب الضرر",
+      "kind": "concept",
+      "parentIds": [
+        "ethical_value"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "hypocrisy_of_action",
+      "labelTr": "Söz ve eylem uyumsuzluğu",
+      "labelAr": "قول بلا فعل",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "neglect_of_remembrance",
+      "labelTr": "Zikirden alıkonma",
+      "labelAr": "لهو عن الذكر",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "testing_actions",
+      "labelTr": "İşlerin niteliğinin sınanması",
+      "labelAr": "بلاء",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "buried_girl",
+      "labelTr": "Diri gömülen kız çocuğu",
+      "labelAr": "موءودة",
+      "kind": "concept",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "persecutors",
+      "labelTr": "İman edenlere eziyet edenler",
+      "labelAr": "فتنوا المؤمنين",
+      "kind": "concept",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "divine_name",
+      "labelTr": "Rabbin adı",
+      "labelAr": "اسم الرب",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "hostile_person",
+      "labelTr": "Kin tutan kişi",
+      "labelAr": "شانئ",
+      "kind": "concept",
+      "parentIds": [
+        "person"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "cut_off",
+      "labelTr": "Ebter / kesilmiş",
+      "labelAr": "أبتر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "speaker_worship_object",
+      "labelTr": "Konuşanın ibadet ettiği",
+      "labelAr": "ما أعبد",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "praise",
+      "labelTr": "Hamd",
+      "labelAr": "حمد",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "peoples_condition",
+      "labelTr": "Topluluğun durumu",
+      "labelAr": "ما بقوم",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "charitable_givers",
+      "labelTr": "Sadaka verenler",
+      "labelAr": "مصدقون",
+      "kind": "concept",
+      "parentIds": [
+        "people_group"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "living_and_subsisting",
+      "labelTr": "Hay ve Kayyûm",
+      "labelAr": "حي قيوم",
+      "kind": "concept",
+      "parentIds": [
+        "divine"
+      ],
+      "lexicalForms": []
+    },
+    {
+      "id": "fasiq_people",
+      "labelTr": "Fısk ile nitelenen topluluk",
+      "labelAr": "القوم الفاسقين",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "unmixed_believers",
+      "labelTr": "İmanlarına zulüm karıştırmayanlar",
+      "labelAr": "الذين آمنوا ولم يلبسوا إيمانهم بظلم",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "assistance_small",
+      "labelTr": "Mâûn / küçük yardım",
+      "labelAr": "الماعون",
+      "kind": "entity",
+      "parentIds": [
+        "practice"
+      ]
+    },
+    {
+      "id": "heavy_scales",
+      "labelTr": "Ağır gelen tartılar",
+      "labelAr": "ثقلت موازينه",
+      "kind": "entity",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "fraudulent_measurers",
+      "labelTr": "Ölçü ve tartıyı eksiltenler",
+      "labelAr": "المطففين",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "fault_finders",
+      "labelTr": "Çekiştirip ayıplayanlar",
+      "labelAr": "همزة لمزة",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "whisperer",
+      "labelTr": "Vesvese veren",
+      "labelAr": "الوسواس",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ]
+    },
+    {
+      "id": "human_chests",
+      "labelTr": "İnsanların göğüsleri",
+      "labelAr": "صدور الناس",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "moses_and_aaron",
+      "labelTr": "Mûsâ ve Hârûn",
+      "labelAr": "موسى وهارون",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    }
+  ],
+  "predicates": [
+    {
+      "id": "praises",
+      "labelTr": "hamd eder",
+      "kind": "relation"
+    },
+    {
+      "id": "has_attribute",
+      "labelTr": "niteliği belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "rules_over",
+      "labelTr": "hükümranlığı belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "worships",
+      "labelTr": "ibadet eder",
+      "kind": "relation"
+    },
+    {
+      "id": "asks_for",
+      "labelTr": "ister",
+      "kind": "relation"
+    },
+    {
+      "id": "seeks_help_through",
+      "labelTr": "yardım isterken başvurur",
+      "kind": "relation"
+    },
+    {
+      "id": "guides",
+      "labelTr": "yol gösterir",
+      "kind": "relation"
+    },
+    {
+      "id": "is_guidance_for",
+      "labelTr": "hidayet olarak sunulur",
+      "kind": "relation"
+    },
+    {
+      "id": "believes_in",
+      "labelTr": "iman eder",
+      "kind": "relation"
+    },
+    {
+      "id": "establishes",
+      "labelTr": "yerine getirir",
+      "kind": "relation"
+    },
+    {
+      "id": "gives",
+      "labelTr": "verir",
+      "kind": "relation"
+    },
+    {
+      "id": "creates",
+      "labelTr": "yaratır",
+      "kind": "relation"
+    },
+    {
+      "id": "teaches",
+      "labelTr": "öğretir",
+      "kind": "relation"
+    },
+    {
+      "id": "commands",
+      "labelTr": "emreder",
+      "kind": "relation"
+    },
+    {
+      "id": "forbids",
+      "labelTr": "yasaklar",
+      "kind": "relation"
+    },
+    {
+      "id": "instructs",
+      "labelTr": "yönlendirir",
+      "kind": "relation"
+    },
+    {
+      "id": "performs",
+      "labelTr": "yapar",
+      "kind": "relation"
+    },
+    {
+      "id": "avoids",
+      "labelTr": "kaçınır",
+      "kind": "relation"
+    },
+    {
+      "id": "requires",
+      "labelTr": "yükümlülük getirir",
+      "kind": "relation"
+    },
+    {
+      "id": "responds_to",
+      "labelTr": "karşılık verir",
+      "kind": "relation"
+    },
+    {
+      "id": "loves",
+      "labelTr": "sever",
+      "kind": "relation"
+    },
+    {
+      "id": "knows",
+      "labelTr": "bilir",
+      "kind": "relation"
+    },
+    {
+      "id": "does_wrong_to",
+      "labelTr": "haksızlık eder",
+      "kind": "relation"
+    },
+    {
+      "id": "permits",
+      "labelTr": "helâl kılar",
+      "kind": "relation"
+    },
+    {
+      "id": "prohibits_action",
+      "labelTr": "haram kılar",
+      "kind": "relation"
+    },
+    {
+      "id": "is_better_than",
+      "labelTr": "üstün olarak karşılaştırılır",
+      "kind": "relation"
+    },
+    {
+      "id": "compared_with",
+      "labelTr": "benzetilir",
+      "kind": "relation"
+    },
+    {
+      "id": "is_equivalent_to",
+      "labelTr": "olarak nitelenir",
+      "kind": "relation"
+    },
+    {
+      "id": "accompanies",
+      "labelTr": "birlikte bulunur",
+      "kind": "relation"
+    },
+    {
+      "id": "revealed_during",
+      "labelTr": "zamanında indirilir",
+      "kind": "relation"
+    },
+    {
+      "id": "observes",
+      "labelTr": "görür / fark eder",
+      "kind": "relation"
+    },
+    {
+      "id": "says_to",
+      "labelTr": "hitap eder",
+      "kind": "relation"
+    },
+    {
+      "id": "has_purpose",
+      "labelTr": "amacı belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "takes_refuge_in",
+      "labelTr": "sığınır",
+      "kind": "relation"
+    },
+    {
+      "id": "does_not_bear",
+      "labelTr": "yükünü üstlenmez",
+      "kind": "relation"
+    },
+    {
+      "id": "trusts",
+      "labelTr": "güvenir",
+      "kind": "relation"
+    },
+    {
+      "id": "enjoins",
+      "labelTr": "öğütler",
+      "kind": "relation"
+    },
+    {
+      "id": "protects",
+      "labelTr": "korur",
+      "kind": "relation"
+    },
+    {
+      "id": "forgives",
+      "labelTr": "bağışlar",
+      "kind": "relation"
+    },
+    {
+      "id": "warns",
+      "labelTr": "uyarır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_merciful_to",
+      "labelTr": "merhamet eder",
+      "kind": "relation"
+    },
+    {
+      "id": "is_accountable_for",
+      "labelTr": "sorumlu tutulur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_origin_of",
+      "labelTr": "kaynağı olarak belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "proceeds_to",
+      "labelTr": "yönelir",
+      "kind": "relation"
+    },
+    {
+      "id": "provides_for",
+      "labelTr": "rızık verir",
+      "kind": "relation"
+    },
+    {
+      "id": "restrains",
+      "labelTr": "alıkoyar",
+      "kind": "relation"
+    },
+    {
+      "id": "is_related_to",
+      "labelTr": "ile ilişkilidir",
+      "kind": "relation"
+    },
+    {
+      "id": "discriminates_from",
+      "labelTr": "ayrı tutulur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_example_for",
+      "labelTr": "örnek olarak sunulur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_brother_of",
+      "labelTr": "kardeş olarak nitelenir",
+      "kind": "relation"
+    },
+    {
+      "id": "honors",
+      "labelTr": "değer verir",
+      "kind": "relation"
+    },
+    {
+      "id": "is_tested_by",
+      "labelTr": "ile sınanır",
+      "kind": "relation"
+    },
+    {
+      "id": "tests_with",
+      "labelTr": "ile sınar",
+      "kind": "relation"
+    },
+    {
+      "id": "returns_to",
+      "labelTr": "döner",
+      "kind": "relation"
+    },
+    {
+      "id": "asks_about",
+      "labelTr": "hakkında sorar",
+      "kind": "relation"
+    },
+    {
+      "id": "supports",
+      "labelTr": "destekler",
+      "kind": "relation"
+    },
+    {
+      "id": "sends",
+      "labelTr": "gönderir",
+      "kind": "relation"
+    },
+    {
+      "id": "is_described_as",
+      "labelTr": "olarak anlatılır",
+      "kind": "relation"
+    },
+    {
+      "id": "inherits_from",
+      "labelTr": "miras alır",
+      "kind": "relation"
+    },
+    {
+      "id": "resolves",
+      "labelTr": "çözer",
+      "kind": "relation"
+    },
+    {
+      "id": "remembers",
+      "labelTr": "anar",
+      "kind": "relation"
+    },
+    {
+      "id": "reflects_on",
+      "labelTr": "üzerinde düşünür",
+      "kind": "relation"
+    },
+    {
+      "id": "can_act_within",
+      "labelTr": "gücü ölçüsünde yükümlüdür",
+      "kind": "relation"
+    },
+    {
+      "id": "misleads",
+      "labelTr": "saptırır",
+      "kind": "relation"
+    },
+    {
+      "id": "transforms",
+      "labelTr": "değiştirir",
+      "kind": "relation"
+    },
+    {
+      "id": "redeems",
+      "labelTr": "serbest bırakır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_negated",
+      "labelTr": "olumsuzlanır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_conditional_on",
+      "labelTr": "şartına bağlanır",
+      "kind": "relation"
+    },
+    {
+      "id": "criticizes",
+      "labelTr": "eleştirir",
+      "kind": "relation"
+    },
+    {
+      "id": "reveals",
+      "labelTr": "indirir",
+      "kind": "relation"
+    },
+    {
+      "id": "accepts",
+      "labelTr": "kabul eder",
+      "kind": "relation"
+    },
+    {
+      "id": "suffices_for",
+      "labelTr": "yeter",
+      "kind": "relation"
+    },
+    {
+      "id": "is_recompensed_by",
+      "labelTr": "ile karşılık bulur",
+      "kind": "relation"
+    },
+    {
+      "id": "recites",
+      "labelTr": "okur",
+      "kind": "relation"
+    },
+    {
+      "id": "pursues",
+      "labelTr": "peşine düşer",
+      "kind": "relation"
+    },
+    {
+      "id": "is_committed_to",
+      "labelTr": "özen gösterir",
+      "kind": "relation"
+    },
+    {
+      "id": "gathers",
+      "labelTr": "toplar",
+      "kind": "relation"
+    },
+    {
+      "id": "sanctifies",
+      "labelTr": "tesbih eder",
+      "kind": "relation"
+    },
+    {
+      "id": "is_owned_by",
+      "labelTr": "aittir",
+      "kind": "relation"
+    },
+    {
+      "id": "gives_birth_to",
+      "labelTr": "doğurur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_born_from",
+      "labelTr": "doğar",
+      "kind": "relation"
+    },
+    {
+      "id": "has_equal",
+      "labelTr": "dengi bulunur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_witness_of",
+      "labelTr": "şahididir",
+      "kind": "relation"
+    },
+    {
+      "id": "is_condition_for",
+      "labelTr": "koşulu olarak sunulur",
+      "kind": "relation"
+    },
+    {
+      "id": "does_not_forbid",
+      "labelTr": "yasaklamaz",
+      "kind": "relation"
+    },
+    {
+      "id": "needs",
+      "labelTr": "ihtiyaç duyar",
+      "kind": "relation"
+    },
+    {
+      "id": "bears",
+      "labelTr": "yükünü taşır",
+      "kind": "relation"
+    },
+    {
+      "id": "has_origin",
+      "labelTr": "kökeni olarak belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "teaches_with",
+      "labelTr": "aracılığıyla öğretir",
+      "kind": "relation"
+    },
+    {
+      "id": "descends_during",
+      "labelTr": "zamanında iner",
+      "kind": "relation"
+    },
+    {
+      "id": "makes_available",
+      "labelTr": "yararına sunar",
+      "kind": "relation"
+    },
+    {
+      "id": "is_returned_to",
+      "labelTr": "geri çevrilir",
+      "kind": "relation"
+    },
+    {
+      "id": "rejects",
+      "labelTr": "reddeder / yalanlar",
+      "kind": "relation"
+    },
+    {
+      "id": "is_characterized_as",
+      "labelTr": "olarak nitelenir",
+      "kind": "relation"
+    },
+    {
+      "id": "has_component",
+      "labelTr": "boyutlarından biri olarak içerir",
+      "kind": "relation"
+    },
+    {
+      "id": "has_inherent",
+      "labelTr": "bünyesinde barındırır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_present_in",
+      "labelTr": "kapsamında bulunur",
+      "kind": "relation"
+    },
+    {
+      "id": "has_motive",
+      "labelTr": "amacıyla yapılır",
+      "kind": "relation"
+    },
+    {
+      "id": "tastes",
+      "labelTr": "tadar",
+      "kind": "relation"
+    },
+    {
+      "id": "receives",
+      "labelTr": "kendisine verilir",
+      "kind": "relation"
+    },
+    {
+      "id": "mixes",
+      "labelTr": "karıştırır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_allocated_to",
+      "labelTr": "yöneliktir / ayrılmıştır",
+      "kind": "relation"
+    },
+    {
+      "id": "brings_about",
+      "labelTr": "meydana getirir",
+      "kind": "relation"
+    },
+    {
+      "id": "establishes_between",
+      "labelTr": "aralarında oluşturur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_counted_among",
+      "labelTr": "arasında sayılır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_criterion_for",
+      "labelTr": "ölçütü olarak belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "will_be_seen",
+      "labelTr": "ileride görülür",
+      "kind": "relation"
+    },
+    {
+      "id": "is_presented",
+      "labelTr": "sunulur",
+      "kind": "relation"
+    },
+    {
+      "id": "has_right",
+      "labelTr": "içinde hak bulunur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_questioned_about",
+      "labelTr": "hakkında soru yöneltilir",
+      "kind": "relation"
+    },
+    {
+      "id": "is_killed",
+      "labelTr": "öldürülür",
+      "kind": "relation"
+    },
+    {
+      "id": "feeds",
+      "labelTr": "doyurur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_warned",
+      "labelTr": "uyarılır",
+      "kind": "relation"
+    },
+    {
+      "id": "oath_mentions",
+      "labelTr": "yemin bağlamında anılır",
+      "kind": "relation"
+    },
+    {
+      "id": "acts_upon",
+      "labelTr": "üzerinde eylemde bulunur",
+      "kind": "relation"
+    },
+    {
+      "id": "seeks_protection_from",
+      "labelTr": "şerrinden sığınır",
+      "kind": "relation"
+    },
+    {
+      "id": "whispers_into",
+      "labelTr": "vesvese verir",
+      "kind": "relation"
+    },
+    {
+      "id": "has_source_domain",
+      "labelTr": "kaynak alanı olarak belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "sends_down",
+      "labelTr": "indirir",
+      "kind": "relation"
+    },
+    {
+      "id": "professes_uniqueness",
+      "labelTr": "tek ilâh olarak ifade edilir",
+      "kind": "relation"
+    },
+    {
+      "id": "belongs_to_people_with",
+      "labelTr": "sahiplerinin niteliği belirtilir",
+      "kind": "relation"
+    },
+    {
+      "id": "forgets",
+      "labelTr": "unutur",
+      "kind": "relation"
+    },
+    {
+      "id": "is_closer_to",
+      "labelTr": "daha yakın olarak nitelenir",
+      "kind": "relation"
+    }
+  ]
+}

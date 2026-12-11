@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "schemaVersion": "2.0.0",
+    "createdAt": "2026-12-10",
+    "title": "Ayet ilişkilerinde fayda kabul örnekleri",
+    "status": "manual_acceptance_fixture",
+    "baselineCommit": "7282c5af6b748519012ce711571bfba4425c57d4",
+    "method": "Mevcut korpus ve v1 grafı üzerinde görülen sonuçlardan oluşturuldu. Beklentiler dinî doğruluk puanı değil, araştırma arayüzünün ilişki türü ve sıralama kabul ölçütleridir.",
+    "defaultLimit": 6,
+    "notes": "Lens adları ürün amaçlarını belirtir; uygulama sözleşmesine eşlenerek test edilebilir. excludeDefault, hiçbir ilmî bağlantı olamaz anlamına gelmez."
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "verseId": "6:82",
+      "lens": "tafsir",
+      "expect": {
+        "include": [
+          "31:13"
+        ],
+        "topWithin": 1,
+        "status": "source_attributed",
+        "relationMeaning": "Bu ayetteki zulüm ifadesinin açıklanması"
+      },
+      "excludeDefault": [
+        "49:15",
+        "8:74",
+        "98:7"
+      ],
+      "rationale": "Bilinen açık açıklama bağlantısı genel iman hitaplarının önünde olmalı; bütün zulüm kullanımlarına genelleme yapılmamalı."
+    },
+    {
+      "id": "Q02",
+      "verseId": "49:6",
+      "lens": "analytic",
+      "expect": {
+        "include": [
+          "17:36"
+        ],
+        "topWithin": 3
+      },
+      "excludeDefault": [
+        "8:27",
+        "61:2",
+        "60:13"
+      ],
+      "rationale": "Bilgiye dayanma ilişkisi görünmeli; ortak hitap formülü tek başına haber doğrulama ilişkisi sayılmamalı."
+    },
+    {
+      "id": "Q03",
+      "verseId": "94:5",
+      "lens": "analytic",
+      "expect": {
+        "include": [
+          "94:6"
+        ],
+        "topWithin": 1,
+        "relationMeaning": "İfade tekrarı / yakın bağlam"
+      },
+      "excludeDefault": [
+        "9:63",
+        "79:26"
+      ],
+      "rationale": "Sûredeki açık tekrar, elbette ve vardır gibi genel sözcüklerin önünde olmalı."
+    },
+    {
+      "id": "Q04",
+      "verseId": "4:135",
+      "lens": "analytic",
+      "expect": {
+        "include": [
+          "5:8",
+          "16:90"
+        ],
+        "topWithin": 6
+      },
+      "excludeDefault": [
+        "9:28",
+        "4:170"
+      ],
+      "rationale": "Şahitlik ve adaletin karşılaştırılabilir boyutları, genel hitap ve ayet kapanışı ortaklıklarına üstün gelmeli."
+    },
+    {
+      "id": "Q05",
+      "verseId": "2:183",
+      "lens": "combined",
+      "expect": {
+        "include": [
+          "2:185"
+        ],
+        "topWithin": 3,
+        "priorityBefore": [
+          [
+            "2:185",
+            "2:178"
+          ]
+        ]
+      },
+      "rationale": "Oruç pasajı görünür olmalı. 2:178 ile ortak yükümlülük formülü ayrı bir dilsel incelemede gösterilebilir; aynı konu veya hüküm diye sunulmamalı."
+    },
+    {
+      "id": "Q06",
+      "verseId": "2:45",
+      "lens": "analytic",
+      "expect": {
+        "include": [
+          "2:153"
+        ],
+        "topWithin": 1,
+        "relationMeaning": "Sabır ve namazla yardım isteme ortak ifadesi"
+      },
+      "rationale": "Mevcut editoryal ilişki ve açık ifade ortaklığı, daha zayıf sözcük eşleşmelerinin altında kaybolmamalı."
+    },
+    {
+      "id": "Q07",
+      "verseId": "2:261",
+      "lens": "combined",
+      "expect": {
+        "include": [
+          "57:18"
+        ],
+        "topWithin": 6
+      },
+      "excludeDefault": [
+        "29:62",
+        "42:12"
+      ],
+      "rationale": "İnfakın karşılığına dair seçilmiş ilişki görünmeli; yalnız dilediğine/verir/bilendir dizisi grafı doldurmamalı."
+    },
+    {
+      "id": "Q08",
+      "verseId": "39:53",
+      "lens": "analytic",
+      "expect": {
+        "include": [
+          "4:110",
+          "12:87"
+        ],
+        "topWithin": 6,
+        "priorityBefore": [
+          [
+            "12:87",
+            "12:98"
+          ]
+        ]
+      },
+      "rationale": "Bağışlanma ve belirgin ümit ifadesi görülebilmeli; yaygın bağışlayan/esirgeyen kapanışı tek başına üstün sayılmamalı."
+    },
+    {
+      "id": "Q09",
+      "verseId": "55:13",
+      "lens": "expression",
+      "expect": {
+        "include": [
+          "55:16",
+          "55:18"
+        ],
+        "relationMeaning": "Arapça ifade tekrarı",
+        "groupInsteadOfDuplicateCrowding": true
+      },
+      "rationale": "Tekrarlanan ifade bir inceleme grubu olmalı; mealdeki küçük farklılıklar aynı Arapça tekrarların sırasını bozarak rastgele yıldız üretmemeli."
+    },
+    {
+      "id": "Q10",
+      "verseId": "2:255",
+      "lens": "expression",
+      "expect": {
+        "include": [
+          "3:2"
+        ],
+        "topWithin": 6,
+        "relationMeaning": "Hayy ve Kayyûm ifadesi"
+      },
+      "rationale": "Açık, ayırt edici ortak ifade korunmalı; bu metinsel gözlem tefsir atfına yükseltilmemeli."
+    },
+    {
+      "id": "Q11",
+      "verseId": "1:1",
+      "lens": "expression",
+      "expect": {
+        "sourceTextUnchanged": true,
+        "minimumNeighborsNotRequired": true
+      },
+      "excludeAutomatic": [
+        "2:1",
+        "3:1",
+        "112:1"
+      ],
+      "rationale": "Kaynak dosyasının sûre başlarına eklediği besmele, içerikten gelmeyen sahte komşuluklar üretmemeli."
+    },
+    {
+      "id": "Q12",
+      "verseId": "112:1",
+      "lens": "combined",
+      "expect": {
+        "include": [
+          "2:163"
+        ],
+        "topWithin": 3,
+        "minimumNeighborsNotRequired": true
+      },
+      "rationale": "Kısa bir ayette az fakat açıklanabilir bağlantı yeterlidir; altı komşuya tamamlamak için dolgu yapılmaz."
+    },
+    {
+      "id": "Q13",
+      "verseId": "2:184",
+      "lens": "context",
+      "expect": {
+        "include": [
+          "2:183",
+          "2:185"
+        ],
+        "relationMeaning": "Önceki / sonraki ayet",
+        "mustNotClaim": "Tefsirde açıklama"
+      },
+      "rationale": "Metin sırası sağlam bir yapısal bilgidir; komşuluk tek başına tefsir açıklaması değildir."
+    },
+    {
+      "id": "Q14",
+      "verseId": "5:8",
+      "lens": "tafsir",
+      "expect": {
+        "include": [
+          "4:58",
+          "16:90"
+        ],
+        "status": "source_attributed",
+        "sourceDomain": "kuran.diyanet.gov.tr"
+      },
+      "rationale": "Diyanet’in bu ayet tefsirindeki açık atıflar ayrı kaynak kayıtlarıyla görülebilmeli; her atfa açıklama veya aynı hüküm anlamı yüklenmez."
+    },
+    {
+      "id": "Q15",
+      "verseId": "49:6",
+      "lens": "tafsir",
+      "expect": {
+        "noSourceAttributionWithoutExplicitEvidence": true
+      },
+      "excludeUnattributed": [
+        "17:36"
+      ],
+      "rationale": "49:6–17:36 tema önerisi analitik görünümde değerlidir; açık Diyanet atfı doğrulanmadıkça Diyanet’in tefsir bağlantısı diye etiketlenmez."
+    }
+  ],
+  "integrityChecks": [
+    "Kaynak URL’si bulunması tek başına ilişkiyi kaynaklı yapmaz.",
+    "Bir tefsir sayfasının ayet aralığı bütün ayet çiftlerine açıklama kenarı olarak açılmaz.",
+    "Bir analitik yol bulunması başlangıç ve son ayetlerin aynı hükmü taşıdığını göstermez.",
+    "Tefsir filtresinde analitik adaylar; analitik filtrede tefsir otoritesiymiş gibi üretilmiş skorlar gösterilmez.",
+    "Orijinal Arapça ve meal dizgeleri değiştirilmez; normalleştirilmiş sözcükler yalnız türetilmiş indekslerde kullanılır.",
+    "Aynı ifadeyi iki dilde bulmak iki bağımsız anlam delili gibi sayılmaz."
+  ]
+}

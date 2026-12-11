@@ -1,0 +1,199 @@
+@prefix aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+# Shapes for the exact public RDF/JSON-LD export contract.
+# Run against an exported data graph, with ontology-schema.ttl as vocabulary.
+# Core constraints + explicit SHACL-SPARQL cross-record checks are used.
+# Original Arabic is not duplicated in the RDF verse inventory. Consequently,
+# SHA-256 verification, exact Arabic substring equality, true verse membership,
+# JSON parsing and append-only revision continuity remain runtime/API checks.
+# These shapes certify structural consistency, never the truth of a tafsir.
+
+aa:SnapshotShape a sh:NodeShape ;
+    sh:targetClass aa:Snapshot ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/snapshot/[^/?#]+$" ;
+    sh:property [ sh:path aa:version ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:arabicSourceHash ; sh:datatype xsd:string ; sh:pattern "^[0-9a-f]{64}$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:extractionInput ; sh:hasValue "arabic_only" ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+aa:VerseShape a sh:NodeShape ;
+    sh:targetClass aa:Verse ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/verse/[^/?#]+$" ;
+    sh:property [ sh:path aa:verseId ; sh:datatype xsd:string ; sh:pattern "^([1-9]|[1-9][0-9]|10[0-9]|11[0-4]):[1-9][0-9]{0,2}$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:coverage ; sh:datatype xsd:string ; sh:in ("semantic_draft" "mentions_only" "pending") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:arabicHash ; sh:datatype xsd:string ; sh:pattern "^[0-9a-f]{64}$" ; sh:maxCount 1 ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Ayet IRI son eki, sûre:ayet kimliğinin URI kodlamasıyla eşleşmelidir."@tr ;
+        sh:select """
+            PREFIX aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/>
+            SELECT $this WHERE {
+                $this aa:verseId ?id .
+                FILTER(STR($this) != CONCAT("https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/verse/", ENCODE_FOR_URI(?id)))
+            }
+        """
+    ] .
+
+aa:ConceptShape a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/concept/[^/?#]+$" ;
+    sh:property [ sh:path skos:prefLabel ; sh:datatype rdf:langString ; sh:languageIn ("tr" "ar") ; sh:uniqueLang true ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 2 ] ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:qualifiedValueShape [ sh:languageIn ("tr") ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1
+    ] ;
+    sh:property [ sh:path aa:kind ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path skos:broader ; sh:nodeKind sh:IRI ; sh:class skos:Concept ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Kavram hiyerarşisinde kendine dönüş veya döngü bulunamaz."@tr ;
+        sh:select """
+            PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+            SELECT $this WHERE { $this skos:broader+ $this . }
+        """
+    ] .
+
+aa:PredicateShape a sh:NodeShape ;
+    sh:targetClass aa:Predicate ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/predicate/[^/?#]+$" ;
+    sh:property [ sh:path rdfs:label ; sh:datatype rdf:langString ; sh:languageIn ("tr") ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Anlam yüklemi doğrudan olgusal üçlü olarak ileri sürülemez; anlam kaydının rdf:predicate rolünde tutulmalıdır."@tr ;
+        sh:select """SELECT $this WHERE { ?subject $this ?object . }"""
+    ] .
+
+# Reusable evidence constraints. start/end are UTF-16 integers, not code points.
+aa:ArabicEvidenceShape a sh:NodeShape ;
+    sh:property [ sh:path aa:inVerse ; sh:nodeKind sh:IRI ; sh:class aa:Verse ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:arabicEvidence ; sh:datatype rdf:langString ; sh:languageIn ("ar") ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:startUtf16 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:lessThan aa:endUtf16 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:endUtf16 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:sourceId ; sh:datatype xsd:string ; sh:minLength 1 ; sh:maxLength 200 ; sh:maxCount 1 ] .
+
+aa:SemanticClaimShape a sh:NodeShape ;
+    sh:targetClass aa:SemanticClaim ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/claim/[^/?#]+$" ;
+    sh:node aa:ArabicEvidenceShape ;
+    sh:not [ sh:class aa:LexicalCandidate ] ;
+    sh:property [ sh:path rdf:subject ; sh:nodeKind sh:IRI ; sh:class skos:Concept ; sh:maxCount 1 ] ;
+    sh:property [ sh:path rdf:predicate ; sh:nodeKind sh:IRI ; sh:class aa:Predicate ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path rdf:object ; sh:nodeKind sh:IRI ; sh:class skos:Concept ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:sourceStatus ; sh:datatype xsd:string ; sh:in ("editorial_draft" "rule_candidate" "needs_review" "user_draft") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:reviewStatus ; sh:datatype xsd:string ; sh:in ("pending" "proposed" "user_accepted" "user_rejected" "flagged") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:status ; sh:maxCount 0 ; sh:message "Anlam kaydı kaynak statüsünü ve kişisel inceleme statüsünü ayrı alanlarda tutmalıdır."@tr ] ;
+    sh:property [ sh:path aa:polarity ; sh:datatype xsd:string ; sh:in ("positive" "negative" "affirmed" "negated" "unspecified") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:modality ; sh:datatype xsd:string ; sh:in ("assertion" "command" "prohibition" "question" "conditional" "promise" "warning" "prayer" "narrative" "description" "invocation" "request" "wish" "unspecified" "supplication" "narration" "covenant" "prediction" "reported_speech" "obligation" "purpose" "comparison" "scope_description" "simile" "conditional_command" "condition" "conditional_description" "classification" "conditional_prohibition" "simile_context" "reported_advice" "reported_command" "criticism" "conditional_prediction" "oath" "reported_supplication" "reported_belief" "conditional_warning" "challenge" "reported_question") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:context ; sh:datatype xsd:string ; sh:minLength 2 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:sourceId ; sh:minCount 1 ] ;
+    sh:property [ sh:path aa:summaryTr ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:nodeKind sh:IRI ; sh:class aa:Snapshot ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Kişisel önerinin kaynak statüsü user_draft olarak korunmalıdır."@tr ;
+        sh:select """
+            PREFIX aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/>
+            SELECT $this WHERE {
+                $this aa:sourceStatus ?status .
+                FILTER(CONTAINS(STR($this), "/claim/user-claim%3A") && ?status != "user_draft")
+            }
+        """
+    ] .
+
+aa:LexicalCandidateShape a sh:NodeShape ;
+    sh:targetClass aa:LexicalCandidate ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/mention/[^/?#]+$" ;
+    sh:node aa:ArabicEvidenceShape ;
+    sh:not [ sh:class aa:SemanticClaim ] ;
+    sh:property [ sh:path aa:concept ; sh:nodeKind sh:IRI ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:status ; sh:hasValue "lexical_candidate" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path rdf:subject ; sh:maxCount 0 ] ;
+    sh:property [ sh:path rdf:predicate ; sh:maxCount 0 ] ;
+    sh:property [ sh:path rdf:object ; sh:maxCount 0 ] ;
+    sh:property [ sh:path aa:sourceStatus ; sh:maxCount 0 ] ;
+    sh:property [ sh:path aa:reviewStatus ; sh:maxCount 0 ; sh:message "Sözcük tespiti kişisel inceleme kararıyla anlam kaydına yükseltilmez."@tr ] .
+
+aa:SemanticRelationShape a sh:NodeShape ;
+    sh:targetClass aa:SemanticRelation ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/relation/[^/?#]+$" ;
+    sh:property [ sh:path aa:from ; sh:nodeKind sh:IRI ; sh:class aa:Verse ; sh:disjoint aa:to ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:to ; sh:nodeKind sh:IRI ; sh:class aa:Verse ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:relationType ; sh:datatype xsd:string ; sh:in ("semantic_parallel" "contextual_comparison" "shared_predicate_object" "same_subject_predicate" "personal_semantic_comparison") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:claimEvidence ; sh:nodeKind sh:IRI ; sh:class aa:SemanticClaim ; sh:minCount 2 ] ;
+    sh:property [ sh:path aa:concept ; sh:nodeKind sh:IRI ; sh:class skos:Concept ] ;
+    sh:property [ sh:path aa:reasonTr ; sh:datatype xsd:string ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:status ; sh:datatype xsd:string ; sh:in ("derived_candidate" "user_derived_candidate") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:derivation ; sh:datatype xsd:string ; sh:minLength 2 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:sourceStatus ; sh:maxCount 0 ] ;
+    sh:property [ sh:path aa:reviewStatus ; sh:maxCount 0 ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "İlişki yalnız iki uç ayetin anlam kayıtlarına dayanmalı ve iki ayette de açık dayanak içermelidir."@tr ;
+        sh:select """
+            PREFIX aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/>
+            SELECT DISTINCT $this WHERE {
+                $this aa:from ?from ; aa:to ?to .
+                FILTER(
+                    NOT EXISTS { $this aa:claimEvidence ?left . ?left aa:inVerse ?from . }
+                    || NOT EXISTS { $this aa:claimEvidence ?right . ?right aa:inVerse ?to . }
+                    || EXISTS {
+                        $this aa:claimEvidence ?claim . ?claim aa:inVerse ?other .
+                        FILTER(?other != ?from && ?other != ?to)
+                    }
+                )
+            }
+        """
+    ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Kişisel anlam önerisinden türeyen ilişki user_derived_candidate statüsünü korumalıdır."@tr ;
+        sh:select """
+            PREFIX aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/>
+            SELECT DISTINCT $this WHERE {
+                $this aa:claimEvidence ?claim ; aa:status ?status .
+                ?claim aa:sourceStatus "user_draft" .
+                FILTER(?status != "user_derived_candidate")
+            }
+        """
+    ] .
+
+aa:PersonalReviewShape a sh:NodeShape ;
+    sh:targetClass aa:PersonalReview ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://ayet-atlasi-ugur[.]suredegu16384[.]chatgpt[.]site/ontology/review/[^/?#]+$" ;
+    sh:property [ sh:path aa:claim ; sh:nodeKind sh:IRI ; sh:class aa:SemanticClaim ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:action ; sh:datatype xsd:string ; sh:in ("accept" "reject" "flag" "reset" "propose") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:reason ; sh:datatype xsd:string ; sh:minLength 1 ; sh:maxLength 5000 ; sh:pattern "[^\\s]" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:actor ; sh:hasValue "local-user" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:createdAt ; sh:datatype xsd:string ; sh:pattern "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]{3}Z$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:baseRevision ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:proposal ; sh:datatype xsd:string ; sh:minLength 2 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path aa:sourceStatus ; sh:maxCount 0 ] ;
+    sh:property [ sh:path aa:reviewStatus ; sh:maxCount 0 ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "propose eylemi yapılandırılmış öneri taşımalı; accept, reject ve reset öneri gövdesi taşımamalıdır."@tr ;
+        sh:select """
+            PREFIX aa: <https://ayet-atlasi-ugur.suredegu16384.chatgpt.site/ontology/>
+            SELECT $this WHERE {
+                $this aa:action ?action .
+                FILTER(
+                    (?action = "propose" && NOT EXISTS { $this aa:proposal ?proposal . })
+                    || (?action IN ("accept", "reject", "reset") && EXISTS { $this aa:proposal ?proposal . })
+                )
+            }
+        """
+    ] .

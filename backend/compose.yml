@@ -1,0 +1,20 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      AYAT_DB_PATH: /atlas/backend/.runtime/atlas.sqlite3
+      AYAT_CORS_ORIGINS: ${AYAT_CORS_ORIGINS:-http://localhost:8080}
+      AYAT_API_TOKEN: ${AYAT_API_TOKEN:-}
+      GRAPHDB_URL: ${GRAPHDB_URL:-}
+      GRAPHDB_REPOSITORY: ${GRAPHDB_REPOSITORY:-}
+      GRAPHDB_USERNAME: ${GRAPHDB_USERNAME:-}
+      GRAPHDB_PASSWORD: ${GRAPHDB_PASSWORD:-}
+    volumes:
+      - graph-data:/atlas/backend/.runtime
+    restart: unless-stopped
+volumes:
+  graph-data:

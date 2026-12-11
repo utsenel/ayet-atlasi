@@ -1,0 +1,1451 @@
+{
+  "metadata": {
+    "id": "nisa-87-91",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft",
+    "focusVerseIds": [
+      "4:87",
+      "4:88",
+      "4:89",
+      "4:90",
+      "4:91"
+    ],
+    "reviewDate": "2026-12-10",
+    "reviewNoteTr": "Arapça metin ve Kur’an Yolu ile karşılaştırılan editoryal örneklem; bağımsız ilmî hakem onayı değildir."
+  },
+  "families": [
+    {
+      "id": "nisa-gathering",
+      "titleTr": "Toplanma haberi ve ilâhî söz",
+      "questionTr": "Toplanma haberi hangi kesinlik ve söz doğruluğu ifadeleriyle verilir?",
+      "summaryTr": "Aynı gelecek haberinin bildirim ve dua içindeki söyleyişlerini, ilâhî vaadin konusu ve konuşmacısını koruyarak karşılaştırır.",
+      "mainVerseIds": [
+        "4:87",
+        "3:9",
+        "6:12",
+        "4:122"
+      ],
+      "searchTermsTr": [
+        "kıyamet",
+        "toplanma",
+        "haşir",
+        "vaat",
+        "doğruluk"
+      ]
+    },
+    {
+      "id": "nisa-choice-guidance",
+      "titleTr": "İnsan fiili ve hidayet sınırı",
+      "questionTr": "İnsanların yaptıkları ile hidayet ve sapma bildirimleri nasıl ilişkilidir?",
+      "summaryTr": "Belirli grupların tercihlerinin karşılığını, insanın başkasında hidayeti gerçekleştirme gücünün sınırından ayrı inceler.",
+      "mainVerseIds": [
+        "4:88",
+        "61:5",
+        "28:56"
+      ],
+      "searchTermsTr": [
+        "hidayet",
+        "tercih",
+        "sapma",
+        "sorumluluk"
+      ]
+    },
+    {
+      "id": "nisa-hostile-intent",
+      "titleTr": "Hasım grubun inanç değiştirme isteği",
+      "questionTr": "Belirli hasımların inkâra döndürme arzusu hangi davranış bağlamında anlatılır?",
+      "summaryTr": "İnkârı arzu eden belirli aktörleri izler; farklı inanç mensuplarının hepsine aynı niyeti yüklemez.",
+      "mainVerseIds": [
+        "4:89",
+        "60:2"
+      ],
+      "searchTermsTr": [
+        "niyet",
+        "inkâr",
+        "hasım",
+        "düşmanlık"
+      ]
+    },
+    {
+      "id": "nisa-hijra-solidarity",
+      "titleTr": "Hicret ve dayanışmanın kapsamı",
+      "questionTr": "Hicret kaydı hangi velâyet ilişkisini sınırlar ve aktörler nasıl farklıdır?",
+      "summaryTr": "Hicret ve velâyet dilini karşılaştırırken hicret etmeyen müminleri, Nisâ’daki hasım grupla özdeşleştirmez.",
+      "mainVerseIds": [
+        "4:89",
+        "8:72"
+      ],
+      "searchTermsTr": [
+        "hicret",
+        "velayet",
+        "dayanışma",
+        "göç"
+      ]
+    },
+    {
+      "id": "nisa-pact-peace",
+      "titleTr": "Antlaşma, barış ve yetki sınırı",
+      "questionTr": "Antlaşma ve barış gösterilmesi, çatışma hükümlerinin kapsamını nasıl sınırlar?",
+      "summaryTr": "Nisâ’daki açık istisnaları, yardım ve barış bağlamlarının şartlarıyla karşılaştırır; farklı vakalardan otomatik savaş yetkisi çıkarmaz.",
+      "mainVerseIds": [
+        "4:89",
+        "4:90",
+        "4:91",
+        "8:61",
+        "8:72",
+        "9:4"
+      ],
+      "searchTermsTr": [
+        "antlaşma",
+        "barış",
+        "istisna",
+        "tarafsızlık",
+        "savaş",
+        "yetki"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "nisa-a-4-87-unity",
+      "verseId": "4:87",
+      "familyIds": [
+        "nisa-gathering"
+      ],
+      "statementTr": "Allah’tan başka ilâh bulunmadığı bildirilir.",
+      "patternAr": "الله لا اله الا هو",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "exclusive_divinity",
+        "labelTr": "Ulûhiyetin yalnız Allah’a ait olması"
+      },
+      "patient": {
+        "id": "divinity",
+        "labelTr": "Ulûhiyet"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu hasr, ayetin toplama ve söz doğruluğu bildirimleriyle birlikte yer alır; tek başına kişiler hakkında hüküm vermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/580/87-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-87-gather",
+      "verseId": "4:87",
+      "familyIds": [
+        "nisa-gathering"
+      ],
+      "statementTr": "Muhatapların şüphe bulunmayan kıyamet gününde mutlaka toplanacağı bildirilir.",
+      "patternAr": "لَيَجْمَعَنَّكُمْ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ لَا رَيْبَ فِيهِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "gather_at_resurrection",
+        "labelTr": "Kıyamette toplama"
+      },
+      "patient": {
+        "id": "addressed_humans",
+        "labelTr": "Hitabın muhatapları"
+      },
+      "polarity": "positive",
+      "modality": "emphatic_future_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Geleceğe ilişkin ilâhî bildirimdir; bütün insanî toplama fiilleri aynı olay olarak birleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/580/87-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-87-true-speech",
+      "verseId": "4:87",
+      "familyIds": [
+        "nisa-gathering"
+      ],
+      "statementTr": "Allah’ın sözünden daha doğru bir söz bulunmadığı soru biçimiyle vurgulanır.",
+      "patternAr": "ومن اصدق من الله حديثا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "divine_speech_truth",
+        "labelTr": "İlâhî sözün doğruluğu"
+      },
+      "patient": {
+        "id": "divine_report",
+        "labelTr": "İlâhî haber"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hadîs burada söz veya haber anlamındadır; sonradan oluşan hadis külliyatının her kaydıyla özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/580/87-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-88-divided",
+      "verseId": "4:88",
+      "familyIds": [
+        "nisa-choice-guidance"
+      ],
+      "statementTr": "Muhatapların belirtilen münafıklar hakkında iki gruba ayrılması sorgulanır.",
+      "patternAr": "فَمَا لَكُمْ فِى ٱلْمُنَٰفِقِينَ فِئَتَيْنِ",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "divide_over_group_assessment",
+        "labelTr": "Belirtilen gruba ilişkin değerlendirmede ikiye ayrılma"
+      },
+      "patient": {
+        "id": "specified_hypocrites",
+        "labelTr": "Pasajda söz konusu edilen münafıklar"
+      },
+      "polarity": "positive",
+      "modality": "reproachful_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:89",
+        "4:90",
+        "4:91"
+      ],
+      "scopeTr": "Fieteyn niteliği muhatapların ayrılığını anlatır; iki ayrı münafık sınıfını otomatik tanımlamaz.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu, Uhud’dan dönenler ile Mekke’de kalan bir grup hakkındaki açıklamaları tartışır; kesin tarihî grup kimliği atanmamıştır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-88-earned-reversal",
+      "verseId": "4:88",
+      "familyIds": [
+        "nisa-choice-guidance"
+      ],
+      "statementTr": "Belirtilen grubun geri çevrilmesi kendi yaptıklarıyla gerekçelendirilir.",
+      "patternAr": "والله اركسهم بما كسبوا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "reversal_for_deeds",
+        "labelTr": "Yapılanlarla gerekçelendirilen geri çevrilme"
+      },
+      "patient": {
+        "id": "specified_hypocrites",
+        "labelTr": "Pasajda belirtilen grup"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:89"
+      ],
+      "scopeTr": "Bimâ kesebû gerekçesi korunur; insanın tercihini yok sayan nedensiz bir sınıflandırma değildir.",
+      "interpretationNotesTr": [
+        "Bimâ kesebû bir gerekçe ifadesidir; gramatik şart cümlesi olarak etiketlenmemiştir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-88-guidance-limit",
+      "verseId": "4:88",
+      "familyIds": [
+        "nisa-choice-guidance",
+        "nar-prayer-guidance"
+      ],
+      "statementTr": "Muhatapların Allah’ın saptırdığı belirtilen grubu kendi güçleriyle hidayete erdirme beklentisi sorgulanır.",
+      "patternAr": "اتريدون ان تهدوا من اضل الله",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "seek_control_of_anothers_guidance",
+        "labelTr": "Başkasının hidayetini kendi gücüyle gerçekleştirmeyi isteme"
+      },
+      "patient": {
+        "id": "specified_reversed_group",
+        "labelTr": "Allah’ın saptırdığı belirtilen grup"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:89"
+      ],
+      "scopeTr": "Önceki fiil-gerekçe cümlesinden koparılmaz; tebliğin gereksiz olduğu veya herkesin iç durumunun bilindiği sonucu çıkarılmaz.",
+      "interpretationNotesTr": [
+        "Hidayeti anlatma ile başka birinde hidayeti gerçekleştirme gücü aynı yüklem değildir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Kasas-suresi/3308/56-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-89-desired-disbelief",
+      "verseId": "4:89",
+      "familyIds": [
+        "nisa-hostile-intent"
+      ],
+      "statementTr": "Belirtilen grup, muhatapların kendileri gibi inkâr etmesini ve aynı durumda olmasını ister.",
+      "patternAr": "ودوا لو تكفرون كما كفروا فتكونون سواء",
+      "actor": {
+        "id": "specified_hostile_group",
+        "labelTr": "Önceki ayette ele alınan grup",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "wish_others_disbelief",
+        "labelTr": "Karşı tarafın inkârını isteme"
+      },
+      "patient": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları"
+      },
+      "polarity": "positive",
+      "modality": "reported_desire",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:88"
+      ],
+      "scopeTr": "Bu arzu belirli aktörlere yüklenir; bütün farklı inanç mensuplarına genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-89-hijra-walaya",
+      "verseId": "4:89",
+      "familyIds": [
+        "nisa-hijra-solidarity"
+      ],
+      "statementTr": "Belirtilen gruptan velî edinme, Allah yolunda hicret etmelerine kadar yasaklanır.",
+      "patternAr": "فلا تتخذوا منهم اولياء حتى يهاجروا في سبيل الله",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "establish_walaya_before_hijra",
+        "labelTr": "Belirtilen grupla hicret öncesinde velâyet bağı kurma"
+      },
+      "patient": {
+        "id": "specified_hostile_group",
+        "labelTr": "Pasajdaki belirli grup"
+      },
+      "polarity": "negative",
+      "modality": "prohibition_until_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Sınırlamanın bitiş kaydı: Allah yolunda hicret etmeleri",
+          "patternAr": "حتى يهاجروا في سبيل الله"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:88",
+        "4:90"
+      ],
+      "scopeTr": "Hicret kaydı bu grubun velâyet ilişkisini sınırlar; hicret etmeyen her kişinin inancı hakkında hüküm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-89-bounded-combat",
+      "verseId": "4:89",
+      "familyIds": [
+        "nisa-pact-peace"
+      ],
+      "statementTr": "Pasajdaki grubun yüz çevirmesi halinde yakalama ve öldürme buyruğu, sonraki ayetin açık istisnalarıyla sınırlı verilir.",
+      "patternAr": "فان تولوا فخذوهم واقتلوهم حيث وجدتموهم",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "combat_against_specified_hostiles",
+        "labelTr": "Belirli hasımlara yönelik şartlı savaş buyruğu"
+      },
+      "patient": {
+        "id": "specified_hostile_group",
+        "labelTr": "Önceki ayette ve bu ayette tarif edilen hasım grup"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Pasajdaki grubun yüz çevirmesi",
+          "patternAr": "فان تولوا"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Antlaşmalı topluluğa bağlı olanlar veya iki tarafla da savaşmak istemeyenler",
+          "patternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ",
+          "verseId": "4:90"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:88",
+        "4:90",
+        "4:91",
+        "4:94"
+      ],
+      "scopeTr": "Savaş bağlamındaki belirli gruba ilişkindir. Antlaşmaya bağlı ve tarafsız gruplar 4:90 ile dışarıda tutulur; inanç farklılığından genel veya kişisel şiddet yetkisi türetilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-90-exempt-groups",
+      "verseId": "4:90",
+      "familyIds": [
+        "nisa-pact-peace",
+        "eth-justice",
+        "eth-trust"
+      ],
+      "statementTr": "Antlaşmalı topluluğa bağlı olanlar veya iki tarafla savaşmayı istemeyerek gelenler önceki savaş buyruğunun kapsamından çıkarılır.",
+      "patternAr": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ",
+      "actor": {
+        "id": "divine_legislation",
+        "labelTr": "İlâhî hüküm",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "exclude_pact_and_neutral_groups",
+        "labelTr": "Antlaşma ve tarafsızlık istisnası"
+      },
+      "patient": {
+        "id": "pact_connected_or_neutral_groups",
+        "labelTr": "Antlaşmaya bağlı veya iki tarafa da savaşmayan gruplar"
+      },
+      "polarity": "positive",
+      "modality": "explicit_exception",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:89"
+      ],
+      "scopeTr": "İllâ, 4:89’daki hükmün kapsamını daraltır. Ev ile bağlanan iki istisna alternatif olarak korunur; tek bir birleşik şartmış gibi yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-90-neutrality",
+      "verseId": "4:90",
+      "familyIds": [
+        "nisa-pact-peace"
+      ],
+      "statementTr": "Ne muhataplarla ne de kendi kavmiyle savaşmayı istemeyerek gelen grup da istisna kapsamındadır.",
+      "patternAr": "أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَٰتِلُوكُمْ أَوْ يُقَٰتِلُوا۟ قَوْمَهُمْ",
+      "actor": {
+        "id": "neutral_arrivals",
+        "labelTr": "Tarafsız biçimde gelen grup",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "arrive_unwilling_to_fight_either_side",
+        "labelTr": "İki tarafla da savaşmak istemeyerek gelme"
+      },
+      "patient": {
+        "id": "both_parties",
+        "labelTr": "Muhataplar ve gelenlerin kendi kavmi"
+      },
+      "polarity": "positive",
+      "modality": "exception_description",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:89"
+      ],
+      "scopeTr": "Bu bir savaşmama tasviridir; iki tarafta güven arayan her aktörün davranışıyla eşit sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-90-no-authority",
+      "verseId": "4:90",
+      "familyIds": [
+        "nisa-pact-peace",
+        "eth-justice"
+      ],
+      "statementTr": "Çekilen, savaşmayan ve barış gösterenlere karşı muhataplara saldırı yolu verilmediği bildirilir.",
+      "patternAr": "فما جعل الله لكم عليهم سبيلا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "grant_attack_authority",
+        "labelTr": "Belirtilen gruba karşı saldırı yolu verme"
+      },
+      "patient": {
+        "id": "nonbelligerent_peace_offering_group",
+        "labelTr": "Çekilen, savaşmayan ve barış bildiren grup"
+      },
+      "polarity": "negative",
+      "modality": "conditional_denial_of_authority",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Çekilmeleri, savaşmamaları ve barış göstermeleri",
+          "patternAr": "فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:89",
+        "4:91"
+      ],
+      "scopeTr": "Çekilme, savaşmama ve barış koşulları birlikte saklanır. Bu koşulların bilinmemesi veya tek başına yokluğu karşıt bir yetkiyi ispatlamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-91-dual-security",
+      "verseId": "4:91",
+      "familyIds": [
+        "nisa-pact-peace"
+      ],
+      "statementTr": "Başka bir grubun hem muhataplardan hem kendi topluluğundan güvende olmak istediği bildirilir.",
+      "patternAr": "ستجدون اخرين يريدون ان يامنوكم ويامنوا قومهم",
+      "actor": {
+        "id": "another_group",
+        "labelTr": "Başka bir grup",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "desire_security_from_both",
+        "labelTr": "İki tarafta güvende olma isteği"
+      },
+      "patient": {
+        "id": "both_parties",
+        "labelTr": "Muhataplar ve kendi topluluğu"
+      },
+      "polarity": "positive",
+      "modality": "reported_desire",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:90"
+      ],
+      "scopeTr": "Âharîn önceki grubun kimliğini aynen sürdürmez; güven arama isteği tek başına suç veya saldırı şartı olarak kodlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-91-repeated-fitna",
+      "verseId": "4:91",
+      "familyIds": [
+        "nisa-choice-guidance",
+        "nisa-pact-peace"
+      ],
+      "statementTr": "Bu diğer grubun fitneye geri yöneltildikçe yeniden içine döndüğü bildirilir.",
+      "patternAr": "كل ما ردوا الى الفتنة اركسوا فيها",
+      "actor": {
+        "id": "another_group",
+        "labelTr": "Bu ayette anlatılan başka grup",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "repeated_return_into_fitna",
+        "labelTr": "Fitneye tekrarlanan dönüş"
+      },
+      "patient": {
+        "id": "fitna_in_context",
+        "labelTr": "Pasajdaki fitne durumu"
+      },
+      "polarity": "positive",
+      "modality": "recurrent_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Fitneye tekrar yöneltilmeleri",
+          "patternAr": "كل ما ردوا الى الفتنة"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:88",
+        "4:90"
+      ],
+      "scopeTr": "Edilgen fiillerin belirtilmeyen faili doldurulmaz. Fitne kelimesinin her ayetteki anlamı aynılaştırılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-4-91-bounded-combat",
+      "verseId": "4:91",
+      "familyIds": [
+        "nisa-pact-peace",
+        "eth-justice",
+        "eth-knowledge"
+      ],
+      "statementTr": "Bu başka grup çekilmez, barış göstermez ve ellerini çekmezse belirtilen savaş buyruğu uygulanabilir olarak sunulur.",
+      "patternAr": "فخذوهم واقتلوهم حيث ثقفتموهم",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "combat_under_specified_failure",
+        "labelTr": "Çekilmeyen saldırgan gruba ilişkin şartlı savaş buyruğu"
+      },
+      "patient": {
+        "id": "another_harmful_group",
+        "labelTr": "Bu ayette tasvir edilen başka grup"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Çekilmeme, barış göstermeme ve ellerini çekmeme şart kümesi",
+          "patternAr": "فان لم يعتزلوكم ويلقوا اليكم السلم ويكفوا ايديهم"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "labelTr": "Söz konusu gruba karşı belirtilen açık yetki",
+          "patternAr": "وَأُو۟لَٰٓئِكُمْ جَعَلْنَا لَكُمْ عَلَيْهِمْ سُلْطَٰنًا مُّبِينًا"
+        }
+      ],
+      "contextVerseIds": [
+        "4:90",
+        "4:94"
+      ],
+      "scopeTr": "Olumsuzluk bağlı fiillerle birlikte tutulur. 4:90’ın basit mantıksal tersi değildir; bilinmeyen niyetten, inanç farkından veya güven arzusundan yetki çıkarılmaz.",
+      "interpretationNotesTr": [
+        "Diyanet bu grubu sulha yanaşmadığı ve zarar verdiği sürece savaşanlar gibi değerlendirir. Kişinin kalbini bilme iddiası üretilmez."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-3-9-gather-prayer",
+      "verseId": "3:9",
+      "familyIds": [
+        "nisa-gathering"
+      ],
+      "statementTr": "Dua edenler, Allah’ın insanları şüphe olmayan bir günde toplayacağını ikrar eder.",
+      "patternAr": "ربنا انك جامع الناس ليوم لا ريب فيه",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "gather_at_resurrection",
+        "labelTr": "Şüphe bulunmayan günde toplama"
+      },
+      "patient": {
+        "id": "humanity",
+        "labelTr": "İnsanlar"
+      },
+      "polarity": "positive",
+      "modality": "prayer_assertion",
+      "speaker": {
+        "id": "believers_praying",
+        "labelTr": "Dua eden müminler",
+        "resolution": "editorial_context"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "3:7",
+        "3:8"
+      ],
+      "scopeTr": "Duanın Allah’a ilişkin ikrarıdır; ilâhî anlatıcı sözüyle konuşmacısı birleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=3"
+      ]
+    },
+    {
+      "id": "nisa-a-6-12-gather",
+      "verseId": "6:12",
+      "familyIds": [
+        "nisa-gathering"
+      ],
+      "statementTr": "Allah’ın muhatapları şüphe bulunmayan kıyamet gününde mutlaka toplayacağı bildirilir.",
+      "patternAr": "لَيَجْمَعَنَّكُمْ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ لَا رَيْبَ فِيهِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "gather_at_resurrection",
+        "labelTr": "Kıyamet gününde toplama"
+      },
+      "patient": {
+        "id": "addressed_humans",
+        "labelTr": "Hitabın muhatapları"
+      },
+      "polarity": "positive",
+      "modality": "emphatic_future_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayetin mülkiyet ve rahmet açıklaması bu bildirimden ayrı bağlam katmanıdır; 4:87 ile bütün ayet özdeşliği kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "nisa-a-4-122-true-promise",
+      "verseId": "4:122",
+      "familyIds": [
+        "nisa-gathering"
+      ],
+      "statementTr": "Allah’ın vaadinin gerçekliği ve sözünün doğruluğu, cennet vaadi bağlamında vurgulanır.",
+      "patternAr": "وعد الله حقا ومن اصدق من الله قيلا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "divine_promise_truth",
+        "labelTr": "İlâhî vaadin doğruluğu"
+      },
+      "patient": {
+        "id": "promise_of_gardens",
+        "labelTr": "İman edip salih amel işleyenlere yönelik vaat"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Cennet vaadinin muhatapları iman edip salih amel işleyenlerdir",
+          "patternAr": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu önermenin konusu vaadin doğruluğudur; cennet vaadinin iman ve salih amel kaydı metindeki yerinde korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "nisa-a-61-5-consequent-deviation",
+      "verseId": "61:5",
+      "familyIds": [
+        "nisa-choice-guidance"
+      ],
+      "statementTr": "Mûsâ’nın kavmi sapınca Allah’ın da onların kalplerini saptırdığı bildirilir.",
+      "patternAr": "فلما زاغوا ازاغ الله قلوبهم",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "deviation_as_response",
+        "labelTr": "Sapma sonrasında kalplerin saptırılması"
+      },
+      "patient": {
+        "id": "hearts_of_moses_people",
+        "labelTr": "Mûsâ’nın kavminden belirtilenlerin kalpleri"
+      },
+      "polarity": "positive",
+      "modality": "conditional_narrative_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Önce kendilerinin sapması",
+          "patternAr": "فلما زاغوا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Mûsâ’nın kavmine ilişkin ayrı kıssadır. Aynı nedensel yapı aynı tarihî grup veya bütün bireyler için dışarıdan teşhis yetkisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "nisa-a-60-2-desired-disbelief",
+      "verseId": "60:2",
+      "familyIds": [
+        "nisa-hostile-intent"
+      ],
+      "statementTr": "Söz konusu düşmanların muhatapların inkâr etmesini istedikleri belirtilir.",
+      "patternAr": "وودوا لو تكفرون",
+      "actor": {
+        "id": "specified_enemies",
+        "labelTr": "Bağlamdaki belirli düşmanlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "wish_others_disbelief",
+        "labelTr": "Muhatapların inkârını isteme"
+      },
+      "patient": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları"
+      },
+      "polarity": "positive",
+      "modality": "reported_desire",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "60:1",
+        "60:8",
+        "60:9"
+      ],
+      "scopeTr": "Ayetin fiilî ve sözlü düşmanlık tasviriyle birlikte okunur; bütün başka inanç sahiplerine niyet atanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/M%C3%BCmtehine-suresi/5151/1-3-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-8-72-hijra-walaya",
+      "verseId": "8:72",
+      "familyIds": [
+        "nisa-hijra-solidarity"
+      ],
+      "statementTr": "İman etmiş fakat hicret etmemiş kişilerle belirtilen velâyet ilişkisi hicrete kadar sınırlandırılır.",
+      "patternAr": "وَٱلَّذِينَ ءَامَنُوا۟ وَلَمْ يُهَاجِرُوا۟ مَا لَكُم مِّن وَلَٰيَتِهِم مِّن شَىْءٍ حَتَّىٰ يُهَاجِرُوا۟",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "establish_walaya_before_hijra",
+        "labelTr": "Belirtilen grupla hicret öncesinde velâyet bağı kurma"
+      },
+      "patient": {
+        "id": "nonmigrant_believers",
+        "labelTr": "İman etmiş fakat hicret etmemiş kişiler"
+      },
+      "polarity": "negative",
+      "modality": "restriction_until_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Velâyet sınırlamasının bitiş kaydı: hicret etmeleri",
+          "patternAr": "حتى يهاجروا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayet bu kişilerin imanını açıkça tanır. Hicret etmemeyi inkârla eşitlemez; devamındaki din için yardım ve antlaşma sınırı ayrı saklanır.",
+      "interpretationNotesTr": [
+        "Devamındaki yardım yükümlülüğü, ayrı bir şartlı önerme olarak kaydedilir; burada istisna edatı bulunmadığından o cümle bu önermenin gramatik istisnası sayılmamıştır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-70/kuran-yolu-meali-5"
+      ]
+    },
+    {
+      "id": "nisa-a-8-72-pact-limits-help",
+      "verseId": "8:72",
+      "familyIds": [
+        "nisa-pact-peace",
+        "eth-trust"
+      ],
+      "statementTr": "Din için yardım talebine verilen cevap, arada antlaşma bulunan topluluğa karşı olmama istisnasıyla sınırlandırılır.",
+      "patternAr": "وَإِنِ ٱسْتَنصَرُوكُمْ فِى ٱلدِّينِ فَعَلَيْكُمُ ٱلنَّصْرُ إِلَّا عَلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "honour_pact_in_requested_aid",
+        "labelTr": "Yardım talebini antlaşma ile sınırlama"
+      },
+      "patient": {
+        "id": "nonmigrant_believers_requesting_help",
+        "labelTr": "Din için yardım isteyen hicret etmemiş müminler"
+      },
+      "polarity": "positive",
+      "modality": "conditional_obligation_with_exception",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Din konusunda yardım istemeleri",
+          "patternAr": "وان استنصروكم في الدين"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Aralarında antlaşma bulunan topluluğa karşı olmaması",
+          "patternAr": "إِلَّا عَلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَٰقٌ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yardımın kapsamı ile antlaşma yükümlülüğü birlikte korunur; din birliği her antlaşmayı hükümsüzleştiren otomatik yetki değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-70/kuran-yolu-meali-5"
+      ]
+    },
+    {
+      "id": "nisa-a-8-61-peace-response",
+      "verseId": "8:61",
+      "familyIds": [
+        "nisa-pact-peace"
+      ],
+      "statementTr": "Karşı taraf barışa yönelirse muhatabın da barışa yönelmesi istenir.",
+      "patternAr": "وان جنحوا للسلم فاجنح لها",
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Tekil hitabın muhatabı",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "reciprocate_peace_inclination",
+        "labelTr": "Barış yönelişine karşılık verme"
+      },
+      "patient": {
+        "id": "peace_inclination",
+        "labelTr": "Karşı tarafın barış yönelişi"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Karşı tarafın barışa yönelmesi",
+          "patternAr": "وان جنحوا للسلم"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:60",
+        "8:62"
+      ],
+      "scopeTr": "Barış şartına bağlı hitaptır; savaş ve barış ayetlerinin neshi hakkında tefsirdeki görüş ayrılıkları yok sayılmaz.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu nesih iddiasını ve bunu kabul etmeyen yorumları birlikte aktarır; model nesih hükmü atamaz."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1221/61-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-a-2-190-combat-bound",
+      "verseId": "2:190",
+      "familyIds": [
+        "eth-justice",
+        "nisa-pact-peace"
+      ],
+      "statementTr": "Savaşma buyruğu savaşanlara yönelik verilir ve haddi aşmak yasaklanır.",
+      "patternAr": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟",
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın muhatapları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "combat_without_transgression",
+        "labelTr": "Savaşanlara karşı haddi aşmadan savaşma"
+      },
+      "patient": {
+        "id": "combatants_against_addressees",
+        "labelTr": "Muhataplarla savaşanlar"
+      },
+      "polarity": "positive",
+      "modality": "bounded_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Hedef kapsamının muhataplarla savaşan kişiler olması",
+          "patternAr": "ٱلَّذِينَ يُقَٰتِلُونَكُمْ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "2:191",
+        "2:192",
+        "2:193"
+      ],
+      "scopeTr": "Savaşan aktör ve taşkınlık yasağı korunur. Bu ayet diğer özel vakaların şartlarını veya güvence istisnalarını kaldırmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "nisa-a-gather-prayer",
+      "from": "nisa-a-4-87-gather",
+      "to": "nisa-a-3-9-gather-prayer",
+      "type": "reformulated_by",
+      "familyId": "nisa-gathering",
+      "bridgeTr": "Kıyamette şüphesiz toplama bildirimi, müminlerin aynı geleceği dua içinde ikrar etmesiyle karşılaştırılır.",
+      "contributionTr": "Aynı inanç önermesinin bildirimden dua söylemine geçişi görünür.",
+      "differenceTr": "4:87 ilâhî bildirim; 3:9 dua eden müminlerin Allah’a hitabıdır.",
+      "scopeTr": "İki cümlenin içerik yakınlığı konuşmacı ve söz edimi ayrımını silmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/580/87-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=3"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-gather-mercy-context",
+      "from": "nisa-a-4-87-gather",
+      "to": "nisa-a-6-12-gather",
+      "type": "reformulated_by",
+      "familyId": "nisa-gathering",
+      "bridgeTr": "Her iki ayet muhatapların şüphe bulunmayan kıyamet gününde mutlaka toplanacağını bildirir.",
+      "contributionTr": "Tekrarlanan önerme, iki farklı çevre cümlenin anlam katkısını karşılaştırmaya imkân verir.",
+      "differenceTr": "4:87 sözün doğruluğunu; 6:12 mülkiyet ve rahmeti çevre bağlamına taşır.",
+      "scopeTr": "Aynı toplama cümlesi iki ayetin bütün anlamlarının eşitliği değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/580/87-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-true-speech-promise",
+      "from": "nisa-a-4-87-true-speech",
+      "to": "nisa-a-4-122-true-promise",
+      "type": "complemented_by",
+      "familyId": "nisa-gathering",
+      "bridgeTr": "İlâhî sözün doğruluğu, cennet vaadinin doğruluğunda yeniden vurgulanır.",
+      "contributionTr": "Güvenilir söz ilkesinin iki farklı gelecek bildirimiyle ilişkisi okunur.",
+      "differenceTr": "4:87 kıyamette toplama; 4:122 iman ve salih amel sahiplerine yönelik cennet vaadi bağlamındadır.",
+      "scopeTr": "Cennet vaadinin şartları bütün toplananların aynı sonuca varacağı şeklinde genişletilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/580/87-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-deeds-response",
+      "from": "nisa-a-4-88-earned-reversal",
+      "to": "nisa-a-61-5-consequent-deviation",
+      "type": "complemented_by",
+      "familyId": "nisa-choice-guidance",
+      "bridgeTr": "Kendi yaptıklarıyla gerekçelendirilen geri çevrilme, Mûsâ’nın kavminin sapmasının ardından anlatılan kalbî sapmayla karşılaştırılır.",
+      "contributionTr": "İlâhî karşılık anlatılırken insanın önceki tutumunun nasıl korunduğu görünür.",
+      "differenceTr": "4:88 belirtilen münafıklar; 61:5 Mûsâ’nın kavmi bağlamındadır.",
+      "scopeTr": "Benzer fiil-karşılık yapısı aynı aktör veya bütün bireylerin iç durumuna ilişkin teşhis değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-guidance-human-limit",
+      "from": "nisa-a-4-88-guidance-limit",
+      "to": "nar-28-56-not-compel-guidance",
+      "type": "complemented_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Başkasını hidayete erdirme beklentisinin sınırı, Peygamber’in sevdiği kişide bunu kendi gücüyle gerçekleştiremeyişiyle birlikte okunur.",
+      "contributionTr": "İstemek ve tebliğ etmek ile sonucu kontrol etmek ayrılır.",
+      "differenceTr": "4:88 belirli grup hakkında muhatapları sorgular; 28:56 Peygamber’e tekil hitaptır.",
+      "scopeTr": "Hidayeti kontrol edememek, çağrının gereksizliği veya insanın tercihinin yokluğu anlamına getirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Kasas-suresi/3308/56-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-hostile-wish",
+      "from": "nisa-a-4-89-desired-disbelief",
+      "to": "nisa-a-60-2-desired-disbelief",
+      "type": "reformulated_by",
+      "familyId": "nisa-hostile-intent",
+      "bridgeTr": "Belirtilen hasımların muhatapların inkârını istemesi iki ayette açıkça ifade edilir.",
+      "contributionTr": "Arzu edilen inanç değişikliğinin her ayette hangi aktör ve fiilî ilişki içinde yer aldığı karşılaştırılır.",
+      "differenceTr": "4:89 eşit duruma gelme arzusunu; 60:2 düşmanlığın el ve dil ile açığa vurulmasını da anlatır.",
+      "scopeTr": "Önerme yalnız ayetlerin tanımladığı hasımlara aittir; farklı inanç mensuplarının hepsine taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/M%C3%BCmtehine-suresi/5151/1-3-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-hijra-walaya-difference",
+      "from": "nisa-a-4-89-hijra-walaya",
+      "to": "nisa-a-8-72-hijra-walaya",
+      "type": "contrasted_with",
+      "familyId": "nisa-hijra-solidarity",
+      "bridgeTr": "İki ayette hicrete kadar velâyet sınırı vardır; buna rağmen sınırın uygulandığı aktörlerin inanç nitelemesi farklıdır.",
+      "contributionTr": "Aynı hicret kaydından aynı iman statüsü türetmenin yanlışlığı açık örnekle görülebilir.",
+      "differenceTr": "8:72 hicret etmeyenleri iman etmiş kişiler diye niteler; 4:89 önceki ayette ele alınan hasım grubu sürdürür.",
+      "scopeTr": "Hicret etmeyen müminleri 4:89’daki gruba eşitleyen çıkarım yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-70/kuran-yolu-meali-5"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-combat-explicit-exception",
+      "from": "nisa-a-4-89-bounded-combat",
+      "to": "nisa-a-4-90-exempt-groups",
+      "type": "conditioned_by",
+      "familyId": "nisa-pact-peace",
+      "bridgeTr": "4:90’daki açık istisna, 4:89’daki şartlı savaş buyruğunun muhatap kapsamını daraltır.",
+      "contributionTr": "Buyruk ile korunan antlaşmalı ve tarafsız gruplar aynı okuma içinde kalır.",
+      "differenceTr": "4:89 belirli grubun yüz çevirmesi halini; 4:90 iki istisna grubunu düzenler.",
+      "scopeTr": "Bu bağ sadece konu benzerliği değildir; illâ ile kurulan metinsel kapsam bağıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/581/88-89-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu 4:90’da antlaşmaya bağlı topluluklar ile tarafsızları açıklamaktadır; kenar editoryal veri kaydıdır."
+    },
+    {
+      "id": "nisa-a-pact-unbroken-term",
+      "from": "nisa-a-4-90-exempt-groups",
+      "to": "eth-9-4-unbroken-pact",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Antlaşmaya bağlı topluluğun korunması, yükümlülüğü bozmayan tarafın antlaşma süresinin tamamlanmasıyla birlikte okunur.",
+      "contributionTr": "Antlaşmanın hem dolaylı taraflar hem süre bakımından çatışma yetkisini sınırlandırması görünür.",
+      "differenceTr": "4:90 antlaşmalı topluluğa katılanları; 9:4 ahdi eksiltmeyen ve aleyhe destek vermeyen tarafları konu eder.",
+      "scopeTr": "Tarafsızlık istisnası ile antlaşma süresini koruma ayrı kurumlardır; tek ve sınırsız kural yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-pact-aid-boundary",
+      "from": "nisa-a-4-90-exempt-groups",
+      "to": "nisa-a-8-72-pact-limits-help",
+      "type": "complemented_by",
+      "familyId": "nisa-pact-peace",
+      "bridgeTr": "Antlaşma, hem doğrudan saldırıyı hem de yardım talebi üzerine girişilecek çatışmayı sınırlar.",
+      "contributionTr": "Dinî dayanışma talebi karşısında da mevcut antlaşmanın hesaba katıldığı görülür.",
+      "differenceTr": "4:90 istisna kapsamındaki topluluğu; 8:72 yardım isteyen hicret etmemiş müminlerin durumunu ele alır.",
+      "scopeTr": "Farklı yardım ve muamele senaryolarının tarafları birleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-70/kuran-yolu-meali-5"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-peace-positive-response",
+      "from": "nisa-a-4-90-no-authority",
+      "to": "nisa-a-8-61-peace-response",
+      "type": "complemented_by",
+      "familyId": "nisa-pact-peace",
+      "bridgeTr": "Barış gösteren ve savaşmayanlara saldırı yetkisinin bulunmaması, barışa yönelene olumlu karşılık buyruğuyla tamamlanır.",
+      "contributionTr": "Saldırıyı durdurma sınırı ile barışı kabul yönündeki davranış birlikte görünür.",
+      "differenceTr": "4:90 çekilme ve savaşmama şartlarını da sayar; 8:61 barışa yönelmeye karşılık vermeyi söyler.",
+      "scopeTr": "Tefsirde savaş-barış ve nesih hakkında farklı yorumlar vardır; tek bir otomatik hukuk hükmü üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1221/61-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-peace-kindness",
+      "from": "nisa-a-4-90-no-authority",
+      "to": "eth-60-8-kindness",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Savaşmayan ve barış gösterenlere saldırı yolunun kapalı olması, savaşmayanlara iyilik ve adaletin yasaklanmamasıyla birlikte okunur.",
+      "contributionTr": "Zarar vermeme sınırından olumlu ilişki ve hakkaniyet alanına geçiş görülebilir.",
+      "differenceTr": "4:90 çekilme ve barış şartını; 60:8 savaşmama ve yurttan çıkarmama şartını belirtir.",
+      "scopeTr": "Saldırmamak ve iyilik etmek ayrı yüklemlerdir; ayet kümelerinin birlikte anılması bire bir ilmî onay değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1264/29-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu, Tevbe 29 tefsirinde Nisâ 90–91 ile Mümtehine 8–9 kümelerini birlikte ele alır. Bu iki önerme arasındaki hizalama editoryaldir."
+    },
+    {
+      "id": "nisa-a-different-conduct-cases",
+      "from": "nisa-a-4-90-no-authority",
+      "to": "nisa-a-4-91-bounded-combat",
+      "type": "contrasted_with",
+      "familyId": "nisa-pact-peace",
+      "bridgeTr": "Çekilme ve barış gösterme ile çekilmeme ve zararı sürdürme farklı vaka ve sonuçlar olarak karşılaştırılır.",
+      "contributionTr": "Aktörlerin adından önce somut davranış ve şartların denetlenmesi gerektiği görünür.",
+      "differenceTr": "4:91 başkaları ifadesiyle ayrı grup açar; 4:90’daki grubun ters davranışı diye tanımlamaz.",
+      "scopeTr": "Şartların bilinmemesi karşıtının kanıtı değildir; 4:90’ın mantıksal tersi otomatik uygulanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/583/90-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-hostility-alliance-bound",
+      "from": "nisa-a-4-91-bounded-combat",
+      "to": "eth-60-9-alliance",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Süren zarar ve barış göstermeme şartları, fiilî savaş ve yurdundan çıkarmanın destek bağlılığını sınırlandırmasıyla birlikte incelenir.",
+      "contributionTr": "Düşmanlık nitelemesinde somut davranışın rolü, farklı sonuçlar korunarak görünür.",
+      "differenceTr": "4:91 savaş yetkisini; 60:9 savaşan ve çıkaranlarla velâyet bağını sınırlar.",
+      "scopeTr": "60:9’un velâyet yasağından öldürme emri türetilemez; sonuç yüklemleri ayrıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1264/29-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu, Tevbe 29 tefsirinde Nisâ 90–91 ile Mümtehine 8–9 kümelerini birlikte ele alır; bire bir önerme köprüsü editoryaldir."
+    },
+    {
+      "id": "nisa-a-combat-transgression-limit",
+      "from": "nisa-a-4-91-bounded-combat",
+      "to": "nisa-a-2-190-combat-bound",
+      "type": "conditioned_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Belirli saldırgan gruba ilişkin savaş buyruğu, savaşanlara yönelme ve haddi aşmama sınırıyla birlikte okunur.",
+      "contributionTr": "Savaş yetkisinin sınırsız davranış izni olmadığı, hedef ve davranış sınırı üzerinden açıklık kazanır.",
+      "differenceTr": "4:91 özel grubun çekilmeme şartlarını; 2:190 savaşan muhatap ve taşkınlık yasağını ifade eder.",
+      "scopeTr": "Genel sınır özel vakaların şartlarını ve güvence istisnalarını silmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    },
+    {
+      "id": "nisa-a-classification-verification",
+      "from": "nisa-a-4-91-bounded-combat",
+      "to": "eth-4-94-greeting",
+      "type": "conditioned_by",
+      "familyId": "eth-knowledge",
+      "bridgeTr": "Çatışmada belirli grubun tanımlanması, barış veya iman işareti gösteren kişinin beyanını çıkar uğruna reddetmeme sınırıyla birlikte okunur.",
+      "contributionTr": "Grup hakkındaki tasvirden karşılaşılan kişinin iç niyeti hakkında acele ve çıkarcı yargıya atlanması önlenir.",
+      "differenceTr": "4:91 davranışları tarif edilen grup; 4:94 seferde karşılaşılan kişi ve onun dışa vurduğu işarettir.",
+      "scopeTr": "İki ayette aynı kişi veya grup anlatıldığı varsayılmaz; epistemik sınır eklenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/584/91-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "4:89",
+      "toVerse": "60:8",
+      "forbiddenBasis": "unbounded_combat_from_religious_identity",
+      "reasonTr": "4:89’un belirli aktörü ve 4:90’ın antlaşma/tarafsızlık istisnaları silinerek bütün farklı inanç mensuplarına savaş hükmü verilemez."
+    },
+    {
+      "fromVerse": "4:89",
+      "toVerse": "8:72",
+      "forbiddenBasis": "same_hijra_condition_same_faith_status",
+      "reasonTr": "8:72 hicret etmeyenleri iman etmiş kişiler diye adlandırır; benzer hicret ve velâyet ifadesi 4:89’daki grupla aynı inanç statüsü oluşturmaz."
+    },
+    {
+      "fromVerse": "4:90",
+      "toVerse": "4:91",
+      "forbiddenBasis": "inverse_condition_automatic_permission",
+      "reasonTr": "4:91 başka bir grubu ve şart kümesini anlatır. 4:90’ın barış şartlarının bilinmemesi, karşıt savaş yetkisinin kanıtı değildir."
+    },
+    {
+      "fromVerse": "4:87",
+      "toVerse": "4:89",
+      "forbiddenBasis": "same_sura_transfer_speech_truth_to_human_classification",
+      "reasonTr": "4:87’deki ilâhî söz doğruluğu, insanların belirli bir kişinin iç inancını yanılmaz biçimde tespit edebileceği iddiasına aktarılmaz."
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "metadata": {
+    "schemaVersion": "2.0.0",
+    "createdAt": "2026-12-10T12:48:28.484Z",
+    "title": "Ayet Atlası v2 — kapsamı sınırlı kalite ölçümü",
+    "dataVersion": "2026.12.10.2",
+    "source": "Gerçek canonical data/relations.json; bellek içinde ek veri birleştirilmedi.",
+    "hashes": {
+      "corpus": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+      "relations": "b72d1c74885f1886801833241f1c48e4446b6c804d52b6e65a17f9ca9f19f2a3",
+      "engine": "95bb2cf0f42db9202200c489f63bb1d53176a32d9625012cbaf38f53f93c9e8d",
+      "fixtures": "eb4770ce1870a66eb6f798bbb521a43884abb67f21dcf5c00660fbc1f24d7670",
+      "baseline": "b7becc125291e656b620c1d737fc42bfaeeecc7d9aa0a626d2fd30780c3b795c"
+    },
+    "scope": "Yalnız belirtilen araştırma örneklerinde komşu varlığı, sıra, filtre, durum ve metin bütünlüğü kontrolleri. Korpus genelinde anlamsal doğruluk, ilmî onay veya tefsir doğruluğu oranı değildir."
+  },
+  "corpus": {
+    "verses": 6236,
+    "storedRelations": 115,
+    "sourceAttributed": 52,
+    "candidates": 63,
+    "diyanetRelations": 48
+  },
+  "fixtureSummary": {
+    "passed": 15,
+    "total": 15,
+    "metric": "Fikstürlerdeki otomatik olarak sınanabilen yüzey koşulları",
+    "uiGroupingEvaluated": false,
+    "scholarlyConsensusEvaluated": false
+  },
+  "fixtureResults": [
+    {
+      "id": "Q01",
+      "verseId": "6:82",
+      "lens": "tafsir",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "tafsir",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "31:13"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true,
+        "status": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "İlişki açıklamasının belirtilen karşılaştırma anlamını doğru vermesi ayrı içerik incelemesidir."
+      ],
+      "rationale": "Bilinen açık açıklama bağlantısı genel iman hitaplarının önünde olmalı; bütün zulüm kullanımlarına genelleme yapılmamalı."
+    },
+    {
+      "id": "Q02",
+      "verseId": "49:6",
+      "lens": "analytic",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "17:36"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Bilgiye dayanma ilişkisi görünmeli; ortak hitap formülü tek başına haber doğrulama ilişkisi sayılmamalı."
+    },
+    {
+      "id": "Q03",
+      "verseId": "94:5",
+      "lens": "analytic",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "94:6"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "İlişki açıklamasının belirtilen karşılaştırma anlamını doğru vermesi ayrı içerik incelemesidir."
+      ],
+      "rationale": "Sûredeki açık tekrar, elbette ve vardır gibi genel sözcüklerin önünde olmalı."
+    },
+    {
+      "id": "Q04",
+      "verseId": "4:135",
+      "lens": "analytic",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "16:90",
+        "5:8"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Şahitlik ve adaletin karşılaştırılabilir boyutları, genel hitap ve ayet kapanışı ortaklıklarına üstün gelmeli."
+    },
+    {
+      "id": "Q05",
+      "verseId": "2:183",
+      "lens": "combined",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "2:185"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Oruç pasajı görünür olmalı. 2:178 ile ortak yükümlülük formülü ayrı bir dilsel incelemede gösterilebilir; aynı konu veya hüküm diye sunulmamalı."
+    },
+    {
+      "id": "Q06",
+      "verseId": "2:45",
+      "lens": "analytic",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "2:153",
+        "29:45"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "İlişki açıklamasının belirtilen karşılaştırma anlamını doğru vermesi ayrı içerik incelemesidir."
+      ],
+      "rationale": "Mevcut editoryal ilişki ve açık ifade ortaklığı, daha zayıf sözcük eşleşmelerinin altında kaybolmamalı."
+    },
+    {
+      "id": "Q07",
+      "verseId": "2:261",
+      "lens": "combined",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "63:10",
+        "57:18",
+        "2:262"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "İnfakın karşılığına dair seçilmiş ilişki görünmeli; yalnız dilediğine/verir/bilendir dizisi grafı doldurmamalı."
+    },
+    {
+      "id": "Q08",
+      "verseId": "39:53",
+      "lens": "analytic",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "4:110",
+        "12:87"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Bağışlanma ve belirgin ümit ifadesi görülebilmeli; yaygın bağışlayan/esirgeyen kapanışı tek başına üstün sayılmamalı."
+    },
+    {
+      "id": "Q09",
+      "verseId": "55:13",
+      "lens": "expression",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "phrase",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "55:16",
+        "55:18",
+        "55:21",
+        "55:23",
+        "55:25",
+        "55:28"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "İlişki açıklamasının belirtilen karşılaştırma anlamını doğru vermesi ayrı içerik incelemesidir.",
+        "Tekrarların UI üzerinde gruplandırılması bu motor testinde ölçülmedi."
+      ],
+      "rationale": "Tekrarlanan ifade bir inceleme grubu olmalı; mealdeki küçük farklılıklar aynı Arapça tekrarların sırasını bozarak rastgele yıldız üretmemeli."
+    },
+    {
+      "id": "Q10",
+      "verseId": "2:255",
+      "lens": "expression",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "phrase",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "20:110",
+        "3:2"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "İlişki açıklamasının belirtilen karşılaştırma anlamını doğru vermesi ayrı içerik incelemesidir."
+      ],
+      "rationale": "Açık, ayırt edici ortak ifade korunmalı; bu metinsel gözlem tefsir atfına yükseltilmemeli."
+    },
+    {
+      "id": "Q11",
+      "verseId": "1:1",
+      "lens": "expression",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "phrase",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true,
+        "sourceTextUnchanged": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Kaynak dosyasının sûre başlarına eklediği besmele, içerikten gelmeyen sahte komşuluklar üretmemeli."
+    },
+    {
+      "id": "Q12",
+      "verseId": "112:1",
+      "lens": "combined",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "2:163"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Kısa bir ayette az fakat açıklanabilir bağlantı yeterlidir; altı komşuya tamamlamak için dolgu yapılmaz."
+    },
+    {
+      "id": "Q13",
+      "verseId": "2:184",
+      "lens": "context",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "analytic",
+        "analysisKind": "sequence",
+        "includeContext": true,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "2:183",
+        "2:185"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true,
+        "sequenceNotTafsir": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "İlişki açıklamasının belirtilen karşılaştırma anlamını doğru vermesi ayrı içerik incelemesidir."
+      ],
+      "rationale": "Metin sırası sağlam bir yapısal bilgidir; komşuluk tek başına tefsir açıklaması değildir."
+    },
+    {
+      "id": "Q14",
+      "verseId": "5:8",
+      "lens": "tafsir",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "tafsir",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [
+        "2:197",
+        "16:90",
+        "4:58",
+        "49:13",
+        "7:159",
+        "7:181"
+      ],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true,
+        "status": true,
+        "sourceDomain": true
+      },
+      "passed": true,
+      "manualConstraints": [],
+      "rationale": "Diyanet’in bu ayet tefsirindeki açık atıflar ayrı kaynak kayıtlarıyla görülebilmeli; her atfa açıklama veya aynı hüküm anlamı yüklenmez."
+    },
+    {
+      "id": "Q15",
+      "verseId": "49:6",
+      "lens": "tafsir",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "tafsir",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": true
+      },
+      "neighbors": [],
+      "checks": {
+        "requiredPeersPresent": true,
+        "rankLimit": true,
+        "excludedPeersAbsent": true,
+        "relativePriority": true
+      },
+      "passed": true,
+      "manualConstraints": [
+        "Kaynakların açık atıf taşıması Diyanet araştırma kaydıyla denetlenir; bu test yalnız filtre sonucunu kontrol eder."
+      ],
+      "rationale": "49:6–17:36 tema önerisi analitik görünümde değerlidir; açık Diyanet atfı doğrulanmadıkça Diyanet’in tefsir bağlantısı diye etiketlenmez."
+    }
+  ],
+  "curatedDefaultComparison": {
+    "metric": "Önceden seçilmiş kaynak/editoryal eşlerin ilk 6 komşu içinde bulunması",
+    "baselineFile": "/workspace/scratch/7808f5a69840/ayat-baseline-v1-neighbors.json",
+    "baselineRowsAvailable": 15,
+    "evaluatedRows": 8,
+    "baselineConfiguration": "v1 varsayılanı; ortak sözcük adayları açık, ayet katmanı, 6 komşu. Kaydedilmiş dosya yalnız komşu kimliklerini içerir.",
+    "afterOptions": {
+      "mode": "verses",
+      "limit": 6,
+      "includeCandidates": true,
+      "perspective": "all",
+      "analysisKind": "all",
+      "includeContext": false,
+      "includeAutomatic": false
+    },
+    "beforePassed": 1,
+    "afterPassed": 8,
+    "improved": 7,
+    "preservedPass": 1,
+    "regressed": 0,
+    "results": [
+      {
+        "id": "Q01",
+        "verseId": "6:82",
+        "requiredEditorialOrSourcePeers": [
+          "31:13"
+        ],
+        "beforeNeighbors": [
+          "31:13",
+          "49:15",
+          "9:18",
+          "8:74",
+          "4:152",
+          "98:7"
+        ],
+        "afterNeighbors": [
+          "31:13"
+        ],
+        "beforePassed": true,
+        "afterPassed": true,
+        "change": "preserved_pass"
+      },
+      {
+        "id": "Q02",
+        "verseId": "49:6",
+        "requiredEditorialOrSourcePeers": [
+          "17:36"
+        ],
+        "beforeNeighbors": [
+          "8:27",
+          "60:13",
+          "61:2",
+          "4:17",
+          "9:119",
+          "33:70"
+        ],
+        "afterNeighbors": [
+          "17:36"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved"
+      },
+      {
+        "id": "Q03",
+        "verseId": "94:5",
+        "requiredEditorialOrSourcePeers": [
+          "94:6"
+        ],
+        "beforeNeighbors": [
+          "9:63",
+          "33:5",
+          "65:7",
+          "39:34",
+          "79:26",
+          "65:4"
+        ],
+        "afterNeighbors": [
+          "94:6"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved"
+      },
+      {
+        "id": "Q04",
+        "verseId": "4:135",
+        "requiredEditorialOrSourcePeers": [
+          "5:8",
+          "16:90"
+        ],
+        "beforeNeighbors": [
+          "4:128",
+          "9:28",
+          "4:94",
+          "59:18",
+          "4:170",
+          "5:105"
+        ],
+        "afterNeighbors": [
+          "16:90",
+          "5:8"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved"
+      },
+      {
+        "id": "Q05",
+        "verseId": "2:183",
+        "requiredEditorialOrSourcePeers": [
+          "2:185"
+        ],
+        "beforeNeighbors": [
+          "2:178",
+          "2:21",
+          "5:1",
+          "2:187",
+          "3:130",
+          "8:45"
+        ],
+        "afterNeighbors": [
+          "2:185"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved"
+      },
+      {
+        "id": "Q06",
+        "verseId": "2:45",
+        "requiredEditorialOrSourcePeers": [
+          "2:153"
+        ],
+        "beforeNeighbors": [
+          "2:238",
+          "7:128",
+          "103:3",
+          "90:17",
+          "2:46",
+          "4:32"
+        ],
+        "afterNeighbors": [
+          "2:153",
+          "3:17",
+          "32:24",
+          "29:45"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved"
+      },
+      {
+        "id": "Q07",
+        "verseId": "2:261",
+        "requiredEditorialOrSourcePeers": [
+          "57:18"
+        ],
+        "beforeNeighbors": [
+          "29:62",
+          "2:247",
+          "42:12",
+          "3:73",
+          "5:54",
+          "2:265"
+        ],
+        "afterNeighbors": [
+          "63:10",
+          "57:18"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved"
+      },
+      {
+        "id": "Q08",
+        "verseId": "39:53",
+        "requiredEditorialOrSourcePeers": [
+          "4:110"
+        ],
+        "beforeNeighbors": [
+          "12:98",
+          "12:87",
+          "3:135",
+          "15:56",
+          "16:110",
+          "35:30"
+        ],
+        "afterNeighbors": [
+          "4:110"
+        ],
+        "beforePassed": false,
+        "afterPassed": true,
+        "change": "improved",
+        "note": "12:87 ortak ifade kontrolü otomatik modda ayrı ölçülür; varsayılan kapalı modda yalnız seçilmiş 4:110 ilişkisi aranır."
+      }
+    ]
+  },
+  "defaultFocusChecks": [
+    {
+      "verseId": "6:82",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "31:13"
+      ],
+      "uniqueNeighbors": 1,
+      "assertionRecords": 2,
+      "relationships": [
+        {
+          "id": "diyanet-v2-6-82-31-13",
+          "peer": "31:13",
+          "type": "explanation",
+          "family": "tafsir",
+          "analysisKind": null,
+          "status": "source_attributed",
+          "label": "Zulüm ifadesini ayetle açıklama",
+          "sourceRange": "6:82",
+          "targetRange": "31:13",
+          "scopeNote": "Kaynak bu ayetin tefsirinde hedef ayeti açıkça anar; ilişki bütün yorum gelenekleri için ortak hüküm sayılmaz."
+        },
+        {
+          "id": "source-6-82-31-13",
+          "peer": "31:13",
+          "type": "source_reference",
+          "family": "tafsir",
+          "analysisKind": null,
+          "status": "source_attributed",
+          "label": "Rivayette ayetle açıklama"
+        }
+      ]
+    },
+    {
+      "verseId": "3:102",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "2:197",
+        "64:16"
+      ],
+      "uniqueNeighbors": 2,
+      "assertionRecords": 2,
+      "relationships": [
+        {
+          "id": "diyanet-v2-3-102-2-197",
+          "peer": "2:197",
+          "type": "tafsir_reference",
+          "family": "tafsir",
+          "analysisKind": null,
+          "status": "source_attributed",
+          "label": "Takvâ kavramına başvuru",
+          "sourceRange": "3:102",
+          "targetRange": "2:197",
+          "scopeNote": "Kaynak bu ayetin tefsirinde hedef ayeti açıkça anar; ilişki bütün yorum gelenekleri için ortak hüküm sayılmaz."
+        },
+        {
+          "id": "diyanet-v2-3-102-64-16",
+          "peer": "64:16",
+          "type": "explanation",
+          "family": "tafsir",
+          "analysisKind": null,
+          "status": "source_attributed",
+          "label": "Takvânın güç yetirme ölçüsü",
+          "sourceRange": "3:102",
+          "targetRange": "64:16",
+          "scopeNote": "Bu kenar Kur’an Yolu’nun yorum tercihidir. Kaynak başka bir nesih görüşünü de aktarır; ilişki görüş birliği veya nesih hükmü olarak gösterilmez."
+        }
+      ]
+    },
+    {
+      "verseId": "2:184",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "2:185"
+      ],
+      "uniqueNeighbors": 1,
+      "assertionRecords": 1,
+      "relationships": [
+        {
+          "id": "diyanet-v2-2-184-2-185",
+          "peer": "2:185",
+          "type": "explanation",
+          "family": "tafsir",
+          "analysisKind": null,
+          "status": "source_attributed",
+          "label": "Sayılı günlerin açıklanması",
+          "sourceRange": "2:183-184",
+          "targetRange": "2:185",
+          "scopeNote": "Kaynak 183–184. ayetleri birlikte açıklar. Sayılı günler ifadesi 184. ayette yer aldığından bu düğüm seçilmiştir."
+        }
+      ]
+    },
+    {
+      "verseId": "49:6",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "17:36"
+      ],
+      "uniqueNeighbors": 1,
+      "assertionRecords": 1,
+      "relationships": [
+        {
+          "id": "theme-49-6-17-36",
+          "peer": "17:36",
+          "type": "theme",
+          "family": "analytic",
+          "analysisKind": "theme",
+          "status": "candidate",
+          "label": "Bilgiyi doğrulama"
+        }
+      ]
+    },
+    {
+      "verseId": "94:5",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "94:6"
+      ],
+      "uniqueNeighbors": 1,
+      "assertionRecords": 1,
+      "relationships": [
+        {
+          "id": "theme-94-5-94-6",
+          "peer": "94:6",
+          "type": "theme",
+          "family": "analytic",
+          "analysisKind": "theme",
+          "status": "candidate",
+          "label": "Güçlük ve kolaylık"
+        }
+      ]
+    },
+    {
+      "verseId": "2:264",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "2:265"
+      ],
+      "uniqueNeighbors": 1,
+      "assertionRecords": 1,
+      "relationships": [
+        {
+          "id": "analytic-v2-2-264-2-265",
+          "peer": "2:265",
+          "type": "theme",
+          "family": "analytic",
+          "analysisKind": "theme",
+          "status": "candidate",
+          "label": "İnfakta iki farklı niyet ve benzetme",
+          "scopeNote": "Bu, uygulamanın metinler üzerinden hazırladığı karşılaştırma önerisidir; bir müfessire atfedilen yorum veya eşdeğer hüküm iddiası değildir."
+        }
+      ]
+    },
+    {
+      "verseId": "20:10",
+      "options": {
+        "mode": "verses",
+        "limit": 6,
+        "includeCandidates": true,
+        "perspective": "all",
+        "analysisKind": "all",
+        "includeContext": false,
+        "includeAutomatic": false
+      },
+      "neighbors": [
+        "27:7"
+      ],
+      "uniqueNeighbors": 1,
+      "assertionRecords": 1,
+      "relationships": [
+        {
+          "id": "analytic-v2-20-10-27-7",
+          "peer": "27:7",
+          "type": "theme",
+          "family": "analytic",
+          "analysisKind": "theme",
+          "status": "candidate",
+          "label": "Mûsâ’nın ateşi görmesi",
+          "scopeNote": "Bu, uygulamanın metinler üzerinden hazırladığı karşılaştırma önerisidir; bir müfessire atfedilen yorum veya eşdeğer hüküm iddiası değildir."
+        }
+      ]
+    }
+  ],
+  "scopeGates": {
+    "sourceAndEditorialKeptDistinct": {
+      "passed": true,
+      "method": "Gerçek motor çıktısındaki status/family eşleşmeleri kontrol edildi; bu sınıflama içeriğin ilmî doğruluğu testi değildir."
+    },
+    "explicitRangeScopePreserved": {
+      "passed": true,
+      "rangeRecords": 25,
+      "rangeAnchors": 25,
+      "method": "Aralık taşıyan Diyanet kayıtlarında scopeNote alanı korunuyor; kaynak sayfası doğrulaması ayrı araştırma kaydındadır."
+    },
+    "sourceStatusNotConsensus": {
+      "kind": "documented_policy",
+      "text": "Kaynak atfı, kaynağın ileri sürdüğü bağı gösterir; görüş birliği veya hüküm eşdeğerliği değildir."
+    },
+    "automaticModesExplicit": {
+      "kind": "tested_configuration",
+      "text": "Varsayılan uygulama karşılaştırmasında includeAutomatic=false; ifade ve sözcük fikstürlerinde kullanıcı tarafından açılan analitik mod simüle edildi. UI etkileşimi bu raporda sınanmadı."
+    },
+    "graphPath": {
+      "kind": "documented_policy",
+      "text": "İnceleme yolu bir tefsir hükmü veya mantıksal çıkarım sayılmaz."
+    }
+  }
+}

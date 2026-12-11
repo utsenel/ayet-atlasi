@@ -1,0 +1,46 @@
+{
+  "version": "2026.12.10.4",
+  "policyTr": "Ham kaynak dosyaları değiştirilmez. Somut uyuşmazlık görülen araştırma anotasyonları ayrı inceleme kaydıyla korunur ve yeni rol/ayet bağlantısı üretimine katılmaz.",
+  "issues": [
+    {
+      "id": "qac-2-186-11",
+      "sourceId": "qac-0.4",
+      "verseId": "2:186",
+      "wordId": "2:186:11",
+      "status": "annotation_contested",
+      "url": "https://corpus.quran.com/wordmorphology.jsp?location=(2:186:11)",
+      "summaryTr": "دَعَانِ kelimesi kaynakta ikinci ikil emir olarak etiketlidir. Aynı resmî sayfadaki düzeltme notu, tamamlanmış üçüncü tekil fiil çözümlemesini önerir. Tartışmalı çekim bilgisi bu uygulamada kesin rol veya bağlantı üretmez.",
+      "derivationPolicy": "exclude_from_role_and_relation_derivation"
+    },
+    {
+      "id": "qurana-12-37-50695",
+      "sourceId": "qurana-0.1",
+      "verseId": "12:37",
+      "quranaSegmentId": 50695,
+      "status": "annotation_contested",
+      "url": "https://github.com/karimouda/qurananalysis/blob/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-12.xml",
+      "summaryTr": "نَبَّأْتُكُمَا içindeki birinci tekil ت zamiri kaynakta iki zindan arkadaşına bağlanmıştır. Şahıs ve konuşma bağlamıyla uyuşmazlık şüphesi nedeniyle gönderge rol türetimine katılmaz.",
+      "derivationPolicy": "exclude_from_role_and_relation_derivation"
+    },
+    {
+      "id": "qurana-12-37-50696",
+      "sourceId": "qurana-0.1",
+      "verseId": "12:37",
+      "quranaSegmentId": 50696,
+      "status": "annotation_contested",
+      "url": "https://github.com/karimouda/qurananalysis/blob/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-12.xml",
+      "summaryTr": "نَبَّأْتُكُمَا içindeki ikinci ikil كُمَا zamiri kaynakta yiyeceğe bağlanmıştır. Hitap bağlamıyla uyuşmazlık şüphesi nedeniyle gönderge rol türetimine katılmaz.",
+      "derivationPolicy": "exclude_from_role_and_relation_derivation"
+    },
+    {
+      "id": "qurana-12-37-50714",
+      "sourceId": "qurana-0.1",
+      "verseId": "12:37",
+      "quranaSegmentId": 50714,
+      "status": "annotation_contested",
+      "url": "https://github.com/karimouda/qurananalysis/blob/0911a9fc213eb1ba2681a95394be67c1ed116e56/data/quran-pron/pronxml-12.xml",
+      "summaryTr": "تَرَكْتُ içindeki birinci tekil ت zamiri kaynakta inkârcılara bağlanmıştır. Şahıs ve konuşma bağlamıyla uyuşmazlık şüphesi nedeniyle gönderge rol türetimine katılmaz.",
+      "derivationPolicy": "exclude_from_role_and_relation_derivation"
+    }
+  ]
+}

@@ -1,0 +1,5581 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "version": "2026.12.10.3",
+    "status": "editorial_draft",
+    "languageOfAnalysis": "ar",
+    "languageOfPresentation": "tr",
+    "methodTr": "Seçili Arapça ayet ifadelerinin editoryal özne-yüklem-nesne, kutupluluk, kip ve bağlam çerçeveleri. Türkçe meal çıkarım girdisi değildir.",
+    "reviewTr": "İlmî hakem onayı verilmiş sayılmaz. Zamir veya özne bağlamdan çözülüyorsa kayıt ayrıca belirtir; çözümlenmeyen rol boş bırakılır."
+  },
+  "claims": [
+    {
+      "verseId": "1:1",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "all_merciful",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الله الرحمن",
+      "labelTr": "Allah, Rahmân sıfatıyla anılır.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:1",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "merciful",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الرحيم",
+      "labelTr": "Allah, Rahîm sıfatıyla anılır.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:2",
+      "subjectId": "praise",
+      "predicateId": "is_owned_by",
+      "objectId": "allah",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الحمد لله",
+      "labelTr": "Hamd Allah’a yöneltilir.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:2",
+      "subjectId": "allah",
+      "predicateId": "rules_over",
+      "objectId": "all_creation",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "رب العلمين",
+      "labelTr": "Allah âlemlerin Rabbi olarak anılır.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:3",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "all_merciful",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الرحمن",
+      "labelTr": "Önceki ayette anılan Rab, Rahmân sıfatıyla nitelenir.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:3",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "merciful",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الرحيم",
+      "labelTr": "Önceki ayette anılan Rab, Rahîm sıfatıyla nitelenir.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:4",
+      "subjectId": "allah",
+      "predicateId": "rules_over",
+      "objectId": "judgment_day",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ملك يوم الدين",
+      "labelTr": "Rab, din gününün mâliki olarak anılır.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:5",
+      "subjectId": "human_worshippers",
+      "predicateId": "worships",
+      "objectId": "allah",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "اياك نعبد",
+      "labelTr": "Dua eden topluluk, «yalnız sana» vurgusuyla kulluğunu Allah’a yöneltir.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:2",
+          "1:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah",
+        "exclusivity": "fronted_object_iyyaka",
+        "exclusivityTargetId": "allah",
+        "scopeNoteTr": "Öne alınmış إياك nesnesinin sınırlayıcı vurgusu, yalnız bu dua cümleciğinin hitap kapsamında modellenir; farklı bağlamlara otomatik hüküm aktarılmaz."
+      }
+    },
+    {
+      "verseId": "1:5",
+      "subjectId": "human_worshippers",
+      "predicateId": "asks_for",
+      "objectId": "aid",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "اياك نستعين",
+      "labelTr": "Dua eden topluluk, «yalnız senden» vurgusuyla Allah’tan yardım ister.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:2",
+          "1:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah",
+        "exclusivity": "fronted_object_iyyaka",
+        "exclusivityTargetId": "allah",
+        "scopeNoteTr": "Öne alınmış إياك nesnesinin sınırlayıcı vurgusu, yalnız bu dua cümleciğinin hitap kapsamında modellenir; farklı bağlamlara otomatik hüküm aktarılmaz."
+      }
+    },
+    {
+      "verseId": "1:6",
+      "subjectId": "human_worshippers",
+      "predicateId": "asks_for",
+      "objectId": "straight_path",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "اهدنا الصرط المستقيم",
+      "labelTr": "Dua eden topluluk dosdoğru yola yöneltilmeyi ister.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:5"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "1:7",
+      "subjectId": "straight_path",
+      "predicateId": "belongs_to_people_with",
+      "objectId": "divine_favor",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "صرط الذين انعمت عليهم",
+      "labelTr": "İstenen yol, nimet verilenlerin yolu olarak açıklanır.",
+      "context": {
+        "scope": "supplication",
+        "contextVerseIds": [
+          "1:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "human_worshippers",
+        "addresseeId": "allah"
+      }
+    },
+    {
+      "verseId": "2:2",
+      "subjectId": "book",
+      "predicateId": "is_guidance_for",
+      "objectId": "god_conscious_people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ذلك الكتب لا ريب فيه هدي للمتقين",
+      "labelTr": "Kitap, takvâ sahipleri için hidayet olarak tanıtılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:3",
+      "subjectId": "god_conscious_people",
+      "predicateId": "believes_in",
+      "objectId": "unseen",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الذين يؤمنون بالغيب",
+      "labelTr": "Önceki ayetteki takvâ sahipleri gayba imanla nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "2:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "2:3",
+      "subjectId": "god_conscious_people",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "يقيمون الصلوة",
+      "labelTr": "Aynı topluluğun namazı yerine getirmesi belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "2:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "2:3",
+      "subjectId": "god_conscious_people",
+      "predicateId": "performs",
+      "objectId": "spending",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "مما رزقنهم ينفقون",
+      "labelTr": "Aynı topluluğun verilen rızıktan harcaması belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "2:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "2:21",
+      "subjectId": "people",
+      "predicateId": "worships",
+      "objectId": "lord",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "يايها الناس اعبدوا ربكم",
+      "labelTr": "İnsanlara Rablerine kulluk etmeleri emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:21",
+      "subjectId": "lord",
+      "predicateId": "creates",
+      "objectId": "people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ربكم الذي خلقكم",
+      "labelTr": "Hitap edilen insanların yaratıcısı Rab olarak belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:22",
+      "subjectId": "people",
+      "predicateId": "gives",
+      "objectId": "equal_peer",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "فلا تجعلوا لله اندادا",
+      "labelTr": "Allah’a denkler koşma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:30",
+      "subjectId": "lord",
+      "predicateId": "says_to",
+      "objectId": "angels",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "قال ربك للملئكة",
+      "labelTr": "Rabbin meleklere hitabı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:31",
+      "subjectId": null,
+      "predicateId": "teaches",
+      "objectId": "names",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "علم ادم الاسماء كلها",
+      "labelTr": "Âdem’e isimlerin öğretilmesi anlatılır; bu parçadaki özne zamirlidir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "2:30"
+        ],
+        "resolution": "editorial_local_passage",
+        "addresseeId": "adam",
+        "roleNoteTr": "Öğretilen içerik isimler; öğrenen Âdem; öğreten kişi seçili cümlede zamirlidir."
+      }
+    },
+    {
+      "verseId": "2:34",
+      "subjectId": "angels",
+      "predicateId": "performs",
+      "objectId": "prostration",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قلنا للملئكة اسجدوا لادم",
+      "labelTr": "Meleklere Âdem’e secde etmeleri yönünde hitap aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:34",
+      "subjectId": "iblis",
+      "predicateId": "is_described_as",
+      "objectId": "arrogance",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "الا ابليس ابي واستكبر",
+      "labelTr": "İblîs’in karşı çıkışı ve büyüklenmesi anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:35",
+      "subjectId": "adam",
+      "predicateId": "proceeds_to",
+      "objectId": "paradise",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "يادم اسكن انت وزوجك الجنة",
+      "labelTr": "Âdem ve eşine cennette yerleşme hitabı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:37",
+      "subjectId": "adam",
+      "predicateId": "accepts",
+      "objectId": "revelation",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "فتلقي ادم من ربه كلمت",
+      "labelTr": "Âdem’in Rabbinden kelimeler alması anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:42",
+      "subjectId": "recipient",
+      "predicateId": "gathers",
+      "objectId": "falsehood",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تلبسوا الحق بالبطل",
+      "labelTr": "Hakkı bâtılla karıştırma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:43",
+      "subjectId": "recipient",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقيموا الصلوة",
+      "labelTr": "Hitap edilenlere namazı yerine getirme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:43",
+      "subjectId": "recipient",
+      "predicateId": "gives",
+      "objectId": "almsgiving",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اتوا الزكوة",
+      "labelTr": "Hitap edilenlere zekât verme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:44",
+      "subjectId": "recipient",
+      "predicateId": "commands",
+      "objectId": "righteousness",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "اتامرون الناس بالبر",
+      "labelTr": "Başkalarına iyiliği emretme, kişinin kendini unutması bağlamında sorgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:45",
+      "subjectId": "recipient",
+      "predicateId": "seeks_help_through",
+      "objectId": "patience_and_prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "استعينوا بالصبر والصلوة",
+      "labelTr": "Sabır ve namazla yardım isteme emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:83",
+      "subjectId": "israelites",
+      "predicateId": "worships",
+      "objectId": "allah",
+      "modality": "covenant",
+      "polarity": "positive",
+      "patternAr": "ميثق بني اسرءيل لا تعبدون الا الله",
+      "labelTr": "İsrâiloğulları ahdi içinde Allah’a kulluk ilkesi aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:83",
+      "subjectId": "israelites",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "covenant",
+      "polarity": "positive",
+      "patternAr": "بالولدين احسانا",
+      "labelTr": "Anne babaya iyilik ahit bağlamında yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:83",
+      "subjectId": "israelites",
+      "predicateId": "performs",
+      "objectId": "good_speech",
+      "modality": "covenant",
+      "polarity": "positive",
+      "patternAr": "قولوا للناس حسنا",
+      "labelTr": "İnsanlara güzel söz söyleme ahit bağlamında yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:110",
+      "subjectId": "recipient",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقيموا الصلوة",
+      "labelTr": "Namazı yerine getirme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:110",
+      "subjectId": "recipient",
+      "predicateId": "gives",
+      "objectId": "almsgiving",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اتوا الزكوة",
+      "labelTr": "Zekât verme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:152",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "remembrance",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فاذكروني",
+      "labelTr": "Hitap edenin anılması istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:152",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "gratitude",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اشكروا لي",
+      "labelTr": "Şükür çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:153",
+      "subjectId": "believers",
+      "predicateId": "seeks_help_through",
+      "objectId": "patience_and_prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "يايها الذين امنوا استعينوا بالصبر والصلوة",
+      "labelTr": "İman edenlere sabır ve namazla yardım isteme çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:153",
+      "subjectId": "allah",
+      "predicateId": "supports",
+      "objectId": "patient_people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الله مع الصبرين",
+      "labelTr": "Allah’ın sabredenlerle beraberliği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:155",
+      "subjectId": "recipient",
+      "predicateId": "is_tested_by",
+      "objectId": "fear",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "لنبلونكم بشيء من الخوف",
+      "labelTr": "Korkuyla sınanma bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:155",
+      "subjectId": "recipient",
+      "predicateId": "is_tested_by",
+      "objectId": "hunger",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "الجوع ونقص من الامول",
+      "labelTr": "Açlık ve mal kaybı sınama bağlamında anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:156",
+      "subjectId": "patient_people",
+      "predicateId": "returns_to",
+      "objectId": "allah",
+      "modality": "reported_speech",
+      "polarity": "positive",
+      "patternAr": "انا لله وانا اليه رجعون",
+      "labelTr": "Musibet karşısında Allah’a aidiyet ve dönüş sözü aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "2:155"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "2:157",
+      "subjectId": "patient_people",
+      "predicateId": "is_recompensed_by",
+      "objectId": "mercy",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "اولئك عليهم صلوت من ربهم ورحمة",
+      "labelTr": "Önceki pasajdaki sabredenler rahmetle ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "2:155",
+          "2:156"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "2:177",
+      "subjectId": "righteousness",
+      "predicateId": "has_component",
+      "objectId": "belief",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ولكن البر من امن بالله واليوم الاخر",
+      "labelTr": "İyilik iman boyutuyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:177",
+      "subjectId": "righteousness",
+      "predicateId": "has_component",
+      "objectId": "spending",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "اتي المال علي حبه ذوي القربي واليتمي والمسكين",
+      "labelTr": "İyilik açıklamasında malı yakınlara, yetimlere ve yoksullara verme yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:183",
+      "subjectId": null,
+      "predicateId": "requires",
+      "objectId": "fasting",
+      "modality": "obligation",
+      "polarity": "positive",
+      "patternAr": "كتب عليكم الصيام",
+      "labelTr": "Oruç yükümlülüğü edilgen yapıyla bildirilir; fail bu ifadede açık adla verilmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:183",
+      "subjectId": "fasting",
+      "predicateId": "has_purpose",
+      "objectId": "god_consciousness",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "لعلكم تتقون",
+      "labelTr": "Oruç pasajı takvâ amacıyla ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:185",
+      "subjectId": "quran",
+      "predicateId": "revealed_during",
+      "objectId": "ramadan",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "شهر رمضان الذي انزل فيه القران",
+      "labelTr": "Kur’an’ın Ramazan ayında indirildiği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:185",
+      "subjectId": "allah",
+      "predicateId": "instructs",
+      "objectId": "ease",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "يريد الله بكم اليسر",
+      "labelTr": "Allah’ın muhataplar için kolaylık istediği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:185",
+      "subjectId": "allah",
+      "predicateId": "instructs",
+      "objectId": "hardship",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لا يريد بكم العسر",
+      "labelTr": "Aynı bağlamda zorluk isteme olumsuzlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:186",
+      "subjectId": null,
+      "predicateId": "responds_to",
+      "objectId": "supplication",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "اجيب دعوة الداع اذا دعان",
+      "labelTr": "Dua edenin çağrısına, çağırması koşuluyla cevap verme aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:188",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "property_rights",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تاكلوا امولكم بينكم بالبطل",
+      "labelTr": "Malların bâtıl yolla yenmesi yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:190",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "aggression",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تعتدوا",
+      "labelTr": "Savaşma hitabının içinde haddi aşmama sınırı konur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:195",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "spending",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "انفقوا في سبيل الله",
+      "labelTr": "Allah yolunda harcama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:197",
+      "subjectId": "god_consciousness",
+      "predicateId": "is_described_as",
+      "objectId": "divine_favor",
+      "modality": "comparison",
+      "polarity": "positive",
+      "patternAr": "فان خير الزاد التقوي",
+      "labelTr": "Takvâ en iyi azık benzetmesiyle sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:219",
+      "subjectId": "alcohol",
+      "predicateId": "has_inherent",
+      "objectId": "sin",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الخمر والميسر قل فيهما اثم كبير",
+      "labelTr": "İçki ve kumarda büyük günah bulunduğu bildirilen cevap aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:219",
+      "subjectId": "gambling",
+      "predicateId": "has_inherent",
+      "objectId": "sin",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الخمر والميسر قل فيهما اثم كبير",
+      "labelTr": "Kumar içkiyle birlikte günah-fayda karşılaştırmasına konu edilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:255",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "life",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الله لا اله الا هو الحي القيوم",
+      "labelTr": "Allah diri ve kayyûm sıfatlarıyla anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:255",
+      "subjectId": "allah",
+      "predicateId": "performs",
+      "objectId": "sleep",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لا تاخذه سنة ولا نوم",
+      "labelTr": "Uyuklama ve uyku Allah hakkında olumsuzlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:256",
+      "subjectId": "coercion",
+      "predicateId": "is_present_in",
+      "objectId": "religion",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لا اكراه في الدين",
+      "labelTr": "Dinde zorlama bulunmadığını belirten ifade modellenir; hukukî kapsamın tamamını çözümlemez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:261",
+      "subjectId": "spending",
+      "predicateId": "compared_with",
+      "objectId": "plants",
+      "modality": "simile",
+      "polarity": "positive",
+      "patternAr": "كمثل حبة انبتت سبع سنابل",
+      "labelTr": "Allah yolunda harcama çoğalan tane benzetmesiyle anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:262",
+      "subjectId": "spending",
+      "predicateId": "avoids",
+      "objectId": "hurtful_reminder",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ثم لا يتبعون ما انفقوا منا ولا اذي",
+      "labelTr": "Harcamanın başa kakma ve incitmeyle izlenmemesi nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:263",
+      "subjectId": "good_speech",
+      "predicateId": "is_better_than",
+      "objectId": "harmful_action",
+      "modality": "comparison",
+      "polarity": "positive",
+      "patternAr": "قول معروف ومغفرة خير من صدقة يتبعها اذي",
+      "labelTr": "Güzel söz ve bağışlama, incitmenin izlediği sadakadan üstün tutulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:264",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "hurtful_reminder",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تبطلوا صدقتكم بالمن والاذي",
+      "labelTr": "Sadakaları başa kakma ve incitmeyle boşa çıkarma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:264",
+      "subjectId": "spending",
+      "predicateId": "has_motive",
+      "objectId": "ostentation",
+      "modality": "simile",
+      "polarity": "positive",
+      "patternAr": "كالذي ينفق ماله رئاء الناس",
+      "labelTr": "Gösteriş için harcayan kişi karşılaştırma örneğidir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:265",
+      "subjectId": "spending",
+      "predicateId": "has_purpose",
+      "objectId": "good_intention",
+      "modality": "simile",
+      "polarity": "positive",
+      "patternAr": "ينفقون امولهم ابتغاء مرضات الله",
+      "labelTr": "Harcamanın Allah’ın rızasını isteme amacı açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:275",
+      "subjectId": "allah",
+      "predicateId": "permits",
+      "objectId": "trade",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "احل الله البيع",
+      "labelTr": "Alışverişin helâl kılındığı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:275",
+      "subjectId": "allah",
+      "predicateId": "prohibits_action",
+      "objectId": "usury",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "حرم الربوا",
+      "labelTr": "Aynı cümlede ribânın haram kılındığı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:280",
+      "subjectId": "recipient",
+      "predicateId": "gives",
+      "objectId": "respite",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "ان كان ذو عسرة فنظرة الي ميسرة",
+      "labelTr": "Borçlunun darlığı halinde kolaylığa kadar mühlet tanıma belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:282",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "accounting_record",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "اذا تداينتم بدين الي اجل مسمي فاكتبوه",
+      "labelTr": "Vadeli borçlanma koşulunda yazma emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "2:286",
+      "subjectId": "allah",
+      "predicateId": "requires",
+      "objectId": "power_to_act",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "لا يكلف الله نفسا الا وسعها",
+      "labelTr": "Yükümlülük, kişinin gücüyle sınırlandırılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "3:2",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "life",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الله لا اله الا هو الحي القيوم",
+      "labelTr": "Allah’ın birliği ve diri oluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "3:18",
+      "subjectId": "allah",
+      "predicateId": "is_witness_of",
+      "objectId": "oneness",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "شهد الله انه لا اله الا هو",
+      "labelTr": "Allah’ın kendi birliğine şahitliği ifade edilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "3:31",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "obedience",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "ان كنتم تحبون الله فاتبعوني",
+      "labelTr": "Allah sevgisi iddiası, hitap edene uyma çağrısıyla ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "3:92",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "spending",
+      "modality": "condition",
+      "polarity": "positive",
+      "patternAr": "لن تنالوا البر حتي تنفقوا مما تحبون",
+      "labelTr": "Sevilen şeylerden harcama, iyiliğe ulaşma bağlamında koşul olarak belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "3:103",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "brotherhood",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اعتصموا بحبل الله جميعا ولا تفرقوا",
+      "labelTr": "Birlikte tutunma ve ayrılmama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "3:134",
+      "subjectId": "god_conscious_people",
+      "predicateId": "performs",
+      "objectId": "anger_restraint",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الكظمين الغيظ",
+      "labelTr": "Takvâ sahiplerinin nitelikleri arasında öfkeyi tutma sayılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "3:133"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "3:134",
+      "subjectId": "god_conscious_people",
+      "predicateId": "performs",
+      "objectId": "forgiving_people",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "العافين عن الناس",
+      "labelTr": "Aynı nitelikler arasında insanları affetme sayılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "3:133"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "3:159",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "consultation",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "شاورهم في الامر",
+      "labelTr": "Muhataba iş hakkında danışma çağrısı yapılır; kişi bağlamdan çözülür.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "addressee_identity_unresolved_in_clause"
+      }
+    },
+    {
+      "verseId": "3:159",
+      "subjectId": "recipient",
+      "predicateId": "trusts",
+      "objectId": "allah",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "فاذا عزمت فتوكل علي الله",
+      "labelTr": "Karar verildiğinde Allah’a tevekkül emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "addressee_identity_unresolved_in_clause"
+      }
+    },
+    {
+      "verseId": "3:185",
+      "subjectId": "soul",
+      "predicateId": "tastes",
+      "objectId": "death",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "كل نفس ذائقة الموت",
+      "labelTr": "Her nefis ölümle ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:1",
+      "subjectId": "people",
+      "predicateId": "performs",
+      "objectId": "god_consciousness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "يايها الناس اتقوا ربكم",
+      "labelTr": "İnsanlara Rablerine karşı sorumluluk bilinci çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:29",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "killing",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تقتلوا انفسكم",
+      "labelTr": "İman edenlere kendilerini/birbirlerini öldürmeme hitabı verilir; yorum farkı açık tutulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:36",
+      "subjectId": "recipient",
+      "predicateId": "worships",
+      "objectId": "allah",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اعبدوا الله",
+      "labelTr": "Allah’a kulluk emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:36",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "polytheism",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تشركوا به شيا",
+      "labelTr": "Allah’a ortak koşmama emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:36",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "بالولدين احسنا",
+      "labelTr": "Anne babaya iyilik çağrısı, yakınlar ve komşular bağlamında gelir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:40",
+      "subjectId": "allah",
+      "predicateId": "performs",
+      "objectId": "injustice",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "ان الله لا يظلم مثقال ذرة",
+      "labelTr": "Allah’ın zerre ölçüsünde zulmetmeyeceği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:48",
+      "subjectId": "allah",
+      "predicateId": "forgives",
+      "objectId": "polytheism",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "ان الله لا يغفر ان يشرك به",
+      "labelTr": "Şirkin bağışlanması bu ifadede olumsuzlanır; tövbe ve diğer pasaj bağlamları ayrıca incelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:58",
+      "subjectId": "allah",
+      "predicateId": "commands",
+      "objectId": "trusts_held",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "ان الله يامركم ان تؤدوا الامنت الي اهلها",
+      "labelTr": "Emanetleri sahiplerine verme emri Allah’a atfedilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:58",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "justice",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "اذا حكمتم بين الناس ان تحكموا بالعدل",
+      "labelTr": "İnsanlar arasında hüküm verildiğinde adaletli hükmetme istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:59",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "obedience",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اطيعوا الله واطيعوا الرسول",
+      "labelTr": "Allah’a ve resule itaat çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:86",
+      "subjectId": "recipient",
+      "predicateId": "responds_to",
+      "objectId": "greeting",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "اذا حييتم بتحية فحيوا باحسن منها او ردوها",
+      "labelTr": "Selâmlanma karşısında daha güzeliyle veya aynıyla karşılık verme istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:110",
+      "subjectId": "recipient",
+      "predicateId": "asks_for",
+      "objectId": "forgiveness",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "ثم يستغفر الله يجد الله غفورا رحيما",
+      "labelTr": "Yanlıştan sonra bağışlanma dileme, Allah’ı bağışlayıcı bulmayla ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "4:135",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "justice_witness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "كونوا قومين بالقسط شهداء لله",
+      "labelTr": "İman edenlere adaleti ayakta tutan şahitler olma çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:1",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "pledge_fulfillment",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اوفوا بالعقود",
+      "labelTr": "Sözleşmelere bağlı kalma emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:2",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "help_in_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "تعاونوا علي البر والتقوي",
+      "labelTr": "İyilik ve takvâda yardımlaşma emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:2",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "cooperation",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تعاونوا علي الاثم والعدون",
+      "labelTr": "Günah ve saldırganlıkta yardımlaşma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:6",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "purification",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "اذا قمتم الي الصلوة فاغسلوا وجوهكم",
+      "labelTr": "Namaza yöneliş halinde abdest fiilleriyle temizlik emredilir; tüm fıkhî ayrıntılar bu tek çerçevede çözülmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:8",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "justice_witness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "كونوا قومين لله شهداء بالقسط",
+      "labelTr": "İman edenlere Allah için adaletli şahitlik çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:8",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "justice",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اعدلوا هو اقرب للتقوي",
+      "labelTr": "Adaletli davranma, takvâya yakınlıkla gerekçelendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:32",
+      "subjectId": "killing",
+      "predicateId": "compared_with",
+      "objectId": "people",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "من قتل نفسا بغير نفس او فساد في الارض فكانما قتل الناس جميعا",
+      "labelTr": "Belirtilen istisnalar dışındaki öldürme bütün insanları öldürmeye benzetilir; İsrâiloğullarına yazılan hüküm bağlamı korunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:90",
+      "subjectId": "believers",
+      "predicateId": "avoids",
+      "objectId": "alcohol",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "الخمر والميسر والانصاب والازلم رجس من عمل الشيطن فاجتنبوه",
+      "labelTr": "İçki ve sayılan diğer fiillerden kaçınma istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "5:90",
+      "subjectId": "believers",
+      "predicateId": "avoids",
+      "objectId": "gambling",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "الخمر والميسر والانصاب والازلم رجس من عمل الشيطن فاجتنبوه",
+      "labelTr": "Kumar aynı kaçınma emrinin kapsamındadır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "6:82",
+      "subjectId": "unmixed_believers",
+      "predicateId": "receives",
+      "objectId": "security",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "امنوا ولم يلبسوا ايمنهم بظلم اولئك لهم الامن",
+      "labelTr": "İmanlarına zulüm karıştırmama kaydıyla tarif edilen topluluğa emniyet nispet edilir.",
+      "context": {
+        "scope": "qualified_group",
+        "contextVerseIds": [],
+        "resolution": "explicit_relative_clause",
+        "roleNoteTr": "Özne, bütün müminler değil; imanlarına zulüm karıştırmayanlar kaydıyla tanımlanan gruptur."
+      }
+    },
+    {
+      "verseId": "6:151",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "killing",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تقتلوا اولدكم من املق",
+      "labelTr": "Yoksulluk sebebiyle çocukların öldürülmesi yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "6:151",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "بالولدين احسنا",
+      "labelTr": "Anne babaya iyilik çağrısı yasaklar ve yükümlülükler pasajında yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "6:152",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "justice",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اوفوا الكيل والميزان بالقسط",
+      "labelTr": "Ölçü ve tartıda adalet istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "6:164",
+      "subjectId": "soul",
+      "predicateId": "bears",
+      "objectId": "personal_burden",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لا تزر وازرة وزر اخري",
+      "labelTr": "Bir yük taşıyanın başkasının yükünü taşımaması belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "7:31",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "extravagance",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تسرفوا",
+      "labelTr": "Yeme ve içme bağlamında israf yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "7:55",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "supplication",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "ادعوا ربكم تضرعا وخفية",
+      "labelTr": "Rabbe yalvararak ve gizlice dua çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "7:56",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "corruption",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تفسدوا في الارض بعد اصلحها",
+      "labelTr": "Islahından sonra yeryüzünde bozgunculuk yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "7:199",
+      "subjectId": "recipient",
+      "predicateId": "enjoins",
+      "objectId": "righteousness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "امر بالعرف",
+      "labelTr": "İyiliği emretme çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "8:46",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "patience",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اصبروا",
+      "labelTr": "Uyuşmazlıktan kaçınma pasajında sabır emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "8:46",
+      "subjectId": "allah",
+      "predicateId": "supports",
+      "objectId": "patient_people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الله مع الصبرين",
+      "labelTr": "Allah’ın sabredenlerle beraberliği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "9:60",
+      "subjectId": "charity",
+      "predicateId": "is_allocated_to",
+      "objectId": "poor",
+      "modality": "classification",
+      "polarity": "positive",
+      "patternAr": "انما الصدقت للفقراء والمسكين",
+      "labelTr": "Sadakanın hak sahipleri arasında fakir ve yoksullar sayılır; ayetin tüm liste kapsamı ayrıca okunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "10:99",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "coercion",
+      "modality": "question",
+      "polarity": "negative",
+      "patternAr": "افانت تكره الناس حتي يكونوا مؤمنين",
+      "labelTr": "İnsanları iman etmeye zorlama sorusu muhataba yöneltilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "11:6",
+      "subjectId": "allah",
+      "predicateId": "provides_for",
+      "objectId": "animals",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ما من دابة في الارض الا علي الله رزقها",
+      "labelTr": "Yeryüzündeki canlıların rızkı Allah ile ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "12:87",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "despair",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تايسوا من روح الله",
+      "labelTr": "Yûsuf kıssasında Allah’ın ferahlığından ümit kesmeme hitabı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "13:11",
+      "subjectId": "allah",
+      "predicateId": "transforms",
+      "objectId": "peoples_condition",
+      "modality": "conditional",
+      "polarity": "negative",
+      "patternAr": "ان الله لا يغير ما بقوم حتي يغيروا ما بانفسهم",
+      "labelTr": "Topluluğun durumunun değişmesi, kendilerindekini değiştirme koşuluyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "13:28",
+      "subjectId": "remembrance",
+      "predicateId": "brings_about",
+      "objectId": "calm_hearts",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الا بذكر الله تطمئن القلوب",
+      "labelTr": "Kalplerin huzuru Allah’ın zikriyle ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "14:7",
+      "subjectId": "gratitude",
+      "predicateId": "is_condition_for",
+      "objectId": "divine_favor",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "لئن شكرتم لازيدنكم",
+      "labelTr": "Şükür, artırma vaadinin koşulu olarak aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "15:9",
+      "subjectId": null,
+      "predicateId": "reveals",
+      "objectId": "reminder",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انا نحن نزلنا الذكر",
+      "labelTr": "Zikrin indirilmesi birinci çoğul şahısla bildirilir; kişi çözümü ayrı bağlam iddiasıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:43",
+      "subjectId": "recipient",
+      "predicateId": "asks_for",
+      "objectId": "knowledge",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "فسلوا اهل الذكر ان كنتم لا تعلمون",
+      "labelTr": "Bilmeme halinde bilgi sahiplerine sorma emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:78",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "hearing",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الله اخرجكم من بطون امهتكم لا تعلمون شيا وجعل لكم السمع",
+      "labelTr": "İşitme yetisinin verilmesi Allah’a atfedilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:90",
+      "subjectId": "allah",
+      "predicateId": "commands",
+      "objectId": "justice",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الله يامر بالعدل",
+      "labelTr": "Adalet emri açıkça Allah’a atfedilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:90",
+      "subjectId": "allah",
+      "predicateId": "commands",
+      "objectId": "goodness",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "يامر بالعدل والاحسن",
+      "labelTr": "İhsan adaletle birlikte emredilenler arasındadır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:90",
+      "subjectId": "allah",
+      "predicateId": "forbids",
+      "objectId": "indecency",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ينهي عن الفحشاء",
+      "labelTr": "Hayâsızlık yasağı aynı cümlenin devamıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:90",
+      "subjectId": "allah",
+      "predicateId": "forbids",
+      "objectId": "wrong_action",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ينهي عن الفحشاء والمنكر",
+      "labelTr": "Münker aynı yasaklama kapsamındadır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:125",
+      "subjectId": "recipient",
+      "predicateId": "instructs",
+      "objectId": "wisdom",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "ادع الي سبيل ربك بالحكمة",
+      "labelTr": "Rabbin yoluna davette hikmetli yöntem istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "16:125",
+      "subjectId": "recipient",
+      "predicateId": "instructs",
+      "objectId": "sermon",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "الموعظة الحسنة",
+      "labelTr": "Davetin yöntemi güzel öğütle nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "17:23",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "بالولدين احسنا",
+      "labelTr": "Anne babaya iyilik, kulluk hitabıyla birlikte belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "17:23",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "honorable_speech",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قل لهما قولا كريما",
+      "labelTr": "Anne babaya saygılı söz söylenmesi istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "17:24",
+      "subjectId": "recipient",
+      "predicateId": "asks_for",
+      "objectId": "mercy",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "قل رب ارحمهما كما ربياني صغيرا",
+      "labelTr": "Anne baba için merhamet duası aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "17:26",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "extravagance",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تبذر تبذيرا",
+      "labelTr": "Savurganlık yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "17:32",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "adultery",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تقربوا الزني",
+      "labelTr": "Zinaya yaklaşmama hitabı verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "17:36",
+      "subjectId": "recipient",
+      "predicateId": "pursues",
+      "objectId": "ignorance",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تقف ما ليس لك به علم",
+      "labelTr": "Bilgisi olmayan şeyin peşine düşme yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "18:110",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "good_deeds",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "فمن كان يرجوا لقاء ربه فليعمل عملا صلحا",
+      "labelTr": "Rabbe kavuşmayı uman için iyi iş çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "20:10",
+      "subjectId": "moses",
+      "predicateId": "observes",
+      "objectId": "fire",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "اني انست نارا",
+      "labelTr": "Mûsâ ateşi fark ettiğini ailesine söyler; kişi önceki ayetten çözülür.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "20:9"
+        ],
+        "resolution": "editorial_local_passage",
+        "narrativeId": "moses_fire_encounter",
+        "speakerId": "moses",
+        "addresseeId": "family_of_moses"
+      }
+    },
+    {
+      "verseId": "20:14",
+      "subjectId": "recipient",
+      "predicateId": "worships",
+      "objectId": "allah",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "انني انا الله لا اله الا انا فاعبدني",
+      "labelTr": "Mûsâ’ya hitapta Allah kendini tanıtıp kulluk çağrısı yapar.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "20:11",
+          "20:12"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "20:14",
+      "subjectId": "recipient",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقم الصلوة لذكري",
+      "labelTr": "Zikir için namazı yerine getirme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "20:44",
+      "subjectId": "moses_and_aaron",
+      "predicateId": "performs",
+      "objectId": "gentle_speech",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فقولا له قولا لينا",
+      "labelTr": "Mûsâ ve Hârûn’a Firavun’a yumuşak söz söyleme hitabı verilir; ikil özne bağlamdan çözülür.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "20:43"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "21:30",
+      "subjectId": "water",
+      "predicateId": "is_origin_of",
+      "objectId": "living_things",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "جعلنا من الماء كل شيء حي",
+      "labelTr": "Her canlının suyla ilişkili yaratılışı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "21:87",
+      "subjectId": "jonah",
+      "predicateId": "asks_for",
+      "objectId": "forgiveness",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "لا اله الا انت سبحنك اني كنت من الظلمين",
+      "labelTr": "Zünnûn’un tevhid, tesbih ve kendi yanlışını kabul eden yakarışı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "21:107",
+      "subjectId": "messenger",
+      "predicateId": "has_purpose",
+      "objectId": "mercy",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ما ارسلنك الا رحمة للعلمين",
+      "labelTr": "Muhatabın gönderilişi âlemlere rahmet amacıyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "22:78",
+      "subjectId": "recipient",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فاقيموا الصلوة",
+      "labelTr": "Namazı yerine getirme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "22:78",
+      "subjectId": "recipient",
+      "predicateId": "gives",
+      "objectId": "almsgiving",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اتوا الزكوة",
+      "labelTr": "Zekât verme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "23:1",
+      "subjectId": "believers",
+      "predicateId": "is_recompensed_by",
+      "objectId": "success",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "قد افلح المؤمنون",
+      "labelTr": "Müminler kurtuluşa erişenler olarak tanıtılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "23:2",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "prayer",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الذين هم في صلاتهم خشعون",
+      "labelTr": "Önceki ayetteki müminlerin namazda huşûsu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "23:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "23:3",
+      "subjectId": "believers",
+      "predicateId": "avoids",
+      "objectId": "harmful_speech",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "عن اللغو معرضون",
+      "labelTr": "Boş sözden yüz çevirme, müminlerin niteliği olarak aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "23:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "23:4",
+      "subjectId": "believers",
+      "predicateId": "gives",
+      "objectId": "almsgiving",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "للزكوة فعلون",
+      "labelTr": "Zekât yönündeki davranış müminlerin niteliğidir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "23:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "23:5",
+      "subjectId": "believers",
+      "predicateId": "protects",
+      "objectId": "modesty",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "لفروجهم حفظون",
+      "labelTr": "İffeti koruma niteliği belirtilir; devamındaki istisnalarla okunmalıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "23:1",
+          "23:6"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "24:27",
+      "subjectId": "believers",
+      "predicateId": "proceeds_to",
+      "objectId": "other_homes",
+      "modality": "conditional_prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تدخلوا بيوتا غير بيوتكم حتي تستانسوا وتسلموا علي اهلها",
+      "labelTr": "Başkasının evine giriş, izin ve selâmlama şartlarıyla sınırlandırılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "24:30",
+      "subjectId": "believers",
+      "predicateId": "protects",
+      "objectId": "modesty",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قل للمؤمنين يغضوا من ابصرهم ويحفظوا فروجهم",
+      "labelTr": "Mümin erkeklere bakışı kısma ve iffeti koruma hitabı verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "24:31",
+      "subjectId": "believing_women",
+      "predicateId": "protects",
+      "objectId": "modesty",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قل للمؤمنت يغضضن من ابصرهن ويحفظن فروجهن",
+      "labelTr": "Mümin kadınlara bakışı kısma ve iffeti koruma hitabı verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "24:35",
+      "subjectId": "allah",
+      "predicateId": "is_described_as",
+      "objectId": "light",
+      "modality": "simile_context",
+      "polarity": "positive",
+      "patternAr": "الله نور السموت والارض",
+      "labelTr": "Allah göklerin ve yerin nuru ifadesiyle anılır; teşbih pasajı bütün bağlamıyla incelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "25:63",
+      "subjectId": "slaves_of_merciful",
+      "predicateId": "performs",
+      "objectId": "humility",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "عباد الرحمن الذين يمشون علي الارض هونا",
+      "labelTr": "Rahmân’ın kullarının yeryüzündeki yürüyüşü tevazu ile nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "25:67",
+      "subjectId": "slaves_of_merciful",
+      "predicateId": "performs",
+      "objectId": "extravagance",
+      "modality": "description",
+      "polarity": "negative",
+      "patternAr": "اذا انفقوا لم يسرفوا ولم يقتروا",
+      "labelTr": "Harcamada israf ve kısma arasındaki denge anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "25:63"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "26:183",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "injustice_in_trade",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تبخسوا الناس اشياءهم",
+      "labelTr": "İnsanların eşyalarının değerini eksiltme yasaklanır; Şuayb kıssası bağlamıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "26:177"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "27:7",
+      "subjectId": "moses",
+      "predicateId": "observes",
+      "objectId": "fire",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "قال موسي لاهله اني انست نارا",
+      "labelTr": "Mûsâ ailesine ateşi fark ettiğini bildirir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "moses_fire_encounter",
+        "speakerId": "moses",
+        "addresseeId": "family_of_moses"
+      }
+    },
+    {
+      "verseId": "27:16",
+      "subjectId": "solomon",
+      "predicateId": "inherits_from",
+      "objectId": "david",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "ورث سليمن داود",
+      "labelTr": "Süleyman’ın Dâvûd’a mirasçı oluşu aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "28:29",
+      "subjectId": "moses",
+      "predicateId": "observes",
+      "objectId": "fire",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "موسي الاجل وسار باهله انس من جانب الطور نارا",
+      "labelTr": "Mûsâ yolculuk sırasında Tûr tarafında ateş fark eder.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "moses_fire_encounter",
+        "speakerId": "moses",
+        "addresseeId": "family_of_moses"
+      }
+    },
+    {
+      "verseId": "28:77",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "احسن كما احسن الله اليك",
+      "labelTr": "Kārûn kıssasındaki öğütte, Allah’ın iyiliği karşısında iyilik istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "28:76"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "29:45",
+      "subjectId": "recipient",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقم الصلوة",
+      "labelTr": "Namazı yerine getirme çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "29:45",
+      "subjectId": "prayer",
+      "predicateId": "restrains",
+      "objectId": "indecency",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الصلوة تنهي عن الفحشاء والمنكر",
+      "labelTr": "Namaz hayâsızlık ve kötülükten alıkoymayla ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "30:21",
+      "subjectId": "marriage",
+      "predicateId": "has_purpose",
+      "objectId": "calm_hearts",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "خلق لكم من انفسكم ازوجا لتسكنوا اليها",
+      "labelTr": "Eşlerin yaratılışı sükûn bulma amacıyla ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "30:21",
+      "subjectId": null,
+      "predicateId": "establishes_between",
+      "objectId": "love",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "جعل بينكم مودة ورحمة",
+      "labelTr": "Eşler arasında sevgi ve rahmet oluşturulması belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "creator_pronoun_unresolved",
+        "roleNoteTr": "Sevginin kurulduğu ilişki alanı: hitap edilen eşlerin arası."
+      }
+    },
+    {
+      "verseId": "30:22",
+      "subjectId": "language_diversity",
+      "predicateId": "is_counted_among",
+      "objectId": "divine_signs",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "اختلف السنتكم والونكم",
+      "labelTr": "Dil ve renk farklılıkları âyetler arasında sayılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "31:13",
+      "subjectId": "luqman",
+      "predicateId": "forbids",
+      "objectId": "polytheism",
+      "modality": "reported_advice",
+      "polarity": "positive",
+      "patternAr": "يبني لا تشرك بالله",
+      "labelTr": "Lokman’ın oğluna Allah’a ortak koşmama öğüdü aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman"
+      }
+    },
+    {
+      "verseId": "31:13",
+      "subjectId": "polytheism",
+      "predicateId": "is_characterized_as",
+      "objectId": "injustice",
+      "modality": "reported_advice",
+      "polarity": "positive",
+      "patternAr": "ان الشرك لظلم عظيم",
+      "labelTr": "Şirk, Lokman’ın öğüt cümlesinde büyük zulüm olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman",
+        "scopeNoteTr": "Şirkin zulüm olarak nitelenmesi modellenir; bütün zulüm örneklerinin şirk olduğu ileri sürülmez."
+      }
+    },
+    {
+      "verseId": "31:14",
+      "subjectId": "human",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "وصينا الانسن بولديه",
+      "labelTr": "İnsana anne babası hakkında tavsiye/vasiyet bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "31:15",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "obedience",
+      "modality": "conditional_prohibition",
+      "polarity": "negative",
+      "patternAr": "ان جهداك علي ان تشرك بي ما ليس لك به علم فلا تطعهما",
+      "labelTr": "Anne babanın şirke zorlaması halinde itaat etmeme sınırı konur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "31:15",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "صاحبهما في الدنيا معروفا",
+      "labelTr": "Aynı pasajda anne babayla dünyada iyi geçinme istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "31:17",
+      "subjectId": "son_of_luqman",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "reported_advice",
+      "polarity": "positive",
+      "patternAr": "يبني اقم الصلوة",
+      "labelTr": "Lokman’ın oğluna namaz öğüdü aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman"
+      }
+    },
+    {
+      "verseId": "31:17",
+      "subjectId": "son_of_luqman",
+      "predicateId": "enjoins",
+      "objectId": "righteousness",
+      "modality": "reported_advice",
+      "polarity": "positive",
+      "patternAr": "امر بالمعروف",
+      "labelTr": "Lokman’ın öğüdünde iyiliği emretme yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman"
+      }
+    },
+    {
+      "verseId": "31:17",
+      "subjectId": "son_of_luqman",
+      "predicateId": "performs",
+      "objectId": "patience",
+      "modality": "reported_advice",
+      "polarity": "positive",
+      "patternAr": "اصبر علي ما اصابك",
+      "labelTr": "Başına gelene sabır öğüdü aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman"
+      }
+    },
+    {
+      "verseId": "31:18",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "arrogance",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تمش في الارض مرحا",
+      "labelTr": "Yeryüzünde böbürlenerek yürüme yasaklanır; Lokman öğütleri bağlamıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman"
+      }
+    },
+    {
+      "verseId": "31:19",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "humility",
+      "modality": "reported_advice",
+      "polarity": "positive",
+      "patternAr": "اقصد في مشيك واغضض من صوتك",
+      "labelTr": "Yürüyüşte ölçü ve sesi alçaltma öğüdü aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "narrativeId": "luqman_advice",
+        "speakerId": "luqman",
+        "addresseeId": "son_of_luqman"
+      }
+    },
+    {
+      "verseId": "32:24",
+      "subjectId": "patient_people",
+      "predicateId": "guides",
+      "objectId": "people",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "جعلنا منهم ائمة يهدون بامرنا لما صبروا",
+      "labelTr": "Sabır ve kesin inanç bağlamında rehber önderlerin kılınması aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "33:21",
+      "subjectId": "messenger",
+      "predicateId": "is_example_for",
+      "objectId": "believers",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "في رسول الله اسوة حسنة",
+      "labelTr": "Resûlullah, belirtilen umut ve zikir bağlamında güzel örnek olarak sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "33:56",
+      "subjectId": "allah",
+      "predicateId": "honors",
+      "objectId": "messenger",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الله وملئكته يصلون علي النبي",
+      "labelTr": "Allah ve meleklerin peygambere salâtı anılır; bu fiil namaz ibadeti olarak etiketlenmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "33:70",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "truthful_speech",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قولوا قولا سديدا",
+      "labelTr": "İman edenlere dosdoğru söz çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "34:39",
+      "subjectId": "lord",
+      "predicateId": "provides_for",
+      "objectId": "people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ربي يبسط الرزق لمن يشاء من عباده ويقدر له",
+      "labelTr": "Rabbin rızkı genişletip ölçülü vermesi anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "35:28",
+      "subjectId": "informed_people",
+      "predicateId": "performs",
+      "objectId": "fear_of_god",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انما يخشي الله من عباده العلمؤا",
+      "labelTr": "Bilgi sahiplerinin Allah’a karşı haşyeti belirtilir; kelime sırası özne-nesne çözümünde korunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "36:36",
+      "subjectId": null,
+      "predicateId": "creates",
+      "objectId": "marriage",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "خلق الازوج كلها",
+      "labelTr": "Çiftlerin yaratılması anılır; fail ayetin bağlamındaki ilgi zamiriyle belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "37:102",
+      "subjectId": "abraham",
+      "predicateId": "observes",
+      "objectId": "dream",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "اني اري في المنام اني اذبحك",
+      "labelTr": "İbrâhim’in oğluna anlattığı rüyadaki kurban görümü aktarılır; gerçekleşmiş öldürme olarak kaydedilmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "37:101"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "38:26",
+      "subjectId": "david",
+      "predicateId": "performs",
+      "objectId": "justice",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فاحكم بين الناس بالحق",
+      "labelTr": "Dâvûd’a insanlar arasında hak ile hükmetme emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "39:53",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "despair",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تقنطوا من رحمة الله",
+      "labelTr": "Allah’ın rahmetinden ümit kesme yasaklanır; devamındaki dönüş çağrısıyla birlikte okunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "39:53",
+      "subjectId": "allah",
+      "predicateId": "forgives",
+      "objectId": "sin",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الله يغفر الذنوب جميعا",
+      "labelTr": "Günahların bağışlanması belirtilir; pasajın tövbe bağlamı ayrı tutulmaz.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "39:54",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "repentance_return",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "انيبوا الي ربكم",
+      "labelTr": "Rabbe yönelme emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "40:60",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "supplication",
+      "modality": "reported_command",
+      "polarity": "positive",
+      "patternAr": "قال ربكم ادعوني استجب لكم",
+      "labelTr": "Rabbin dua çağrısı ve cevap vaadi aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "41:34",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "best_response",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "ادفع بالتي هي احسن",
+      "labelTr": "Kötülüğe en güzel biçimde karşılık verme istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "42:38",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "consultation",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "امرهم شوري بينهم",
+      "labelTr": "Anlatılan topluluğun işleri aralarında danışmayla yürür.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "42:40",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "forgiving_people",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "فمن عفا واصلح فاجره علي الله",
+      "labelTr": "Affetme ve ıslahın karşılığı Allah’a atfedilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "43:13",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "gratitude",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "تذكروا نعمة ربكم اذا استويتم عليه",
+      "labelTr": "Bineğe yerleşme bağlamında Rabbin nimetini hatırlama istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "44:3",
+      "subjectId": null,
+      "predicateId": "revealed_during",
+      "objectId": "blessed_night",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انا انزلنه في ليلة مبركة",
+      "labelTr": "Zamirle anılan nesnenin mübarek gecede indirilişi bildirilir; nesne bu parçada açık ad değildir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "45:13",
+      "subjectId": null,
+      "predicateId": "makes_available",
+      "objectId": "heavens_and_earth",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "سخر لكم ما في السموت وما في الارض",
+      "labelTr": "Göklerdeki ve yerdekilerin insanın yararına sunulması bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "46:15",
+      "subjectId": "human",
+      "predicateId": "performs",
+      "objectId": "parents_goodness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "وصينا الانسن بولديه احسنا",
+      "labelTr": "İnsana anne babaya iyilik tavsiye edilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "47:24",
+      "subjectId": "recipient",
+      "predicateId": "reflects_on",
+      "objectId": "quran",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "افلا يتدبرون القران",
+      "labelTr": "Kur’an üzerinde düşünmeme sorgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "48:29",
+      "subjectId": "muhammad",
+      "predicateId": "is_described_as",
+      "objectId": "messenger",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "محمد رسول الله",
+      "labelTr": "Muhammed’in Allah’ın elçisi olduğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:6",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "verification",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "ان جاءكم فاسق بنبا فتبينوا",
+      "labelTr": "Belirtilen haber getirme koşulunda araştırma emredilir.",
+      "context": {
+        "scope": "conditional_clause",
+        "contextVerseIds": [
+          "49:6"
+        ],
+        "resolution": "explicit_clause_or_editorial_role",
+        "conditionalPresent": true,
+        "conditionTr": "Fâsık olarak nitelenen birinin haber getirmesi koşulu."
+      }
+    },
+    {
+      "verseId": "49:6",
+      "subjectId": "verification",
+      "predicateId": "has_purpose",
+      "objectId": "harm_prevention",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "ان تصيبوا قوما بجهلة",
+      "labelTr": "Bilgisizlikle topluluğa zarar verme ihtimali araştırma gerekçesidir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:10",
+      "subjectId": "believers",
+      "predicateId": "is_described_as",
+      "objectId": "brotherhood",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انما المؤمنون اخوة",
+      "labelTr": "Müminler kardeşlik bağıyla nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:10",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "reconciliation",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فاصلحوا بين اخويكم",
+      "labelTr": "Kardeşler arasında barıştırma emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:11",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "mockery",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا يسخر قوم من قوم",
+      "labelTr": "Bir topluluğun diğeriyle alay etmesi yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:11",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "insult",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تلمزوا انفسكم ولا تنابزوا بالالقب",
+      "labelTr": "Ayıplama ve kötü lakaplarla çağırma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:12",
+      "subjectId": "believers",
+      "predicateId": "avoids",
+      "objectId": "suspicion",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اجتنبوا كثيرا من الظن",
+      "labelTr": "Zannın çoğundan kaçınma çağrısı yapılır; her zan aynı sınıfa konmaz.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:12",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "spying",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تجسسوا",
+      "labelTr": "Gizli kusur araştırma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:12",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "backbiting",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا يغتب بعضكم بعضا",
+      "labelTr": "Birbirinin gıybetini yapma yasaklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:13",
+      "subjectId": "social_diversity",
+      "predicateId": "has_purpose",
+      "objectId": "knowing_each_other",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "جعلنكم شعوبا وقبائل لتعارفوا",
+      "labelTr": "Halklar ve kabilelerin oluşu tanışma amacıyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "49:13",
+      "subjectId": "god_consciousness",
+      "predicateId": "is_criterion_for",
+      "objectId": "status_before_god",
+      "modality": "comparison",
+      "polarity": "positive",
+      "patternAr": "ان اكرمكم عند الله اتقيكم",
+      "labelTr": "Allah katındaki üstünlük takvâ ile ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "50:16",
+      "subjectId": null,
+      "predicateId": "knows",
+      "objectId": "whispering",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "نعلم ما توسوس به نفسه",
+      "labelTr": "İnsanın nefsindeki vesvesenin bilindiği birinci çoğul şahısla bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "51:56",
+      "subjectId": "jinn",
+      "predicateId": "has_purpose",
+      "objectId": "worship",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "ما خلقت الجن والانس الا ليعبدون",
+      "labelTr": "Cinlerin yaratılış amacı ibadetle açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "51:56",
+      "subjectId": "human",
+      "predicateId": "has_purpose",
+      "objectId": "worship",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "ما خلقت الجن والانس الا ليعبدون",
+      "labelTr": "İnsanların yaratılış amacı aynı ifadede ibadetle açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "52:21",
+      "subjectId": "human",
+      "predicateId": "is_accountable_for",
+      "objectId": "accountable_actions",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "كل امرئ بما كسب رهين",
+      "labelTr": "Her kişinin kazandığıyla sorumluluğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "53:38",
+      "subjectId": "soul",
+      "predicateId": "bears",
+      "objectId": "personal_burden",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "الا تزر وازرة وزر اخري",
+      "labelTr": "Bir yük taşıyanın başkasının yükünü taşımaması belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "53:39",
+      "subjectId": "human",
+      "predicateId": "is_recompensed_by",
+      "objectId": "human_effort",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ليس للانسن الا ما سعي",
+      "labelTr": "İnsanın çabasıyla ilişkili karşılığı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "53:40",
+      "subjectId": "human_effort",
+      "predicateId": "will_be_seen",
+      "objectId": null,
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "سعيه سوف يري",
+      "labelTr": "Çabanın ileride görüleceği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "54:17",
+      "subjectId": "quran",
+      "predicateId": "has_purpose",
+      "objectId": "heeding_advice",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "يسرنا القران للذكر",
+      "labelTr": "Kur’an’ın öğüt alma için kolaylaştırılması bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "55:7",
+      "subjectId": null,
+      "predicateId": "establishes",
+      "objectId": "measure",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "وضع الميزان",
+      "labelTr": "Mizanın konulması anlatılır; özne pasajın bağlamında çözülür.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "55:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "55:8",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "injustice_in_trade",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "الا تطغوا في الميزان",
+      "labelTr": "Mizanda sınırı aşmama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "55:9",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "justice",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقيموا الوزن بالقسط",
+      "labelTr": "Tartıyı adaletle yerine getirme emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "57:7",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "spending",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "انفقوا مما جعلكم مستخلفين فيه",
+      "labelTr": "Tasarrufa bırakılan şeylerden harcama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "57:18",
+      "subjectId": "charitable_givers",
+      "predicateId": "is_recompensed_by",
+      "objectId": "reward",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "يضعف لهم ولهم اجر كريم",
+      "labelTr": "Sadaka ve güzel borç bağlamında katlı karşılık belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "58:11",
+      "subjectId": "allah",
+      "predicateId": "honors",
+      "objectId": "informed_people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "يرفع الله الذين امنوا منكم والذين اوتوا العلم درجت",
+      "labelTr": "İman edenlerin ve bilgi verilenlerin derecelerinin yükseltilmesi belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "59:9",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "selfless_giving",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "يؤثرون علي انفسهم ولو كان بهم خصاصة",
+      "labelTr": "Kendileri ihtiyaç içinde olsa da başkalarını tercih edenler anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "60:8",
+      "subjectId": "allah",
+      "predicateId": "does_not_forbid",
+      "objectId": "justice",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "لا ينهيكم الله عن الذين لم يقتلوكم في الدين ولم يخرجوكم من ديركم ان تبروهم وتقسطوا اليهم",
+      "labelTr": "Belirtilen savaşmama ve çıkarmama koşullarındaki kişilere iyilik ve adalet yasaklanmaz.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "61:2",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "speech",
+      "modality": "question",
+      "polarity": "negative",
+      "patternAr": "لم تقولون ما لا تفعلون",
+      "labelTr": "Yapılmayanı söyleme sorgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "61:3",
+      "subjectId": "allah",
+      "predicateId": "criticizes",
+      "objectId": "hypocrisy_of_action",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان تقولوا ما لا تفعلون",
+      "labelTr": "Söz ile eylem arasındaki uyumsuzluk ağır biçimde eleştirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "62:9",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "attend_remembrance",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "اذا نودي للصلوة من يوم الجمعة فاسعوا الي ذكر الله",
+      "labelTr": "Cuma namazı çağrısı halinde Allah’ın zikrine yönelme emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "62:9",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "abandonment_of_trade",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "ذروا البيع",
+      "labelTr": "Aynı cuma çağrısı koşulunda alışverişe ara verme istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "63:9",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "neglect_of_remembrance",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تلهكم امولكم ولا اولدكم عن ذكر الله",
+      "labelTr": "Mal ve çocukların zikirden alıkoymasına izin verilmemesi istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "63:10",
+      "subjectId": "believers",
+      "predicateId": "performs",
+      "objectId": "spending",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "انفقوا من ما رزقنكم من قبل ان ياتي احدكم الموت",
+      "labelTr": "Ölüm gelmeden önce verilen rızıktan harcama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "64:16",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "god_consciousness",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فاتقوا الله ما استطعتم",
+      "labelTr": "Takvâ çağrısı güç yetirme kaydıyla verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "65:3",
+      "subjectId": "allah",
+      "predicateId": "suffices_for",
+      "objectId": "trusting_people",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "من يتوكل علي الله فهو حسبه",
+      "labelTr": "Allah’a tevekkül eden için yeterlilik bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "66:6",
+      "subjectId": "believers",
+      "predicateId": "protects",
+      "objectId": "family",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قوا انفسكم واهليكم نارا",
+      "labelTr": "Kendini ve aileyi ateşten koruma çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "67:2",
+      "subjectId": "creation",
+      "predicateId": "has_purpose",
+      "objectId": "testing_actions",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "خلق الموت والحيوة ليبلوكم ايكم احسن عملا",
+      "labelTr": "Ölüm ve hayatın yaratılışı, iyi iş bakımından sınama amacıyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "68:4",
+      "subjectId": "recipient",
+      "predicateId": "has_attribute",
+      "objectId": "good_morals",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انك لعلي خلق عظيم",
+      "labelTr": "Hitap edilen kişi büyük ahlâk üzere olmakla nitelenir; bu ayette özel adı açıkça geçmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "69:18",
+      "subjectId": "people",
+      "predicateId": "is_presented",
+      "objectId": null,
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "يومئذ تعرضون لا تخفي منكم خافية",
+      "labelTr": "O gün sunulma ve gizlinin kalmaması anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "70:24",
+      "subjectId": "wealth",
+      "predicateId": "has_right",
+      "objectId": "known_due",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "في امولهم حق معلوم",
+      "labelTr": "Anlatılan kişilerin mallarında belirli bir hak bulunduğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "70:25",
+      "subjectId": "known_due",
+      "predicateId": "is_allocated_to",
+      "objectId": "needy_requester",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "للسائل والمحروم",
+      "labelTr": "Önceki ayetteki hakkın isteyen ve mahruma yönelik olduğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "70:24"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "71:10",
+      "subjectId": "recipient",
+      "predicateId": "asks_for",
+      "objectId": "forgiveness",
+      "modality": "reported_command",
+      "polarity": "positive",
+      "patternAr": "فقلت استغفروا ربكم",
+      "labelTr": "Nûh’un bağışlanma dileme çağrısı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "72:18",
+      "subjectId": "mosque",
+      "predicateId": "is_owned_by",
+      "objectId": "allah",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان المسجد لله",
+      "labelTr": "Mescitlerin Allah’a aidiyeti belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "73:4",
+      "subjectId": "recipient",
+      "predicateId": "recites",
+      "objectId": "quran",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "رتل القران ترتيلا",
+      "labelTr": "Kur’an’ı tertîl üzere okuma çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "74:4",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "cleansing_clothes",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "ثيابك فطهر",
+      "labelTr": "Elbiseleri temizleme emri verilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "75:14",
+      "subjectId": "human",
+      "predicateId": "is_witness_of",
+      "objectId": "accounted_self",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الانسن علي نفسه بصيرة",
+      "labelTr": "İnsanın kendi nefsine tanıklığı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "76:8",
+      "subjectId": "good_people",
+      "predicateId": "gives",
+      "objectId": "food",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "يطعمون الطعام علي حبه مسكينا ويتيما واسيرا",
+      "labelTr": "Yoksula, yetime ve esire yiyecek verenler anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "76:5"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "76:9",
+      "subjectId": "good_people",
+      "predicateId": "has_purpose",
+      "objectId": "good_intention",
+      "modality": "reported_speech",
+      "polarity": "positive",
+      "patternAr": "انما نطعمكم لوجه الله",
+      "labelTr": "Yedirme amacının Allah’ın rızası olduğunu belirten söz aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "76:8"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "76:9",
+      "subjectId": "good_people",
+      "predicateId": "asks_for",
+      "objectId": "reward",
+      "modality": "reported_speech",
+      "polarity": "negative",
+      "patternAr": "لا نريد منكم جزاء ولا شكورا",
+      "labelTr": "Yemek verilenlerden karşılık ve teşekkür istenmediği aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "77:20",
+      "subjectId": "human",
+      "predicateId": "has_origin",
+      "objectId": "water",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "الم نخلقكم من ماء مهين",
+      "labelTr": "İnsanın değersiz görülen sudan yaratılışı soru biçiminde hatırlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "78:6",
+      "subjectId": "earth",
+      "predicateId": "compared_with",
+      "objectId": "earth_cradle",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "الم نجعل الارض مهدا",
+      "labelTr": "Yeryüzü döşek benzetmesiyle sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "78:7",
+      "subjectId": "mountains",
+      "predicateId": "compared_with",
+      "objectId": "mountain_pegs",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الجبال اوتادا",
+      "labelTr": "Dağlar kazık benzetmesiyle anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "79:40",
+      "subjectId": "recipient",
+      "predicateId": "restrains",
+      "objectId": "ego_desire",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "نهي النفس عن الهوي",
+      "labelTr": "Nefsini hevâdan alıkoyan kişi tarif edilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "79:41",
+      "subjectId": "restrained_self",
+      "predicateId": "is_recompensed_by",
+      "objectId": "paradise",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "فان الجنة هي الماوي",
+      "labelTr": "Önceki ayette tarif edilen kişi için cennet sığınak olarak bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "79:40"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "80:24",
+      "subjectId": "human",
+      "predicateId": "reflects_on",
+      "objectId": "food",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فلينظر الانسن الي طعامه",
+      "labelTr": "İnsana yiyeceğine bakıp düşünme çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "81:8",
+      "subjectId": "buried_girl",
+      "predicateId": "is_questioned_about",
+      "objectId": null,
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "اذا الموءدة سئلت",
+      "labelTr": "Diri gömülen kız çocuğuna soru yöneltilmesi tasvir edilir; kız çocuğuna suç yüklenmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "81:9",
+      "subjectId": "buried_girl",
+      "predicateId": "is_killed",
+      "objectId": null,
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "باي ذنب قتلت",
+      "labelTr": "Öldürmenin hangi günah yüzünden olduğu sorgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "81:8"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "82:10",
+      "subjectId": "recording_angels",
+      "predicateId": "protects",
+      "objectId": "people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان عليكم لحفظين",
+      "labelTr": "İnsanlar üzerinde gözetleyenlerin bulunduğu bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "82:11",
+      "subjectId": "recording_angels",
+      "predicateId": "performs",
+      "objectId": "accounting_record",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "كراما كتبين",
+      "labelTr": "Önceki ayetteki gözetleyenler değerli yazıcılar olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "82:10"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "83:1",
+      "subjectId": "fraudulent_measurers",
+      "predicateId": "is_warned",
+      "objectId": null,
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "ويل للمطففين",
+      "labelTr": "Eksik ölçenlere yönelik uyarı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "84:6",
+      "subjectId": "human",
+      "predicateId": "proceeds_to",
+      "objectId": "meeting_god",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "يايها الانسن انك كادح الي ربك كدحا فملقيه",
+      "labelTr": "İnsanın çabası Rabbe kavuşma bağlamında anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "85:10",
+      "subjectId": "persecutors",
+      "predicateId": "is_recompensed_by",
+      "objectId": "punishment",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "فتنوا المؤمنين والمؤمنت ثم لم يتوبوا فلهم عذاب جهنم",
+      "labelTr": "Müminlere eziyet edip ardından tövbe etmeyenler için azap bildirilir; koşul korunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "86:5",
+      "subjectId": "human",
+      "predicateId": "reflects_on",
+      "objectId": "human_origin",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فلينظر الانسن مم خلق",
+      "labelTr": "İnsana neden yaratıldığı üzerinde düşünme çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "87:14",
+      "subjectId": "purified_self",
+      "predicateId": "is_recompensed_by",
+      "objectId": "success",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "قد افلح من تزكي",
+      "labelTr": "Arınan kişinin kurtuluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "87:15",
+      "subjectId": "purified_self",
+      "predicateId": "performs",
+      "objectId": "prayer",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ذكر اسم ربه فصلي",
+      "labelTr": "Rabbin adını anıp namaz kılma önceki kişiyle ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "87:14"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "88:17",
+      "subjectId": "recipient",
+      "predicateId": "reflects_on",
+      "objectId": "camel",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "افلا ينظرون الي الابل كيف خلقت",
+      "labelTr": "Devenin yaratılışına bakmama sorgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "89:17",
+      "subjectId": "recipient",
+      "predicateId": "honors",
+      "objectId": "orphans",
+      "modality": "criticism",
+      "polarity": "negative",
+      "patternAr": "لا تكرمون اليتيم",
+      "labelTr": "Yetime değer vermeme eleştirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "89:18",
+      "subjectId": "recipient",
+      "predicateId": "enjoins",
+      "objectId": "food",
+      "modality": "criticism",
+      "polarity": "negative",
+      "patternAr": "لا تحضون علي طعام المسكين",
+      "labelTr": "Yoksulu doyurmaya teşvik etmeme eleştirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "90:13",
+      "subjectId": null,
+      "predicateId": "redeems",
+      "objectId": "enslaved_person",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فك رقبة",
+      "labelTr": "Boyunduruk altındaki kişiyi özgürleştirme sarp yolu aşma açıklamasında yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:12"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "90:14",
+      "subjectId": null,
+      "predicateId": "gives",
+      "objectId": "food",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "اطعم في يوم ذي مسغبة",
+      "labelTr": "Açlık gününde yedirme aynı açıklamanın parçasıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:12"
+        ],
+        "resolution": "editorial_local_passage",
+        "roleNoteTr": "Yedirme eyleminin zamanı: açlığın hüküm sürdüğü gün. Veren kişi açık adla belirtilmez."
+      }
+    },
+    {
+      "verseId": "90:15",
+      "subjectId": null,
+      "predicateId": "feeds",
+      "objectId": "orphans",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "يتيما ذا مقربة",
+      "labelTr": "Yedirmenin muhataplarından biri yakın yetimdir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:14"
+        ],
+        "resolution": "verb_from_immediately_preceding_verse"
+      }
+    },
+    {
+      "verseId": "90:16",
+      "subjectId": null,
+      "predicateId": "feeds",
+      "objectId": "poor",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "مسكينا ذا متربة",
+      "labelTr": "Yedirmenin diğer muhatabı yoksuldur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:14"
+        ],
+        "resolution": "verb_from_immediately_preceding_verse"
+      }
+    },
+    {
+      "verseId": "91:9",
+      "subjectId": "purified_self",
+      "predicateId": "is_recompensed_by",
+      "objectId": "success",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "قد افلح من زكيها",
+      "labelTr": "Nefsini arındıranın kurtuluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:7"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "91:10",
+      "subjectId": "ruined_self",
+      "predicateId": "is_recompensed_by",
+      "objectId": "loss",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "قد خاب من دسيها",
+      "labelTr": "Nefsini kirletenin kaybı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:7"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "92:5",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "generosity",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "فاما من اعطي واتقي",
+      "labelTr": "Verip takvâ gösteren kişinin koşullu tasviri başlar.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "92:6",
+      "subjectId": "recipient",
+      "predicateId": "believes_in",
+      "objectId": "goodness",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "صدق بالحسني",
+      "labelTr": "Aynı kişinin güzeli doğrulaması tasvire eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:5"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "92:7",
+      "subjectId": "recipient",
+      "predicateId": "is_recompensed_by",
+      "objectId": "ease",
+      "modality": "conditional_prediction",
+      "polarity": "positive",
+      "patternAr": "فسنيسره لليسري",
+      "labelTr": "Önceki koşulları taşıyan kişi için kolaylaştırma bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:5",
+          "92:6"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "93:9",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "orphan_abuse",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "فاما اليتيم فلا تقهر",
+      "labelTr": "Yetimi ezmeme çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "93:10",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "reproachful_speech",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "اما السائل فلا تنهر",
+      "labelTr": "İsteyeni azarlamama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "93:11",
+      "subjectId": "recipient",
+      "predicateId": "remembers",
+      "objectId": "divine_favor",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "بنعمة ربك فحدث",
+      "labelTr": "Rabbin nimetini anlatma istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "94:5",
+      "subjectId": "hardship",
+      "predicateId": "accompanies",
+      "objectId": "ease",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "فان مع العسر يسرا",
+      "labelTr": "Zorlukla birlikte kolaylık bulunduğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "94:6",
+      "subjectId": "hardship",
+      "predicateId": "accompanies",
+      "objectId": "ease",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان مع العسر يسرا",
+      "labelTr": "Zorluk-kolaylık beraberliği tekrarlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "94:7",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "work_after_completion",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "فاذا فرغت فانصب",
+      "labelTr": "Boşalma/tamamlama sonrasında yönelip çabalama çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "94:8",
+      "subjectId": "recipient",
+      "predicateId": "proceeds_to",
+      "objectId": "lord",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "الي ربك فارغب",
+      "labelTr": "Yönelişin Rabbe olması istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "95:4",
+      "subjectId": "human",
+      "predicateId": "has_attribute",
+      "objectId": "good_form",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "لقد خلقنا الانسن في احسن تقويم",
+      "labelTr": "İnsan güzel kıvamda yaratılmış olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "95:5",
+      "subjectId": "human",
+      "predicateId": "is_returned_to",
+      "objectId": "lower_state",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ثم رددنه اسفل سفلين",
+      "labelTr": "Önceki insan anlatımında aşağı duruma dönüş bildirilir; sonraki istisna ile birlikte okunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "95:4",
+          "95:6"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "95:6",
+      "subjectId": "believers",
+      "predicateId": "is_recompensed_by",
+      "objectId": "reward_unending",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "الا الذين امنوا وعملوا الصلحت فلهم اجر غير ممنون",
+      "labelTr": "İman ve iyi iş sahipleri istisna edilerek kesintisiz karşılıkla anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "96:1",
+      "subjectId": "recipient",
+      "predicateId": "recites",
+      "objectId": "divine_name",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقرا باسم ربك الذي خلق",
+      "labelTr": "Yaratan Rabbin adıyla okuma çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "96:2",
+      "subjectId": "human",
+      "predicateId": "has_origin",
+      "objectId": "clinging_substance",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "خلق الانسن من علق",
+      "labelTr": "İnsanın alaktan yaratılışı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "96:3",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "recitation",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "اقرا وربك الاكرم",
+      "labelTr": "Okuma çağrısı tekrarlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "96:4",
+      "subjectId": "lord",
+      "predicateId": "teaches_with",
+      "objectId": "pen",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الذي علم بالقلم",
+      "labelTr": "Rab kalemle öğreten olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:3"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "96:5",
+      "subjectId": "lord",
+      "predicateId": "teaches",
+      "objectId": "human",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "علم الانسن ما لم يعلم",
+      "labelTr": "İnsana bilmediğinin öğretilmesi belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:3"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "97:1",
+      "subjectId": null,
+      "predicateId": "revealed_during",
+      "objectId": "night_of_decree",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انا انزلنه في ليلة القدر",
+      "labelTr": "Zamirle anılan nesnenin Kadir gecesinde indirilişi belirtilir; Kur’an çözümü ayrı yorum kaydı gerektirir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "97:3",
+      "subjectId": "night_of_decree",
+      "predicateId": "is_better_than",
+      "objectId": "thousand_months",
+      "modality": "comparison",
+      "polarity": "positive",
+      "patternAr": "ليلة القدر خير من الف شهر",
+      "labelTr": "Kadir gecesi bin aydan üstün olarak karşılaştırılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "97:4",
+      "subjectId": "angels",
+      "predicateId": "descends_during",
+      "objectId": "night_of_decree",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "تنزل الملئكة والروح فيها باذن ربهم",
+      "labelTr": "Melekler ve Ruh’un o gecedeki inişi Rabbin izniyle ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "97:3"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "97:5",
+      "subjectId": "night_of_decree",
+      "predicateId": "has_attribute",
+      "objectId": "peace",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "سلم هي حتي مطلع الفجر",
+      "labelTr": "Gecenin tan yerine kadar esenlik oluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "97:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "98:5",
+      "subjectId": "recipient",
+      "predicateId": "worships",
+      "objectId": "allah",
+      "modality": "obligation",
+      "polarity": "positive",
+      "patternAr": "ليعبدوا الله مخلصين له الدين",
+      "labelTr": "İbadetin Allah’a ve dini O’na özgü kılarak olması açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "98:5",
+      "subjectId": "recipient",
+      "predicateId": "establishes",
+      "objectId": "prayer",
+      "modality": "obligation",
+      "polarity": "positive",
+      "patternAr": "يقيموا الصلوة",
+      "labelTr": "Namazı yerine getirme yükümlülükler arasında anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "98:5",
+      "subjectId": "recipient",
+      "predicateId": "gives",
+      "objectId": "almsgiving",
+      "modality": "obligation",
+      "polarity": "positive",
+      "patternAr": "يؤتوا الزكوة",
+      "labelTr": "Zekât verme aynı yükümlülükler arasında anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "99:7",
+      "subjectId": "recipient",
+      "predicateId": "is_recompensed_by",
+      "objectId": "good_atoms",
+      "modality": "conditional_prediction",
+      "polarity": "positive",
+      "patternAr": "فمن يعمل مثقال ذرة خيرا يره",
+      "labelTr": "En küçük iyiliği yapanın onu göreceği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "99:8",
+      "subjectId": "recipient",
+      "predicateId": "is_recompensed_by",
+      "objectId": "evil_atoms",
+      "modality": "conditional_prediction",
+      "polarity": "positive",
+      "patternAr": "من يعمل مثقال ذرة شرا يره",
+      "labelTr": "En küçük kötülüğü yapanın onu göreceği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "100:6",
+      "subjectId": "human",
+      "predicateId": "has_attribute",
+      "objectId": "gratitude_failure",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الانسن لربه لكنود",
+      "labelTr": "İnsanın Rabbine karşı nankörlüğü ifade edilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "101:6",
+      "subjectId": null,
+      "predicateId": "has_attribute",
+      "objectId": "heavy_scales",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "فاما من ثقلت موزينه",
+      "labelTr": "Tartıları ağır gelen kişinin tasviri başlar.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "conditional_referent_unspecified"
+      }
+    },
+    {
+      "verseId": "101:7",
+      "subjectId": "recipient",
+      "predicateId": "is_recompensed_by",
+      "objectId": "good_life",
+      "modality": "conditional_prediction",
+      "polarity": "positive",
+      "patternAr": "فهو في عيشة راضية",
+      "labelTr": "Önceki koşulu taşıyan için hoş yaşayış bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:6"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "102:1",
+      "subjectId": "many_possessions",
+      "predicateId": "restrains",
+      "objectId": "recipient",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الهيكم التكاثر",
+      "labelTr": "Çokluk yarışının muhatapları oyalaması belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "103:1",
+      "subjectId": null,
+      "predicateId": "oath_mentions",
+      "objectId": "time_period",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "العصر",
+      "labelTr": "Asra yemin ifadesi modellenir; yemin edilen, eyleyen özne sayılmaz.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "103:2",
+      "subjectId": "human",
+      "predicateId": "has_attribute",
+      "objectId": "loss",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان الانسن لفي خسر",
+      "labelTr": "İnsan hüsran içinde olarak nitelenir; sonraki istisna ile okunur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "103:3"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "103:3",
+      "subjectId": "believers",
+      "predicateId": "enjoins",
+      "objectId": "truth",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "تواصوا بالحق",
+      "labelTr": "İstisna edilenlerin hakkı birbirine tavsiye etmesi belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "103:3",
+      "subjectId": "believers",
+      "predicateId": "enjoins",
+      "objectId": "patience",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "تواصوا بالصبر",
+      "labelTr": "Aynı kişilerin sabrı birbirine tavsiye etmesi belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "104:1",
+      "subjectId": "fault_finders",
+      "predicateId": "is_warned",
+      "objectId": null,
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "ويل لكل همزة لمزة",
+      "labelTr": "Ayıplayıp çekiştirenlere uyarı yöneltilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "105:1",
+      "subjectId": "lord",
+      "predicateId": "acts_upon",
+      "objectId": "people_of_elephant",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "كيف فعل ربك باصحب الفيل",
+      "labelTr": "Rabbin fil ashâbına yaptıkları soru biçiminde hatırlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "106:3",
+      "subjectId": "recipient",
+      "predicateId": "worships",
+      "objectId": "lord",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فليعبدوا رب هذا البيت",
+      "labelTr": "Bu evin Rabbine kulluk çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "106:4",
+      "subjectId": "lord",
+      "predicateId": "provides_for",
+      "objectId": "food",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الذي اطعمهم من جوع",
+      "labelTr": "Önceki ayetteki Rab açlıktan doyuran olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "106:3"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "106:4",
+      "subjectId": "lord",
+      "predicateId": "gives",
+      "objectId": "security",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "امنهم من خوف",
+      "labelTr": "Aynı Rab korkudan güvene çıkaran olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "106:3"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "107:1",
+      "subjectId": null,
+      "predicateId": "rejects",
+      "objectId": "religion",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "ارءيت الذي يكذب بالدين",
+      "labelTr": "Dini/hesabı yalanlayan kişi hakkında soru yöneltilir; anlam seçenekleri açık tutulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "107:2",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "orphan_abuse",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فذلك الذي يدع اليتيم",
+      "labelTr": "Önceki kişi yetimi itip kakan davranışıyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "107:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "107:3",
+      "subjectId": "recipient",
+      "predicateId": "enjoins",
+      "objectId": "food",
+      "modality": "description",
+      "polarity": "negative",
+      "patternAr": "لا يحض علي طعام المسكين",
+      "labelTr": "Yoksulu doyurmaya teşvik etmeme aynı kişinin niteliğidir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "107:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "107:4",
+      "subjectId": "praying_people",
+      "predicateId": "is_warned",
+      "objectId": null,
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "فويل للمصلين",
+      "labelTr": "Uyarı, sonraki ayetlerde nitelenen namaz kılanlara yöneliktir; tek ayetten genellenmez.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "107:5",
+          "107:6",
+          "107:7"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "107:5",
+      "subjectId": "praying_people",
+      "predicateId": "has_attribute",
+      "objectId": "prayer_negligence",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "عن صلاتهم ساهون",
+      "labelTr": "Uyarılan kişilerin namazlarından gafil oluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "107:4"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "107:6",
+      "subjectId": "praying_people",
+      "predicateId": "performs",
+      "objectId": "ostentation",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "الذين هم يراءون",
+      "labelTr": "Uyarılan kişilerin gösterişi belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "107:4"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "107:7",
+      "subjectId": "praying_people",
+      "predicateId": "gives",
+      "objectId": "assistance_small",
+      "modality": "description",
+      "polarity": "negative",
+      "patternAr": "يمنعون الماعون",
+      "labelTr": "Mâûnu engelleme, aynı kişilerin niteliği olarak aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "107:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "scopeNoteTr": "Mâûn ayrı bir anlam kavramıdır; genel yardım isteme ve istiane ile özdeşleştirilmez."
+      }
+    },
+    {
+      "verseId": "108:1",
+      "subjectId": null,
+      "predicateId": "gives",
+      "objectId": "abundant_good",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "انا اعطينك الكوثر",
+      "labelTr": "Muhataba kevserin verildiği bildirilir; veren özne zamirlidir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "108:2",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "prayer",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "فصل لربك",
+      "labelTr": "Rab için namaz çağrısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "108:2",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "sacrifice",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "انحر",
+      "labelTr": "Aynı hitapta kurban kesme emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "108:3",
+      "subjectId": "hostile_person",
+      "predicateId": "is_described_as",
+      "objectId": "cut_off",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "ان شانئك هو الابتر",
+      "labelTr": "Muhataba kin tutanın ebter oluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "109:1",
+      "subjectId": "muhammad",
+      "predicateId": "says_to",
+      "objectId": "disbelievers",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "قل يايها الكفرون",
+      "labelTr": "İnkâr edenlere hitap etme emri verilir.",
+      "context": {
+        "scope": "reported_address",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role",
+        "speakerId": "muhammad",
+        "addresseeId": "disbelievers"
+      }
+    },
+    {
+      "verseId": "109:2",
+      "subjectId": "muhammad",
+      "predicateId": "worships",
+      "objectId": "disputed_worship_objects",
+      "modality": "reported_speech",
+      "polarity": "negative",
+      "patternAr": "لا اعبد ما تعبدون",
+      "labelTr": "Konuşanın muhatapların taptıklarına ibadeti olumsuzlanır.",
+      "context": {
+        "scope": "reported_address",
+        "contextVerseIds": [
+          "109:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "muhammad",
+        "addresseeId": "disbelievers"
+      }
+    },
+    {
+      "verseId": "109:3",
+      "subjectId": "disbelievers",
+      "predicateId": "worships",
+      "objectId": "speaker_worship_object",
+      "modality": "reported_speech",
+      "polarity": "negative",
+      "patternAr": "لا انتم عبدون ما اعبد",
+      "labelTr": "Muhatapların konuşanın ibadet ettiğine ibadeti olumsuzlanır.",
+      "context": {
+        "scope": "reported_address",
+        "contextVerseIds": [
+          "109:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "muhammad",
+        "addresseeId": "disbelievers"
+      }
+    },
+    {
+      "verseId": "109:4",
+      "subjectId": "muhammad",
+      "predicateId": "worships",
+      "objectId": "disputed_worship_objects",
+      "modality": "reported_speech",
+      "polarity": "negative",
+      "patternAr": "لا انا عابد ما عبدتم",
+      "labelTr": "Konuşanın muhatapların taptıklarına ibadeti tekrar olumsuzlanır.",
+      "context": {
+        "scope": "reported_address",
+        "contextVerseIds": [
+          "109:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "muhammad",
+        "addresseeId": "disbelievers"
+      }
+    },
+    {
+      "verseId": "109:5",
+      "subjectId": "disbelievers",
+      "predicateId": "worships",
+      "objectId": "speaker_worship_object",
+      "modality": "reported_speech",
+      "polarity": "negative",
+      "patternAr": "لا انتم عبدون ما اعبد",
+      "labelTr": "Muhataplara ait olumsuz ifade tekrarlanır.",
+      "context": {
+        "scope": "reported_address",
+        "contextVerseIds": [
+          "109:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "muhammad",
+        "addresseeId": "disbelievers"
+      }
+    },
+    {
+      "verseId": "109:6",
+      "subjectId": "religion",
+      "predicateId": "discriminates_from",
+      "objectId": "religion",
+      "modality": "reported_speech",
+      "polarity": "positive",
+      "patternAr": "لكم دينكم ولي دين",
+      "labelTr": "Konuşanla muhatapların dinleri ayrıştırılarak hitap edilir.",
+      "context": {
+        "scope": "reported_address",
+        "contextVerseIds": [
+          "109:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": "muhammad",
+        "addresseeId": "disbelievers"
+      }
+    },
+    {
+      "verseId": "110:1",
+      "subjectId": "divine_help",
+      "predicateId": "accompanies",
+      "objectId": "conquest",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "اذا جاء نصر الله والفتح",
+      "labelTr": "Yardım ve fetih, devamdaki çağrının koşullu zaman bağlamıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "110:2",
+      "subjectId": "people",
+      "predicateId": "proceeds_to",
+      "objectId": "religion",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "الناس يدخلون في دين الله افواجا",
+      "labelTr": "İnsanların Allah’ın dinine topluluklar halinde girişi anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "110:3",
+      "subjectId": "recipient",
+      "predicateId": "asks_for",
+      "objectId": "forgiveness",
+      "modality": "conditional_command",
+      "polarity": "positive",
+      "patternAr": "فسبح بحمد ربك واستغفره",
+      "labelTr": "Önceki koşul bağlamında tesbih ve bağışlanma dileme istenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "110:1",
+          "110:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "111:1",
+      "subjectId": "abu_lahab",
+      "predicateId": "is_recompensed_by",
+      "objectId": "loss",
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "تبت يدا ابي لهب وتب",
+      "labelTr": "Ebû Leheb hakkında kayıp ve helâk ifadesi aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "112:1",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "oneness",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الله احد",
+      "labelTr": "Allah’ın birliği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "112:2",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "eternal_support",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "الله الصمد",
+      "labelTr": "Allah Samed olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "112:3",
+      "subjectId": "allah",
+      "predicateId": "gives_birth_to",
+      "objectId": null,
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لم يلد",
+      "labelTr": "Allah hakkında doğurma eylemi olumsuzlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "112:1",
+          "112:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "112:4",
+      "subjectId": "allah",
+      "predicateId": "has_equal",
+      "objectId": "equal_peer",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لم يكن له كفوا احد",
+      "labelTr": "Allah’a denk bulunması olumsuzlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "112:1",
+          "112:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "113:1",
+      "subjectId": "recipient",
+      "predicateId": "takes_refuge_in",
+      "objectId": "lord",
+      "modality": "reported_supplication",
+      "polarity": "positive",
+      "patternAr": "قل اعوذ برب الفلق",
+      "labelTr": "Tan yerinin Rabbine sığınma sözü öğretilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "113:2",
+      "subjectId": "recipient",
+      "predicateId": "seeks_protection_from",
+      "objectId": "harm_from_created",
+      "modality": "reported_supplication",
+      "polarity": "positive",
+      "patternAr": "من شر ما خلق",
+      "labelTr": "Sığınmanın kapsamı yaratılanların şerrini içerir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "113:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "114:1",
+      "subjectId": "recipient",
+      "predicateId": "takes_refuge_in",
+      "objectId": "lord",
+      "modality": "reported_supplication",
+      "polarity": "positive",
+      "patternAr": "قل اعوذ برب الناس",
+      "labelTr": "İnsanların Rabbine sığınma sözü öğretilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "114:2",
+      "subjectId": "lord",
+      "predicateId": "rules_over",
+      "objectId": "people",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ملك الناس",
+      "labelTr": "Sığınılan Rab insanların meliki olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "114:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "114:3",
+      "subjectId": "lord",
+      "predicateId": "is_described_as",
+      "objectId": "gods",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "اله الناس",
+      "labelTr": "Sığınılan Rab insanların ilâhı olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "114:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "114:4",
+      "subjectId": "recipient",
+      "predicateId": "seeks_protection_from",
+      "objectId": "whispering",
+      "modality": "reported_supplication",
+      "polarity": "positive",
+      "patternAr": "من شر الوسواس الخناس",
+      "labelTr": "Sığınmanın kapsamı vesvese verenin şerrini içerir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "114:1"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "114:5",
+      "subjectId": "whisperer",
+      "predicateId": "whispers_into",
+      "objectId": "human_chests",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "يوسوس في صدور الناس",
+      "labelTr": "Vesvesenin insanların göğüslerine yönelik oluşu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "114:6",
+      "subjectId": "whisperer",
+      "predicateId": "has_source_domain",
+      "objectId": "jinn",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "من الجنة والناس",
+      "labelTr": "Vesvese bağlamında cin ve insan anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "114:5"
+        ],
+        "resolution": "editorial_local_passage",
+        "scopeNoteTr": "Cin ve insan, vesvese verenin kaynak alanı olarak yorumlanan bağlam taslağıdır; bu tamlamanın yorumu incelemeye açıktır."
+      }
+    },
+    {
+      "verseId": "2:44",
+      "subjectId": "recipient",
+      "predicateId": "forgets",
+      "objectId": "accounted_self",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "تنسون انفسكم",
+      "labelTr": "Kişinin kendini unutması, başkalarına iyilik buyurma ile birlikte sorgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_editorial_role"
+      }
+    },
+    {
+      "verseId": "6:82",
+      "subjectId": "unmixed_believers",
+      "predicateId": "mixes",
+      "objectId": "injustice",
+      "modality": "conditional_description",
+      "polarity": "negative",
+      "patternAr": "لم يلبسوا ايمنهم بظلم",
+      "labelTr": "Tanımlanan grubun imanına zulüm karıştırması olumsuzlanır; zulmün kapsamına otomatik yorum eklenmez.",
+      "context": {
+        "scope": "qualified_group",
+        "contextVerseIds": [],
+        "resolution": "explicit_relative_clause",
+        "roleNoteTr": "Özne, bütün müminler değil; imanlarına zulüm karıştırmayanlar kaydıyla tanımlanan gruptur."
+      }
+    },
+    {
+      "verseId": "112:3",
+      "subjectId": "allah",
+      "predicateId": "is_born_from",
+      "objectId": null,
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "لم يولد",
+      "labelTr": "Allah hakkında doğmuş olma durumu olumsuzlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "112:1",
+          "112:2"
+        ],
+        "resolution": "editorial_local_passage"
+      }
+    },
+    {
+      "verseId": "5:8",
+      "subjectId": "justice",
+      "predicateId": "is_closer_to",
+      "objectId": "god_consciousness",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "اعدلوا هو اقرب للتقوي",
+      "labelTr": "Adaletli davranma, takvâya daha yakın olarak gerekçelendirilir.",
+      "context": {
+        "scope": "local_reason_clause",
+        "contextVerseIds": [
+          "5:8"
+        ],
+        "resolution": "pronoun_refers_to_preceding_action",
+        "roleNoteTr": "هو zamiri, hemen önceki اعدلوا fiilinin adaletli davranma içeriğine bağlanan editoryal bir çözümlemedir."
+      }
+    }
+  ],
+  "semanticBridges": [
+    {
+      "id": "verified-knowledge",
+      "from": {
+        "verseId": "49:6",
+        "predicateId": "performs",
+        "objectId": "verification"
+      },
+      "to": {
+        "verseId": "17:36",
+        "predicateId": "pursues",
+        "objectId": "ignorance"
+      },
+      "reasonTr": "49:6 haber üzerine araştırmayı belirli bir koşulda emreder; 17:36 bilgisi olmayanın peşinden gitmeyi yasaklar. Haber değerlendirme ve bilgiye dayalı davranma açısından karşılaştırılır; koşul ve hitap farkı korunur.",
+      "questionTr": "Davranışa geçmeden önce bilgi nasıl sınanır?"
+    },
+    {
+      "id": "worship-statement-command",
+      "from": {
+        "verseId": "1:5",
+        "predicateId": "worships",
+        "objectId": "allah"
+      },
+      "to": {
+        "verseId": "4:36",
+        "predicateId": "worships",
+        "objectId": "allah"
+      },
+      "reasonTr": "1:5 dua edenlerin kulluk beyanını, 4:36 muhataplara kulluk emrini içerir. Aynı eylem ve yönelim, farklı söz edimleri olarak birlikte incelenir.",
+      "questionTr": "Kulluk beyanı ile kulluk emri nasıl ilişkilidir?"
+    },
+    {
+      "id": "qualified-belief-injustice",
+      "from": {
+        "verseId": "6:82",
+        "predicateId": "mixes",
+        "objectId": "injustice"
+      },
+      "to": {
+        "verseId": "31:13",
+        "predicateId": "is_characterized_as",
+        "objectId": "injustice"
+      },
+      "reasonTr": "6:82 imanlarına zulüm karıştırmayan grubu tarif eder; 31:13 Lokman’ın öğüdünde şirki büyük zulüm olarak niteler. Zulmün kapsamını incelemek için bir köprüdür; bütün zulmün şirk olduğu sonucu çıkarılmaz.",
+      "questionTr": "Zulüm kavramının kapsamı bu iki bağlamda nasıl kuruluyor?"
+    },
+    {
+      "id": "justice-command-application",
+      "from": {
+        "verseId": "16:90",
+        "predicateId": "commands",
+        "objectId": "justice"
+      },
+      "to": {
+        "verseId": "5:8",
+        "predicateId": "performs",
+        "objectId": "justice"
+      },
+      "reasonTr": "16:90 adalet emrini Allah’a atfeder; 5:8 muhataplara düşmanlık bağlamında adaletli olmayı emreder. İlke ve bağlama uygulanışı karşılaştırılır.",
+      "questionTr": "Adalet ilkesi çatışma bağlamında nasıl ifade edilir?"
+    },
+    {
+      "id": "speech-action-question",
+      "from": {
+        "verseId": "2:44",
+        "predicateId": "forgets",
+        "objectId": "accounted_self"
+      },
+      "to": {
+        "verseId": "61:2",
+        "predicateId": "performs",
+        "objectId": "speech"
+      },
+      "reasonTr": "2:44 başkasına iyilik buyururken kendini unutmayı; 61:2 yapılmayanı söylemeyi sorgular. Söz ile kişinin eylemi arasındaki tutarlılık ortak araştırma sorusudur.",
+      "questionTr": "Sözün kişinin davranışına yönelmesi nasıl sorgulanır?"
+    },
+    {
+      "id": "speech-action-evaluation",
+      "from": {
+        "verseId": "61:2",
+        "predicateId": "performs",
+        "objectId": "speech"
+      },
+      "to": {
+        "verseId": "61:3",
+        "predicateId": "criticizes",
+        "objectId": "hypocrisy_of_action"
+      },
+      "reasonTr": "61:2 soru biçiminde ortaya konan söz-eylem uyumsuzluğu, 61:3 içinde eleştiri biçiminde devam eder. Ardışıklık yalnızca bağlam desteğidir; bağlantının dayanağı iki anlam kaydıdır.",
+      "questionTr": "Sorunun ardından hangi değerlendirme gelir?"
+    }
+  ]
+}

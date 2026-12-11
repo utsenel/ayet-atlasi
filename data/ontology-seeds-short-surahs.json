@@ -1,0 +1,3717 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "version": "2026.12.10.3",
+    "languageOfAnalysis": "ar",
+    "languageOfPresentation": "tr",
+    "status": "editorial_draft",
+    "methodTr": "Kısa sûrelerde daha önce anotasyonlanmamış seçili Arapça cümleciklere ait rol ve söz edimi taslakları. Türkçe meal çıkarım girdisi değildir.",
+    "scopeTr": "Kayıtların sayısı ayetlerin bütün anlamlarının çözüldüğü anlamına gelmez. Bağlamdan çözülen roller editoryaldir; belirsiz özne ve nesneler boş bırakılmıştır."
+  },
+  "additionalConcepts": [
+    {
+      "id": "oath_city",
+      "labelTr": "Yeminle anılan şehir",
+      "labelAr": "البلد",
+      "kind": "entity",
+      "parentIds": [
+        "place"
+      ]
+    },
+    {
+      "id": "human_eyes",
+      "labelTr": "İnsanın gözleri",
+      "labelAr": "عينين",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "human_tongue",
+      "labelTr": "İnsanın dili",
+      "labelAr": "لسان",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "human_lips",
+      "labelTr": "İnsanın dudakları",
+      "labelAr": "شفتين",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "two_paths",
+      "labelTr": "İki belirgin yol",
+      "labelAr": "النجدين",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ]
+    },
+    {
+      "id": "steep_pass",
+      "labelTr": "Sarp geçit",
+      "labelAr": "العقبة",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ]
+    },
+    {
+      "id": "right_side_people",
+      "labelTr": "Sağ taraf ehli",
+      "labelAr": "أصحاب الميمنة",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "left_side_people",
+      "labelTr": "Sol taraf ehli",
+      "labelAr": "أصحاب المشأمة",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "th_amud",
+      "labelTr": "Semûd topluluğu",
+      "labelAr": "ثمود",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "rebel_in_thamud",
+      "labelTr": "Semûd’un azgın kişisi",
+      "labelAr": "أشقاها",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ]
+    },
+    {
+      "id": "female_camel",
+      "labelTr": "Kıssadaki dişi deve",
+      "labelAr": "ناقة الله",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "watering_right",
+      "labelTr": "Su içme hakkı",
+      "labelAr": "سقياها",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ]
+    },
+    {
+      "id": "destruction",
+      "labelTr": "Helâk / yıkım",
+      "labelAr": "دمدم",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ]
+    },
+    {
+      "id": "aftermath",
+      "labelTr": "Sonuç / âkıbet",
+      "labelAr": "عقباها",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ]
+    },
+    {
+      "id": "male_female",
+      "labelTr": "Erkek ve dişi",
+      "labelAr": "الذكر والأنثى",
+      "kind": "concept",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "diverse_efforts",
+      "labelTr": "Çabaların farklılığı",
+      "labelAr": "سعيكم لشتى",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "best_promise",
+      "labelTr": "En güzel olan / hüsnâ",
+      "labelAr": "الحسنى",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ]
+    },
+    {
+      "id": "self_sufficient_claim",
+      "labelTr": "Kendini yeterli görme",
+      "labelAr": "استغنى",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "world_and_afterlife",
+      "labelTr": "İlk ve son hayat",
+      "labelAr": "الأولى والآخرة",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ]
+    },
+    {
+      "id": "blazing_fire",
+      "labelTr": "Alevlenen ateş",
+      "labelAr": "نارا تلظى",
+      "kind": "entity",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "most_wretched",
+      "labelTr": "En bedbaht diye anılan kişi",
+      "labelAr": "الأشقى",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "satisfaction",
+      "labelTr": "Hoşnutluk",
+      "labelAr": "رضا",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "abandonment",
+      "labelTr": "Terk edilme",
+      "labelAr": "ودع",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "hatred",
+      "labelTr": "Buğzetme",
+      "labelAr": "قلى",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "later_better",
+      "labelTr": "Sonraki durumun üstünlüğü",
+      "labelAr": "الآخرة خير من الأولى",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "shelter",
+      "labelTr": "Barınma / koruma",
+      "labelAr": "آوى",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "needy_condition",
+      "labelTr": "Yoksulluk hâli",
+      "labelAr": "عائلا",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "chest_expansion",
+      "labelTr": "Göğsün genişletilmesi",
+      "labelAr": "شرح الصدر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "back_burden",
+      "labelTr": "Sırta yük olan ağırlık",
+      "labelAr": "أنقض ظهرك",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "raised_remembrance",
+      "labelTr": "Anılmanın yükseltilmesi",
+      "labelAr": "رفع الذكر",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "fig",
+      "labelTr": "İncir",
+      "labelAr": "التين",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "olive",
+      "labelTr": "Zeytin",
+      "labelAr": "الزيتون",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "wisest_judgment",
+      "labelTr": "Hükümde en üstün hikmet",
+      "labelAr": "أحكم الحاكمين",
+      "kind": "concept",
+      "parentIds": [
+        "divine"
+      ]
+    },
+    {
+      "id": "prohibiting_prayer_person",
+      "labelTr": "Namazı engelleyen kişi",
+      "labelAr": "الذي ينهى",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ]
+    },
+    {
+      "id": "praying_servant",
+      "labelTr": "Namaz kılan kul",
+      "labelAr": "عبدا إذا صلى",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ]
+    },
+    {
+      "id": "forelock",
+      "labelTr": "Alın / perçem",
+      "labelAr": "ناصية",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "assembly",
+      "labelTr": "Meclis / topluluk",
+      "labelAr": "ناديه",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "guardians_of_punishment",
+      "labelTr": "Zebâniler",
+      "labelAr": "الزبانية",
+      "kind": "entity",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "purified_pages",
+      "labelTr": "Arınmış sahifeler",
+      "labelAr": "صحفا مطهرة",
+      "kind": "entity",
+      "parentIds": [
+        "communication"
+      ]
+    },
+    {
+      "id": "upright_writings",
+      "labelTr": "Dosdoğru yazılı hükümler",
+      "labelAr": "كتب قيمة",
+      "kind": "entity",
+      "parentIds": [
+        "communication"
+      ]
+    },
+    {
+      "id": "division",
+      "labelTr": "Ayrılığa düşme",
+      "labelAr": "تفرق",
+      "kind": "concept",
+      "parentIds": [
+        "social_relation"
+      ]
+    },
+    {
+      "id": "worst_creation",
+      "labelTr": "Yaratılmışların en kötüsü",
+      "labelAr": "شر البرية",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "best_creation",
+      "labelTr": "Yaratılmışların en hayırlısı",
+      "labelAr": "خير البرية",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "earthquake",
+      "labelTr": "Yerin sarsılması",
+      "labelAr": "زلزال",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ]
+    },
+    {
+      "id": "earth_burdens",
+      "labelTr": "Yerin yükleri",
+      "labelAr": "أثقالها",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "earth_news",
+      "labelTr": "Yerin haberleri",
+      "labelAr": "أخبارها",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ]
+    },
+    {
+      "id": "scattered_groups",
+      "labelTr": "Dağınık topluluklar",
+      "labelAr": "أشتاتا",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "galloping_creatures",
+      "labelTr": "Koşanlar",
+      "labelAr": "العاديات",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "sparks",
+      "labelTr": "Kıvılcımlar",
+      "labelAr": "قدحا",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "morning_raid",
+      "labelTr": "Sabah baskını",
+      "labelAr": "المغيرات صبحا",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ]
+    },
+    {
+      "id": "dust",
+      "labelTr": "Toz",
+      "labelAr": "نقعا",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "graves",
+      "labelTr": "Kabirler",
+      "labelAr": "القبور",
+      "kind": "entity",
+      "parentIds": [
+        "place"
+      ]
+    },
+    {
+      "id": "hearts_contents",
+      "labelTr": "Göğüslerde saklı olanlar",
+      "labelAr": "ما في الصدور",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ]
+    },
+    {
+      "id": "striking_event",
+      "labelTr": "Kāria / dehşetli olay",
+      "labelAr": "القارعة",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "scattered_moths",
+      "labelTr": "Dağılan pervaneler",
+      "labelAr": "الفراش المبثوث",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "carded_wool",
+      "labelTr": "Atılmış yün",
+      "labelAr": "العهن المنفوش",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "light_scales",
+      "labelTr": "Tartıların hafifliği",
+      "labelAr": "خفت موازينه",
+      "kind": "concept",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "abyss",
+      "labelTr": "Hâviye",
+      "labelAr": "هاوية",
+      "kind": "entity",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "hot_fire",
+      "labelTr": "Kızgın ateş",
+      "labelAr": "نار حامية",
+      "kind": "entity",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "certainty_knowledge",
+      "labelTr": "Kesin bilgi",
+      "labelAr": "علم اليقين",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ]
+    },
+    {
+      "id": "certainty_sight",
+      "labelTr": "Görerek kesinlik",
+      "labelAr": "عين اليقين",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ]
+    },
+    {
+      "id": "immortality_claim",
+      "labelTr": "Malın kalıcı kıldığı zannı",
+      "labelAr": "ماله أخلده",
+      "kind": "concept",
+      "parentIds": [
+        "epistemic"
+      ]
+    },
+    {
+      "id": "crushing_fire",
+      "labelTr": "Hutame",
+      "labelAr": "الحطمة",
+      "kind": "entity",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "lit_fire",
+      "labelTr": "Tutuşturulmuş ateş",
+      "labelAr": "نار موقدة",
+      "kind": "entity",
+      "parentIds": [
+        "eschatology"
+      ]
+    },
+    {
+      "id": "extended_columns",
+      "labelTr": "Uzatılmış direkler",
+      "labelAr": "عمد ممددة",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "plot",
+      "labelTr": "Tuzak / plan",
+      "labelAr": "كيد",
+      "kind": "concept",
+      "parentIds": [
+        "practice"
+      ]
+    },
+    {
+      "id": "baked_clay_stones",
+      "labelTr": "Pişmiş balçık taşları",
+      "labelAr": "حجارة من سجيل",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "eaten_stalks",
+      "labelTr": "Yenmiş ekin yaprakları",
+      "labelAr": "عصف مأكول",
+      "kind": "entity",
+      "parentIds": [
+        "natural_entity"
+      ]
+    },
+    {
+      "id": "quraysh",
+      "labelTr": "Kureyş",
+      "labelAr": "قريش",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "winter_summer_journeys",
+      "labelTr": "Kış ve yaz yolculukları",
+      "labelAr": "رحلة الشتاء والصيف",
+      "kind": "concept",
+      "parentIds": [
+        "event"
+      ]
+    },
+    {
+      "id": "abu_lahab_wife",
+      "labelTr": "Ebû Leheb’in eşi",
+      "labelAr": "امرأته",
+      "kind": "entity",
+      "parentIds": [
+        "person"
+      ]
+    },
+    {
+      "id": "firewood",
+      "labelTr": "Odun",
+      "labelAr": "الحطب",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "fiber_rope",
+      "labelTr": "Lifli ip",
+      "labelAr": "حبل من مسد",
+      "kind": "entity",
+      "parentIds": [
+        "material"
+      ]
+    },
+    {
+      "id": "darkness_harm",
+      "labelTr": "Karanlığın şerri",
+      "labelAr": "شر غاسق",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "knot_blowers_harm",
+      "labelTr": "Düğümlere üfleyenlerin şerri",
+      "labelAr": "شر النفاثات",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "envy_harm",
+      "labelTr": "Haset edenin şerri",
+      "labelAr": "شر حاسد",
+      "kind": "concept",
+      "parentIds": [
+        "state"
+      ]
+    },
+    {
+      "id": "believing_good_doers",
+      "labelTr": "İman edip iyi işler yapanlar",
+      "labelAr": "الذين آمنوا وعملوا الصالحات",
+      "kind": "entity",
+      "parentIds": [
+        "people_group"
+      ]
+    },
+    {
+      "id": "later_state",
+      "labelTr": "Sonraki durum / âhiret",
+      "labelAr": "الآخرة",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ]
+    },
+    {
+      "id": "former_state",
+      "labelTr": "İlk durum",
+      "labelAr": "الأولى",
+      "kind": "concept",
+      "parentIds": [
+        "time"
+      ]
+    },
+    {
+      "id": "recipient_remembrance",
+      "labelTr": "Muhatabın anılması",
+      "labelAr": "ذكرك",
+      "kind": "concept",
+      "parentIds": [
+        "communication"
+      ]
+    }
+  ],
+  "additionalPredicates": [
+    {
+      "id": "swears_by",
+      "labelTr": "yemin bağlamında anar",
+      "kind": "relation"
+    },
+    {
+      "id": "denies",
+      "labelTr": "yalanlar",
+      "kind": "relation"
+    },
+    {
+      "id": "follows",
+      "labelTr": "izler",
+      "kind": "relation"
+    },
+    {
+      "id": "covers",
+      "labelTr": "örter",
+      "kind": "relation"
+    },
+    {
+      "id": "clarifies",
+      "labelTr": "açığa çıkarır",
+      "kind": "relation"
+    },
+    {
+      "id": "warns_about",
+      "labelTr": "hakkında uyarır",
+      "kind": "relation"
+    },
+    {
+      "id": "withholds",
+      "labelTr": "esirger",
+      "kind": "relation"
+    },
+    {
+      "id": "avoids_fire",
+      "labelTr": "ateşten uzak tutulur",
+      "kind": "relation"
+    },
+    {
+      "id": "abandons",
+      "labelTr": "terk eder",
+      "kind": "relation"
+    },
+    {
+      "id": "hates",
+      "labelTr": "buğzeder",
+      "kind": "relation"
+    },
+    {
+      "id": "raises",
+      "labelTr": "yükseltir",
+      "kind": "relation"
+    },
+    {
+      "id": "burdens",
+      "labelTr": "ağırlık verir",
+      "kind": "relation"
+    },
+    {
+      "id": "prevents",
+      "labelTr": "engeller",
+      "kind": "relation"
+    },
+    {
+      "id": "calls",
+      "labelTr": "çağırır",
+      "kind": "relation"
+    },
+    {
+      "id": "contains",
+      "labelTr": "içerir",
+      "kind": "relation"
+    },
+    {
+      "id": "separates",
+      "labelTr": "ayrılığa düşer",
+      "kind": "relation"
+    },
+    {
+      "id": "is_in",
+      "labelTr": "içinde bulunur",
+      "kind": "relation"
+    },
+    {
+      "id": "shakes",
+      "labelTr": "sarsılır",
+      "kind": "relation"
+    },
+    {
+      "id": "brings_out",
+      "labelTr": "dışarı çıkarır",
+      "kind": "relation"
+    },
+    {
+      "id": "reports",
+      "labelTr": "haber verir",
+      "kind": "relation"
+    },
+    {
+      "id": "sees_deeds",
+      "labelTr": "işlerini görür",
+      "kind": "relation"
+    },
+    {
+      "id": "strikes_sparks",
+      "labelTr": "kıvılcım çıkarır",
+      "kind": "relation"
+    },
+    {
+      "id": "raises_dust",
+      "labelTr": "toz kaldırır",
+      "kind": "relation"
+    },
+    {
+      "id": "penetrates",
+      "labelTr": "arasına girer",
+      "kind": "relation"
+    },
+    {
+      "id": "strongly_loves",
+      "labelTr": "güçlü biçimde sever",
+      "kind": "relation"
+    },
+    {
+      "id": "counts",
+      "labelTr": "sayar",
+      "kind": "relation"
+    },
+    {
+      "id": "is_immortalized_by",
+      "labelTr": "ölümsüzleştiğini sanır",
+      "kind": "relation"
+    },
+    {
+      "id": "is_thrown_into",
+      "labelTr": "içine atılır",
+      "kind": "relation"
+    },
+    {
+      "id": "reaches",
+      "labelTr": "ulaşır",
+      "kind": "relation"
+    },
+    {
+      "id": "closes_over",
+      "labelTr": "üzerini kapatır",
+      "kind": "relation"
+    },
+    {
+      "id": "throws",
+      "labelTr": "atar",
+      "kind": "relation"
+    },
+    {
+      "id": "carries",
+      "labelTr": "taşır",
+      "kind": "relation"
+    },
+    {
+      "id": "seeks_refuge_from",
+      "labelTr": "şerrinden sığınır",
+      "kind": "relation"
+    },
+    {
+      "id": "obeys",
+      "labelTr": "itaat eder",
+      "kind": "relation"
+    },
+    {
+      "id": "attributes_to_self",
+      "labelTr": "kendisine nispet eder",
+      "kind": "relation"
+    },
+    {
+      "id": "removes",
+      "labelTr": "kaldırır",
+      "kind": "relation"
+    },
+    {
+      "id": "communicates_to",
+      "labelTr": "bildirimde bulunur",
+      "kind": "relation"
+    }
+  ],
+  "claims": [
+    {
+      "verseId": "90:1",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "oath_city",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+      "labelTr": "Yeminle anılan şehir yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:1",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "sun",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+      "labelTr": "Güneş yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:2",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "moon",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلْقَمَرِ إِذَا تَلَىٰهَا",
+      "labelTr": "Ay yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:3",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "day",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا",
+      "labelTr": "Gündüz aydınlığı yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:4",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "night",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلَّيْلِ إِذَا يَغْشَىٰهَا",
+      "labelTr": "Gece yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:5",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "heavens",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلسَّمَآءِ وَمَا بَنَىٰهَا",
+      "labelTr": "Gök yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:6",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "earth",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلْأَرْضِ وَمَا طَحَىٰهَا",
+      "labelTr": "Yer yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "91:7",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "soul",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَنَفْسٍ وَمَا سَوَّىٰهَا",
+      "labelTr": "Nefis yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "92:1",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "night",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلَّيْلِ إِذَا يَغْشَىٰ",
+      "labelTr": "Gece yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "92:2",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "day",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ",
+      "labelTr": "Gündüz aydınlığı yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "93:1",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "day",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلضُّحَىٰ",
+      "labelTr": "Gündüz aydınlığı yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "93:2",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "night",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+      "labelTr": "Gece yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "95:1",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "fig",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلتِّينِ وَٱلزَّيْتُونِ",
+      "labelTr": "İncir yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "95:2",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "sinai",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَطُورِ سِينِينَ",
+      "labelTr": "Tûr yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "95:3",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "oath_city",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+      "labelTr": "Yeminle anılan şehir yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "100:1",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "galloping_creatures",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَٱلْعَٰدِيَٰتِ ضَبْحًا",
+      "labelTr": "Koşanlar yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yemin söylemi modellenir. Yeminle anılan nesnenin başka anlam ilişkileri veya fiziksel işleyişi bu kayıttan çıkarılmaz."
+    },
+    {
+      "verseId": "90:3",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "father",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَوَالِدٍ وَمَا وَلَدَ",
+      "labelTr": "Baba ve doğan, yemin söyleminin konusu olarak anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:4",
+      "subjectId": "allah",
+      "predicateId": "creates",
+      "objectId": "human",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ",
+      "labelTr": "İnsanın zorluk içinde yaratıldığı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:1",
+          "90:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Birinci çoğul şahsın ilâhî söyleme ait olduğu editoryal olarak çözülür; kayıt yalnız yaratma ve zorluk cümlesini kapsar."
+    },
+    {
+      "verseId": "90:4",
+      "subjectId": "human",
+      "predicateId": "is_described_as",
+      "objectId": "hardship",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ",
+      "labelTr": "İnsanın yaratılış durumu zorlukla birlikte anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:6",
+      "subjectId": "human",
+      "predicateId": "says_to",
+      "objectId": null,
+      "modality": "reported_speech",
+      "polarity": "positive",
+      "patternAr": "يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا",
+      "labelTr": "İnsan, çok mal tükettiğini söyleyen kişi olarak aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Aktarılan söz, konuşanın iddiasıdır; gerçek harcama miktarı hakkında doğrulanmış bilgi sayılmaz."
+    },
+    {
+      "verseId": "90:8",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "human_eyes",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+      "labelTr": "İnsana iki göz verilmesi, hatırlatıcı soru biçiminde sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:9",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "human_tongue",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وَلِسَانًا وَشَفَتَيْنِ",
+      "labelTr": "Önceki ayetin verme eylemine dil eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:9",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "human_lips",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وَلِسَانًا وَشَفَتَيْنِ",
+      "labelTr": "Önceki ayetin verme eylemine iki dudak eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:10",
+      "subjectId": "allah",
+      "predicateId": "guides",
+      "objectId": "two_paths",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ",
+      "labelTr": "İnsana iki belirgin yolun gösterildiği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:4",
+          "90:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "İki yolun ayrıntılı tefsiri bu iddiaya eklenmez."
+    },
+    {
+      "verseId": "90:11",
+      "subjectId": "human",
+      "predicateId": "performs",
+      "objectId": "steep_pass",
+      "modality": "criticism",
+      "polarity": "negative",
+      "patternAr": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+      "labelTr": "Sarp geçide yönelmeme eleştirel bir söylemle belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:4",
+          "90:6",
+          "90:13",
+          "90:14"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:12",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "steep_pass",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+      "labelTr": "Sarp geçidin ne olduğu açıklayıcı soruyla gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:11",
+          "90:13",
+          "90:14"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:17",
+      "subjectId": "believers",
+      "predicateId": "enjoins",
+      "objectId": "patience",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وتواصوا بالصبر",
+      "labelTr": "İman edenler, birbirlerine sabrı öğütleyenler olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:17",
+      "subjectId": "believers",
+      "predicateId": "enjoins",
+      "objectId": "mercy",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وتواصوا بالمرحمة",
+      "labelTr": "İman edenler, birbirlerine merhameti öğütleyenler olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:18",
+      "subjectId": "believers",
+      "predicateId": "is_described_as",
+      "objectId": "right_side_people",
+      "modality": "classification",
+      "polarity": "positive",
+      "patternAr": "أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "labelTr": "Önceki ayette anlatılanlar sağ taraf ehli olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:17"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:19",
+      "subjectId": "disbelievers",
+      "predicateId": "is_described_as",
+      "objectId": "left_side_people",
+      "modality": "classification",
+      "polarity": "positive",
+      "patternAr": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "labelTr": "Âyetleri inkâr edenler sol taraf ehli olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "90:20",
+      "subjectId": "fire",
+      "predicateId": "closes_over",
+      "objectId": "left_side_people",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ",
+      "labelTr": "Önceki ayetteki topluluk üzerinde kapatılmış ateş anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "90:19"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:8",
+      "subjectId": "allah",
+      "predicateId": "teaches",
+      "objectId": "god_consciousness",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+      "labelTr": "Nefse takvâsının ilham edildiği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:7"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:8",
+      "subjectId": "allah",
+      "predicateId": "teaches",
+      "objectId": "rebellion",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+      "labelTr": "Nefse fücûrunun ilham edildiği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:7"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "İlham ifadesi kötülüğe emir verme olarak modellenmez."
+    },
+    {
+      "verseId": "91:11",
+      "subjectId": "th_amud",
+      "predicateId": "denies",
+      "objectId": null,
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ",
+      "labelTr": "Semûd’un azgınlıkla yalanlaması aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:12",
+      "subjectId": "rebel_in_thamud",
+      "predicateId": "performs",
+      "objectId": "rebellion",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا",
+      "labelTr": "Semûd’un en azgın kişisinin harekete geçmesi kıssa içinde aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:13",
+      "subjectId": "messenger",
+      "predicateId": "warns_about",
+      "objectId": "female_camel",
+      "modality": "reported_speech",
+      "polarity": "positive",
+      "patternAr": "فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا",
+      "labelTr": "Elçinin dişi deve hakkında uyarısı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:13",
+      "subjectId": "messenger",
+      "predicateId": "warns_about",
+      "objectId": "watering_right",
+      "modality": "reported_speech",
+      "polarity": "positive",
+      "patternAr": "فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا",
+      "labelTr": "Elçinin devenin su içme hakkını gözetmeye ilişkin uyarısı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:14",
+      "subjectId": "th_amud",
+      "predicateId": "denies",
+      "objectId": "messenger",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "فكذبوه",
+      "labelTr": "Semûd’un elçiyi yalanladığı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:11",
+          "91:13"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:14",
+      "subjectId": "th_amud",
+      "predicateId": "performs",
+      "objectId": "killing",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "فعقروها",
+      "labelTr": "Dişi devenin öldürülmesi kıssa içinde aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:13"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "91:14",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "punishment",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "فدمدم عليهم ربهم بذنبهم",
+      "labelTr": "Topluluğun günahı sebebiyle uğradığı yıkım anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "91:11",
+          "91:13"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:3",
+      "subjectId": null,
+      "predicateId": "swears_by",
+      "objectId": "male_female",
+      "modality": "oath",
+      "polarity": "positive",
+      "patternAr": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+      "labelTr": "Erkeğin ve dişinin yaratılışı yemin dizisinde anılır.",
+      "context": {
+        "scope": "oath_sequence",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "“Mâ” ifadesine ilişkin gramer tercihi kesinleştirilmeden yaratılış konusu korunur."
+    },
+    {
+      "verseId": "92:4",
+      "subjectId": "human_effort",
+      "predicateId": "is_described_as",
+      "objectId": "diverse_efforts",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+      "labelTr": "Muhatapların çabalarının farklı olduğu bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:8",
+      "subjectId": "stinginess",
+      "predicateId": "accompanies",
+      "objectId": "self_sufficient_claim",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ",
+      "labelTr": "Cimrilik ve kendini yeterli görme birlikte anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:9",
+          "92:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:9",
+      "subjectId": null,
+      "predicateId": "denies",
+      "objectId": "best_promise",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وَكَذَّبَ بِٱلْحُسْنَىٰ",
+      "labelTr": "Önceki ayette anlatılan kişinin hüsnâyı yalanlaması aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:10",
+      "subjectId": null,
+      "predicateId": "is_recompensed_by",
+      "objectId": "hardship",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ",
+      "labelTr": "Önceki iki ayette anlatılan tutumun zorluğa yönelen karşılığı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:8",
+          "92:9"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Önceki ayetlerdeki şart ve özne bağlamı korunur; her zorluk bu karşılıkla özdeşleştirilmez."
+    },
+    {
+      "verseId": "92:11",
+      "subjectId": "wealth",
+      "predicateId": "suffices_for",
+      "objectId": null,
+      "modality": "conditional_description",
+      "polarity": "negative",
+      "patternAr": "وَمَا يُغْنِى عَنْهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ",
+      "labelTr": "Kişi düşüşe uğradığında malının ona yarar sağlamayacağı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:8",
+          "92:9",
+          "92:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:12",
+      "subjectId": "allah",
+      "predicateId": "attributes_to_self",
+      "objectId": "guidance",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "إِنَّ عَلَيْنَا لَلْهُدَىٰ",
+      "labelTr": "Hidayet ilâhî söylemde konuşana nispet edilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "“Alaynâ” ifadesi genel bir ilâhî yükümlülük teorisine genişletilmez."
+    },
+    {
+      "verseId": "92:13",
+      "subjectId": "world_and_afterlife",
+      "predicateId": "is_owned_by",
+      "objectId": "allah",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "وَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ",
+      "labelTr": "İlk ve son hayatın ilâhî hükümranlığa ait olduğu bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:14",
+      "subjectId": "allah",
+      "predicateId": "warns_about",
+      "objectId": "blazing_fire",
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "فَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ",
+      "labelTr": "Muhataplar alevlenen ateş konusunda uyarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:15",
+      "subjectId": "most_wretched",
+      "predicateId": "is_in",
+      "objectId": "blazing_fire",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى",
+      "labelTr": "Ateşe giren kişi en bedbaht nitelemesiyle anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:14",
+          "92:16"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:16",
+      "subjectId": "most_wretched",
+      "predicateId": "denies",
+      "objectId": null,
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ",
+      "labelTr": "Önceki ayetteki kişi yalanlayan ve yüz çeviren olarak tanıtılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:15"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:17",
+      "subjectId": "god_conscious_people",
+      "predicateId": "avoids_fire",
+      "objectId": "blazing_fire",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+      "labelTr": "Takvâsı öne çıkarılan kişinin ateşten uzak tutulacağı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:14",
+          "92:18",
+          "92:20"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:18",
+      "subjectId": "god_conscious_people",
+      "predicateId": "gives",
+      "objectId": "wealth",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+      "labelTr": "Önceki ayetteki kişi malını veren biri olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:17"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:18",
+      "subjectId": "god_conscious_people",
+      "predicateId": "has_purpose",
+      "objectId": "purification",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+      "labelTr": "Mal verme davranışı arınma amacıyla ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:17"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:19",
+      "subjectId": "god_conscious_people",
+      "predicateId": "has_purpose",
+      "objectId": "goodness_in_return",
+      "modality": "description",
+      "polarity": "negative",
+      "patternAr": "وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ",
+      "labelTr": "Davranışın karşılığı ödenecek bir insan iyiliği için yapılmadığı belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:17",
+          "92:18",
+          "92:20"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:20",
+      "subjectId": "god_conscious_people",
+      "predicateId": "has_purpose",
+      "objectId": "good_intention",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ",
+      "labelTr": "Önceki davranış yüce Rabbin rızasını arama amacıyla açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:17",
+          "92:18",
+          "92:19"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "92:21",
+      "subjectId": "god_conscious_people",
+      "predicateId": "is_recompensed_by",
+      "objectId": "satisfaction",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "وَلَسَوْفَ يَرْضَىٰ",
+      "labelTr": "Önceki ayetlerde anlatılan kişinin hoşnut olacağı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "92:17",
+          "92:18",
+          "92:20"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "93:3",
+      "subjectId": "allah",
+      "predicateId": "abandons",
+      "objectId": "recipient",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "ما ودعك ربك",
+      "labelTr": "Hitap edilen kişinin Rabbi tarafından terk edilmediği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "93:3",
+      "subjectId": "allah",
+      "predicateId": "hates",
+      "objectId": "recipient",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "وما قلى",
+      "labelTr": "Rabbin hitap edilen kişiye buğzetmediği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "93:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "93:4",
+      "subjectId": "later_state",
+      "predicateId": "is_better_than",
+      "objectId": "former_state",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "وَلَلْـَٔاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ",
+      "labelTr": "Muhatap için sonrasının öncesinden hayırlı olduğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null,
+        "beneficiaryId": "recipient"
+      },
+      "scopeNoteTr": "Âhiret/sonraki durum yorum farkı kavram adında açık bırakılır."
+    },
+    {
+      "verseId": "93:5",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "recipient",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+      "labelTr": "Rabbin muhataba vereceği ve onun hoşnut olacağı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "93:6",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "shelter",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَلَمْ يَجِدْكَ يَتِيمًا فَـَٔاوَىٰ",
+      "labelTr": "Muhatabın yetim bulunup barındırılması hatırlatıcı soruyla sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "93:7",
+      "subjectId": "allah",
+      "predicateId": "guides",
+      "objectId": "recipient",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "وَوَجَدَكَ ضَآلًّا فَهَدَىٰ",
+      "labelTr": "Muhataba yol gösterilmesi geçmiş nimetler arasında anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Dâll ifadesine ilişkin tefsir tercihi bu cümleye eklenmez."
+    },
+    {
+      "verseId": "93:8",
+      "subjectId": "allah",
+      "predicateId": "provides_for",
+      "objectId": "recipient",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "وَوَجَدَكَ عَآئِلًا فَأَغْنَىٰ",
+      "labelTr": "Yoksulluk içindeki muhatabın ihtiyaçtan kurtarılması anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "94:1",
+      "subjectId": "allah",
+      "predicateId": "gives",
+      "objectId": "chest_expansion",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "labelTr": "Muhatabın göğsünün genişletilmesi hatırlatıcı soruyla anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "94:2",
+      "subjectId": "allah",
+      "predicateId": "removes",
+      "objectId": "personal_burden",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+      "labelTr": "Muhatabın yükünün üzerinden kaldırılması anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Vizr ifadesi belirli bir günahla özdeşleştirilmez."
+    },
+    {
+      "verseId": "94:3",
+      "subjectId": "personal_burden",
+      "predicateId": "burdens",
+      "objectId": "recipient",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+      "labelTr": "Önceki ayetteki yük, sırta ağırlık veren olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "94:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "94:4",
+      "subjectId": "allah",
+      "predicateId": "raises",
+      "objectId": "recipient_remembrance",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "labelTr": "Muhatabın anılmasının yükseltildiği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "95:7",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "judgment_day",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
+      "labelTr": "Bundan sonra din/hesabın yalanlanması soruyla gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "95:4",
+          "95:5",
+          "95:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "95:8",
+      "subjectId": "allah",
+      "predicateId": "has_attribute",
+      "objectId": "wisest_judgment",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+      "labelTr": "Allah’ın hükümde üstünlüğü teyit edici soru biçiminde sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:6",
+      "subjectId": "human",
+      "predicateId": "performs",
+      "objectId": "rebellion",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ",
+      "labelTr": "İnsanın azgınlaşabildiği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:7"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:7",
+      "subjectId": "human",
+      "predicateId": "has_attribute",
+      "objectId": "self_sufficient_claim",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+      "labelTr": "Önceki ayetteki azgınlaşma, kişinin kendini yeterli görmesiyle açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:8",
+      "subjectId": "human",
+      "predicateId": "returns_to",
+      "objectId": "allah",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "labelTr": "Dönüşün hitap edilen kişinin Rabbine olduğu bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:9",
+      "subjectId": "prohibiting_prayer_person",
+      "predicateId": "prevents",
+      "objectId": "praying_servant",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+      "labelTr": "Bir kulu engelleyen kişi, soru söylemiyle gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:10",
+      "subjectId": "praying_servant",
+      "predicateId": "performs",
+      "objectId": "prayer",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "عَبْدًا إِذَا صَلَّىٰٓ",
+      "labelTr": "Önceki ayette engellenen kul, namaz kılarken anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:9"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:11",
+      "subjectId": null,
+      "predicateId": "has_attribute",
+      "objectId": "guidance",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ",
+      "labelTr": "Hidayet üzere bulunma ihtimali soru bağlamında ele alınır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:9",
+          "96:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "İşaret edilen kişinin kimliği yorumla sabitlenmeden boş bırakılır."
+    },
+    {
+      "verseId": "96:12",
+      "subjectId": null,
+      "predicateId": "commands",
+      "objectId": "god_consciousness",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ",
+      "labelTr": "Takvâyı emretme ihtimali soru bağlamında ele alınır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Özne bağlamdaki farklı zamir yorumları nedeniyle boş bırakılır."
+    },
+    {
+      "verseId": "96:13",
+      "subjectId": null,
+      "predicateId": "denies",
+      "objectId": null,
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+      "labelTr": "Yalanlama ve yüz çevirme ihtimali soru bağlamında ele alınır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:9",
+          "96:10",
+          "96:11",
+          "96:12"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:14",
+      "subjectId": "allah",
+      "predicateId": "observes",
+      "objectId": null,
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+      "labelTr": "Allah’ın gördüğünün bilinmesi hatırlatıcı soruyla sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:15",
+      "subjectId": "prohibiting_prayer_person",
+      "predicateId": "is_recompensed_by",
+      "objectId": "punishment",
+      "modality": "conditional_warning",
+      "polarity": "positive",
+      "patternAr": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+      "labelTr": "Vazgeçmeme şartına bağlı perçemden yakalama uyarısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:9",
+          "96:10",
+          "96:13"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:16",
+      "subjectId": "forelock",
+      "predicateId": "is_described_as",
+      "objectId": "sin",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "نَاصِيَةٍ كَٰذِبَةٍ خَاطِئَةٍ",
+      "labelTr": "Önceki ayetteki alın, yalan ve hatayla nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:15"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:17",
+      "subjectId": "prohibiting_prayer_person",
+      "predicateId": "calls",
+      "objectId": "assembly",
+      "modality": "challenge",
+      "polarity": "positive",
+      "patternAr": "فَلْيَدْعُ نَادِيَهُۥ",
+      "labelTr": "Kişinin kendi topluluğunu çağırmasına yönelik meydan okuma aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:9",
+          "96:15"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:18",
+      "subjectId": "allah",
+      "predicateId": "calls",
+      "objectId": "guardians_of_punishment",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "سَنَدْعُ ٱلزَّبَانِيَةَ",
+      "labelTr": "Zebânilerin çağrılacağı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:17"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:19",
+      "subjectId": "recipient",
+      "predicateId": "obeys",
+      "objectId": "prohibiting_prayer_person",
+      "modality": "prohibition",
+      "polarity": "negative",
+      "patternAr": "لا تطعه",
+      "labelTr": "Muhataba engelleyici kişiye itaat etmemesi söylenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:9",
+          "96:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:19",
+      "subjectId": "recipient",
+      "predicateId": "performs",
+      "objectId": "prostration",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "واسجد",
+      "labelTr": "Muhataba secde etmesi emredilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "96:19",
+      "subjectId": "recipient",
+      "predicateId": "proceeds_to",
+      "objectId": "allah",
+      "modality": "command",
+      "polarity": "positive",
+      "patternAr": "واقترب",
+      "labelTr": "Muhatap yaklaşmaya yönlendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "96:8",
+          "96:14"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Yaklaşmanın muhatabı yerel Rab söyleminden editoryal olarak çözülür."
+    },
+    {
+      "verseId": "97:2",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "night_of_decree",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+      "labelTr": "Kadir gecesinin ne olduğu açıklayıcı soruyla gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "98:1",
+      "subjectId": "disbelievers",
+      "predicateId": "requires",
+      "objectId": "evidence",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "لَمْ يَكُنِ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَٱلْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ ٱلْبَيِّنَةُ",
+      "labelTr": "Ehl-i kitap ve müşriklerden inkâr edenlerin durumu, beyyinenin gelişine kadar süren bir şartla anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "“Münfekkîn”in tam yorum içeriği sabitlenmez; yalnız açık beyyine şartı modellenir."
+    },
+    {
+      "verseId": "98:2",
+      "subjectId": "messenger",
+      "predicateId": "recites",
+      "objectId": "purified_pages",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "رَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً",
+      "labelTr": "Allah’tan gelen elçi, arınmış sahifeler okuyan kişi olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "98:3",
+      "subjectId": "purified_pages",
+      "predicateId": "contains",
+      "objectId": "upright_writings",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فِيهَا كُتُبٌ قَيِّمَةٌ",
+      "labelTr": "Önceki ayetteki sahifelerin dosdoğru yazıları içerdiği belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "98:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "98:4",
+      "subjectId": "book_people",
+      "predicateId": "separates",
+      "objectId": null,
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "وَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَةُ",
+      "labelTr": "Kitap verilenlerin beyyine geldikten sonra ayrılığa düştüğü aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Topluluğun bütün üyeleri için zaman dışı genelleme yapılmaz."
+    },
+    {
+      "verseId": "98:6",
+      "subjectId": "disbelievers",
+      "predicateId": "is_in",
+      "objectId": "hell",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أُو۟لَٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ",
+      "labelTr": "Ayette belirtilen inkârcı topluluğun cehennemdeki durumu bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Referans, ayetin nitelediği inkârcı gruptur; başka topluluklara otomatik aktarılmaz."
+    },
+    {
+      "verseId": "98:6",
+      "subjectId": "disbelievers",
+      "predicateId": "is_described_as",
+      "objectId": "worst_creation",
+      "modality": "classification",
+      "polarity": "positive",
+      "patternAr": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أُو۟لَٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ",
+      "labelTr": "Ayette nitelenen inkârcı grup yaratılmışların en kötüsü olarak anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "98:7",
+      "subjectId": "believing_good_doers",
+      "predicateId": "is_described_as",
+      "objectId": "best_creation",
+      "modality": "classification",
+      "polarity": "positive",
+      "patternAr": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أُو۟لَٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ",
+      "labelTr": "İman edip iyi işler yapanlar yaratılmışların en hayırlısı olarak nitelenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Özne etiketi iman ve iyi işi birlikte tutar; yalnız sözlü inançtan sonuç çıkarılmaz."
+    },
+    {
+      "verseId": "98:8",
+      "subjectId": "believing_good_doers",
+      "predicateId": "is_recompensed_by",
+      "objectId": "paradise",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "جَزَآؤُهُمْ عِندَ رَبِّهِمْ جَنَّٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدًا رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ ذَٰلِكَ لِمَنْ خَشِىَ رَبَّهُۥ",
+      "labelTr": "Önceki ayetteki iman ve iyi iş ehli için cennet karşılığı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "98:7"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "98:8",
+      "subjectId": "fear_of_god",
+      "predicateId": "is_condition_for",
+      "objectId": "reward",
+      "modality": "condition",
+      "polarity": "positive",
+      "patternAr": "ذلك لمن خشي ربه",
+      "labelTr": "Ayetteki karşılık, Rabbinden çekinen kişiyle ilişkilendirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "98:7",
+          "98:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "99:1",
+      "subjectId": "earth",
+      "predicateId": "shakes",
+      "objectId": "earthquake",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "labelTr": "Yerin kendine özgü sarsıntısıyla sarsılması bir zaman şartı olarak anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "99:2",
+      "subjectId": "earth",
+      "predicateId": "brings_out",
+      "objectId": "earth_burdens",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+      "labelTr": "Yerin yüklerini dışarı çıkarması aynı olay dizisinde anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "99:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "99:3",
+      "subjectId": "human",
+      "predicateId": "asks_about",
+      "objectId": "earth",
+      "modality": "reported_question",
+      "polarity": "positive",
+      "patternAr": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا",
+      "labelTr": "İnsan, yere ne olduğunu soran kişi olarak aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "99:1",
+          "99:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "99:4",
+      "subjectId": "earth",
+      "predicateId": "reports",
+      "objectId": "earth_news",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا",
+      "labelTr": "Yerin o gün haberlerini anlatacağı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "99:1",
+          "99:2",
+          "99:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "99:5",
+      "subjectId": "allah",
+      "predicateId": "communicates_to",
+      "objectId": "earth",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+      "labelTr": "Yerin haber vermesi, Rabbin ona vahyetmesiyle açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "99:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Buradaki vahiy kullanımı peygamberlik vahyiyle otomatik özdeşleştirilmez."
+    },
+    {
+      "verseId": "99:6",
+      "subjectId": "people",
+      "predicateId": "sees_deeds",
+      "objectId": "accountable_actions",
+      "modality": "purpose",
+      "polarity": "positive",
+      "patternAr": "يَوْمَئِذٍ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+      "labelTr": "İnsanların dağınık gruplarla ortaya çıkışı, işlerinin gösterilmesi amacıyla anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "100:2",
+      "subjectId": "galloping_creatures",
+      "predicateId": "strikes_sparks",
+      "objectId": "sparks",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فَٱلْمُورِيَٰتِ قَدْحًا",
+      "labelTr": "Önceki yemin nesnelerinin kıvılcım çıkarması betimlenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Koşanların türüne ilişkin tefsir ihtilafı sabitlenmez."
+    },
+    {
+      "verseId": "100:3",
+      "subjectId": "galloping_creatures",
+      "predicateId": "performs",
+      "objectId": "morning_raid",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فَٱلْمُغِيرَٰتِ صُبْحًا",
+      "labelTr": "Sabah vakti akın edilmesi yemin dizisinde betimlenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:1",
+          "100:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "100:4",
+      "subjectId": "galloping_creatures",
+      "predicateId": "raises_dust",
+      "objectId": "dust",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فَأَثَرْنَ بِهِۦ نَقْعًا",
+      "labelTr": "Koşanların toz kaldırması betimlenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:1",
+          "100:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "100:5",
+      "subjectId": "galloping_creatures",
+      "predicateId": "penetrates",
+      "objectId": "crowds",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فَوَسَطْنَ بِهِۦ جَمْعًا",
+      "labelTr": "Koşanların bir topluluğun içine girmesi betimlenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:1",
+          "100:3",
+          "100:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "100:7",
+      "subjectId": null,
+      "predicateId": "is_witness_of",
+      "objectId": "gratitude_failure",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ",
+      "labelTr": "Önceki ayetteki nankörlüğe şahitlik bildirimi yer alır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "“İnnehu” zamirinin insan veya Rab olarak çözümündeki yorum farkı nedeniyle özne boş bırakılır."
+    },
+    {
+      "verseId": "100:8",
+      "subjectId": "human",
+      "predicateId": "strongly_loves",
+      "objectId": "wealth",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "وَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ",
+      "labelTr": "İnsanın mala düşkünlüğü yoğun sevgi ifadesiyle anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Hayr kelimesinin bu bağlamdaki mal yorumu editoryal olarak belirtilmiştir; bütün hayr kullanımları mala indirgenmez."
+    },
+    {
+      "verseId": "100:9",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "resurrection",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ",
+      "labelTr": "Kabirlerdekinin çıkarılması, bilmeye çağıran soru içinde anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:10",
+          "100:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "100:10",
+      "subjectId": null,
+      "predicateId": "clarifies",
+      "objectId": "hearts_contents",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "وَحُصِّلَ مَا فِى ٱلصُّدُورِ",
+      "labelTr": "Göğüslerde saklı olanların açığa çıkarılması anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:9",
+          "100:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "100:11",
+      "subjectId": "allah",
+      "predicateId": "knows",
+      "objectId": "people",
+      "modality": "assertion",
+      "polarity": "positive",
+      "patternAr": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+      "labelTr": "Rabbin o gün insanlardan haberdar olduğu bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "100:9",
+          "100:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:2",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "striking_event",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "مَا ٱلْقَارِعَةُ",
+      "labelTr": "Kāria’nın ne olduğu soruyla gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:3",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "striking_event",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+      "labelTr": "Kāria’nın mahiyeti ikinci bir açıklayıcı soruyla vurgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:1",
+          "101:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:4",
+      "subjectId": "people",
+      "predicateId": "compared_with",
+      "objectId": "scattered_moths",
+      "modality": "simile",
+      "polarity": "positive",
+      "patternAr": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "labelTr": "İnsanlar, o gün dağılmış pervanelere benzetilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:1",
+          "101:2",
+          "101:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:5",
+      "subjectId": "mountains",
+      "predicateId": "compared_with",
+      "objectId": "carded_wool",
+      "modality": "simile",
+      "polarity": "positive",
+      "patternAr": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "labelTr": "Dağlar, o gün atılmış yüne benzetilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:1",
+          "101:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:8",
+      "subjectId": "light_scales",
+      "predicateId": "is_condition_for",
+      "objectId": "abyss",
+      "modality": "conditional_description",
+      "polarity": "positive",
+      "patternAr": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+      "labelTr": "Tartıların hafif gelmesi, sonraki ayette belirtilen hâviye sonucunun şartıdır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:9"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:9",
+      "subjectId": null,
+      "predicateId": "is_in",
+      "objectId": "abyss",
+      "modality": "conditional_prediction",
+      "polarity": "positive",
+      "patternAr": "فَأُمُّهُۥ هَاوِيَةٌ",
+      "labelTr": "Önceki ayette tartıları hafif gelen kişinin varacağı yer Hâviye diye anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:10",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "abyss",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+      "labelTr": "Hâviye’nin ne olduğu açıklayıcı soruyla gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:9",
+          "101:11"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "101:11",
+      "subjectId": "abyss",
+      "predicateId": "is_described_as",
+      "objectId": "hot_fire",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "نَارٌ حَامِيَةٌۢ",
+      "labelTr": "Önceki sorunun konusu kızgın ateş olarak açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "101:9",
+          "101:10"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "102:2",
+      "subjectId": "people",
+      "predicateId": "proceeds_to",
+      "objectId": "graves",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+      "labelTr": "Çokluk yarışının kabirlere varışa kadar sürmesi anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "102:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Kabir ziyaretine ilişkin genel bir hüküm çıkarılmaz; tekâsür bağlamı korunur."
+    },
+    {
+      "verseId": "102:3",
+      "subjectId": "recipient",
+      "predicateId": "knows",
+      "objectId": null,
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "labelTr": "Muhataplara ileride bilecekleri yönünde uyarı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Bilmenin nesnesi bu cümlede açık belirtilmediği için boş bırakılır."
+    },
+    {
+      "verseId": "102:4",
+      "subjectId": "recipient",
+      "predicateId": "knows",
+      "objectId": null,
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "labelTr": "İleride bilmeye ilişkin uyarı tekrarlanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "102:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "102:5",
+      "subjectId": "recipient",
+      "predicateId": "has_attribute",
+      "objectId": "certainty_knowledge",
+      "modality": "conditional",
+      "polarity": "positive",
+      "patternAr": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+      "labelTr": "Kesin bilgiyle bilme, şartlı bir söylem içinde anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "102:6",
+      "subjectId": "recipient",
+      "predicateId": "observes",
+      "objectId": "hell",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+      "labelTr": "Muhatapların cehennemi görecekleri bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "102:7",
+      "subjectId": "recipient",
+      "predicateId": "observes",
+      "objectId": "hell",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+      "labelTr": "Cehennemi görmenin gözle kesinlik boyutu vurgulanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "102:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "102:8",
+      "subjectId": "recipient",
+      "predicateId": "is_accountable_for",
+      "objectId": "divine_favor",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+      "labelTr": "Muhatapların o gün nimetlerden sorgulanacakları bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [],
+        "resolution": "explicit_clause_or_unresolved_role",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:2",
+      "subjectId": null,
+      "predicateId": "gathers",
+      "objectId": "wealth",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ",
+      "labelTr": "Önceki ayette eleştirilen kişinin mal toplaması anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:2",
+      "subjectId": null,
+      "predicateId": "counts",
+      "objectId": "wealth",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ",
+      "labelTr": "Önceki ayette eleştirilen kişinin malını tekrar tekrar sayması anlatılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:3",
+      "subjectId": null,
+      "predicateId": "is_immortalized_by",
+      "objectId": "wealth",
+      "modality": "reported_belief",
+      "polarity": "positive",
+      "patternAr": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+      "labelTr": "Kişinin malının kendisini kalıcı kıldığı zannı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:1",
+          "104:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Aktarılan zanna olumlu doğruluk atfedilmez; sonraki reddediş bağlamı korunur."
+    },
+    {
+      "verseId": "104:4",
+      "subjectId": null,
+      "predicateId": "is_thrown_into",
+      "objectId": "crushing_fire",
+      "modality": "warning",
+      "polarity": "positive",
+      "patternAr": "كَلَّا لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+      "labelTr": "Malın kalıcılık sağlayacağı zannına karşı Hutame’ye atılma uyarısı yapılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:2",
+          "104:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:5",
+      "subjectId": null,
+      "predicateId": "asks_about",
+      "objectId": "crushing_fire",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ",
+      "labelTr": "Hutame’nin ne olduğu açıklayıcı soruyla gündeme getirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:4",
+          "104:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:6",
+      "subjectId": "crushing_fire",
+      "predicateId": "is_described_as",
+      "objectId": "lit_fire",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+      "labelTr": "Hutame, Allah’a nispet edilen tutuşturulmuş ateş olarak açıklanır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:4",
+          "104:5"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:7",
+      "subjectId": "crushing_fire",
+      "predicateId": "reaches",
+      "objectId": "heart",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+      "labelTr": "Ateşin kalplere ulaşması betimlenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:8",
+      "subjectId": "crushing_fire",
+      "predicateId": "closes_over",
+      "objectId": null,
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ",
+      "labelTr": "Ateşin ayetteki kişiler üzerine kapatılmış olduğu belirtilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:1",
+          "104:2",
+          "104:6"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "104:9",
+      "subjectId": "crushing_fire",
+      "predicateId": "is_in",
+      "objectId": "extended_columns",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فِى عَمَدٍ مُّمَدَّدَةٍۭ",
+      "labelTr": "Önceki ateş tasvirine uzatılmış direkler ayrıntısı eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "104:6",
+          "104:8"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Fî âmâd ifadesinin ayrıntılı tasviri hakkında yorum kesinleştirilmez."
+    },
+    {
+      "verseId": "105:2",
+      "subjectId": "allah",
+      "predicateId": "restrains",
+      "objectId": "plot",
+      "modality": "question",
+      "polarity": "positive",
+      "patternAr": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ",
+      "labelTr": "Fil ashâbının planının boşa çıkarılması hatırlatıcı soruyla sunulur.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "105:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "105:3",
+      "subjectId": "allah",
+      "predicateId": "sends",
+      "objectId": "birds",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+      "labelTr": "Fil ashâbının üzerine kuşların gönderildiği aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "105:1",
+          "105:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "105:4",
+      "subjectId": "birds",
+      "predicateId": "throws",
+      "objectId": "baked_clay_stones",
+      "modality": "narration",
+      "polarity": "positive",
+      "patternAr": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+      "labelTr": "Önceki ayetteki kuşların balçıktan taşlar attığı aktarılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "105:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "105:5",
+      "subjectId": "people_of_elephant",
+      "predicateId": "compared_with",
+      "objectId": "eaten_stalks",
+      "modality": "simile",
+      "polarity": "positive",
+      "patternAr": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ",
+      "labelTr": "Topluluğun son hâli yenmiş ekin yapraklarına benzetilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "105:1",
+          "105:3",
+          "105:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "106:2",
+      "subjectId": "quraysh",
+      "predicateId": "performs",
+      "objectId": "winter_summer_journeys",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "labelTr": "Kureyş’in kış ve yaz yolculukları anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "106:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "111:2",
+      "subjectId": "wealth",
+      "predicateId": "suffices_for",
+      "objectId": "abu_lahab",
+      "modality": "assertion",
+      "polarity": "negative",
+      "patternAr": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "labelTr": "Malının Ebû Leheb’e yarar sağlamadığı bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "111:1"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "111:3",
+      "subjectId": "abu_lahab",
+      "predicateId": "is_in",
+      "objectId": "blazing_fire",
+      "modality": "prediction",
+      "polarity": "positive",
+      "patternAr": "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ",
+      "labelTr": "Ebû Leheb’in alevli ateşe gireceği bildirilir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "111:1",
+          "111:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "111:4",
+      "subjectId": "abu_lahab_wife",
+      "predicateId": "carries",
+      "objectId": "firewood",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "labelTr": "Ebû Leheb’in eşi odun taşıma ifadesiyle anılır.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "111:1",
+          "111:3"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      },
+      "scopeNoteTr": "Odun taşıma nitelemesinin mecaz/gerçek yorum ayrımı bu kayıtta çözülmez."
+    },
+    {
+      "verseId": "111:5",
+      "subjectId": "abu_lahab_wife",
+      "predicateId": "carries",
+      "objectId": "fiber_rope",
+      "modality": "description",
+      "polarity": "positive",
+      "patternAr": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ",
+      "labelTr": "Önceki ayetteki kadının boynunda lifli ip bulunduğu betimlenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "111:4"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "113:3",
+      "subjectId": "recipient",
+      "predicateId": "seeks_refuge_from",
+      "objectId": "darkness_harm",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "labelTr": "Sığınma talebine, çöktüğünde karanlığın şerri eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "113:1",
+          "113:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "113:4",
+      "subjectId": "recipient",
+      "predicateId": "seeks_refuge_from",
+      "objectId": "knot_blowers_harm",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+      "labelTr": "Sığınma talebine düğümlere üfleyenlerin şerri eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "113:1",
+          "113:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    },
+    {
+      "verseId": "113:5",
+      "subjectId": "recipient",
+      "predicateId": "seeks_refuge_from",
+      "objectId": "envy_harm",
+      "modality": "supplication",
+      "polarity": "positive",
+      "patternAr": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "labelTr": "Sığınma talebine haset ettiğinde haset edenin şerri eklenir.",
+      "context": {
+        "scope": "verse_bound",
+        "contextVerseIds": [
+          "113:1",
+          "113:2"
+        ],
+        "resolution": "editorial_local_passage",
+        "speakerId": null,
+        "addresseeId": null
+      }
+    }
+  ]
+}

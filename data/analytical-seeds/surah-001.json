@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "id": "surah-001",
+    "status": "editorial_analytical_draft",
+    "analysisInput": "original_arabic"
+  },
+  "verseNotes": [
+    {
+      "verseId": "1:1",
+      "titleTr": "Allah’ın adıyla",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-1",
+          "patternAr": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    },
+    {
+      "verseId": "1:2",
+      "titleTr": "Hamd ve rubûbiyet",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-2",
+          "patternAr": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    },
+    {
+      "verseId": "1:3",
+      "titleTr": "Rahmet isimleri",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-3",
+          "patternAr": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    },
+    {
+      "verseId": "1:4",
+      "titleTr": "Hesap günü",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-4",
+          "patternAr": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    },
+    {
+      "verseId": "1:5",
+      "titleTr": "Kulluk ve yardım",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-5",
+          "patternAr": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    },
+    {
+      "verseId": "1:6",
+      "titleTr": "Hidayet duası",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-6",
+          "patternAr": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    },
+    {
+      "verseId": "1:7",
+      "titleTr": "Yolun nitelikleri",
+      "summaryTr": "Fâtiha’nın dua bütünlüğü içinde okunur.",
+      "scopeTr": "Söyleyen, muhatap ve komşu ayetle cümle bağı birlikte korunur.",
+      "clauses": [
+        {
+          "id": "s001-clause-7",
+          "patternAr": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+          "labelTr": "Özgün ayet ibaresi"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "s001-a-address",
+      "fromVerseId": "1:2",
+      "toVerseId": "1:5",
+      "fromPatternAr": "الحمد لله",
+      "toPatternAr": "اياك نعبد",
+      "type": "address_shift",
+      "typeLabelTr": "Hitaba geçiş",
+      "bridgeTr": "Allah adının üçüncü kişi anlatımından doğrudan ikinci kişi hitabına geçilir.",
+      "contributionTr": "Dua içinde övgüden kişisel kulluk beyanına yöneliş görünür.",
+      "differenceTr": "1:2 adla anma; 1:5 doğrudan muhatap zamiridir.",
+      "scopeTr": "Zamir göndergesi bağlamla Allah’a çözülür; bu işlem tek başına yeni bir teolojik hüküm üretmez.",
+      "status": "editorial_analytical_draft",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=2&mode=tefsir&sure=1",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=5&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-a-fronting",
+      "fromVerseId": "1:5",
+      "toVerseId": "1:5",
+      "fromPatternAr": "اياك نعبد",
+      "toPatternAr": "واياك نستعين",
+      "type": "parallel_exclusive_object",
+      "typeLabelTr": "Tekrarlanan öne alınmış nesne",
+      "bridgeTr": "İki fiilden önce aynı ikinci kişi nesnesi ayrı ayrı öne alınır.",
+      "contributionTr": "Kulluk ve yardım istemenin muhatabının ayrı vurgularla sınırlandığı incelenir.",
+      "differenceTr": "Birinci yüklem kulluk etmek; ikincisi yardım istemektir.",
+      "scopeTr": "Aynı nesne iki fiili anlamsal olarak eşitlemez.",
+      "status": "editorial_analytical_draft",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=5&mode=tefsir&sure=1",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=5&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-a-apposition",
+      "fromVerseId": "1:6",
+      "toVerseId": "1:7",
+      "fromPatternAr": "الصرط المستقيم",
+      "toPatternAr": "صرط الذين انعمت عليهم",
+      "type": "cross_verse_apposition",
+      "typeLabelTr": "Ayetler arası açıklayıcı unsur",
+      "bridgeTr": "Yol ifadesi sonraki ayette nimet verilenlerin yolu olarak açıklanır.",
+      "contributionTr": "Ayet numarası değişse de dua cümlesinin söz dizimsel devamı görünür.",
+      "differenceTr": "1:6 istek fiilinin nesnesi; 1:7 açıklayıcı yol nitelemesidir.",
+      "scopeTr": "İlişki ayet sonunun her zaman bağımsız cümle sonu olmadığına somut örnektir.",
+      "status": "editorial_analytical_draft",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=6&mode=tefsir&sure=1",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=7&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-a-excluded",
+      "fromVerseId": "1:7",
+      "toVerseId": "1:7",
+      "fromPatternAr": "الذين انعمت عليهم",
+      "toPatternAr": "غير المغضوب عليهم ولا الضالين",
+      "type": "positive_negative_restriction",
+      "typeLabelTr": "Olumlu niteleme ve dışlama",
+      "bridgeTr": "Nimet verilenler olumlu nitelenirken iki yol niteliği dışlanır.",
+      "contributionTr": "Talebin kapsamı aynı ayette olumlu ve olumsuz kollarıyla tutulur.",
+      "differenceTr": "Nimet verme etkin fiille; gazaba uğrama edilgen sıfatla, sapma ise başka nitelemeyle ifade edilir.",
+      "scopeTr": "Edilgen gazap ifadesinin bütün gizli gramer rolleri kanıtsız doldurulmaz.",
+      "status": "editorial_analytical_draft",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=7&mode=tefsir&sure=1",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=7&mode=tefsir&sure=1"
+      ]
+    },
+    {
+      "id": "s001-a-name-formula",
+      "fromVerseId": "1:1",
+      "toVerseId": "27:30",
+      "fromPatternAr": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "toPatternAr": "بسم الله الرحمن الرحيم",
+      "type": "formula_context",
+      "typeLabelTr": "Aynı formülün farklı söz bağlamı",
+      "bridgeTr": "Besmele kalıbı iki yerde yer alır; anlatısal ve dua içindeki işlevleri ayrılır.",
+      "contributionTr": "İbare aynılığının söyleyen ve söz edimini tekleştirmediği görülür.",
+      "differenceTr": "1:1 doğrudan açılış; 27:30 mektubu aktaran kraliçenin sözüdür.",
+      "scopeTr": "Analitik formül bağı tek başına bütün metinler için aynı hüküm oluşturmaz.",
+      "status": "editorial_analytical_draft",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=1",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=30&mode=tefsir&sure=27"
+      ]
+    },
+    {
+      "id": "s001-a-day-din",
+      "fromVerseId": "1:4",
+      "toVerseId": "109:6",
+      "fromPatternAr": "يوم الدين",
+      "toPatternAr": "لكم دينكم ولي دين",
+      "type": "polysemy_scope",
+      "typeLabelTr": "Dîn kelimesinin farklı kapsamı",
+      "bridgeTr": "Dîn, bir yerde hesap gününün tamlamasında, diğer yerde dinî aidiyet karşılaştırmasındadır.",
+      "contributionTr": "Aynı kelimeyi kavram eşitliğine dönüştürmeme örneği oluşur.",
+      "differenceTr": "1:4 zaman ve hesap; 109:6 muhatapların dinî yöneliş ayrımıdır.",
+      "scopeTr": "Kelime ortaklığı anlamsal eşitlik veya hüküm aktarımı için yeterli değildir.",
+      "status": "editorial_analytical_draft",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=4&mode=tefsir&sure=1",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=6&mode=tefsir&sure=109"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "titleTr": "Dua dili ve aktarılan söz",
+      "detailTr": "Fâtiha, kulun okuyacağı dua dilini öğretir; dilbilgisel konuşmacı ve Kur’an’ın vahiy kaynağı ayrı alanlardır.",
+      "verseIds": [
+        "1:5",
+        "1:6"
+      ]
+    },
+    {
+      "titleTr": "Niteleme kimlik hükmü değildir",
+      "detailTr": "Gazap ve sapma nitelemeleri tekil insan veya topluluklara otomatik uygulanmaz.",
+      "verseIds": [
+        "1:7"
+      ]
+    }
+  ]
+}

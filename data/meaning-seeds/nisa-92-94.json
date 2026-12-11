@@ -1,0 +1,1117 @@
+{
+  "metadata": {
+    "id": "nisa-92-94",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft",
+    "scopeTr": "Nisâ 92–94 için hata, kasıt, canın korunması ve doğrulama. Bütün bağlantılar editoryal inceleme; bağımsız ilmî onay değildir."
+  },
+  "families": [
+    {
+      "id": "nisa-life",
+      "titleTr": "Can, kasıt ve sorumluluk",
+      "questionTr": "Can kaybı, failin kastı ve farklı sonuç alanları nasıl ayrılır?",
+      "summaryTr": "Yanlışlık, kasıt, mağdurun hakkı ve uhrevî tehdit ayrı önermelerle incelenir; bir alandaki sonuç diğerine otomatik taşınmaz.",
+      "mainVerseIds": [
+        "4:92",
+        "4:93",
+        "2:178",
+        "17:33",
+        "5:32"
+      ],
+      "searchTermsTr": [
+        "can",
+        "kasıt",
+        "hata",
+        "öldürme",
+        "diyet",
+        "kısas"
+      ]
+    },
+    {
+      "id": "nisa-intent",
+      "titleTr": "Yanılma ve bilinçli yöneliş",
+      "questionTr": "Eylemin sonucu ile failin kasıt durumu birbirine karıştırılmadan nasıl incelenir?",
+      "summaryTr": "Hata ile bilinçli eylem farklı bağlamlarda ayrılır; hata bulunması bütün hukukî yükümlülükleri kendiliğinden kaldırmaz.",
+      "mainVerseIds": [
+        "4:92",
+        "4:93",
+        "33:5"
+      ],
+      "searchTermsTr": [
+        "hata",
+        "niyet",
+        "kasıt",
+        "sorumluluk"
+      ]
+    },
+    {
+      "id": "nisa-grace",
+      "titleTr": "Kendi geçmişini hatırlama ve lütuf",
+      "questionTr": "İmana ulaşmayı lütuf bilmek başkasının beyanına yaklaşımı nasıl etkiler?",
+      "summaryTr": "Nisâ 94 geçmiş durumun hatırlanmasını, Hucurât 17 imana hidayetin Allah’ın lütfu olarak tanınmasını öne çıkarır.",
+      "mainVerseIds": [
+        "4:94",
+        "49:17"
+      ],
+      "searchTermsTr": [
+        "lütuf",
+        "geçmiş",
+        "iman",
+        "hidayet",
+        "tevazu"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "nisa-4-92-no-killing",
+      "verseId": "4:92",
+      "familyIds": [
+        "nisa-life",
+        "eth-justice"
+      ],
+      "statementTr": "Bir müminin bir mümini öldürmesi reddedilir; yanlışlık durumu ayrıca ayrılır.",
+      "patternAr": "وما كان لمؤمن أن يقتل مؤمنا إلا خطأ",
+      "actor": {
+        "id": "believer_who_kills",
+        "labelTr": "Öldürme fiilini gerçekleştiren mümin",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "kill_believer",
+        "labelTr": "Bir mümini öldürme"
+      },
+      "polarity": "negative",
+      "modality": "normative_exclusion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Yanlışlıkla gerçekleşen öldürmenin ayrıca ayrılması",
+          "patternAr": "إلا خطأ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İstisna, kaza ile öldürmeye izin cümlesi değildir; sonraki düzenleme yanlışlık halinde sorumluluğun sürdüğünü gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ],
+      "patient": {
+        "id": "believer_victim",
+        "labelTr": "Öldürülen mümin"
+      }
+    },
+    {
+      "id": "nisa-4-92-accidental-repair",
+      "verseId": "4:92",
+      "familyIds": [
+        "nisa-life",
+        "nisa-intent"
+      ],
+      "statementTr": "Bir mümini yanlışlıkla öldürme halinde mümin bir köleyi azat etme ve ailesine diyet ulaştırma yükümlülüğü belirtilir; ailenin diyeti bağışlaması ayrıdır.",
+      "patternAr": "ومن قتل مؤمنا خطأ فتحرير رقبة مؤمنة ودية مسلمة إلى أهله إلا أن يصدقوا",
+      "actor": {
+        "id": "believer_who_kills",
+        "labelTr": "Öldürme fiilini gerçekleştiren mümin",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "repair_after_accidental_killing",
+        "labelTr": "Yanlışlık sonrası kefâret ve diyet"
+      },
+      "polarity": "positive",
+      "modality": "conditional_obligation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Bir mümini yanlışlıkla öldürme",
+          "patternAr": "ومن قتل مؤمنا خطأ"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Öldürülenin ailesinin diyeti bağışlaması",
+          "patternAr": "إلا أن يصدقوا"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kaza ile öldürme kasıtla eşitlenmez; diyet ile kefâret aynı hak değildir ve bağış istisnası yalnız diyete ilişkindir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "nisa-4-92-waiver",
+      "verseId": "4:92",
+      "familyIds": [
+        "nisa-life",
+        "eth-reconciliation"
+      ],
+      "statementTr": "Öldürülenin ailesine teslim edilecek diyet bakımından, ailenin bağışlaması istisna olarak tanınır.",
+      "patternAr": "ودية مسلمة إلى أهله إلا أن يصدقوا",
+      "actor": {
+        "id": "family_of_killed_person",
+        "labelTr": "Öldürülenin ailesi",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "waive_diya",
+        "labelTr": "Diyet hakkından vazgeçme"
+      },
+      "polarity": "positive",
+      "modality": "exception",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Yanlışlıkla mümin öldürme",
+          "patternAr": "ومن قتل مؤمنا خطأ"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Ailenin bağışlaması",
+          "patternAr": "إلا أن يصدقوا"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hak sahiplerinin bağışlaması gönüllü istisnadır; kefâretin kaldırılması veya bağışa zorlama bu ibareden çıkmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ],
+      "patient": {
+        "id": "diya_due_to_family",
+        "labelTr": "Aileye ödenecek diyet"
+      }
+    },
+    {
+      "id": "nisa-4-92-enemy-community",
+      "verseId": "4:92",
+      "familyIds": [
+        "nisa-life",
+        "eth-justice"
+      ],
+      "statementTr": "Öldürülenin mümin olup düşman topluluktan olması halinde mümin bir köleyi azat etme yükümlülüğü belirtilir.",
+      "patternAr": "فإن كان من قوم عدو لكم وهو مؤمن فتحرير رقبة مؤمنة",
+      "actor": {
+        "id": "believer_who_kills",
+        "labelTr": "Öldürme fiilini gerçekleştiren mümin",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "expiate_enemy_group_believer_killing",
+        "labelTr": "Düşman topluluktaki mümin için kefâret"
+      },
+      "polarity": "positive",
+      "modality": "conditional_obligation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Öldürülenin düşman topluluktan olması",
+          "patternAr": "فإن كان من قوم عدو لكم"
+        },
+        {
+          "labelTr": "Öldürülenin mümin oluşunun açıkça korunması",
+          "patternAr": "وهو مؤمن"
+        },
+        {
+          "labelTr": "Yanlışlıkla öldürme çerçevesi",
+          "patternAr": "ومن قتل مؤمنا خطأ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Topluluğun düşman sayılması ile kişinin mümin oluşu ayrı tutulur; kişi topluluğun niteliğine otomatik indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "nisa-4-92-treaty",
+      "verseId": "4:92",
+      "familyIds": [
+        "nisa-life",
+        "eth-justice"
+      ],
+      "statementTr": "Antlaşmalı topluluktan olanın yanlışlıkla öldürülmesi halinde ailesine diyet ve mümin bir köleyi azat etme belirtilir.",
+      "patternAr": "وإن كان من قوم بينكم وبينهم مِّيثَٰقٌ فدية مسلمة إلى أهله وتحرير رقبة مؤمنة",
+      "actor": {
+        "id": "believer_who_kills",
+        "labelTr": "Öldürme fiilini gerçekleştiren mümin",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "repair_killing_under_covenant",
+        "labelTr": "Antlaşmalı topluluktaki can kaybını telafi etme"
+      },
+      "polarity": "positive",
+      "modality": "conditional_obligation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Öldürülenin antlaşmalı topluluktan olması",
+          "patternAr": "وإن كان من قوم بينكم وبينهم مِّيثَٰقٌ"
+        },
+        {
+          "labelTr": "Yanlışlıkla öldürme çerçevesi",
+          "patternAr": "ومن قتل مؤمنا خطأ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Antlaşma can kaybından sonra gözetilen bir statüdür. Bu cümlede öldürülenin dini yeniden açıkça söylenmez; önceki bağlam ve tefsir yorumları ayrı tutulur.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu, antlaşmalı gayrimüslim topluluk içinde yaşayan müminin ailesine diyet bağlamını açıklar; yorum tercihi ayetin kelimesi gibi sunulmaz."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "nisa-4-92-fasting",
+      "verseId": "4:92",
+      "familyIds": [
+        "nisa-life"
+      ],
+      "statementTr": "Yanlışlıkla mümin öldürme bağlamında, azat imkânı bulamayan için iki ay peş peşe oruç kefâreti belirtilir.",
+      "patternAr": "فمن لم يجد فصيام شهرين متتابعين توبة من الله",
+      "actor": {
+        "id": "believer_who_kills",
+        "labelTr": "Öldürme fiilini gerçekleştiren mümin",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "fast_if_emancipation_unavailable",
+        "labelTr": "İmkânsızlık halinde iki ay peş peşe oruç"
+      },
+      "polarity": "positive",
+      "modality": "conditional_alternative",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Azat imkânı bulamama",
+          "patternAr": "فمن لم يجد"
+        },
+        {
+          "labelTr": "Yanlışlıkla bir müminin öldürülmesi çerçevesi",
+          "patternAr": "ومن قتل مؤمنا خطأ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Allah’tan tövbe kabulüne yönelen kefâret",
+          "patternAr": "توبة من الله"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kur’an Yolu’nda oruç azadın karşılığı olarak açıklanır; diyet yükümlülüğünün de oruçla düştüğü sonucu çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ]
+    },
+    {
+      "id": "nisa-4-93-intentional-threat",
+      "verseId": "4:93",
+      "familyIds": [
+        "nisa-life",
+        "nisa-intent",
+        "eth-repentance"
+      ],
+      "statementTr": "Bir mümini kasten öldüren hakkında cehennem, ilâhî gazap, lânet ve büyük azap tehdidi bildirilir.",
+      "patternAr": "وَمَن يَقْتُلْ مُؤْمِنًا مُّتَعَمِّدًا فَجَزَآؤُهُۥ جَهَنَّمُ خَٰلِدًا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيْهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمًا",
+      "actor": {
+        "id": "intentional_killer",
+        "labelTr": "Bir mümini kasten öldüren",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "face_eschatological_retribution",
+        "labelTr": "Ağır uhrevî karşılığa muhatap olma"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Bir müminin öldürülmesi",
+          "patternAr": "ومن يقتل مؤمنا متعمدا"
+        },
+        {
+          "labelTr": "Fiilin kasıtlı oluşu",
+          "patternAr": "متعمدا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "labelTr": "Cehennemde kalma tehdidi",
+          "patternAr": "فجزاؤه جهنم خَٰلِدًا فيها"
+        },
+        {
+          "labelTr": "Gazap, lânet ve büyük azap",
+          "patternAr": "وغضب الله عليه ولعنه وأعد له عذابا عظيما"
+        }
+      ],
+      "contextVerseIds": [
+        "4:92"
+      ],
+      "scopeTr": "Ayet uhrevî sonuç alanını bildirir. Huldün yorumu ve tövbenin kapsamı tefsirde ihtilaflıdır; tek bir yorum bütün görüşlerin yerini almaz.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu, çoğunluğun diğer bağışlanma ve tövbe ayetleriyle birlikte yorumunu ve İbn Abbas’a nispet edilen farklı görüşü aktarır. Bu kayıt nesih veya otomatik tekfir hükmü değildir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-4-94-prior-grace",
+      "verseId": "4:94",
+      "familyIds": [
+        "nisa-grace"
+      ],
+      "statementTr": "Muhataplara önceki durumları ve Allah’ın kendilerine lütfu hatırlatılarak yeniden dikkatle araştırmaları istenir.",
+      "patternAr": "كذلك كنتم من قبل فمن الله عليكم فتبينوا",
+      "actor": {
+        "id": "believers_addressed",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "remember_grace_before_judgment",
+        "labelTr": "Geçmişi ve lütfu hatırlayarak durumu araştırma"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah yolunda sefer bağlamı",
+          "patternAr": "إذا ضربتم في سبيل الله"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "4:92",
+        "4:93"
+      ],
+      "scopeTr": "Önceki durumun neye işaret ettiği tefsirde farklı açıklanır; yeni karşılaşılan kişinin iç imanını bildiği iddiasına dönüştürülmez.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu önceki güçlük ve zayıflık hali ile önceki hatanın bağışlanması yorumlarını ayrı aktarır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-33-5-error-intent",
+      "verseId": "33:5",
+      "familyIds": [
+        "nisa-intent"
+      ],
+      "statementTr": "Soy bağıyla çağırma bağlamında yanılma ile kalbin bilerek yönelmesi aynı sorumluluk altında tutulmaz.",
+      "patternAr": "وليس عليكم جناح فيما أخطأتم به ولكن ما تعمدت قلوبكم",
+      "actor": {
+        "id": "believers_addressed",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "distinguish_error_and_deliberate_heart",
+        "labelTr": "Yanılma ile bilinçli yönelişi ayırma"
+      },
+      "polarity": "unmarked",
+      "modality": "normative_distinction",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "33:4"
+      ],
+      "scopeTr": "Soy bağı nispetindeki hata ile can kaybının hukukî sonuçları farklıdır; hata bulunan her eylemde tazmin ve kefâretin kalkacağı söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Ahz%C3%A2b-suresi/3537/4-5-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-2-178-pardon-payment",
+      "verseId": "2:178",
+      "familyIds": [
+        "nisa-life",
+        "eth-reconciliation"
+      ],
+      "statementTr": "Öldürme sonrasında affın bulunduğu durumda hakkaniyetle takip ve güzelce ödeme yolu belirtilir.",
+      "patternAr": "فمن عفي له من أخيه شيء فاتباع بالمعروف وأداء إليه بإِحْسَٰنٍ",
+      "actor": {
+        "id": "parties_after_homicide_pardon",
+        "labelTr": "Af sonrası hak sahibi ile yükümlü",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "pardon_followed_by_fair_payment",
+        "labelTr": "Af sonrası hakkaniyetli talep ve ödeme"
+      },
+      "polarity": "positive",
+      "modality": "conditional_obligation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Kardeşi tarafından bir bağışın bulunması",
+          "patternAr": "فمن عفي له من أخيه شيء"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu cümle kısas düzenlemesindedir; 4:92’deki yanlışlıkla öldürmenin diyetiyle aynı suç ve aynı bağış biçimi sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-2-178-qisas",
+      "verseId": "2:178",
+      "familyIds": [
+        "nisa-life"
+      ],
+      "statementTr": "İman eden muhataplara öldürülenler hakkında kısas düzenlemesi bildirilir.",
+      "patternAr": "يَٰٓأَيُّهَا الذين آمنوا كتب عليكم القصاص في القتلى",
+      "actor": {
+        "id": "believers_addressed",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "receive_qisas_regulation",
+        "labelTr": "Öldürme olaylarında kısas düzenlemesine muhatap olma"
+      },
+      "polarity": "positive",
+      "modality": "normative_prescription",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Af ve ödeme yönünün de belirtilmesi",
+          "patternAr": "فمن عفي له من أخيه شيء فاتباع بالمعروف وأداء إليه بإِحْسَٰنٍ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "2:179"
+      ],
+      "scopeTr": "Dünyadaki hukukî karşılık alanıdır; kişinin özel intikam yetkisi veya 4:93’teki uhrevî tehdidin yerine geçen bir sonuç diye sunulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-4-48-forgiveness",
+      "verseId": "4:48",
+      "familyIds": [
+        "eth-repentance"
+      ],
+      "statementTr": "Allah, şirk dışındaki günahları dilediği kimse için bağışlayacağını bildirir.",
+      "patternAr": "إن الله لا يغفر أن يشرك به ويغفر ما دون ذلك لمن يشاء",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "forgive_below_shirk_by_will",
+        "labelTr": "Şirk dışındaki günahların ilâhî dilemeye bağlı bağışlanması"
+      },
+      "polarity": "positive",
+      "modality": "divine_discretion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Bağışın Allah’ın dilemesine bağlı olması",
+          "patternAr": "لمن يشاء"
+        }
+      ],
+      "exceptions": [
+        {
+          "labelTr": "Şirkin bu bildirimde ayrı tutulması",
+          "patternAr": "إن الله لا يغفر أن يشرك به"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bağışın ilâhî dilemeye bağlı oluşu korunur; belirli bir failin kesin bağışlandığı ya da mağdur hakkının kalktığı söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-17-33-life",
+      "verseId": "17:33",
+      "familyIds": [
+        "nisa-life"
+      ],
+      "statementTr": "Allah’ın dokunulmaz kıldığı canın haklı bir gerekçe dışında öldürülmesi yasaklanır.",
+      "patternAr": "ولا تقتلوا النفس التي حرم الله إلا بالحق",
+      "actor": {
+        "id": "believers_addressed",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "kill_protected_life",
+        "labelTr": "Dokunulmaz kılınan cana kıyma"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Metindeki hak istisnası",
+          "patternAr": "إلا بالحق"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hak istisnası lafızda korunur; kimin hangi usulle yetkili olduğuna ilişkin bütün fıkıh meseleleri bu önerme ile çözülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "nisa-5-32-life-comparison",
+      "verseId": "5:32",
+      "familyIds": [
+        "nisa-life"
+      ],
+      "statementTr": "İsrâiloğullarına bildirilen hükümde, belirtilen istisnalar dışındaki bir cana kıymak bütün insanları öldürme ile karşılaştırılır.",
+      "patternAr": "كتبنا على بَنِىٓ إِسْرَٰٓءِيلَ أنه من قتل نفسا بغير نفس أو فساد في الأرض فكأنما قتل الناس جميعا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "compare_unjust_killing_to_all_people",
+        "labelTr": "Bir cana kıymanın insanlığın canına kıymaya benzetilmesi"
+      },
+      "polarity": "positive",
+      "modality": "reported_normative_comparison",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Belirtilen karşılık veya bozgunculuk dışında bir cana kıyma",
+          "patternAr": "من قتل نفسا بغير نفس أو فساد في الأرض"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "5:31"
+      ],
+      "scopeTr": "Hitabın İsrâiloğullarına bildirim oluşu, can karşılığı ve yeryüzünde bozgunculuk kayıtları korunur; karşılaştırma bütün ceza türlerinin eşitliği değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "patient": {
+        "id": "israelites_receiving_rule",
+        "labelTr": "Kendilerine hüküm bildirilen İsrâiloğulları"
+      }
+    },
+    {
+      "id": "nisa-4-83-refer-information",
+      "verseId": "4:83",
+      "familyIds": [
+        "eth-knowledge"
+      ],
+      "statementTr": "Güven veya korku haberini yayma davranışı, onu Resul’e ve yetki sahiplerine götürerek içyüzünü öğrenme imkânıyla karşılaştırılır.",
+      "patternAr": "ولو ردوه إلى الرسول وإلى أولي الأمر منهم لعلمه الذين يستنبطونه منهم",
+      "actor": {
+        "id": "security_news_receivers",
+        "labelTr": "Güven veya korku haberini alan, pasajda ele alınan grup",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "refer_security_news_for_understanding",
+        "labelTr": "Güvenlik haberini değerlendirebilenlere ulaştırma"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_explanation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Güven veya korku konulu haberin gelmesi",
+          "patternAr": "وإذا جاءهم أمر من الأمن أو الخوف"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Konu güven ve korku haberinin yayılmasıdır; 4:94’te karşılaşılan kişiyle aynı olay değildir ve her bilgi için tek kurumsal yol çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-80/kuran-yolu-meali-5"
+      ]
+    },
+    {
+      "id": "nisa-8-67-world-gain",
+      "verseId": "8:67",
+      "familyIds": [
+        "eth-justice"
+      ],
+      "statementTr": "Muhatapların geçici dünya yararı isteği, Allah’ın âhireti istemesiyle karşı karşıya konur.",
+      "patternAr": "تريدون عرض الدنيا والله يريد الآخرة",
+      "actor": {
+        "id": "believers_addressed",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "seek_worldly_gain",
+        "labelTr": "Geçici dünya yararını isteme"
+      },
+      "polarity": "positive",
+      "modality": "contrastive_rebuke",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:68",
+        "8:69"
+      ],
+      "scopeTr": "Esirler ve Bedir bağlamıdır; bu bağın konusu çıkarın muhakemeyi etkilemesidir. Esire veya selâm verene yapılacak muamele birbirine kopyalanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ]
+    },
+    {
+      "id": "nisa-49-17-guidance-grace",
+      "verseId": "49:17",
+      "familyIds": [
+        "nisa-grace"
+      ],
+      "statementTr": "İman konusunda samimiyet şartıyla, hidayete erişmenin Allah’ın lütfu olduğu hatırlatılır.",
+      "patternAr": "بل الله يمن عليكم أن هَدَىٰكُمْ لِلْإِيمَٰنِ إن كنتم صَٰدِقِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit"
+      },
+      "predicate": {
+        "id": "grant_guidance_as_grace",
+        "labelTr": "Hidayeti lütfetme"
+      },
+      "polarity": "positive",
+      "modality": "conditional_reminder",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "İman iddiasında doğru olma",
+          "patternAr": "إن كنتم صَٰدِقِينَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "49:14",
+        "49:16"
+      ],
+      "scopeTr": "Müslüman oluşunu Peygamber’e iyilik sayan muhataplara cevap bağlamıdır; 4:94’teki kişilerle özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "nisa-accidental-intentional",
+      "to": "nisa-4-93-intentional-threat",
+      "type": "contrasted_with",
+      "familyId": "nisa-life",
+      "bridgeTr": "4:92’deki yanlışlık kaydı ile 4:93’teki kasıt kaydı öldürme fiilini farklı sorumluluk durumları altında ele alır.",
+      "contributionTr": "Aynı can kaybı olay türünde, failin kastı ile belirtilen sonuç alanı birlikte okunur.",
+      "differenceTr": "4:92 kefâret ve diyet düzenler; 4:93 kasıtlı fiilin ağır uhrevî tehdidini bildirir.",
+      "scopeTr": "İki ayetten bütün mezhepler için tek bir ceza tablosu veya kasıt halinde kefâretin kesin yokluğu türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-92-accidental-repair"
+    },
+    {
+      "id": "nisa-error-deliberate-heart",
+      "to": "nisa-33-5-error-intent",
+      "type": "complemented_by",
+      "familyId": "nisa-intent",
+      "bridgeTr": "Yanlışlıkla öldürmede hata kaydının korunması, soy bağı nispetinde yanılma ile bilinçli yönelişi ayıran ifadeyle karşılaştırılır.",
+      "contributionTr": "Ahlâkî değerlendirmede yalnız sonuca değil, fiilin bilerek yapılıp yapılmadığına da bakılması görünür olur.",
+      "differenceTr": "33:5 soy bağıyla çağırmadaki yanılmayı; 4:92 yanlışlıkla can kaybında devam eden kefâret ve diyet yükümlülüğünü ele alır.",
+      "scopeTr": "Yanılma bulunması bütün hukukî yükümlülüklerin kalkması anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4",
+        "https://kuran.diyanet.gov.tr/tefsir/Ahz%C3%A2b-suresi/3537/4-5-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-92-accidental-repair"
+    },
+    {
+      "id": "nisa-diya-pardon",
+      "to": "nisa-2-178-pardon-payment",
+      "type": "complemented_by",
+      "familyId": "eth-reconciliation",
+      "bridgeTr": "4:92 hak sahiplerinin diyeti bağışlayabilmesini, 2:178 affın ardından talep ve ödemenin hakkaniyetini birlikte incelemeye açar.",
+      "contributionTr": "Can kaybından doğan hakkın tanınması ile mağdur tarafın gönüllü bağışının ayrı kararlar olduğu anlaşılır.",
+      "differenceTr": "4:92 yanlışlık halindeki diyetten vazgeçmedir; 2:178 kısas düzenlemesi içinde af ve ödeme yoludur.",
+      "scopeTr": "Bağışa zorlama veya iki düzenlemenin hukukî şartlarını eşitleme sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-92-waiver"
+    },
+    {
+      "id": "nisa-treaty-justice",
+      "to": "eth-5-8-hostility",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Antlaşmalı topluluktaki can kaybı için diyetin korunması, hoşnutsuzluğun adaleti bozmaması ilkesiyle birlikte okunur.",
+      "contributionTr": "Topluluklar arası ilişki, bir ailenin tanınan hakkını keyfî biçimde yok saymanın gerekçesi yapılamaz.",
+      "differenceTr": "4:92 belirli bir antlaşma ve yanlışlıkla öldürme durumunu; 5:8 kin karşısında adalet ölçüsünü belirtir.",
+      "scopeTr": "Her siyasî ilişkinin aynı hukukî statüde olduğu varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4"
+      ],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-92-treaty"
+    },
+    {
+      "id": "nisa-threat-worldly-law",
+      "to": "nisa-2-178-qisas",
+      "type": "complemented_by",
+      "familyId": "nisa-life",
+      "bridgeTr": "4:93’ün uhrevî tehdidi, 2:178’in öldürmeye ilişkin dünyadaki hukukî düzenlemesiyle birlikte incelenir.",
+      "contributionTr": "Cehennem tehdidiyle kısas, af ve ödeme düzenlemesinin farklı sonuç alanları olduğu görünür olur.",
+      "differenceTr": "4:93 kasıt ve uhrevî karşılık; 2:178 toplumun hukukî muamelesi ve af yoludur.",
+      "scopeTr": "Dünya cezasının uygulanmasından belirli kişinin âhiretteki sonucu otomatik çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu 4:93 tefsiri, dünyevî karşılığı açıklarken Bakara 2:178–179’a açıkça yönlendirir. Uygulamadaki kayıt ayrı atıf doğrulama aşamasına kadar editoryaldir.",
+      "from": "nisa-4-93-intentional-threat"
+    },
+    {
+      "id": "nisa-threat-forgiveness",
+      "to": "nisa-4-48-forgiveness",
+      "type": "complemented_by",
+      "familyId": "eth-repentance",
+      "bridgeTr": "Kasıtlı öldürme tehdidi, şirk dışındaki günahların ilâhî dilemeye bağlı bağışlanabileceği bildirimle birlikte yorumlanır.",
+      "contributionTr": "Tehdidin ağırlığı korunurken bağışın kapsamı konusunda tefsirde neden görüş ayrılığı oluştuğu izlenebilir.",
+      "differenceTr": "4:93 belirli ağır fiili bildirir; 4:48 daha geniş bağış alanını ilâhî dileme kaydıyla ele alır.",
+      "scopeTr": "Bu bağ kesin af, kesin ebedîlik veya ayetlerden birinin hükmünün kalktığı iddiası değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu 4:93 açıklaması Nisâ 4:48 ve 4:116’yı açıkça zikreder; farklı tefsir görüşlerini de kaydeder.",
+      "from": "nisa-4-93-intentional-threat"
+    },
+    {
+      "id": "nisa-threat-repentance-change",
+      "to": "eth-25-70-change",
+      "type": "complemented_by",
+      "familyId": "eth-repentance",
+      "bridgeTr": "4:93’teki öldürme tehdidi, 25:68–70’te öldürmenin de anıldığı ağır günahlardan sonra gelen tövbe, iman ve iyi davranış istisnasıyla karşılaştırılır.",
+      "contributionTr": "Yalnız ceza ibaresini görmek yerine yanlıştan dönüş şartlarının metinler arası incelemesi mümkün olur.",
+      "differenceTr": "4:93 kasıtlı mümin öldürmeye odaklanır; Furkân pasajı birden çok ağır günahı ve ardından dönüş şartlarını sayar.",
+      "scopeTr": "İbn Abbas’a nispet edilen farklı yorum korunur; bağlantı otomatik nesih, kesin af veya mağdur hakkının silinmesi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/586/93-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Furk%C3%A2n-suresi/2925/70-71-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Bu ayet çiftini editoryal olarak karşılaştırıyoruz; Kur’an Yolu’nun tartışması ve Furkân 70–71 açıklaması bağlam desteğidir.",
+      "from": "nisa-4-93-intentional-threat"
+    },
+    {
+      "id": "nisa-killing-sanctity",
+      "to": "nisa-17-33-life",
+      "type": "complemented_by",
+      "familyId": "nisa-life",
+      "bridgeTr": "Kasıtlı mümin öldürmenin tehdidi, Allah’ın dokunulmaz kıldığı cana haksız yere kıymama buyruğuyla birlikte okunur.",
+      "contributionTr": "Belirli bir mağdur niteliğini bildiren tehdit ile canın dokunulmazlığına ilişkin daha geniş yasak birbirini aydınlatır.",
+      "differenceTr": "4:93 mümin mağdur ve kasıt kaydı taşır; 17:33 can dokunulmazlığını hak istisnasıyla ifade eder.",
+      "scopeTr": "Mümin olmayan canın değersizliği veya hak istisnasını herkesin kendisinin belirleyebileceği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-93-intentional-threat"
+    },
+    {
+      "id": "nisa-killing-humanity",
+      "to": "nisa-5-32-life-comparison",
+      "type": "complemented_by",
+      "familyId": "nisa-life",
+      "bridgeTr": "4:93’teki ağır yaptırım dili, 5:32’de bir cana kıymayı bütün insanlara kıymaya benzeten bildirimin yanında incelenir.",
+      "contributionTr": "Can kaybının yalnız sayısal bir eksilme değil, korunması gereken insan hayatına saldırı olarak sunulduğu görülür.",
+      "differenceTr": "4:93 mümin mağdur için uhrevî tehdit; 5:32 İsrâiloğullarına bildirilmiş, istisnaları bulunan bir karşılaştırmadır.",
+      "scopeTr": "İki ayetin bütün muhatapları, ceza usulleri ve istisnaları aynılaştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-93-intentional-threat"
+    },
+    {
+      "id": "nisa-verification-knowledge",
+      "to": "eth-17-36-follow",
+      "type": "complemented_by",
+      "familyId": "eth-knowledge",
+      "bridgeTr": "Karşılaşılan kişi hakkında hüküm vermeden durumu açıklığa kavuşturma emri, bilgi temeli bulunmayan şeyin peşinden gitmeme buyruğuyla birleşir.",
+      "contributionTr": "Bilginin eksikliği fark edildiğinde geri dönülmez bir davranıştan önce araştırma ihtiyacı görünür olur.",
+      "differenceTr": "4:94 seferde bir kişiyle karşılaşma; 17:36 bilgiye dayanmayan söz ve davranışın daha genel sınırıdır.",
+      "scopeTr": "Bütün bilimsel ihtimaller veya içtihatlar yasak sayılmaz; iki ayetten tek bir ispat standardı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2065/36-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "eth-4-94-verify"
+    },
+    {
+      "id": "nisa-field-security-information",
+      "to": "nisa-4-83-refer-information",
+      "type": "complemented_by",
+      "familyId": "eth-knowledge",
+      "bridgeTr": "Seferde karşılaşılan durumu araştırma, güvenlik haberini anlamını çıkarabilenlere götürerek değerlendirme uyarısıyla birlikte okunur.",
+      "contributionTr": "Zarar doğurabilecek belirsizlikte hemen davranmak veya haberi yaymak yerine bilgi işleme sorumluluğu belirginleşir.",
+      "differenceTr": "4:94 yüz yüze karşılaşılan kişi; 4:83 topluma ulaşan güven veya korku haberi ve yetkili değerlendirmesidir.",
+      "scopeTr": "Her kararın aynı kuruma havale edilmesi ya da seferdeki her kişinin haberci sayılması sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Nis%C3%A2-S%C3%BBresi-4/ayet-80/kuran-yolu-meali-5"
+      ],
+      "sourceSummaryTr": "",
+      "from": "eth-4-94-verify"
+    },
+    {
+      "id": "nisa-gain-inclination",
+      "to": "eth-4-135-inclination",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "4:135’te kişisel eğilimin adaleti saptırması yasaklanırken, 4:94’te dünyevî çıkarın karşıdaki kişinin iman beyanını reddetmeye sürüklemesi engellenir.",
+      "contributionTr": "Karar vereni etkileyen çıkarın, kişi hakkındaki değerlendirmenin kanıtı olmadığı görülür.",
+      "differenceTr": "4:135 şahitlik ve adalet bağlamındadır; 4:94 sefer sırasında selâm veya barış bildiren kişiye ilişkindir.",
+      "scopeTr": "Bu bağlantı kişinin iç niyetini bildiğimizi varsaymaz ve iki bağlamın ispat usullerini eşitlemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "eth-4-94-greeting"
+    },
+    {
+      "id": "nisa-greeting-hostility",
+      "to": "eth-5-8-hostility",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Selâm veya barış bildirenin beyanını çıkar uğruna reddetmeme ile kinin adaleti bozmaması birlikte okunur.",
+      "contributionTr": "Kişiyle ilgili hükmün hem ekonomik çıkar hem düşmanlık duygusu tarafından saptırılmaması gerektiği açıklık kazanır.",
+      "differenceTr": "4:94 somut bir karşılaşmadaki iman beyanını; 5:8 bir topluluğa karşı duyulan kinin etkisini ele alır.",
+      "scopeTr": "Bir topluluğa dair niteleme, karşılaşılan herkesin iç dünyası hakkında kanıt sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "eth-4-94-greeting"
+    },
+    {
+      "id": "nisa-world-gain-conflict",
+      "to": "nisa-8-67-world-gain",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "4:94’te dünyevî çıkarın iman beyanını reddetme gerekçesine dönüşmesi eleştirilir; 8:67’de geçici çıkar isteği âhiret yönelimiyle karşılaştırılır.",
+      "contributionTr": "Farklı askerî olaylarda kazanç beklentisinin kararın ahlâkî amacını nasıl saptırabildiği incelenir.",
+      "differenceTr": "4:94 selâm veren kişiye muamele; 8:67 Bedir’de esirler ve kazanç beklentisi bağlamıdır.",
+      "scopeTr": "Esire yapılacak muamele selâm verene aktarılmaz; ilişki yalnız çıkarın karar üzerindeki rolüne dairdir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "eth-4-94-greeting"
+    },
+    {
+      "id": "nisa-prior-grace-guidance",
+      "to": "nisa-49-17-guidance-grace",
+      "type": "complemented_by",
+      "familyId": "nisa-grace",
+      "bridgeTr": "4:94 muhatabın önceki durumunu ve Allah’ın lütfunu hatırlatır; 49:17 imana hidayeti Allah’ın lütfu olarak tanımaya çağırır.",
+      "contributionTr": "Kişinin kendi imanını başkasını küçümseme gerekçesi yapması yerine, lütfa muhatap oluşunu hatırlaması görünür olur.",
+      "differenceTr": "4:94 karşıdaki kişiye yaklaşım ve yeniden araştırma; 49:17 Müslümanlığı Peygamber’e iyilik sayma iddiasına cevaptır.",
+      "scopeTr": "İki ayette aynı kişilerden söz edildiği veya iç imanlarının insan tarafından kesin bilindiği söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-94-prior-grace"
+    },
+    {
+      "id": "nisa-life-greeting",
+      "to": "eth-4-94-greeting",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "4:92 öldürme fiilinin ağırlığını ortaya koyarken, 4:94 selâm veren kişinin imanını çıkar uğruna reddetmeyi yasaklar.",
+      "contributionTr": "Canı etkileyen eylemden önce kişi hakkında kurulan yargının da ahlâkî sorumluluk taşıdığı anlaşılır.",
+      "differenceTr": "4:92 öldürme fiili ve yanlışlık ayrımı; 4:94 fiile kapı açabilecek bilgi ve niyet sorununu ele alır.",
+      "scopeTr": "4:94’teki her hatalı sözün fiilen öldürmeyle sonuçlandığı veya her karşılaşmanın aynı hukukî sınıfta olduğu varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "",
+      "from": "nisa-4-92-no-killing"
+    },
+    {
+      "id": "nisa-person-community-distinction",
+      "from": "nisa-4-92-enemy-community",
+      "to": "eth-4-94-greeting",
+      "type": "complemented_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "4:92 düşman topluluğa mensubiyet ile kişinin mümin oluşunu ayrı kaydeder; 4:94 karşılaşılan kişinin selâm veya barış beyanını çıkar uğruna reddetmeyi yasaklar.",
+      "contributionTr": "Topluluğa ilişkin nitelemeden bireyin imanına ve ona yapılacak muameleye doğrudan geçilemeyeceği somut iki durum üzerinden incelenir.",
+      "differenceTr": "4:92 yanlışlıkla öldürülmüş kişinin statüsü; 4:94 henüz karşısında bulunulan kişinin beyanına yaklaşım hakkındadır.",
+      "scopeTr": "İki ayet aynı olayı anlatıyor sayılmaz; kişinin iç dünyasını bildiğimiz veya her toplumsal bağın hukukî etkisinin aynı olduğu ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=4",
+        "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/587/94-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": ""
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "4:92",
+      "toVerse": "58:4",
+      "forbiddenBasis": "same_conditional_formula_transfers_all_remedies",
+      "reasonTr": "İki ay peş peşe oruç kalıbı benzer olsa da zıhâr bağlamındaki altmış kişiyi doyurma alternatifi 4:92 metnine kendiliğinden eklenmez."
+    },
+    {
+      "fromVerse": "4:92",
+      "toVerse": "33:5",
+      "forbiddenBasis": "no_blame_implies_no_reparation",
+      "reasonTr": "Soy bağıyla çağırmadaki yanılma hükmünden, yanlışlıkla öldürmede diyet ve kefâretin kalktığı çıkarılamaz."
+    },
+    {
+      "fromVerse": "4:93",
+      "toVerse": "25:70",
+      "forbiddenBasis": "automatic_abrogation_or_guaranteed_pardon",
+      "reasonTr": "Tövbe istisnası ile kasıtlı öldürme tehdidi otomatik nesih veya belirli kişinin kesin affı olarak birleştirilemez; yorum farklılıkları korunur."
+    },
+    {
+      "fromVerse": "4:94",
+      "toVerse": "49:14",
+      "forbiddenBasis": "shared_denial_of_belief_authorizes_mind_reading",
+      "reasonTr": "49:14’te vahyin belirli muhataplara değerlendirmesi, 4:94’te insanlara iç imanı varsayımla reddetme yetkisi vermez."
+    },
+    {
+      "fromVerse": "4:94",
+      "toVerse": "8:67",
+      "forbiddenBasis": "same_material_motive_same_treatment",
+      "reasonTr": "Geçici çıkarın iki bağlamda eleştirilmesi, selâm veren ile savaş esirinin aynı muameleye tabi olduğu anlamına gelmez."
+    }
+  ]
+}
