@@ -2,7 +2,7 @@ name: Restore verified V9 source archive
 on:
   push:
     branches: [main]
-    paths: [v9-source-import.zip]
+    paths: [v9-source-import.zip, .github/workflows/v9-source-import.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Reassemble staged archive
+        shell: bash
+        run: |
+          if [ ! -f v9-source-import.zip ]; then
+            git fetch --no-tags origin refs/heads/recovery/v9-archive
+            test "$(git rev-parse FETCH_HEAD)" = "ac81fd72cbfad08d1e6579f4d35db426232d66a7"
+            for i in $(seq -w 0 23); do
+              git show "FETCH_HEAD:parts/part-${i}.bin"
+            done > v9-source-import.zip
+          fi
       - name: Verify and unpack the exact prepared archive
         shell: bash
         run: |
@@ -55,6 +65,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git rm -- v9-source-import.zip
+          if git ls-files --error-unmatch v9-source-import.zip >/dev/null 2>&1; then git rm -- v9-source-import.zip; else rm -- v9-source-import.zip; fi
+          if git diff --cached --quiet; then echo 'Source already restored'; exit 0; fi
           git commit -m "Restore 425 V9 source files with verified hashes"
           git push origin HEAD:refs/heads/main
