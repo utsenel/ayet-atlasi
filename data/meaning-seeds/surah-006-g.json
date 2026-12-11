@@ -1,0 +1,3134 @@
+{
+  "metadata": {
+    "id": "surah-006-g",
+    "surahId": 6,
+    "range": [
+      118,
+      140
+    ],
+    "status": "editorial_semantic_draft",
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr"
+  },
+  "families": [
+    {
+      "id": "s006-account-food-claims",
+      "titleTr": "En‘âm: yiyecek hükümleri, hidayet ve sorumluluk",
+      "questionTr": "Yiyecek hakkındaki ilâhî bildirimler ile insan iddiaları ve karşılıkları nasıl ayrılır?",
+      "summaryTr": "Yeme izni, zaruret, telkin, hidayet, mahşer sorgusu ve uydurma yasaklar arasındaki sınırlı karşılaştırmalar.",
+      "searchTermsTr": [
+        "yiyecek",
+        "zaruret",
+        "hidayet",
+        "mahşer",
+        "iftira",
+        "sorumluluk"
+      ],
+      "mainVerseIds": [
+        "6:118",
+        "6:119",
+        "6:120",
+        "6:121",
+        "6:122",
+        "6:123",
+        "6:124",
+        "6:125",
+        "6:126",
+        "6:127",
+        "6:128",
+        "6:129",
+        "6:130",
+        "6:131",
+        "6:132",
+        "6:133",
+        "6:134",
+        "6:135",
+        "6:136",
+        "6:137",
+        "6:138",
+        "6:139",
+        "6:140"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s006-118-eat",
+      "verseId": "6:118",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "فَكُلُوا۟ مِمَّا ذُكِرَ ٱسْمُ ٱللَّهِ عَلَيْهِ إِن كُنتُم بِـَٔايَٰتِهِۦ مُؤْمِنِينَ",
+      "statementTr": "Allah'ın ayetlerine iman kaydıyla adı anılan yiyeceklerden yemeye izin verilir.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:118"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "eat_118",
+        "labelTr": "Adı anılandan yeme izni"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_permission",
+      "scopeTr": "118–121'in yiyecek bağlamında Allah'ın adı anılanlardan yeme iznidir; sınırsız yiyecek izni ya da yeme zorunluluğu değildir.",
+      "conditions": [
+        {
+          "verseId": "6:118",
+          "patternAr": "إِن كُنتُم بِـَٔايَٰتِهِۦ مُؤْمِنِينَ",
+          "labelTr": "Allah'ın ayetlerine iman"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu, emir biçimini ibâha olarak okur."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/907/118-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-119-question",
+      "verseId": "6:119",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَا لَكُمْ أَلَّا تَأْكُلُوا۟ مِمَّا ذُكِرَ ٱسْمُ ٱللَّهِ عَلَيْهِ",
+      "statementTr": "Allah'ın adı anılandan yememelerinin gerekçesi sorgulanır.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:119"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "question_119",
+        "labelTr": "Yememeyi sorgulama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Yiyecek yasağı ve zorunluluk istisnası korunur; zaruret sınırları sonraki 145 ile ayrıca incelenmelidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-119-forbidden",
+      "verseId": "6:119",
+      "familyIds": [
+        "s006-account-food-claims",
+        "s002b-food"
+      ],
+      "patternAr": "وَقَدْ فَصَّلَ لَكُم مَّا حَرَّمَ عَلَيْكُمْ إِلَّا مَا ٱضْطُرِرْتُمْ إِلَيْهِ",
+      "statementTr": "Allah'ın yasakları açıkladığı ve zorunlu kalınan durumun istisna olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:119"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "forbidden_119",
+        "labelTr": "Yasakları açıklama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "scopeTr": "Yiyecek yasağı ve zorunluluk istisnası korunur; zaruret sınırları sonraki 145 ile ayrıca incelenmelidir.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:119",
+          "patternAr": "إِلَّا مَا ٱضْطُرِرْتُمْ إِلَيْهِ",
+          "labelTr": "Zorunlu kalınan durum"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-119-mislead",
+      "verseId": "6:119",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَإِنَّ كَثِيرًا لَّيُضِلُّونَ بِأَهْوَآئِهِم بِغَيْرِ عِلْمٍ",
+      "statementTr": "Birçok kimsenin bilgisizce arzularıyla saptırdığı bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:119"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "mislead_119",
+        "labelTr": "Bilgisizce arzuyla saptırma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yiyecek yasağı ve zorunluluk istisnası korunur; zaruret sınırları sonraki 145 ile ayrıca incelenmelidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-119-knows",
+      "verseId": "6:119",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِٱلْمُعْتَدِينَ",
+      "statementTr": "Rabbin haddi aşanları en iyi bildiği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:119"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "knows_119",
+        "labelTr": "Haddi aşanları bilme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yiyecek yasağı ve zorunluluk istisnası korunur; zaruret sınırları sonraki 145 ile ayrıca incelenmelidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-120-leave-sin",
+      "verseId": "6:120",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَذَرُوا۟ ظَٰهِرَ ٱلْإِثْمِ وَبَاطِنَهُۥٓ",
+      "statementTr": "Muhataplardan günahın açığını ve gizlisini bırakmaları istenir.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:120"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "leave-sin_120",
+        "labelTr": "Açık ve gizli günahı bırakma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Açık ve gizli kötülükler birlikte anılır; belirli fiillerin hukukî tasnifi bu cümleden tek başına çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu hem gizlilik/açıklık hem içsel/dışsal kötülük okumalarını aktarır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BBresi-6/ayet-119/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-120-recompense",
+      "verseId": "6:120",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنَّ ٱلَّذِينَ يَكْسِبُونَ ٱلْإِثْمَ سَيُجْزَوْنَ بِمَا كَانُوا۟ يَقْتَرِفُونَ",
+      "statementTr": "Günah kazananların işlediklerine göre karşılık göreceği bildirilir.",
+      "actor": {
+        "id": "s006-g-offenders",
+        "labelTr": "Pasajdaki suç işleyenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:120"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "recompense_120",
+        "labelTr": "Günaha karşılık görme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Açık ve gizli kötülükler birlikte anılır; belirli fiillerin hukukî tasnifi bu cümleden tek başına çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BBresi-6/ayet-119/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-121-no-eat",
+      "verseId": "6:121",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَلَا تَأْكُلُوا۟ مِمَّا لَمْ يُذْكَرِ ٱسْمُ ٱللَّهِ عَلَيْهِ",
+      "statementTr": "Allah'ın adı anılmayan yiyeceklerden yenmemesi emredilir.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:121"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "no-eat_121",
+        "labelTr": "Adı anılmayandan yememe"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "Yiyecek tartışmasındaki itaat uyarısıdır; kasıt/unutma ve başka adla kesim ayrımlarında mezhep görüşleri vardır; her türlü itaat tekfir sebebi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu'nda Mâlikî, Hanefî, Şâfiî yaklaşımları farklıdır; lafızdan tek mezhep hükmü üretilmez."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/910/121-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-121-fisq",
+      "verseId": "6:121",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَإِنَّهُۥ لَفِسْقٌ",
+      "statementTr": "Bağlamdaki yasak fiil fısk olarak nitelenir.",
+      "actor": {
+        "id": "s006-g-food",
+        "labelTr": "Belirtilen yiyecek",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:121",
+          "6:118",
+          "6:119"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "fisq_121",
+        "labelTr": "Fısk nitelemesi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "Yiyecek tartışmasındaki itaat uyarısıdır; kasıt/unutma ve başka adla kesim ayrımlarında mezhep görüşleri vardır; her türlü itaat tekfir sebebi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:118",
+        "6:119"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/910/121-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-121-whisper",
+      "verseId": "6:121",
+      "familyIds": [
+        "s006-account-food-claims",
+        "s006-creation-discernment"
+      ],
+      "patternAr": "وَإِنَّ ٱلشَّيَٰطِينَ لَيُوحُونَ إِلَىٰٓ أَوْلِيَآئِهِمْ لِيُجَٰدِلُوكُمْ",
+      "statementTr": "Şeytanların dostlarına muhataplarla tartışmaları için telkinde bulundukları bildirilir.",
+      "actor": {
+        "id": "s006-g-devils",
+        "labelTr": "Şeytanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:121"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "whisper_121",
+        "labelTr": "Tartışma için telkin"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yiyecek tartışmasındaki itaat uyarısıdır; kasıt/unutma ve başka adla kesim ayrımlarında mezhep görüşleri vardır; her türlü itaat tekfir sebebi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:121",
+          "patternAr": "لِيُجَٰدِلُوكُمْ",
+          "labelTr": "Muhataplarla tartışmaları"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/910/121-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-121-obedience",
+      "verseId": "6:121",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَإِنْ أَطَعْتُمُوهُمْ إِنَّكُمْ لَمُشْرِكُونَ",
+      "statementTr": "Onlara bu bağlamda uyulması halinde ortak koşma uyarısı yapılır.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:121",
+          "6:118",
+          "6:119"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "obedience_121",
+        "labelTr": "İtaat şartına bağlı şirk uyarısı"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "scopeTr": "Yiyecek tartışmasındaki itaat uyarısıdır; kasıt/unutma ve başka adla kesim ayrımlarında mezhep görüşleri vardır; her türlü itaat tekfir sebebi değildir.",
+      "conditions": [
+        {
+          "verseId": "6:121",
+          "patternAr": "وَإِنْ أَطَعْتُمُوهُمْ",
+          "labelTr": "Bu telkin sahiplerine uyma"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:118",
+        "6:119"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/910/121-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-122-life-light",
+      "verseId": "6:122",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "أَوَمَن كَانَ مَيْتًا فَأَحْيَيْنَٰهُ وَجَعَلْنَا لَهُۥ نُورًا يَمْشِى بِهِۦ فِى ٱلنَّاسِ",
+      "statementTr": "Ölü iken diriltilen ve insanlar arasında yürüyeceği nur verilen kişi temsil edilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:122"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "life-light_122",
+        "labelTr": "Dirilik ve yol gösteren nur"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "parable",
+      "scopeTr": "Dirilik ve nur hidayet temsilidir; biyolojik ölüm veya fiziksel engellilik yargısı değildir; karanlıkta kalma inkârın devamı bağlamındadır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu: iman öncesi durum ve imanla ayırt etme yeteneği karşılaştırılır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/911/122-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-122-darkness",
+      "verseId": "6:122",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "كَمَن مَّثَلُهُۥ فِى ٱلظُّلُمَٰتِ لَيْسَ بِخَارِجٍ مِّنْهَا",
+      "statementTr": "Karanlıklar içinde çıkamayan kişiyle eşitlik sorgulanır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:122"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "darkness_122",
+        "labelTr": "Karanlıktan çıkamama temsili"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "parable",
+      "scopeTr": "Dirilik ve nur hidayet temsilidir; biyolojik ölüm veya fiziksel engellilik yargısı değildir; karanlıkta kalma inkârın devamı bağlamındadır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/911/122-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-122-adorn",
+      "verseId": "6:122",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "كَذَٰلِكَ زُيِّنَ لِلْكَٰفِرِينَ مَا كَانُوا۟ يَعْمَلُونَ",
+      "statementTr": "İnkâr edenlere yaptıklarının süslü gösterildiği bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:122"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "adorn_122",
+        "labelTr": "Yaptıklarının süslü gösterilmesi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Dirilik ve nur hidayet temsilidir; biyolojik ölüm veya fiziksel engellilik yargısı değildir; karanlıkta kalma inkârın devamı bağlamındadır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/911/122-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-123-leaders",
+      "verseId": "6:123",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَكَذَٰلِكَ جَعَلْنَا فِى كُلِّ قَرْيَةٍ أَكَٰبِرَ مُجْرِمِيهَا لِيَمْكُرُوا۟ فِيهَا",
+      "statementTr": "Her yerleşimde suçluların ileri gelenleri ve orada hile kurmaları anlatılır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:123"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "leaders_123",
+        "labelTr": "Suçluların ileri gelenleri ve hile"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "scopeTr": "Pasajın ileri gelen suçluları hakkındadır; bütün yerleşim yöneticilerinin suçlu olduğu veya hilenin başkasına hiç zarar vermediği sonucu çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Lâmın amaç/âkıbet yorumu ayrıca araştırılacak."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-123-self-plot",
+      "verseId": "6:123",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَا يَمْكُرُونَ إِلَّا بِأَنفُسِهِمْ",
+      "statementTr": "Hilelerinin yalnız kendilerine yönelik olduğu bildirilir.",
+      "actor": {
+        "id": "s006-g-offenders",
+        "labelTr": "Pasajdaki suç işleyenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:123"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "self-plot_123",
+        "labelTr": "Hilenin kendilerine dönmesi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Pasajın ileri gelen suçluları hakkındadır; bütün yerleşim yöneticilerinin suçlu olduğu veya hilenin başkasına hiç zarar vermediği sonucu çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-123-unaware",
+      "verseId": "6:123",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَا يَشْعُرُونَ",
+      "statementTr": "Bu durumun farkında olmadıkları bildirilir.",
+      "actor": {
+        "id": "s006-g-offenders",
+        "labelTr": "Pasajdaki suç işleyenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:123"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "unaware_123",
+        "labelTr": "Farkında olmama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Pasajın ileri gelen suçluları hakkındadır; bütün yerleşim yöneticilerinin suçlu olduğu veya hilenin başkasına hiç zarar vermediği sonucu çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-124-demand",
+      "verseId": "6:124",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَإِذَا جَآءَتْهُمْ ءَايَةٌ قَالُوا۟ لَن نُّؤْمِنَ حَتَّىٰ نُؤْتَىٰ مِثْلَ مَآ أُوتِىَ رُسُلُ ٱللَّهِ",
+      "statementTr": "Bir ayet geldiğinde, elçilere verilenin benzeri kendilerine verilene dek inanmayacaklarını söylerler.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:124"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "demand_124",
+        "labelTr": "Elçilere verilenin benzerini isteme"
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Karşı çıkanların aktarılan sözü"
+      },
+      "polarity": "negative",
+      "modality": "reported_claim",
+      "scopeTr": "Elçilik talebi karşı çıkanların sözüdür; elçiliğin belirlenmesi ve hileye karşılık ayrı ilâhî bildirimlerdir.",
+      "conditions": [
+        {
+          "verseId": "6:124",
+          "patternAr": "وَإِذَا جَآءَتْهُمْ ءَايَةٌ",
+          "labelTr": "Ayetin gelmesi"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "6:124",
+          "patternAr": "حَتَّىٰ نُؤْتَىٰ مِثْلَ مَآ أُوتِىَ رُسُلُ ٱللَّهِ",
+          "labelTr": "İddiadaki bitiş şartı: benzerinin verilmesi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-124-mission",
+      "verseId": "6:124",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "ٱللَّهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسَالَتَهُۥ",
+      "statementTr": "Allah elçiliğini nereye vereceğini en iyi bilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:124"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "mission_124",
+        "labelTr": "Elçiliğin yerini bilme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Elçilik talebi karşı çıkanların sözüdür; elçiliğin belirlenmesi ve hileye karşılık ayrı ilâhî bildirimlerdir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-124-penalty",
+      "verseId": "6:124",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "سَيُصِيبُ ٱلَّذِينَ أَجْرَمُوا۟ صَغَارٌ عِندَ ٱللَّهِ وَعَذَابٌ شَدِيدٌۢ بِمَا كَانُوا۟ يَمْكُرُونَ",
+      "statementTr": "Suç işleyenlere hileleri sebebiyle Allah katında aşağılanma ve şiddetli azap erişeceği bildirilir.",
+      "actor": {
+        "id": "s006-g-offenders",
+        "labelTr": "Pasajdaki suç işleyenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:124"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "penalty_124",
+        "labelTr": "Hile karşılığında azap"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Elçilik talebi karşı çıkanların sözüdür; elçiliğin belirlenmesi ve hileye karşılık ayrı ilâhî bildirimlerdir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-125-open",
+      "verseId": "6:125",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "فَمَن يُرِدِ ٱللَّهُ أَن يَهْدِيَهُۥ يَشْرَحْ صَدْرَهُۥ لِلْإِسْلَٰمِ",
+      "statementTr": "Allah hidayetini dilediği kişinin göğsünü İslâm'a açar.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:125"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "open_125",
+        "labelTr": "Hidayet için göğsü açma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "İrade ve hidayet bağlamındaki açılma/daralma temsilidir; fiziksel olay veya insan sorumluluğunu kaldıran zorunluluk çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "6:125",
+          "patternAr": "فَمَن يُرِدِ ٱللَّهُ أَن يَهْدِيَهُۥ",
+          "labelTr": "Allah'ın hidayetini dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/914/125-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-125-tight",
+      "verseId": "6:125",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَن يُرِدْ أَن يُضِلَّهُۥ يَجْعَلْ صَدْرَهُۥ ضَيِّقًا حَرَجًا كَأَنَّمَا يَصَّعَّدُ فِى ٱلسَّمَآءِ",
+      "statementTr": "Sapmasını dilediği kişinin göğsünü göğe çıkıyormuş gibi daraltır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:125"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "tight_125",
+        "labelTr": "Sapma için göğsü daraltma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "İrade ve hidayet bağlamındaki açılma/daralma temsilidir; fiziksel olay veya insan sorumluluğunu kaldıran zorunluluk çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "6:125",
+          "patternAr": "وَمَن يُرِدْ أَن يُضِلَّهُۥ",
+          "labelTr": "Sapmasını dileme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Göğe çıkma benzetmesinden fiziksel bir bilim hükmü kurulmaz."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/914/125-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-125-rijs",
+      "verseId": "6:125",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "كَذَٰلِكَ يَجْعَلُ ٱللَّهُ ٱلرِّجْسَ عَلَى ٱلَّذِينَ لَا يُؤْمِنُونَ",
+      "statementTr": "Allah'ın ricsi iman etmeyenlere yüklediği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:125"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "rijs_125",
+        "labelTr": "İnanmayanlara rics"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İrade ve hidayet bağlamındaki açılma/daralma temsilidir; fiziksel olay veya insan sorumluluğunu kaldıran zorunluluk çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/914/125-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-126-path",
+      "verseId": "6:126",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَهَٰذَا صِرَٰطُ رَبِّكَ مُسْتَقِيمًا",
+      "statementTr": "Bu, Rabbin dosdoğru yolu olarak nitelenir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:126",
+          "6:125"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "path_126",
+        "labelTr": "Rabbin doğru yolu"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İşaret zamiri pasajın hidayet bağlamındadır; öğüt alanlara açıklama, bütün muhatapların fiilen öğüt aldığı anlamına gelmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:125"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-126-explain",
+      "verseId": "6:126",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "قَدْ فَصَّلْنَا ٱلْـَٔايَٰتِ لِقَوْمٍ يَذَّكَّرُونَ",
+      "statementTr": "Ayetlerin öğüt alan bir topluluk için ayrıntılandırıldığı bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:126"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "explain_126",
+        "labelTr": "Öğüt alanlara ayetleri açıklama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İşaret zamiri pasajın hidayet bağlamındadır; öğüt alanlara açıklama, bütün muhatapların fiilen öğüt aldığı anlamına gelmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-127-peace",
+      "verseId": "6:127",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "لَهُمْ دَارُ ٱلسَّلَٰمِ عِندَ رَبِّهِمْ",
+      "statementTr": "Bu kimseler için Rableri katında esenlik yurdu bulunduğu bildirilir.",
+      "actor": {
+        "id": "s006-g-reminded",
+        "labelTr": "Pasajda öğüt alanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:127",
+          "6:126"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "peace_127",
+        "labelTr": "Esenlik yurdu"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "Öğüt alanlara bağlanan esenlik ve velâyet yargıları ayrıdır; amel gerekçesi velâyet ifadesine bağlıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:126"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-127-guardian",
+      "verseId": "6:127",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَهُوَ وَلِيُّهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+      "statementTr": "Yaptıkları sebebiyle Allah'ın onların velisi olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:127",
+          "6:126"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "guardian_127",
+        "labelTr": "Amellerine bağlı velâyet"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Öğüt alanlara bağlanan esenlik ve velâyet yargıları ayrıdır; amel gerekçesi velâyet ifadesine bağlıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:126"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-128-gather",
+      "verseId": "6:128",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَيَوْمَ يَحْشُرُهُمْ جَمِيعًا",
+      "statementTr": "Hepsinin bir araya toplanacağı gün anlatılır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "gather_128",
+        "labelTr": "Hep birlikte toplama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_prediction",
+      "scopeTr": "Mahşer anlatısıdır; cinlere hitap, insan dostların itirafı ve ilâhî cevap ayrıdır. İstisnadan kesin süre çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/917/128-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-128-jinn-address",
+      "verseId": "6:128",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "يَٰمَعْشَرَ ٱلْجِنِّ قَدِ ٱسْتَكْثَرْتُم مِّنَ ٱلْإِنسِ",
+      "statementTr": "Cin topluluğuna insanlardan çokça edindikleri yönünde hitap edilir.",
+      "actor": {
+        "id": "s006-g-jinn-addressed",
+        "labelTr": "Hitap edilen cin topluluğu",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "jinn-address_128",
+        "labelTr": "İnsanlardan çokça edinme"
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah (aktarılan doğrudan hitap)"
+      },
+      "polarity": "positive",
+      "modality": "quoted_rebuke",
+      "scopeTr": "Mahşer anlatısıdır; cinlere hitap, insan dostların itirafı ve ilâhî cevap ayrıdır. İstisnadan kesin süre çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Kur’an Yolu bunu 112'deki cin şeytanlarıyla ilişkilendirir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/917/128-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-128-mutual",
+      "verseId": "6:128",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "رَبَّنَا ٱسْتَمْتَعَ بَعْضُنَا بِبَعْضٍ",
+      "statementTr": "İnsan dostları birbirlerinden yararlandıklarını söyler.",
+      "actor": {
+        "id": "s006-g-human-allies",
+        "labelTr": "Cinlerin insanlardan dostları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "mutual_128",
+        "labelTr": "Karşılıklı faydalanma itirafı"
+      },
+      "speaker": {
+        "id": "s006-g-human-allies",
+        "labelTr": "İnsan dostların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_admission",
+      "scopeTr": "Mahşer anlatısıdır; cinlere hitap, insan dostların itirafı ve ilâhî cevap ayrıdır. İstisnadan kesin süre çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/917/128-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-128-term",
+      "verseId": "6:128",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَبَلَغْنَآ أَجَلَنَا ٱلَّذِىٓ أَجَّلْتَ لَنَا",
+      "statementTr": "İnsan dostları kendilerine belirlenen sürenin sonuna ulaştıklarını söyler.",
+      "actor": {
+        "id": "s006-g-human-allies",
+        "labelTr": "Cinlerin insanlardan dostları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "term_128",
+        "labelTr": "Belirlenen süreye ulaşma"
+      },
+      "speaker": {
+        "id": "s006-g-human-allies",
+        "labelTr": "İnsan dostların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "scopeTr": "Mahşer anlatısıdır; cinlere hitap, insan dostların itirafı ve ilâhî cevap ayrıdır. İstisnadan kesin süre çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/917/128-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-128-fire",
+      "verseId": "6:128",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "ٱلنَّارُ مَثْوَىٰكُمْ خَٰلِدِينَ فِيهَآ إِلَّا مَا شَآءَ ٱللَّهُ",
+      "statementTr": "Ateşin kalacakları yer olduğu, Allah'ın dilediğinin istisna bulunduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "fire_128",
+        "labelTr": "Ateş ve dileme istisnası"
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah (aktarılan doğrudan hitap)"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "scopeTr": "Mahşer anlatısıdır; cinlere hitap, insan dostların itirafı ve ilâhî cevap ayrıdır. İstisnadan kesin süre çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:128",
+          "patternAr": "إِلَّا مَا شَآءَ ٱللَّهُ",
+          "labelTr": "Allah'ın dilediği"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/917/128-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-128-wise",
+      "verseId": "6:128",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌ",
+      "statementTr": "Rabbin hikmet ve bilgi sahibi olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "wise_128",
+        "labelTr": "Hikmet ve bilgi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Mahşer anlatısıdır; cinlere hitap, insan dostların itirafı ve ilâhî cevap ayrıdır. İstisnadan kesin süre çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/917/128-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-129-alliance",
+      "verseId": "6:129",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَكَذَٰلِكَ نُوَلِّى بَعْضَ ٱلظَّٰلِمِينَ بَعْضًۢا بِمَا كَانُوا۟ يَكْسِبُونَ",
+      "statementTr": "Zalimlerin bir kısmının diğerine kendi kazanımları sebebiyle bağlandığı bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:129",
+          "6:128"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "alliance_129",
+        "labelTr": "Kazanıma bağlı zalimlerin bağlanması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Zalimlerin birbirine bağlanması kendi kazanımlarıyla ilişkilidir; tüm dostluklar veya bütün insan-cin ilişkileri hakkında hüküm değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:128"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-130-messengers",
+      "verseId": "6:130",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "يَٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ أَلَمْ يَأْتِكُمْ رُسُلٌ مِّنكُمْ يَقُصُّونَ عَلَيْكُمْ ءَايَٰتِى وَيُنذِرُونَكُمْ لِقَآءَ يَوْمِكُمْ هَٰذَا",
+      "statementTr": "İnsan ve cin topluluğuna ayetleri anlatıp bu günle uyaran elçilerin gelip gelmediği sorulur.",
+      "actor": {
+        "id": "s006-g-assembled",
+        "labelTr": "Mahşerde sorgulanan insan ve cinler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:130"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "messengers_130",
+        "labelTr": "Elçilerin bildirimini sorgulama"
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah (aktarılan doğrudan hitap)"
+      },
+      "polarity": "positive",
+      "modality": "quoted_question",
+      "scopeTr": "Mahşer sorgusu ve itirafıdır; elçilerin cin/insan içinden oluşu hakkındaki yorum ayrımı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-130-confess",
+      "verseId": "6:130",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "قَالُوا۟ شَهِدْنَا عَلَىٰٓ أَنفُسِنَا",
+      "statementTr": "Sorgulananlar kendi aleyhlerine şahitlik ettiklerini söyler.",
+      "actor": {
+        "id": "s006-g-assembled",
+        "labelTr": "Mahşerde sorgulanan insan ve cinler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:130"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "confess_130",
+        "labelTr": "Kendi aleyhine şahitlik sözü"
+      },
+      "speaker": {
+        "id": "s006-g-assembled",
+        "labelTr": "Sorgulananların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_admission",
+      "scopeTr": "Mahşer sorgusu ve itirafıdır; elçilerin cin/insan içinden oluşu hakkındaki yorum ayrımı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-130-world",
+      "verseId": "6:130",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا",
+      "statementTr": "Dünya hayatının onları aldattığı bildirilir.",
+      "actor": {
+        "id": "worldly_life",
+        "labelTr": "Dünya hayatı",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:130"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "world_130",
+        "labelTr": "Dünya hayatının aldatması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Mahşer sorgusu ve itirafıdır; elçilerin cin/insan içinden oluşu hakkındaki yorum ayrımı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-130-testify",
+      "verseId": "6:130",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَشَهِدُوا۟ عَلَىٰٓ أَنفُسِهِمْ أَنَّهُمْ كَانُوا۟ كَٰفِرِينَ",
+      "statementTr": "İnkâr ettiklerine kendi aleyhlerinde şahitlik ettikleri anlatılır.",
+      "actor": {
+        "id": "s006-g-assembled",
+        "labelTr": "Mahşerde sorgulanan insan ve cinler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:130"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "testify_130",
+        "labelTr": "İnkârına şahitlik"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Mahşer sorgusu ve itirafıdır; elçilerin cin/insan içinden oluşu hakkındaki yorum ayrımı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-131-no-destroy",
+      "verseId": "6:131",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "ذَٰلِكَ أَن لَّمْ يَكُن رَّبُّكَ مُهْلِكَ ٱلْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَٰفِلُونَ",
+      "statementTr": "Halkı habersizken Rabbin ülkeleri haksızlıkla helâk etmediği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:131",
+          "6:130"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "no-destroy_131",
+        "labelTr": "Habersiz halkı haksızlıkla helâk etmeme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Toplulukların helâki ve halkın habersizliği bağlamıdır; bireysel her sıkıntı veya doğal afet ceza sayılmaz.",
+      "conditions": [
+        {
+          "verseId": "6:131",
+          "patternAr": "وَأَهْلُهَا غَٰفِلُونَ",
+          "labelTr": "Halkın habersiz olması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:130"
+      ],
+      "interpretationNotesTr": [
+        "Kur’an Yolu bildirim öncesi helâk etmeme yönünü açıklar."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/920/131-132-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-132-degrees",
+      "verseId": "6:132",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَلِكُلٍّ دَرَجَٰتٌ مِّمَّا عَمِلُوا۟",
+      "statementTr": "Her biri için amellerinden kaynaklanan dereceler bulunduğu bildirilir.",
+      "actor": {
+        "id": "s006-g-each",
+        "labelTr": "Her bir kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:132"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "degrees_132",
+        "labelTr": "Amellere göre dereceler"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Dereceyi amelle ilişkilendirir; dünyadaki ekonomik veya toplumsal statü ölçüsü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/920/131-132-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-132-aware",
+      "verseId": "6:132",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
+      "statementTr": "Rabbin yaptıklarından habersiz olmadığı bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:132"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "aware_132",
+        "labelTr": "Yapılanlardan habersiz olmama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Dereceyi amelle ilişkilendirir; dünyadaki ekonomik veya toplumsal statü ölçüsü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/920/131-132-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-133-independent",
+      "verseId": "6:133",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَرَبُّكَ ٱلْغَنِىُّ ذُو ٱلرَّحْمَةِ",
+      "statementTr": "Rabbin ihtiyaçsız ve rahmet sahibi olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:133"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "independent_133",
+        "labelTr": "İhtiyaçsızlık ve rahmet"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Götürme ve yerine getirme ilâhî dileme şartına bağlıdır; belirli bir güncel topluluğa uygulanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-133-remove",
+      "verseId": "6:133",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِن يَشَأْ يُذْهِبْكُمْ",
+      "statementTr": "Allah dilerse muhatapları giderebilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:133"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "remove_133",
+        "labelTr": "Dilerse giderme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Götürme ve yerine getirme ilâhî dileme şartına bağlıdır; belirli bir güncel topluluğa uygulanmaz.",
+      "conditions": [
+        {
+          "verseId": "6:133",
+          "patternAr": "إِن يَشَأْ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-133-replace",
+      "verseId": "6:133",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَيَسْتَخْلِفْ مِنۢ بَعْدِكُم مَّا يَشَآءُ",
+      "statementTr": "Onların ardından dilediğini yerlerine getirebileceği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:133"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "replace_133",
+        "labelTr": "Dilediğini yerine getirme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Götürme ve yerine getirme ilâhî dileme şartına bağlıdır; belirli bir güncel topluluğa uygulanmaz.",
+      "conditions": [
+        {
+          "verseId": "6:133",
+          "patternAr": "إِن يَشَأْ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-133-origin",
+      "verseId": "6:133",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "كَمَآ أَنشَأَكُم مِّن ذُرِّيَّةِ قَوْمٍ ءَاخَرِينَ",
+      "statementTr": "Muhatapların başka bir kavmin soyundan oluşturulduğu hatırlatılır.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:133"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "origin_133",
+        "labelTr": "Başka bir kavmin soyundan oluşturma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Götürme ve yerine getirme ilâhî dileme şartına bağlıdır; belirli bir güncel topluluğa uygulanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-134-promise",
+      "verseId": "6:134",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنَّ مَا تُوعَدُونَ لَـَٔاتٍ",
+      "statementTr": "Vaat edilenin geleceği kesin biçimde bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:134"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "promise_134",
+        "labelTr": "Vaat edilenin gelişi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Pasajdaki ilâhî vaat ve engellenemezlik bildirimi; tarih tahmini yapılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-134-not-prevent",
+      "verseId": "6:134",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَآ أَنتُم بِمُعْجِزِينَ",
+      "statementTr": "Muhatapların bunu engelleyemeyeceği bildirilir.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:134"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "not-prevent_134",
+        "labelTr": "Engelleyememe"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Pasajdaki ilâhî vaat ve engellenemezlik bildirimi; tarih tahmini yapılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-135-challenge",
+      "verseId": "6:135",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "يَٰقَوْمِ ٱعْمَلُوا۟ عَلَىٰ مَكَانَتِكُمْ",
+      "statementTr": "Peygamberin kavmine kendi tutumları üzere eylemde bulunmalarını söylemesi emredilir.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:135"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "challenge_135",
+        "labelTr": "Kendi konumunda eylem uyarısı"
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)"
+      },
+      "polarity": "positive",
+      "modality": "quoted_command",
+      "scopeTr": "Peygambere söylettirilen meydan okuma ve akıbet uyarısıdır; kötülük yapma izni değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-135-act",
+      "verseId": "6:135",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنِّى عَامِلٌ",
+      "statementTr": "Peygamber kendisinin de eylemde bulunacağını söylemekle görevlendirilir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:135"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "act_135",
+        "labelTr": "Peygamberin kendi eylemi"
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "scopeTr": "Peygambere söylettirilen meydan okuma ve akıbet uyarısıdır; kötülük yapma izni değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-135-outcome",
+      "verseId": "6:135",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "فَسَوْفَ تَعْلَمُونَ مَن تَكُونُ لَهُۥ عَٰقِبَةُ ٱلدَّارِ",
+      "statementTr": "Yurdun akıbetinin kime ait olduğunu öğrenecekleri bildirilir.",
+      "actor": {
+        "id": "s006-g-addressed",
+        "labelTr": "Pasajın muhatapları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:135"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "outcome_135",
+        "labelTr": "Akıbeti öğrenme"
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)"
+      },
+      "polarity": "positive",
+      "modality": "quoted_warning",
+      "scopeTr": "Peygambere söylettirilen meydan okuma ve akıbet uyarısıdır; kötülük yapma izni değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-135-not-prosper",
+      "verseId": "6:135",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنَّهُۥ لَا يُفْلِحُ ٱلظَّٰلِمُونَ",
+      "statementTr": "Zalimlerin başarıya erişmeyeceği bildirilir.",
+      "actor": {
+        "id": "s006-g-wrongdoers",
+        "labelTr": "Pasajdaki zalimler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:135"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "not-prosper_135",
+        "labelTr": "Zalimlerin felâh bulmaması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Peygambere söylettirilen meydan okuma ve akıbet uyarısıdır; kötülük yapma izni değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Son cümlenin alıntı sınırı ayrıca denetlenecek."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-136-allocate",
+      "verseId": "6:136",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَجَعَلُوا۟ لِلَّهِ مِمَّا ذَرَأَ مِنَ ٱلْحَرْثِ وَٱلْأَنْعَٰمِ نَصِيبًا",
+      "statementTr": "Allah'ın yarattığı ekin ve hayvanlardan O'na pay ayırdıkları anlatılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:136"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "allocate_136",
+        "labelTr": "Yaratılmış ürün ve hayvandan pay ayırma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Pay ayırma, insan iddiası ve onun çifte standardının eleştirisidir; Allah'ın koyduğu bir paylaşım hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-136-claims",
+      "verseId": "6:136",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "فَقَالُوا۟ هَٰذَا لِلَّهِ بِزَعْمِهِمْ وَهَٰذَا لِشُرَكَآئِنَا",
+      "statementTr": "Bir kısmı Allah'a bir kısmı ortaklarına ait diye iddia ettikleri aktarılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:136"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "claims_136",
+        "labelTr": "Allah ve ortaklara pay iddiası"
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Karşı çıkanların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Pay ayırma, insan iddiası ve onun çifte standardının eleştirisidir; Allah'ın koyduğu bir paylaşım hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-136-not-reach",
+      "verseId": "6:136",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "فَمَا كَانَ لِشُرَكَآئِهِمْ فَلَا يَصِلُ إِلَى ٱللَّهِ",
+      "statementTr": "Ortaklarına ayrılanın Allah'a ulaşmadığı anlatılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:136"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "not-reach_136",
+        "labelTr": "Ortak payının Allah'a ulaşmaması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Pay ayırma, insan iddiası ve onun çifte standardının eleştirisidir; Allah'ın koyduğu bir paylaşım hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-136-reach",
+      "verseId": "6:136",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَا كَانَ لِلَّهِ فَهُوَ يَصِلُ إِلَىٰ شُرَكَآئِهِمْ",
+      "statementTr": "Allah'a ayrıldığını söylediklerinin ortaklarına ulaştığı anlatılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:136"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "reach_136",
+        "labelTr": "Allah'a ayrılanın ortaklara ulaşması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Pay ayırma, insan iddiası ve onun çifte standardının eleştirisidir; Allah'ın koyduğu bir paylaşım hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-136-bad-judgment",
+      "verseId": "6:136",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "سَآءَ مَا يَحْكُمُونَ",
+      "statementTr": "Verdikleri hüküm kınanır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:136"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "bad-judgment_136",
+        "labelTr": "Hükmün kınanması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "Pay ayırma, insan iddiası ve onun çifte standardının eleştirisidir; Allah'ın koyduğu bir paylaşım hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-137-adorn-kill",
+      "verseId": "6:137",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَكَذَٰلِكَ زَيَّنَ لِكَثِيرٍ مِّنَ ٱلْمُشْرِكِينَ قَتْلَ أَوْلَٰدِهِمْ شُرَكَآؤُهُمْ لِيُرْدُوهُمْ وَلِيَلْبِسُوا۟ عَلَيْهِمْ دِينَهُمْ",
+      "statementTr": "Ortaklarının birçok müşriğe çocuk öldürmeyi hoş gösterdiği; onları mahvetme ve dinlerini karıştırma amaçları anlatılır.",
+      "actor": {
+        "id": "s006-g-partners",
+        "labelTr": "Müşriklerin ortakları",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:137"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "adorn-kill_137",
+        "labelTr": "Çocuk öldürmeyi hoş gösterme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Hoş gösterme öznesi ortaklarıdır; birçok müşrik kaydı, iki amaç ve ilâhî dileme faraziyesi korunur; tüm müşriklere genellenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "6:137",
+          "patternAr": "لِيُرْدُوهُمْ",
+          "labelTr": "Onları mahvetme"
+        },
+        {
+          "verseId": "6:137",
+          "patternAr": "وَلِيَلْبِسُوا۟ عَلَيْهِمْ دِينَهُمْ",
+          "labelTr": "Dinlerini karıştırma"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-137-will",
+      "verseId": "6:137",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَلَوْ شَآءَ ٱللَّهُ مَا فَعَلُوهُ",
+      "statementTr": "Allah dileseydi bunu yapmayacakları bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:137"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "will_137",
+        "labelTr": "Dileme halinde yapmama"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "counterfactual_assertion",
+      "scopeTr": "Hoş gösterme öznesi ortaklarıdır; birçok müşrik kaydı, iki amaç ve ilâhî dileme faraziyesi korunur; tüm müşriklere genellenmez.",
+      "conditions": [
+        {
+          "verseId": "6:137",
+          "patternAr": "وَلَوْ شَآءَ ٱللَّهُ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-137-leave",
+      "verseId": "6:137",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "فَذَرْهُمْ وَمَا يَفْتَرُونَ",
+      "statementTr": "Peygamberden onları ve uydurduklarını bırakması istenir.",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:137"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "leave_137",
+        "labelTr": "Uyduranları bırakma"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Hoş gösterme öznesi ortaklarıdır; birçok müşrik kaydı, iki amaç ve ilâhî dileme faraziyesi korunur; tüm müşriklere genellenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-138-restricted",
+      "verseId": "6:138",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَقَالُوا۟ هَٰذِهِۦٓ أَنْعَٰمٌ وَحَرْثٌ حِجْرٌ لَّا يَطْعَمُهَآ إِلَّا مَن نَّشَآءُ بِزَعْمِهِمْ",
+      "statementTr": "Belirli hayvan ve ekinleri kendi diledikleri kimselerden başkasına yasak saydıkları aktarılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:138"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "restricted_138",
+        "labelTr": "Ürünlere uydurma yeme sınırlaması"
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Karşı çıkanların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Yasaklar insan iddiası veya uygulaması olarak aktarılır; Allah'a nispeti eleştirilir. İlâhî yasak listesi değildir.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "6:138",
+          "patternAr": "إِلَّا مَن نَّشَآءُ",
+          "labelTr": "İddiaya göre kendi diledikleri"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-138-backs",
+      "verseId": "6:138",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَأَنْعَٰمٌ حُرِّمَتْ ظُهُورُهَا",
+      "statementTr": "Bazı hayvanların sırtlarının yasaklandığına dair iddiaları aktarılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:138"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "backs_138",
+        "labelTr": "Hayvan sırtına ilişkin yasak iddiası"
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Karşı çıkanların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Yasaklar insan iddiası veya uygulaması olarak aktarılır; Allah'a nispeti eleştirilir. İlâhî yasak listesi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-138-no-name",
+      "verseId": "6:138",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَأَنْعَٰمٌ لَّا يَذْكُرُونَ ٱسْمَ ٱللَّهِ عَلَيْهَا",
+      "statementTr": "Bazı hayvanlar üzerinde Allah'ın adını anmadıkları anlatılır.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:138"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "no-name_138",
+        "labelTr": "Allah'ın adını anmama uygulaması"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yasaklar insan iddiası veya uygulaması olarak aktarılır; Allah'a nispeti eleştirilir. İlâhî yasak listesi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-138-fabricate",
+      "verseId": "6:138",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "ٱفْتِرَآءً عَلَيْهِ",
+      "statementTr": "Bu uygulamaların Allah'a iftira olduğu belirtilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:138",
+          "6:136",
+          "6:137"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "fabricate_138",
+        "labelTr": "Allah'a iftira nitelemesi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "Yasaklar insan iddiası veya uygulaması olarak aktarılır; Allah'a nispeti eleştirilir. İlâhî yasak listesi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:136",
+        "6:137"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-138-recompense",
+      "verseId": "6:138",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "سَيَجْزِيهِم بِمَا كَانُوا۟ يَفْتَرُونَ",
+      "statementTr": "Allah'ın uydurdukları sebebiyle onlara karşılık vereceği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:138"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "recompense_138",
+        "labelTr": "İftiraya karşılık verme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Yasaklar insan iddiası veya uygulaması olarak aktarılır; Allah'a nispeti eleştirilir. İlâhî yasak listesi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-139-male-only",
+      "verseId": "6:139",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَقَالُوا۟ مَا فِى بُطُونِ هَٰذِهِ ٱلْأَنْعَٰمِ خَالِصَةٌ لِّذُكُورِنَا وَمُحَرَّمٌ عَلَىٰٓ أَزْوَٰجِنَا",
+      "statementTr": "Hayvanların karınlarındakinin erkeklere özgü, eşlerine yasak olduğunu ileri sürerler.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:139"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "male-only_139",
+        "labelTr": "Erkeklere ayırma iddiası"
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Karşı çıkanların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Erkeklere ayırma ve ölü yavru şartı aktarılan insan düzenlemesidir; Allah'ın ruhsatı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-139-dead-shared",
+      "verseId": "6:139",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَإِن يَكُن مَّيْتَةً فَهُمْ فِيهِ شُرَكَآءُ",
+      "statementTr": "Ölü olursa hepsinin onda ortak olduğunu ileri sürerler.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:139"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "dead-shared_139",
+        "labelTr": "Ölü olursa paylaşma iddiası"
+      },
+      "speaker": {
+        "id": "s006-opponents",
+        "labelTr": "Karşı çıkanların aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "scopeTr": "Erkeklere ayırma ve ölü yavru şartı aktarılan insan düzenlemesidir; Allah'ın ruhsatı değildir.",
+      "conditions": [
+        {
+          "verseId": "6:139",
+          "patternAr": "وَإِن يَكُن مَّيْتَةً",
+          "labelTr": "Ölü olması (iddia içi şart)"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-139-recompense",
+      "verseId": "6:139",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "سَيَجْزِيهِمْ وَصْفَهُمْ",
+      "statementTr": "Allah'ın bu nitelemelerine karşılık vereceği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:139"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "recompense_139",
+        "labelTr": "İddiaya karşılık"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Erkeklere ayırma ve ölü yavru şartı aktarılan insan düzenlemesidir; Allah'ın ruhsatı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-139-wise",
+      "verseId": "6:139",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "إِنَّهُۥ حَكِيمٌ عَلِيمٌ",
+      "statementTr": "Allah'ın hikmet ve bilgi sahibi olduğu bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:139"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "wise_139",
+        "labelTr": "Hikmet ve bilgi"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Erkeklere ayırma ve ölü yavru şartı aktarılan insan düzenlemesidir; Allah'ın ruhsatı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-140-loss",
+      "verseId": "6:140",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "قَدْ خَسِرَ ٱلَّذِينَ قَتَلُوٓا۟ أَوْلَٰدَهُمْ سَفَهًۢا بِغَيْرِ عِلْمٍ وَحَرَّمُوا۟ مَا رَزَقَهُمُ ٱللَّهُ ٱفْتِرَآءً عَلَى ٱللَّهِ",
+      "statementTr": "Bilgisizce çocuklarını öldüren ve Allah'ın rızkını O'na iftira ederek yasaklayanların kayba uğradığı bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:140"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "loss_140",
+        "labelTr": "Çocuk öldürme ve rızkı yasaklama nedeniyle kayıp"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "Bilgisizce çocuk öldürme ve rızkı Allah'a iftira ederek yasaklama birlikte kınanır; başka olgulara otomatik uygulanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-140-stray",
+      "verseId": "6:140",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "قَدْ ضَلُّوا۟ وَمَا كَانُوا۟ مُهْتَدِينَ",
+      "statementTr": "Bu kimselerin saptığı ve hidayette olmadığı bildirilir.",
+      "actor": {
+        "id": "s006-opponents",
+        "labelTr": "Pasajdaki karşı çıkanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:140"
+        ],
+        "resolutionNoteTr": "Rol, seçili ibare ve pasajın konuşmacı/muhatap bağlamına göre sınırlandırıldı."
+      },
+      "predicate": {
+        "id": "stray_140",
+        "labelTr": "Sapma ve hidayetsizlik"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Bilgisizce çocuk öldürme ve rızkı Allah'a iftira ederek yasaklama birlikte kınanır; başka olgulara otomatik uygulanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-x017-015-no-punishment-before-messenger",
+      "verseId": "17:15",
+      "familyIds": [
+        "s006-account-food-claims"
+      ],
+      "patternAr": "وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
+      "statementTr": "Elçi gönderilene dek azap edilmediği bildirilir.",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "17:15"
+        ],
+        "resolutionNoteTr": "Birinci çoğul ilâhî anlatım."
+      },
+      "predicate": {
+        "id": "no_punishment_before_messenger",
+        "labelTr": "Elçi gönderilmeden azap etmeme"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "restriction_until_condition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu yalnız azap ve elçi gönderme kaydıdır; ayetin tamamının incelemesi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s006-g-r-food",
+      "from": "s006-118-eat",
+      "to": "s006-121-no-eat",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Yiyecekte Allah'ın adının anılması ve anılmaması iki ayrı normatif ifadeyle ele alınır.",
+      "contributionTr": "İzin ile yasak birlikte okunur.",
+      "differenceTr": "118 izin, 121 yasak.",
+      "scopeTr": "Zaruret ve kasıt ihtilafı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-necessity",
+      "from": "s006-119-forbidden",
+      "to": "s002b-173-necessity",
+      "type": "specified_by",
+      "familyId": "s002b-food",
+      "bridgeTr": "119'un zorunluluk istisnası, 2:173'ün sınırı aşmama kaydıyla okunur.",
+      "contributionTr": "İstisnanın sınırlı oluşu görünür.",
+      "differenceTr": "119 genel açıklama, 2:173 belirli yiyecekler ve zorunluluk.",
+      "scopeTr": "Yasak listeleri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-question",
+      "from": "s006-119-question",
+      "to": "s006-118-eat",
+      "type": "explained_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Yememeyi sorgulayan ifade önceki izinle birlikte anlaşılır.",
+      "contributionTr": "Soru, izin verilmiş yiyecek bağlamına oturur.",
+      "differenceTr": "118 izin,119 gerekçeyi sorgulama.",
+      "scopeTr": "Bütün yiyecekler hakkında hüküm değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-whisper",
+      "from": "s006-112-deceive",
+      "to": "s006-121-whisper",
+      "type": "illustrated_by",
+      "familyId": "s006-creation-discernment",
+      "bridgeTr": "Genel aldatıcı telkin anlatısı yiyecek tartışmasında somut bir telkinle karşılaştırılır.",
+      "contributionTr": "Telkinin belirli tartışma amacı görünür.",
+      "differenceTr": "112 birbirine süslü söz;121 dostlara tartışma telkini.",
+      "scopeTr": "Aktörler otomatik özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-whisper-dark",
+      "from": "s006-121-whisper",
+      "to": "s006-122-adorn",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Telkin bağlamı, yaptıklarının süslü görünmesiyle birlikte okunur.",
+      "contributionTr": "Dış telkin ile değerlendirme tutumunun farklı yönleri görünür.",
+      "differenceTr": "121 tartışmaya telkin;122 eylemin güzel görünmesi.",
+      "scopeTr": "Her telkinin zorunlu sonucu sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-plot",
+      "from": "s006-123-leaders",
+      "to": "s006-124-penalty",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Hile anlatısı hileye karşılık bildirimiyle birlikte okunur.",
+      "contributionTr": "Eylem ve sorumluluk ayrılır.",
+      "differenceTr": "123 ileri gelenlerin hilesi;124 suçluların karşılığı.",
+      "scopeTr": "Her yerleşim yöneticisi suçlu sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-light-open",
+      "from": "s006-122-life-light",
+      "to": "s006-125-open",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Nurla yürüme temsili göğsün İslâm'a açılmasıyla birlikte okunur.",
+      "contributionTr": "Hidayet anlatımında yön bulma ve kabul ayrı boyutlardır.",
+      "differenceTr": "122 temsil;125 şartlı bildirim.",
+      "scopeTr": "Fiziksel mekanizma veya yeter neden çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-peace-fire",
+      "from": "s006-127-peace",
+      "to": "s006-128-fire",
+      "type": "contrasted_with",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Esenlik yurdu ile ateş yurdu farklı muhatapların akıbetleri olarak karşılaştırılır.",
+      "contributionTr": "Akıbet ifadelerinin muhatap sınırı görünür.",
+      "differenceTr": "127 öğüt alanlar;128 mahşer sorgusundaki grup.",
+      "scopeTr": "İstisna silinmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-mutual-alliance",
+      "from": "s006-128-mutual",
+      "to": "s006-129-alliance",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Karşılıklı faydalanma itirafı, zalimlerin kazanımlarına bağlı olarak birbirlerine bağlanmasıyla okunur.",
+      "contributionTr": "İtiraf ile anlatıcının açıklaması ayrılır.",
+      "differenceTr": "128 insan dostların sözü;129 ilâhî bildirim.",
+      "scopeTr": "Tüm insan-cin ilişkileri kapsanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-notice",
+      "from": "s006-131-no-destroy",
+      "to": "s006-x017-015-no-punishment-before-messenger",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Habersiz topluluğun helâki ile elçi gönderilmeden azap etmeme karşılaştırılır.",
+      "contributionTr": "Bildirim ve sorumluluk sınırı iki ayrı ifadede görünür.",
+      "differenceTr": "131 topluluk ve habersizlik;17:15 elçi ve azap.",
+      "scopeTr": "Her bireysel sıkıntı veya doğal olay azap sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-account",
+      "from": "s006-120-recompense",
+      "to": "s006-132-degrees",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Günah karşılığı ile amele göre dereceler birlikte okunur.",
+      "contributionTr": "Karşılık bildiriminin daha genel değerlendirmeden ayrımı görünür.",
+      "differenceTr": "120 günah işleyenler;132 herkesin amellerine göre derecesi.",
+      "scopeTr": "Her eylemin karşılığı için sayısal ölçü üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-outcome",
+      "from": "s006-134-promise",
+      "to": "s006-135-outcome",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Vaat edilenin gelişi ile kavmin akıbeti öğreneceği uyarısı birlikte okunur.",
+      "contributionTr": "Vaat ve muhatabın gelecekteki bilgisi ayrılır.",
+      "differenceTr": "134 kesin geliş;135 akıbetin öğrenilmesi.",
+      "scopeTr": "Tarih çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-invented",
+      "from": "s006-136-bad-judgment",
+      "to": "s006-138-fabricate",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Pay dağıtımına ilişkin kötü hüküm, uydurma yiyecek uygulamalarının iftira niteliğiyle karşılaştırılır.",
+      "contributionTr": "İki ayrı düzenlemenin ortak eleştiri yönü görünür.",
+      "differenceTr": "136 pay;138 yasak ve anmama.",
+      "scopeTr": "İki uygulama aynılaştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-male",
+      "from": "s006-138-restricted",
+      "to": "s006-139-male-only",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Yemeyi kendi seçtikleriyle sınırlama iddiası, erkeklere özgü sayma iddiasıyla birlikte okunur.",
+      "contributionTr": "İnsan kaynaklı iki farklı tahsis biçimi ayrılır.",
+      "differenceTr": "138 seçilenler;139 erkek/eş ayrımı.",
+      "scopeTr": "Allah'ın hükmü sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s006-g-r-kill",
+      "from": "s006-137-adorn-kill",
+      "to": "s006-140-loss",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "Çocuk öldürmenin hoş gösterilmesi, öldürenlerin kaybının kınanmasıyla karşılaştırılır.",
+      "contributionTr": "Teşvik eden rol ile eylemi yapanın sorumluluğu ayrılır.",
+      "differenceTr": "137 ortakların hoş göstermesi;140 öldüren ve yasak uyduranlar.",
+      "scopeTr": "Hoş gösterme tek başına bütün kaybın yeter nedeni diye kodlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça önermelerin editoryal karşılaştırması; açık tefsir atfı sicile eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:138",
+      "toVerse": "6:121",
+      "reasonTr": "İnsan uydurması yasak ile ilâhî yasak aynı hukukî hüküm sayılmaz."
+    },
+    {
+      "fromVerse": "6:122",
+      "toVerse": "6:125",
+      "reasonTr": "Temsil ve benzetmeden fiziksel bilimsel nedensellik çıkarılmaz."
+    }
+  ]
+}
