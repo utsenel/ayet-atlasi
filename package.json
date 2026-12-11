@@ -1,0 +1,19 @@
+{
+  "name": "ayet-atlasi",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "description": "Kaynaklı ayet ilişkileri ve Kur’an araştırma alanı",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "validate:worker": "node scripts/validate-worker.mjs",
+    "pretest": "node scripts/prepare-data.mjs",
+    "build:meaning": "node scripts/build-meaning.mjs",
+    "progress:surahs": "node scripts/surah-progress.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
