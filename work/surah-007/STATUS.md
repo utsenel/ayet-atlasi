@@ -1,22 +1,20 @@
-# A‘râf 7:80–102 · ilk editoryal inceleme
+# A‘râf 7:103–126 · ilk editoryal inceleme
 
-12 Aralık 2026. Önceki HEAD cca89878c21488ae26c26bbd53f7a3d270adfd7b CI 48900746886: npm test, build ve Worker doğrulamaları başarılı. En‘âm 1–12 önceki checkpoint'lerde doğrulanmıştı. Bu tur 23 ayet, 59 yeni önerme, 17 anlam ve 6 analitik ilişki. Etkin önceki anlam paketlerinde 7:80–102 için kanonik dış çapa bulunmadı; sûreler arası ilişkilerde mevcut Nûh, ölçü-tartı, zorlama, sıkıntı ve mühürleme kayıtları yeniden kullanıldı. Tüm 23 ayetin açık kapsamı partial olarak korundu.
+12 Aralık 2026. Önceki HEAD 3d05871e8622601a861e0d2935b36ed0d97d47d5 CI 48907932615 başarılı. En‘âm 1–12 önceki checkpoint'lerde doğrulanmıştı. Bu tur 24 ayet, 42 yeni önerme, 17 anlam ve 4 analitik ilişki. 6:93, 2:250 ve 7:88 kanonik kayıtları yeniden kullanıldı. 24 ayetin kapsamı partial olarak korundu.
 
-## Gerçekten erişilen kaynaklar
+## Erişilen kaynaklar
 
-- 7:80, 7:81 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1034/80-81-ayet-tefsiri — İndeksli tefsirin başlangıcında Lût’un İbrâhim ile ilişkisi ve tarihî coğrafya hakkında rivayet aktarılır; davranışın ayrıntılı yorumunu bu erişimden doğrulamadım.
-- 7:82 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1036/82-ayet-tefsiri — Kovma talebi davranıştan uzak durmaya veya alaycı nitelemeye bağlanır.
-- 7:83, 7:84 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1037/83-84-ayet-tefsiri — Lût’un eşinin kurtuluş dışında kalması inkârla açıklanır; ayrılmak istememiş olabileceği ihtimali kesinleştirilmez.
-- 7:85, 7:86, 7:87 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1039/85-87-ayet-tefsiri — Ölçü ve hakların korunması, tehdit ve engellemenin bırakılması, iki grubun ilâhî hükme kadar sabretmesi açıklanır. Delilin mahiyeti ayette belirtilmez.
-- 7:88, 7:89 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1042/88-89-ayet-tefsiri — Zorla din değiştirme ve sürgün tehdidi açıklanır. Dönme ifadesinden Şuayb’ın önceden müşrik olduğu sonucunun çıkarılmaması gerektiği, topluluğu adına konuşmuş olabileceği belirtilir.
-- 7:94, 7:95 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1048/94-95-ayet-tefsiri — Darlık ve bolluk yönelme ve şükür fırsatları olarak açıklanır; erişilen bölümde be’sâ ve darrâ için hastalık ve geçim sıkıntısı yorumları aktarılır.
-- 7:96 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1050/96-ayet-tefsiri — Bereket yalnız yağış ve ürün bolluğuyla sınırlandırılmaz; maddî ve mânevî iyilikleri kapsayan yorum tercih edilir.
-- 7:97, 7:98, 7:99 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1051/97-99-ayet-tefsiri — Yerleşim halkı ifadesinin geçmiş kavimlerle sınırlı okunması ile Mekkelileri de kapsayan geniş yorum ayrı aktarılır; tefsirin başlangıcı erişildi.
+- 7:103 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1057/103-ayet-tefsiri — Zulüm fiili için inkâr ve inancı engelleme yorumları aktarılır.
+- 7:104, 7:105 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1058/104-105-ayet-tefsiri — Risâlet, doğru söz, delil ve özgür bırakma talebi açıklanır.
+- 7:106, 7:107, 7:108 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1060/106-108-ayet-tefsiri — İstenen delile karşı iki mûcize anlatılır; tevil tartışması aktarılır.
+- 7:109, 7:110 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1063/109-110-ayet-tefsiri — Sihir ve siyasî niyet ithamları yönetici çevresine aittir; Şuarâ paralelinde söyleyen farkı vardır.
+- 7:111, 7:112 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1065/111-112-ayet-tefsiri — Danışmanların Mûsâ'nın itibarını sarsmak için sihirbazları toplama önerisi açıklanır.
+- 7:123, 7:124 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1077/123-124-ayet-tefsiri — İzin sorusu tehdit olarak açıklanır; inanç üzerinde baskı vurgulanır.
+- 7:125, 7:126 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1079/125-126-ayet-tefsiri — İmanda sebat ve sabır duası açıklanır; tehditlerin uygulanıp uygulanmadığı bildirilmez.
+- 7:117, 7:118, 7:119, 7:120, 7:121, 7:122 — https://kuran.diyanet.gov.tr/kuran?ayet=107&mode=tefsir&sure=7 — Erişilen iki tefsir bölümü vahiy ile aldatma ayrımını ve yenilgi ardından secde ile iman ikrarını açıklar.
 
-90–93 ve 100–102 için indeksli meal/ayet metni bulundu; tefsir metni görünmedi. Canlı portal açılışı yalnız kabuk döndürdü. Bu nedenle bu ayetler kaynak kontrolü olarak işaretlenmedi. 80–81 ve 97–99 için yalnız erişilen tefsir başlangıcı kayıtlıdır. İlişkilerin tümü editoryal gerekçelidir; açık tefsir ayet çifti atfı veya bağımsız uzman onayı değildir.
-
-Arapça ibareler derleyicinin normalizasyon ve kelime sınırı tekil eşleşmesine göre ön kontrolden geçirildi. Yerel npm/Worker çalıştırılmadı; yeni HEAD CI ile doğrulanmalı. Yetkili canlı Site yayın aracı bulunmadığı için yayın güncellenmedi. Derlenmiş dosyalar elle değiştirilmedi.
+113–116 için yeterli tefsir metni doğrulanmadı. İlişkiler editoryal gerekçelidir; açık tefsir ayet çifti atfı veya bağımsız uzman onayı değildir. Arapça ibareler tekil kelime sınırı eşleşmesiyle ön kontrolden geçirildi. Yerel npm/Worker çalıştırılmadı; yeni HEAD CI ile doğrulanmalıdır. Canlı Site yayın erişimi yok; yayın güncellenmedi.
 
 ## Sonraki iş
 
-Yeni HEAD CI npm test, build ve Worker sonuçlarını kontrol et; hata varsa düzelt. A‘râf 103. ayetten Mûsâ kıssasına devam. İlk editoryal inceleme 1056/6236, A‘râf 102/206 (açık kapsamlar dahil). Açık kapsam kuyruğu korunur.
+Yeni HEAD CI test, build ve Worker doğrulamalarını kontrol et; hata varsa düzelt. A‘râf 127. ayetten devam et. İlk editoryal inceleme 1080/6236, A‘râf 126/206 (açık kapsamlar dahil). Açık kapsam kuyruğu korunur.

@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "id": "surah-007-e",
+    "surahId": 7,
+    "range": [
+      103,
+      126
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_analytical_draft",
+    "source": "original_arabic"
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s007-e-a-condition",
+      "fromVerseId": "7:106",
+      "toVerseId": "7:113",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "ان كنت جئت باية فات بها ان كنت من الصدقين",
+      "toPatternAr": "ان لنا لاجرا ان كنا نحن الغلبين",
+      "bridgeTr": "İki şart yapısı farklı söz edimlerini sınırlar.",
+      "contributionTr": "Delil talebi ile ücret beklentisi ayrılır.",
+      "differenceTr": "106 Firavun; 113 sihirbazlar.",
+      "scopeTr": "Şartlar aktarılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-e-a-exception",
+      "fromVerseId": "7:105",
+      "toVerseId": "7:126",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "حقيق علي ان لا اقول علي الله الا الحق",
+      "toPatternAr": "وما تنقم منا الا ان امنا بايت ربنا لما جاءتنا",
+      "bridgeTr": "Hasr yapıları karşılaştırılır.",
+      "contributionTr": "Söz doğruluğu ve hıncın sebebi ayrılır.",
+      "differenceTr": "105 Mûsâ; 126 iman edenler.",
+      "scopeTr": "Kapsamları ayrıdır.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-e-a-claim",
+      "fromVerseId": "7:110",
+      "toVerseId": "7:123",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "يريد ان يخرجكم من ارضكم",
+      "toPatternAr": "ان هذا لمكر مكرتموه في المدينة لتخرجوا منها اهلها",
+      "bridgeTr": "Siyasî niyet isnadının iki kullanımı karşılaştırılır.",
+      "contributionTr": "İthamın söyleyeni ve hedefi korunur.",
+      "differenceTr": "110 Mûsâ'ya; 123 iman edenlere isnat.",
+      "scopeTr": "İddialar olgu değildir.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-e-a-speaker",
+      "fromVerseId": "7:104",
+      "toVerseId": "7:121",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "اني رسول من رب العلمين",
+      "toPatternAr": "امنا برب العلمين",
+      "bridgeTr": "Ortak Rab ifadesi farklı söz edimlerinde okunur.",
+      "contributionTr": "Risâlet beyanı ve iman ikrarı ayrılır.",
+      "differenceTr": "104 Mûsâ; 121 sihirbazlar.",
+      "scopeTr": "Söyleyen veya fiiller özdeş değildir.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "titleTr": "Söyleyen ve doğruluk düzeyi",
+      "detailTr": "Firavun ve çevresinin suçlamaları anlatıcının doğruladığı olgu olarak kullanılmaz.",
+      "verseIds": [
+        "7:109",
+        "7:110",
+        "7:123"
+      ]
+    },
+    {
+      "titleTr": "Tehdit ve gerçekleşme",
+      "detailTr": "Tehdidin gerçekleştiği bu pasajdan çıkarılmaz.",
+      "verseIds": [
+        "7:124",
+        "7:125",
+        "7:126"
+      ]
+    }
+  ]
+}
