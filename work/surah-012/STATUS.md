@@ -1,15 +1,19 @@
-# Yûsuf 12:1–29 · ilk editoryal inceleme
+# Yûsuf 12:30–57 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD d10d39c8dc303080abb9b91860cea1b3a3883deb; önceki Hûd CI 49024416737 başarılı. 29 ayet, 63 yeni önerme, 19 anlam bağı, 7 analitik bağ; 7 kanonik önerme yeniden kullanıldı. İbare ve facet'ler özgün korpusta tekil tam eşleşmeyle kontrol edildi; ilişki aileleri ön kontrolü geçti. Toplam önceki etkin review sayımına göre 1625/6236, Yûsuf 29/111. Derlenmiş manifest elle değiştirilmedi. Yerel npm çalıştırılmadı; yeni CI bekleniyor. Tüm 29 ayet partial.
+13 Aralık 2026. Başlangıç HEAD e448c19816ca6344b529f6348c568209d0f3ab7f; önceki CI 49029157480 başarılı. 28 ayet, 64 yeni önerme, 19 anlam bağı, 7 analitik bağ; 8 kanonik önerme yeniden kullanıldı. Özgün Arapça sözcük aralıkları ve facet'ler tekil tam eşleşmeyle, ilişki aileleri mevcut uçlarla kontrol edildi. Yerel npm çalıştırılmadı; yeni CI bekleniyor. Önceki etkin review sayımı üzerinden 1653/6236; Yûsuf 57/111. Tüm 28 ayet partial. Derlenmiş manifest elle değiştirilmedi.
 
-## Erişilen Kur’an Yolu kaynakları
-- 12:11, 12:12, 12:13, 12:14 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri — Kur’an Yolu III, 220: kardeşlerin güven talebi önceki isteklere işaret olarak yorumlanır; Ya‘kūb güvensizliğini doğrudan söylemeyip kurt ihtimalini dile getirir.
-- 12:19 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1615/19-ayet-tefsiri — Kur’an Yolu III, 222: ticaret malı olarak saklayanların kervancılar veya kardeşler olabileceği aktarılır; müellifler kervancıları tercih eder. 10. ayete açık atıf vardır; atıf sicili ayrıca denetlenecek.
-- 12:23 — https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12 — Kur’an Yolu III, 226: Yûsuf'un Allah'a sığınması ve ev sahibine ihanet etmemesi açıklanır; rabbî ifadesinin yorumu korunur.
-- 12:24 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1620/24-ayet-tefsiri — Kur’an Yolu III, 226–227: burhan hakkında farklı yorumlar bulunduğu, ilham yorumunun tercih edildiği ve Yûsuf'un fiilden korunduğu belirtilir.
-- 12:25, 12:26, 12:27, 12:28, 12:29 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu III, 227: kapıya koşma ve suçlama, aileden şahidin iki ihtimalli ölçütü, gömleğin görülmesiyle Azîz'in değerlendirmesi ve iki muhataba ayrı istekleri açıklanır; şahidin yargıç olup olmadığı kesin değildir.
+## Erişilen kaynaklar
+- 12:30, 12:31, 12:32 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1626/30-32-ayet-tefsiri — İndeksli başlangıçta olayın ileri gelenler arasında duyulması ve kadınların Azîz'in eşini kınaması açıklanır; tam gövde açık.
+- 12:33 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1629/33-ayet-tefsiri — Kur’an Yolu III, 230: dua, davetlilerin de baskıya katıldığına işaret olarak yorumlanır; Yûsuf'un iradesi ve iffeti vurgulanır.
+- 12:34 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1630/34-ayet-tefsiri — Duanın kabulü, kadınların tuzağından korunma olarak açıklanır.
+- 12:35 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1631/35-ayet-tefsiri — Kur’an Yolu III, 230: delillere rağmen hapsin aile itibarını koruma ve olayı örtme amacıyla seçildiği yorumlanır; amaç ayetin açık ibaresi değildir.
+- 12:36 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1632/36-ayet-tefsiri — Kur’an Yolu III, 232: iki genç güven duydukları Yûsuf'tan yorum ister; meslek ve hapse giriş nedeni tefsir rivayetidir.
+- 12:42 — https://kuran.diyanet.gov.tr/kuran?ayet=39&mode=tefsir&sure=12 — Kur’an Yolu III, 234: unutma için genç veya Yûsuf yorumları ayrılır; genç yorumu ve 45. ayetin bunu desteklemesi aktarılır. Kesin süre verilmez.
+- 12:50 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1646/50-ayet-tefsiri — Yûsuf hemen ayrılmak yerine suçsuzluğunun açığa çıkarılmasını ister; kadını ismen anmaması nezaket olarak yorumlanır.
+- 12:52, 12:53 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1648/52-53-ayet-tefsiri — Sözlerin Yûsuf'a veya Azîz'in eşine ait olabileceği aktarılır; Kur’an Yolu Yûsuf yorumunu tercih eder. İkinci yorum silinmez.
+- 12:54, 12:55 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1650/54-55-ayet-tefsiri — Kur’an Yolu III, 241: ehil kişinin kamu yararı için görev istemesinin caiz olabileceği yorumu yapılır; göreve yönelik hırs konusunda hadis uyarısı ayrı tutulur.
 
-1–3 ve 7–10 URL denemeleri erişilemedi, 4–6 portal kabuğu tam tefsir sayılmadı; 24 için indeksli tefsir metni okundu. Diğer özel tefsir kapsamları açık. 19'daki 10. ayet atfı sicile eklenmedi; bağlantılar editorial_reasoned. Kanonik tarama Yûsuf çalışma verisi ve narratives ile sınırlı; tüm etkin paketler yeniden taranmadı. 24'te hemm/levlâ ve burhan, 19–20'de zamirler, 26–28'de olaya özgü koşul ve gözlem, 28'de konuşmacı kapsamı açık tutuldu. Bağımsız uzman onayı yok. Yetkili canlı Sites yayın aracı yok; Site güncellenmedi. Android yayın planı korunur.
+37–38 arama sonucu yalnız meal başlangıcına ulaştı; kaynak kontrolü sayılmadı. 42 doğrudan portal açılışı yalnız kabuk verdi, indeksli tefsir metni ayrı portal arama sonucundan okundu. 42'nin 45'e açık göndermesi sicile ayrıca alınacak; bu tur ilişkiler editorial_reasoned. Kanonik tarama mevcut çalışma verisi, narratives, Yûsuf önceki paket ve ilgili Hûd uçlarıyla sınırlı; tüm etkin paketler yeniden taranmadı. 32–33 şartlı tehdit/dua, 42 unutma zamiri, 47–48 farklı istisnalar, 52–53 ihtilaflı söyleyen ve 55 görev kapsamı korunur. Bağımsız uzman onayı yok. Yetkili Sites yayın aracı yok; canlı Site güncellenmedi. Android yayın planı korunur.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et; hata varsa düzelt. Yûsuf 30. ayetten itibaren şehirdeki kadınlar ve zindan pasajına geç. Açık kapsam kuyruğu korunur.
+Yeni CI sonucunu kontrol et; hata varsa düzelt. Yûsuf 58. ayetten itibaren kardeşlerin gelişi ve sonraki kıssa pasajına geç. Açık kapsam kuyruğunu koru.
