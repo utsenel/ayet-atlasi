@@ -1,0 +1,2539 @@
+{
+  "metadata": {
+    "id": "surah-007-g",
+    "surahId": 7,
+    "range": [
+      152,
+      174
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s007-g-mercy-covenant",
+      "titleTr": "A‘râf: rahmet, ahit ve sorumluluk",
+      "questionTr": "Rahmet, topluluk içi farklılık, vahye bağlılık ve mazeretler nasıl ayrılır?",
+      "summaryTr": "Mûsâ'nın duası, elçinin nitelikleri, sebt anlatısı, kitap ahdi ve elest.",
+      "searchTermsTr": [
+        "rahmet",
+        "tövbe",
+        "elçi",
+        "sebt",
+        "ahit",
+        "elest",
+        "sorumluluk"
+      ],
+      "mainVerseIds": [
+        "7:152",
+        "7:153",
+        "7:154",
+        "7:155",
+        "7:156",
+        "7:157",
+        "7:158",
+        "7:159",
+        "7:160",
+        "7:161",
+        "7:162",
+        "7:163",
+        "7:164",
+        "7:165",
+        "7:166",
+        "7:167",
+        "7:168",
+        "7:169",
+        "7:170",
+        "7:171",
+        "7:172",
+        "7:173",
+        "7:174"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s007-152-wrath",
+      "verseId": "7:152",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "إِنَّ ٱلَّذِينَ ٱتَّخَذُوا۟ ٱلْعِجْلَ سَيَنَالُهُمْ غَضَبٌ مِّن رَّبِّهِمْ وَذِلَّةٌ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+      "statementTr": "Buzağıyı edinenlere Rablerinden gazap ve dünya hayatında zillet erişeceği bildirilir.",
+      "predicate": {
+        "id": "s007_152_wrath",
+        "labelTr": "Buzağıyı edinenlere Rablerinden gazap ve dünya hayatında zillet erişeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Belirli davranışın sahipleri; bütün soy veya sonraki nesiller için yargı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1106/152-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-152-fabrication",
+      "verseId": "7:152",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَكَذَٰلِكَ نَجْزِى ٱلْمُفْتَرِينَ",
+      "statementTr": "İftira edenlerin böyle karşılık göreceği bildirilir.",
+      "predicate": {
+        "id": "s007_152_fabrication",
+        "labelTr": "İftira edenlerin böyle karşılık göreceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Böyle ifadesinin yakın bağlamı buzağı edinmedir; her olay için aynı dünyevî biçim zorunlu kılınmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1106/152-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-153-repentance",
+      "verseId": "7:153",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَٱلَّذِينَ عَمِلُوا۟ ٱلسَّيِّـَٔاتِ ثُمَّ تَابُوا۟ مِنۢ بَعْدِهَا وَءَامَنُوٓا۟ إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ",
+      "statementTr": "Kötülük işledikten sonra tövbe edip iman edenler bakımından Rabbin bağışlayıcı ve merhametli olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_153_repentance",
+        "labelTr": "Kötülük işledikten sonra tövbe edip iman edenler bakımından Rabbin bağışlayıcı ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "scopeTr": "Tövbe ve iman birlikte zikredilir; sırf bağışlanacağını söylemekle eşit değildir.",
+      "conditions": [
+        {
+          "verseId": "7:153",
+          "patternAr": "وَٱلَّذِينَ عَمِلُوا۟ ٱلسَّيِّـَٔاتِ ثُمَّ تَابُوا۟ مِنۢ بَعْدِهَا وَءَامَنُوٓا۟",
+          "labelTr": "Kötülükten sonra tövbe ve iman"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-154-tablets",
+      "verseId": "7:154",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَلَمَّا سَكَتَ عَن مُّوسَى ٱلْغَضَبُ أَخَذَ ٱلْأَلْوَاحَ",
+      "statementTr": "Öfkesi yatışınca Mûsâ levhaları alır.",
+      "predicate": {
+        "id": "s007_154_tablets",
+        "labelTr": "Öfkesi yatışınca Mûsâ levhaları alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Zamansal anlatım; öfkenin bütün biçimleri hakkında norm değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "musa",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-154-guidance",
+      "verseId": "7:154",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَفِى نُسْخَتِهَا هُدًى وَرَحْمَةٌ لِّلَّذِينَ هُمْ لِرَبِّهِمْ يَرْهَبُونَ",
+      "statementTr": "Levhaların yazısında Rablerinden sakınanlar için hidayet ve rahmet bulunduğu bildirilir.",
+      "predicate": {
+        "id": "s007_154_guidance",
+        "labelTr": "Levhaların yazısında Rablerinden sakınanlar için hidayet ve rahmet bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Levhaların belirli muhataplara ilişkin niteliği; metin içeriğinin tamamı burada açıklanmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-155-selection",
+      "verseId": "7:155",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَٱخْتَارَ مُوسَىٰ قَوْمَهُۥ سَبْعِينَ رَجُلًا لِّمِيقَٰتِنَا",
+      "statementTr": "Mûsâ belirlenen buluşma için kavminden yetmiş adam seçer.",
+      "predicate": {
+        "id": "s007_155_selection",
+        "labelTr": "Mûsâ belirlenen buluşma için kavminden yetmiş adam seçer."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Seçimin ayrıntıları ve kişilerin kimliği burada verilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "musa",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-155-quake",
+      "verseId": "7:155",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "فَلَمَّآ أَخَذَتْهُمُ ٱلرَّجْفَةُ",
+      "statementTr": "Seçilenleri sarsıntı yakalar.",
+      "predicate": {
+        "id": "s007_155_quake",
+        "labelTr": "Seçilenleri sarsıntı yakalar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Sarsıntının fiziksel ayrıntıları belirtilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-155-counterfactual",
+      "verseId": "7:155",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "رَبِّ لَوْ شِئْتَ أَهْلَكْتَهُم مِّن قَبْلُ وَإِيَّٰىَ",
+      "statementTr": "Mûsâ Allah dileseydi onları ve kendisini daha önce helâk edebileceğini söyler.",
+      "predicate": {
+        "id": "s007_155_counterfactual",
+        "labelTr": "Mûsâ Allah dileseydi onları ve kendisini daha önce helâk edebileceğini söyler."
+      },
+      "speaker": {
+        "id": "musa",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_counterfactual",
+      "scopeTr": "Gerçekleşmemiş olasılık, gerçekleşmiş helâk haberi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-155-question",
+      "verseId": "7:155",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "أَتُهْلِكُنَا بِمَا فَعَلَ ٱلسُّفَهَآءُ مِنَّآ",
+      "statementTr": "Mûsâ içlerindeki akılsızların yaptıkları sebebiyle hepsinin helâk edilip edilmeyeceğini sorar.",
+      "predicate": {
+        "id": "s007_155_question",
+        "labelTr": "Mûsâ içlerindeki akılsızların yaptıkları sebebiyle hepsinin helâk edilip edilmeyeceğini sorar."
+      },
+      "speaker": {
+        "id": "musa",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_rhetorical_question",
+      "scopeTr": "Dua içindeki soru; suçun bütün kişilere ait olduğunu ileri sürmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-155-trial",
+      "verseId": "7:155",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "إِنْ هِىَ إِلَّا فِتْنَتُكَ تُضِلُّ بِهَا مَن تَشَآءُ وَتَهْدِى مَن تَشَآءُ",
+      "statementTr": "Mûsâ olayı Allah'ın sınaması olarak niteler; hidayet ve sapmanın O'nun dilemesiyle ilişkisini dile getirir.",
+      "predicate": {
+        "id": "s007_155_trial",
+        "labelTr": "Mûsâ olayı Allah'ın sınaması olarak niteler; hidayet ve sapmanın O'nun dilemesiyle ilişkisini dile getirir."
+      },
+      "speaker": {
+        "id": "musa",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "scopeTr": "Mûsâ'nın duasındaki açıklama; insan iradesinin bütün kelâmî ayrıntıları buradan çıkmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-155-prayer",
+      "verseId": "7:155",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "أَنتَ وَلِيُّنَا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلْغَٰفِرِينَ",
+      "statementTr": "Mûsâ Allah'ı velîleri ve bağışlayanların en hayırlısı olarak anarak bağışlanma ve merhamet ister.",
+      "predicate": {
+        "id": "s007_155_prayer",
+        "labelTr": "Mûsâ Allah'ı velîleri ve bağışlayanların en hayırlısı olarak anarak bağışlanma ve merhamet ister."
+      },
+      "speaker": {
+        "id": "musa",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "scopeTr": "Duanın muhatabı Allah; kabulün biçimi burada kesinleştirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "musa",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-156-prayer",
+      "verseId": "7:156",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَٱكْتُبْ لَنَا فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ",
+      "statementTr": "Mûsâ dünyada ve âhirette iyilik ister, Allah'a yöneldiklerini söyler.",
+      "predicate": {
+        "id": "s007_156_prayer",
+        "labelTr": "Mûsâ dünyada ve âhirette iyilik ister, Allah'a yöneldiklerini söyler."
+      },
+      "speaker": {
+        "id": "musa",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "scopeTr": "Dua ve yönelme beyanı Mûsâ'ya aittir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-156-punishment",
+      "verseId": "7:156",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ",
+      "statementTr": "Allah azabını dilediğine ulaştırdığını bildirir.",
+      "predicate": {
+        "id": "s007_156_punishment",
+        "labelTr": "Allah azabını dilediğine ulaştırdığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Azabın kime ve ne şekilde erişeceği insanların yetkisine verilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-156-mercy",
+      "verseId": "7:156",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍ",
+      "statementTr": "Allah rahmetinin her şeyi kuşattığını bildirir.",
+      "predicate": {
+        "id": "s007_156_mercy",
+        "labelTr": "Allah rahmetinin her şeyi kuşattığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Rahmetin kuşatıcılığı ile devamındaki belirli tahsis aynı önerme değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-156-assigned-mercy",
+      "verseId": "7:156",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
+      "statementTr": "Rahmetin takvâ sahiplerine, zekât verenlere ve ayetlere iman edenlere yazılacağı bildirilir.",
+      "predicate": {
+        "id": "s007_156_assigned_mercy",
+        "labelTr": "Rahmetin takvâ sahiplerine, zekât verenlere ve ayetlere iman edenlere yazılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "scopeTr": "Zikredilen nitelikler birlikte korunur; kuşatıcı rahmetin inkârı değildir.",
+      "conditions": [
+        {
+          "verseId": "7:156",
+          "patternAr": "لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
+          "labelTr": "Takvâ, zekât ve ayetlere iman"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-157-followers",
+      "verseId": "7:157",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "ٱلَّذِينَ يَتَّبِعُونَ ٱلرَّسُولَ ٱلنَّبِىَّ ٱلْأُمِّىَّ ٱلَّذِى يَجِدُونَهُۥ مَكْتُوبًا عِندَهُمْ فِى ٱلتَّوْرَىٰةِ وَٱلْإِنجِيلِ",
+      "statementTr": "Ümmî elçiye uyanlar, onu yanlarındaki Tevrat ve İncil'de yazılı bulmalarıyla nitelenir.",
+      "predicate": {
+        "id": "s007_157_followers",
+        "labelTr": "Ümmî elçiye uyanlar, onu yanlarındaki Tevrat ve İncil'de yazılı bulmalarıyla nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Ümmînin anlamı ve yazılılığın somut metin karşılığı ayrı yorum konularıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1111/157-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-157-enjoin",
+      "verseId": "7:157",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "يَأْمُرُهُم بِٱلْمَعْرُوفِ وَيَنْهَىٰهُمْ عَنِ ٱلْمُنكَرِ",
+      "statementTr": "Elçi iyiliği buyurur ve kötülükten sakındırır.",
+      "predicate": {
+        "id": "s007_157_enjoin",
+        "labelTr": "Elçi iyiliği buyurur ve kötülükten sakındırır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Elçinin görev niteliği; tek başına her yaptırımın usulünü vermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1111/157-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-157-lawful",
+      "verseId": "7:157",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَيُحِلُّ لَهُمُ ٱلطَّيِّبَٰتِ وَيُحَرِّمُ عَلَيْهِمُ ٱلْخَبَٰٓئِثَ",
+      "statementTr": "Elçi temiz şeyleri helâl, kötü şeyleri haram kılar.",
+      "predicate": {
+        "id": "s007_157_lawful",
+        "labelTr": "Elçi temiz şeyleri helâl, kötü şeyleri haram kılar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Tayyibât ve habâisin ayrıntılı fıkhî kapsamı bu önermeden otomatik türetilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1111/157-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-157-burdens",
+      "verseId": "7:157",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَيَضَعُ عَنْهُمْ إِصْرَهُمْ وَٱلْأَغْلَٰلَ ٱلَّتِى كَانَتْ عَلَيْهِمْ",
+      "statementTr": "Elçinin muhataplarının üzerindeki ağırlığı ve bağları kaldırdığı bildirilir.",
+      "predicate": {
+        "id": "s007_157_burdens",
+        "labelTr": "Elçinin muhataplarının üzerindeki ağırlığı ve bağları kaldırdığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Önceki yükümlülüklerin hangilerinin ne şekilde değiştiği ayrıca araştırılır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1111/157-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-157-success",
+      "verseId": "7:157",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "فَٱلَّذِينَ ءَامَنُوا۟ بِهِۦ وَعَزَّرُوهُ وَنَصَرُوهُ وَٱتَّبَعُوا۟ ٱلنُّورَ ٱلَّذِىٓ أُنزِلَ مَعَهُۥٓ أُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+      "statementTr": "Elçiye iman eden, destekleyen, yardım eden ve onunla indirilen nura uyanlar kurtulanlar olarak nitelenir.",
+      "predicate": {
+        "id": "s007_157_success",
+        "labelTr": "Elçiye iman eden, destekleyen, yardım eden ve onunla indirilen nura uyanlar kurtulanlar olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "scopeTr": "Dört unsur birlikte korunur; nurun yorum ayrıntıları açık kalır.",
+      "conditions": [
+        {
+          "verseId": "7:157",
+          "patternAr": "فَٱلَّذِينَ ءَامَنُوا۟ بِهِۦ وَعَزَّرُوهُ وَنَصَرُوهُ وَٱتَّبَعُوا۟ ٱلنُّورَ ٱلَّذِىٓ أُنزِلَ مَعَهُۥٓ",
+          "labelTr": "İman, destek, yardım ve indirilen nura uyma"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1111/157-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-158-dominion",
+      "verseId": "7:158",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "statementTr": "Göklerin ve yerin mülkünün Allah'a ait olduğu söyletilir.",
+      "predicate": {
+        "id": "s007_158_dominion",
+        "labelTr": "Göklerin ve yerin mülkünün Allah'a ait olduğu söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "scopeTr": "Elçiye söylemesi emredilen beyan; elçinin mülkü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-158-oneness",
+      "verseId": "7:158",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "لَآ إِلَٰهَ إِلَّا هُوَ",
+      "statementTr": "Allah'tan başka ilâh olmadığı söyletilir.",
+      "predicate": {
+        "id": "s007_158_oneness",
+        "labelTr": "Allah'tan başka ilâh olmadığı söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "commanded_assertion",
+      "scopeTr": "Hasr Allah'ın ilâhlığına ilişkindir.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "7:158",
+          "patternAr": "إِلَّا هُوَ",
+          "labelTr": "Yalnız O"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-158-life",
+      "verseId": "7:158",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "يُحْىِۦ وَيُمِيتُ",
+      "statementTr": "Diriltme ve öldürmenin Allah'a ait olduğu söyletilir.",
+      "predicate": {
+        "id": "s007_158_life",
+        "labelTr": "Diriltme ve öldürmenin Allah'a ait olduğu söyletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "scopeTr": "Allah'ın fiilleri hakkında beyan; insan eylemlerinin bütün ayrıntıları değil.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-158-faith",
+      "verseId": "7:158",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "فَـَٔامِنُوا۟ بِٱللَّهِ وَرَسُولِهِ ٱلنَّبِىِّ ٱلْأُمِّىِّ ٱلَّذِى يُؤْمِنُ بِٱللَّهِ وَكَلِمَٰتِهِۦ",
+      "statementTr": "Allah'a ve Allah'a ve kelimelerine iman eden ümmî elçisine iman çağrısı yapılır.",
+      "predicate": {
+        "id": "s007_158_faith",
+        "labelTr": "Allah'a ve Allah'a ve kelimelerine iman eden ümmî elçisine iman çağrısı yapılır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Elçinin de iman eden kul oluşu korunur; muhatap 158'in başındaki insanlardır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-158-follow",
+      "verseId": "7:158",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَٱتَّبِعُوهُ لَعَلَّكُمْ تَهْتَدُونَ",
+      "statementTr": "Elçiye uyma çağrısı hidayet ümidiyle ilişkilendirilir.",
+      "predicate": {
+        "id": "s007_158_follow",
+        "labelTr": "Elçiye uyma çağrısı hidayet ümidiyle ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Amaç, her bir kişinin fiilî sonucunu önceden bildirmek değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:158",
+          "patternAr": "لَعَلَّكُمْ تَهْتَدُونَ",
+          "labelTr": "Hidayete erişme ümidi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-159-justice",
+      "verseId": "7:159",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَمِن قَوْمِ مُوسَىٰٓ أُمَّةٌ يَهْدُونَ بِٱلْحَقِّ وَبِهِۦ يَعْدِلُونَ",
+      "statementTr": "Mûsâ'nın kavminden bir topluluğun hakla yol gösterdiği ve hakla adalet uyguladığı bildirilir.",
+      "predicate": {
+        "id": "s007_159_justice",
+        "labelTr": "Mûsâ'nın kavminden bir topluluğun hakla yol gösterdiği ve hakla adalet uyguladığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Min ifadesi kesimi belirtir; grubun tarihî kimliği kesinleştirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1113/159-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-160-groups",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَقَطَّعْنَٰهُمُ ٱثْنَتَىْ عَشْرَةَ أَسْبَاطًا أُمَمًا",
+      "statementTr": "Topluluğun on iki sıbt halinde ayrıldığı anlatılır.",
+      "predicate": {
+        "id": "s007_160_groups",
+        "labelTr": "Topluluğun on iki sıbt halinde ayrıldığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Belirli kıssa topluluğu; tüm insanlar için tasnif değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-160-request",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "إِذِ ٱسْتَسْقَىٰهُ قَوْمُهُۥٓ",
+      "statementTr": "Mûsâ'nın kavmi kendisinden su ister.",
+      "predicate": {
+        "id": "s007_160_request",
+        "labelTr": "Mûsâ'nın kavmi kendisinden su ister."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "2:60 Mûsâ'nın kavmi için su istemesini anlatır; talebin yönü burada farklıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "israelites_wilderness",
+        "labelTr": "Çöldeki İsrâiloğulları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-160-strike",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "أَنِ ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ",
+      "statementTr": "Mûsâ'ya asasıyla taşa vurması vahyedilir.",
+      "predicate": {
+        "id": "s007_160_strike",
+        "labelTr": "Mûsâ'ya asasıyla taşa vurması vahyedilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Belirli kıssa emri; genel su çıkarma usulü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "musa",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-160-shade",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "وَظَلَّلْنَا عَلَيْهِمُ ٱلْغَمَٰمَ",
+      "statementTr": "Topluluğun bulutla gölgelendiği anlatılır.",
+      "predicate": {
+        "id": "s007_160_shade",
+        "labelTr": "Topluluğun bulutla gölgelendiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Kıssadaki nimet.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-160-food",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "وَأَنزَلْنَا عَلَيْهِمُ ٱلْمَنَّ وَٱلسَّلْوَىٰ",
+      "statementTr": "Topluluğa men ve selvâ indirildiği anlatılır.",
+      "predicate": {
+        "id": "s007_160_food",
+        "labelTr": "Topluluğa men ve selvâ indirildiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Nimetin biyolojik kimliği burada tayin edilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-160-eat",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "كُلُوا۟ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْ",
+      "statementTr": "Kendilerine verilen temiz rızıktan yemeleri söylenir.",
+      "predicate": {
+        "id": "s007_160_eat",
+        "labelTr": "Kendilerine verilen temiz rızıktan yemeleri söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Kıssadaki izin/emir; bütün yiyeceklerin ayrıntılı hükmü değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "israelites_wilderness",
+        "labelTr": "Çöldeki İsrâiloğulları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-160-selfwrong",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "وَمَا ظَلَمُونَا وَلَٰكِن كَانُوٓا۟ أَنفُسَهُمْ يَظْلِمُونَ",
+      "statementTr": "Topluluğun Allah'a değil kendilerine zulmettiği belirtilir.",
+      "predicate": {
+        "id": "s007_160_selfwrong",
+        "labelTr": "Topluluğun Allah'a değil kendilerine zulmettiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "unmarked",
+      "modality": "corrective_assertion",
+      "scopeTr": "Fiilin zarar yönü; Allah'ın zarar görmesi reddedilir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-161-settle",
+      "verseId": "7:161",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "ٱسْكُنُوا۟ هَٰذِهِ ٱلْقَرْيَةَ",
+      "statementTr": "Muhataplara o yerleşimde yaşamaları söylenir.",
+      "predicate": {
+        "id": "s007_161_settle",
+        "labelTr": "Muhataplara o yerleşimde yaşamaları söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Yerleşimin adı burada verilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "israelites_settlement",
+        "labelTr": "Yerleşim muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-161-eat",
+      "verseId": "7:161",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "وَكُلُوا۟ مِنْهَا حَيْثُ شِئْتُمْ",
+      "statementTr": "Yerleşimden diledikleri yerde yemelerine izin verilir.",
+      "predicate": {
+        "id": "s007_161_eat",
+        "labelTr": "Yerleşimden diledikleri yerde yemelerine izin verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Belirtilen yerleşimin nimetiyle sınırlı.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "israelites_settlement",
+        "labelTr": "Yerleşim muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-161-increase",
+      "verseId": "7:161",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "سَنَزِيدُ ٱلْمُحْسِنِينَ",
+      "statementTr": "İyilik yapanlara artış vaadi bildirilir.",
+      "predicate": {
+        "id": "s007_161_increase",
+        "labelTr": "İyilik yapanlara artış vaadi bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "Artışın mahiyeti ayrıca açıklanmamıştır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-162-change",
+      "verseId": "7:162",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "فَبَدَّلَ ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ قَوْلًا غَيْرَ ٱلَّذِى قِيلَ لَهُمْ",
+      "statementTr": "İçlerinden zulmedenler kendilerine söylenen sözü değiştirir.",
+      "predicate": {
+        "id": "s007_162_change",
+        "labelTr": "İçlerinden zulmedenler kendilerine söylenen sözü değiştirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "İçlerinden kaydı korunur; bütün yerleşim muhatapları değil.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-162-punishment",
+      "verseId": "7:162",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "patternAr": "فَأَرْسَلْنَا عَلَيْهِمْ رِجْزًا مِّنَ ٱلسَّمَآءِ بِمَا كَانُوا۟ يَظْلِمُونَ",
+      "statementTr": "Zulmedenlere zulümleri sebebiyle gökten azap gönderilir.",
+      "predicate": {
+        "id": "s007_162_punishment",
+        "labelTr": "Zulmedenlere zulümleri sebebiyle gökten azap gönderilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "scopeTr": "Önceki cümledeki zalim kesim gönderge; bütün topluluk değil.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-163-ask",
+      "verseId": "7:163",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَسْـَٔلْهُمْ عَنِ ٱلْقَرْيَةِ ٱلَّتِى كَانَتْ حَاضِرَةَ ٱلْبَحْرِ",
+      "statementTr": "Deniz kıyısındaki yerleşim hakkında soru sorulması istenir.",
+      "predicate": {
+        "id": "s007_163_ask",
+        "labelTr": "Deniz kıyısındaki yerleşim hakkında soru sorulması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Şehrin kimliği belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1117/163-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-163-absence",
+      "verseId": "7:163",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَيَوْمَ لَا يَسْبِتُونَ لَا تَأْتِيهِمْ",
+      "statementTr": "Sebt yapmadıkları gün balıkların kendilerine gelmediği belirtilir.",
+      "predicate": {
+        "id": "s007_163_absence",
+        "labelTr": "Sebt yapmadıkları gün balıkların kendilerine gelmediği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Karşıt gün düzeni, bütün balıkçılık durumları için kural değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1117/163-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-163-trial",
+      "verseId": "7:163",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "كَذَٰلِكَ نَبْلُوهُم بِمَا كَانُوا۟ يَفْسُقُونَ",
+      "statementTr": "Bu şekilde sınanmaları fısklarına bağlanır.",
+      "predicate": {
+        "id": "s007_163_trial",
+        "labelTr": "Bu şekilde sınanmaları fısklarına bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "scopeTr": "Sınama biçimi ve sebebi kıssaya aittir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1117/163-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-164-question",
+      "verseId": "7:164",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا",
+      "statementTr": "Bir kesim, Allah'ın helâk veya ağır azabına uğrayacağını düşündüğü gruba niçin öğüt verildiğini sorar.",
+      "predicate": {
+        "id": "s007_164_question",
+        "labelTr": "Bir kesim, Allah'ın helâk veya ağır azabına uğrayacağını düşündüğü gruba niçin öğüt verildiğini sorar."
+      },
+      "speaker": {
+        "id": "s007_sabbath_questioners",
+        "labelTr": "Öğüdü sorgulayan kesim"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_rhetorical_question",
+      "scopeTr": "Ceza beklentisi soru soranların sözündedir; hüküm veren anlatıcı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=164&mode=tefsir&sure=7"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-164-answer",
+      "verseId": "7:164",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
+      "statementTr": "Öğüt verenler Rableri katında mazeret ve karşı tarafın sakınması ümidiyle cevap verir.",
+      "predicate": {
+        "id": "s007_164_answer",
+        "labelTr": "Öğüt verenler Rableri katında mazeret ve karşı tarafın sakınması ümidiyle cevap verir."
+      },
+      "speaker": {
+        "id": "s007_sabbath_advisers",
+        "labelTr": "Öğüt veren kesim"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "scopeTr": "İki amaç birlikte korunur; öğüdün başarı garantisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:164",
+          "patternAr": "مَعْذِرَةً إِلَىٰ رَبِّكُمْ",
+          "labelTr": "Rab katında mazeret"
+        },
+        {
+          "verseId": "7:164",
+          "patternAr": "وَلَعَلَّهُمْ يَتَّقُونَ",
+          "labelTr": "Muhatapların sakınması ümidi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=164&mode=tefsir&sure=7"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007_sabbath_advisers",
+        "labelTr": "Öğüt veren kesim",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-165-rescue",
+      "verseId": "7:165",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦٓ أَنجَيْنَا ٱلَّذِينَ يَنْهَوْنَ عَنِ ٱلسُّوٓءِ",
+      "statementTr": "Hatırlatılan unutulunca kötülükten sakındıranların kurtarıldığı anlatılır.",
+      "predicate": {
+        "id": "s007_165_rescue",
+        "labelTr": "Hatırlatılan unutulunca kötülükten sakındıranların kurtarıldığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Kurtuluşu açıkça bildirilen grup budur; öğüdü sorgulayan grubun akıbeti burada belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-165-punishment",
+      "verseId": "7:165",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَأَخَذْنَا ٱلَّذِينَ ظَلَمُوا۟ بِعَذَابٍۭ بَـِٔيسٍۭ بِمَا كَانُوا۟ يَفْسُقُونَ",
+      "statementTr": "Zulmedenlerin fıskları nedeniyle ağır azaba uğratıldığı bildirilir.",
+      "predicate": {
+        "id": "s007_165_punishment",
+        "labelTr": "Zulmedenlerin fıskları nedeniyle ağır azaba uğratıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "scopeTr": "Zulmeden grup; diğer kesimlerin akıbeti otomatik çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-166-sanction",
+      "verseId": "7:166",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-signs"
+      ],
+      "patternAr": "فَلَمَّا عَتَوْا۟ عَن مَّا نُهُوا۟ عَنْهُ قُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ",
+      "statementTr": "Yasaklanan şeye karşı direnmeleri üzerine kendilerine aşağılanmış maymunlar olma hitabı yöneltilir.",
+      "predicate": {
+        "id": "s007_166_sanction",
+        "labelTr": "Yasaklanan şeye karşı direnmeleri üzerine kendilerine aşağılanmış maymunlar olma hitabı yöneltilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Hitap belirli gruba aittir; dönüşümün mahiyeti açık bırakılır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/A%27r%C3%A2f-S%C3%BBresi-7/ayet-164/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-167-declaration",
+      "verseId": "7:167",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَإِذْ تَأَذَّنَ رَبُّكَ لَيَبْعَثَنَّ عَلَيْهِمْ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ مَن يَسُومُهُمْ سُوٓءَ ٱلْعَذَابِ",
+      "statementTr": "Rabbin kıyamete kadar onlara ağır azap verecek kimseler göndereceğini ilan ettiği anlatılır.",
+      "predicate": {
+        "id": "s007_167_declaration",
+        "labelTr": "Rabbin kıyamete kadar onlara ağır azap verecek kimseler göndereceğini ilan ettiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Pasajın gönderge ve tarih sınırları korunur; günümüz topluluklarına zarar verme yetkisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1121/167-168-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-167-punitive",
+      "verseId": "7:167",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ لَسَرِيعُ ٱلْعِقَابِ",
+      "statementTr": "Rabbin ceza vermesinin çabuk olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_167_punitive",
+        "labelTr": "Rabbin ceza vermesinin çabuk olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Ardından gelen bağışlayıcılık beyanından koparılamaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1121/167-168-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-167-forgiving",
+      "verseId": "7:167",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَإِنَّهُۥ لَغَفُورٌ رَّحِيمٌ",
+      "statementTr": "Rabbin bağışlayıcı ve merhametli olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_167_forgiving",
+        "labelTr": "Rabbin bağışlayıcı ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Ceza bildiriminin varlığını inkâr etmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1121/167-168-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-168-dispersion",
+      "verseId": "7:168",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَقَطَّعْنَٰهُمْ فِى ٱلْأَرْضِ أُمَمًا",
+      "statementTr": "Topluluğun yeryüzünde gruplara ayrıldığı anlatılır.",
+      "predicate": {
+        "id": "s007_168_dispersion",
+        "labelTr": "Topluluğun yeryüzünde gruplara ayrıldığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Tarihî topluluğa ilişkin anlatım.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1121/167-168-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-168-diversity",
+      "verseId": "7:168",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "مِّنْهُمُ ٱلصَّٰلِحُونَ وَمِنْهُمْ دُونَ ذَٰلِكَ",
+      "statementTr": "İçlerinde salihlerin ve bunun altında kalanların bulunduğu bildirilir.",
+      "predicate": {
+        "id": "s007_168_diversity",
+        "labelTr": "İçlerinde salihlerin ve bunun altında kalanların bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Topluluğun bütün üyelerini aynı yargıya tâbi tutmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1121/167-168-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-168-trial",
+      "verseId": "7:168",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَبَلَوْنَٰهُم بِٱلْحَسَنَٰتِ وَٱلسَّيِّـَٔاتِ لَعَلَّهُمْ يَرْجِعُونَ",
+      "statementTr": "İyi ve kötü durumlarla sınanma, dönüş ümidiyle ilişkilendirilir.",
+      "predicate": {
+        "id": "s007_168_trial",
+        "labelTr": "İyi ve kötü durumlarla sınanma, dönüş ümidiyle ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narration_with_purpose",
+      "scopeTr": "Muhatapların tamamının aynı akıbete ulaştığı anlamına gelmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:168",
+          "patternAr": "لَعَلَّهُمْ يَرْجِعُونَ",
+          "labelTr": "Dönüş ümidi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1121/167-168-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-169-gain",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ وَرِثُوا۟ ٱلْكِتَٰبَ يَأْخُذُونَ عَرَضَ هَٰذَا ٱلْأَدْنَىٰ",
+      "statementTr": "Kitabı miras alan sonraki kuşak geçici dünya menfaatini alır.",
+      "predicate": {
+        "id": "s007_169_gain",
+        "labelTr": "Kitabı miras alan sonraki kuşak geçici dünya menfaatini alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Nitelik belirli kuşağın anlatılan tutumudur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007_later_heirs",
+        "labelTr": "Kitaba vâris olan sonraki kuşak",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-169-claim",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَيَقُولُونَ سَيُغْفَرُ لَنَا",
+      "statementTr": "Bu kuşak bağışlanacağını söyler.",
+      "predicate": {
+        "id": "s007_169_claim",
+        "labelTr": "Bu kuşak bağışlanacağını söyler."
+      },
+      "speaker": {
+        "id": "s007_later_heirs",
+        "labelTr": "Kitaba vâris olan sonraki kuşak"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_claim",
+      "scopeTr": "Aktarılan beklenti Allah'ın bağışlama vaadi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-169-repeat",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَإِن يَأْتِهِمْ عَرَضٌ مِّثْلُهُۥ يَأْخُذُوهُ",
+      "statementTr": "Benzeri menfaat geldiğinde onu da alacakları belirtilir.",
+      "predicate": {
+        "id": "s007_169_repeat",
+        "labelTr": "Benzeri menfaat geldiğinde onu da alacakları belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_description",
+      "scopeTr": "Şart aynı tür menfaatin gelmesidir.",
+      "conditions": [
+        {
+          "verseId": "7:169",
+          "patternAr": "وَإِن يَأْتِهِمْ عَرَضٌ مِّثْلُهُۥ",
+          "labelTr": "Benzer menfaatin gelmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s007_later_heirs",
+        "labelTr": "Kitaba vâris olan sonraki kuşak",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-169-covenant",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "أَلَمْ يُؤْخَذْ عَلَيْهِم مِّيثَٰقُ ٱلْكِتَٰبِ أَن لَّا يَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ",
+      "statementTr": "Kitap ahdinin Allah hakkında yalnız gerçek olanı söylemeyi gerektirdiği hatırlatılır.",
+      "predicate": {
+        "id": "s007_169_covenant",
+        "labelTr": "Kitap ahdinin Allah hakkında yalnız gerçek olanı söylemeyi gerektirdiği hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "unmarked",
+      "modality": "rhetorical_argument",
+      "scopeTr": "Hasr Allah hakkında söze ilişkindir; sonraki kuşağın fiilen ahde uyduğu anlamına gelmez.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "7:169",
+          "patternAr": "إِلَّا ٱلْحَقَّ",
+          "labelTr": "Yalnız hak olan"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-169-study",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَدَرَسُوا۟ مَا فِيهِ",
+      "statementTr": "Bu kişilerin kitaptakini çalıştıkları bildirilir.",
+      "predicate": {
+        "id": "s007_169_study",
+        "labelTr": "Bu kişilerin kitaptakini çalıştıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Bilgi edinme, kitabın gereklerini yerine getirmekle eşit değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-169-hereafter",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَٱلدَّارُ ٱلْـَٔاخِرَةُ خَيْرٌ لِّلَّذِينَ يَتَّقُونَ",
+      "statementTr": "Âhiret yurdunun sakınanlar için daha hayırlı olduğu bildirilir.",
+      "predicate": {
+        "id": "s007_169_hereafter",
+        "labelTr": "Âhiret yurdunun sakınanlar için daha hayırlı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Karşılaştırmanın muhatabı takvâ sahipleri.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-170-reward",
+      "verseId": "7:170",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَٱلَّذِينَ يُمَسِّكُونَ بِٱلْكِتَٰبِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ إِنَّا لَا نُضِيعُ أَجْرَ ٱلْمُصْلِحِينَ",
+      "statementTr": "Kitaba sarılanlar ve namazı ikame edenler anılarak ıslah edenlerin ecrinin zayi edilmeyeceği bildirilir.",
+      "predicate": {
+        "id": "s007_170_reward",
+        "labelTr": "Kitaba sarılanlar ve namazı ikame edenler anılarak ıslah edenlerin ecrinin zayi edilmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "scopeTr": "İki davranış ile ödülün korunması birlikte zikredilir; her ödülün zamanı belirlenmez.",
+      "conditions": [
+        {
+          "verseId": "7:170",
+          "patternAr": "وَٱلَّذِينَ يُمَسِّكُونَ بِٱلْكِتَٰبِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ",
+          "labelTr": "Kitaba sarılma ve namazı ikame"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-171-mountain",
+      "verseId": "7:171",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-covenant"
+      ],
+      "patternAr": "وَإِذْ نَتَقْنَا ٱلْجَبَلَ فَوْقَهُمْ كَأَنَّهُۥ ظُلَّةٌ",
+      "statementTr": "Dağın onların üzerine gölgelik gibi kaldırıldığı anlatılır.",
+      "predicate": {
+        "id": "s007_171_mountain",
+        "labelTr": "Dağın onların üzerine gölgelik gibi kaldırıldığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Gölgelik benzetmesi dağın kimliğini değiştirmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=171&mode=tefsir&sure=7"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s007-171-expectation",
+      "verseId": "7:171",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَظَنُّوٓا۟ أَنَّهُۥ وَاقِعٌۢ بِهِمْ",
+      "statementTr": "Muhataplar dağın üzerlerine düşeceğini sanırlar.",
+      "predicate": {
+        "id": "s007_171_expectation",
+        "labelTr": "Muhataplar dağın üzerlerine düşeceğini sanırlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Sanı, gerçekleşmiş düşme değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=171&mode=tefsir&sure=7"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-172-witness",
+      "verseId": "7:172",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ",
+      "statementTr": "Rabbin Âdemoğullarının zürriyetini alıp kendilerine karşı şahit tuttuğu anlatılır.",
+      "predicate": {
+        "id": "s007_172_witness",
+        "labelTr": "Rabbin Âdemoğullarının zürriyetini alıp kendilerine karşı şahit tuttuğu anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Sözleşmenin gaybî mahiyeti kesinleştirilmez; fıtrat ve gerçek sözleşme yorumları ayrı kalır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/1126/172-173-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-172-question",
+      "verseId": "7:172",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "أَلَسْتُ بِرَبِّكُمْ",
+      "statementTr": "Allah muhataplara onların Rabbi olup olmadığını sorar.",
+      "predicate": {
+        "id": "s007_172_question",
+        "labelTr": "Allah muhataplara onların Rabbi olup olmadığını sorar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "scopeTr": "Elest anlatısındaki hitap; sorunun biçimi üzerine ontolojik kesinlik üretilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/1126/172-173-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-172-affirm",
+      "verseId": "7:172",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "قَالُوا۟ بَلَىٰ شَهِدْنَآ",
+      "statementTr": "Muhataplar evet diyerek şahitliklerini bildirirler.",
+      "predicate": {
+        "id": "s007_172_affirm",
+        "labelTr": "Muhataplar evet diyerek şahitliklerini bildirirler."
+      },
+      "speaker": {
+        "id": "s007_adam_descendants",
+        "labelTr": "Âdemoğullarının zürriyeti"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "scopeTr": "Aktarılan tasdik; sözleşmenin zaman ve mekânına dair ek iddia yoktur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/1126/172-173-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-172-purpose",
+      "verseId": "7:172",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَٰمَةِ إِنَّا كُنَّا عَنْ هَٰذَا غَٰفِلِينَ",
+      "statementTr": "Şahit tutma, kıyamet günü bundan habersiz olunduğu mazeretinin ileri sürülmemesiyle ilişkilendirilir.",
+      "predicate": {
+        "id": "s007_172_purpose",
+        "labelTr": "Şahit tutma, kıyamet günü bundan habersiz olunduğu mazeretinin ileri sürülmemesiyle ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "scopeTr": "Mazeret varsayılan söz; fiilen herkesin söylediği bir iddia değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/1126/172-173-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-173-excuse",
+      "verseId": "7:173",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "أَوْ تَقُولُوٓا۟ إِنَّمَآ أَشْرَكَ ءَابَآؤُنَا مِن قَبْلُ وَكُنَّا ذُرِّيَّةً مِّنۢ بَعْدِهِمْ أَفَتُهْلِكُنَا بِمَا فَعَلَ ٱلْمُبْطِلُونَ",
+      "statementTr": "Ataların ortak koştuğunu ve kendilerinin sonraki nesil olduğunu ileri sürerek helâki sorgulama ihtimali ikinci mazeret olarak anılır.",
+      "predicate": {
+        "id": "s007_173_excuse",
+        "labelTr": "Ataların ortak koştuğunu ve kendilerinin sonraki nesil olduğunu ileri sürerek helâki sorgulama ihtimali ikinci mazeret olarak anılır."
+      },
+      "speaker": {
+        "id": "s007_hypothetical_excusers",
+        "labelTr": "Varsayılan mazeret sahipleri"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_counterfactual",
+      "scopeTr": "172'deki amaç bağlamına bağlı varsayılan söz; ataların fiilinden dolayı herkesin cezalandırılması iddiası değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%83%C2%A2f-suresi/1126/172-173-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007-174-detail",
+      "verseId": "7:174",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "patternAr": "وَكَذَٰلِكَ نُفَصِّلُ ٱلْـَٔايَٰتِ وَلَعَلَّهُمْ يَرْجِعُونَ",
+      "statementTr": "Ayetlerin açıklanması dönüş ümidiyle ilişkilendirilir.",
+      "predicate": {
+        "id": "s007_174_detail",
+        "labelTr": "Ayetlerin açıklanması dönüş ümidiyle ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "scopeTr": "Ümit/amaç sonucu garanti etmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "7:174",
+          "patternAr": "وَلَعَلَّهُمْ يَرْجِعُونَ",
+          "labelTr": "Dönüş ümidi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s007-g-r-1",
+      "from": "s007-152-wrath",
+      "to": "s007-153-repentance",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Buzağı edinmenin karşılığı, kötülükten dönenlerin rahmet bağlamıyla birlikte okunur.",
+      "contributionTr": "Ceza bildirimini tövbe kapısının kapalı olduğu iddiasından ayırır.",
+      "differenceTr": "152 belirli fiil ve dünyevî karşılık; 153 tövbe ve iman.",
+      "scopeTr": "153'ün 152'deki her dünyevî sonucu kaldırdığı ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-2",
+      "from": "s007-155-prayer",
+      "to": "s007-156-prayer",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Bağışlanma dileği dünya ve âhiret iyiliği dileğiyle sürer.",
+      "contributionTr": "Duanın iki ayrı isteğini gösterir.",
+      "differenceTr": "155 af ve merhamet; 156 iki yurdun iyiliği.",
+      "scopeTr": "Her ikisi Mûsâ'nın duasıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-3",
+      "from": "s007-156-mercy",
+      "to": "s007-156-assigned-mercy",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Kuşatan rahmet ile belirli niteliklere yazılan rahmet yan yana bildirilir.",
+      "contributionTr": "Genel kuşatma ve tahsis arasındaki ayrımı korur.",
+      "differenceTr": "17–20. sözcükler kuşatma, 21–29 tahsis.",
+      "scopeTr": "Tahsis kuşatmayı ortadan kaldıran mantıksal istisna sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-4",
+      "from": "s007-157-success",
+      "to": "s007-158-follow",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Elçiye ve nura uyma niteliği, elçiye uyma çağrısıyla birlikte okunur.",
+      "contributionTr": "Kurtulanların niteliğini çağrının hedefinden ayırır.",
+      "differenceTr": "157 iman/destek/nura uyma; 158 insanlara hidayet çağrısı.",
+      "scopeTr": "İki ayetten bütün kurtuluş şartlarının tüketildiği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-5",
+      "from": "s007-159-justice",
+      "to": "s007-168-diversity",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Mûsâ kavminden adaletle davranan kesim, içlerindeki farklı kesimler bildirimiyle okunur.",
+      "contributionTr": "Topluluk genellemesini engeller.",
+      "differenceTr": "159 hak ve adalet; 168 salih olanlar ve diğerleri.",
+      "scopeTr": "Kesimlerin birebir aynı kişiler olduğu iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-6",
+      "from": "s002a-057-shade",
+      "to": "s007-160-shade",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Bulutla gölgeleme iki anlatıda aynı nimet olarak anılır.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "Bakara doğrudan ikinci şahıs hitabı, A‘râf üçüncü şahıs anlatımı.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-7",
+      "from": "s002a-057-provision",
+      "to": "s007-160-food",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Men ve selvâ nimeti iki anlatıda yer alır.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "Bakara muhataba hatırlatma, A‘râf kıssa anlatımı.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-8",
+      "from": "s002a-057-eat",
+      "to": "s007-160-eat",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Temiz rızıktan yeme buyruğu tekrar dile gelir.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "Her iki anlatımın muhatap bağlamı korunur.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-9",
+      "from": "s002a-057-selfwrong",
+      "to": "s007-160-selfwrong",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Zararın Allah'a değil kişilerin kendilerine ait oluşu iki metinde aynı ifadeyle gelir.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "Bakara ve A‘râf pasajlarının çevre anlatımları ayrıdır.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-10",
+      "from": "s002a-060-strike-command",
+      "to": "s007-160-strike",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Asa ile taşa vurma emri iki anlatıda yer alır.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "Bakara su talebini Mûsâ'ya, A‘râf kavmin talebini Mûsâ'ya yöneltir.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-11",
+      "from": "s002a-058-increase",
+      "to": "s007-161-increase",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Muhsinlere artış vaadi iki anlatımda bulunur.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "Yerleşime giriş ve söz sırası farklı anlatılır.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-12",
+      "from": "s002a-059-change",
+      "to": "s007-162-change",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Sözü değiştiren zalim kesim iki anlatıda anılır.",
+      "contributionTr": "Paralel kıssa ifadelerini özgün muhatap ve ibareleriyle birlikte okumayı sağlar.",
+      "differenceTr": "A‘râf içlerinden kaydını açıkça ekler.",
+      "scopeTr": "Anlatım farkından yeni olay veya genel hukuk kuralı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-13",
+      "from": "s002a-060-water-request",
+      "to": "s007-160-request",
+      "type": "complemented_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Mûsâ'nın kavmi için su istemesi, kavmin ondan su istemesiyle birlikte anlatılır.",
+      "contributionTr": "İki farklı talep yönünü görünür kılar.",
+      "differenceTr": "Bakara Mûsâ'nın talebi; A‘râf kavmin talebi.",
+      "scopeTr": "Talep yönleri özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-14",
+      "from": "s002a-059-punishment",
+      "to": "s007-162-punishment",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Zalimlere gökten azap gönderilmesi iki anlatıda gerekçeli biçimde anılır.",
+      "contributionTr": "Fısk ve zulüm gerekçelerini kendi metinlerinde tutar.",
+      "differenceTr": "Bakara fısk, A‘râf zulüm ifadesi.",
+      "scopeTr": "Her fısk ve zulmün dünyada aynı cezaya yol açtığı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-15",
+      "from": "s007-164-question",
+      "to": "s007-164-answer",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Öğüdün yararını sorgulayan söz, öğütçülerin iki gerekçeli cevabıyla karşılanır.",
+      "contributionTr": "Öğütçünün sorumluluk ve değişim ümidi motivasyonunu açıklar.",
+      "differenceTr": "Soru ve cevap farklı gruplara aittir.",
+      "scopeTr": "Soru soranların nihaî akıbeti buradan belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-16",
+      "from": "s007-164-answer",
+      "to": "s007-165-rescue",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Öğüdün gerekçesi, kötülükten sakındıranların kurtuluş bildirimiyle okunur.",
+      "contributionTr": "Niyet ile anlatılan sonuç ayrı kalır.",
+      "differenceTr": "164 sözlü gerekçe; 165 ilâhî anlatı.",
+      "scopeTr": "Her öğüdün dünyevî kurtuluş garantisi olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-17",
+      "from": "s002a-065-sanction",
+      "to": "s007-166-sanction",
+      "type": "reformulated_by",
+      "familyId": "s002a-signs",
+      "bridgeTr": "Sebt ihlaline karşı aynı hitap iki anlatıda yer alır.",
+      "contributionTr": "A‘râf yasağa direnme bağlamını ekler.",
+      "differenceTr": "Bakara hitap; A‘râf direniş ve hitap.",
+      "scopeTr": "Meshin mahiyeti ve modern topluluklara uygulanması çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-18",
+      "from": "s007-167-declaration",
+      "to": "s007-168-diversity",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Ceza bildirimi, topluluk içindeki salih ve diğer kesimlerin ayrılmasıyla okunur.",
+      "contributionTr": "Toplu suç ve nesil genellemesinin önünü keser.",
+      "differenceTr": "167 ceza bildirimi, 168 kesimlerin farklılığı.",
+      "scopeTr": "Günümüz kişileri hakkında etnik/dinî suç isnadı veya eylem yetkisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-19",
+      "from": "s007-169-claim",
+      "to": "s007-153-repentance",
+      "type": "contrasted_with",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Bağışlanma beklentisi, tövbe ve imanla bildirilen rahmetten ayrılır.",
+      "contributionTr": "Tekrarlanan menfaat tutumuyla dönüşü özdeşleştirmez.",
+      "differenceTr": "169 aktarılan beklenti; 153 ilâhî bildirim.",
+      "scopeTr": "Kişinin nihai hükmü hakkında karar verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-20",
+      "from": "s007-169-gain",
+      "to": "s007-170-reward",
+      "type": "contrasted_with",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Kitap mirasına rağmen menfaat alma tutumu, kitaba sarılma ve namazla karşılaştırılır.",
+      "contributionTr": "Kitaba sahip olma ile onun gereklerine bağlılık farkını gösterir.",
+      "differenceTr": "169 miras ve menfaat; 170 bağlılık ve ıslah.",
+      "scopeTr": "Grupların birebir aynı kişiler olduğu ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-21",
+      "from": "s002a-063-tur-raised",
+      "to": "s007-171-mountain",
+      "type": "reformulated_by",
+      "familyId": "s002a-covenant",
+      "bridgeTr": "Dağın yukarı kaldırılması iki ahit anlatısında geçer.",
+      "contributionTr": "A‘râf gölgelik benzetmesini ekler.",
+      "differenceTr": "Bakara Tûr adı, A‘râf dağ ifadesi.",
+      "scopeTr": "Benzetmenin fiziksel ayrıntıları kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s007-g-r-22",
+      "from": "s007-172-purpose",
+      "to": "s007-173-excuse",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Bilgisizlik mazeretinin yanında ataların tutumunu gerekçe gösterme mazereti de zikredilir.",
+      "contributionTr": "Şahit tutma anlatısının iki amaç sınırını gösterir.",
+      "differenceTr": "172 habersizlik, 173 miras alınan şirk iddiası.",
+      "scopeTr": "Varsayılan sözler anlatıcının onayladığı yargılar değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal gerekçe; doğrudan tefsir atfı değildir.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "7:152",
+      "toVerse": "7:167",
+      "reasonTr": "Gazap/azap ortaklığı bütün bir soy için aynı hükmü kurmaz."
+    },
+    {
+      "fromVerse": "7:153",
+      "toVerse": "7:169",
+      "reasonTr": "Bağışlanma sözü tövbe ve imanla eşit değildir."
+    },
+    {
+      "fromVerse": "7:155",
+      "toVerse": "7:173",
+      "reasonTr": "Helâk sorusu ortaklığı iki ayrı söylemi özdeşleştirmez."
+    }
+  ]
+}
