@@ -19,3 +19,7 @@
 ## Sonraki iş
 
 Yeni HEAD CI sonucunu kontrol et, hata varsa düzelt. A‘râf 175. ayetten devam et. İlk editoryal inceleme 1128/6236; A‘râf 174/206. Açık kapsam kuyruğu korunur.
+
+## 12 Aralık CI düzeltmesi
+
+48926291852 numaralı CI, aynı ayet içindeki r-3 ve r-15 bağları nedeniyle derlemede durdu. İki bağ sûreler arası anlam grafından çıkarılıp kapsam notu olarak korundu; 10 Bakara dış çapasına mevcut ortak araştırma ailesi eklendi (kanonik kimlikler korunur). Test kuralı değiştirilmedi. Yeni CI sonucu kontrol edilmeli.
