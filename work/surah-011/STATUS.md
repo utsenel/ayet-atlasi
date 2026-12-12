@@ -13,3 +13,12 @@
 
 ## Sıradaki iş
 Yeni CI sonucunu kontrol et, hata varsa düzelt. Hûd 50. ayetten itibaren Âd/Hûd kıssasına geç. Açık kapsam kuyruğu ve Android yayın planı korunur.
+
+## Ek kaynak ve CI denetimi · 12 Aralık 2026
+
+HEAD 36867cc8586e21d8222ffb4ded12a3ff90dddb17 üzerindeki 11:25–49 paketi eşzamanlı çalışma sırasında tamamlandığından ikinci paket yazılmadı. CI 49010831032: npm test, build, Worker ve progress adımları başarılı. Önceki 60 yeni önerme, 9 yeniden kullanılan kanonik önerme ve 16 anlam / 6 analitik bağ korunur. En‘âm 6–Hûd 11 arasındaki etkin sûre anlam paketlerinin ayrıca taranmasında 11:25–49 için başka kanonik önerme bulunmadı. Bu ek turda erişilen 2 Kur’an Yolu sayfası (4 ayet) manifestte kaydedildi:
+
+- 11:29, 11:30 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1502/29-30-ayet-tefsiri — Kur’an Yolu III, 165: Nûh'un tebliği maddî karşılık istemeden sürdürmesi ve sosyal konum nedeniyle müminleri dışlamayı reddetmesi açıklanır. En‘âm 6:52, Mü’minûn 23:24, Şuarâ 26:105–180 ve Şûrâ 42:23 göndermeleri mevcut; açık atıf sicili ayrıca denetlenmelidir.
+- 11:38, 11:39 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1511/38-39-ayet-tefsiri — Kur’an Yolu III, 171: gemi yapımı sırasında ileri gelenlerin alayı ve Nûh'un cevabının yaklaşan felâketle ilişkisi açıklanır. Kıssa dışı genel bir alay izni çıkarılmaz (editoryal sınır).
+
+Önceki 29–30 kaynak erişim notu bu yeni erişimle güncellenmiştir. 7 kaynak kontrol kaydı mevcut. Açık kapsamlar partial olarak kalır; yeni bağımsız uzman onayı veya kaynak-atıflı kenar iddiası yoktur. Canlı Site güncellenmedi. Yeni commit CI sonucu bekleniyor. Sıradaki iş değişmedi: Hûd 50. ayet.
