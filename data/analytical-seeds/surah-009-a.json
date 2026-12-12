@@ -112,6 +112,34 @@
       "differenceTr": "27 tövbe; 28 ekonomik endişe.",
       "scopeTr": "Dileme ortaklığı aynı sonuç değildir.",
       "status": "analytical_comparison"
+    },
+    {
+      "id": "s009-a-r-5-syntax",
+      "fromVerseId": "9:6",
+      "toVerseId": "9:6",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Ayet içi söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "وَإِنْ أَحَدٌ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَٰمَ ٱللَّهِ",
+      "toPatternAr": "ثُمَّ أَبْلِغْهُ مَأْمَنَهُۥ",
+      "bridgeTr": "Güvenceyi izleyen ulaştırma emri aynı kişiyle ilgili süreci tamamlar.",
+      "contributionTr": "Güvencenin güvenli yere ulaştırma boyutunu görünür kılar.",
+      "differenceTr": "İlk ifade sığınma; ikinci ifade güvenli yere ulaşma.",
+      "scopeTr": "Aynı ayet içinde iki ayrı eylem.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s009-a-r-8-syntax",
+      "fromVerseId": "9:9",
+      "toVerseId": "9:9",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Ayet içi söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "ٱشْتَرَوْا۟ بِـَٔايَٰتِ ٱللَّهِ ثَمَنًا قَلِيلًا",
+      "toPatternAr": "فَصَدُّوا۟ عَن سَبِيلِهِۦٓ",
+      "bridgeTr": "Bedel karşılığı değiştirme fiilini fâ ile alıkoyma fiili izler.",
+      "contributionTr": "Metnin kurduğu davranış zincirini gösterir.",
+      "differenceTr": "İlk fiil değişim; ikinci fiil engelleme.",
+      "scopeTr": "Yalnız anlatılan davranış zinciri.",
+      "status": "analytical_comparison"
     }
   ],
   "guardrails": [

@@ -17,3 +17,5 @@
 ## Sonraki iş
 
 Yeni paketin CI sonucunu denetle, hata varsa düzelt. Tevbe 29. ayetten sûre sırasıyla devam et. İlk geçişten sonra partial kuyruğuna dön.
+
+12 Aralık: CI 48953246409 ve 48957612709 başarısız; npm test aynı ayetteki anlam kenarını reddetti. 9:6 ve 9:9 ayet içi karşılaştırmaları analitik katmana taşındı (16 anlam, 9 analitik bağ). Derleyici değiştirilmedi. Yeni CI doğrulanacak. Sıradaki ayet 29.
