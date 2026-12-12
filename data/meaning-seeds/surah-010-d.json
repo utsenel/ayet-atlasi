@@ -1,0 +1,3044 @@
+{
+  "metadata": {
+    "id": "surah-010-d",
+    "surahId": 10,
+    "range": [
+      75,
+      109
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s010-d-moses-choice-revelation",
+      "titleTr": "Yûnus: Mûsâ kıssası, iman tercihi ve vahye bağlılık",
+      "questionTr": "Kıssalarda direnç, kurtuluş, ilâhî irade ve insan sorumluluğu hangi sınırlarla birlikte okunur?",
+      "summaryTr": "75–109 ayetlerinde aktarılmış sözler, Mûsâ ve Hârûn'un görevi, Firavun'un son beyanı, Yûnus kavminin istisnası ve elçinin sorumluluğu ayrı tutulur.",
+      "searchTermsTr": [
+        "Mûsâ",
+        "Firavun",
+        "tevekkül",
+        "iman",
+        "Yûnus",
+        "zorlama",
+        "vahiy",
+        "sabır"
+      ],
+      "mainVerseIds": [
+        "10:75",
+        "10:76",
+        "10:77",
+        "10:78",
+        "10:79",
+        "10:80",
+        "10:81",
+        "10:82",
+        "10:83",
+        "10:84",
+        "10:85",
+        "10:86",
+        "10:87",
+        "10:88",
+        "10:89",
+        "10:90",
+        "10:91",
+        "10:92",
+        "10:93",
+        "10:94",
+        "10:95",
+        "10:96",
+        "10:97",
+        "10:98",
+        "10:99",
+        "10:100",
+        "10:101",
+        "10:102",
+        "10:103",
+        "10:104",
+        "10:105",
+        "10:106",
+        "10:107",
+        "10:108",
+        "10:109"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s010-75-mission",
+      "verseId": "10:75",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "ثُمَّ بَعَثْنَا مِنۢ بَعْدِهِم مُّوسَىٰ وَهَٰرُونَ إِلَىٰ فِرْعَوْنَ وَمَلَإِي۟هِۦ بِـَٔايَٰتِنَا",
+      "statementTr": "Mûsâ ve Hârûn, önceki elçilerden sonra Firavun ve ileri gelenlerine Allah’ın ayetleriyle gönderildi.",
+      "scopeTr": "Anlatı belirli iki elçi ve belirli muhataplar hakkındadır.",
+      "predicate": {
+        "id": "s010_75_mission",
+        "labelTr": "Mûsâ ve Hârûn, önceki elçilerden sonra Firavun ve ileri gelenlerine Allah’ın ayetleriyle gönderildi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:75"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-75-pride",
+      "verseId": "10:75",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَٱسْتَكْبَرُوا۟ وَكَانُوا۟ قَوْمًا مُّجْرِمِينَ",
+      "statementTr": "Muhataplar büyüklendiler ve suçlu bir topluluk olarak nitelendirildiler.",
+      "scopeTr": "Niteleme kıssadaki muhataplara aittir; bütün bir halkın her ferdine taşınmaz.",
+      "predicate": {
+        "id": "s010_75_pride",
+        "labelTr": "Muhataplar büyüklendiler ve suçlu bir topluluk olarak nitelendirildiler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-76-accusation",
+      "verseId": "10:76",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِنَّ هَٰذَا لَسِحْرٌ مُّبِينٌ",
+      "statementTr": "Hak kendilerine geldiğinde muhataplar onu açık sihir diye nitelediler.",
+      "scopeTr": "Aktarılan suçlama doğru bir tespit olarak sunulmaz.",
+      "predicate": {
+        "id": "s010_76_accusation",
+        "labelTr": "Hak kendilerine geldiğinde muhataplar onu açık sihir diye nitelediler."
+      },
+      "speaker": {
+        "id": "s010_pharaoh_circle",
+        "labelTr": "Firavun çevresindeki konuşanlar"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "conditions": [
+        {
+          "verseId": "10:76",
+          "patternAr": "فَلَمَّا جَآءَهُمُ ٱلْحَقُّ مِنْ عِندِنَا",
+          "labelTr": "Allah katından hakkın gelmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-77-challenge",
+      "verseId": "10:77",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "أَتَقُولُونَ لِلْحَقِّ لَمَّا جَآءَكُمْ أَسِحْرٌ هَٰذَا",
+      "statementTr": "Mûsâ, gelen hakka yönelik sihir ithamını sorguladı.",
+      "scopeTr": "Soru önceki ithama karşıdır, sihir isnadını doğrulamaz.",
+      "predicate": {
+        "id": "s010_77_challenge",
+        "labelTr": "Mûsâ, gelen hakka yönelik sihir ithamını sorguladı."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_question",
+      "conditions": [
+        {
+          "verseId": "10:77",
+          "patternAr": "لَمَّا جَآءَكُمْ",
+          "labelTr": "Hakkın muhataplara ulaşması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:76"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-77-failure",
+      "verseId": "10:77",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَا يُفْلِحُ ٱلسَّٰحِرُونَ",
+      "statementTr": "Mûsâ sihirbazların gerçek başarıya ulaşmayacağını söyledi.",
+      "scopeTr": "Kıssada hak ve sihir karşılaştırması; gündelik başarı ölçümü değildir.",
+      "predicate": {
+        "id": "s010_77_failure",
+        "labelTr": "Mûsâ sihirbazların gerçek başarıya ulaşmayacağını söyledi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-78-ancestry",
+      "verseId": "10:78",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "أَجِئْتَنَا لِتَلْفِتَنَا عَمَّا وَجَدْنَا عَلَيْهِ ءَابَآءَنَا",
+      "statementTr": "Karşı taraf Mûsâ'yı atalarının yolundan kendilerini çevirmek istemekle suçladı.",
+      "scopeTr": "Bu amaç karşı tarafın isnadıdır; Mûsâ'nın doğrulanmış niyeti değildir.",
+      "predicate": {
+        "id": "s010_78_ancestry",
+        "labelTr": "Karşı taraf Mûsâ'yı atalarının yolundan kendilerini çevirmek istemekle suçladı."
+      },
+      "speaker": {
+        "id": "s010_pharaoh_circle",
+        "labelTr": "Firavun çevresindeki konuşanlar"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_accusation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-78-power",
+      "verseId": "10:78",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَتَكُونَ لَكُمَا ٱلْكِبْرِيَآءُ فِى ٱلْأَرْضِ",
+      "statementTr": "Karşı taraf iktidarın iki kardeşe geçmesi amacı bulunduğunu ileri sürdü.",
+      "scopeTr": "İddia Mûsâ ve Hârûn'a yüklenen amaçtır, ilâhî anlatının kabulü değildir.",
+      "predicate": {
+        "id": "s010_78_power",
+        "labelTr": "Karşı taraf iktidarın iki kardeşe geçmesi amacı bulunduğunu ileri sürdü."
+      },
+      "speaker": {
+        "id": "s010_pharaoh_circle",
+        "labelTr": "Firavun çevresindeki konuşanlar"
+      },
+      "polarity": "positive",
+      "modality": "reported_accusation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-78-refusal",
+      "verseId": "10:78",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَمَا نَحْنُ لَكُمَا بِمُؤْمِنِينَ",
+      "statementTr": "Muhataplar iki elçiye inanmayacaklarını bildirdiler.",
+      "scopeTr": "İki kişiye hitap eden söz, anlatıdaki karşı tarafın beyanıdır.",
+      "predicate": {
+        "id": "s010_78_refusal",
+        "labelTr": "Muhataplar iki elçiye inanmayacaklarını bildirdiler."
+      },
+      "speaker": {
+        "id": "s010_pharaoh_circle",
+        "labelTr": "Firavun çevresindeki konuşanlar"
+      },
+      "polarity": "negative",
+      "modality": "reported_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-79-summon",
+      "verseId": "10:79",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "ٱئْتُونِى بِكُلِّ سَٰحِرٍ عَلِيمٍ",
+      "statementTr": "Firavun uzman sihirbazların huzuruna getirilmesini emretti.",
+      "scopeTr": "Tarihî emir aktarıldı; okuyucuya verilen bir buyruk değildir.",
+      "predicate": {
+        "id": "s010_79_summon",
+        "labelTr": "Firavun uzman sihirbazların huzuruna getirilmesini emretti."
+      },
+      "speaker": {
+        "id": "pharaoh",
+        "labelTr": "Firavun"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-80-cast",
+      "verseId": "10:80",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "أَلْقُوا۟ مَآ أَنتُم مُّلْقُونَ",
+      "statementTr": "Sihirbazlar gelince Mûsâ onlara ortaya koyacaklarını ortaya koymalarını söyledi.",
+      "scopeTr": "Bu talep yalnız kıssadaki karşılaşmaya aittir.",
+      "predicate": {
+        "id": "s010_80_cast",
+        "labelTr": "Sihirbazlar gelince Mûsâ onlara ortaya koyacaklarını ortaya koymalarını söyledi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [
+        {
+          "verseId": "10:80",
+          "patternAr": "فَلَمَّا جَآءَ ٱلسَّحَرَةُ",
+          "labelTr": "Sihirbazların gelmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-81-identify",
+      "verseId": "10:81",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "مَا جِئْتُم بِهِ ٱلسِّحْرُ",
+      "statementTr": "Mûsâ karşı tarafın ortaya koyduğu şeyi sihir olarak niteledi.",
+      "scopeTr": "Niteleme belirli karşılaşmadaki fiile yöneliktir.",
+      "predicate": {
+        "id": "s010_81_identify",
+        "labelTr": "Mûsâ karşı tarafın ortaya koyduğu şeyi sihir olarak niteledi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "10:81",
+          "patternAr": "فَلَمَّآ أَلْقَوْا۟",
+          "labelTr": "Sihirbazların ortaya koyması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:80"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-81-nullify",
+      "verseId": "10:81",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ سَيُبْطِلُهُۥٓ",
+      "statementTr": "Mûsâ, Allah’ın ortaya konan sihri boşa çıkaracağını bildirdi.",
+      "scopeTr": "Zamir bir önceki sihir ifadesine döner; mekanizma veya zaman verilmez.",
+      "predicate": {
+        "id": "s010_81_nullify",
+        "labelTr": "Mûsâ, Allah’ın ortaya konan sihri boşa çıkaracağını bildirdi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s010-81-corruption",
+      "verseId": "10:81",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ لَا يُصْلِحُ عَمَلَ ٱلْمُفْسِدِينَ",
+      "statementTr": "Mûsâ, Allah'ın bozguncuların işini düzeltmeyeceğini söyledi.",
+      "scopeTr": "İlke anlatıdaki bozgunculukla ilişkilidir; her dünyevî başarıyı ölçmez.",
+      "predicate": {
+        "id": "s010_81_corruption",
+        "labelTr": "Mûsâ, Allah'ın bozguncuların işini düzeltmeyeceğini söyledi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s010-82-truth",
+      "verseId": "10:82",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَيُحِقُّ ٱللَّهُ ٱلْحَقَّ بِكَلِمَٰتِهِۦ وَلَوْ كَرِهَ ٱلْمُجْرِمُونَ",
+      "statementTr": "Suçlular hoşlanmasa da Allah hakkı kelimeleriyle gerçekleştirir.",
+      "scopeTr": "81–82 söz akışı Mûsâ'nın beyanı olarak okunur; kelimelerin mahiyeti ayrıca açıklanmalıdır.",
+      "predicate": {
+        "id": "s010_82_truth",
+        "labelTr": "Suçlular hoşlanmasa da Allah hakkı kelimeleriyle gerçekleştirir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "10:82",
+          "patternAr": "وَلَوْ كَرِهَ ٱلْمُجْرِمُونَ",
+          "labelTr": "Suçlular hoşlanmasa bile (ödünsüzlük)"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:81"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/75?kaynak=1"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s010-83-few",
+      "verseId": "10:83",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَمَآ ءَامَنَ لِمُوسَىٰٓ إِلَّا ذُرِّيَّةٌ مِّن قَوْمِهِۦ عَلَىٰ خَوْفٍ مِّن فِرْعَوْنَ وَمَلَإِي۟هِمْ أَن يَفْتِنَهُمْ",
+      "statementTr": "Mûsâ'ya yalnız kavminden bir zürriyet, Firavun ve ileri gelenlerden baskı korkusu içinde iman etti.",
+      "scopeTr": "Kavmihi ve meleihim zamirleri ile zürriyetin kapsamı ihtilaflıdır; kesin etnik veya yaş grubu belirlenmez.",
+      "predicate": {
+        "id": "s010_83_few",
+        "labelTr": "Mûsâ'ya yalnız kavminden bir zürriyet, Firavun ve ileri gelenlerden baskı korkusu içinde iman etti."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_exception",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "10:83",
+          "patternAr": "إِلَّا ذُرِّيَّةٌ مِّن قَوْمِهِۦ",
+          "labelTr": "İman eden zürriyet istisnası"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-83-excess",
+      "verseId": "10:83",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَإِنَّ فِرْعَوْنَ لَعَالٍ فِى ٱلْأَرْضِ وَإِنَّهُۥ لَمِنَ ٱلْمُسْرِفِينَ",
+      "statementTr": "Firavun yeryüzünde üstünlük taslayan ve sınırı aşan biri olarak nitelenir.",
+      "scopeTr": "Kıssadaki hükümdar hakkında niteleme; bütün yöneticilere otomatik uygulanmaz.",
+      "predicate": {
+        "id": "s010_83_excess",
+        "labelTr": "Firavun yeryüzünde üstünlük taslayan ve sınırı aşan biri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s010-84-trust",
+      "verseId": "10:84",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِن كُنتُمْ ءَامَنتُم بِٱللَّهِ فَعَلَيْهِ تَوَكَّلُوٓا۟ إِن كُنتُم مُّسْلِمِينَ",
+      "statementTr": "Mûsâ, iman etmiş ve teslim olmuş kavmine Allah'a tevekkül etmelerini söyledi.",
+      "scopeTr": "İki şartın hitaptaki teşvik işlevi korunur; tedbir almayı terk etme emri değildir.",
+      "predicate": {
+        "id": "s010_84_trust",
+        "labelTr": "Mûsâ, iman etmiş ve teslim olmuş kavmine Allah'a tevekkül etmelerini söyledi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_command",
+      "conditions": [
+        {
+          "verseId": "10:84",
+          "patternAr": "إِن كُنتُمْ ءَامَنتُم بِٱللَّهِ",
+          "labelTr": "Allah'a iman etmiş olmak"
+        },
+        {
+          "verseId": "10:84",
+          "patternAr": "إِن كُنتُم مُّسْلِمِينَ",
+          "labelTr": "Teslim olmuş olmak"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:83"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1448/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-85-trust-response",
+      "verseId": "10:85",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "عَلَى ٱللَّهِ تَوَكَّلْنَا",
+      "statementTr": "Muhataplar yalnız Allah'a güvenip dayandıklarını bildirdiler.",
+      "scopeTr": "Bu onların beyanıdır; bütün sonraki fiilleri hakkında otomatik hüküm değildir.",
+      "predicate": {
+        "id": "s010_85_trust_response",
+        "labelTr": "Muhataplar yalnız Allah'a güvenip dayandıklarını bildirdiler."
+      },
+      "speaker": {
+        "id": "s010_moses_believers",
+        "labelTr": "Mûsâ'nın çağrısına karşılık verenler"
+      },
+      "polarity": "positive",
+      "modality": "reported_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:84"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1448/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-85-trial",
+      "verseId": "10:85",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّٰلِمِينَ",
+      "statementTr": "Muhataplar zalim topluluk için fitne konusu yapılmamalarını dilediler.",
+      "scopeTr": "Fitne ifadesinin sınanma, baskı ve karşı taraf açısından anlamı açık tutulur.",
+      "predicate": {
+        "id": "s010_85_trial",
+        "labelTr": "Muhataplar zalim topluluk için fitne konusu yapılmamalarını dilediler."
+      },
+      "speaker": {
+        "id": "s010_moses_believers",
+        "labelTr": "Mûsâ'nın çağrısına karşılık verenler"
+      },
+      "polarity": "negative",
+      "modality": "reported_prayer",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:84"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1448/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-86-rescue-prayer",
+      "verseId": "10:86",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+      "statementTr": "Muhataplar Allah'ın rahmetiyle inkârcı topluluktan kurtarılmayı dilediler.",
+      "scopeTr": "Belirli baskı bağlamında duadır; güncel topluluklara yönelik zarar çağrısı değildir.",
+      "predicate": {
+        "id": "s010_86_rescue_prayer",
+        "labelTr": "Muhataplar Allah'ın rahmetiyle inkârcı topluluktan kurtarılmayı dilediler."
+      },
+      "speaker": {
+        "id": "s010_moses_believers",
+        "labelTr": "Mûsâ'nın çağrısına karşılık verenler"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:85"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1448/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-87-houses",
+      "verseId": "10:87",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "أَن تَبَوَّءَا لِقَوْمِكُمَا بِمِصْرَ بُيُوتًا",
+      "statementTr": "Mûsâ ve kardeşine kavimleri için Mısır'da evler hazırlamaları vahyedildi.",
+      "scopeTr": "İkil hitap iki elçiye, yer Mısır'a aittir; evlerin ayrıntılı düzeni belirtilmez.",
+      "predicate": {
+        "id": "s010_87_houses",
+        "labelTr": "Mûsâ ve kardeşine kavimleri için Mısır'da evler hazırlamaları vahyedildi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-87-qibla",
+      "verseId": "10:87",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَٱجْعَلُوا۟ بُيُوتَكُمْ قِبْلَةً",
+      "statementTr": "Evlerin kıble kılınması istendi.",
+      "scopeTr": "Kıble ifadesinin ibadet mekânı veya yönüyle ilgili yorumları açık; evrensel yeni kıble tayini değil.",
+      "predicate": {
+        "id": "s010_87_qibla",
+        "labelTr": "Evlerin kıble kılınması istendi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-87-prayer",
+      "verseId": "10:87",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ",
+      "statementTr": "Çoğul muhataplardan namazı ikame etmeleri istendi.",
+      "scopeTr": "Çoğul hitap önceki ikil ev hazırlama buyruğundan ayrılır.",
+      "predicate": {
+        "id": "s010_87_prayer",
+        "labelTr": "Çoğul muhataplardan namazı ikame etmeleri istendi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-87-good-news",
+      "verseId": "10:87",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَبَشِّرِ ٱلْمُؤْمِنِينَ",
+      "statementTr": "Müminlere müjde verilmesi istendi.",
+      "scopeTr": "Tekil hitabın muhatabı bağlamda Mûsâ olarak okunur; müjdenin ayrıntısı burada verilmez.",
+      "predicate": {
+        "id": "s010_87_good_news",
+        "labelTr": "Müminlere müjde verilmesi istendi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-88-wealth",
+      "verseId": "10:88",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "رَبَّنَآ إِنَّكَ ءَاتَيْتَ فِرْعَوْنَ وَمَلَأَهُۥ زِينَةً وَأَمْوَٰلًا فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+      "statementTr": "Mûsâ duasında Firavun ve ileri gelenlerine dünya ziyneti ve mal verildiğini dile getirdi.",
+      "scopeTr": "Servetin verilmesi, sahibinden razı olunduğuna delil olarak sunulmaz.",
+      "predicate": {
+        "id": "s010_88_wealth",
+        "labelTr": "Mûsâ duasında Firavun ve ileri gelenlerine dünya ziyneti ve mal verildiğini dile getirdi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:88",
+          "10:75"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-88-mislead",
+      "verseId": "10:88",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "رَبَّنَا لِيُضِلُّوا۟ عَن سَبِيلِكَ",
+      "statementTr": "Mûsâ duasında servet ile Allah'ın yolundan saptırma arasındaki sorunu dile getirir.",
+      "scopeTr": "Lâmın soru, amaç ve sonuç yorumları ayrıdır; Allah'ın mutlak biçimde sapmayı amaçladığı çıkarılmaz.",
+      "predicate": {
+        "id": "s010_88_mislead",
+        "labelTr": "Mûsâ duasında servet ile Allah'ın yolundan saptırma arasındaki sorunu dile getirir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "unmarked",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:88"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-88-loss",
+      "verseId": "10:88",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "رَبَّنَا ٱطْمِسْ عَلَىٰٓ أَمْوَٰلِهِمْ وَٱشْدُدْ عَلَىٰ قُلُوبِهِمْ",
+      "statementTr": "Mûsâ onların mallarının silinmesini ve kalplerine sıkıntı verilmesini diledi.",
+      "scopeTr": "Şedd ifadesinin sertleştirme/sıkıntı yorumları vardır; genel beddua buyruğu değil.",
+      "predicate": {
+        "id": "s010_88_loss",
+        "labelTr": "Mûsâ onların mallarının silinmesini ve kalplerine sıkıntı verilmesini diledi."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-88-until",
+      "verseId": "10:88",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَلَا يُؤْمِنُوا۟ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+      "statementTr": "Duanın devamında elemli azabı görünceye kadar iman etmeme ifadesi yer alır.",
+      "scopeTr": "Fe bağlacının sonuç veya aksi takdirde anlamı ihtilaflıdır; kesin amaç ataması yapılmaz.",
+      "predicate": {
+        "id": "s010_88_until",
+        "labelTr": "Duanın devamında elemli azabı görünceye kadar iman etmeme ifadesi yer alır."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ"
+      },
+      "polarity": "negative",
+      "modality": "quoted_assertion",
+      "conditions": [
+        {
+          "verseId": "10:88",
+          "patternAr": "حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+          "labelTr": "Elemli azabı görme sınırı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-89-answered",
+      "verseId": "10:89",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "قَدْ أُجِيبَت دَّعْوَتُكُمَا",
+      "statementTr": "Allah iki elçinin duasının kabul edildiğini bildirdi.",
+      "scopeTr": "İkil zamir iki elçiyi gösterir; Hârûn'un katılım şekli açık değildir.",
+      "predicate": {
+        "id": "s010_89_answered",
+        "labelTr": "Allah iki elçinin duasının kabul edildiğini bildirdi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:88"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:89",
+          "10:88"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-89-steadfast",
+      "verseId": "10:89",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَٱسْتَقِيمَا",
+      "statementTr": "İki elçiden doğru yolda sebat etmeleri istendi.",
+      "scopeTr": "Duanın kabulü görev ve sebatı ortadan kaldırmaz.",
+      "predicate": {
+        "id": "s010_89_steadfast",
+        "labelTr": "İki elçiden doğru yolda sebat etmeleri istendi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:88"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-89-avoid",
+      "verseId": "10:89",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَا تَتَّبِعَآنِّ سَبِيلَ ٱلَّذِينَ لَا يَعْلَمُونَ",
+      "statementTr": "İki elçinin bilmeyenlerin yoluna uymamaları istendi.",
+      "scopeTr": "Belirli ikil hitap; bilgisizlik iddiasıyla başkalarını mahkûm etme yetkisi değil.",
+      "predicate": {
+        "id": "s010_89_avoid",
+        "labelTr": "İki elçinin bilmeyenlerin yoluna uymamaları istendi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1452/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-90-crossing",
+      "verseId": "10:90",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ",
+      "statementTr": "Allah İsrailoğullarını denizden geçirdi.",
+      "scopeTr": "Kıssadaki kurtuluş anlatımı; belirli coğrafya ve fizik mekanizması tanımlanmaz.",
+      "predicate": {
+        "id": "s010_90_crossing",
+        "labelTr": "Allah İsrailoğullarını denizden geçirdi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:90"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-90-pursuit",
+      "verseId": "10:90",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَأَتْبَعَهُمْ فِرْعَوْنُ وَجُنُودُهُۥ بَغْيًا وَعَدْوًا",
+      "statementTr": "Firavun ve askerleri İsrailoğullarının ardından zulüm ve saldırganlıkla gittiler.",
+      "scopeTr": "Takip fiili ve ahlâkî nitelemesi kıssanın failine aittir.",
+      "predicate": {
+        "id": "s010_90_pursuit",
+        "labelTr": "Firavun ve askerleri İsrailoğullarının ardından zulüm ve saldırganlıkla gittiler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "pharaoh",
+        "labelTr": "Firavun ve askerleri",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s010-90-submission-claim",
+      "verseId": "10:90",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَأَنَا۠ مِنَ ٱلْمُسْلِمِينَ",
+      "statementTr": "Firavun kendisini teslim olanlardan biri diye beyan etti.",
+      "scopeTr": "Aktarılan öz niteleme kabul hükmü değildir; 91'in cevabı ayrı korunur.",
+      "predicate": {
+        "id": "s010_90_submission_claim",
+        "labelTr": "Firavun kendisini teslim olanlardan biri diye beyan etti."
+      },
+      "speaker": {
+        "id": "pharaoh",
+        "labelTr": "Firavun"
+      },
+      "polarity": "positive",
+      "modality": "reported_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:91"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-92-heedless",
+      "verseId": "10:92",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ عَنْ ءَايَٰتِنَا لَغَٰفِلُونَ",
+      "statementTr": "İnsanların çoğunun değil, birçoğunun ilâhî ayetlerden gafil olduğu bildirilir.",
+      "scopeTr": "Kesir ifadesi kesin oran ve herkes hakkında hüküm değildir.",
+      "predicate": {
+        "id": "s010_92_heedless",
+        "labelTr": "İnsanların çoğunun değil, birçoğunun ilâhî ayetlerden gafil olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-93-settle",
+      "verseId": "10:93",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَقَدْ بَوَّأْنَا بَنِىٓ إِسْرَٰٓءِيلَ مُبَوَّأَ صِدْقٍ",
+      "statementTr": "Allah İsrailoğullarını iyi bir yerleşim yerine yerleştirdi.",
+      "scopeTr": "Yerleşim yeri burada isimlendirilmez.",
+      "predicate": {
+        "id": "s010_93_settle",
+        "labelTr": "Allah İsrailoğullarını iyi bir yerleşim yerine yerleştirdi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:93"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-93-provision",
+      "verseId": "10:93",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ",
+      "statementTr": "İsrailoğullarına temiz nimetlerden rızık verildi.",
+      "scopeTr": "Önceki topluluğa yönelik nimet anlatımıdır.",
+      "predicate": {
+        "id": "s010_93_provision",
+        "labelTr": "İsrailoğullarına temiz nimetlerden rızık verildi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:93"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-93-dispute",
+      "verseId": "10:93",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَمَا ٱخْتَلَفُوا۟ حَتَّىٰ جَآءَهُمُ ٱلْعِلْمُ",
+      "statementTr": "İlim gelinceye kadar ayrılığa düşmedikleri bildirilir.",
+      "scopeTr": "Zaman sırası, ilmin tek başına ayrılığın nedeni olduğu anlamına gelmez.",
+      "predicate": {
+        "id": "s010_93_dispute",
+        "labelTr": "İlim gelinceye kadar ayrılığa düşmedikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "conditions": [
+        {
+          "verseId": "10:93",
+          "patternAr": "حَتَّىٰ جَآءَهُمُ ٱلْعِلْمُ",
+          "labelTr": "İlmin gelmesine kadar"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-93-judgment",
+      "verseId": "10:93",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ يَقْضِى بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ فِيمَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ",
+      "statementTr": "Rab, ayrılığa düştükleri konularda kıyamet günü aralarında hükmedecektir.",
+      "scopeTr": "Nihai hüküm Allah'a aittir; güncel grupların akıbeti belirlenmez.",
+      "predicate": {
+        "id": "s010_93_judgment",
+        "labelTr": "Rab, ayrılığa düştükleri konularda kıyamet günü aralarında hükmedecektir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1454/90-93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:93"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-94-ask",
+      "verseId": "10:94",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَإِن كُنتَ فِى شَكٍّ مِّمَّآ أَنزَلْنَآ إِلَيْكَ فَسْـَٔلِ ٱلَّذِينَ يَقْرَءُونَ ٱلْكِتَٰبَ مِن قَبْلِكَ",
+      "statementTr": "İndirilenden şüphe halinde önceden kitabı okuyanlara sorması istenir.",
+      "scopeTr": "Şartlı hitap peygamberin fiilen şüphe ettiğini kanıtlamaz; sorunun konusu önceki vahiy bağlamıdır.",
+      "predicate": {
+        "id": "s010_94_ask",
+        "labelTr": "İndirilenden şüphe halinde önceden kitabı okuyanlara sorması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "conditions": [
+        {
+          "verseId": "10:94",
+          "patternAr": "فَإِن كُنتَ فِى شَكٍّ مِّمَّآ أَنزَلْنَآ إِلَيْكَ",
+          "labelTr": "İndirilen hakkında şüphe bulunması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-94-truth",
+      "verseId": "10:94",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "لَقَدْ جَآءَكَ ٱلْحَقُّ مِن رَّبِّكَ",
+      "statementTr": "Muhataba Rabbinden hakkın geldiği kesin bir ifadeyle bildirilir.",
+      "scopeTr": "Bu bildirim, önceki şartlı soru ile karıştırılmaz.",
+      "predicate": {
+        "id": "s010_94_truth",
+        "labelTr": "Muhataba Rabbinden hakkın geldiği kesin bir ifadeyle bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-94-no-doubt",
+      "verseId": "10:94",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَلَا تَكُونَنَّ مِنَ ٱلْمُمْتَرِينَ",
+      "statementTr": "Muhatap şüpheye düşenlerden olmamaya çağrılır.",
+      "scopeTr": "Hitap ve retorik amaç, fiilî şüphe isnadı değildir.",
+      "predicate": {
+        "id": "s010_94_no_doubt",
+        "labelTr": "Muhatap şüpheye düşenlerden olmamaya çağrılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-95-denial",
+      "verseId": "10:95",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَا تَكُونَنَّ مِنَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِ ٱللَّهِ فَتَكُونَ مِنَ ٱلْخَٰسِرِينَ",
+      "statementTr": "Allah'ın ayetlerini yalanlayanlardan olmaması, aksi halde kayba düşeceği uyarısı yapılır.",
+      "scopeTr": "Uyarı muhatabın yalanlamış olduğunu söylemez.",
+      "predicate": {
+        "id": "s010_95_denial",
+        "labelTr": "Allah'ın ayetlerini yalanlayanlardan olmaması, aksi halde kayba düşeceği uyarısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "10:95",
+          "patternAr": "فَتَكُونَ مِنَ ٱلْخَٰسِرِينَ",
+          "labelTr": "Yalanlama halinde kaybedenlerden olma"
+        }
+      ],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-96-word",
+      "verseId": "10:96",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِنَّ ٱلَّذِينَ حَقَّتْ عَلَيْهِمْ كَلِمَتُ رَبِّكَ لَا يُؤْمِنُونَ",
+      "statementTr": "Rabbin sözü haklarında sabit olmuş kimselerin iman etmeyeceği bildirilir.",
+      "scopeTr": "Nitelemenin hangi kişilere uygulanacağını insanlar belirleyemez; 97 sınırı tamamlar.",
+      "predicate": {
+        "id": "s010_96_word",
+        "labelTr": "Rabbin sözü haklarında sabit olmuş kimselerin iman etmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:97"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-97-signs",
+      "verseId": "10:97",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَوْ جَآءَتْهُمْ كُلُّ ءَايَةٍ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+      "statementTr": "Önceki ayette anılan kimselere bütün ayetler gelse de elemli azabı görünceye kadar iman etmezler.",
+      "scopeTr": "96'daki gruba bağlı devam cümlesidir; tüm inanmayanları kapsamaz.",
+      "predicate": {
+        "id": "s010_97_signs",
+        "labelTr": "Önceki ayette anılan kimselere bütün ayetler gelse de elemli azabı görünceye kadar iman etmezler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "conditions": [
+        {
+          "verseId": "10:97",
+          "patternAr": "وَلَوْ جَآءَتْهُمْ كُلُّ ءَايَةٍ",
+          "labelTr": "Bütün ayetler gelmiş olsa bile"
+        },
+        {
+          "verseId": "10:97",
+          "patternAr": "حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+          "labelTr": "Elemli azabı görmeye kadar"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "10:96"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-98-exception",
+      "verseId": "10:98",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَلَوْلَا كَانَتْ قَرْيَةٌ ءَامَنَتْ فَنَفَعَهَآ إِيمَٰنُهَآ إِلَّا قَوْمَ يُونُسَ",
+      "statementTr": "İmanın yarar sağladığı belde örneği olarak Yûnus kavmi istisna edilir.",
+      "scopeTr": "İstisna kıssaların helâk bağlamındadır; bütün iman eden diğer insanların yararı reddedilmez.",
+      "predicate": {
+        "id": "s010_98_exception",
+        "labelTr": "İmanın yarar sağladığı belde örneği olarak Yûnus kavmi istisna edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_exception",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "10:98",
+          "patternAr": "إِلَّا قَوْمَ يُونُسَ",
+          "labelTr": "Yûnus kavmi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1462/98-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-98-relief",
+      "verseId": "10:98",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "لَمَّآ ءَامَنُوا۟ كَشَفْنَا عَنْهُمْ عَذَابَ ٱلْخِزْىِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+      "statementTr": "Yûnus kavmi iman edince dünya hayatındaki zillet azabı onlardan kaldırıldı.",
+      "scopeTr": "Kaldırılan azap dünya hayatıyla sınırlanır; ahiret hakkında toplu hüküm değil.",
+      "predicate": {
+        "id": "s010_98_relief",
+        "labelTr": "Yûnus kavmi iman edince dünya hayatındaki zillet azabı onlardan kaldırıldı."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "10:98",
+          "patternAr": "لَمَّآ ءَامَنُوا۟",
+          "labelTr": "Kavmin iman etmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1462/98-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:98"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-98-term",
+      "verseId": "10:98",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَمَتَّعْنَٰهُمْ إِلَىٰ حِينٍ",
+      "statementTr": "Yûnus kavminin belirli bir süre yararlanmasına imkân verildi.",
+      "scopeTr": "Sürenin uzunluğu açıklanmaz; sınırsız dünya güvencesi değildir.",
+      "predicate": {
+        "id": "s010_98_term",
+        "labelTr": "Yûnus kavminin belirli bir süre yararlanmasına imkân verildi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1462/98-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:98"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-99-will",
+      "verseId": "10:99",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَوْ شَآءَ رَبُّكَ لَـَٔامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا",
+      "statementTr": "Rab dileseydi yeryüzündekilerin tamamı birlikte iman ederdi.",
+      "scopeTr": "Karşı-olgusal ifade insanın mevcut tercihini yok sayan bir bildirim değildir.",
+      "predicate": {
+        "id": "s010_99_will",
+        "labelTr": "Rab dileseydi yeryüzündekilerin tamamı birlikte iman ederdi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_assertion",
+      "conditions": [
+        {
+          "verseId": "10:99",
+          "patternAr": "وَلَوْ شَآءَ رَبُّكَ",
+          "labelTr": "Rabbin dilemesi faraziyesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:99"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-100-permission",
+      "verseId": "10:100",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَمَا كَانَ لِنَفْسٍ أَن تُؤْمِنَ إِلَّا بِإِذْنِ ٱللَّهِ",
+      "statementTr": "Hiçbir nefis Allah'ın izni dışında iman edemez.",
+      "scopeTr": "İzin şartı insan tercihini veya sorumluluğunu iptal ettiği anlamına geçirilmez.",
+      "predicate": {
+        "id": "s010_100_permission",
+        "labelTr": "Hiçbir nefis Allah'ın izni dışında iman edemez."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "qualified_exception",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "10:100",
+          "patternAr": "إِلَّا بِإِذْنِ ٱللَّهِ",
+          "labelTr": "Allah'ın izni"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-100-reason",
+      "verseId": "10:100",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَيَجْعَلُ ٱلرِّجْسَ عَلَى ٱلَّذِينَ لَا يَعْقِلُونَ",
+      "statementTr": "Allah akıllarını kullanmayanlar üzerine rics kılar.",
+      "scopeTr": "Ricsin yorumu ve ilâhî izinle insan sorumluluğunun ilişkisi açık tutulur.",
+      "predicate": {
+        "id": "s010_100_reason",
+        "labelTr": "Allah akıllarını kullanmayanlar üzerine rics kılar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:100"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-101-observe",
+      "verseId": "10:101",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "ٱنظُرُوا۟ مَاذَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "statementTr": "İnsanlara göklerde ve yerde olanlara bakmaları söylenir.",
+      "scopeTr": "Gözlem çağrısı belirli bir modern bilim teorisi veya yöntemini adlandırmaz.",
+      "predicate": {
+        "id": "s010_101_observe",
+        "labelTr": "İnsanlara göklerde ve yerde olanlara bakmaları söylenir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-101-no-benefit",
+      "verseId": "10:101",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَمَا تُغْنِى ٱلْـَٔايَٰتُ وَٱلنُّذُرُ عَن قَوْمٍ لَّا يُؤْمِنُونَ",
+      "statementTr": "İnanmayan bir topluluğa ayetlerin ve uyarıların yarar sağlamadığı bildirilir.",
+      "scopeTr": "Bağlam direnç içindeki muhataplardır; her inanmayanın değişmeyeceği hükmü değildir.",
+      "predicate": {
+        "id": "s010_101_no_benefit",
+        "labelTr": "İnanmayan bir topluluğa ayetlerin ve uyarıların yarar sağlamadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-102-days",
+      "verseId": "10:102",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَهَلْ يَنتَظِرُونَ إِلَّا مِثْلَ أَيَّامِ ٱلَّذِينَ خَلَوْا۟ مِن قَبْلِهِمْ",
+      "statementTr": "Muhatapların önceki toplumların günlerinin benzerini bekleyip beklemedikleri sorgulanır.",
+      "scopeTr": "Soru uyarı niteliğindedir; tarih veya yeni cezalandırma yetkisi vermez.",
+      "predicate": {
+        "id": "s010_102_days",
+        "labelTr": "Muhatapların önceki toplumların günlerinin benzerini bekleyip beklemedikleri sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-102-wait",
+      "verseId": "10:102",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَٱنتَظِرُوٓا۟ إِنِّى مَعَكُم مِّنَ ٱلْمُنتَظِرِينَ",
+      "statementTr": "Elçiye, beklemelerini ve kendisinin de bekleyenlerden olduğunu söylemesi emredilir.",
+      "scopeTr": "Bekleyişin tarihi verilmez; önceki kıssalarla bağlı uyarıdır.",
+      "predicate": {
+        "id": "s010_102_wait",
+        "labelTr": "Elçiye, beklemelerini ve kendisinin de bekleyenlerden olduğunu söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-103-save",
+      "verseId": "10:103",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "ثُمَّ نُنَجِّى رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟",
+      "statementTr": "Allah elçilerini ve iman edenleri kurtaracağını bildirir.",
+      "scopeTr": "Önceki toplumların akıbeti bağlamında vaat; her dünyevî sıkıntıdan muafiyet değil.",
+      "predicate": {
+        "id": "s010_103_save",
+        "labelTr": "Allah elçilerini ve iman edenleri kurtaracağını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:103"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-103-right",
+      "verseId": "10:103",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "كَذَٰلِكَ حَقًّا عَلَيْنَا نُنجِ ٱلْمُؤْمِنِينَ",
+      "statementTr": "Müminleri kurtarmanın Allah tarafından üstlenilen bir hak olduğu bildirilir.",
+      "scopeTr": "Hak ifadesi ilâhî vaat anlatımıdır; dışarıdan dayatılmış bir yükümlülük değildir.",
+      "predicate": {
+        "id": "s010_103_right",
+        "labelTr": "Müminleri kurtarmanın Allah tarafından üstlenilen bir hak olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1463/99-103-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:103"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-104-not-worship",
+      "verseId": "10:104",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "إِن كُنتُمْ فِى شَكٍّ مِّن دِينِى فَلَآ أَعْبُدُ ٱلَّذِينَ تَعْبُدُونَ مِن دُونِ ٱللَّهِ",
+      "statementTr": "Elçiye dininden kuşkulananlara onların Allah dışında taptıklarına tapmadığını bildirmesi söylenir.",
+      "scopeTr": "Şart muhatapların kuşkusudur; elçinin ibadetinin şarta bağlı olduğu anlamına gelmez.",
+      "predicate": {
+        "id": "s010_104_not_worship",
+        "labelTr": "Elçiye dininden kuşkulananlara onların Allah dışında taptıklarına tapmadığını bildirmesi söylenir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "commanded_declaration",
+      "conditions": [
+        {
+          "verseId": "10:104",
+          "patternAr": "إِن كُنتُمْ فِى شَكٍّ مِّن دِينِى",
+          "labelTr": "Muhatapların elçinin dininden kuşkulanması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-104-worship",
+      "verseId": "10:104",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَٰكِنْ أَعْبُدُ ٱللَّهَ ٱلَّذِى يَتَوَفَّىٰكُمْ",
+      "statementTr": "Elçi kendilerini vefat ettiren Allah'a kulluk ettiğini bildirir.",
+      "scopeTr": "Karşıtlık önceki tapınma reddiyle birlikte okunur.",
+      "predicate": {
+        "id": "s010_104_worship",
+        "labelTr": "Elçi kendilerini vefat ettiren Allah'a kulluk ettiğini bildirir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-104-believers",
+      "verseId": "10:104",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَأُمِرْتُ أَنْ أَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+      "statementTr": "Elçi müminlerden olmakla emrolunduğunu bildirir.",
+      "scopeTr": "Aktarılan yükümlülük kendi muhataplığına aittir.",
+      "predicate": {
+        "id": "s010_104_believers",
+        "labelTr": "Elçi müminlerden olmakla emrolunduğunu bildirir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-105-hanif",
+      "verseId": "10:105",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَأَنْ أَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا",
+      "statementTr": "Yüzün hanîf olarak dine yöneltilmesi emredilir.",
+      "scopeTr": "Hanîf yöneliş tevhid bağlamındadır; terimin bütün anlamları burada tüketilmez.",
+      "predicate": {
+        "id": "s010_105_hanif",
+        "labelTr": "Yüzün hanîf olarak dine yöneltilmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-105-avoid-shirk",
+      "verseId": "10:105",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَا تَكُونَنَّ مِنَ ٱلْمُشْرِكِينَ",
+      "statementTr": "Müşriklerden olmama buyruğu verilir.",
+      "scopeTr": "Tekil hitap; muhatabın geçmişte şirk koştuğunu bildirmez.",
+      "predicate": {
+        "id": "s010_105_avoid_shirk",
+        "labelTr": "Müşriklerden olmama buyruğu verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-106-no-call",
+      "verseId": "10:106",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَلَا تَدْعُ مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُكَ وَلَا يَضُرُّكَ",
+      "statementTr": "Allah dışında yarar veya zarar veremeyen şeylere yakarılmaması istenir.",
+      "scopeTr": "İbadet ve ilâhlık bağlamı korunur; insanlar arası meşru yardım reddedilmez.",
+      "predicate": {
+        "id": "s010_106_no_call",
+        "labelTr": "Allah dışında yarar veya zarar veremeyen şeylere yakarılmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-106-wrong",
+      "verseId": "10:106",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَإِن فَعَلْتَ فَإِنَّكَ إِذًا مِّنَ ٱلظَّٰلِمِينَ",
+      "statementTr": "Böyle yapılırsa zalimlerden olunacağı bildirilir.",
+      "scopeTr": "Şart önceki yakarış yasağına döner; fiilin gerçekleştiği iddia edilmez.",
+      "predicate": {
+        "id": "s010_106_wrong",
+        "labelTr": "Böyle yapılırsa zalimlerden olunacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "conditions": [
+        {
+          "verseId": "10:106",
+          "patternAr": "فَإِن فَعَلْتَ",
+          "labelTr": "Yasaklanan yakarışın yapılması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-107-harm",
+      "verseId": "10:107",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ",
+      "statementTr": "Allah bir zarar dokundurursa onu O'ndan başka giderecek olmadığı bildirilir.",
+      "scopeTr": "İlâhî kudret bağlamıdır; tıbbi veya başka meşru sebepleri terk etme hükmü değildir.",
+      "predicate": {
+        "id": "s010_107_harm",
+        "labelTr": "Allah bir zarar dokundurursa onu O'ndan başka giderecek olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "10:107",
+          "patternAr": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ",
+          "labelTr": "Allah'ın zarar dokundurması"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "10:107",
+          "patternAr": "إِلَّا هُوَ",
+          "labelTr": "Allah dışında giderici olmaması"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s010-107-good",
+      "verseId": "10:107",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَإِن يُرِدْكَ بِخَيْرٍ فَلَا رَآدَّ لِفَضْلِهِۦ",
+      "statementTr": "Allah hayır dilerse O'nun lütfunu geri çevirecek kimse yoktur.",
+      "scopeTr": "Hayrın biçimi, zamanı ve dünyevî ölçüsü belirlenmez.",
+      "predicate": {
+        "id": "s010_107_good",
+        "labelTr": "Allah hayır dilerse O'nun lütfunu geri çevirecek kimse yoktur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "10:107",
+          "patternAr": "وَإِن يُرِدْكَ بِخَيْرٍ",
+          "labelTr": "Allah'ın hayır dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:107"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-107-will",
+      "verseId": "10:107",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ",
+      "statementTr": "Allah lütfunu kullarından dilediğine ulaştırır.",
+      "scopeTr": "Dilemenin ayrıntılı mekanizması hakkında yeni çıkarım yapılmaz.",
+      "predicate": {
+        "id": "s010_107_will",
+        "labelTr": "Allah lütfunu kullarından dilediğine ulaştırır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:107"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-107-mercy",
+      "verseId": "10:107",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+      "statementTr": "Allah bağışlayıcı ve merhametli olarak nitelenir.",
+      "scopeTr": "İlâhî niteleme tek başına belirli kişinin bağışlandığını garanti etmez.",
+      "predicate": {
+        "id": "s010_107_mercy",
+        "labelTr": "Allah bağışlayıcı ve merhametli olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:107"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    },
+    {
+      "id": "s010-108-truth",
+      "verseId": "10:108",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "قَدْ جَآءَكُمُ ٱلْحَقُّ مِن رَّبِّكُمْ",
+      "statementTr": "İnsanlara Rablerinden hakkın geldiği bildirilir.",
+      "scopeTr": "Elçiye söyletilen bildirim, insanların farklı karşılıklarından ayrıdır.",
+      "predicate": {
+        "id": "s010_108_truth",
+        "labelTr": "İnsanlara Rablerinden hakkın geldiği bildirilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-108-guide",
+      "verseId": "10:108",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "فَمَنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ",
+      "statementTr": "Doğru yolu tutan bunu kendi lehine yapar.",
+      "scopeTr": "Şart ve hasr korunur; hidayetin başkalarına hiç yararı olmadığı sonucu çıkmaz.",
+      "predicate": {
+        "id": "s010_108_guide",
+        "labelTr": "Doğru yolu tutan bunu kendi lehine yapar."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "10:108",
+          "patternAr": "فَمَنِ ٱهْتَدَىٰ",
+          "labelTr": "Doğru yolu tutma"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-108-stray",
+      "verseId": "10:108",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا",
+      "statementTr": "Sapan kişi kendi aleyhine sapar.",
+      "scopeTr": "Şart kişisel sorumluluğu belirtir; toplumsal etkileri yok saymaz.",
+      "predicate": {
+        "id": "s010_108_stray",
+        "labelTr": "Sapan kişi kendi aleyhine sapar."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "10:108",
+          "patternAr": "وَمَن ضَلَّ",
+          "labelTr": "Sapma"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-108-not-agent",
+      "verseId": "10:108",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَمَآ أَنَا۠ عَلَيْكُم بِوَكِيلٍ",
+      "statementTr": "Elçi insanların üzerinde vekil olmadığını bildirir.",
+      "scopeTr": "Tebliğ görevini değil, muhatap adına karar verme sorumluluğunu sınırlar.",
+      "predicate": {
+        "id": "s010_108_not_agent",
+        "labelTr": "Elçi insanların üzerinde vekil olmadığını bildirir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed'e söyletilen söz"
+      },
+      "polarity": "negative",
+      "modality": "commanded_declaration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-109-follow",
+      "verseId": "10:109",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَٱتَّبِعْ مَا يُوحَىٰٓ إِلَيْكَ",
+      "statementTr": "Elçiden kendisine vahyedilene uyması istenir.",
+      "scopeTr": "Vahyin kapsamı ve hitap belirgindir; yeni vahiy iddiası üretilmez.",
+      "predicate": {
+        "id": "s010_109_follow",
+        "labelTr": "Elçiden kendisine vahyedilene uyması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-109-patience",
+      "verseId": "10:109",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَٱصْبِرْ حَتَّىٰ يَحْكُمَ ٱللَّهُ",
+      "statementTr": "Allah hükmedinceye kadar sabretmesi istenir.",
+      "scopeTr": "Zaman sınırı Allah'ın hükmüdür; güncel ceza veya tarih tayini değildir.",
+      "predicate": {
+        "id": "s010_109_patience",
+        "labelTr": "Allah hükmedinceye kadar sabretmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [
+        {
+          "verseId": "10:109",
+          "patternAr": "حَتَّىٰ يَحْكُمَ ٱللَّهُ",
+          "labelTr": "Allah hükmedinceye kadar"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s010-109-judge",
+      "verseId": "10:109",
+      "familyIds": [
+        "s010-d-moses-choice-revelation"
+      ],
+      "patternAr": "وَهُوَ خَيْرُ ٱلْحَٰكِمِينَ",
+      "statementTr": "Allah hüküm verenlerin en hayırlısı olarak nitelenir.",
+      "scopeTr": "Nihai hükmün niteliği, beşerî yetki hakkında yeni bir düzenleme değildir.",
+      "predicate": {
+        "id": "s010_109_judge",
+        "labelTr": "Allah hüküm verenlerin en hayırlısı olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1471/107-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "10:109"
+        ],
+        "resolutionNoteTr": "Özne seçilen ibare ve yakın anlatı bağlamından çözülür."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "s010-d-r-1",
+      "from": "s010-76-accusation",
+      "to": "s010-77-challenge",
+      "type": "narrative_resolved_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Karşı tarafın sihir nitelemesine Mûsâ doğrudan soru ile karşılık verir.",
+      "contributionTr": "İsnat ve ona verilen itiraz ayrı konuşmacılarda izlenir.",
+      "differenceTr": "76 karşı tarafın iddiası; 77 Mûsâ'nın sorusu.",
+      "scopeTr": "İsnat doğru kabul edilmez ve soru yeni bir suçlama değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-2",
+      "from": "s010-78-power",
+      "to": "s010-79-summon",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "İktidar isnadının ardından Firavun sihirbazların çağrılmasını emreder.",
+      "contributionTr": "Siyasi suçlama ile karşılaşmanın hazırlanması birbirinden ayrılır.",
+      "differenceTr": "78 yüklenen niyet; 79 hükümdarın kendi emri.",
+      "scopeTr": "İsnat ile emir arasında kesin nedensellik kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-3",
+      "from": "s010-77-failure",
+      "to": "s010-81-nullify",
+      "type": "illustrated_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Mûsâ'nın sihirbazların başarıya ulaşmayacağı sözü belirli sihrin boşa çıkarılması bildirimiyle somutlaşır.",
+      "contributionTr": "İlk genel beyanın anlatı içindeki belirli örneği görülür.",
+      "differenceTr": "77 sihirbazlar hakkında beyan; 81 belirli sihir hakkında gelecek bildirimi.",
+      "scopeTr": "Her sihir iddiası hakkında dünyevî başarı veya zaman tahmini yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-4",
+      "from": "s010-81-nullify",
+      "to": "s010-82-truth",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Sihri boşa çıkarma ve hakkı gerçekleştirme kıssanın birbirini tamamlayan iki yönüdür.",
+      "contributionTr": "Olumsuz kılınan fiil ile olumlu gerçekleştirilen hak ayrılır.",
+      "differenceTr": "81 belirli sihrin iptali; 82 hakkın gerçekleştirilmesi.",
+      "scopeTr": "Kelimelerin mahiyeti veya gerçekleştirme tekniği türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-5",
+      "from": "s010-83-few",
+      "to": "s010-84-trust",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Korku içindeki iman anlatımı Mûsâ'nın tevekkül çağrısıyla birlikte okunur.",
+      "contributionTr": "Tevekkül çağrısının somut baskı bağlamı görünür.",
+      "differenceTr": "83 korku ve sınırlı grup; 84 şartlı çağrı.",
+      "scopeTr": "Korku imansızlık delili olarak görülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-6",
+      "from": "s010-84-trust",
+      "to": "s010-85-trust-response",
+      "type": "narrative_resolved_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Mûsâ'nın tevekkül çağrısına muhataplar Allah'a dayandıklarını söyleyerek karşılık verir.",
+      "contributionTr": "Çağrı ile ona verilen açık cevap ayırt edilir.",
+      "differenceTr": "84 şartlı buyruk; 85 topluluğun beyanı.",
+      "scopeTr": "Beyan bütün davranışlarının doğrulanması değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-7",
+      "from": "s010-85-trial",
+      "to": "s010-86-rescue-prayer",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Baskı altında sınanmama isteği rahmetle kurtulma isteğiyle tamamlanır.",
+      "contributionTr": "Korunma talebi ve kurtuluş talebi iki ayrı dua içeriği olarak okunur.",
+      "differenceTr": "85 fitne konusu olmama; 86 kurtarılma.",
+      "scopeTr": "Her iki dua belirli kıssaya bağlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-8",
+      "from": "s010-86-rescue-prayer",
+      "to": "s010-87-houses",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Kurtuluş duasının ardından evler hazırlanması yönündeki vahiy aktarılır.",
+      "contributionTr": "Dua ile somut topluluk düzenlemesinin farklı edimleri görünür.",
+      "differenceTr": "86 topluluğun isteği; 87 iki elçiye vahiy.",
+      "scopeTr": "Ev hazırlama doğrudan kurtuluşun yeterli sebebi ilan edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-9",
+      "from": "s010-88-loss",
+      "to": "s010-89-answered",
+      "type": "narrative_resolved_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Mûsâ'nın duası iki elçinin duasının kabul edildiği cevabıyla karşılanır.",
+      "contributionTr": "Talep ve ilâhî cevap birbirinden ayrılarak okunur.",
+      "differenceTr": "88 duadaki istek; 89 ikil kabul bildirimi.",
+      "scopeTr": "Kabulün bütün gerçekleşme ayrıntıları veya zamanı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-10",
+      "from": "s010-89-steadfast",
+      "to": "s010-109-patience",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Duanın kabulünden sonra sebat talebi ile son hitaptaki hükme kadar sabır emri birlikte okunur.",
+      "contributionTr": "Her iki bağlamda ilâhî hükme bağlılık görev sürekliliğini korur.",
+      "differenceTr": "89 iki elçiye sebat; 109 tekil elçiye sabır.",
+      "scopeTr": "Muhatap ve tarihî durumlar özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-11",
+      "from": "s010-90-crossing",
+      "to": "s010-93-settle",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Denizden geçirme anlatımı daha sonraki yerleştirme nimetiyle birlikte okunur.",
+      "contributionTr": "Kurtarılma ve sonrasındaki yerleşim ayrı aşamalar olarak görünür.",
+      "differenceTr": "90 denizden geçiş; 93 yerleşim nimeti.",
+      "scopeTr": "Kesin yer ve kronolojik süre belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-12",
+      "from": "s010-95-denial",
+      "to": "s010-96-word",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Yalanlamaya karşı uyarı, haklarında söz sabit olanlara ilişkin bildirimden ayrılarak okunur.",
+      "contributionTr": "Önleyici hitap ile belirli grubun akıbet tasviri karıştırılmaz.",
+      "differenceTr": "95 muhataba uyarı; 96 nitelenen grup.",
+      "scopeTr": "Yalanlayan her kişinin artık iman edemeyeceği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-13",
+      "from": "s010-96-word",
+      "to": "s010-97-signs",
+      "type": "specified_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "97 önceki grubun iman etmeme ifadesini bütün ayetler ve azabı görme sınırıyla sürdürür.",
+      "contributionTr": "İki ayete yayılan cümlenin kapsamı tek pasajda görülür.",
+      "differenceTr": "96 grup nitelemesi; 97 ödünsüzlük ve zaman sınırı.",
+      "scopeTr": "Sınır 96'daki gruba aittir, bütün insanlara aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-14",
+      "from": "s010-97-signs",
+      "to": "s010-98-relief",
+      "type": "contrasted_with",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Azabı görünceye dek inanmayan grupla iman edip dünya azabı kaldırılan Yûnus kavmi karşılaştırılır.",
+      "contributionTr": "Direnme anlatısının yanında açık kurtuluş örneği görülür.",
+      "differenceTr": "97 nitelenen grup; 98 ayrı kavmin iman sonrası akıbeti.",
+      "scopeTr": "Yûnus kavminin azabı tam olarak hangi aşamada gördüğü belirtilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-15",
+      "from": "s010-99-will",
+      "to": "s010-100-permission",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Herkesin iman etmesi faraziyesi iman için ilâhî izin kaydıyla birlikte okunur.",
+      "contributionTr": "İlâhî irade ve bireysel iman şartı ayrı ifade olarak görünür.",
+      "differenceTr": "99 toplu karşı-olgusal anlatım; 100 nefis bazlı izin.",
+      "scopeTr": "İnsan seçiminin yokluğu veya zorlama yetkisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-16",
+      "from": "s010-100-reason",
+      "to": "s010-101-observe",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Aklı kullanmama nitelemesi göklerde ve yerde olanlara bakma çağrısıyla birlikte okunur.",
+      "contributionTr": "Düşünmeme sorunu ve bakmaya davet birbirinden ayrılır.",
+      "differenceTr": "100 akletmeyenlere ilişkin bildirim; 101 gözlem çağrısı.",
+      "scopeTr": "Gözlem tek başına iman için yeterli neden ilan edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-17",
+      "from": "s010-101-no-benefit",
+      "to": "s010-102-days",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Uyarılardan yararlanmayan gruba önceki toplumların akıbeti üzerinden soru yöneltilir.",
+      "contributionTr": "Delile direnç ve tarihî hatırlatma aynı hitapta izlenir.",
+      "differenceTr": "101 yararsız kalma; 102 bekleyiş sorgusu.",
+      "scopeTr": "Yeni yaptırım, tarih veya toplu hüküm çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-18",
+      "from": "s010-102-days",
+      "to": "s010-103-save",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Önceki toplumların günlerini bekleme sorusunun ardından elçiler ve müminler için kurtuluş vaadi gelir.",
+      "contributionTr": "Uyarı karşısında kurtuluş boyutu da ayrı tutulur.",
+      "differenceTr": "102 retorik uyarı; 103 kurtuluş vaadi.",
+      "scopeTr": "Her sıkıntıda dünyevî kurtuluş garantisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-19",
+      "from": "s010-104-worship",
+      "to": "s010-105-hanif",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Allah'a kulluk beyanı hanîf olarak dine yönelme buyruğuyla birlikte okunur.",
+      "contributionTr": "Kulluk edilen varlık ve tevhid yönelişi ayrılır.",
+      "differenceTr": "104 elçinin beyanı; 105 kendisine yöneltilen buyruk.",
+      "scopeTr": "Hanîf teriminin bütün yorumları bu ilişkiyle tüketilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-20",
+      "from": "s010-105-avoid-shirk",
+      "to": "s010-106-no-call",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Şirkten sakınma buyruğu Allah dışında yarar ve zarar veremeyene yakarış yasağıyla birlikte okunur.",
+      "contributionTr": "Genel yöneliş ile belirli ibadet fiilinin sınırı görünür.",
+      "differenceTr": "105 şirkten uzaklık; 106 yakarış yasağı.",
+      "scopeTr": "İnsanların birbirinden meşru yardım istemesi yasağa dahil edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-21",
+      "from": "s010-106-no-call",
+      "to": "s010-107-harm",
+      "type": "supported_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Yarar ve zarar veremeyene yakarmama buyruğu, ilâhî zarar dokunursa onu yalnız Allah'ın gidereceği bildirimiyle gerekçeli okunur.",
+      "contributionTr": "Yakarışın konusu ile ilâhî kudretin tekliği ayrılır.",
+      "differenceTr": "106 ibadet yasağı; 107 şartlı kudret bildirimi.",
+      "scopeTr": "Beşerî tedavi ve yardım sebepleri reddedilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s010-d-r-22",
+      "from": "s010-108-not-agent",
+      "to": "s010-109-follow",
+      "type": "complemented_by",
+      "familyId": "s010-d-moses-choice-revelation",
+      "bridgeTr": "Elçinin insanlar üzerinde vekil olmaması vahyedilene uyma emriyle birlikte okunur.",
+      "contributionTr": "Başkası adına karar verme sınırı ile kendi görevi ayrılır.",
+      "differenceTr": "108 yetki sınırı beyanı; 109 vahye uyma emri.",
+      "scopeTr": "Tebliğ sorumluluğu ortadan kaldırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "10:88",
+      "toVerse": "10:89",
+      "reasonTr": "Belirli peygamber duası ve kabulü herkes için zarar isteme veya yaptırım yetkisine dönüşmez."
+    },
+    {
+      "fromVerse": "10:92",
+      "toVerse": "10:98",
+      "reasonTr": "Bedensel korunma ve kavmin dünya azabının kaldırılması aynı iman veya kurtuluş hükmü değildir."
+    },
+    {
+      "fromVerse": "10:99",
+      "toVerse": "10:100",
+      "reasonTr": "İlâhî irade ve izin kayıtları insanlara iman zorlaması yetkisi vermez."
+    }
+  ]
+}
