@@ -1,0 +1,3013 @@
+{
+  "metadata": {
+    "id": "surah-009-a",
+    "surahId": 9,
+    "range": [
+      1,
+      28
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s009-a-covenant-faith",
+      "titleTr": "Tevbe: ahde vefa, sığınma, iman ve bağlılık",
+      "questionTr": "Tarihî fesih bildirimi, sadık tarafların istisnası, sığınma ve iman–amel ilişkisi nasıl ayrı ve birlikte okunur?",
+      "summaryTr": "9:1–28'in şartlı hükümleri, tarihî bağlamı, ilâhî nitelikler ve bağlılığın ölçüleri.",
+      "searchTermsTr": [
+        "ahit",
+        "güvence",
+        "tövbe",
+        "mescit",
+        "bağlılık",
+        "Huneyn"
+      ],
+      "mainVerseIds": [
+        "9:1",
+        "9:2",
+        "9:3",
+        "9:4",
+        "9:5",
+        "9:6",
+        "9:7",
+        "9:8",
+        "9:9",
+        "9:10",
+        "9:11",
+        "9:12",
+        "9:13",
+        "9:14",
+        "9:15",
+        "9:16",
+        "9:17",
+        "9:18",
+        "9:19",
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27",
+        "9:28"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s009-1-notice",
+      "verseId": "9:1",
+      "familyIds": [
+        "s009-a-covenant-faith",
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "بَرَآءَةٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلْمُشْرِكِينَ",
+      "statementTr": "Allah ve resulünden, antlaşma yapılan müşrik taraflara berâet bildirimi yapılır.",
+      "predicate": {
+        "id": "s009_1_notice",
+        "labelTr": "Allah ve resulünden, antlaşma yapılan müşrik taraflara berâet bildirimi yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Bildirimin muhatabı antlaşma yapılan gruptur; 4 ve 7 açık istisnaları korur.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "9:4",
+          "patternAr": "إِلَّا ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلْمُشْرِكِينَ ثُمَّ لَمْ يَنقُصُوكُمْ شَيْـًٔا وَلَمْ يُظَٰهِرُوا۟ عَلَيْكُمْ أَحَدًا",
+          "labelTr": "Ahit yükümlülüğünü eksiltmeyen ve aleyhe destek vermeyen taraflar"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:4",
+        "9:7"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-2-term",
+      "verseId": "9:2",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍ",
+      "statementTr": "Bildirimin muhataplarına dört aylık bir süre tanınır.",
+      "predicate": {
+        "id": "s009_2_term",
+        "labelTr": "Bildirimin muhataplarına dört aylık bir süre tanınır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "time_bounded_command",
+      "scopeTr": "Sürenin başlangıç ve hangi ahitlere uygulandığı tarihî yorum gerektirir; 4'ün süre sonu hükmü saklıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1",
+        "9:4"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_pact_addressees",
+        "labelTr": "1–7 bağlamındaki antlaşma tarafı muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:1",
+          "9:4"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-2-inability",
+      "verseId": "9:2",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ",
+      "statementTr": "Muhatapların Allah'ı âciz bırakamayacağı bildirilir.",
+      "predicate": {
+        "id": "s009_2_inability",
+        "labelTr": "Muhatapların Allah'ı âciz bırakamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "İlâhî kudret bildirimi, insanlara sınırsız yaptırım yetkisi vermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_pact_addressees",
+        "labelTr": "1–7 bağlamındaki antlaşma tarafı muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:1"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-2-disgrace",
+      "verseId": "9:2",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَٰفِرِينَ",
+      "statementTr": "Allah'ın inkârcıları küçük düşüreceği bildirilir.",
+      "predicate": {
+        "id": "s009_2_disgrace",
+        "labelTr": "Allah'ın inkârcıları küçük düşüreceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İlâhî sonuç bildirimi ile insanın davranış yükümlülüğü ayrıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-3-public",
+      "verseId": "9:3",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَأَذَٰنٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلنَّاسِ يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ أَنَّ ٱللَّهَ بَرِىٓءٌ مِّنَ ٱلْمُشْرِكِينَ وَرَسُولُهُۥ",
+      "statementTr": "Büyük hac günü insanlara Allah ve resulünün berâet bildirimi duyurulur.",
+      "predicate": {
+        "id": "s009_3_public",
+        "labelTr": "Büyük hac günü insanlara Allah ve resulünün berâet bildirimi duyurulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "proclaimed_assertion",
+      "scopeTr": "İlanın kamuya yönelik oluşu, 4'teki akit istisnasını kaldırmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1",
+        "9:4"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-3-repent",
+      "verseId": "9:3",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَإِن تُبْتُمْ فَهُوَ خَيْرٌ لَّكُمْ",
+      "statementTr": "Tövbe etmeleri halinde bunun muhataplar için hayırlı olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_3_repent",
+        "labelTr": "Tövbe etmeleri halinde bunun muhataplar için hayırlı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Şartlı değerlendirme; tüm dönüş şartlarının ayrıntısı bu ibareden çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "9:3",
+          "patternAr": "فَإِن تُبْتُمْ",
+          "labelTr": "Tövbe etmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_pact_addressees",
+        "labelTr": "1–7 bağlamındaki antlaşma tarafı muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:1"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-3-turn-away",
+      "verseId": "9:3",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَإِن تَوَلَّيْتُمْ فَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ",
+      "statementTr": "Yüz çevirmeleri halinde Allah'ı âciz bırakamayacaklarını bilmeleri istenir.",
+      "predicate": {
+        "id": "s009_3_turn_away",
+        "labelTr": "Yüz çevirmeleri halinde Allah'ı âciz bırakamayacaklarını bilmeleri istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "scopeTr": "Yüz çeviren muhataplara yönelik uyarıdır.",
+      "conditions": [
+        {
+          "verseId": "9:3",
+          "patternAr": "وَإِن تَوَلَّيْتُمْ",
+          "labelTr": "Yüz çevirmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_pact_addressees",
+        "labelTr": "1–7 bağlamındaki antlaşma tarafı muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:1"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-3-warning",
+      "verseId": "9:3",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَبَشِّرِ ٱلَّذِينَ كَفَرُوا۟ بِعَذَابٍ أَلِيمٍ",
+      "statementTr": "İnkâr edenlere acı azap haberinin bildirilmesi istenir.",
+      "predicate": {
+        "id": "s009_3_warning",
+        "labelTr": "İnkâr edenlere acı azap haberinin bildirilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Haber verme ile azabı insanın uygulaması birbirinden ayrıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Peygamber",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:1"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-4-love",
+      "verseId": "9:4",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَّقِينَ",
+      "statementTr": "Allah'ın sakınanları sevdiği bildirilir.",
+      "predicate": {
+        "id": "s009_4_love",
+        "labelTr": "Allah'ın sakınanları sevdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yakın bağlamda ahde riayet ile birlikte okunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1",
+        "9:7"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-5-conflict-bound",
+      "verseId": "9:5",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍ",
+      "statementTr": "Haram ayların sona ermesine bağlı tarihî çatışma buyruğu yer alır.",
+      "predicate": {
+        "id": "s009_5_conflict_bound",
+        "labelTr": "Haram ayların sona ermesine bağlı tarihî çatışma buyruğu yer alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "1–4, 6–7 ve 12–13 ile birlikte tarihî bağlamında okunur; bireysel şiddet yetkisi veya inanç farklılığına dayalı genel saldırı izni çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "9:5",
+          "patternAr": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ",
+          "labelTr": "Belirtilen ayların sona ermesi"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "9:4",
+          "patternAr": "إِلَّا ٱلَّذِينَ عَٰهَدتُّم مِّنَ ٱلْمُشْرِكِينَ ثُمَّ لَمْ يَنقُصُوكُمْ شَيْـًٔا وَلَمْ يُظَٰهِرُوا۟ عَلَيْكُمْ أَحَدًا",
+          "labelTr": "Ahde bağlı kalan tarafların istisnası"
+        },
+        {
+          "verseId": "9:6",
+          "patternAr": "وَإِنْ أَحَدٌ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ فَأَجِرْهُ",
+          "labelTr": "Sığınma isteyen kimseye güvence verilmesi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1",
+        "9:4",
+        "9:6",
+        "9:7",
+        "9:12",
+        "9:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-5-release",
+      "verseId": "9:5",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ",
+      "statementTr": "Tövbe, namaz ve zekât şartları birlikte zikredilerek yollarının açık bırakılması istenir.",
+      "predicate": {
+        "id": "s009_5_release",
+        "labelTr": "Tövbe, namaz ve zekât şartları birlikte zikredilerek yollarının açık bırakılması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "Bileşik şart korunur; şartlardan biri tek başına yeterli diye modellenmez.",
+      "conditions": [
+        {
+          "verseId": "9:5",
+          "patternAr": "فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ",
+          "labelTr": "Tövbe, namazı ikame ve zekât verme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:6",
+        "9:11"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-5-mercy",
+      "verseId": "9:5",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+      "statementTr": "Allah'ın bağışlayıcı ve merhametli olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_5_mercy",
+        "labelTr": "Allah'ın bağışlayıcı ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "5'in kapanışındaki ilâhî nitelik, 6'daki güvenceyi kaldırmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-6-protection",
+      "verseId": "9:6",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَإِنْ أَحَدٌ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَٰمَ ٱللَّهِ",
+      "statementTr": "Müşriklerden biri sığınma isterse Allah'ın sözünü işitmesine kadar güvence verilmesi istenir.",
+      "predicate": {
+        "id": "s009_6_protection",
+        "labelTr": "Müşriklerden biri sığınma isterse Allah'ın sözünü işitmesine kadar güvence verilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "Güvence talebi şarttır; inanç değiştirme şartı bu emirde bulunmaz.",
+      "conditions": [
+        {
+          "verseId": "9:6",
+          "patternAr": "وَإِنْ أَحَدٌ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ",
+          "labelTr": "Müşriklerden birinin sığınma talep etmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "9:6",
+          "patternAr": "حَتَّىٰ يَسْمَعَ كَلَٰمَ ٱللَّهِ",
+          "labelTr": "Allah'ın sözünü işitmesi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:5"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Peygamber",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:5"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-6-safe-return",
+      "verseId": "9:6",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "ثُمَّ أَبْلِغْهُ مَأْمَنَهُۥ",
+      "statementTr": "Sığınan kişinin ardından güvenli yerine ulaştırılması istenir.",
+      "predicate": {
+        "id": "s009_6_safe_return",
+        "labelTr": "Sığınan kişinin ardından güvenli yerine ulaştırılması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Kişi 6'nın ilk cümlesindeki sığınmacıdır; inanç kabulü şartı eklenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:5",
+        "9:6"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Peygamber",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:5",
+          "9:6"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-6-knowledge",
+      "verseId": "9:6",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَّا يَعْلَمُونَ",
+      "statementTr": "Bu düzenleme onların bilmeyen bir topluluk olmasıyla gerekçelendirilir.",
+      "predicate": {
+        "id": "s009_6_knowledge",
+        "labelTr": "Bu düzenleme onların bilmeyen bir topluluk olmasıyla gerekçelendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "causal_explanation",
+      "scopeTr": "İşaret sözcüğü aynı ayetteki güvence ve ulaştırma düzenlemesine döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:6"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-7-exception",
+      "verseId": "9:7",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "كَيْفَ يَكُونُ لِلْمُشْرِكِينَ عَهْدٌ عِندَ ٱللَّهِ وَعِندَ رَسُولِهِۦٓ إِلَّا ٱلَّذِينَ عَٰهَدتُّمْ عِندَ ٱلْمَسْجِدِ ٱلْحَرَامِ",
+      "statementTr": "Mescid-i Harâm yanında antlaşma yapılanlar, önceki sorgulamanın istisnası olarak anılır.",
+      "predicate": {
+        "id": "s009_7_exception",
+        "labelTr": "Mescid-i Harâm yanında antlaşma yapılanlar, önceki sorgulamanın istisnası olarak anılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "scopeTr": "Tarihî tarafların kesin kimliği ihtilaflıdır.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "9:7",
+          "patternAr": "إِلَّا ٱلَّذِينَ عَٰهَدتُّمْ عِندَ ٱلْمَسْجِدِ ٱلْحَرَامِ",
+          "labelTr": "Mescid-i Harâm yanında antlaşma yapılanlar"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:1",
+        "9:4"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-7-reciprocity",
+      "verseId": "9:7",
+      "familyIds": [
+        "s009-a-covenant-faith",
+        "eth-trust"
+      ],
+      "patternAr": "فَمَا ٱسْتَقَٰمُوا۟ لَكُمْ فَٱسْتَقِيمُوا۟ لَهُمْ",
+      "statementTr": "Bu antlaşma tarafları dürüst kaldıkları sürece onlara karşı dürüst kalınması istenir.",
+      "predicate": {
+        "id": "s009_7_reciprocity",
+        "labelTr": "Bu antlaşma tarafları dürüst kaldıkları sürece onlara karşı dürüst kalınması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "7'deki belirli antlaşma taraflarına ait koşullu yükümlülük; süre ayrıntısı 4 ile okunur.",
+      "conditions": [
+        {
+          "verseId": "9:7",
+          "patternAr": "فَمَا ٱسْتَقَٰمُوا۟ لَكُمْ",
+          "labelTr": "Karşı tarafın antlaşmaya bağlı kalması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:4"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_pact_addressees",
+        "labelTr": "1–7 bağlamındaki antlaşma tarafı muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:4"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-7-love",
+      "verseId": "9:7",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَّقِينَ",
+      "statementTr": "Allah'ın sakınanları sevdiği tekrar bildirilir.",
+      "predicate": {
+        "id": "s009_7_love",
+        "labelTr": "Allah'ın sakınanları sevdiği tekrar bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Karşılıklı ahde sadakat bağlamında tekrarlanan nitelik.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-8-conditional-breach",
+      "verseId": "9:8",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَإِن يَظْهَرُوا۟ عَلَيْكُمْ لَا يَرْقُبُوا۟ فِيكُمْ إِلًّا وَلَا ذِمَّةً",
+      "statementTr": "Anılan hasım grup üstünlük elde ederse bağ ve güvenceyi gözetmeyeceği belirtilir.",
+      "predicate": {
+        "id": "s009_8_conditional_breach",
+        "labelTr": "Anılan hasım grup üstünlük elde ederse bağ ve güvenceyi gözetmeyeceği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "conditional_description",
+      "scopeTr": "Zamirler 7'nin sadık taraflarından ayrılan hasım bağlamına aittir; tüm farklı inançlılara genellenmez.",
+      "conditions": [
+        {
+          "verseId": "9:8",
+          "patternAr": "وَإِن يَظْهَرُوا۟ عَلَيْكُمْ",
+          "labelTr": "Muhataplara üstün gelmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:7",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:7",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-8-mouth-heart",
+      "verseId": "9:8",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "يُرْضُونَكُم بِأَفْوَٰهِهِمْ وَتَأْبَىٰ قُلُوبُهُمْ",
+      "statementTr": "Dilleriyle hoşnut etmeye çalışmaları ile kalplerinin karşı çıkması ayrılır.",
+      "predicate": {
+        "id": "s009_8_mouth_heart",
+        "labelTr": "Dilleriyle hoşnut etmeye çalışmaları ile kalplerinin karşı çıkması ayrılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "scopeTr": "Belirli grubun tutumu; niyet okuma yetkisi veya her kişi hakkında hüküm değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:7",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:7",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-8-most",
+      "verseId": "9:8",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَأَكْثَرُهُمْ فَٰسِقُونَ",
+      "statementTr": "Anılan grubun çoğunun fâsık olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_8_most",
+        "labelTr": "Anılan grubun çoğunun fâsık olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "scopeTr": "Çoğunluk ifadesi herkes anlamına dönüştürülmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:7",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:7",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-9-exchange",
+      "verseId": "9:9",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "ٱشْتَرَوْا۟ بِـَٔايَٰتِ ٱللَّهِ ثَمَنًا قَلِيلًا",
+      "statementTr": "Allah'ın ayetlerinin az bir bedel karşılığında değiştirildiği bildirilir.",
+      "predicate": {
+        "id": "s009_9_exchange",
+        "labelTr": "Allah'ın ayetlerinin az bir bedel karşılığında değiştirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnatory_description",
+      "scopeTr": "8–10 pasajındaki kınanan tutum; bedelin somut türü belirtilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:8",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:8",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-9-obstruction",
+      "verseId": "9:9",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَصَدُّوا۟ عَن سَبِيلِهِۦٓ",
+      "statementTr": "Allah'ın yolundan alıkoydukları bildirilir.",
+      "predicate": {
+        "id": "s009_9_obstruction",
+        "labelTr": "Allah'ın yolundan alıkoydukları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "scopeTr": "Önceki bedel değişimi ile aynı anlatı zincirindedir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:8",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:8",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-9-censure",
+      "verseId": "9:9",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّهُمْ سَآءَ مَا كَانُوا۟ يَعْمَلُونَ",
+      "statementTr": "Yaptıkları işlerin kötü olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_9_censure",
+        "labelTr": "Yaptıkları işlerin kötü olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "scopeTr": "Kınama aynı ayetin davranışlarına yöneliktir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:8",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:8",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-10-disregard",
+      "verseId": "9:10",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "لَا يَرْقُبُونَ فِى مُؤْمِنٍ إِلًّا وَلَا ذِمَّةً",
+      "statementTr": "Anılan grubun bir mümin hakkında bağ ve güvence gözetmediği bildirilir.",
+      "predicate": {
+        "id": "s009_10_disregard",
+        "labelTr": "Anılan grubun bir mümin hakkında bağ ve güvence gözetmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "description",
+      "scopeTr": "8'deki koşullu tasvirle ilişkilidir; tüm inanç gruplarına yüklenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:8",
+        "9:9"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:8",
+          "9:9"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-10-transgression",
+      "verseId": "9:10",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُعْتَدُونَ",
+      "statementTr": "Bunlar sınırı aşanlar olarak nitelenir.",
+      "predicate": {
+        "id": "s009_10_transgression",
+        "labelTr": "Bunlar sınırı aşanlar olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "classification",
+      "scopeTr": "İşaret aynı ayetteki bağ ve güvenceyi gözetmeyenlere döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:8",
+        "9:9"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:8",
+          "9:9"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-11-brotherhood",
+      "verseId": "9:11",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَإِخْوَٰنُكُمْ فِى ٱلدِّينِ",
+      "statementTr": "Tövbe edip namazı ikame eder ve zekât verirlerse din kardeşleri oldukları bildirilir.",
+      "predicate": {
+        "id": "s009_11_brotherhood",
+        "labelTr": "Tövbe edip namazı ikame eder ve zekât verirlerse din kardeşleri oldukları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Üçlü şart ve din kardeşliği korunur; sığınma hakkı ile özdeş değildir.",
+      "conditions": [
+        {
+          "verseId": "9:11",
+          "patternAr": "فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ",
+          "labelTr": "Tövbe, namazı ikame ve zekât verme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:5",
+        "9:6",
+        "9:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-11-explication",
+      "verseId": "9:11",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَنُفَصِّلُ ٱلْـَٔايَٰتِ لِقَوْمٍ يَعْلَمُونَ",
+      "statementTr": "Ayetlerin bilen bir topluluk için ayrıntılandırıldığı bildirilir.",
+      "predicate": {
+        "id": "s009_11_explication",
+        "labelTr": "Ayetlerin bilen bir topluluk için ayrıntılandırıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İlâhî açıklama; önceki kardeşlik hükmünden bağımsız bir yargıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-12-breach-context",
+      "verseId": "9:12",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَإِن نَّكَثُوٓا۟ أَيْمَٰنَهُم مِّنۢ بَعْدِ عَهْدِهِمْ وَطَعَنُوا۟ فِى دِينِكُمْ فَقَٰتِلُوٓا۟ أَئِمَّةَ ٱلْكُفْرِ إِنَّهُمْ لَآ أَيْمَٰنَ لَهُمْ لَعَلَّهُمْ يَنتَهُونَ",
+      "statementTr": "Ahitten sonra yemin bozma ve dine saldırı koşulunda çatışma buyruğu ve vazgeçmeleri ümidi zikredilir.",
+      "predicate": {
+        "id": "s009_12_breach_context",
+        "labelTr": "Ahitten sonra yemin bozma ve dine saldırı koşulunda çatışma buyruğu ve vazgeçmeleri ümidi zikredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "Bileşik koşul, 4 ve 7'deki sadık tarafların istisnası ve 13'teki düşmanlık bağlamı korunur; çağdaş kişisel eylem talimatı değildir.",
+      "conditions": [
+        {
+          "verseId": "9:12",
+          "patternAr": "وَإِن نَّكَثُوٓا۟ أَيْمَٰنَهُم مِّنۢ بَعْدِ عَهْدِهِمْ وَطَعَنُوا۟ فِى دِينِكُمْ",
+          "labelTr": "Ahitten sonra yeminlerini bozmaları ve dine saldırmaları"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "9:12",
+          "patternAr": "لَعَلَّهُمْ يَنتَهُونَ",
+          "labelTr": "Vazgeçmeleri ümidi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:4",
+        "9:7",
+        "9:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-12-oaths",
+      "verseId": "9:12",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّهُمْ لَآ أَيْمَٰنَ لَهُمْ",
+      "statementTr": "Anılan hasımların yeminlerinin olmadığı bildirilir.",
+      "predicate": {
+        "id": "s009_12_oaths",
+        "labelTr": "Anılan hasımların yeminlerinin olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "description",
+      "scopeTr": "Ahde güvenilirlik bağlamı; kıraat ve yemin/iman okuması ayrıca denetlenmelidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:13"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-13-grounds",
+      "verseId": "9:13",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "أَلَا تُقَٰتِلُونَ قَوْمًا نَّكَثُوٓا۟ أَيْمَٰنَهُمْ وَهَمُّوا۟ بِإِخْرَاجِ ٱلرَّسُولِ وَهُم بَدَءُوكُمْ أَوَّلَ مَرَّةٍ",
+      "statementTr": "Yeminlerini bozan, resulü çıkarmaya yeltenen ve önce başlayan bir topluluk üzerinden savaş çağrısı gerekçelendirilir.",
+      "predicate": {
+        "id": "s009_13_grounds",
+        "labelTr": "Yeminlerini bozan, resulü çıkarmaya yeltenen ve önce başlayan bir topluluk üzerinden savaş çağrısı gerekçelendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Üç tarihî niteleme korunur; grubun kimliği hakkında rivayet farkı vardır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:12"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-13-fear",
+      "verseId": "9:13",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "أَتَخْشَوْنَهُمْ فَٱللَّهُ أَحَقُّ أَن تَخْشَوْهُ إِن كُنتُم مُّؤْمِنِينَ",
+      "statementTr": "Mümin olma kaydıyla Allah'tan çekinmenin daha öncelikli olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_13_fear",
+        "labelTr": "Mümin olma kaydıyla Allah'tan çekinmenin daha öncelikli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Karşı taraf korkusuyla ilâhî sorumluluğun karşılaştırılmasıdır.",
+      "conditions": [
+        {
+          "verseId": "9:13",
+          "patternAr": "إِن كُنتُم مُّؤْمِنِينَ",
+          "labelTr": "Mümin olmaları"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:12"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s009-14-divine-agency",
+      "verseId": "9:14",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "قَٰتِلُوهُمْ يُعَذِّبْهُمُ ٱللَّهُ بِأَيْدِيكُمْ وَيُخْزِهِمْ",
+      "statementTr": "Önceki çatışma bağlamında yaptırımın faili Allah olarak bildirilir.",
+      "predicate": {
+        "id": "s009_14_divine_agency",
+        "labelTr": "Önceki çatışma bağlamında yaptırımın faili Allah olarak bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "13'teki belirli çatışmanın ilâhî anlatımı; kişisel yaptırım yetkisi çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:12",
+        "9:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-14-support",
+      "verseId": "9:14",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَيَنصُرْكُمْ عَلَيْهِمْ",
+      "statementTr": "Allah'ın muhataplara hasımları karşısında yardım edeceği bildirilir.",
+      "predicate": {
+        "id": "s009_14_support",
+        "labelTr": "Allah'ın muhataplara hasımları karşısında yardım edeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "Özne 14'ün önceki bölümündeki Allah; önceki tarihî bağlam korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:13",
+        "9:14"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-14-hearts",
+      "verseId": "9:14",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَيَشْفِ صُدُورَ قَوْمٍ مُّؤْمِنِينَ",
+      "statementTr": "Mümin bir topluluğun gönüllerine ferahlık verileceği bildirilir.",
+      "predicate": {
+        "id": "s009_14_hearts",
+        "labelTr": "Mümin bir topluluğun gönüllerine ferahlık verileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "Topluluğun Huzâa olduğuna dair yorum kesin referent sayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:13",
+        "9:14"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-15-anger",
+      "verseId": "9:15",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَيُذْهِبْ غَيْظَ قُلُوبِهِمْ",
+      "statementTr": "Anılan topluluğun kalplerindeki öfkenin giderileceği bildirilir.",
+      "predicate": {
+        "id": "s009_15_anger",
+        "labelTr": "Anılan topluluğun kalplerindeki öfkenin giderileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "Zamir 14'teki mümin topluluğa döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:14"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-15-repentance",
+      "verseId": "9:15",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَيَتُوبُ ٱللَّهُ عَلَىٰ مَن يَشَآءُ",
+      "statementTr": "Allah'ın dilediğinin tövbesini kabul edeceği bildirilir.",
+      "predicate": {
+        "id": "s009_15_repentance",
+        "labelTr": "Allah'ın dilediğinin tövbesini kabul edeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "divine_discretion",
+      "scopeTr": "Dileme kaydı korunur; bütün hasımlara kalıcı kapanış anlamı çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "9:15",
+          "patternAr": "مَن يَشَآءُ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:14"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-15-attributes",
+      "verseId": "9:15",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+      "statementTr": "Allah'ın bilen ve hikmet sahibi olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_15_attributes",
+        "labelTr": "Allah'ın bilen ve hikmet sahibi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Tövbenin kabulüyle birlikte okunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-16-trial",
+      "verseId": "9:16",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "أَمْ حَسِبْتُمْ أَن تُتْرَكُوا۟ وَلَمَّا يَعْلَمِ ٱللَّهُ ٱلَّذِينَ جَٰهَدُوا۟ مِنكُمْ وَلَمْ يَتَّخِذُوا۟ مِن دُونِ ٱللَّهِ وَلَا رَسُولِهِۦ وَلَا ٱلْمُؤْمِنِينَ وَلِيجَةً",
+      "statementTr": "Muhatapların çaba ve bağlılıkları açığa çıkmadan bırakılacaklarını sanmaları sorgulanır.",
+      "predicate": {
+        "id": "s009_16_trial",
+        "labelTr": "Muhatapların çaba ve bağlılıkları açığa çıkmadan bırakılacaklarını sanmaları sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Allah'ın bilgisinde sonradan eksiklik giderildiği şeklinde ontolojik sonuç çıkarılmaz; imtihan bağlamı ve velîce sözcüğü açık nottur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:12",
+        "9:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s009-16-knowledge",
+      "verseId": "9:16",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَٱللَّهُ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+      "statementTr": "Allah'ın muhatapların yaptıklarından haberdar olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_16_knowledge",
+        "labelTr": "Allah'ın muhatapların yaptıklarından haberdar olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Önceki imtihan tasvirinin kapanışıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-17-exclusion",
+      "verseId": "9:17",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "مَا كَانَ لِلْمُشْرِكِينَ أَن يَعْمُرُوا۟ مَسَٰجِدَ ٱللَّهِ شَٰهِدِينَ عَلَىٰٓ أَنفُسِهِم بِٱلْكُفْرِ",
+      "statementTr": "Kendi inkârlarına tanıklık eden müşriklerin Allah'ın mescitlerini imar etmesi uygun görülmez.",
+      "predicate": {
+        "id": "s009_17_exclusion",
+        "labelTr": "Kendi inkârlarına tanıklık eden müşriklerin Allah'ın mescitlerini imar etmesi uygun görülmez."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "normative_exclusion",
+      "scopeTr": "İmarın maddî ve mânevî anlamları ihtilaflıdır; her türlü toplumsal yardımı yasaklayan hüküm değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:18",
+        "9:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-17-works",
+      "verseId": "9:17",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "أُو۟لَٰٓئِكَ حَبِطَتْ أَعْمَٰلُهُمْ",
+      "statementTr": "Anılan kişilerin amellerinin boşa çıktığı bildirilir.",
+      "predicate": {
+        "id": "s009_17_works",
+        "labelTr": "Anılan kişilerin amellerinin boşa çıktığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Allah katındaki amel değerlendirmesi ile dünyevî yarar ayrı tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:18",
+        "9:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-17-fire",
+      "verseId": "9:17",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَفِى ٱلنَّارِ هُمْ خَٰلِدُونَ",
+      "statementTr": "Anılan kişilerin ateşte kalıcılığı bildirilir.",
+      "predicate": {
+        "id": "s009_17_fire",
+        "labelTr": "Anılan kişilerin ateşte kalıcılığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Âhiret bildirimi, dünyevî yaptırım değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:17"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-18-criteria",
+      "verseId": "9:18",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّمَا يَعْمُرُ مَسَٰجِدَ ٱللَّهِ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمْ يَخْشَ إِلَّا ٱللَّهَ",
+      "statementTr": "Mescit imarı iman, âhirete iman, namaz, zekât ve yalnız Allah'tan çekinme nitelikleriyle sınırlandırılır.",
+      "predicate": {
+        "id": "s009_18_criteria",
+        "labelTr": "Mescit imarı iman, âhirete iman, namaz, zekât ve yalnız Allah'tan çekinme nitelikleriyle sınırlandırılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "scopeTr": "Hasr ve birleşik nitelikler saklanır; imarın kapsamı 17 ile birlikte araştırılır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:17",
+        "9:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-18-hope",
+      "verseId": "9:18",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فَعَسَىٰٓ أُو۟لَٰٓئِكَ أَن يَكُونُوا۟ مِنَ ٱلْمُهْتَدِينَ",
+      "statementTr": "Bu nitelikleri taşıyanların hidayet bulanlardan olmaları umulur.",
+      "predicate": {
+        "id": "s009_18_hope",
+        "labelTr": "Bu nitelikleri taşıyanların hidayet bulanlardan olmaları umulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "reported_hope",
+      "scopeTr": "Umma kipi kesin bireysel kurtuluş hükmüne çevrilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:17",
+        "9:18"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-19-unequal",
+      "verseId": "9:19",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "أَجَعَلْتُمْ سِقَايَةَ ٱلْحَآجِّ وَعِمَارَةَ ٱلْمَسْجِدِ ٱلْحَرَامِ كَمَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَجَٰهَدَ فِى سَبِيلِ ٱللَّهِ لَا يَسْتَوُۥنَ عِندَ ٱللَّهِ",
+      "statementTr": "Hacılara su verme ve Mescid-i Harâm imarı ile iman edip Allah yolunda çabalayanın Allah katında eşit tutulması reddedilir.",
+      "predicate": {
+        "id": "s009_19_unequal",
+        "labelTr": "Hacılara su verme ve Mescid-i Harâm imarı ile iman edip Allah yolunda çabalayanın Allah katında eşit tutulması reddedilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "comparison",
+      "scopeTr": "Allah katındaki değer karşılaştırılır; dünyevî hizmetin faydasını inkâr etmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:17",
+        "9:18",
+        "9:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-19-guidance",
+      "verseId": "9:19",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+      "statementTr": "Allah'ın zalimler topluluğunu hidayete erdirmediği bildirilir.",
+      "predicate": {
+        "id": "s009_19_guidance",
+        "labelTr": "Allah'ın zalimler topluluğunu hidayete erdirmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Zalim nitelemesi 19'un kendi bağlamında saklanır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-20-rank",
+      "verseId": "9:20",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "ٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ فِى سَبِيلِ ٱللَّهِ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ أَعْظَمُ دَرَجَةً عِندَ ٱللَّهِ",
+      "statementTr": "İman edip hicret eden ve mallarıyla canlarıyla Allah yolunda çabalayanların Allah katındaki derecesinin büyük olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_20_rank",
+        "labelTr": "İman edip hicret eden ve mallarıyla canlarıyla Allah yolunda çabalayanların Allah katındaki derecesinin büyük olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "comparison",
+      "scopeTr": "Birleşik nitelikler korunur; 19'daki karşılaştırmanın devamıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-20-success",
+      "verseId": "9:20",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَأُو۟لَٰٓئِكَ هُمُ ٱلْفَآئِزُونَ",
+      "statementTr": "Bu kişilerin kurtuluşa erenler olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_20_success",
+        "labelTr": "Bu kişilerin kurtuluşa erenler olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "classification",
+      "scopeTr": "İşaret önceki birleşik nitelikleri taşıyanlara döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_20_group",
+        "labelTr": "20. ayette iman, hicret ve çabası bildirilenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:20"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-21-glad-tidings",
+      "verseId": "9:21",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "يُبَشِّرُهُمْ رَبُّهُم بِرَحْمَةٍ مِّنْهُ وَرِضْوَٰنٍ وَجَنَّٰتٍ لَّهُمْ",
+      "statementTr": "Rableri onlara rahmet, hoşnutluk ve cennet müjdeler.",
+      "predicate": {
+        "id": "s009_21_glad_tidings",
+        "labelTr": "Rableri onlara rahmet, hoşnutluk ve cennet müjdeler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "Zamir 20'de tanımlanan topluluğa döner.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-21-bliss",
+      "verseId": "9:21",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "فِيهَا نَعِيمٌ مُّقِيمٌ",
+      "statementTr": "Onlar için cennette devamlı nimet olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_21_bliss",
+        "labelTr": "Onlar için cennette devamlı nimet olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Yer ve kişi zamirleri önceki müjdeye bağlıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:20",
+        "9:21"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_20_group",
+        "labelTr": "20. ayette iman, hicret ve çabası bildirilenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:20",
+          "9:21"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-22-abiding",
+      "verseId": "9:22",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "خَٰلِدِينَ فِيهَآ أَبَدًا",
+      "statementTr": "Anılanların orada ebedî kalacakları bildirilir.",
+      "predicate": {
+        "id": "s009_22_abiding",
+        "labelTr": "Anılanların orada ebedî kalacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "scopeTr": "Orası 21'deki cennetlerdir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:20",
+        "9:21"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_20_group",
+        "labelTr": "20. ayette iman, hicret ve çabası bildirilenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:20",
+          "9:21"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      }
+    },
+    {
+      "id": "s009-22-reward",
+      "verseId": "9:22",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ عِندَهُۥٓ أَجْرٌ عَظِيمٌ",
+      "statementTr": "Allah katında büyük ödül bulunduğu bildirilir.",
+      "predicate": {
+        "id": "s009_22_reward",
+        "labelTr": "Allah katında büyük ödül bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "21–22'deki âhiret müjdesini pekiştirir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:20",
+        "9:21"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-23-allegiance",
+      "verseId": "9:23",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "لَا تَتَّخِذُوٓا۟ ءَابَآءَكُمْ وَإِخْوَٰنَكُمْ أَوْلِيَآءَ إِنِ ٱسْتَحَبُّوا۟ ٱلْكُفْرَ عَلَى ٱلْإِيمَٰنِ",
+      "statementTr": "İnkârı imana tercih etmeleri şartıyla baba ve kardeşlerin velî edinilmemesi istenir.",
+      "predicate": {
+        "id": "s009_23_allegiance",
+        "labelTr": "İnkârı imana tercih etmeleri şartıyla baba ve kardeşlerin velî edinilmemesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "conditional_prohibition",
+      "scopeTr": "Velâyet kapsamı her türlü akrabalık, iyilik veya adaleti kesmek şeklinde genellenmez.",
+      "conditions": [
+        {
+          "verseId": "9:23",
+          "patternAr": "إِنِ ٱسْتَحَبُّوا۟ ٱلْكُفْرَ عَلَى ٱلْإِيمَٰنِ",
+          "labelTr": "Yakınların inkârı imana tercih etmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1258/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s009-23-judgment",
+      "verseId": "9:23",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَمَن يَتَوَلَّهُم مِّنكُمْ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+      "statementTr": "Muhataplardan onları velî edinenler zalimler olarak nitelenir.",
+      "predicate": {
+        "id": "s009_23_judgment",
+        "labelTr": "Muhataplardan onları velî edinenler zalimler olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_condemnation",
+      "scopeTr": "Zamir ve şart 23'ün ilk cümlesine bağlıdır.",
+      "conditions": [
+        {
+          "verseId": "9:23",
+          "patternAr": "وَمَن يَتَوَلَّهُم مِّنكُمْ",
+          "labelTr": "Anılan kişileri velî edinmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:23",
+        "9:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1258/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s009-24-priority",
+      "verseId": "9:24",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِن كَانَ ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ وَإِخْوَٰنُكُمْ وَأَزْوَٰجُكُمْ وَعَشِيرَتُكُمْ وَأَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا وَتِجَٰرَةٌ تَخْشَوْنَ كَسَادَهَا وَمَسَٰكِنُ تَرْضَوْنَهَآ أَحَبَّ إِلَيْكُم مِّنَ ٱللَّهِ وَرَسُولِهِۦ وَجِهَادٍ فِى سَبِيلِهِۦ فَتَرَبَّصُوا۟ حَتَّىٰ يَأْتِىَ ٱللَّهُ بِأَمْرِهِۦ",
+      "statementTr": "Aile, mal, ticaret ve meskenin Allah, resul ve Allah yolundaki çabadan daha sevimli tutulması halinde uyarı iletilir.",
+      "predicate": {
+        "id": "s009_24_priority",
+        "labelTr": "Aile, mal, ticaret ve meskenin Allah, resul ve Allah yolundaki çabadan daha sevimli tutulması halinde uyarı iletilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Peygamber'e iletmesi emredilen söz",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:24"
+        ],
+        "resolutionNoteTr": "Ayetin başlangıcındaki söyle emri bu aktarımı gösterir."
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "scopeTr": "Sevginin derecesi karşılaştırılır; aile sevgisinin mutlak yasak olduğu sonucu çıkarılmaz. 24'te sözün iletilmesi 'de ki' emridir.",
+      "conditions": [
+        {
+          "verseId": "9:24",
+          "patternAr": "إِن كَانَ ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ وَإِخْوَٰنُكُمْ وَأَزْوَٰجُكُمْ وَعَشِيرَتُكُمْ وَأَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا وَتِجَٰرَةٌ تَخْشَوْنَ كَسَادَهَا وَمَسَٰكِنُ تَرْضَوْنَهَآ أَحَبَّ إِلَيْكُم مِّنَ ٱللَّهِ وَرَسُولِهِۦ وَجِهَادٍ فِى سَبِيلِهِۦ",
+          "labelTr": "Sayılan dünyevî bağların Allah, resul ve O'nun yolundaki çabadan daha sevgili olması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:23"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1258/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-24-guidance",
+      "verseId": "9:24",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْفَٰسِقِينَ",
+      "statementTr": "Allah'ın fâsık topluluğu hidayete erdirmediği bildirilir.",
+      "predicate": {
+        "id": "s009_24_guidance",
+        "labelTr": "Allah'ın fâsık topluluğu hidayete erdirmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Uyarı bağlamındaki niteleme; 19'daki zalim ifadesiyle otomatik özdeşleştirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1258/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-25-help",
+      "verseId": "9:25",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "لَقَدْ نَصَرَكُمُ ٱللَّهُ فِى مَوَاطِنَ كَثِيرَةٍ وَيَوْمَ حُنَيْنٍ",
+      "statementTr": "Allah'ın birçok yerde ve Huneyn gününde yardım ettiği hatırlatılır.",
+      "predicate": {
+        "id": "s009_25_help",
+        "labelTr": "Allah'ın birçok yerde ve Huneyn gününde yardım ettiği hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Tarihî olay bildirimi; 26 devamıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-25-numbers",
+      "verseId": "9:25",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنكُمْ شَيْـًٔا",
+      "statementTr": "Huneyn'de çokluğun muhatapları etkilemesine rağmen kendilerine fayda sağlamadığı bildirilir.",
+      "predicate": {
+        "id": "s009_25_numbers",
+        "labelTr": "Huneyn'de çokluğun muhatapları etkilemesine rağmen kendilerine fayda sağlamadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "narrative_assertion",
+      "scopeTr": "Bu olayda sayının yetersizliği; her sayısal üstünlük hakkında genel önerme değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-25-retreat",
+      "verseId": "9:25",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَضَاقَتْ عَلَيْكُمُ ٱلْأَرْضُ بِمَا رَحُبَتْ ثُمَّ وَلَّيْتُم مُّدْبِرِينَ",
+      "statementTr": "Geniş yere rağmen darlık hissi ve ardından geri çekilme anlatılır.",
+      "predicate": {
+        "id": "s009_25_retreat",
+        "labelTr": "Geniş yere rağmen darlık hissi ve ardından geri çekilme anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Huneyn olayına özgü anlatı; taktik yönlendirme değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-26-tranquility",
+      "verseId": "9:26",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "ثُمَّ أَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَىٰ رَسُولِهِۦ وَعَلَى ٱلْمُؤْمِنِينَ",
+      "statementTr": "Allah'ın resulü ve müminler üzerine sekînet indirdiği bildirilir.",
+      "predicate": {
+        "id": "s009_26_tranquility",
+        "labelTr": "Allah'ın resulü ve müminler üzerine sekînet indirdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Huneyn'deki 25. ayetin devamı; sekînetin niteliği ayrıca araştırılır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-26-unseen",
+      "verseId": "9:26",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَأَنزَلَ جُنُودًا لَّمْ تَرَوْهَا",
+      "statementTr": "Görülmeyen ordular indirildiği bildirilir.",
+      "predicate": {
+        "id": "s009_26_unseen",
+        "labelTr": "Görülmeyen ordular indirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "İlâhî yardımın anlatıdaki unsuru; orduların mahiyeti ibareden kesinleştirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-26-punishment",
+      "verseId": "9:26",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَعَذَّبَ ٱلَّذِينَ كَفَرُوا۟ وَذَٰلِكَ جَزَآءُ ٱلْكَٰفِرِينَ",
+      "statementTr": "İnkâr edenlere verilen ceza ve bunun karşılık olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_26_punishment",
+        "labelTr": "İnkâr edenlere verilen ceza ve bunun karşılık olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Tarihî ilâhî yaptırım bildirimi; bireysel yetki çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:25",
+        "9:27"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-27-repentance",
+      "verseId": "9:27",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "ثُمَّ يَتُوبُ ٱللَّهُ مِنۢ بَعْدِ ذَٰلِكَ عَلَىٰ مَن يَشَآءُ",
+      "statementTr": "Bundan sonra Allah'ın dilediğinin tövbesini kabul edeceği bildirilir.",
+      "predicate": {
+        "id": "s009_27_repentance",
+        "labelTr": "Bundan sonra Allah'ın dilediğinin tövbesini kabul edeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "divine_discretion",
+      "scopeTr": "26'daki cezanın ardından dönüş imkânı; dileme kaydı korunur.",
+      "conditions": [
+        {
+          "verseId": "9:27",
+          "patternAr": "مَن يَشَآءُ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-27-mercy",
+      "verseId": "9:27",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+      "statementTr": "Allah'ın bağışlayıcı ve merhametli olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_27_mercy",
+        "labelTr": "Allah'ın bağışlayıcı ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "27'nin tövbe bildiriminin kapanışıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-28-restriction",
+      "verseId": "9:28",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّمَا ٱلْمُشْرِكُونَ نَجَسٌ فَلَا يَقْرَبُوا۟ ٱلْمَسْجِدَ ٱلْحَرَامَ بَعْدَ عَامِهِمْ هَٰذَا",
+      "statementTr": "Müşrikler hakkında necis nitelemesiyle, belirtilen yıldan sonra Mescid-i Harâm'a yaklaşmama düzenlemesi bildirilir.",
+      "predicate": {
+        "id": "s009_28_restriction",
+        "labelTr": "Müşrikler hakkında necis nitelemesiyle, belirtilen yıldan sonra Mescid-i Harâm'a yaklaşmama düzenlemesi bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "qualified_prohibition",
+      "scopeTr": "Mescid-i Harâm/Harem sınırı, necis nitelemesi ve Ehl-i kitap kapsamı ihtilaflıdır; tüm mekânlara veya insanlara yönelik kötü muamele izni değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:17",
+        "9:18"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1263/28-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-28-provision",
+      "verseId": "9:28",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "وَإِنْ خِفْتُمْ عَيْلَةً فَسَوْفَ يُغْنِيكُمُ ٱللَّهُ مِن فَضْلِهِۦٓ إِن شَآءَ",
+      "statementTr": "Yoksulluk endişesi halinde Allah'ın dilerse lütfuyla zenginleştireceği bildirilir.",
+      "predicate": {
+        "id": "s009_28_provision",
+        "labelTr": "Yoksulluk endişesi halinde Allah'ın dilerse lütfuyla zenginleştireceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_promise",
+      "scopeTr": "Yoksulluk endişesi ve ilâhî dileme birlikte saklanır; kesin ekonomik tahmin değildir.",
+      "conditions": [
+        {
+          "verseId": "9:28",
+          "patternAr": "وَإِنْ خِفْتُمْ عَيْلَةً",
+          "labelTr": "Yoksulluktan endişe edilmesi"
+        },
+        {
+          "verseId": "9:28",
+          "patternAr": "إِن شَآءَ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1263/28-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s009-28-attributes",
+      "verseId": "9:28",
+      "familyIds": [
+        "s009-a-covenant-faith"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ عَلِيمٌ حَكِيمٌ",
+      "statementTr": "Allah'ın bilen ve hikmet sahibi olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_28_attributes",
+        "labelTr": "Allah'ın bilen ve hikmet sahibi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "28'deki düzenleme ve lütuf vaadinin kapanışıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1263/28-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "s009-a-r-1",
+      "from": "s009-1-notice",
+      "to": "s009-3-public",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Berâet bildiriminin halka duyurulma zamanı 3'te açıklanır.",
+      "contributionTr": "Akdin taraflarına bildirim ile kamu ilanını ayırır.",
+      "differenceTr": "1 muhatap akit tarafları; 3 hac günü halka ilan.",
+      "scopeTr": "4'teki sadık taraf istisnası her iki bildirimde de korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-2",
+      "from": "s009-1-notice",
+      "to": "s008-58-notice",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Enfâl 58'de ihanet kaygısı halinde açık bildirim usulü, Tevbe 1'de tarihî fesih bildirimiyle birlikte okunur.",
+      "contributionTr": "Usul ilkesi ile tarihî bildirimin ayrımını gösterir.",
+      "differenceTr": "8:58 koşullu bildirim; 9:1 somut ilan.",
+      "scopeTr": "Tarihî tarafların özdeşliği veya güncel fesih yetkisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-3",
+      "from": "eth-9-4-unbroken-pact",
+      "to": "s009-7-reciprocity",
+      "type": "principle_applied_by",
+      "familyId": "eth-trust",
+      "bridgeTr": "4'te yükümlülüğünü bozmayanlarla ahdin tamamlanması, 7'de belirli antlaşma taraflarına uygulanır.",
+      "contributionTr": "Genel ahde vefa ilkesi ile somut tarafları birlikte gösterir.",
+      "differenceTr": "4 süre sonu; 7 karşılıklı bağlılık süresi.",
+      "scopeTr": "Tarihî taraf kimliği ihtilafı saklıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-4",
+      "from": "s009-5-conflict-bound",
+      "to": "s009-6-protection",
+      "type": "complemented_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Çatışma bildiriminin ardından sığınma talebi için ayrı güvence düzenlemesi bulunur.",
+      "contributionTr": "Çatışma bağlamının sığınmacıya otomatik taşınmadığını gösterir.",
+      "differenceTr": "5 tarihî çatışma; 6 sığınmacının korunması.",
+      "scopeTr": "Güvence için din değiştirme şartı eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-5",
+      "from": "s009-6-protection",
+      "to": "s009-6-safe-return",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Güvenceyi izleyen ulaştırma emri aynı kişiyle ilgili süreci tamamlar.",
+      "contributionTr": "Güvencenin güvenli yere ulaştırma boyutunu görünür kılar.",
+      "differenceTr": "İlk ifade sığınma; ikinci ifade güvenli yere ulaşma.",
+      "scopeTr": "Aynı ayet içinde iki ayrı eylem.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-6",
+      "from": "s009-5-release",
+      "to": "s009-11-brotherhood",
+      "type": "complemented_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "İki ayette aynı üçlü şart farklı sonuçlarla zikredilir.",
+      "contributionTr": "Yolu açık bırakma ile din kardeşliği ayrımını gösterir.",
+      "differenceTr": "5 davranış buyruğu; 11 kardeşlik bildirimi.",
+      "scopeTr": "6'daki sığınma güvencesi farklı şarttadır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-7",
+      "from": "s009-8-conditional-breach",
+      "to": "s009-10-disregard",
+      "type": "complemented_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Üstünlük halinde gözetmeme tasviri, 10'daki mümine karşı bağ gözetmeme yargısıyla okunur.",
+      "contributionTr": "Varsayılan şartla anlatılan tutum ve doğrudan betimleme ayrılır.",
+      "differenceTr": "8 şartlı; 10 doğrudan niteleme.",
+      "scopeTr": "Her iki ibare yakın hasım bağlamıyla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-8",
+      "from": "s009-9-exchange",
+      "to": "s009-9-obstruction",
+      "type": "cause_to_consequence",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Bedel karşılığı değiştirme fiilini fâ ile alıkoyma fiili izler.",
+      "contributionTr": "Metnin kurduğu davranış zincirini gösterir.",
+      "differenceTr": "İlk fiil değişim; ikinci fiil engelleme.",
+      "scopeTr": "Yalnız anlatılan davranış zinciri.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-9",
+      "from": "s009-12-breach-context",
+      "to": "s009-13-grounds",
+      "type": "complemented_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "12'deki bileşik şart, 13'teki yemin bozma, çıkarma girişimi ve ilk saldırı nitelemeleriyle okunur.",
+      "contributionTr": "Çağrının tarihî husumet bağlamını gösterir.",
+      "differenceTr": "12 koşullu düzenleme; 13 gerekçeli soru.",
+      "scopeTr": "Grubun kesin kimliği ve çağdaş uygulama türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-10",
+      "from": "s009-14-hearts",
+      "to": "s009-15-anger",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Gönüllerin ferahlaması ardışık cümlede öfkenin giderilmesiyle açıklık kazanır.",
+      "contributionTr": "Aynı topluluğun duygusal sonucunu açar.",
+      "differenceTr": "14 ferahlık; 15 öfkenin giderilmesi.",
+      "scopeTr": "Topluluğun tarihî kimliği kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-11",
+      "from": "s009-15-repentance",
+      "to": "s009-27-repentance",
+      "type": "reformulated_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "İlâhî dilemeye bağlı tövbe kabulü iki farklı çatışma anlatısının ardından tekrar edilir.",
+      "contributionTr": "Hasımlara ilişkin mutlak kalıcı kapanış olmadığını gösterir.",
+      "differenceTr": "15 önceki hasım bağlamı; 27 Huneyn sonrası.",
+      "scopeTr": "İki olay ve topluluk özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-12",
+      "from": "s009-17-exclusion",
+      "to": "s009-18-criteria",
+      "type": "contrasted_with",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "İmarın inkâra tanıklık bağlamında reddi, olumlu iman ve amel nitelikleriyle karşılaştırılır.",
+      "contributionTr": "İmarın iki farklı nitelik kümesi açısından değerlendirilmesini gösterir.",
+      "differenceTr": "17 dışlama; 18 hasr ve olumlu nitelikler.",
+      "scopeTr": "Maddî/mânevî imar ayrımı açık kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-13",
+      "from": "s009-19-unequal",
+      "to": "s009-20-rank",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "19'daki eşit saymama yargısı, 20'de iman, hicret ve çaba sahiplerinin derecesiyle ayrıntılanır.",
+      "contributionTr": "Karşılaştırmanın olumlu tarafını görünür kılar.",
+      "differenceTr": "19 iki tarafın eşitliği reddedilir; 20 bir grubun derecesi bildirilir.",
+      "scopeTr": "Dünyevî hizmetin faydasını inkâr etmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-14",
+      "from": "s009-20-success",
+      "to": "s009-21-glad-tidings",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Kurtuluş bildirimi rahmet, hoşnutluk ve cennet müjdesiyle açılır.",
+      "contributionTr": "20'deki başarının âhiret boyutunu gösterir.",
+      "differenceTr": "20 kurtuluş; 21 müjdenin içeriği.",
+      "scopeTr": "20'nin birleşik nitelikleri saklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-15",
+      "from": "s009-21-bliss",
+      "to": "s009-22-abiding",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Devamlı cennet nimetinin ardından aynı kişilerin ebedî kalışı belirtilir.",
+      "contributionTr": "Nimet sürekliliği ile kişinin kalıcılığı ayrılır.",
+      "differenceTr": "21 nimet; 22 kişinin orada kalması.",
+      "scopeTr": "Zamir aynı müjdeye döner.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-16",
+      "from": "s009-23-allegiance",
+      "to": "s009-24-priority",
+      "type": "complemented_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Şartlı velâyet sınırı ile dünya sevgilerinin ilâhî bağlılığa üstün tutulmaması birlikte okunur.",
+      "contributionTr": "Bağlılık ve sevgi önceliğinin farklı yönlerini ayırır.",
+      "differenceTr": "23 belirli yakınlar ve velâyet; 24 sevgi hiyerarşisi.",
+      "scopeTr": "Akrabalara iyiliği veya adaleti yasaklayan sonuç çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-17",
+      "from": "s009-25-help",
+      "to": "s009-26-tranquility",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Huneyn'deki yardımın ardından sekînetin indirilişi belirtilir.",
+      "contributionTr": "Genel yardım anımının belirli bir unsurunu gösterir.",
+      "differenceTr": "25 yardımın hatırlatılması; 26 sekînetin indirilişi.",
+      "scopeTr": "Yalnız Huneyn anlatısındaki yardım.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-a-r-18",
+      "from": "s009-26-punishment",
+      "to": "s009-27-repentance",
+      "type": "complemented_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "Ceza anlatısının ardından dilediğinin tövbesinin kabulü bildirilir.",
+      "contributionTr": "Ceza ile dönüş imkânını ayrı tutar.",
+      "differenceTr": "26 tarihî ceza; 27 ilâhî dilemeye bağlı tövbe kabulü.",
+      "scopeTr": "Kişisel yaptırım veya otomatik bağışlanma kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık kaynak çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "9:5",
+      "toVerse": "9:6",
+      "reasonTr": "Yakın bağlam aynı olsa da sığınma talebi ile çatışma koşulu eşit değildir."
+    },
+    {
+      "fromVerse": "9:23",
+      "toVerse": "9:24",
+      "reasonTr": "Yakın akrabaların anılması velâyet sınırıyla sevgi önceliğinin aynı hüküm olduğu anlamına gelmez."
+    },
+    {
+      "fromVerse": "9:17",
+      "toVerse": "9:28",
+      "reasonTr": "Mescit ortaklığı, imar ve belirli mekâna yaklaşma düzenlemesini özdeşleştirmez."
+    }
+  ]
+}
