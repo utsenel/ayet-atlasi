@@ -1,0 +1,2332 @@
+{
+  "metadata": {
+    "id": "surah-011-b",
+    "surahId": 11,
+    "range": [
+      25,
+      49
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s011-b-noah-call-flood",
+      "titleTr": "Hûd: Nûh’un daveti ve tufan",
+      "questionTr": "Nûh’un daveti, kavmin itirazı, kurtuluş ve bilgi sınırı hangi bağlarla okunur?",
+      "summaryTr": "Davet, toplumsal itiraz, ilâhî emir, tufan, aile kapsamı ve kıssanın sabır çağrısı ayrı yargılardır.",
+      "searchTermsTr": [
+        "Nûh",
+        "tufan",
+        "gemi",
+        "aile",
+        "sabır"
+      ],
+      "mainVerseIds": [
+        "11:25",
+        "11:26",
+        "11:27",
+        "11:28",
+        "11:29",
+        "11:30",
+        "11:31",
+        "11:32",
+        "11:33",
+        "11:34",
+        "11:35",
+        "11:36",
+        "11:37",
+        "11:38",
+        "11:39",
+        "11:40",
+        "11:41",
+        "11:42",
+        "11:43",
+        "11:44",
+        "11:45",
+        "11:46",
+        "11:47",
+        "11:48",
+        "11:49"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s011-25-sent",
+      "verseId": "11:25",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ",
+      "statementTr": "Allah Nûh’u kavmine gönderdi.",
+      "scopeTr": "Gönderilme kendi kavmine yöneliktir.",
+      "predicate": {
+        "id": "s011_25_sent",
+        "labelTr": "Allah Nûh’u kavmine gönderdi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-25-warn",
+      "verseId": "11:25",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنِّى لَكُمْ نَذِيرٌ مُّبِينٌ",
+      "statementTr": "Nûh kavmine açık bir uyarıcı olduğunu bildirir.",
+      "scopeTr": "Görev bildirimi, sonucu garanti etmez.",
+      "predicate": {
+        "id": "s011_25_warn",
+        "labelTr": "Nûh kavmine açık bir uyarıcı olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-26-worship",
+      "verseId": "11:26",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "أَن لَّا تَعْبُدُوٓا۟ إِلَّا ٱللَّهَ",
+      "statementTr": "Nûh yalnız Allah'a kulluk edilmesini ister.",
+      "scopeTr": "Kulluk hasrı, 25'teki uyarının içeriğidir.",
+      "predicate": {
+        "id": "s011_26_worship",
+        "labelTr": "Nûh yalnız Allah'a kulluk edilmesini ister."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition_with_exception",
+      "contextVerseIds": [
+        "11:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "11:26",
+          "patternAr": "إِلَّا ٱللَّهَ",
+          "labelTr": "Kulluk yalnız Allah'a yönelir."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-26-fear",
+      "verseId": "11:26",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "إِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ أَلِيمٍ",
+      "statementTr": "Nûh kavmi için acı bir günün azabından korktuğunu bildirir.",
+      "scopeTr": "Korku Nûh’un sözüdür; azabın zamanını belirlemez.",
+      "predicate": {
+        "id": "s011_26_fear",
+        "labelTr": "Nûh kavmi için acı bir günün azabından korktuğunu bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-27-human",
+      "verseId": "11:27",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "مَا نَرَىٰكَ إِلَّا بَشَرًا مِّثْلَنَا",
+      "statementTr": "İnkârcı ileri gelenler Nûh’u yalnız kendileri gibi bir insan olarak gördüklerini söyler.",
+      "scopeTr": "İlâhî anlatıcının peygamberlik reddi değildir.",
+      "predicate": {
+        "id": "s011_27_human",
+        "labelTr": "İnkârcı ileri gelenler Nûh’u yalnız kendileri gibi bir insan olarak gördüklerini söyler."
+      },
+      "speaker": {
+        "id": "noah_opponents",
+        "labelTr": "Nûh kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_objection",
+      "contextVerseIds": [
+        "11:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-27-followers",
+      "verseId": "11:27",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَمَا نَرَىٰكَ ٱتَّبَعَكَ إِلَّا ٱلَّذِينَ هُمْ أَرَاذِلُنَا بَادِىَ ٱلرَّأْىِ",
+      "statementTr": "İleri gelenler takipçileri aşağılayarak onların düşünmeden katıldığını ileri sürer.",
+      "scopeTr": "Bâdiye’r-re’y yorumu açık; aşağılayıcı niteleme onların iddiasıdır.",
+      "predicate": {
+        "id": "s011_27_followers",
+        "labelTr": "İleri gelenler takipçileri aşağılayarak onların düşünmeden katıldığını ileri sürer."
+      },
+      "speaker": {
+        "id": "noah_opponents",
+        "labelTr": "Nûh kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "11:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-27-superiority",
+      "verseId": "11:27",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَمَا نَرَىٰ لَكُمْ عَلَيْنَا مِن فَضْلٍۭ",
+      "statementTr": "İleri gelenler Nûh ve yanındakilerde kendilerinden üstünlük görmediklerini söyler.",
+      "scopeTr": "Toplumsal üstünlük ölçüsü ilâhî hüküm değildir.",
+      "predicate": {
+        "id": "s011_27_superiority",
+        "labelTr": "İleri gelenler Nûh ve yanındakilerde kendilerinden üstünlük görmediklerini söyler."
+      },
+      "speaker": {
+        "id": "noah_opponents",
+        "labelTr": "Nûh kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "11:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-27-liars",
+      "verseId": "11:27",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "بَلْ نَظُنُّكُمْ كَٰذِبِينَ",
+      "statementTr": "İleri gelenler onları yalancı sandıklarını bildirir.",
+      "scopeTr": "Zan, doğrulanmış yalan değildir.",
+      "predicate": {
+        "id": "s011_27_liars",
+        "labelTr": "İleri gelenler onları yalancı sandıklarını bildirir."
+      },
+      "speaker": {
+        "id": "noah_opponents",
+        "labelTr": "Nûh kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_accusation",
+      "contextVerseIds": [
+        "11:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-28-proof",
+      "verseId": "11:28",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى رَحْمَةً مِّنْ عِندِهِۦ فَعُمِّيَتْ عَلَيْكُمْ أَنُلْزِمُكُمُوهَا وَأَنتُمْ لَهَا كَٰرِهُونَ",
+      "statementTr": "Nûh, Rabbinden delil ve rahmet aldığı fakat muhatapların bunu göremediği varsayımıyla, istemedikleri halde onu onlara dayatıp dayatamayacaklarını sorar.",
+      "scopeTr": "Soru belirli delil ve rahmetin kabulüne dairdir; fiziksel görme hükmü değildir.",
+      "predicate": {
+        "id": "s011_28_proof",
+        "labelTr": "Nûh, Rabbinden delil ve rahmet aldığı fakat muhatapların bunu göremediği varsayımıyla, istemedikleri halde onu onlara dayatıp dayatamayacaklarını sorar."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:27"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:28",
+          "patternAr": "إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى رَحْمَةً مِّنْ عِندِهِۦ فَعُمِّيَتْ عَلَيْكُمْ",
+          "labelTr": "Delil ve rahmet muhataplara görünmez kalırsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-29-no-fee",
+      "verseId": "11:29",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "لَآ أَسْـَٔلُكُمْ عَلَيْهِ مَالًا",
+      "statementTr": "Nûh daveti için kavminden mal istemediğini söyler.",
+      "scopeTr": "Bu davet bağlamında maddi karşılık istemez.",
+      "predicate": {
+        "id": "s011_29_no_fee",
+        "labelTr": "Nûh daveti için kavminden mal istemediğini söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-29-reward",
+      "verseId": "11:29",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ",
+      "statementTr": "Nûh karşılığının yalnız Allah'a ait olduğunu bildirir.",
+      "scopeTr": "Davetin karşılığına ilişkin hasırdır.",
+      "predicate": {
+        "id": "s011_29_reward",
+        "labelTr": "Nûh karşılığının yalnız Allah'a ait olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-29-no-expel",
+      "verseId": "11:29",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَمَآ أَنَا۠ بِطَارِدِ ٱلَّذِينَ ءَامَنُوٓا۟",
+      "statementTr": "Nûh iman edenleri kovmayacağını bildirir.",
+      "scopeTr": "Kavmin sosyal nitelemesi iman edenleri dışlama sebebi olmaz.",
+      "predicate": {
+        "id": "s011_29_no_expel",
+        "labelTr": "Nûh iman edenleri kovmayacağını bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-29-meeting",
+      "verseId": "11:29",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنَّهُم مُّلَٰقُوا۟ رَبِّهِمْ",
+      "statementTr": "Nûh iman edenlerin Rablerine kavuşacağını bildirir.",
+      "scopeTr": "Kovmama beyanının bağlamındaki gerekçedir.",
+      "predicate": {
+        "id": "s011_29_meeting",
+        "labelTr": "Nûh iman edenlerin Rablerine kavuşacağını bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-29-ignorance",
+      "verseId": "11:29",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَلَٰكِنِّىٓ أَرَىٰكُمْ قَوْمًا تَجْهَلُونَ",
+      "statementTr": "Nûh kavmini bilgisizce davranan bir topluluk olarak değerlendirdiğini söyler.",
+      "scopeTr": "Kavmin belirli itirazına verilen cevaptır.",
+      "predicate": {
+        "id": "s011_29_ignorance",
+        "labelTr": "Nûh kavmini bilgisizce davranan bir topluluk olarak değerlendirdiğini söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_evaluation",
+      "contextVerseIds": [
+        "11:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-30-expel-question",
+      "verseId": "11:30",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "مَن يَنصُرُنِى مِنَ ٱللَّهِ إِن طَرَدتُّهُمْ",
+      "statementTr": "Nûh iman edenleri kovarsa kendisini Allah’a karşı kimin koruyacağını sorar.",
+      "scopeTr": "Kovma gerçekleşmiş değildir.",
+      "predicate": {
+        "id": "s011_30_expel_question",
+        "labelTr": "Nûh iman edenleri kovarsa kendisini Allah’a karşı kimin koruyacağını sorar."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:29"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:30",
+          "patternAr": "إِن طَرَدتُّهُمْ",
+          "labelTr": "İman edenleri kovarsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-30-remember",
+      "verseId": "11:30",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "أَفَلَا تَذَكَّرُونَ",
+      "statementTr": "Nûh kavmini düşünmeye çağırır.",
+      "scopeTr": "Önceki kovma sorusuyla bağlantılıdır.",
+      "predicate": {
+        "id": "s011_30_remember",
+        "labelTr": "Nûh kavmini düşünmeye çağırır."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:29"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-31-treasures",
+      "verseId": "11:31",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "s006-response-mercy"
+      ],
+      "patternAr": "وَلَآ أَقُولُ لَكُمْ عِندِى خَزَآئِنُ ٱللَّهِ",
+      "statementTr": "Nûh Allah'ın hazinelerinin kendisinde olduğunu söylemez.",
+      "scopeTr": "Elçiliğin servet iddiası olmadığını açıklar.",
+      "predicate": {
+        "id": "s011_31_treasures",
+        "labelTr": "Nûh Allah'ın hazinelerinin kendisinde olduğunu söylemez."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-31-unseen",
+      "verseId": "11:31",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "s006-response-mercy"
+      ],
+      "patternAr": "وَلَآ أَعْلَمُ ٱلْغَيْبَ",
+      "statementTr": "Nûh gaybı bilmediğini bildirir.",
+      "scopeTr": "Kendisine bildirilen vahyi yok sayma anlamına gelmez.",
+      "predicate": {
+        "id": "s011_31_unseen",
+        "labelTr": "Nûh gaybı bilmediğini bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-31-angel",
+      "verseId": "11:31",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "s006-response-mercy"
+      ],
+      "patternAr": "وَلَآ أَقُولُ إِنِّى مَلَكٌ",
+      "statementTr": "Nûh melek olduğunu söylemez.",
+      "scopeTr": "Elçiliğin melek olma koşuluna bağlanmasını reddeder.",
+      "predicate": {
+        "id": "s011_31_angel",
+        "labelTr": "Nûh melek olduğunu söylemez."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-31-no-denial",
+      "verseId": "11:31",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَلَآ أَقُولُ لِلَّذِينَ تَزْدَرِىٓ أَعْيُنُكُمْ لَن يُؤْتِيَهُمُ ٱللَّهُ خَيْرًا",
+      "statementTr": "Nûh hor görülen kişilere Allah'ın iyilik vermeyeceğini söylemeyeceğini bildirir.",
+      "scopeTr": "Sosyal değerlendirme ilâhî karşılık hakkında bilgi vermez.",
+      "predicate": {
+        "id": "s011_31_no_denial",
+        "labelTr": "Nûh hor görülen kişilere Allah'ın iyilik vermeyeceğini söylemeyeceğini bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-31-knows",
+      "verseId": "11:31",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "ٱللَّهُ أَعْلَمُ بِمَا فِىٓ أَنفُسِهِمْ",
+      "statementTr": "Nûh onların içlerindekini Allah'ın daha iyi bildiğini söyler.",
+      "scopeTr": "Gönderge hor görülen kişilerdir.",
+      "predicate": {
+        "id": "s011_31_knows",
+        "labelTr": "Nûh onların içlerindekini Allah'ın daha iyi bildiğini söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-31-wrong",
+      "verseId": "11:31",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنِّىٓ إِذًا لَّمِنَ ٱلظَّٰلِمِينَ",
+      "statementTr": "Nûh bu şekilde hüküm verirse zalimlerden olacağını bildirir.",
+      "scopeTr": "Önceki reddedilen söyleme bağlı varsayımsal sonuçtur.",
+      "predicate": {
+        "id": "s011_31_wrong",
+        "labelTr": "Nûh bu şekilde hüküm verirse zalimlerden olacağını bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "11:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-32-debate",
+      "verseId": "11:32",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "قَدْ جَٰدَلْتَنَا فَأَكْثَرْتَ جِدَٰلَنَا",
+      "statementTr": "Kavmin karşı çıkanları Nûh’un kendileriyle çok tartıştığını söyler.",
+      "scopeTr": "Aktarılan karşı taraf değerlendirmesidir.",
+      "predicate": {
+        "id": "s011_32_debate",
+        "labelTr": "Kavmin karşı çıkanları Nûh’un kendileriyle çok tartıştığını söyler."
+      },
+      "speaker": {
+        "id": "noah_opponents",
+        "labelTr": "Nûh kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "11:31"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-32-challenge",
+      "verseId": "11:32",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "فَأْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلصَّٰدِقِينَ",
+      "statementTr": "Karşı çıkanlar Nûh’tan doğru söyleyenlerdense vaat ettiği şeyi getirmesini ister.",
+      "scopeTr": "Meydan okuma azabı getirme yetkisi vermez.",
+      "predicate": {
+        "id": "s011_32_challenge",
+        "labelTr": "Karşı çıkanlar Nûh’tan doğru söyleyenlerdense vaat ettiği şeyi getirmesini ister."
+      },
+      "speaker": {
+        "id": "noah_opponents",
+        "labelTr": "Nûh kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_challenge",
+      "contextVerseIds": [
+        "11:31"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:32",
+          "patternAr": "إِن كُنتَ مِنَ ٱلصَّٰدِقِينَ",
+          "labelTr": "Doğru söyleyenlerden olma iddiası."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-33-will",
+      "verseId": "11:33",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنَّمَا يَأْتِيكُم بِهِ ٱللَّهُ إِن شَآءَ",
+      "statementTr": "Nûh vaat edilen şeyi Allah'ın dilerse getireceğini bildirir.",
+      "scopeTr": "Azabın gelişi ilâhî iradeye bağlıdır.",
+      "predicate": {
+        "id": "s011_33_will",
+        "labelTr": "Nûh vaat edilen şeyi Allah'ın dilerse getireceğini bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "11:32"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:33",
+          "patternAr": "إِن شَآءَ",
+          "labelTr": "Allah dilerse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-33-cannot-escape",
+      "verseId": "11:33",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَمَآ أَنتُم بِمُعْجِزِينَ",
+      "statementTr": "Nûh muhatapların Allah'ı aciz bırakamayacağını bildirir.",
+      "scopeTr": "Vaat edilen azap bağlamıdır.",
+      "predicate": {
+        "id": "s011_33_cannot_escape",
+        "labelTr": "Nûh muhatapların Allah'ı aciz bırakamayacağını bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:32"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-34-advice",
+      "verseId": "11:34",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَلَا يَنفَعُكُمْ نُصْحِىٓ إِنْ أَرَدتُّ أَنْ أَنصَحَ لَكُمْ إِن كَانَ ٱللَّهُ يُرِيدُ أَن يُغْوِيَكُمْ",
+      "statementTr": "Nûh, nasihat etmek istese de Allah onların sapmasını dilerse nasihatinin fayda vermeyeceğini söyler.",
+      "scopeTr": "İki şart korunur; insan iradesi hakkında tek cebirci yorum çıkarılmaz.",
+      "predicate": {
+        "id": "s011_34_advice",
+        "labelTr": "Nûh, nasihat etmek istese de Allah onların sapmasını dilerse nasihatinin fayda vermeyeceğini söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "11:33"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:34",
+          "patternAr": "إِنْ أَرَدتُّ أَنْ أَنصَحَ لَكُمْ",
+          "labelTr": "Nûh nasihat etmek isterse."
+        },
+        {
+          "verseId": "11:34",
+          "patternAr": "إِن كَانَ ٱللَّهُ يُرِيدُ أَن يُغْوِيَكُمْ",
+          "labelTr": "Allah onların sapmasını dilerse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-34-return",
+      "verseId": "11:34",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "هُوَ رَبُّكُمْ وَإِلَيْهِ تُرْجَعُونَ",
+      "statementTr": "Nûh onların Rabbinin Allah olduğunu ve O'na döndürüleceklerini bildirir.",
+      "scopeTr": "Dönüş, nasihat şartının sonucu olarak kodlanmaz.",
+      "predicate": {
+        "id": "s011_34_return",
+        "labelTr": "Nûh onların Rabbinin Allah olduğunu ve O'na döndürüleceklerini bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:33"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-35-accusation",
+      "verseId": "11:35",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ",
+      "statementTr": "Muhatapların uydurma isnadında bulunup bulunmadığı sorulur.",
+      "scopeTr": "Kıssa içi/dışı konuşmacı geçişi yorum denetimine açık; isnat gerçek kabul edilmez.",
+      "predicate": {
+        "id": "s011_35_accusation",
+        "labelTr": "Muhatapların uydurma isnadında bulunup bulunmadığı sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "11:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-35-liability",
+      "verseId": "11:35",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "قُلْ إِنِ ٱفْتَرَيْتُهُۥ فَعَلَىَّ إِجْرَامِى",
+      "statementTr": "Söylemesi istenen cevapta uydurmuş olursa suçunun kendisine ait olduğu bildirilir.",
+      "scopeTr": "Farazi şart; vahyin uydurulduğunun kabulü değildir. Söyleyenin belirlenmesi açık.",
+      "predicate": {
+        "id": "s011_35_liability",
+        "labelTr": "Söylemesi istenen cevapta uydurmuş olursa suçunun kendisine ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "commanded_speaker_11_35",
+        "labelTr": "Söylemesi istenen kişi (yorum açık)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "11:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:35",
+          "patternAr": "إِنِ ٱفْتَرَيْتُهُۥ",
+          "labelTr": "Uydurma gerçekleşmiş olsaydı."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-35-disavow",
+      "verseId": "11:35",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَأَنَا۠ بَرِىٓءٌ مِّمَّا تُجْرِمُونَ",
+      "statementTr": "Söylemesi istenen cevapta karşı tarafın suçlarından uzak olunduğu bildirilir.",
+      "scopeTr": "Karşı tarafın fiilleri ayrı sorumluluk taşır.",
+      "predicate": {
+        "id": "s011_35_disavow",
+        "labelTr": "Söylemesi istenen cevapta karşı tarafın suçlarından uzak olunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "commanded_speaker_11_35",
+        "labelTr": "Söylemesi istenen kişi (yorum açık)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_disavowal",
+      "contextVerseIds": [
+        "11:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-36-faith-limit",
+      "verseId": "11:36",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "لَن يُؤْمِنَ مِن قَوْمِكَ إِلَّا مَن قَدْ ءَامَنَ",
+      "statementTr": "Nûh’a kavminden daha önce iman edenlerden başkasının artık inanmayacağı vahyedilir.",
+      "scopeTr": "Yalnız bu kavme ve vahyedilen aşamaya ilişkindir.",
+      "predicate": {
+        "id": "s011_36_faith_limit",
+        "labelTr": "Nûh’a kavminden daha önce iman edenlerden başkasının artık inanmayacağı vahyedilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "11:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/h%C3%83%C2%BBd-suresi/1509/36-37-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "11:36",
+          "patternAr": "إِلَّا مَن قَدْ ءَامَنَ",
+          "labelTr": "Önceden iman edenler."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-36-no-grief",
+      "verseId": "11:36",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "فَلَا تَبْتَئِسْ بِمَا كَانُوا۟ يَفْعَلُونَ",
+      "statementTr": "Nûh’a kavmin yaptıklarından dolayı üzülmemesi söylenir.",
+      "scopeTr": "Belirli kıssadaki teselli, her türlü üzüntü yasağı değildir.",
+      "predicate": {
+        "id": "s011_36_no_grief",
+        "labelTr": "Nûh’a kavmin yaptıklarından dolayı üzülmemesi söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "11:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/h%C3%83%C2%BBd-suresi/1509/36-37-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-37-no-plea",
+      "verseId": "11:37",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَلَا تُخَٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟",
+      "statementTr": "Nûh’a zulmedenler hakkında Allah'a başvurmaması emredilir.",
+      "scopeTr": "Tufan hakkında verilen hüküm bağlamıyla sınırlıdır.",
+      "predicate": {
+        "id": "s011_37_no_plea",
+        "labelTr": "Nûh’a zulmedenler hakkında Allah'a başvurmaması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "11:36"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/h%C3%83%C2%BBd-suresi/1509/36-37-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-37-drown",
+      "verseId": "11:37",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "إِنَّهُم مُّغْرَقُونَ",
+      "statementTr": "Zulmedenlerin boğulacağı Nûh’a bildirilir.",
+      "scopeTr": "Gönderge aynı ayetteki zulmedenlerdir.",
+      "predicate": {
+        "id": "s011_37_drown",
+        "labelTr": "Zulmedenlerin boğulacağı Nûh’a bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "contextVerseIds": [
+        "11:36"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/h%C3%83%C2%BBd-suresi/1509/36-37-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-38-reply",
+      "verseId": "11:38",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "إِن تَسْخَرُوا۟ مِنَّا فَإِنَّا نَسْخَرُ مِنكُمْ كَمَا تَسْخَرُونَ",
+      "statementTr": "Nûh, kendileriyle alay edilirse karşılığında onların da alaya alınacağını söyler.",
+      "scopeTr": "Tufan bağlamındaki karşılıklı alay ifadesi genel hakaret ruhsatı değildir.",
+      "predicate": {
+        "id": "s011_38_reply",
+        "labelTr": "Nûh, kendileriyle alay edilirse karşılığında onların da alaya alınacağını söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "11:37"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:38",
+          "patternAr": "إِن تَسْخَرُوا۟ مِنَّا",
+          "labelTr": "Kendileriyle alay edilirse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-39-warning",
+      "verseId": "11:39",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "فَسَوْفَ تَعْلَمُونَ مَن يَأْتِيهِ عَذَابٌ يُخْزِيهِ وَيَحِلُّ عَلَيْهِ عَذَابٌ مُّقِيمٌ",
+      "statementTr": "Nûh muhatapların kime küçük düşürücü ve kalıcı azabın geleceğini öğreneceklerini bildirir.",
+      "scopeTr": "İki azap nitelemesinin ayrıntılı zaman yorumu açıktır.",
+      "predicate": {
+        "id": "s011_39_warning",
+        "labelTr": "Nûh muhatapların kime küçük düşürücü ve kalıcı azabın geleceğini öğreneceklerini bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "contextVerseIds": [
+        "11:38"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-40-load-pairs",
+      "verseId": "11:40",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "حَتَّىٰٓ إِذَا جَآءَ أَمْرُنَا وَفَارَ ٱلتَّنُّورُ قُلْنَا ٱحْمِلْ فِيهَا مِن كُلٍّ زَوْجَيْنِ ٱثْنَيْنِ",
+      "statementTr": "Emir geldiğinde ve tennûr coştuğunda Nûh’a gemiye çiftler alması söylenir.",
+      "scopeTr": "Tennûr yorumu alternatifli; türlerin coğrafi kapsamı belirlenmez.",
+      "predicate": {
+        "id": "s011_40_load_pairs",
+        "labelTr": "Emir geldiğinde ve tennûr coştuğunda Nûh’a gemiye çiftler alması söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "contextVerseIds": [
+        "11:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1513/40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:40",
+          "patternAr": "إِذَا جَآءَ أَمْرُنَا وَفَارَ ٱلتَّنُّورُ",
+          "labelTr": "Emir geldiğinde ve tennûr coştuğunda."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-40-believers",
+      "verseId": "11:40",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَمَنْ ءَامَنَ",
+      "statementTr": "Gemiye iman edenlerin de alınması emredilir.",
+      "scopeTr": "Önceki taşıma emrine bağlı nesnedir; aile istisnasıyla karıştırılmaz.",
+      "predicate": {
+        "id": "s011_40_believers",
+        "labelTr": "Gemiye iman edenlerin de alınması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "11:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1513/40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-40-few",
+      "verseId": "11:40",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَمَآ ءَامَنَ مَعَهُۥٓ إِلَّا قَلِيلٌ",
+      "statementTr": "Nûh ile birlikte iman edenlerin az olduğu bildirilir.",
+      "scopeTr": "Tam sayı belirtilmez.",
+      "predicate": {
+        "id": "s011_40_few",
+        "labelTr": "Nûh ile birlikte iman edenlerin az olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "11:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1513/40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "11:40",
+          "patternAr": "إِلَّا قَلِيلٌ",
+          "labelTr": "Az sayıda kişi."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-41-board",
+      "verseId": "11:41",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ",
+      "statementTr": "Nûh geminin hareketi ve duruşuyla Allah’ın adını anarak gemiye binilmesini söyler.",
+      "scopeTr": "Söz gemi yolculuğu bağlamındadır; kıraat ve gramer ayrıntısı açık.",
+      "predicate": {
+        "id": "s011_41_board",
+        "labelTr": "Nûh geminin hareketi ve duruşuyla Allah’ın adını anarak gemiye binilmesini söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:40"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-41-mercy",
+      "verseId": "11:41",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+      "statementTr": "Nûh Rabbinin bağışlayıcı ve merhametli olduğunu bildirir.",
+      "scopeTr": "Belirli kişilerin koşulsuz kurtuluş garantisi değildir.",
+      "predicate": {
+        "id": "s011_41_mercy",
+        "labelTr": "Nûh Rabbinin bağışlayıcı ve merhametli olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:40"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-42-waves",
+      "verseId": "11:42",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ",
+      "statementTr": "Gemi onları dağlar gibi dalgalar arasında taşır.",
+      "scopeTr": "Dağ benzetmesi dalgaların niteliğidir.",
+      "predicate": {
+        "id": "s011_42_waves",
+        "labelTr": "Gemi onları dağlar gibi dalgalar arasında taşır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:41"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-42-not-disbelievers",
+      "verseId": "11:42",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَلَا تَكُن مَّعَ ٱلْكَٰفِرِينَ",
+      "statementTr": "Nûh oğluna inkârcılarla birlikte olmamasını söyler.",
+      "scopeTr": "Oğluna yapılan kurtuluş çağrısının devamıdır.",
+      "predicate": {
+        "id": "s011_42_not_disbelievers",
+        "labelTr": "Nûh oğluna inkârcılarla birlikte olmamasını söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "contextVerseIds": [
+        "11:41"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-43-protection",
+      "verseId": "11:43",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "لَا عَاصِمَ ٱلْيَوْمَ مِنْ أَمْرِ ٱللَّهِ إِلَّا مَن رَّحِمَ",
+      "statementTr": "Nûh o gün Allah'ın emrinden korunmanın O'nun merhametine bağlı olduğunu söyler.",
+      "scopeTr": "İstisnanın dilsel çözümlemesi açık; bütün tedbirleri geçersiz saymaz.",
+      "predicate": {
+        "id": "s011_43_protection",
+        "labelTr": "Nûh o gün Allah'ın emrinden korunmanın O'nun merhametine bağlı olduğunu söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "11:42"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "11:43",
+          "patternAr": "إِلَّا مَن رَّحِمَ",
+          "labelTr": "Merhamet edilenle ilgili istisna."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-43-separated",
+      "verseId": "11:43",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَحَالَ بَيْنَهُمَا ٱلْمَوْجُ فَكَانَ مِنَ ٱلْمُغْرَقِينَ",
+      "statementTr": "Dalga baba ile oğul arasına girer; oğul boğulanlardan olur.",
+      "scopeTr": "Tufanın anlatılan sonucu; başka afetlere hüküm taşınmaz.",
+      "predicate": {
+        "id": "s011_43_separated",
+        "labelTr": "Dalga baba ile oğul arasına girer; oğul boğulanlardan olur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:42"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-44-earth-sky",
+      "verseId": "11:44",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "يَٰٓأَرْضُ ٱبْلَعِى مَآءَكِ وَيَٰسَمَآءُ أَقْلِعِى",
+      "statementTr": "Yere suyunu yutması, göğe durması söylenir.",
+      "scopeTr": "Anlatılan ilâhî emir; fiziksel mekanizma açıklaması değildir.",
+      "predicate": {
+        "id": "s011_44_earth_sky",
+        "labelTr": "Yere suyunu yutması, göğe durması söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "11:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-44-end",
+      "verseId": "11:44",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَغِيضَ ٱلْمَآءُ وَقُضِىَ ٱلْأَمْرُ",
+      "statementTr": "Suyun çekildiği ve emrin gerçekleştiği bildirilir.",
+      "scopeTr": "Tufanın sona erme anlatımı.",
+      "predicate": {
+        "id": "s011_44_end",
+        "labelTr": "Suyun çekildiği ve emrin gerçekleştiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-44-judi",
+      "verseId": "11:44",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَٱسْتَوَتْ عَلَى ٱلْجُودِىِّ",
+      "statementTr": "Geminin Cûdî üzerine oturduğu bildirilir.",
+      "scopeTr": "Modern coğrafi yer tespiti yapılmaz.",
+      "predicate": {
+        "id": "s011_44_judi",
+        "labelTr": "Geminin Cûdî üzerine oturduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-44-wrong-away",
+      "verseId": "11:44",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَقِيلَ بُعْدًا لِّلْقَوْمِ ٱلظَّٰلِمِينَ",
+      "statementTr": "Zulmeden kavim hakkında uzaklık hükmü dile getirilir.",
+      "scopeTr": "Kıssadaki kavimle sınırlıdır.",
+      "predicate": {
+        "id": "s011_44_wrong_away",
+        "labelTr": "Zulmeden kavim hakkında uzaklık hükmü dile getirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-45-judge",
+      "verseId": "11:45",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَأَنتَ أَحْكَمُ ٱلْحَٰكِمِينَ",
+      "statementTr": "Nûh Allah’ın hükmedenlerin en hikmetlisi olduğunu söyler.",
+      "scopeTr": "Duadaki ilâhî hükme yöneliştir.",
+      "predicate": {
+        "id": "s011_45_judge",
+        "labelTr": "Nûh Allah’ın hükmedenlerin en hikmetlisi olduğunu söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:44"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/H%C3%BBd-S%C3%BBresi-11/ayet-38/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-46-not-righteous",
+      "verseId": "11:46",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "إِنَّهُۥ عَمَلٌ غَيْرُ صَٰلِحٍ",
+      "statementTr": "Salih olmayan amel nitelemesi Nûh'a bildirilir.",
+      "scopeTr": "Zamir ve kıraat alternatifleri açık; oğlun biyolojik nesebi reddedilmez.",
+      "predicate": {
+        "id": "s011_46_not_righteous",
+        "labelTr": "Salih olmayan amel nitelemesi Nûh'a bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:45"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/H%C3%BBd-S%C3%BBresi-11/ayet-38/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-46-admonish",
+      "verseId": "11:46",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "إِنِّىٓ أَعِظُكَ أَن تَكُونَ مِنَ ٱلْجَٰهِلِينَ",
+      "statementTr": "Nûh’a bilgisizlerden olmaması için öğüt verilir.",
+      "scopeTr": "Bilgisizce talep hakkında uyarı; bütün peygamberlik makamını nitelemez.",
+      "predicate": {
+        "id": "s011_46_admonish",
+        "labelTr": "Nûh’a bilgisizlerden olmaması için öğüt verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "admonition",
+      "contextVerseIds": [
+        "11:45"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/H%C3%BBd-S%C3%BBresi-11/ayet-38/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-47-mercy-condition",
+      "verseId": "11:47",
+      "familyIds": [
+        "s011-b-noah-call-flood",
+        "nar-noah-family"
+      ],
+      "patternAr": "وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَٰسِرِينَ",
+      "statementTr": "Nûh Allah kendisini bağışlamaz ve merhamet etmezse kaybedenlerden olacağını söyler.",
+      "scopeTr": "Dua bağlamında şartlı söz; kayba uğradığı bildirilmez.",
+      "predicate": {
+        "id": "s011_47_mercy_condition",
+        "labelTr": "Nûh Allah kendisini bağışlamaz ve merhamet etmezse kaybedenlerden olacağını söyler."
+      },
+      "speaker": {
+        "id": "noah",
+        "labelTr": "Nûh",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "11:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/H%C3%BBd-S%C3%BBresi-11/ayet-38/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:47",
+          "patternAr": "وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ",
+          "labelTr": "Bağışlanma ve merhamet olmazsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-48-descent",
+      "verseId": "11:48",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "ٱهْبِطْ بِسَلَٰمٍ مِّنَّا وَبَرَكَٰتٍ عَلَيْكَ وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ",
+      "statementTr": "Nûh’a kendisi ve yanındakilerden gelecek topluluklar üzerine esenlik ve bereketle inmesi söylenir.",
+      "scopeTr": "Ümmetlerin hangileri olduğu hakkında kesin liste üretilmez.",
+      "predicate": {
+        "id": "s011_48_descent",
+        "labelTr": "Nûh’a kendisi ve yanındakilerden gelecek topluluklar üzerine esenlik ve bereketle inmesi söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "11:47"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-48-other-nations",
+      "verseId": "11:48",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَأُمَمٌ سَنُمَتِّعُهُمْ ثُمَّ يَمَسُّهُم مِّنَّا عَذَابٌ أَلِيمٌ",
+      "statementTr": "Başka topluluklara geçim verileceği, sonra acı azabın dokunacağı bildirilir.",
+      "scopeTr": "İlk bereket bildirimiyle aynı topluluklara zorunlu olarak özdeşleştirilmez.",
+      "predicate": {
+        "id": "s011_48_other_nations",
+        "labelTr": "Başka topluluklara geçim verileceği, sonra acı azabın dokunacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "contextVerseIds": [
+        "11:47"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-49-revelation",
+      "verseId": "11:49",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "تِلْكَ مِنْ أَنۢبَآءِ ٱلْغَيْبِ نُوحِيهَآ إِلَيْكَ",
+      "statementTr": "Anlatılan gayb haberlerinin Peygambere vahyedildiği bildirilir.",
+      "scopeTr": "İşaret zamiri önceki Nûh kıssasına döner.",
+      "predicate": {
+        "id": "s011_49_revelation",
+        "labelTr": "Anlatılan gayb haberlerinin Peygambere vahyedildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:48"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1522/49-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-49-not-known",
+      "verseId": "11:49",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "مَا كُنتَ تَعْلَمُهَآ أَنتَ وَلَا قَوْمُكَ مِن قَبْلِ هَٰذَا",
+      "statementTr": "Peygamberin ve kavminin bunları önceden bilmediği bildirilir.",
+      "scopeTr": "Bu anlatılan haberlerle sınırlıdır; tüm tarih bilgisi hakkında değildir.",
+      "predicate": {
+        "id": "s011_49_not_known",
+        "labelTr": "Peygamberin ve kavminin bunları önceden bilmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:48"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1522/49-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-49-patience",
+      "verseId": "11:49",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "فَٱصْبِرْ",
+      "statementTr": "Peygambere sabretmesi emredilir.",
+      "scopeTr": "Nûh kıssasının ardından gelen hitaptır.",
+      "predicate": {
+        "id": "s011_49_patience",
+        "labelTr": "Peygambere sabretmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "11:48"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1522/49-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-49-outcome",
+      "verseId": "11:49",
+      "familyIds": [
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "إِنَّ ٱلْعَٰقِبَةَ لِلْمُتَّقِينَ",
+      "statementTr": "Sonucun takvâ sahiplerine ait olduğu bildirilir.",
+      "scopeTr": "Her dünyevî olayda hemen başarı garantisi değildir.",
+      "predicate": {
+        "id": "s011_49_outcome",
+        "labelTr": "Sonucun takvâ sahiplerine ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:48"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1522/49-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s011-b-r-1",
+      "from": "s011-25-sent",
+      "to": "s007-59-sent",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "Her iki anlatı Nûh’un kendi kavmine gönderilmesini bildirir.",
+      "contributionTr": "Gönderilen kişi ve muhatap topluluk aynıdır.",
+      "differenceTr": "Hûd 25 uyarıcı sıfatına geçer; A‘râf 59 kulluk çağrısını açar.",
+      "scopeTr": "Kıssaların tüm ayrıntılarının aynı olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-2",
+      "from": "s011-26-worship",
+      "to": "s007-59-worship",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "Nûh'un kulluğu Allah'a yöneltme çağrısı iki anlatıda okunur.",
+      "contributionTr": "Hasır ve olumlu kulluk emri birlikte belirginleşir.",
+      "differenceTr": "Hûd 26 olumsuz istisnalı yapı; A‘râf 59 olumlu emir.",
+      "scopeTr": "Bütün fıkhî ibadet ayrıntıları türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-3",
+      "from": "s011-27-superiority",
+      "to": "s011-31-no-denial",
+      "type": "contrasted_with",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "İleri gelenlerin üstünlük ölçüsü Nûh'un hor görülenler hakkında ilâhî iyiliği reddetmemesiyle karşılaştırılır.",
+      "contributionTr": "Sosyal statü ile Allah'ın karşılığı ayrılır.",
+      "differenceTr": "27 kavmin iddiası; 31 Nûh'un reddettiği hüküm.",
+      "scopeTr": "Yoksulluk tek başına kurtuluş ölçüsü değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-4",
+      "from": "s011-29-no-expel",
+      "to": "s011-30-expel-question",
+      "type": "supported_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Kovmama beyanı, kovma halinde Allah'a karşı korunamayacağı sorusuyla gerekçelendirilir.",
+      "contributionTr": "Tutumun sorumluluk boyutu görünür.",
+      "differenceTr": "29 fiili reddetme; 30 farazi kovma sorusu.",
+      "scopeTr": "Kovma gerçekleşmiş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-5",
+      "from": "s011-27-followers",
+      "to": "s011-29-no-expel",
+      "type": "contrasted_with",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Takipçileri aşağılayan itiraz ile onları dışlamayı reddeden cevap birlikte okunur.",
+      "contributionTr": "Muhaliflerin sosyal sınıflaması ile Nûh'un yaklaşımı ayrılır.",
+      "differenceTr": "27 ileri gelenlerin sözü; 29 Nûh'un beyanı.",
+      "scopeTr": "Sosyal niteleme ilâhî hüküm değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-6",
+      "from": "s011-31-treasures",
+      "to": "s006-050-no-treasures",
+      "type": "reformulated_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "İki elçi anlatısında hazine iddiası üzerinden yetki sınırı okunur.",
+      "contributionTr": "Elçilik ile hazine iddiası arasındaki ayrım görünür.",
+      "differenceTr": "Hûd 31 Nûh'un sözü; En‘âm 50 Hz. Peygamber'e söylemesi istenen söz.",
+      "scopeTr": "Vahiy yoluyla bildirilen haberler inkâr edilmez; elçiler özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-7",
+      "from": "s011-31-unseen",
+      "to": "s006-050-no-unseen",
+      "type": "reformulated_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "İki elçi anlatısında gayb bilgisi üzerinden yetki sınırı okunur.",
+      "contributionTr": "Elçilik ile gayb bilgisi arasındaki ayrım görünür.",
+      "differenceTr": "Hûd 31 Nûh'un sözü; En‘âm 50 Hz. Peygamber'e söylemesi istenen söz.",
+      "scopeTr": "Vahiy yoluyla bildirilen haberler inkâr edilmez; elçiler özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-8",
+      "from": "s011-31-angel",
+      "to": "s006-050-no-angel",
+      "type": "reformulated_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "İki elçi anlatısında melek olma iddiası üzerinden yetki sınırı okunur.",
+      "contributionTr": "Elçilik ile melek olma iddiası arasındaki ayrım görünür.",
+      "differenceTr": "Hûd 31 Nûh'un sözü; En‘âm 50 Hz. Peygamber'e söylemesi istenen söz.",
+      "scopeTr": "Vahiy yoluyla bildirilen haberler inkâr edilmez; elçiler özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-9",
+      "from": "s011-32-challenge",
+      "to": "s011-33-will",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Azabı getirme talebi ilâhî dileme şartıyla cevaplanır.",
+      "contributionTr": "Meydan okuma ile azabı getirme yetkisi ayrılır.",
+      "differenceTr": "32 kavmin talebi; 33 Nûh'un cevabı.",
+      "scopeTr": "Peygamber bağımsız azap yetkisine sahip sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-10",
+      "from": "s011-36-faith-limit",
+      "to": "s011-40-few",
+      "type": "complemented_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Yeni iman olmayacağına ilişkin vahiy ile iman edenlerin azlığı birlikte okunur.",
+      "contributionTr": "Vahyin zaman sınırı ve topluluğun azlığı ayrılır.",
+      "differenceTr": "36 gelecek bildirimi; 40 geçmiş sayı nitelemesi.",
+      "scopeTr": "Azlık tek başına inkâr delili değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-11",
+      "from": "s011-36-no-grief",
+      "to": "s011-49-patience",
+      "type": "complemented_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Nûh'a teselli ile kıssanın ardından Hz. Peygamber'e sabır çağrısı birlikte okunur.",
+      "contributionTr": "İki ayrı elçiye yönelik teselli boyutu görülür.",
+      "differenceTr": "36 Nûh'a üzülmeme; 49 Hz. Peygamber'e sabır.",
+      "scopeTr": "Her acı veya üzüntü yasaklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-12",
+      "from": "s011-37-drown",
+      "to": "s011-43-separated",
+      "type": "illustrated_by",
+      "familyId": "nar-noah-family",
+      "bridgeTr": "Boğulma bildirimi anlatıda oğlun boğulanlardan olmasıyla somutlaşır.",
+      "contributionTr": "Gelecek bildirimi ile anlatılan sonuç ayırt edilir.",
+      "differenceTr": "37 zulmedenlere dair bildirim; 43 oğlun akıbeti.",
+      "scopeTr": "Oğlun tüm inanç ve davranış ayrıntıları bu bağdan üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-13",
+      "from": "nar-11-42-son-invitation",
+      "to": "s011-43-separated",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-noah-family",
+      "bridgeTr": "Oğula yapılan çağrı, dalganın ayırması ve boğulma sonucuyla birlikte okunur.",
+      "contributionTr": "Çağrı ile fiilî akıbetin ayrılığı görünür.",
+      "differenceTr": "42 davet; 43 olay sonucu.",
+      "scopeTr": "Davetin boğulmaya sebep olduğu iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-14",
+      "from": "nar-11-46-knowledge-limit",
+      "to": "s011-47-mercy-condition",
+      "type": "complemented_by",
+      "familyId": "nar-noah-family",
+      "bridgeTr": "Bilgisiz talebe karşı uyarı Nûh'un bağışlanma ve merhamet ihtiyacını dile getirmesiyle okunur.",
+      "contributionTr": "Öğüt ile dua cevabı ayrılır.",
+      "differenceTr": "46 ilâhî öğüt; 47 Nûh'un şartlı duası.",
+      "scopeTr": "Nûh'un fiilen kaybeden olduğu söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-15",
+      "from": "s011-44-judi",
+      "to": "s011-48-descent",
+      "type": "complemented_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Geminin durduğu yer bildirimi ile esenlik içinde inme emri birlikte okunur.",
+      "contributionTr": "Tufanın sona ermesi ve yeni aşamaya geçiş ayrılır.",
+      "differenceTr": "44 olay bildirimi; 48 iniş emri.",
+      "scopeTr": "Cûdî'nin modern konumu belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-b-r-16",
+      "from": "s011-25-warn",
+      "to": "s011-39-warning",
+      "type": "complemented_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Nûh'un uyarıcı oluşu azabın akıbetini bildirdiği sözle somutlaşır.",
+      "contributionTr": "Genel görev ve belirli uyarı içeriği ayrılır.",
+      "differenceTr": "25 görev beyanı; 39 geleceğe ilişkin uyarı.",
+      "scopeTr": "Zaman ve olay ayrıntıları türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "11:27",
+      "toVerse": "11:29",
+      "reasonTr": "Kavmin aşağılayıcı sosyal değerlendirmesi iman edenlerin gerçek değeri hakkında ilâhî hüküm değildir."
+    },
+    {
+      "fromVerse": "11:40",
+      "toVerse": "11:46",
+      "reasonTr": "Kurtuluş vaadinin aile kapsamından biyolojik nesep inkârı veya genel miras hükmü çıkarılmaz."
+    }
+  ]
+}
