@@ -1,0 +1,2060 @@
+{
+  "metadata": {
+    "id": "surah-008-c",
+    "surahId": 8,
+    "range": [
+      55,
+      75
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s008-c-covenant-solidarity",
+      "titleTr": "Enfâl: ahit, barış, ilâhî destek ve dayanışma",
+      "questionTr": "Ahit ve barışın şartları, tarihî bağlam, esirler ve dayanışma nasıl ayrı okunur?",
+      "summaryTr": "Sûrenin son pasajlarında şartlı bildirimler, ilâhî güvence, tarihî sınırlar ve velâyetin farklı kapsamları.",
+      "searchTermsTr": [
+        "ahit",
+        "barış",
+        "tevekkül",
+        "dayanışma",
+        "akrabalık"
+      ],
+      "mainVerseIds": [
+        "8:55",
+        "8:56",
+        "8:57",
+        "8:58",
+        "8:59",
+        "8:60",
+        "8:61",
+        "8:62",
+        "8:63",
+        "8:64",
+        "8:65",
+        "8:66",
+        "8:67",
+        "8:68",
+        "8:69",
+        "8:70",
+        "8:71",
+        "8:72",
+        "8:73",
+        "8:74",
+        "8:75"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s008-55-censure",
+      "verseId": "8:55",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلَّذِينَ كَفَرُوا۟ فَهُمْ لَا يُؤْمِنُونَ",
+      "statementTr": "İnkâr edip iman etmeme tutumunu sürdürenler Allah katında ağır biçimde kınanır.",
+      "predicate": {
+        "id": "s008_55_censure",
+        "labelTr": "İnkâr edip iman etmeme tutumunu sürdürenler Allah katında ağır biçimde kınanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "scopeTr": "56’daki belirli ahit bozma bağlamı gözetilir; başka inanç mensuplarına yönelik davranış yetkisi çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s008_pact_breakers",
+        "labelTr": "55–57 bağlamında ahdi tekrar bozan topluluk",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-56-breach",
+      "verseId": "8:56",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "ٱلَّذِينَ عَٰهَدتَّ مِنْهُمْ ثُمَّ يَنقُضُونَ عَهْدَهُمْ فِى كُلِّ مَرَّةٍ",
+      "statementTr": "Kendileriyle ahit yapılan belirli kişiler ahdi tekrar tekrar bozarlar.",
+      "predicate": {
+        "id": "s008_56_breach",
+        "labelTr": "Kendileriyle ahit yapılan belirli kişiler ahdi tekrar tekrar bozarlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "recurrent_assertion",
+      "scopeTr": "Tek bir kuşku değil tekrarlanan fiil anlatılır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:55"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s008_pact_breakers",
+        "labelTr": "55–57 bağlamında ahdi tekrar bozan topluluk",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-56-unrestrained",
+      "verseId": "8:56",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَهُمْ لَا يَتَّقُونَ",
+      "statementTr": "Anılan ahit bozucuların sakınmadığı bildirilir.",
+      "predicate": {
+        "id": "s008_56_unrestrained",
+        "labelTr": "Anılan ahit bozucuların sakınmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "description",
+      "scopeTr": "Zamir 56’daki gruba döner; bütün inkârcılara genellenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s008_pact_breakers",
+        "labelTr": "55–57 bağlamında ahdi tekrar bozan topluluk",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-57-war-context",
+      "verseId": "8:57",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "فَإِمَّا تَثْقَفَنَّهُمْ فِى ٱلْحَرْبِ فَشَرِّدْ بِهِم مَّنْ خَلْفَهُمْ لَعَلَّهُمْ يَذَّكَّرُونَ",
+      "statementTr": "Belirli ahit bozucuların savaşta ele geçmesi halinde geridekilerin ibret almasına dönük hitap bulunur.",
+      "predicate": {
+        "id": "s008_57_war_context",
+        "labelTr": "Belirli ahit bozucuların savaşta ele geçmesi halinde geridekilerin ibret almasına dönük hitap bulunur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "scopeTr": "56’daki taraf ve savaş şartı saklanır; sivillere veya güncel bireylere yönelik şiddet talimatı değildir.",
+      "conditions": [
+        {
+          "verseId": "8:57",
+          "patternAr": "فَإِمَّا تَثْقَفَنَّهُمْ فِى ٱلْحَرْبِ",
+          "labelTr": "Savaşta anılan tarafın ele geçmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "8:57",
+          "patternAr": "لَعَلَّهُمْ يَذَّكَّرُونَ",
+          "labelTr": "Geridekilerin ibret alması umudu"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Hitap edilen Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-58-notice",
+      "verseId": "8:58",
+      "familyIds": [
+        "s008-c-covenant-solidarity",
+        "nisa-pact-peace"
+      ],
+      "patternAr": "وَإِمَّا تَخَافَنَّ مِن قَوْمٍ خِيَانَةً فَٱنۢبِذْ إِلَيْهِمْ عَلَىٰ سَوَآءٍ",
+      "statementTr": "Bir topluluğun ihanetinden endişe halinde ahdin açık ve karşılıklı bilinir biçimde sona erdirilmesi istenir.",
+      "predicate": {
+        "id": "s008_58_notice",
+        "labelTr": "Bir topluluğun ihanetinden endişe halinde ahdin açık ve karşılıklı bilinir biçimde sona erdirilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_procedure",
+      "scopeTr": "Tefsirde gerekçesiz zan değil ciddi delil aranır; alâ sevâ için adalet ve süre yorumları da vardır.",
+      "conditions": [
+        {
+          "verseId": "8:58",
+          "patternAr": "وَإِمَّا تَخَافَنَّ مِن قَوْمٍ خِيَانَةً",
+          "labelTr": "Bir topluluktan ihanet endişesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1218/58-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Hitap edilen Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-58-betrayal",
+      "verseId": "8:58",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْخَآئِنِينَ",
+      "statementTr": "Allah’ın hainleri sevmediği bildirilir.",
+      "predicate": {
+        "id": "s008_58_betrayal",
+        "labelTr": "Allah’ın hainleri sevmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Antlaşma bağlamında ihanet kınanır; kişinin iç dünyasına hüküm vermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1218/58-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-59-escape",
+      "verseId": "8:59",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَلَا يَحْسَبَنَّ ٱلَّذِينَ كَفَرُوا۟ سَبَقُوٓا۟",
+      "statementTr": "İnkâr edenlerin kurtulduklarını sanmaları reddedilir.",
+      "predicate": {
+        "id": "s008_59_escape",
+        "labelTr": "İnkâr edenlerin kurtulduklarını sanmaları reddedilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "scopeTr": "İlâhî hesap ve kudret bağlamıdır; insanlara sınırsız yaptırım yetkisi vermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-59-inability",
+      "verseId": "8:59",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّهُمْ لَا يُعْجِزُونَ",
+      "statementTr": "Anılan kişilerin Allah’ı âciz bırakamayacağı bildirilir.",
+      "predicate": {
+        "id": "s008_59_inability",
+        "labelTr": "Anılan kişilerin Allah’ı âciz bırakamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "scopeTr": "Özne önceki cümledeki inkârcılardır; insan gücüne ilişkin garanti değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-60-readiness",
+      "verseId": "8:60",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَأَعِدُّوا۟ لَهُم مَّا ٱسْتَطَعْتُم مِّن قُوَّةٍ وَمِن رِّبَاطِ ٱلْخَيْلِ تُرْهِبُونَ بِهِۦ عَدُوَّ ٱللَّهِ وَعَدُوَّكُمْ وَءَاخَرِينَ مِن دُونِهِمْ",
+      "statementTr": "Tarihî çatışma bağlamında gücün yettiği ölçüde hazırlık ve caydırıcılık amacı belirtilir.",
+      "predicate": {
+        "id": "s008_60_readiness",
+        "labelTr": "Tarihî çatışma bağlamında gücün yettiği ölçüde hazırlık ve caydırıcılık amacı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "bounded_command",
+      "scopeTr": "İmkân ve amaç kaydı korunur; bireysel şiddet veya çağdaş uygulama talimatı üretilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "8:60",
+          "patternAr": "تُرْهِبُونَ بِهِۦ عَدُوَّ ٱللَّهِ وَعَدُوَّكُمْ وَءَاخَرِينَ مِن دُونِهِمْ",
+          "labelTr": "Anılan düşmanların caydırılması amacı"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1220/60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-60-knowledge",
+      "verseId": "8:60",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "لَا تَعْلَمُونَهُمُ ٱللَّهُ يَعْلَمُهُمْ",
+      "statementTr": "Muhatapların bilmediği başka kişileri Allah’ın bildiği belirtilir.",
+      "predicate": {
+        "id": "s008_60_knowledge",
+        "labelTr": "Muhatapların bilmediği başka kişileri Allah’ın bildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Gizli kişileri insanların belirleyebileceği iddia edilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1220/60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-60-spending",
+      "verseId": "8:60",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَمَا تُنفِقُوا۟ مِن شَىْءٍ فِى سَبِيلِ ٱللَّهِ يُوَفَّ إِلَيْكُمْ",
+      "statementTr": "Allah yolunda yapılan harcamanın karşılığının eksiksiz verileceği bildirilir.",
+      "predicate": {
+        "id": "s008_60_spending",
+        "labelTr": "Allah yolunda yapılan harcamanın karşılığının eksiksiz verileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_promise",
+      "scopeTr": "Allah yolu kaydı korunur; dünyevî mali getiri formülü değildir.",
+      "conditions": [
+        {
+          "verseId": "8:60",
+          "patternAr": "وَمَا تُنفِقُوا۟ مِن شَىْءٍ فِى سَبِيلِ ٱللَّهِ",
+          "labelTr": "Allah yolunda bir şey harcanması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1220/60-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-60-justice",
+      "verseId": "8:60",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَأَنتُمْ لَا تُظْلَمُونَ",
+      "statementTr": "Muhatapların haksızlığa uğratılmayacağı bildirilir.",
+      "predicate": {
+        "id": "s008_60_justice",
+        "labelTr": "Muhatapların haksızlığa uğratılmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "promise",
+      "scopeTr": "Harcama karşılığı bağlamındadır; tüm dünyevî kayıpların önlenmesi vaadi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1220/60-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-61-trust",
+      "verseId": "8:61",
+      "familyIds": [
+        "s008-c-covenant-solidarity",
+        "nisa-pact-peace"
+      ],
+      "patternAr": "وَتَوَكَّلْ عَلَى ٱللَّهِ",
+      "statementTr": "Barışa yönelme hitabıyla birlikte Allah’a güvenmek istenir.",
+      "predicate": {
+        "id": "s008_61_trust",
+        "labelTr": "Barışa yönelme hitabıyla birlikte Allah’a güvenmek istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "62’nin aldatma ihtimali bağlamında okunur; tedbiri terk etme anlamına gelmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1221/61-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Hitap edilen Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-61-attributes",
+      "verseId": "8:61",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "statementTr": "Allah’ın işiten ve bilen olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_61_attributes",
+        "labelTr": "Allah’ın işiten ve bilen olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Barış ve tevekkül hitabını izleyen ilâhî nitelik bildirimi.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1221/61-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-62-sufficiency",
+      "verseId": "8:62",
+      "familyIds": [
+        "s008-c-covenant-solidarity",
+        "nisa-pact-peace"
+      ],
+      "patternAr": "وَإِن يُرِيدُوٓا۟ أَن يَخْدَعُوكَ فَإِنَّ حَسْبَكَ ٱللَّهُ",
+      "statementTr": "Aldatma niyeti söz konusu olsa da Peygamber’e Allah’ın yeter olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_62_sufficiency",
+        "labelTr": "Aldatma niyeti söz konusu olsa da Peygamber’e Allah’ın yeter olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Barış hitabının devamıdır; kanıtlanmış ihanet ile sırf olasılık karıştırılmaz.",
+      "conditions": [
+        {
+          "verseId": "8:62",
+          "patternAr": "وَإِن يُرِيدُوٓا۟ أَن يَخْدَعُوكَ",
+          "labelTr": "Karşı tarafın aldatmak istemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1222/62-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-62-support",
+      "verseId": "8:62",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "هُوَ ٱلَّذِىٓ أَيَّدَكَ بِنَصْرِهِۦ وَبِٱلْمُؤْمِنِينَ",
+      "statementTr": "Allah’ın Peygamber’i kendi yardımı ve müminlerle desteklediği bildirilir.",
+      "predicate": {
+        "id": "s008_62_support",
+        "labelTr": "Allah’ın Peygamber’i kendi yardımı ve müminlerle desteklediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "Geçmiş destek anlatılır; gelecekte her insan kararının başarılı olacağı söylenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1222/62-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-63-unity",
+      "verseId": "8:63",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَلَٰكِنَّ ٱللَّهَ أَلَّفَ بَيْنَهُمْ",
+      "statementTr": "Müminlerin gönüllerini birleştirenin Allah olduğu vurgulanır.",
+      "predicate": {
+        "id": "s008_63_unity",
+        "labelTr": "Müminlerin gönüllerini birleştirenin Allah olduğu vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "scopeTr": "İlk cümledeki gönül birleşmesini açıklayan aynı yargı; iki olay sayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1222/62-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-63-counterfactual",
+      "verseId": "8:63",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "لَوْ أَنفَقْتَ مَا فِى ٱلْأَرْضِ جَمِيعًا مَّآ أَلَّفْتَ بَيْنَ قُلُوبِهِمْ",
+      "statementTr": "Yeryüzündeki her şey harcansa bile Peygamber’in onların gönüllerini birleştiremeyeceği belirtilir.",
+      "predicate": {
+        "id": "s008_63_counterfactual",
+        "labelTr": "Yeryüzündeki her şey harcansa bile Peygamber’in onların gönüllerini birleştiremeyeceği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "counterfactual",
+      "scopeTr": "Gerçekleşmiş harcama değildir; maddî yardımın daima yararsızlığı çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "8:63",
+          "patternAr": "لَوْ أَنفَقْتَ مَا فِى ٱلْأَرْضِ جَمِيعًا",
+          "labelTr": "Yeryüzündeki her şeyin harcandığı varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1222/62-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Hitap edilen Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-63-attributes",
+      "verseId": "8:63",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّهُۥ عَزِيزٌ حَكِيمٌ",
+      "statementTr": "Allah’ın izzet ve hikmet sahibi olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_63_attributes",
+        "labelTr": "Allah’ın izzet ve hikmet sahibi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Gönüllerin birleştirilmesi anlatısının sonunda yer alır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1222/62-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-64-sufficiency",
+      "verseId": "8:64",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "يَٰٓأَيُّهَا ٱلنَّبِىُّ حَسْبُكَ ٱللَّهُ وَمَنِ ٱتَّبَعَكَ مِنَ ٱلْمُؤْمِنِينَ",
+      "statementTr": "Peygamber’e yeterlik güvencesi verilir ve ona uyan müminler ifadeye dahil edilir.",
+      "predicate": {
+        "id": "s008_64_sufficiency",
+        "labelTr": "Peygamber’e yeterlik güvencesi verilir ve ona uyan müminler ifadeye dahil edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Kur’an Yolu iki gramer okuması aktarır; Allah’ın Peygamber ve müminlere yeterliği veya Allah ve müminlerin Peygamber’e yeterliği kesin tek seçeneğe indirgenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1224/64-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-65-exhortation",
+      "verseId": "8:65",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "يَٰٓأَيُّهَا ٱلنَّبِىُّ حَرِّضِ ٱلْمُؤْمِنِينَ عَلَى ٱلْقِتَالِ",
+      "statementTr": "Peygamber’e tarihî savaş bağlamında müminlere teşvikte bulunması hitabı yöneltilir.",
+      "predicate": {
+        "id": "s008_65_exhortation",
+        "labelTr": "Peygamber’e tarihî savaş bağlamında müminlere teşvikte bulunması hitabı yöneltilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Savaş bağlamı ve muhatap korunur; bireylere saldırı çağrısı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Hitap edilen Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-65-first-condition",
+      "verseId": "8:65",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِن يَكُن مِّنكُمْ عِشْرُونَ صَٰبِرُونَ يَغْلِبُوا۟ مِا۟ئَتَيْنِ",
+      "statementTr": "Sabır kaydı taşıyan ilk şartlı üstün gelme bildirimi yer alır.",
+      "predicate": {
+        "id": "s008_65_first_condition",
+        "labelTr": "Sabır kaydı taşıyan ilk şartlı üstün gelme bildirimi yer alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "66’daki hafifletme okunmadan kalıcı yükümlülük ya da evrensel başarı garantisi sayılmaz.",
+      "conditions": [
+        {
+          "verseId": "8:65",
+          "patternAr": "إِن يَكُن مِّنكُمْ عِشْرُونَ صَٰبِرُونَ",
+          "labelTr": "İlk karşılaşmanın sabır kaydı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-65-second-condition",
+      "verseId": "8:65",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَإِن يَكُن مِّنكُم مِّا۟ئَةٌ يَغْلِبُوٓا۟ أَلْفًا مِّنَ ٱلَّذِينَ كَفَرُوا۟",
+      "statementTr": "İkinci şartlı üstün gelme bildirimi belirli karşıt toplulukla sınırlanır.",
+      "predicate": {
+        "id": "s008_65_second_condition",
+        "labelTr": "İkinci şartlı üstün gelme bildirimi belirli karşıt toplulukla sınırlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Önceki sabır kaydı ve 66’daki değişimle birlikte okunur; uygulama hesabı değildir.",
+      "conditions": [
+        {
+          "verseId": "8:65",
+          "patternAr": "وَإِن يَكُن مِّنكُم مِّا۟ئَةٌ",
+          "labelTr": "İkinci şartlı karşılaşma kaydı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-65-reason",
+      "verseId": "8:65",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "بِأَنَّهُمْ قَوْمٌ لَّا يَفْقَهُونَ",
+      "statementTr": "Karşı tarafın kavrayış eksikliği önceki bildirimin gerekçesi olarak belirtilir.",
+      "predicate": {
+        "id": "s008_65_reason",
+        "labelTr": "Karşı tarafın kavrayış eksikliği önceki bildirimin gerekçesi olarak belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "causal_explanation",
+      "scopeTr": "Zamir belirli gruba bağlıdır; başka din mensupları hakkında genel zihinsel niteleme değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-66-easing",
+      "verseId": "8:66",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "ٱلْـَٰٔنَ خَفَّفَ ٱللَّهُ عَنكُمْ وَعَلِمَ أَنَّ فِيكُمْ ضَعْفًا",
+      "statementTr": "Allah’ın muhataplardaki zayıflığı bildiği ve şimdi yüklerini hafiflettiği belirtilir.",
+      "predicate": {
+        "id": "s008_66_easing",
+        "labelTr": "Allah’ın muhataplardaki zayıflığı bildiği ve şimdi yüklerini hafiflettiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Şimdi ifadesi değişimi bildirir; önceki hükmün niteliğine dair fıkhî tartışma açık kalır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-66-first-condition",
+      "verseId": "8:66",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "فَإِن يَكُن مِّنكُم مِّا۟ئَةٌ صَابِرَةٌ يَغْلِبُوا۟ مِا۟ئَتَيْنِ",
+      "statementTr": "Hafifletme sonrasındaki ilk şartlı bildirimde sabır kaydı korunur.",
+      "predicate": {
+        "id": "s008_66_first_condition",
+        "labelTr": "Hafifletme sonrasındaki ilk şartlı bildirimde sabır kaydı korunur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Önceki ayetin yeniden düzenlenen bağlamıdır; güncel başarı garantisi değildir.",
+      "conditions": [
+        {
+          "verseId": "8:66",
+          "patternAr": "فَإِن يَكُن مِّنكُم مِّا۟ئَةٌ صَابِرَةٌ",
+          "labelTr": "İlk şart ve sabır kaydı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-66-second-condition",
+      "verseId": "8:66",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَإِن يَكُن مِّنكُمْ أَلْفٌ يَغْلِبُوٓا۟ أَلْفَيْنِ بِإِذْنِ ٱللَّهِ",
+      "statementTr": "İkinci şartlı bildirimde üstün gelme Allah’ın iznine bağlanır.",
+      "predicate": {
+        "id": "s008_66_second_condition",
+        "labelTr": "İkinci şartlı bildirimde üstün gelme Allah’ın iznine bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "İzin kaydının iki cümleye etkisi ayrıca incelenir; uygulama hesabı değildir.",
+      "conditions": [
+        {
+          "verseId": "8:66",
+          "patternAr": "وَإِن يَكُن مِّنكُمْ أَلْفٌ",
+          "labelTr": "İkinci şart kaydı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-66-with-patient",
+      "verseId": "8:66",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ",
+      "statementTr": "Allah’ın sabredenlerle beraber olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_66_with_patient",
+        "labelTr": "Allah’ın sabredenlerle beraber olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İlâhî destek bağlamıdır; otomatik dünya başarısı çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enf%C3%A2l-S%C3%BBresi-8/ayet-62/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-67-captivity-limit",
+      "verseId": "8:67",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "مَا كَانَ لِنَبِىٍّ أَن يَكُونَ لَهُۥٓ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِى ٱلْأَرْضِ",
+      "statementTr": "Peygamberin esir edinmesine tarihî çatışmanın belirli aşamasına kadar sınır konur.",
+      "predicate": {
+        "id": "s008_67_captivity_limit",
+        "labelTr": "Peygamberin esir edinmesine tarihî çatışmanın belirli aşamasına kadar sınır konur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "restriction_until_condition",
+      "scopeTr": "Bedir bağlamı ve 68–69 ile Muhammed 47:4 birlikte incelenmeli; bütün savaşlarda esir alınmasını yasaklayan veya öldürmeyi emreden hüküm üretilmez.",
+      "conditions": [
+        {
+          "verseId": "8:67",
+          "patternAr": "حَتَّىٰ يُثْخِنَ فِى ٱلْأَرْضِ",
+          "labelTr": "Ayetin belirttiği sınırın gerçekleşmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:68",
+        "8:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-67-attributes",
+      "verseId": "8:67",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+      "statementTr": "Allah’ın izzet ve hikmet sahibi olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_67_attributes",
+        "labelTr": "Allah’ın izzet ve hikmet sahibi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Geçici yarar ile âhiret karşılaştırmasının ardından gelir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-68-prior-decree",
+      "verseId": "8:68",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "لَّوْلَا كِتَٰبٌ مِّنَ ٱللَّهِ سَبَقَ لَمَسَّكُمْ فِيمَآ أَخَذْتُمْ عَذَابٌ عَظِيمٌ",
+      "statementTr": "Önceden verilmiş ilâhî hüküm olmasaydı alınan şey sebebiyle büyük azap dokunacağı bildirilir.",
+      "predicate": {
+        "id": "s008_68_prior_decree",
+        "labelTr": "Önceden verilmiş ilâhî hüküm olmasaydı alınan şey sebebiyle büyük azap dokunacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual",
+      "scopeTr": "Gerçekleşmiş azap anlatılmaz; kitabın tam göndergesi ve yorum ayrıntısı açık kalır.",
+      "conditions": [
+        {
+          "verseId": "8:68",
+          "patternAr": "لَّوْلَا كِتَٰبٌ مِّنَ ٱللَّهِ سَبَقَ",
+          "labelTr": "Önceki ilâhî hükmün bulunmadığı varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:67",
+        "8:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-69-permission",
+      "verseId": "8:69",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "فَكُلُوا۟ مِمَّا غَنِمْتُمْ حَلَٰلًا طَيِّبًا",
+      "statementTr": "Elde edilen ganimetin helâl ve temiz olarak yenmesine izin verilir.",
+      "predicate": {
+        "id": "s008_69_permission",
+        "labelTr": "Elde edilen ganimetin helâl ve temiz olarak yenmesine izin verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "permission",
+      "scopeTr": "67–68’deki kınama silinmez; her türlü edinimin helâl olduğu çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:67",
+        "8:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-69-taqwa",
+      "verseId": "8:69",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱتَّقُوا۟ ٱللَّهَ",
+      "statementTr": "Allah’a karşı sakınma istenir.",
+      "predicate": {
+        "id": "s008_69_taqwa",
+        "labelTr": "Allah’a karşı sakınma istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Ganimet izniyle birlikte verilen sorumluluk kaydıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "addressed_believers",
+        "labelTr": "Hitabın mümin muhatapları",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-69-mercy",
+      "verseId": "8:69",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+      "statementTr": "Allah’ın bağışlayıcı ve merhametli olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_69_mercy",
+        "labelTr": "Allah’ın bağışlayıcı ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "İzin ve takvâ hitabını izleyen ilâhî niteliklerdir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1227/67-69-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-70-address",
+      "verseId": "8:70",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "يَٰٓأَيُّهَا ٱلنَّبِىُّ قُل لِّمَن فِىٓ أَيْدِيكُم مِّنَ ٱلْأَسْرَىٰٓ",
+      "statementTr": "Peygamber’e eldeki esirlere bir bildirim iletmesi emredilir.",
+      "predicate": {
+        "id": "s008_70_address",
+        "labelTr": "Peygamber’e eldeki esirlere bir bildirim iletmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "mediated_command",
+      "scopeTr": "Takip eden şartlı vaat esirlere yöneltilir; muhatap ayrımı korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1230/70-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "prophet_addressed",
+        "labelTr": "Hitap edilen Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-70-promise",
+      "verseId": "8:70",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِن يَعْلَمِ ٱللَّهُ فِى قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّآ أُخِذَ مِنكُمْ وَيَغْفِرْ لَكُمْ",
+      "statementTr": "Allah kalplerinde hayır bilirse esirlere alınandan daha hayırlısını verme ve bağışlama vaadi bildirilir.",
+      "predicate": {
+        "id": "s008_70_promise",
+        "labelTr": "Allah kalplerinde hayır bilirse esirlere alınandan daha hayırlısını verme ve bağışlama vaadi bildirilir."
+      },
+      "speaker": {
+        "id": "prophet_addressed",
+        "labelTr": "İlâhî emirle bildiren Peygamber"
+      },
+      "polarity": "positive",
+      "modality": "conditional_promise",
+      "scopeTr": "Peygamber aracılığıyla bildirilen vaadin faili Allah, muhatabı esirlerdir; kayıtsız iade veya bağışlama garantisi değildir.",
+      "conditions": [
+        {
+          "verseId": "8:70",
+          "patternAr": "إِن يَعْلَمِ ٱللَّهُ فِى قُلُوبِكُمْ خَيْرًا",
+          "labelTr": "Allah’ın kalplerinde hayır bilmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1230/70-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "s008_captives",
+        "labelTr": "70–71 bağlamındaki esirler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-70-mercy",
+      "verseId": "8:70",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+      "statementTr": "Allah’ın bağışlayıcı ve merhametli olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_70_mercy",
+        "labelTr": "Allah’ın bağışlayıcı ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Şartlı vaatten ayrı ilâhî nitelik bildirimi.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1230/70-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-71-betrayal",
+      "verseId": "8:71",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَإِن يُرِيدُوا۟ خِيَانَتَكَ فَقَدْ خَانُوا۟ ٱللَّهَ مِن قَبْلُ فَأَمْكَنَ مِنْهُمْ",
+      "statementTr": "Esirlerin ihanet istemesi ihtimaline karşı önceki ihanet ve Allah’ın onlar üzerinde imkân vermesi hatırlatılır.",
+      "predicate": {
+        "id": "s008_71_betrayal",
+        "labelTr": "Esirlerin ihanet istemesi ihtimaline karşı önceki ihanet ve Allah’ın onlar üzerinde imkân vermesi hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "scopeTr": "Yeni ihanetin gerçekleştiği iddia edilmez; 70’teki iyileşme ihtimali korunur.",
+      "conditions": [
+        {
+          "verseId": "8:71",
+          "patternAr": "وَإِن يُرِيدُوا۟ خِيَانَتَكَ",
+          "labelTr": "Esirlerin ihanet istemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-71-attributes",
+      "verseId": "8:71",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+      "statementTr": "Allah’ın bilen ve hikmet sahibi olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_71_attributes",
+        "labelTr": "Allah’ın bilen ve hikmet sahibi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Esirlerin farklı niyetleri bağlamında ilâhî bilgi vurgulanır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-72-mutual",
+      "verseId": "8:72",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَٰٓئِكَ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍ",
+      "statementTr": "İman edip hicret eden ve çaba gösterenlerle onları barındırıp destekleyenlerin karşılıklı velâyeti bildirilir.",
+      "predicate": {
+        "id": "s008_72_mutual",
+        "labelTr": "İman edip hicret eden ve çaba gösterenlerle onları barındırıp destekleyenlerin karşılıklı velâyeti bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Tarihî iki grup belirtilir; velâyetin bütün hukukî anlamları tek karşılığa indirgenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s008_migrants_helpers",
+        "labelTr": "Hicret eden ve onları destekleyen müminler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-72-vision",
+      "verseId": "8:72",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "statementTr": "Allah’ın muhatapların yaptıklarını gördüğü bildirilir.",
+      "predicate": {
+        "id": "s008_72_vision",
+        "labelTr": "Allah’ın muhatapların yaptıklarını gördüğü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Yardımın şartı ve ahit istisnasının ardından gelir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-73-mutual",
+      "verseId": "8:73",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَٱلَّذِينَ كَفَرُوا۟ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍ",
+      "statementTr": "İnkâr edenlerin birbirlerine velî oldukları bildirilir.",
+      "predicate": {
+        "id": "s008_73_mutual",
+        "labelTr": "İnkâr edenlerin birbirlerine velî oldukları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Pasajdaki karşılıklı bağ anlatılır; başka din mensuplarıyla her ilişkiyi yasaklayan hüküm çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-73-warning",
+      "verseId": "8:73",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِلَّا تَفْعَلُوهُ تَكُن فِتْنَةٌ فِى ٱلْأَرْضِ وَفَسَادٌ كَبِيرٌ",
+      "statementTr": "Belirtilen davranış yapılmazsa yeryüzünde fitne ve büyük bozulma olacağı uyarısı yapılır.",
+      "predicate": {
+        "id": "s008_73_warning",
+        "labelTr": "Belirtilen davranış yapılmazsa yeryüzünde fitne ve büyük bozulma olacağı uyarısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "scopeTr": "Tefalûhu zamirinin önceki yardımlaşma ve velâyet bağlarına dönüşünün ayrıntısı açık tutulur.",
+      "conditions": [
+        {
+          "verseId": "8:73",
+          "patternAr": "إِلَّا تَفْعَلُوهُ",
+          "labelTr": "Önceki davranışın yerine getirilmemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:72"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-74-faith",
+      "verseId": "8:74",
+      "familyIds": [
+        "s008-c-covenant-solidarity",
+        "nisa-hijra-solidarity"
+      ],
+      "patternAr": "وَٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَٰٓئِكَ هُمُ ٱلْمُؤْمِنُونَ حَقًّا",
+      "statementTr": "İman edip hicret eden ve çaba gösterenlerle barındırıp destekleyenler gerçek müminler olarak nitelenir.",
+      "predicate": {
+        "id": "s008_74_faith",
+        "labelTr": "İman edip hicret eden ve çaba gösterenlerle barındırıp destekleyenler gerçek müminler olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "classification",
+      "scopeTr": "Kur’an Yolu bunu imanın dışa vuran güçlü delilleri olarak açıklar; hicret etmeyenlerin imanı geçersiz sayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:72",
+        "8:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1234/74-75-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s008_migrants_helpers",
+        "labelTr": "Hicret eden ve onları destekleyen müminler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s008-74-reward",
+      "verseId": "8:74",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "لَّهُم مَّغْفِرَةٌ وَرِزْقٌ كَرِيمٌ",
+      "statementTr": "Belirtilen müminlere bağışlanma ve değerli rızık vaat edilir.",
+      "predicate": {
+        "id": "s008_74_reward",
+        "labelTr": "Belirtilen müminlere bağışlanma ve değerli rızık vaat edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "scopeTr": "74’teki gruba dönen zamir korunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1234/74-75-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s008-75-inclusion",
+      "verseId": "8:75",
+      "familyIds": [
+        "s008-c-covenant-solidarity",
+        "nisa-hijra-solidarity"
+      ],
+      "patternAr": "وَٱلَّذِينَ ءَامَنُوا۟ مِنۢ بَعْدُ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ مَعَكُمْ فَأُو۟لَٰٓئِكَ مِنكُمْ",
+      "statementTr": "Daha sonra iman edip hicret eden ve muhataplarla çaba gösterenlerin de topluluğa dahil olduğu bildirilir.",
+      "predicate": {
+        "id": "s008_75_inclusion",
+        "labelTr": "Daha sonra iman edip hicret eden ve muhataplarla çaba gösterenlerin de topluluğa dahil olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Sonradan katılanlar için belirtilen nitelikler saklanır; tüm siyasî aidiyetler aynı sayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1234/74-75-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-75-kinship",
+      "verseId": "8:75",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "وَأُو۟لُوا۟ ٱلْأَرْحَامِ بَعْضُهُمْ أَوْلَىٰ بِبَعْضٍ فِى كِتَٰبِ ٱللَّهِ",
+      "statementTr": "Akrabalık bağı bulunanların Allah’ın hükmünde birbirlerine önceliği bildirilir.",
+      "predicate": {
+        "id": "s008_75_kinship",
+        "labelTr": "Akrabalık bağı bulunanların Allah’ın hükmünde birbirlerine önceliği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "normative_distinction",
+      "scopeTr": "Yardımlaşmada öncelik ile miras hukukuna etkisi ayrılır; Kur’an Yolu miras konusunda görüş farklılığı kaydeder.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1234/74-75-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s008-75-knowledge",
+      "verseId": "8:75",
+      "familyIds": [
+        "s008-c-covenant-solidarity"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌۢ",
+      "statementTr": "Allah’ın her şeyi bildiği bildirilir.",
+      "predicate": {
+        "id": "s008_75_knowledge",
+        "labelTr": "Allah’ın her şeyi bildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "scopeTr": "Sûre sonundaki kapsamlı ilâhî bilgi bildirimi.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Enf%C3%A2l-suresi/1234/74-75-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "s008-c-r-1",
+      "from": "s008-55-censure",
+      "to": "s008-56-breach",
+      "type": "specified_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Ağır kınama, ardışık ayette belirli ahit bozma tutumuyla ayrıntılanır.",
+      "contributionTr": "Kınamanın yakın tarihî ve davranışsal bağlamını gösterir.",
+      "differenceTr": "55 inkârda ısrar, 56 tekrarlanan ahit ihlali.",
+      "scopeTr": "Farklı inanç sahipleri otomatik ahit bozucu sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-2",
+      "from": "s008-56-breach",
+      "to": "s008-58-notice",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Tekrarlanan ihlal ile ihanet kaygısında açık bildirim usulü birlikte okunur.",
+      "contributionTr": "Fiilî ihlali muhtemel ihlale karşı usulden ayırır.",
+      "differenceTr": "56 gerçekleşen tekrar, 58 ciddi kaygıya bağlı prosedür.",
+      "scopeTr": "Her şüphe fiilî ihlal değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-3",
+      "from": "s008-58-notice",
+      "to": "nisa-a-8-61-peace-response",
+      "type": "complemented_by",
+      "familyId": "nisa-pact-peace",
+      "bridgeTr": "Ahdi sonlandırma usulü ile barışa olumlu cevap ayrı şartlı hitaplardır.",
+      "contributionTr": "Antlaşma bağlamında açık tutum ve barış ihtimalini birlikte gösterir.",
+      "differenceTr": "58 ihanet kaygısı, 61 barışa yönelme koşulu.",
+      "scopeTr": "Bir ayetin şartı diğerine taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-4",
+      "from": "nisa-a-8-61-peace-response",
+      "to": "s008-62-sufficiency",
+      "type": "complemented_by",
+      "familyId": "nisa-pact-peace",
+      "bridgeTr": "Barışa yönelme hitabını aldatma ihtimalinde ilâhî güvence izler.",
+      "contributionTr": "Barış isteği ile samimiyet hakkındaki kaygıyı ayırır.",
+      "differenceTr": "61 davranış isteği, 62 şartlı güvence.",
+      "scopeTr": "Aldatma olasılığı tek başına barış hükmünü kaldırmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-5",
+      "from": "s008-61-trust",
+      "to": "s008-62-sufficiency",
+      "type": "supported_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Allah’a güvenme hitabının ardından Allah’ın yeterliği bildirilir.",
+      "contributionTr": "Tevekkülün ilâhî güvenceye dayanan yönünü açar.",
+      "differenceTr": "61 davranış isteği, 62 olası aldatmada güvence.",
+      "scopeTr": "Tedbirsizlik veya her tercihin doğruluğu anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-6",
+      "from": "s008-62-support",
+      "to": "s008-63-unity",
+      "type": "specified_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Müminlerle verilen desteğin ardından gönüllerin birliği anlatılır.",
+      "contributionTr": "Desteğin maddî olmayan toplumsal boyutunu gösterir.",
+      "differenceTr": "62 yardım ve müminler; 63 gönüllerin kaynaşması.",
+      "scopeTr": "Tüm tarihî yardım biçimleri aynı olay sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-7",
+      "from": "s008-62-sufficiency",
+      "to": "s008-64-sufficiency",
+      "type": "reformulated_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Allah’ın yeterliği daha sonra tâbi müminleri anarak tekrar ele alınır.",
+      "contributionTr": "Güvence hitabının genişleyen okuma çevresini gösterir.",
+      "differenceTr": "62 aldatma ihtimali, 64 tâbi müminleri içeren ifade.",
+      "scopeTr": "64’ün gramer ihtilafı ortadan kaldırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-8",
+      "from": "s008-65-first-condition",
+      "to": "s008-66-easing",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "İlk şartlı bildirimi sonraki açık hafifletme kaydı izler.",
+      "contributionTr": "Zaman değişimini ve muhatapların zayıflığının dikkate alınmasını gösterir.",
+      "differenceTr": "65 önceki bildirim, 66 şimdi yükün hafifletilmesi.",
+      "scopeTr": "Otomatik savaş hesabı veya nesih kararı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-9",
+      "from": "s008-65-second-condition",
+      "to": "s008-66-second-condition",
+      "type": "contrasted_with",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "İki ayetin ikinci şartlı bildirimleri hafifletme sonrası farklılaşır.",
+      "contributionTr": "Yeni bağlamda ilâhî izin kaydının görünür olduğunu gösterir.",
+      "differenceTr": "65 karşı tarafın niteliğiyle devam eder, 66 izinle.",
+      "scopeTr": "Sayısal sonuç evrensel garanti sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-10",
+      "from": "s008-67-captivity-limit",
+      "to": "s008-69-permission",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Esir edinmenin sınırı ve elde edilmiş ganimeti kullanma izni birlikte okunur.",
+      "contributionTr": "Önceki kınamayı sonraki izinle karıştırmayı önler.",
+      "differenceTr": "67 tarihî sınır, 69 helâl ve temiz kullanım.",
+      "scopeTr": "Birinin kapsamı diğerinin bütün hükümlerine aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-11",
+      "from": "s008-68-prior-decree",
+      "to": "s008-69-permission",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Gerçekleşmeyen azap tasviri ile sonraki izin ardışık okunur.",
+      "contributionTr": "Önceki hüküm kaydıyla fiilî durumun ayrımını korur.",
+      "differenceTr": "68 karşı-olgusal ceza, 69 izin ve kullanım.",
+      "scopeTr": "Kitabın bütün göndergeleri kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-12",
+      "from": "s008-70-promise",
+      "to": "s008-71-betrayal",
+      "type": "contrasted_with",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Esirlerin kalplerinde hayır olması ile ihanet istemesi iki ayrı ihtimaldir.",
+      "contributionTr": "Esirlerin tek bir niyet altında toplanmasını önler.",
+      "differenceTr": "70 şartlı lütuf, 71 olası ihanet ve geçmiş hatırlatma.",
+      "scopeTr": "İhanetin gerçekleştiği veya bağışlanmanın kayıtsız olduğu iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-13",
+      "from": "s008-72-mutual",
+      "to": "s008-73-warning",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Karşılıklı dayanışmayı, ilgili davranış yapılmazsa bozulma olacağı uyarısı izler.",
+      "contributionTr": "Dayanışma ve toplumsal sorumluluk bağlamını korur.",
+      "differenceTr": "72 belirli grupların bağı, 73 zamirli şartlı uyarı.",
+      "scopeTr": "Zamirin tam göndergesi ayrıca incelenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-14",
+      "from": "s008-72-mutual",
+      "to": "s008-74-faith",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "Aynı hicret ve destek grupları velâyet ve gerçek iman bakımından ayrı nitelenir.",
+      "contributionTr": "Topluluk bağı ile iman övgüsünü birbirine indirgemez.",
+      "differenceTr": "72 karşılıklı velâyet; 74 iman niteliği.",
+      "scopeTr": "Hicret etmeyenlerin imanını geçersiz saymaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-15",
+      "from": "s008-74-faith",
+      "to": "s008-75-inclusion",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "İlk grupların övgüsünü daha sonra katılanların dahil edilmesi izler.",
+      "contributionTr": "Topluluğa sonradan katılımın da tanındığını gösterir.",
+      "differenceTr": "74 övgü, 75 sonraki katılımcıların aidiyeti.",
+      "scopeTr": "Bütün hukukî şartlar eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s008-c-r-16",
+      "from": "nisa-a-8-72-hijra-walaya",
+      "to": "s008-74-faith",
+      "type": "complemented_by",
+      "familyId": "nisa-hijra-solidarity",
+      "bridgeTr": "Hicret etmeyenlerin imanının tanındığı velâyet sınırlaması ile hicret edenlerin övgüsü birlikte okunur.",
+      "contributionTr": "İman niteliğinin velâyet sınırlamasıyla özdeş olmadığını gösterir.",
+      "differenceTr": "72 hicret öncesi sınır, 74 hicret ve desteğin övgüsü.",
+      "scopeTr": "Hicret etmeyenler inkârcı ilan edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Editoryal birlikte okuma; açık çift atfı siciline eklenmedi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "8:55",
+      "toVerse": "8:73",
+      "reasonTr": "İnkâr lafzı ortaklığı ahit bozma bağlamıyla velâyet bildirimini aynı hüküm yapmaz."
+    },
+    {
+      "fromVerse": "8:58",
+      "toVerse": "8:71",
+      "reasonTr": "İhanet lafzı ortaklığı ahit feshi usulü ile esirlerin niyetine ilişkin ihtimali aynı hukukî durum yapmaz."
+    }
+  ]
+}
