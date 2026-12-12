@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "id": "surah-007-d",
+    "surahId": 7,
+    "range": [
+      80,
+      102
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_analytical_draft",
+    "source": "original_arabic"
+  },
+  "verseNotes": [],
+  "relations": [
+    {
+      "id": "s007-d-a-exception",
+      "fromVerseId": "7:83",
+      "toVerseId": "7:99",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "فانجينه واهله الا امراته",
+      "toPatternAr": "فلا يامن مكر الله الا القوم الخسرون",
+      "bridgeTr": "İki ayrı illâ yapısı istisnanın cümledeki işlevi bakımından karşılaştırılır.",
+      "contributionTr": "Kurtulan aileden istisna ile olumsuzlukta hasr ayrılır.",
+      "differenceTr": "83 kurtuluş kapsamı; 99 emin olma niteliği.",
+      "scopeTr": "Ortak edattan iki grubun aynı olduğu çıkarılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-d-a-conditions",
+      "fromVerseId": "7:87",
+      "toVerseId": "7:90",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "وان كان طائفة منكم امنوا بالذي ارسلت به وطائفة لم يؤمنوا فاصبروا حتي يحكم الله بيننا",
+      "toPatternAr": "لئن اتبعتم شعيبا انكم اذا لخسرون",
+      "bridgeTr": "Şartlı buyruk ve şartlı insan iddiası farklı söz edimleri olarak karşılaştırılır.",
+      "contributionTr": "Şartın kapsamı ve söyleyenin amacı ayrılır.",
+      "differenceTr": "87 Şuayb’ın sabır çağrısı; 90 ileri gelenlerin kayıp iddiası.",
+      "scopeTr": "İki şart birbirinin yerine kullanılamaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-d-a-counterfactual",
+      "fromVerseId": "7:96",
+      "toVerseId": "7:100",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "ولو ان اهل القري امنوا واتقوا لفتحنا عليهم بركت من السماء والارض",
+      "toPatternAr": "لو نشاء اصبنهم بذنوبهم",
+      "bridgeTr": "Lev ile kurulan iki gerçekleşmemiş şart yapısı karşılaştırılır.",
+      "contributionTr": "İnsanların iman ve sakınması ile ilâhî irade şartı ayrılır.",
+      "differenceTr": "96 bereket açma, 100 günahlar nedeniyle uğratma ihtimali.",
+      "scopeTr": "Şartlar ve sonuçlar birbirine aktarılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-d-a-majority",
+      "fromVerseId": "7:101",
+      "toVerseId": "7:102",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "كذلك يطبع الله علي قلوب الكفرين",
+      "toPatternAr": "وان وجدنا اكثرهم لفسقين",
+      "bridgeTr": "Niteleme kapsamı belirli grup ve çoğunluk ifadeleri üzerinden karşılaştırılır.",
+      "contributionTr": "İnkârcı grup ile çoğunluk bildiriminin farklılığı görünür.",
+      "differenceTr": "101 inkârcı kalpleri; 102 anılan halkın çoğu.",
+      "scopeTr": "Çoğunluk tüm bireyler veya iki kümenin özdeşliği sayılmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-d-a-simile",
+      "fromVerseId": "7:91",
+      "toVerseId": "7:92",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "فاصبحوا في دارهم جثمين",
+      "toPatternAr": "الذين كذبوا شعيبا كان لم يغنوا فيها",
+      "bridgeTr": "Gerçekleşmiş anlatı ve kâ-en ile kurulan benzetme karşılaştırılır.",
+      "contributionTr": "Olay anlatımı ile yokluk benzetmesi ayrılır.",
+      "differenceTr": "91 yere serilme, 92 sanki hiç yaşamamış olma.",
+      "scopeTr": "92 gerçek tarihî yokluk iddiası olarak okunmaz.",
+      "status": "analytical_comparison"
+    },
+    {
+      "id": "s007-d-a-purpose",
+      "fromVerseId": "6:42",
+      "toVerseId": "7:94",
+      "type": "condition_scope_comparison",
+      "typeLabelTr": "Söylem ve kapsam karşılaştırması",
+      "fromPatternAr": "فاخذنهم بالباساء والضراء لعلهم يتضرعون",
+      "toPatternAr": "اخذنا اهلها بالباساء والضراء لعلهم يضرعون",
+      "bridgeTr": "Darlık bildirimi ve laalle ile yönelme maksadı karşılaştırılır.",
+      "contributionTr": "Maksat bağının iki anlatımda korunması görünür.",
+      "differenceTr": "6:42 ümmetler zamiri; 7:94 yerleşim halkı açık adı.",
+      "scopeTr": "Yönelme amacından herkesin fiilen yöneldiği çıkarılmaz.",
+      "status": "analytical_comparison"
+    }
+  ],
+  "guardrails": [
+    {
+      "titleTr": "Kıssa ve kişi güvenliği sınırı",
+      "detailTr": "Belirli eylemlerin kıssa içindeki kınaması kimlik sınıflaması, kişilere zarar veya kovma izni değildir. Kovma ve zorlama talepleri insanlara ait sözlerdir.",
+      "verseIds": [
+        "7:80",
+        "7:81",
+        "7:82",
+        "7:88"
+      ]
+    },
+    {
+      "titleTr": "Darlık, bereket ve afet",
+      "detailTr": "Gerçekleşmemiş iman ve takvâ şartı, maddî refahtan inanç sonucu çıkarmaya izin vermez. Kıssa akıbetleri güncel afetlerin ahlâkî nedenini belirlemez.",
+      "verseIds": [
+        "7:91",
+        "7:94",
+        "7:95",
+        "7:96",
+        "7:100"
+      ]
+    }
+  ]
+}
