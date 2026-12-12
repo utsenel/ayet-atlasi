@@ -7,7 +7,7 @@
 - 9:80 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1315/80-ayet-tefsiri — Görülen tefsir başlangıcı yetmişin hâkim yoruma göre çokluk kinayesi olduğunu belirtir; diğer yorumların tamamı görülmedi.
 - 9:81, 9:82, 9:83, 9:84, 9:85 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1316/81-85-ayet-tefsiri — Tebük bağlamı, belirli kişilerin sonraki sefere alınmaması, cenaze namazı ve defin sonrası dua açıklanır. 85 için 55'e yönlendirilir; 55 yeniden tam okunmadı.
 
-90–99 Diyanet indeksinde meal görüldü, tefsir gövdesi görünmedi; kontrol sayılmadı. 86–89 tefsiri doğrulanamadı. 80 başlangıç; 85'in gönderdiği 55 yeniden okunmadı. Ayet çifti açık kaynak atfı iddia edilmedi. 48:17 ve 63:6 dış analitik uçlar; ilk inceleme sayılmaz. 90 kıraat ve 97 kapsamı açık. Arapça ibareler tekil bire bir ön kontrolden geçti. Yerel npm ve Worker çalıştırılmadı, CI kontrol edilecek. Yetkili canlı Sites yayın aracı yok; Android planı değişmedi.
+90–99 Diyanet indeksinde meal görüldü, tefsir gövdesi görünmedi; kontrol sayılmadı. 86–89 tefsiri doğrulanamadı. 80 başlangıç; 85'in gönderdiği 55 yeniden okunmadı. Ayet çifti açık kaynak atfı iddia edilmedi. 48:17 ve 63:6 dış analitik uçlar; ilk inceleme sayılmaz. 90 kıraat ve 97 kapsamı açık. Arapça ibareler tekil bire bir ön kontrolden geçti; 63:6 analitik ucunun cümle sonu düzeltildi, çözülebilen aktörler ayrı rol kimlikleriyle kaydedildi. Yerel npm ve Worker çalıştırılmadı, CI kontrol edilecek. Yetkili canlı Sites yayın aracı yok; Android planı değişmedi.
 
 ## Sıradaki iş
 CI doğrula, hata varsa düzelt; Tevbe 100–129. Tüm ilk geçişlerden sonra partial kuyruğu.
