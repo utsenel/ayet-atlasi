@@ -1,13 +1,12 @@
-# Tevbe 9:75–99 · ilk editoryal inceleme
+# Tevbe 9:100–129 · ilk editoryal inceleme
 
-12 Aralık 2026. Başlangıç HEAD d202098fbe4fa48f8134a81da008c7dc5f5eeb8c. Önceki CI 48964440680: npm test, build, Worker ve ilerleme başarılı. 35 anlam dosyası (hizalamalar dahil) tarandı; 9:75–99 önceki önerme bulunmadı. 25 ayet, 57 önerme, 18 anlam ve 6 analitik bağ. İlk inceleme 1334/6236, Tevbe 99/129. Tümü partial; bağımsız uzman onayı yok.
+12 Aralık 2026. Başlangıç HEAD dd291214f04048635d992ac822655281e1ec1692. CI 48970307514: npm test, build, Worker ve ilerleme başarıyla tamamlandı. 36 önceki anlam paketi tarandı; 9:100–129 için kanonik önerme bulunmadı. 30 ayet, 67 önerme, 19 anlam ve 6 analitik bağ. İlk editoryal geçiş toplamı 1364/6236, Tevbe 129/129; açık kapsamlar nedeniyle tam inceleme hazır değildir.
 
-- 9:75, 9:76, 9:77, 9:78 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1310/75-78-ayet-tefsiri — Kur’an Yolu III, 39–40: nüzul rivayetlerinin tarihî uyumu tartışılır; imkân verildikten sonra vaadi bozma, süreğen yalan ve kıyamete kadar nifak ilişkisi açıklanır. İmkân bulamayan iyilik niyeti ayrılır.
-- 9:79 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1314/79-ayet-tefsiri — Kur’an Yolu III, 40–41: muhtemel Tebük bağış bağlamında hem çok hem az verenlerin alaya alınması, ilâhî karşılığın cezalandırma olarak açıklanması.
-- 9:80 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1315/80-ayet-tefsiri — Görülen tefsir başlangıcı yetmişin hâkim yoruma göre çokluk kinayesi olduğunu belirtir; diğer yorumların tamamı görülmedi.
-- 9:81, 9:82, 9:83, 9:84, 9:85 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1316/81-85-ayet-tefsiri — Tebük bağlamı, belirli kişilerin sonraki sefere alınmaması, cenaze namazı ve defin sonrası dua açıklanır. 85 için 55'e yönlendirilir; 55 yeniden tam okunmadı.
+- 9:107, 9:108, 9:109, 9:110 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Tevbe-S%C3%BBresi-9/ayet-107/diyanet-isleri-baskanligi-meali-1 — İndekslenen Kur’an Yolu tefsir bölümünde Dırâr mescidi tarihî anlatısı, Kuba ve Mescid-i Nebevî alternatifleri ile rîbe anlamları görüldü. Gövdenin tamamı doğrulanmadı.
+- 9:122 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1357/122-ayet-tefsiri — Kur’an Yolu III, 73–75: Öğrenenlerin giden veya kalan grup olabileceği, eğitim amacıyla yolculuk yorumu ve gramer alternatifleri açıklanır; tek zamir çözümü dayatılmadı.
+- 9:128, 9:129 — https://kuran.diyanet.gov.tr/tefsir/sure/9/ayet/128?kaynak=1 — İndekslenen tefsirin başlangıcı elçinin insan oluşu ve vahiy mertebesini açıklar; 129 yorumunun gövdesi görülmedi, tam kaynak kontrolü değil.
 
-90–99 Diyanet indeksinde meal görüldü, tefsir gövdesi görünmedi; kontrol sayılmadı. 86–89 tefsiri doğrulanamadı. 80 başlangıç; 85'in gönderdiği 55 yeniden okunmadı. Ayet çifti açık kaynak atfı iddia edilmedi. 48:17 ve 63:6 dış analitik uçlar; ilk inceleme sayılmaz. 90 kıraat ve 97 kapsamı açık. Arapça ibareler tekil bire bir ön kontrolden geçti; 63:6 analitik ucunun cümle sonu düzeltildi, çözülebilen aktörler ayrı rol kimlikleriyle kaydedildi. Yerel npm ve Worker çalıştırılmadı, CI kontrol edilecek. Yetkili canlı Sites yayın aracı yok; Android planı değişmedi.
+Diğer ayetlerde tefsir gövdesi doğrulanamadı; partial korundu. 107–110 ve 128–129 yalnız görünür tefsir kısmı; 122 alternatif yorumlar. Ayet çifti kaynak atfı iddia edilmedi. Arapça ibareler korpustan kelime sınırlarıyla alınmış ve tekil bire bir eşleşmeleri kontrol edilmiştir. Yerel npm/Worker çalıştırılmadı; yeni commit CI sonucu ayrıca izlenecek. Bağımsız uzman onayı yok. Canlı Sites yazma/yayın aracı bulunmadığından yayın yapılmadı. Android planı korunuyor.
 
 ## Sıradaki iş
-CI doğrula, hata varsa düzelt; Tevbe 100–129. Tüm ilk geçişlerden sonra partial kuyruğu.
+CI doğrula ve hata varsa düzelt. Yûnus 1. ayetten itibaren sûre sırasına devam et; 114 sûre ilk geçişinden sonra partial kuyruğuna dön.
