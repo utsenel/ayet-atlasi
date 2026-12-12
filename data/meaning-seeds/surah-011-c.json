@@ -1,0 +1,3059 @@
+{
+  "metadata": {
+    "id": "surah-011-c",
+    "surahId": 11,
+    "range": [
+      50,
+      76
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s011-c-hud-salih-abraham",
+      "titleTr": "Hûd: Âd, Semûd ve İbrâhim'e gelen elçiler",
+      "questionTr": "Elçilerin çağrıları, kavimlerin itirazları, kurtuluş ve müjde hangi sınırlı yargılarla okunur?",
+      "summaryTr": "Hûd ve Sâlih'in tevhid çağrıları, kavimlerin karşılıkları, kurtuluş anlatıları ve İbrâhim'in müjde ile Lût kavmi hakkındaki girişimi ayrı bağlamlardır.",
+      "searchTermsTr": [
+        "Hûd",
+        "Sâlih",
+        "Âd",
+        "Semûd",
+        "İbrâhim",
+        "müjde",
+        "tövbe"
+      ],
+      "mainVerseIds": [
+        "11:50",
+        "11:51",
+        "11:52",
+        "11:53",
+        "11:54",
+        "11:55",
+        "11:56",
+        "11:57",
+        "11:58",
+        "11:59",
+        "11:60",
+        "11:61",
+        "11:62",
+        "11:63",
+        "11:64",
+        "11:65",
+        "11:66",
+        "11:67",
+        "11:68",
+        "11:69",
+        "11:70",
+        "11:71",
+        "11:72",
+        "11:73",
+        "11:74",
+        "11:75",
+        "11:76"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s011-50-sent",
+      "verseId": "11:50",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا",
+      "statementTr": "Âd'a kardeşleri Hûd gönderilir.",
+      "scopeTr": "Gönderme fiili önceki kıssanın anlatımından anlaşılır; kardeşlik niteliği nesep ayrıntısı üretmez.",
+      "predicate": {
+        "id": "s011_50_sent",
+        "labelTr": "Âd'a kardeşleri Hûd gönderilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-50-worship",
+      "verseId": "11:50",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "ٱعْبُدُوا۟ ٱللَّهَ",
+      "statementTr": "Hûd kavmini Allah'a kulluğa çağırır.",
+      "scopeTr": "Kavmine yöneltilen kulluk çağrısıdır.",
+      "predicate": {
+        "id": "s011_50_worship",
+        "labelTr": "Hûd kavmini Allah'a kulluğa çağırır."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-50-one",
+      "verseId": "11:50",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ",
+      "statementTr": "Hûd kavmine Allah'tan başka ilâhları olmadığını bildirir.",
+      "scopeTr": "İlâhlık hasrı; kavmin putlara fiilen tapmadığını söylemez.",
+      "predicate": {
+        "id": "s011_50_one",
+        "labelTr": "Hûd kavmine Allah'tan başka ilâhları olmadığını bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-50-fabricators",
+      "verseId": "11:50",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنْ أَنتُمْ إِلَّا مُفْتَرُونَ",
+      "statementTr": "Hûd kavminin isnadını uydurma olarak niteler.",
+      "scopeTr": "Önceki tevhid çağrısı bağlamındaki nitelemedir.",
+      "predicate": {
+        "id": "s011_50_fabricators",
+        "labelTr": "Hûd kavminin isnadını uydurma olarak niteler."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_evaluation",
+      "contextVerseIds": [
+        "11:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-51-no-reward",
+      "verseId": "11:51",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا",
+      "statementTr": "Hûd daveti için kavminden ücret istemediğini bildirir.",
+      "scopeTr": "Bu tebliğin karşılığı hakkındadır.",
+      "predicate": {
+        "id": "s011_51_no_reward",
+        "labelTr": "Hûd daveti için kavminden ücret istemediğini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-51-creator-reward",
+      "verseId": "11:51",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنْ أَجْرِىَ إِلَّا عَلَى ٱلَّذِى فَطَرَنِىٓ",
+      "statementTr": "Hûd karşılığının yalnız kendisini yaratana ait olduğunu bildirir.",
+      "scopeTr": "Karşılığın yöneldiği varlık bağlamda Allah'tır.",
+      "predicate": {
+        "id": "s011_51_creator_reward",
+        "labelTr": "Hûd karşılığının yalnız kendisini yaratana ait olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-51-reason",
+      "verseId": "11:51",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَفَلَا تَعْقِلُونَ",
+      "statementTr": "Hûd kavmini akletmeye çağıran soru yöneltir.",
+      "scopeTr": "Ücret istememe ve tevhid bağlamıdır.",
+      "predicate": {
+        "id": "s011_51_reason",
+        "labelTr": "Hûd kavmini akletmeye çağıran soru yöneltir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-52-repent",
+      "verseId": "11:52",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ",
+      "statementTr": "Hûd Rabbinden bağışlanma istemelerini ve ardından O'na dönmelerini emreder.",
+      "scopeTr": "Bağışlanma isteği ve dönüş birlikte anılır.",
+      "predicate": {
+        "id": "s011_52_repent",
+        "labelTr": "Hûd Rabbinden bağışlanma istemelerini ve ardından O'na dönmelerini emreder."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1525/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-52-rain",
+      "verseId": "11:52",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا",
+      "statementTr": "Hûd kavmine istiğfar ve dönüşle bağlantılı bol yağmur vaadini bildirir.",
+      "scopeTr": "Önceki çağrı cevap işlevi taşır; evrensel meteorolojik garanti değildir.",
+      "predicate": {
+        "id": "s011_52_rain",
+        "labelTr": "Hûd kavmine istiğfar ve dönüşle bağlantılı bol yağmur vaadini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_promise",
+      "contextVerseIds": [
+        "11:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1525/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:52",
+          "patternAr": "ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ",
+          "labelTr": "Bağışlanma istemeleri ve dönmeleri."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-52-strength",
+      "verseId": "11:52",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَيَزِدْكُمْ قُوَّةً إِلَىٰ قُوَّتِكُمْ",
+      "statementTr": "Hûd kuvvetlerinin artırılacağı vaadini bildirir.",
+      "scopeTr": "Önceki istiğfar ve dönüş çağrısına bağlıdır; kuvvetin maddî/mânevî yorumları açıktır.",
+      "predicate": {
+        "id": "s011_52_strength",
+        "labelTr": "Hûd kuvvetlerinin artırılacağı vaadini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_promise",
+      "contextVerseIds": [
+        "11:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1525/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:52",
+          "patternAr": "ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ",
+          "labelTr": "Bağışlanma istemeleri ve dönmeleri."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-52-no-turn",
+      "verseId": "11:52",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَلَا تَتَوَلَّوْا۟ مُجْرِمِينَ",
+      "statementTr": "Hûd suç işleyenler olarak yüz çevirmemelerini ister.",
+      "scopeTr": "Tövbe çağrısının tamamlayıcı sakındırmasıdır.",
+      "predicate": {
+        "id": "s011_52_no_turn",
+        "labelTr": "Hûd suç işleyenler olarak yüz çevirmemelerini ister."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "contextVerseIds": [
+        "11:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1525/52-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-53-no-proof",
+      "verseId": "11:53",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "مَا جِئْتَنَا بِبَيِّنَةٍ",
+      "statementTr": "Kavim Hûd'un kendilerine açık delil getirmediğini iddia eder.",
+      "scopeTr": "Aktarılan itiraz, ilâhî anlatıcının delil yokluğu hükmü değildir.",
+      "predicate": {
+        "id": "s011_53_no_proof",
+        "labelTr": "Kavim Hûd'un kendilerine açık delil getirmediğini iddia eder."
+      },
+      "speaker": {
+        "id": "ad_opponents",
+        "labelTr": "Âd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "11:52"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-53-retain-gods",
+      "verseId": "11:53",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَمَا نَحْنُ بِتَارِكِىٓ ءَالِهَتِنَا عَن قَوْلِكَ",
+      "statementTr": "Kavim Hûd'un sözü üzerine ilâhlarını bırakmayacağını bildirir.",
+      "scopeTr": "Kavmin kendi tutum beyanıdır.",
+      "predicate": {
+        "id": "s011_53_retain_gods",
+        "labelTr": "Kavim Hûd'un sözü üzerine ilâhlarını bırakmayacağını bildirir."
+      },
+      "speaker": {
+        "id": "ad_opponents",
+        "labelTr": "Âd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:52"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-53-no-belief",
+      "verseId": "11:53",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَمَا نَحْنُ لَكَ بِمُؤْمِنِينَ",
+      "statementTr": "Kavim Hûd'a inanmayacağını bildirir.",
+      "scopeTr": "Belirli konuşmacı grubunun reddidir.",
+      "predicate": {
+        "id": "s011_53_no_belief",
+        "labelTr": "Kavim Hûd'a inanmayacağını bildirir."
+      },
+      "speaker": {
+        "id": "ad_opponents",
+        "labelTr": "Âd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:52"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-54-harm-claim",
+      "verseId": "11:54",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِن نَّقُولُ إِلَّا ٱعْتَرَىٰكَ بَعْضُ ءَالِهَتِنَا بِسُوٓءٍ",
+      "statementTr": "Kavim bazı ilâhlarının Hûd'a zarar verdiğini ileri sürer.",
+      "scopeTr": "İsnat doğru kabul edilmez; tıbbî tanı değildir.",
+      "predicate": {
+        "id": "s011_54_harm_claim",
+        "labelTr": "Kavim bazı ilâhlarının Hûd'a zarar verdiğini ileri sürer."
+      },
+      "speaker": {
+        "id": "ad_opponents",
+        "labelTr": "Âd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "11:53"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-54-witness",
+      "verseId": "11:54",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنِّىٓ أُشْهِدُ ٱللَّهَ وَٱشْهَدُوٓا۟",
+      "statementTr": "Hûd Allah'ı şahit tuttuğunu bildirir ve kavmini de şahit olmaya çağırır.",
+      "scopeTr": "Şahit olunan husus takip eden ortak koşmadan uzaklık beyanıdır.",
+      "predicate": {
+        "id": "s011_54_witness",
+        "labelTr": "Hûd Allah'ı şahit tuttuğunu bildirir ve kavmini de şahit olmaya çağırır."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_declaration",
+      "contextVerseIds": [
+        "11:53"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-54-disavow",
+      "verseId": "11:54",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَنِّى بَرِىٓءٌ مِّمَّا تُشْرِكُونَ",
+      "statementTr": "Hûd onların ortak koştuklarından uzak olduğunu bildirir.",
+      "scopeTr": "55 başındaki Allah dışında ibaresi bu beyanı tamamlar.",
+      "predicate": {
+        "id": "s011_54_disavow",
+        "labelTr": "Hûd onların ortak koştuklarından uzak olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_disavowal",
+      "contextVerseIds": [
+        "11:53"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-55-outside",
+      "verseId": "11:55",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "مِن دُونِهِۦ",
+      "statementTr": "Önceki uzaklık beyanında ortak koşulanların Allah dışında olduğu belirtilir.",
+      "scopeTr": "54'teki beyana bağlı tamlayıcıdır; bağımsız hüküm gibi genişletilmez.",
+      "predicate": {
+        "id": "s011_55_outside",
+        "labelTr": "Önceki uzaklık beyanında ortak koşulanların Allah dışında olduğu belirtilir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:54"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-55-challenge",
+      "verseId": "11:55",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَكِيدُونِى جَمِيعًا ثُمَّ لَا تُنظِرُونِ",
+      "statementTr": "Hûd hepsine birlikte kendisine karşı düzen kurup süre tanımamaları yönünde meydan okur.",
+      "scopeTr": "Kıssadaki güven beyanı bağlamıdır; zarar verme emri veya genel davranış normu değildir.",
+      "predicate": {
+        "id": "s011_55_challenge",
+        "labelTr": "Hûd hepsine birlikte kendisine karşı düzen kurup süre tanımamaları yönünde meydan okur."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_rhetorical_challenge",
+      "contextVerseIds": [
+        "11:54"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-56-trust",
+      "verseId": "11:56",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنِّى تَوَكَّلْتُ عَلَى ٱللَّهِ رَبِّى وَرَبِّكُم",
+      "statementTr": "Hûd kendisinin ve kavminin Rabbi Allah'a güvendiğini bildirir.",
+      "scopeTr": "Kavimle tartışma bağlamındaki tevekkül beyanıdır.",
+      "predicate": {
+        "id": "s011_56_trust",
+        "labelTr": "Hûd kendisinin ve kavminin Rabbi Allah'a güvendiğini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:55"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-56-control",
+      "verseId": "11:56",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "مَّا مِن دَآبَّةٍ إِلَّا هُوَ ءَاخِذٌۢ بِنَاصِيَتِهَآ",
+      "statementTr": "Hûd her canlının perçeminden tutanın Allah olduğunu bildirir.",
+      "scopeTr": "Hâkimiyet ifadesinin mecaz yorumu açıktır; fiziksel tutma iddiası üretilmez.",
+      "predicate": {
+        "id": "s011_56_control",
+        "labelTr": "Hûd her canlının perçeminden tutanın Allah olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:55"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-56-straight",
+      "verseId": "11:56",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّ رَبِّى عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "statementTr": "Hûd Rabbinin dosdoğru yol üzerinde olduğunu bildirir.",
+      "scopeTr": "İstikamet ifadesi mekânsal konum olarak modellenmez.",
+      "predicate": {
+        "id": "s011_56_straight",
+        "labelTr": "Hûd Rabbinin dosdoğru yol üzerinde olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:55"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-57-delivery",
+      "verseId": "11:57",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَإِن تَوَلَّوْا۟ فَقَدْ أَبْلَغْتُكُم مَّآ أُرْسِلْتُ بِهِۦٓ إِلَيْكُمْ",
+      "statementTr": "Hûd yüz çevirseler de kendilerine gönderileni ulaştırmış olduğunu bildirir.",
+      "scopeTr": "Yüz çevirme tebliğin yapılmışlığını ortadan kaldırmaz.",
+      "predicate": {
+        "id": "s011_57_delivery",
+        "labelTr": "Hûd yüz çevirseler de kendilerine gönderileni ulaştırmış olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "11:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:57",
+          "patternAr": "فَإِن تَوَلَّوْا۟",
+          "labelTr": "Kavim yüz çevirirse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-57-replacement",
+      "verseId": "11:57",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَيَسْتَخْلِفُ رَبِّى قَوْمًا غَيْرَكُمْ",
+      "statementTr": "Hûd Rabbinin onların yerine başka bir kavim getireceğini bildirir.",
+      "scopeTr": "Yüz çevirme bağlamındaki uyarıdır; kavmin kimliği belirtilmez.",
+      "predicate": {
+        "id": "s011_57_replacement",
+        "labelTr": "Hûd Rabbinin onların yerine başka bir kavim getireceğini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "contextVerseIds": [
+        "11:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-57-no-harm",
+      "verseId": "11:57",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَلَا تَضُرُّونَهُۥ شَيْـًٔا",
+      "statementTr": "Hûd onların Allah'a zarar veremeyeceklerini bildirir.",
+      "scopeTr": "Zamir bağlamda Rabbe gider.",
+      "predicate": {
+        "id": "s011_57_no_harm",
+        "labelTr": "Hûd onların Allah'a zarar veremeyeceklerini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-57-guardian",
+      "verseId": "11:57",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّ رَبِّى عَلَىٰ كُلِّ شَىْءٍ حَفِيظٌ",
+      "statementTr": "Hûd Rabbinin her şeyi gözettiğini bildirir.",
+      "scopeTr": "Koruma/gözetme niteliği bütün şeyler kapsamındadır.",
+      "predicate": {
+        "id": "s011_57_guardian",
+        "labelTr": "Hûd Rabbinin her şeyi gözettiğini bildirir."
+      },
+      "speaker": {
+        "id": "hud",
+        "labelTr": "Hûd",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-58-rescue",
+      "verseId": "11:58",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا هُودًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا",
+      "statementTr": "İlâhî emir geldiğinde Hûd ve onunla iman edenler Allah'ın rahmetiyle kurtarılır.",
+      "scopeTr": "Belirli kıssa, kurtarılan grup ve rahmet kaynağı korunur.",
+      "predicate": {
+        "id": "s011_58_rescue",
+        "labelTr": "İlâhî emir geldiğinde Hûd ve onunla iman edenler Allah'ın rahmetiyle kurtarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:57"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:58",
+          "patternAr": "وَلَمَّا جَآءَ أَمْرُنَا",
+          "labelTr": "İlâhî emir geldiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-58-severe",
+      "verseId": "11:58",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَنَجَّيْنَٰهُم مِّنْ عَذَابٍ غَلِيظٍ",
+      "statementTr": "Aynı grubun ağır azaptan kurtarıldığı bildirilir.",
+      "scopeTr": "Zamir önceki Hûd ve iman edenlere gider.",
+      "predicate": {
+        "id": "s011_58_severe",
+        "labelTr": "Aynı grubun ağır azaptan kurtarıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:57"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-59-deny",
+      "verseId": "11:59",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "جَحَدُوا۟ بِـَٔايَٰتِ رَبِّهِمْ",
+      "statementTr": "Âd'ın Rablerinin ayetlerini inkâr ettiği bildirilir.",
+      "scopeTr": "Önceki kavim bağlamına aittir.",
+      "predicate": {
+        "id": "s011_59_deny",
+        "labelTr": "Âd'ın Rablerinin ayetlerini inkâr ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:58"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-59-disobey",
+      "verseId": "11:59",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَعَصَوْا۟ رُسُلَهُۥ",
+      "statementTr": "Âd'ın Allah'ın elçilerine itaatsizlik ettiği bildirilir.",
+      "scopeTr": "Çoğul elçiler ifadesinin tefsir açıklaması ayrı tutulur.",
+      "predicate": {
+        "id": "s011_59_disobey",
+        "labelTr": "Âd'ın Allah'ın elçilerine itaatsizlik ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:58"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-59-tyrants",
+      "verseId": "11:59",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَٱتَّبَعُوٓا۟ أَمْرَ كُلِّ جَبَّارٍ عَنِيدٍ",
+      "statementTr": "Âd'ın inatçı zorbaların emirlerine uyduğu bildirilir.",
+      "scopeTr": "Kavmin tutumu; herhangi bir yönetim biçiminin otomatik hükmü değildir.",
+      "predicate": {
+        "id": "s011_59_tyrants",
+        "labelTr": "Âd'ın inatçı zorbaların emirlerine uyduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:58"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-60-curse",
+      "verseId": "11:60",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَأُتْبِعُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا لَعْنَةً وَيَوْمَ ٱلْقِيَٰمَةِ",
+      "statementTr": "Âd'ın dünya hayatında ve kıyamet gününde lânetle karşılaştığı bildirilir.",
+      "scopeTr": "Belirli kavim ve iki zaman kapsamı korunur.",
+      "predicate": {
+        "id": "s011_60_curse",
+        "labelTr": "Âd'ın dünya hayatında ve kıyamet gününde lânetle karşılaştığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:59"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-60-denial",
+      "verseId": "11:60",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَلَآ إِنَّ عَادًا كَفَرُوا۟ رَبَّهُمْ",
+      "statementTr": "Âd'ın Rabbini inkâr ettiği vurgulanır.",
+      "scopeTr": "Kıssa özeti.",
+      "predicate": {
+        "id": "s011_60_denial",
+        "labelTr": "Âd'ın Rabbini inkâr ettiği vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:59"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-60-distance",
+      "verseId": "11:60",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَلَا بُعْدًا لِّعَادٍ قَوْمِ هُودٍ",
+      "statementTr": "Hûd'un kavmi Âd hakkında uzaklık hükmü bildirilir.",
+      "scopeTr": "İşaret edilen topluluk açıkça Âd'dır.",
+      "predicate": {
+        "id": "s011_60_distance",
+        "labelTr": "Hûd'un kavmi Âd hakkında uzaklık hükmü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:59"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-sent",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا",
+      "statementTr": "Semûd'a kardeşleri Sâlih gönderilir.",
+      "scopeTr": "Gönderme fiili önceki anlatımdan anlaşılır; kardeşlik ayrıntısı üretilmez.",
+      "predicate": {
+        "id": "s011_61_sent",
+        "labelTr": "Semûd'a kardeşleri Sâlih gönderilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-worship",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "ٱعْبُدُوا۟ ٱللَّهَ",
+      "statementTr": "Sâlih kavmini Allah'a kulluğa çağırır.",
+      "scopeTr": "Semûd'a yönelik çağrıdır.",
+      "predicate": {
+        "id": "s011_61_worship",
+        "labelTr": "Sâlih kavmini Allah'a kulluğa çağırır."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-one",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ",
+      "statementTr": "Sâlih Allah'tan başka ilâhları olmadığını bildirir.",
+      "scopeTr": "Tevhid hasrıdır.",
+      "predicate": {
+        "id": "s011_61_one",
+        "labelTr": "Sâlih Allah'tan başka ilâhları olmadığını bildirir."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-origin",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ",
+      "statementTr": "Sâlih Allah'ın onları yerden meydana getirdiğini bildirir.",
+      "scopeTr": "Yaratılışın aşamaları hakkında ayrıntı türetilmez.",
+      "predicate": {
+        "id": "s011_61_origin",
+        "labelTr": "Sâlih Allah'ın onları yerden meydana getirdiğini bildirir."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-settlement",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَٱسْتَعْمَرَكُمْ فِيهَا",
+      "statementTr": "Sâlih Allah'ın onları yeryüzünde imar/yerleşimle ilişkilendirdiğini bildirir.",
+      "scopeTr": "İsti‘mârın gramer ve anlam seçenekleri açık; belirli modern imar politikası türetilmez.",
+      "predicate": {
+        "id": "s011_61_settlement",
+        "labelTr": "Sâlih Allah'ın onları yeryüzünde imar/yerleşimle ilişkilendirdiğini bildirir."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-repent",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ",
+      "statementTr": "Sâlih Allah'tan bağışlanma istemelerini ve sonra O'na dönmelerini emreder.",
+      "scopeTr": "Zamirler Allah'a gider; önceki yaratma ve yerleşim bildirimi bağlamındadır.",
+      "predicate": {
+        "id": "s011_61_repent",
+        "labelTr": "Sâlih Allah'tan bağışlanma istemelerini ve sonra O'na dönmelerini emreder."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-61-near",
+      "verseId": "11:61",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
+      "statementTr": "Sâlih Rabbinin yakın ve cevap veren olduğunu bildirir.",
+      "scopeTr": "Yakınlık fiziksel mesafe olarak modellenmez.",
+      "predicate": {
+        "id": "s011_61_near",
+        "labelTr": "Sâlih Rabbinin yakın ve cevap veren olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-62-prior-hope",
+      "verseId": "11:62",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "قَدْ كُنتَ فِينَا مَرْجُوًّا قَبْلَ هَٰذَآ",
+      "statementTr": "Kavim daha önce Sâlih'ten umutlu olduğunu söyler.",
+      "scopeTr": "Kavmin geçmiş beklentisi; peygamberlik ölçütü değildir.",
+      "predicate": {
+        "id": "s011_62_prior_hope",
+        "labelTr": "Kavim daha önce Sâlih'ten umutlu olduğunu söyler."
+      },
+      "speaker": {
+        "id": "thamud_opponents",
+        "labelTr": "Semûd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-62-ancestral",
+      "verseId": "11:62",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَتَنْهَىٰنَآ أَن نَّعْبُدَ مَا يَعْبُدُ ءَابَآؤُنَا",
+      "statementTr": "Kavim Sâlih'in atalarının taptıklarına tapmayı yasaklayıp yasaklamadığını sorar.",
+      "scopeTr": "Atalara atıf kavmin itirazıdır; aktarılan soru ilâhî onay değildir.",
+      "predicate": {
+        "id": "s011_62_ancestral",
+        "labelTr": "Kavim Sâlih'in atalarının taptıklarına tapmayı yasaklayıp yasaklamadığını sorar."
+      },
+      "speaker": {
+        "id": "thamud_opponents",
+        "labelTr": "Semûd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-62-doubt",
+      "verseId": "11:62",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَإِنَّنَا لَفِى شَكٍّ مِّمَّا تَدْعُونَآ إِلَيْهِ مُرِيبٍ",
+      "statementTr": "Kavim Sâlih'in davetinden kuşku duyduğunu bildirir.",
+      "scopeTr": "Kuşku onların durumudur, davetin yanlışlığına kanıt değildir.",
+      "predicate": {
+        "id": "s011_62_doubt",
+        "labelTr": "Kavim Sâlih'in davetinden kuşku duyduğunu bildirir."
+      },
+      "speaker": {
+        "id": "thamud_opponents",
+        "labelTr": "Semûd kavminin karşı çıkanları",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-63-protection",
+      "verseId": "11:63",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَرَءَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى مِنْهُ رَحْمَةً فَمَن يَنصُرُنِى مِنَ ٱللَّهِ إِنْ عَصَيْتُهُۥ",
+      "statementTr": "Sâlih Rabbinden delil ve rahmet almış olması halinde O'na itaatsizlik ederse kendisini Allah'a karşı kimin koruyacağını sorar.",
+      "scopeTr": "Delil ve rahmet ile varsayımsal itaatsizlik ayrı şartlardır; gerçekleşmiş isyan iddiası değildir.",
+      "predicate": {
+        "id": "s011_63_protection",
+        "labelTr": "Sâlih Rabbinden delil ve rahmet almış olması halinde O'na itaatsizlik ederse kendisini Allah'a karşı kimin koruyacağını sorar."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1536/63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:63",
+          "patternAr": "إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى مِنْهُ رَحْمَةً",
+          "labelTr": "Rabden delil ve rahmet almış olma varsayımı."
+        },
+        {
+          "verseId": "11:63",
+          "patternAr": "إِنْ عَصَيْتُهُۥ",
+          "labelTr": "O'na itaatsizlik etme varsayımı."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-63-loss",
+      "verseId": "11:63",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَمَا تَزِيدُونَنِى غَيْرَ تَخْسِيرٍ",
+      "statementTr": "Sâlih kavmin teklifinin zarar artışından başka sonuç taşımadığını ifade eder.",
+      "scopeTr": "Kur’an Yolu iki yorum aktarır: Sâlih'in zararının artması veya kavmin zararını daha iyi görmesi. Gönderge kesinleştirilmez.",
+      "predicate": {
+        "id": "s011_63_loss",
+        "labelTr": "Sâlih kavmin teklifinin zarar artışından başka sonuç taşımadığını ifade eder."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1536/63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-64-sign",
+      "verseId": "11:64",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "هَٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً",
+      "statementTr": "Sâlih gösterilen devenin kavim için Allah'ın işareti olduğunu bildirir.",
+      "scopeTr": "Belirli deve ve kavim bağlamı; olağan tüm develer bu işaretle özdeş değildir.",
+      "predicate": {
+        "id": "s011_64_sign",
+        "labelTr": "Sâlih gösterilen devenin kavim için Allah'ın işareti olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-64-graze",
+      "verseId": "11:64",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ",
+      "statementTr": "Sâlih devenin Allah'ın toprağında otlamasına izin verilmesini ister.",
+      "scopeTr": "Belirli deve hakkındaki emir.",
+      "predicate": {
+        "id": "s011_64_graze",
+        "labelTr": "Sâlih devenin Allah'ın toprağında otlamasına izin verilmesini ister."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-64-no-harm",
+      "verseId": "11:64",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ قَرِيبٌ",
+      "statementTr": "Sâlih deveye zarar vermeyi yasaklar ve yakın azapla uyarır.",
+      "scopeTr": "Bu deveye ilişkin yasak ve sonuç; bütün hayvan zararları için aynı ceza türetilmez.",
+      "predicate": {
+        "id": "s011_64_no_harm",
+        "labelTr": "Sâlih deveye zarar vermeyi yasaklar ve yakın azapla uyarır."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "contextVerseIds": [
+        "11:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "11:64",
+          "patternAr": "فَيَأْخُذَكُمْ عَذَابٌ قَرِيبٌ",
+          "labelTr": "Zarar verildiğinde yakın azabın yakalaması."
+        }
+      ]
+    },
+    {
+      "id": "s011-65-kill",
+      "verseId": "11:65",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "فَعَقَرُوهَا",
+      "statementTr": "Kavmin söz konusu deveyi öldürdüğü bildirilir.",
+      "scopeTr": "Zamir 64'teki deveye gider; bireysel fail kimliği belirtilmez.",
+      "predicate": {
+        "id": "s011_65_kill",
+        "labelTr": "Kavmin söz konusu deveyi öldürdüğü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:64"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-65-three-days",
+      "verseId": "11:65",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "تَمَتَّعُوا۟ فِى دَارِكُمْ ثَلَٰثَةَ أَيَّامٍ",
+      "statementTr": "Sâlih kavmine yurtlarında üç gün daha faydalanmalarını söyler.",
+      "scopeTr": "Ceza öncesi belirli süre; genel bir mühlet kuralı değildir.",
+      "predicate": {
+        "id": "s011_65_three_days",
+        "labelTr": "Sâlih kavmine yurtlarında üç gün daha faydalanmalarını söyler."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:64"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-65-promise",
+      "verseId": "11:65",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "ذَٰلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ",
+      "statementTr": "Sâlih bu vaadin yalan çıkmayacağını bildirir.",
+      "scopeTr": "Gönderge üç günlük süreyle bağlantılı uyarıdır.",
+      "predicate": {
+        "id": "s011_65_promise",
+        "labelTr": "Sâlih bu vaadin yalan çıkmayacağını bildirir."
+      },
+      "speaker": {
+        "id": "salih",
+        "labelTr": "Sâlih",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:64"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-66-rescue",
+      "verseId": "11:66",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا صَٰلِحًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا وَمِنْ خِزْىِ يَوْمِئِذٍ",
+      "statementTr": "İlâhî emir geldiğinde Sâlih ve onunla iman edenler Allah'ın rahmetiyle ve o günün zilletinden kurtarılır.",
+      "scopeTr": "Belirli olay ve kurtarılan grup; başka afetlere taşınmaz.",
+      "predicate": {
+        "id": "s011_66_rescue",
+        "labelTr": "İlâhî emir geldiğinde Sâlih ve onunla iman edenler Allah'ın rahmetiyle ve o günün zilletinden kurtarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:66",
+          "patternAr": "فَلَمَّا جَآءَ أَمْرُنَا",
+          "labelTr": "İlâhî emir geldiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-66-power",
+      "verseId": "11:66",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ هُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ",
+      "statementTr": "Muhatabın Rabbinin güçlü ve üstün olduğu bildirilir.",
+      "scopeTr": "Hitap kıssa anlatımından doğrudan muhataba geçer.",
+      "predicate": {
+        "id": "s011_66_power",
+        "labelTr": "Muhatabın Rabbinin güçlü ve üstün olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-67-cry",
+      "verseId": "11:67",
+      "familyIds": [
+        "s011-c-hud-salih-abraham",
+        "s007-c-creation-prophetic-call"
+      ],
+      "patternAr": "وَأَخَذَ ٱلَّذِينَ ظَلَمُوا۟ ٱلصَّيْحَةُ",
+      "statementTr": "Zulmedenleri sayhanın yakaladığı bildirilir.",
+      "scopeTr": "Sayhanın depremle ilişkisi tefsir düzeyinde; metin doğrudan bu sözcüğü kullanır.",
+      "predicate": {
+        "id": "s011_67_cry",
+        "labelTr": "Zulmedenleri sayhanın yakaladığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-67-fallen",
+      "verseId": "11:67",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَأَصْبَحُوا۟ فِى دِيَٰرِهِمْ جَٰثِمِينَ",
+      "statementTr": "Zulmedenlerin yurtlarında yere serilmiş halde kaldıkları anlatılır.",
+      "scopeTr": "Önceki sayha olayının sonucudur.",
+      "predicate": {
+        "id": "s011_67_fallen",
+        "labelTr": "Zulmedenlerin yurtlarında yere serilmiş halde kaldıkları anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-68-simile",
+      "verseId": "11:68",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "كَأَن لَّمْ يَغْنَوْا۟ فِيهَآ",
+      "statementTr": "Sanki yurtlarında hiç yaşamamışlar gibi oldukları anlatılır.",
+      "scopeTr": "Benzetme, tarihsel ikametlerini inkâr etmez.",
+      "predicate": {
+        "id": "s011_68_simile",
+        "labelTr": "Sanki yurtlarında hiç yaşamamışlar gibi oldukları anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "simile",
+      "contextVerseIds": [
+        "11:67"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-68-deny",
+      "verseId": "11:68",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَلَآ إِنَّ ثَمُودَا۟ كَفَرُوا۟ رَبَّهُمْ",
+      "statementTr": "Semûd'un Rabbini inkâr ettiği vurgulanır.",
+      "scopeTr": "Kıssanın özeti.",
+      "predicate": {
+        "id": "s011_68_deny",
+        "labelTr": "Semûd'un Rabbini inkâr ettiği vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:67"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-68-distance",
+      "verseId": "11:68",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَلَا بُعْدًا لِّثَمُودَ",
+      "statementTr": "Semûd hakkında uzaklık hükmü bildirilir.",
+      "scopeTr": "Belirli topluluğa dairdir.",
+      "predicate": {
+        "id": "s011_68_distance",
+        "labelTr": "Semûd hakkında uzaklık hükmü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "11:67"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-69-glad-news",
+      "verseId": "11:69",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَلَقَدْ جَآءَتْ رُسُلُنَآ إِبْرَٰهِيمَ بِٱلْبُشْرَىٰ",
+      "statementTr": "Allah'ın elçilerinin İbrâhim'e müjdeyle geldiği bildirilir.",
+      "scopeTr": "Elçilerin melek olduğu tefsir açıklamasıdır; isimleri ayette yoktur.",
+      "predicate": {
+        "id": "s011_69_glad_news",
+        "labelTr": "Allah'ın elçilerinin İbrâhim'e müjdeyle geldiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-69-greeting",
+      "verseId": "11:69",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "قَالُوا۟ سَلَٰمًا",
+      "statementTr": "Elçiler İbrâhim'e selâm verir.",
+      "scopeTr": "Ziyaretin konuşma başlangıcıdır.",
+      "predicate": {
+        "id": "s011_69_greeting",
+        "labelTr": "Elçiler İbrâhim'e selâm verir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-69-reply",
+      "verseId": "11:69",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "قَالَ سَلَٰمٌ",
+      "statementTr": "İbrâhim selâmla karşılık verir.",
+      "scopeTr": "Önceki elçilerin selâmına cevaptır.",
+      "predicate": {
+        "id": "s011_69_reply",
+        "labelTr": "İbrâhim selâmla karşılık verir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-69-food",
+      "verseId": "11:69",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَمَا لَبِثَ أَن جَآءَ بِعِجْلٍ حَنِيذٍ",
+      "statementTr": "İbrâhim çok geçmeden pişirilmiş buzağı getirir.",
+      "scopeTr": "Ziyaret bağlamındaki ağırlama; tüm misafirler için aynı yiyecek zorunlu değildir.",
+      "predicate": {
+        "id": "s011_69_food",
+        "labelTr": "İbrâhim çok geçmeden pişirilmiş buzağı getirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-70-fear",
+      "verseId": "11:70",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَلَمَّا رَءَآ أَيْدِيَهُمْ لَا تَصِلُ إِلَيْهِ نَكِرَهُمْ وَأَوْجَسَ مِنْهُمْ خِيفَةً",
+      "statementTr": "İbrâhim ellerinin yemeğe uzanmadığını görünce onları yadırgar ve korku duyar.",
+      "scopeTr": "Korku belirli gözlemle bağlantılıdır; tıbbî tanı değildir.",
+      "predicate": {
+        "id": "s011_70_fear",
+        "labelTr": "İbrâhim ellerinin yemeğe uzanmadığını görünce onları yadırgar ve korku duyar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:70",
+          "patternAr": "فَلَمَّا رَءَآ أَيْدِيَهُمْ لَا تَصِلُ إِلَيْهِ",
+          "labelTr": "Ellerinin yemeğe uzanmadığını gördüğünde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-70-reassure",
+      "verseId": "11:70",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "لَا تَخَفْ",
+      "statementTr": "Elçiler İbrâhim'e korkmamasını söyler.",
+      "scopeTr": "Belirli ziyaret bağlamındaki tesellidir.",
+      "predicate": {
+        "id": "s011_70_reassure",
+        "labelTr": "Elçiler İbrâhim'e korkmamasını söyler."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "contextVerseIds": [
+        "11:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-70-mission",
+      "verseId": "11:70",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّآ أُرْسِلْنَآ إِلَىٰ قَوْمِ لُوطٍ",
+      "statementTr": "Elçiler Lût kavmine gönderildiklerini bildirir.",
+      "scopeTr": "Görevin muhatabı açıktır; ayrıntısı sonraki ayetlerde gelir.",
+      "predicate": {
+        "id": "s011_70_mission",
+        "labelTr": "Elçiler Lût kavmine gönderildiklerini bildirir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-71-standing",
+      "verseId": "11:71",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَٱمْرَأَتُهُۥ قَآئِمَةٌ",
+      "statementTr": "İbrâhim'in eşinin ayakta bulunduğu anlatılır.",
+      "scopeTr": "Adı ve yaşı metinde belirtilmez.",
+      "predicate": {
+        "id": "s011_71_standing",
+        "labelTr": "İbrâhim'in eşinin ayakta bulunduğu anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-71-laughed",
+      "verseId": "11:71",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَضَحِكَتْ",
+      "statementTr": "İbrâhim'in eşinin güldüğü anlatılır.",
+      "scopeTr": "Gülüşün nedeni ve kelimeye ilişkin alternatif yorumlar açık tutulur.",
+      "predicate": {
+        "id": "s011_71_laughed",
+        "labelTr": "İbrâhim'in eşinin güldüğü anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-71-birth",
+      "verseId": "11:71",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَبَشَّرْنَٰهَا بِإِسْحَٰقَ وَمِن وَرَآءِ إِسْحَٰقَ يَعْقُوبَ",
+      "statementTr": "İbrâhim'in eşine İshak ve İshak'ın ardından Ya‘kūb müjdelenir.",
+      "scopeTr": "Müjde iki adı sırasıyla anar; yaş ve nesep ayrıntıları metin dışından kesinleştirilmez.",
+      "predicate": {
+        "id": "s011_71_birth",
+        "labelTr": "İbrâhim'in eşine İshak ve İshak'ın ardından Ya‘kūb müjdelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-72-wonder",
+      "verseId": "11:72",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "ءَأَلِدُ وَأَنَا۠ عَجُوزٌ وَهَٰذَا بَعْلِى شَيْخًا",
+      "statementTr": "İbrâhim'in eşi kendisi yaşlı ve kocası ihtiyar iken doğurup doğuramayacağını sorar.",
+      "scopeTr": "Sorunun şaşkınlık bağlamı; belirli sayısal yaş verilmez.",
+      "predicate": {
+        "id": "s011_72_wonder",
+        "labelTr": "İbrâhim'in eşi kendisi yaşlı ve kocası ihtiyar iken doğurup doğuramayacağını sorar."
+      },
+      "speaker": {
+        "id": "abraham_wife",
+        "labelTr": "İbrâhim'in eşi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:71"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-72-surprise",
+      "verseId": "11:72",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّ هَٰذَا لَشَىْءٌ عَجِيبٌ",
+      "statementTr": "İbrâhim'in eşi bunun şaşılacak bir şey olduğunu söyler.",
+      "scopeTr": "Gönderge önceki doğum müjdesidir.",
+      "predicate": {
+        "id": "s011_72_surprise",
+        "labelTr": "İbrâhim'in eşi bunun şaşılacak bir şey olduğunu söyler."
+      },
+      "speaker": {
+        "id": "abraham_wife",
+        "labelTr": "İbrâhim'in eşi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_evaluation",
+      "contextVerseIds": [
+        "11:71"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-73-question",
+      "verseId": "11:73",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "أَتَعْجَبِينَ مِنْ أَمْرِ ٱللَّهِ",
+      "statementTr": "Elçiler İbrâhim'in eşine Allah'ın emrine şaşırıp şaşırmadığını sorar.",
+      "scopeTr": "Belirli müjdeye yönelik retorik cevaptır.",
+      "predicate": {
+        "id": "s011_73_question",
+        "labelTr": "Elçiler İbrâhim'in eşine Allah'ın emrine şaşırıp şaşırmadığını sorar."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "11:72"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-73-blessing",
+      "verseId": "11:73",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "رَحْمَتُ ٱللَّهِ وَبَرَكَٰتُهُۥ عَلَيْكُمْ أَهْلَ ٱلْبَيْتِ",
+      "statementTr": "Elçiler Allah'ın rahmet ve bereketinin hane halkı üzerinde olduğunu bildirir.",
+      "scopeTr": "Bu ziyaretin hane halkı bağlamıdır; diğer ehlibeyt kullanımlarına otomatik kapsam taşımaz.",
+      "predicate": {
+        "id": "s011_73_blessing",
+        "labelTr": "Elçiler Allah'ın rahmet ve bereketinin hane halkı üzerinde olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:72"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-73-praise",
+      "verseId": "11:73",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّهُۥ حَمِيدٌ مَّجِيدٌ",
+      "statementTr": "Elçiler Allah'ın övülmeye lâyık ve yüce olduğunu bildirir.",
+      "scopeTr": "Zamir önceki Allah'a gider.",
+      "predicate": {
+        "id": "s011_73_praise",
+        "labelTr": "Elçiler Allah'ın övülmeye lâyık ve yüce olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:72"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-74-plea",
+      "verseId": "11:74",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "فَلَمَّا ذَهَبَ عَنْ إِبْرَٰهِيمَ ٱلرَّوْعُ وَجَآءَتْهُ ٱلْبُشْرَىٰ يُجَٰدِلُنَا فِى قَوْمِ لُوطٍ",
+      "statementTr": "Korkusu geçip müjde geldiğinde İbrâhim Lût kavmi hakkında ilâhî anlatımın ifadesiyle tartışmaya girişir.",
+      "scopeTr": "Kur’an Yolu bunu yalvarma veya elçilerle görüşme olarak açıklar; konuşmanın mekanizması kesinleştirilmez.",
+      "predicate": {
+        "id": "s011_74_plea",
+        "labelTr": "Korkusu geçip müjde geldiğinde İbrâhim Lût kavmi hakkında ilâhî anlatımın ifadesiyle tartışmaya girişir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "11:73"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1547/74-76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "11:74",
+          "patternAr": "فَلَمَّا ذَهَبَ عَنْ إِبْرَٰهِيمَ ٱلرَّوْعُ وَجَآءَتْهُ ٱلْبُشْرَىٰ",
+          "labelTr": "Korku geçip müjde geldiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-75-character",
+      "verseId": "11:75",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّ إِبْرَٰهِيمَ لَحَلِيمٌ أَوَّٰهٌ مُّنِيبٌ",
+      "statementTr": "İbrâhim yumuşak huylu, içten yakaran ve Allah'a yönelen biri olarak nitelenir.",
+      "scopeTr": "Üç nitelik birlikte korunur; davranışın her ayrıntısı bunlardan türetilmez.",
+      "predicate": {
+        "id": "s011_75_character",
+        "labelTr": "İbrâhim yumuşak huylu, içten yakaran ve Allah'a yönelen biri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "11:74"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1547/74-76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-76-stop",
+      "verseId": "11:76",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "يَٰٓإِبْرَٰهِيمُ أَعْرِضْ عَنْ هَٰذَآ",
+      "statementTr": "İbrâhim'e bu girişimden vazgeçmesi söylenir.",
+      "scopeTr": "Söyleyen elçiler olarak bağlamdan çözümlenir; Kur’an Yolu yorumu. Belirli azap hakkındaki girişimdir.",
+      "predicate": {
+        "id": "s011_76_stop",
+        "labelTr": "İbrâhim'e bu girişimden vazgeçmesi söylenir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "11:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1547/74-76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-76-order",
+      "verseId": "11:76",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "إِنَّهُۥ قَدْ جَآءَ أَمْرُ رَبِّكَ",
+      "statementTr": "İbrâhim'e Rabbinin emrinin gelmiş olduğu bildirilir.",
+      "scopeTr": "Önceki vazgeçme isteğinin gerekçesidir; söyleyen bağlamsaldır.",
+      "predicate": {
+        "id": "s011_76_order",
+        "labelTr": "İbrâhim'e Rabbinin emrinin gelmiş olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "11:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1547/74-76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s011-76-irrevocable",
+      "verseId": "11:76",
+      "familyIds": [
+        "s011-c-hud-salih-abraham"
+      ],
+      "patternAr": "وَإِنَّهُمْ ءَاتِيهِمْ عَذَابٌ غَيْرُ مَرْدُودٍ",
+      "statementTr": "Lût kavmine geri çevrilemeyecek azabın geleceği bildirilir.",
+      "scopeTr": "Bu kavme ilişkin belirli hüküm; bütün duaların reddi değildir.",
+      "predicate": {
+        "id": "s011_76_irrevocable",
+        "labelTr": "Lût kavmine geri çevrilemeyecek azabın geleceği bildirilir."
+      },
+      "speaker": {
+        "id": "abraham_visiting_messengers",
+        "labelTr": "İbrâhim'i ziyaret eden elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "contextVerseIds": [
+        "11:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1547/74-76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s011-c-r-1",
+      "from": "s011-50-sent",
+      "to": "s007-65-sent",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "Hûd'un Âd'a gönderilmesi iki sûre anlatımında yer alır.",
+      "contributionTr": "Aynı kıssa unsurunun farklı pasajlardaki konumu izlenir.",
+      "differenceTr": "Hûd 50 ile A‘râf 65 farklı anlatım bağlamlarına sahiptir.",
+      "scopeTr": "Yalnız belirtilen yargı ortaktır; kıssaların bütün ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-2",
+      "from": "s011-50-worship",
+      "to": "s007-65-worship",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "Hûd'un kulluk çağrısı iki sûre anlatımında yer alır.",
+      "contributionTr": "Aynı kıssa unsurunun farklı pasajlardaki konumu izlenir.",
+      "differenceTr": "Hûd 50 ile A‘râf 65 farklı anlatım bağlamlarına sahiptir.",
+      "scopeTr": "Yalnız belirtilen yargı ortaktır; kıssaların bütün ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-3",
+      "from": "s011-61-sent",
+      "to": "s007-73-sent",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "Sâlih'in Semûd'a gönderilmesi iki sûre anlatımında yer alır.",
+      "contributionTr": "Aynı kıssa unsurunun farklı pasajlardaki konumu izlenir.",
+      "differenceTr": "Hûd 61 ile A‘râf 73 farklı anlatım bağlamlarına sahiptir.",
+      "scopeTr": "Yalnız belirtilen yargı ortaktır; kıssaların bütün ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-4",
+      "from": "s011-61-worship",
+      "to": "s007-73-worship",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "Sâlih'in kulluk çağrısı iki sûre anlatımında yer alır.",
+      "contributionTr": "Aynı kıssa unsurunun farklı pasajlardaki konumu izlenir.",
+      "differenceTr": "Hûd 61 ile A‘râf 73 farklı anlatım bağlamlarına sahiptir.",
+      "scopeTr": "Yalnız belirtilen yargı ortaktır; kıssaların bütün ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-5",
+      "from": "s011-64-graze",
+      "to": "s007-73-graze",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "devenin otlamasına izin verilmesi iki sûre anlatımında yer alır.",
+      "contributionTr": "Aynı kıssa unsurunun farklı pasajlardaki konumu izlenir.",
+      "differenceTr": "Hûd 64 ile A‘râf 73 farklı anlatım bağlamlarına sahiptir.",
+      "scopeTr": "Yalnız belirtilen yargı ortaktır; kıssaların bütün ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-6",
+      "from": "s011-65-kill",
+      "to": "s007-77-kill",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "devenin öldürülmesi iki sûre anlatımında yer alır.",
+      "contributionTr": "Aynı kıssa unsurunun farklı pasajlardaki konumu izlenir.",
+      "differenceTr": "Hûd 65 ile A‘râf 77 farklı anlatım bağlamlarına sahiptir.",
+      "scopeTr": "Yalnız belirtilen yargı ortaktır; kıssaların bütün ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-7",
+      "from": "s011-50-worship",
+      "to": "s011-53-retain-gods",
+      "type": "contrasted_with",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Allah'a kulluk çağrısı kavmin ilâhlarını bırakmama beyanıyla karşılaşır.",
+      "contributionTr": "Davet ile muhatabın reddi ayrılır.",
+      "differenceTr": "50 Hûd'un emri; 53 karşı çıkanların sözü.",
+      "scopeTr": "Reddin bütün kavim bireylerine aynı şekilde ait olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-8",
+      "from": "s011-52-repent",
+      "to": "s011-53-no-belief",
+      "type": "contrasted_with",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Dönüş çağrısı kavmin Hûd'a inanmayacağını söylemesiyle karşılaştırılır.",
+      "contributionTr": "Vaadin çağrı bağlamı ile muhalif tutum ayrılır.",
+      "differenceTr": "52 çağrı; 53 reddetme bildirimi.",
+      "scopeTr": "Yağmur veya kuvvetin gerçekleştiği iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-9",
+      "from": "s011-54-disavow",
+      "to": "s011-56-trust",
+      "type": "complemented_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Ortak koşulanlardan uzaklık beyanı Allah'a güven bildirimiyle tamamlanır.",
+      "contributionTr": "Olumsuz uzaklaşma ve olumlu güven yönelimi birlikte görünür.",
+      "differenceTr": "54 uzaklık; 56 tevekkül.",
+      "scopeTr": "Her meydan okuma genel dinî görev değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-10",
+      "from": "s011-55-challenge",
+      "to": "s011-56-trust",
+      "type": "supported_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Hûd'un meydan okuması izleyen tevekkül beyanıyla gerekçelendirilir.",
+      "contributionTr": "Meydan okumanın dayanağı anlaşılır.",
+      "differenceTr": "55 retorik çağrı; 56 güven bildirimi.",
+      "scopeTr": "Başkasına zarar verme veya risk alma genel normu değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-11",
+      "from": "s011-59-deny",
+      "to": "s011-60-denial",
+      "type": "reformulated_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Âd'ın ayetleri inkârı kıssa sonunda Rabbini inkâr vurgusuyla yeniden ele alınır.",
+      "contributionTr": "İki inkâr ifadesinin bağlamı görünür.",
+      "differenceTr": "59 ayetlerin inkârı; 60 Rabbini inkâr nitelemesi.",
+      "scopeTr": "Her ayet inkârı için bağlam dışı hukukî hüküm türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-12",
+      "from": "s011-58-rescue",
+      "to": "s011-66-rescue",
+      "type": "complemented_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Hûd ve Sâlih kıssalarında elçi ile iman edenlerin ilâhî rahmetle kurtarılması anlatılır.",
+      "contributionTr": "İki belirli kurtuluş olayındaki ortak rahmet yönelimi görülür.",
+      "differenceTr": "58 Hûd ve Âd; 66 Sâlih ve Semûd, ayrıca zillet ifadesi.",
+      "scopeTr": "Tüm dünyevî afetlerde iman edenlerin maddî kurtuluş garantisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-13",
+      "from": "s011-61-worship",
+      "to": "s011-50-worship",
+      "type": "complemented_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "İki ayrı elçinin kendi kavmine Allah'a kulluk çağrısı karşılaştırılır.",
+      "contributionTr": "Muhatap farklılığı içinde çağrının ortak yönü anlaşılır.",
+      "differenceTr": "61 Sâlih ve Semûd; 50 Hûd ve Âd.",
+      "scopeTr": "Elçiler veya kavimler aynı varlık sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-14",
+      "from": "s011-61-repent",
+      "to": "s011-52-repent",
+      "type": "complemented_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Sâlih ile Hûd'un istiğfar ve Allah'a dönüş çağrıları birlikte okunur.",
+      "contributionTr": "Dönüş çağrısının iki kıssadaki ortaklığı görülür.",
+      "differenceTr": "61 yaratılış/yerleşim bağlamı; 52 yağmur ve kuvvet vaadi bağlamı.",
+      "scopeTr": "52'deki özel yağmur vaadi 61'e taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-15",
+      "from": "s011-62-ancestral",
+      "to": "s011-63-protection",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Ataların kulluğuna ilişkin itiraz, Sâlih'in Allah'a karşı sorumluluğunu öne çıkaran sorusuyla cevaplanır.",
+      "contributionTr": "Gelenek itirazı ile elçinin sorumluluk gerekçesi ayrılır.",
+      "differenceTr": "62 kavmin sorusu; 63 Sâlih'in şartlı sorusu.",
+      "scopeTr": "Atalara saygının bütünü yasaklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-16",
+      "from": "s011-64-no-harm",
+      "to": "s011-65-kill",
+      "type": "contrasted_with",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Deveye zarar vermeme buyruğu, devenin öldürüldüğü anlatımla karşıtlık içindedir.",
+      "contributionTr": "Emir ile emre aykırı gerçekleşen olay ayrılır.",
+      "differenceTr": "64 yasak ve uyarı; 65 fiil bildirimi.",
+      "scopeTr": "Bütün kavmin her bireyine ayrı fail kimliği atanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-17",
+      "from": "s011-65-promise",
+      "to": "s011-67-cry",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Yalan çıkmayacağı bildirilen uyarı, zulmedenleri sayhanın yakalamasıyla anlatıda karşılık bulur.",
+      "contributionTr": "Önceden bildirilen tehdit ile gerçekleşen olay ayrılır.",
+      "differenceTr": "65 Sâlih'in sözü; 67 ilâhî anlatım.",
+      "scopeTr": "Modern jeolojik kesinlik veya saat hesabı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-18",
+      "from": "s011-60-denial",
+      "to": "s011-68-deny",
+      "type": "complemented_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Âd ve Semûd kıssalarının sonunda Rablerini inkâr ettikleri vurgulanır.",
+      "contributionTr": "Benzer kapanış farklı topluluklara ait olarak okunur.",
+      "differenceTr": "60 Âd; 68 Semûd.",
+      "scopeTr": "İki ayrı topluluk tek kimlikte birleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-19",
+      "from": "s011-69-food",
+      "to": "s011-70-fear",
+      "type": "complemented_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "İbrâhim'in yemek getirmesi, elçilerin yemeğe uzanmamasından duyduğu korkunun bağlamıdır.",
+      "contributionTr": "Ağırlama ve beklenmeyen tepki arasındaki anlatı geçişi anlaşılır.",
+      "differenceTr": "69 ağırlama; 70 gözleme bağlı korku.",
+      "scopeTr": "Korkunun her misafirlikte geçerli kuralı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-20",
+      "from": "s011-70-fear",
+      "to": "s011-74-plea",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Önceki korku, sonraki ayette geçmiş olduğu açıkça belirtilerek yeni konuşma aşamasına bağlanır.",
+      "contributionTr": "Korku hâli ile müjde sonrası girişim ayrılır.",
+      "differenceTr": "70 korku; 74 korkunun geçmesi ve Lût kavmi hakkında girişim.",
+      "scopeTr": "Girişimin bütün nedenleri yalnız korkudan türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-21",
+      "from": "s011-71-birth",
+      "to": "s011-72-wonder",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "İshak ve Ya‘kūb müjdesi, eşin yaşlılık nedeniyle sorduğu soruyla karşılanır.",
+      "contributionTr": "Müjde ile şaşkınlığın sebebi belirginleşir.",
+      "differenceTr": "71 müjde; 72 aktarılan soru.",
+      "scopeTr": "Sayısal yaş veya tıbbî teşhis türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-22",
+      "from": "s011-72-surprise",
+      "to": "s011-73-question",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Eşin şaşkınlık beyanı elçilerin Allah'ın emrine şaşırma sorusuyla karşılanır.",
+      "contributionTr": "İki konuşmacının söz edimleri ayrılır.",
+      "differenceTr": "72 eşin nitelemesi; 73 elçilerin sorusu.",
+      "scopeTr": "Şaşkınlığın her türü inkâr olarak sınıflandırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s011-c-r-23",
+      "from": "s011-74-plea",
+      "to": "s011-76-stop",
+      "type": "narrative_resolved_by",
+      "familyId": "s011-c-hud-salih-abraham",
+      "bridgeTr": "Lût kavmi hakkındaki girişim, geri çevrilemeyecek azap hükmü bağlamında vazgeçme çağrısıyla karşılanır.",
+      "contributionTr": "İbrâhim'in girişimi ile verilen cevap ayrılır.",
+      "differenceTr": "74 anlatılan görüşme/dua; 76 vazgeçme sözü.",
+      "scopeTr": "Her duanın reddedildiği veya her itirazın yasak olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "11:52",
+      "toVerse": "11:61",
+      "reasonTr": "İki ayrı tövbe çağrısından Hûd 52'nin özel yağmur ve kuvvet vaadi Semûd'a veya bütün insanlara otomatik taşınmaz."
+    },
+    {
+      "fromVerse": "11:54",
+      "toVerse": "11:56",
+      "reasonTr": "Kavmin putların zarar verdiği iddiası anlatıcının doğruladığı olay değildir."
+    },
+    {
+      "fromVerse": "11:73",
+      "toVerse": "11:76",
+      "reasonTr": "Hane halkı rahmeti ile Lût kavmi hakkında verilen hüküm farklı göndergelere sahiptir."
+    }
+  ]
+}

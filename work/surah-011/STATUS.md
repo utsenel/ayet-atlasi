@@ -1,24 +1,17 @@
-# Hûd 11:25–49 · ilk editoryal inceleme
+# Hûd 11:50–76 · ilk editoryal inceleme
 
-12 Aralık 2026. Başlangıç HEAD 668ef3366ab5eafef681a155412605a672a68841; önceki CI 49006698185 başarılı. Nûh kıssası 25 ayet; 60 yeni önerme, 16 anlam bağı, 6 analitik bağ, 9 kanonik önerme yeniden kullanıldı. Arapça kanıt ve facet'ler korpusun özgün dizgelerinde tekil tam eşleşmeyle kontrol edildi. Sonraki CI bekleniyor; yerel npm çalıştırılmadı. Tüm 25 ayette açık kapsam var. Toplam önceki etkin review sayımı üzerinden 1522/6236; Hûd 49/123. Derlenmiş manifest elle değiştirilmedi.
+12 Aralık 2026. Başlangıç HEAD 186e31a6c3d821afb92f5f9256d13898900cca8c; CI 49011059481 başarılı. Âd/Hûd, Semûd/Sâlih ve İbrâhim'e gelen elçiler pasajları: 27 ayet, 79 yeni önerme, 23 anlam bağı (6 A‘râf bağlantısı), 8 analitik bağ. Önceki derlenmiş Hûd verisi ve güncel En‘âm–Hûd paketlerinde bu aralığa ait kanonik önerme bulunmadı. Arapça ibare ve facet'ler korpus özgün dizgelerinde tekil tam eşleşmeyle kontrol edildi. Yerel npm çalıştırılmadı; CI doğrulaması bekleniyor. İlk inceleme toplamı 1549/6236, Hûd 76/123; tüm yeni kayıtlar açık kapsam nedeniyle partial. Derlenmiş manifest elle değiştirilmedi.
 
 ## Kaynaklar
-- 11:31 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1504/31-ayet-tefsiri — İndeksli başlangıç: muhaliflerin zenginlik, gayb bilgisi ve melek olma beklentileri. Tam gövde okunmadı.
-- 11:36, 11:37 — https://kuran.diyanet.gov.tr/tefsir/h%C3%83%C2%BBd-suresi/1509/36-37-ayet-tefsiri — Kur’an Yolu III, 171: önceki iman edenler istisna; Nûh'un tesellisi ve yaklaşan tufan. Nûh 71:26–27 ve diğer açık atıflar ayrıca denetlenecek.
-- 11:40 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1513/40-ayet-tefsiri — Tennûr ifadesi için yükselen sular, gazabın şiddeti ve sabah vakti alternatifleri aktarılır.
-- 11:45, 11:46, 11:47 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/H%C3%BBd-S%C3%BBresi-11/ayet-38/diyanet-isleri-baskanligi-meali-1 — İndeksli 45–47 açıklaması: kurtuluş vaadindeki aile kapsamı imanla ilişkilendirilir; kan bağı tek başına yeterli değildir. Genel aile hukuku çıkarılmaz.
-- 11:49 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1522/49-ayet-tefsiri — Kur’an Yolu III, 175: kıssanın Hz. Peygamber'e teselli ve sabır çağrısı; A‘râf 7:59–64 ve Yûnus 10:71–74 atıfları.
+- 11:52 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1525/52-ayet-tefsiri — Kur’an Yolu III, 178: istiğfar ve dönüş çağrısına bağlı yağmur ve kuvvet vaadi Âd kavminin geçim şartlarıyla açıklanır; kuvvet maddî ve mânevî yönleriyle yorumlanır.
+- 11:59, 11:60 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1532/59-60-ayet-tefsiri — Kur’an Yolu III, 180: inkâr, elçilere itaatsizlik ve zorbalara uyma ile lânet arasındaki bağ açıklanır; elçiler çoğulunun yorumu ve Şuarâ 26:123 göndermesi kayıtlıdır.
+- 11:63 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1536/63-ayet-tefsiri — Kur’an Yolu III, 183: Sâlih'in elçilik sorumluluğu ve son ibarenin iki tercüme ihtimali (kendi zararının artması veya kavmin zararını daha iyi görmesi) açıklanır.
+- 11:64, 11:65 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1537/64-65-ayet-tefsiri — Kur’an Yolu III, 183: devenin işaret oluşu, dokunulmazlığı ve uyarıya rağmen öldürülmesi açıklanır. A‘râf 7:73–74 ve Şuarâ 26:155–159 göndermeleri ayrıca atıf denetimine alınacak.
+- 11:66, 11:67, 11:68 — https://kuran.diyanet.gov.tr/kuran?ayet=67&mode=tefsir&sure=11 — İndeksli Kur’an Yolu III, 183: üç günlük süre ve sayha ile A‘râf 7:78'deki recfe birlikte yorumlanır; gürültülü deprem açıklaması tefsir çıkarımıdır, ayetin doğrudan lafzı olarak kodlanmadı.
+- 11:69, 11:70, 11:71, 11:72, 11:73 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1542/69-73-ayet-tefsiri — Kur’an Yolu: elçilerin melek olarak yorumlanması, İbrâhim'in korkusunun sebebi ve çocuk müjdesi açıklanır. Yaş ve soy bilgileri başka kaynaklardan aktarılır; ayet lafzı gibi modellenmedi. Hicr 15:54 atfı ayrıca denetlenecek.
+- 11:74, 11:75, 11:76 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1547/74-76-ayet-tefsiri — Kur’an Yolu III, 187: tartışma ifadesi yalvarma veya elçilerle konuşma olarak yorumlanır; İbrâhim'in kaygısı ve azap hükmünün geri çevrilememesi ayrılır.
 
-29–30 için arama sonucu yalnız meal verdi; tefsir kontrolü sayılmadı. Diğer erişilemeyen ayrıntılar review dosyasında açık bırakıldı. Açık ayet atıfları sicile taşınmadı; bağlar editorial_reasoned. İkinci editoryal geçişte 32–33 meydan okuma/irade, 40–46 aile kapsamı, 43 iki ayrı söyleyen, 35 ihtilaflı söyleyen ve 49 sabır bağlamı denetlendi. 43'te aynı ayet karşılaştırması yalnız analitik tutuldu. Kanonik tarama derlenmiş çalışma verisi, narratives ve ilgili En‘âm/A‘râf paketleriyle sınırlı; geniş tarama çağrı sınırına takıldı. Bağımsız uzman onayı yok; canlı Site güncellenmedi.
+50–51, 53–58, 61–62 için doğrudan Kur’an Yolu ayet tefsiri kontrolü tamamlanmadı. Kaynaklarda okunan açık atıflar henüz atıf siciline eklenmedi; bütün yeni bağlar editorial_reasoned. Tefsirin sayha/recfe yorumu lafzî eşitlik olarak kodlanmadı. İkinci editoryal okumada 52'nin kavme özgü vaadi, 54'te aktarılan isnat, 63'ün iki şartı ve çeviri alternatifi, 64–65 yasağın kapsamı, 71'deki müjde, 74–76'nın ihtilaflı söyleyen ve girişim yorumu denetlendi. Bağımsız uzman onayı yok. Canlı Site güncellenmedi; Android yayın planı korundu.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et, hata varsa düzelt. Hûd 50. ayetten itibaren Âd/Hûd kıssasına geç. Açık kapsam kuyruğu ve Android yayın planı korunur.
-
-## Ek kaynak ve CI denetimi · 12 Aralık 2026
-
-HEAD 36867cc8586e21d8222ffb4ded12a3ff90dddb17 üzerindeki 11:25–49 paketi eşzamanlı çalışma sırasında tamamlandığından ikinci paket yazılmadı. CI 49010831032: npm test, build, Worker ve progress adımları başarılı. Önceki 60 yeni önerme, 9 yeniden kullanılan kanonik önerme ve 16 anlam / 6 analitik bağ korunur. En‘âm 6–Hûd 11 arasındaki etkin sûre anlam paketlerinin ayrıca taranmasında 11:25–49 için başka kanonik önerme bulunmadı. Bu ek turda erişilen 2 Kur’an Yolu sayfası (4 ayet) manifestte kaydedildi:
-
-- 11:29, 11:30 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1502/29-30-ayet-tefsiri — Kur’an Yolu III, 165: Nûh'un tebliği maddî karşılık istemeden sürdürmesi ve sosyal konum nedeniyle müminleri dışlamayı reddetmesi açıklanır. En‘âm 6:52, Mü’minûn 23:24, Şuarâ 26:105–180 ve Şûrâ 42:23 göndermeleri mevcut; açık atıf sicili ayrıca denetlenmelidir.
-- 11:38, 11:39 — https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1511/38-39-ayet-tefsiri — Kur’an Yolu III, 171: gemi yapımı sırasında ileri gelenlerin alayı ve Nûh'un cevabının yaklaşan felâketle ilişkisi açıklanır. Kıssa dışı genel bir alay izni çıkarılmaz (editoryal sınır).
-
-Önceki 29–30 kaynak erişim notu bu yeni erişimle güncellenmiştir. 7 kaynak kontrol kaydı mevcut. Açık kapsamlar partial olarak kalır; yeni bağımsız uzman onayı veya kaynak-atıflı kenar iddiası yoktur. Canlı Site güncellenmedi. Yeni commit CI sonucu bekleniyor. Sıradaki iş değişmedi: Hûd 50. ayet.
+Yeni CI sonucunu kontrol et; hata varsa düzelt. Hûd 77. ayetten itibaren Lût kıssası ve izleyen Şuayb pasajını çalış. Açık kapsam kuyruğunu koru.
