@@ -1,15 +1,14 @@
-# Yûnus 10:26–53 · ilk editoryal inceleme
+# Yûnus 10:54–74 · ilk editoryal inceleme
 
-12 Aralık 2026. Başlangıç HEAD 050a282e630b3e4d0fec706eb7ee3f91c26e04db. CI 48981002653 npm test başarısız: s010-2-accusation söz edimi için Türkçe etiket yok; dört quoted_claim kaydı mevcut reported_claim kipine düzeltildi, test gevşetilmedi. Build/Worker önceki CI'da atlandı; yeni commit CI sonucu kontrol edilecek.
+12 Aralık 2026. Başlangıç HEAD b96f00fdd7d2b9a6012fcc8c8fbaaf65cd7c70a1. Önceki CI 48986454198: npm test, build ve Worker doğrulaması başarılı. 21 ayet, 58 yeni önerme, 20 anlamsal ve 6 analitik ilişki. Etkin önceki anlam paketlerinin önermeleri tarandı; bu aralıkta önceden kayıtlı dış çapa bulunmadı. Özgün korpusta tüm yeni ibareler tam ve tekil eşleşme ön kontrolünden geçti. Yerel npm test/build/Worker çalıştırılmadı; yeni commit CI sonucu sonraki kontrolde doğrulanacak. 1438/6236 ilk geçiş; Yûnus 74/109. Açık kapsamlar partial tutuldu.
 
-28 ayet, 64 yeni önerme, 20 anlamsal ve 7 analitik ilişki; 10:38 s002a-x10-38-challenge yeniden kullanıldı. Bütün etkin önceki anlam paketleri tarandı. 1417/6236 ilk geçiş; Yûnus 53/109. Tüm kayıtlar partial. Özgün korpustan Arapça tam sözcük aralıkları tekil eşleşme ile kontrol edildi. Yerel npm test/build/Worker çalıştırılmadı. Kaynaklar açık yeni ayet çifti atfı olarak kullanılmadı.
+- 10:57 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1421/57-ayet-tefsiri — İndeksli tefsir: önceki âhiret uyarılarının ardından öğüt, mânevî/ahlâkî iyileşme, rehberlik ve rahmet yönleri açıklanır.
+- 10:59, 10:60 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1423/59-60-ayet-tefsiri — Kur’an Yolu III, 116: keyfî rızık yasakları bağlamında Taberî'nin 6:136 göndermesi açıkça görülür; hükmü Allah'a izafe etme sorunu ve kıyamet uyarısı ayrılır.
+- 10:61 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1425/61-ayet-tefsiri — Kur’an Yolu III, 116–117: elçinin tilâveti özellikle anılır; insanların eylemleri de ilâhî bilgi ve gözetim kapsamındadır. Ümit ve sorumluluk yönleri ayrılır.
+- 10:62, 10:63, 10:64 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1426/62-64-ayet-tefsiri — İndekslenen tefsir başlangıcında velî kelimesinin yakınlık, himaye ve yardım anlamları verilir; devamının tamamı kontrol edilmedi.
+- 10:71, 10:72, 10:73, 10:74 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1435/71-74-ayet-tefsiri — Kur’an Yolu III, 123–124: Nûh'un güveni ve kararlılığı, makamî için alternatifler ve halef kılma açıklaması; tufan için 11:36–49, kalplerin mühürlenmesi için 2:7 göndermeleri mevcut. Bu göndermeler henüz ayet çifti atıf siciline eklenmedi.
 
-- 10:36 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1400/36-ayet-tefsiri — Kur’an Yolu III, 101: zan kesin dayanağı bulunmayan kanaat olarak açıklanır; müşriklerin inanç bağlamından genel bilgi ilkesine geçiş yorum olarak yapılır.
-- 10:37 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1401/37-ayet-tefsiri — İndekslenen tefsir başlangıcı, kudret ve muhatapların ikrarı üzerinden vahiy itirazına dönüşü açıklar; tam gövde doğrulanmadı.
-- 10:44 — https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/44?kaynak=1 — Kur’an Yolu III, 107: ilâhî zulmün reddi ve insanın kendi yanlışındaki sorumluluğu; cebir tartışmasında farklı yorumlar aktarılır.
-- 10:45 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1409/45-ayet-tefsiri — Kur’an Yolu III, 108: kısa kalış algısı için dünya hayatı ve daha zayıf kabir süresi yorumu ayrılır; hesap ve hüsran bağlamı açıklanır.
-
-Canlı Site yayın erişimi doğrulanmadı; güncellenmedi. Bağımsız uzman onayı yok. Android planı korunur.
+Tefsirin açık göndermeleri not edildi; formal kaynak-atıflı anlam bağı üretilmedi. Bağımsız uzman onayı yok. Yetkili Site yayın aracı mevcut değil; canlı Site güncellenmedi. Android planı korundu.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et ve hata varsa düzelt; Yûnus 54. ayetten devam et. İlk geçiş tamamlanınca açık kapsam kuyruğuna dön.
+Yeni CI sonucunu denetle, hata varsa düzelt. Yûnus 75–93 (Mûsâ kıssası) ve kapasite elverirse 94–109 ile sûreyi tamamla. İlk geçişten sonra açık kapsam kuyruğuna dön.
