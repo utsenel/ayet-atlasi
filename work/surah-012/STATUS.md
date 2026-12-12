@@ -1,19 +1,19 @@
-# Yûsuf 12:30–57 · ilk editoryal inceleme
+# Yûsuf 12:58–87 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD e448c19816ca6344b529f6348c568209d0f3ab7f; önceki CI 49029157480 başarılı. 28 ayet, 64 yeni önerme, 19 anlam bağı, 7 analitik bağ; 8 kanonik önerme yeniden kullanıldı. Özgün Arapça sözcük aralıkları ve facet'ler tekil tam eşleşmeyle, ilişki aileleri mevcut uçlarla kontrol edildi. Yerel npm çalıştırılmadı; yeni CI bekleniyor. Önceki etkin review sayımı üzerinden 1653/6236; Yûsuf 57/111. Tüm 28 ayet partial. Derlenmiş manifest elle değiştirilmedi.
+13 Aralık 2026. Başlangıç HEAD e0b906e1e7789b4170dd497e314ddd7839d80f8e; önceki CI 49035663857 başarılı. 30 ayet, 88 yeni önerme, 24 anlam bağı, 8 analitik bağ. Derlenmiş sûre verisinde 58–87 için kanonik önerme bulunmadı; önceki Yûsuf ve Hûd önermeleri çapraz bağlantılarda yeniden kullanıldı. Özgün Arapça ibarelerin ve facet'lerin tekil tam eşleşmesi ile ilişki aileleri denetlendi. Yerel npm çalıştırılmadı; yeni CI bekleniyor. Önceki etkin review sayımı üzerinden 1683/6236; Yûsuf 87/111. Tüm 30 ayet partial. Derlenmiş manifest elle değiştirilmedi.
 
 ## Erişilen kaynaklar
-- 12:30, 12:31, 12:32 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1626/30-32-ayet-tefsiri — İndeksli başlangıçta olayın ileri gelenler arasında duyulması ve kadınların Azîz'in eşini kınaması açıklanır; tam gövde açık.
-- 12:33 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1629/33-ayet-tefsiri — Kur’an Yolu III, 230: dua, davetlilerin de baskıya katıldığına işaret olarak yorumlanır; Yûsuf'un iradesi ve iffeti vurgulanır.
-- 12:34 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1630/34-ayet-tefsiri — Duanın kabulü, kadınların tuzağından korunma olarak açıklanır.
-- 12:35 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1631/35-ayet-tefsiri — Kur’an Yolu III, 230: delillere rağmen hapsin aile itibarını koruma ve olayı örtme amacıyla seçildiği yorumlanır; amaç ayetin açık ibaresi değildir.
-- 12:36 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1632/36-ayet-tefsiri — Kur’an Yolu III, 232: iki genç güven duydukları Yûsuf'tan yorum ister; meslek ve hapse giriş nedeni tefsir rivayetidir.
-- 12:42 — https://kuran.diyanet.gov.tr/kuran?ayet=39&mode=tefsir&sure=12 — Kur’an Yolu III, 234: unutma için genç veya Yûsuf yorumları ayrılır; genç yorumu ve 45. ayetin bunu desteklemesi aktarılır. Kesin süre verilmez.
-- 12:50 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1646/50-ayet-tefsiri — Yûsuf hemen ayrılmak yerine suçsuzluğunun açığa çıkarılmasını ister; kadını ismen anmaması nezaket olarak yorumlanır.
-- 12:52, 12:53 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1648/52-53-ayet-tefsiri — Sözlerin Yûsuf'a veya Azîz'in eşine ait olabileceği aktarılır; Kur’an Yolu Yûsuf yorumunu tercih eder. İkinci yorum silinmez.
-- 12:54, 12:55 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1650/54-55-ayet-tefsiri — Kur’an Yolu III, 241: ehil kişinin kamu yararı için görev istemesinin caiz olabileceği yorumu yapılır; göreve yönelik hırs konusunda hadis uyarısı ayrı tutulur.
+- 12:66 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1662/66-ayet-tefsiri — İndeksli açıklama, geri getirme güvencesinde aşılamaz engel istisnasını belirtir.
+- 12:67 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1663/67-ayet-tefsiri — Kur’an Yolu III, 245: ayrı kapı tavsiyesi için nazar ve siyasal güvenlik kaygısı alternatifleri; Kalem 68:51 atfı ayrıca denetlenecek.
+- 12:68 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1664/68-ayet-tefsiri — Kur’an Yolu III, 246: tedbir ilâhî hükmü değiştirme garantisi değildir, fakat sorumluluk ve psikolojik rahatlık boyutu vardır.
+- 12:70 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1666/70-ayet-tefsiri — Kur’an Yolu III, 248: kardeşi yanında tutmak amacıyla kabın yüküne konması açıklanır; tellalın bilgisi ayrı belirlenmemiştir.
+- 12:76 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1672/76-ayet-tefsiri — Kur’an Yolu III, 249: iki hukukî uygulama farkıyla alıkoyma açıklanır; tarihsel yaptırım ayrıntıları ayet ibaresi değildir.
+- 12:77 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BCresi-12/ayet-70/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu III, 249: önceki hırsızlık iddiasına dair rivayetin tenkidi ve iftira yorumu aktarılır.
+- 12:78, 12:79 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1674/78-79-ayet-tefsiri — İkame talebinin reddi cezanın şahsîliğiyle yorumlanır. Bu yorum ile ayetteki buluntu eşyaya ilişkin ifade ayrılır.
+- 12:84, 12:86 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BCresi-12/ayet-79/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu III, 252: gözlerin beyazlaşması için görme kaybı ve gözyaşı yorumları; Ya‘kūb'un bilgisi önceki rüya ve sabırla ilişkilendirilir. 96 ve 4–6 atıfları ayrıca denetlenecek.
+- 12:87 — https://kuran.diyanet.gov.tr/kuran?ayet=87&mode=tefsir&sure=12 — Kur’an Yolu III, 252: Ya‘kūb'un kavuşma ümidini sürdürmesi açıklanır; 18 ve 83 atıfları ayrı sicil denetimine alınacak.
 
-37–38 arama sonucu yalnız meal başlangıcına ulaştı; kaynak kontrolü sayılmadı. 42 doğrudan portal açılışı yalnız kabuk verdi, indeksli tefsir metni ayrı portal arama sonucundan okundu. 42'nin 45'e açık göndermesi sicile ayrıca alınacak; bu tur ilişkiler editorial_reasoned. Kanonik tarama mevcut çalışma verisi, narratives, Yûsuf önceki paket ve ilgili Hûd uçlarıyla sınırlı; tüm etkin paketler yeniden taranmadı. 32–33 şartlı tehdit/dua, 42 unutma zamiri, 47–48 farklı istisnalar, 52–53 ihtilaflı söyleyen ve 55 görev kapsamı korunur. Bağımsız uzman onayı yok. Yetkili Sites yayın aracı yok; canlı Site güncellenmedi. Android yayın planı korunur.
+58–65, 69, 71–75, 80–83 ve 85 ayrıntılı kaynak kontrolü açık. Yalnız meal/başlık erişimi kontrol sayılmadı. Açık ayet atıfları henüz sicile taşınmadı; ilişkiler editorial_reasoned. Güvence istisnası, tedbir sınırı, yerleştirme ile isnat farkı, iç içe konuşma ve ümit/keder ayrımı denetlendi. Kanonik tarama derlenmiş sûre verisi ve ilgili önceki paketlerle sınırlı; tüm etkin paketler yeniden taranmadı. Bağımsız uzman onayı yok. Canlı Site güncellenmedi; Android yayın planı korunur.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et; hata varsa düzelt. Yûsuf 58. ayetten itibaren kardeşlerin gelişi ve sonraki kıssa pasajına geç. Açık kapsam kuyruğunu koru.
+Yeni CI sonucunu kontrol et, hata varsa düzelt. Yûsuf 88–111 (kavuşma ve kapanış) pasajını işle. Açık kapsam kuyruğunu koru.
