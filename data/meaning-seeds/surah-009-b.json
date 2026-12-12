@@ -1,0 +1,2466 @@
+{
+  "metadata": {
+    "id": "surah-009-b",
+    "surahId": 9,
+    "range": [
+      29,
+      52
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s009-b-belief-accountability",
+      "titleTr": "Tevbe: tevhid, mal, takvim ve niyet",
+      "questionTr": "29–52'de inanç, tarihî hukuk, mal, zaman düzeni ve sefer bağlamındaki söylemler nasıl ayrılır?",
+      "summaryTr": "Tarihî hükümler, tevhid, malın kullanımı, takvim, mazeret, ilâhî yardım ve tevekkül arasındaki sınırlı ilişkiler.",
+      "searchTermsTr": [
+        "cizye",
+        "tevhid",
+        "kenz",
+        "haram ay",
+        "nesî",
+        "sekînet",
+        "mazeret",
+        "tevekkül"
+      ],
+      "mainVerseIds": [
+        "9:29",
+        "9:30",
+        "9:31",
+        "9:32",
+        "9:33",
+        "9:34",
+        "9:35",
+        "9:36",
+        "9:37",
+        "9:38",
+        "9:39",
+        "9:40",
+        "9:41",
+        "9:42",
+        "9:43",
+        "9:44",
+        "9:45",
+        "9:46",
+        "9:47",
+        "9:48",
+        "9:49",
+        "9:50",
+        "9:51",
+        "9:52"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s009-29-bound",
+      "verseId": "9:29",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "قَٰتِلُوا۟ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ ٱللَّهُ وَرَسُولُهُۥ وَلَا يَدِينُونَ دِينَ ٱلْحَقِّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ حَتَّىٰ يُعْطُوا۟ ٱلْجِزْيَةَ عَن يَدٍ وَهُمْ صَٰغِرُونَ",
+      "statementTr": "Ayet, kitap verilenlerden sayılan nitelikleri taşıyanlarla ilgili tarihî çatışma emrini cizye verilmesine kadar olan sınırla ifade eder.",
+      "predicate": {
+        "id": "s009_29_bound",
+        "labelTr": "Ayet, kitap verilenlerden sayılan nitelikleri taşıyanlarla ilgili tarihî çatışma emrini cizye verilmesine kadar olan sınırla ifade eder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Nitelikler ve bitiş sınırı birlikte okunur; tek başına bütün Ehl-i kitap veya günümüz bireyleri için şiddet yetkisi yahut hukuk hükmü çıkarılmaz.",
+      "conditions": [
+        {
+          "verseId": "9:29",
+          "patternAr": "ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ ٱللَّهُ وَرَسُولُهُۥ وَلَا يَدِينُونَ دِينَ ٱلْحَقِّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ",
+          "labelTr": "Kitap verilenlerden ayette sayılan nitelikleri taşıyan taraflar"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:4",
+        "9:6",
+        "9:28"
+      ],
+      "interpretationNotesTr": [
+        "Kur’an Yolu cizyenin tarihî hukuk bağlamını ve tahkir yorumuna itirazları aktarır. Güncel norm çıkarımı ayrı uzmanlık gerektirir."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1264/29-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-30-uzayr",
+      "verseId": "9:30",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "عُزَيْرٌ ٱبْنُ ٱللَّهِ",
+      "statementTr": "Ayet, sözü aktarılan Yahudilere Üzeyir hakkında oğulluk isnadı nakleder.",
+      "predicate": {
+        "id": "s009_30_uzayr",
+        "labelTr": "Ayet, sözü aktarılan Yahudilere Üzeyir hakkında oğulluk isnadı nakleder."
+      },
+      "speaker": {
+        "id": "s009_30_quoted_jews",
+        "labelTr": "30. ayette sözü aktarılan Yahudiler"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Alıntı, ilâhî tasdik değildir; tarihî söyleyenlerin kimliği ve nicelik kapsamı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "uzayr",
+        "labelTr": "Üzeyir",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-30-messiah",
+      "verseId": "9:30",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ٱلْمَسِيحُ ٱبْنُ ٱللَّهِ",
+      "statementTr": "Ayet, sözü aktarılan Hıristiyanlara Mesih hakkında oğulluk isnadı nakleder.",
+      "predicate": {
+        "id": "s009_30_messiah",
+        "labelTr": "Ayet, sözü aktarılan Hıristiyanlara Mesih hakkında oğulluk isnadı nakleder."
+      },
+      "speaker": {
+        "id": "s009_30_quoted_christians",
+        "labelTr": "30. ayette sözü aktarılan Hıristiyanlar"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Alıntı ve eleştiri ayrı kayıtlardır; mezhep ve tarihî söylem farklılıkları ayrıca incelenmelidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-30-critique",
+      "verseId": "9:30",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ذَٰلِكَ قَوْلُهُم بِأَفْوَٰهِهِمْ يُضَٰهِـُٔونَ قَوْلَ ٱلَّذِينَ كَفَرُوا۟ مِن قَبْلُ قَٰتَلَهُمُ ٱللَّهُ أَنَّىٰ يُؤْفَكُونَ",
+      "statementTr": "İlâhî anlatım bu sözleri önceki inkârcı söylemlerle karşılaştırır ve eleştirir.",
+      "predicate": {
+        "id": "s009_30_critique",
+        "labelTr": "İlâhî anlatım bu sözleri önceki inkârcı söylemlerle karşılaştırır ve eleştirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Benzerlik, tüm tarihî grupların tek kimliğe indirgenmesi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-31-lords",
+      "verseId": "9:31",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ",
+      "statementTr": "Din bilginleri, rahipler ve Meryem oğlu Mesih'in Allah dışında rabler edinilmesi eleştirilir.",
+      "predicate": {
+        "id": "s009_31_lords",
+        "labelTr": "Din bilginleri, rahipler ve Meryem oğlu Mesih'in Allah dışında rabler edinilmesi eleştirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Rab edinmenin ibadet ve otorite boyutları ayrı tefsir incelemesi ister.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-31-worship",
+      "verseId": "9:31",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًا وَٰحِدًا",
+      "statementTr": "Onların tek ilâha kullukla emrolunduğu belirtilir.",
+      "predicate": {
+        "id": "s009_31_worship",
+        "labelTr": "Onların tek ilâha kullukla emrolunduğu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Hasr, kulluğun yöneldiği ilâhı sınırlar.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "9:31",
+          "patternAr": "إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًا وَٰحِدًا",
+          "labelTr": "Tek ilâha kulluk"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:30"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-31-oneness",
+      "verseId": "9:31",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَّآ إِلَٰهَ إِلَّا هُوَ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+      "statementTr": "O'ndan başka ilâh bulunmadığı ve ortak koşulanlardan münezzeh olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_31_oneness",
+        "labelTr": "O'ndan başka ilâh bulunmadığı ve ortak koşulanlardan münezzeh olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "declaration",
+      "scopeTr": "Tevhid bildirimi; 30'daki alıntılarla karıştırılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-32-intent",
+      "verseId": "9:32",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "يُرِيدُونَ أَن يُطْفِـُٔوا۟ نُورَ ٱللَّهِ بِأَفْوَٰهِهِمْ",
+      "statementTr": "Allah'ın nurunu ağızlarıyla söndürmek isteyenlerin amacı tasvir edilir.",
+      "predicate": {
+        "id": "s009_32_intent",
+        "labelTr": "Allah'ın nurunu ağızlarıyla söndürmek isteyenlerin amacı tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Nurun mecazî kapsamı ayrıca incelenir; niyet, gerçekleşmiş sonuç değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "9:32",
+          "patternAr": "أَن يُطْفِـُٔوا۟ نُورَ ٱللَّهِ بِأَفْوَٰهِهِمْ",
+          "labelTr": "Allah'ın nurunu söndürme isteği"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:30",
+        "9:31"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-32-completion",
+      "verseId": "9:32",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَيَأْبَى ٱللَّهُ إِلَّآ أَن يُتِمَّ نُورَهُۥ وَلَوْ كَرِهَ ٱلْكَٰفِرُونَ",
+      "statementTr": "Allah'ın nurunu tamamlamaktan vazgeçmeyeceği, inkârcıların hoşnutsuzluğuna rağmen bildirilir.",
+      "predicate": {
+        "id": "s009_32_completion",
+        "labelTr": "Allah'ın nurunu tamamlamaktan vazgeçmeyeceği, inkârcıların hoşnutsuzluğuna rağmen bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "İlâhî irade; insanlara açık uçlu zorlama yetkisi vermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-33-mission",
+      "verseId": "9:33",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "هُوَ ٱلَّذِىٓ أَرْسَلَ رَسُولَهُۥ بِٱلْهُدَىٰ وَدِينِ ٱلْحَقِّ لِيُظْهِرَهُۥ عَلَى ٱلدِّينِ كُلِّهِۦ وَلَوْ كَرِهَ ٱلْمُشْرِكُونَ",
+      "statementTr": "Allah resulünü hidayet ve hak dinle, onu üstün kılma maksadıyla gönderir.",
+      "predicate": {
+        "id": "s009_33_mission",
+        "labelTr": "Allah resulünü hidayet ve hak dinle, onu üstün kılma maksadıyla gönderir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Zuhurun tarihî ve eskatolojik yorumları ayrı tutulur; beşerî zorlama sonucu çıkarılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "9:33",
+          "patternAr": "لِيُظْهِرَهُۥ عَلَى ٱلدِّينِ كُلِّهِۦ",
+          "labelTr": "Hak dinin üstün kılınması"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:32"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      },
+      "patient": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:33",
+          "9:32"
+        ],
+        "resolutionNoteTr": "Gönderge yakın pasajdaki sınırlı bağlamdan editoryal olarak çözümlendi."
+      }
+    },
+    {
+      "id": "s009-34-wealth",
+      "verseId": "9:34",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِنَّ كَثِيرًا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَٰطِلِ",
+      "statementTr": "Din bilginleri ve rahiplerin birçoğunun insanların mallarını haksızlıkla tükettiği bildirilir.",
+      "predicate": {
+        "id": "s009_34_wealth",
+        "labelTr": "Din bilginleri ve rahiplerin birçoğunun insanların mallarını haksızlıkla tükettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Kesîran kaydı korunur; bütün din görevlilerine yayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1269/34-35-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-34-obstruction",
+      "verseId": "9:34",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِنَّ كَثِيرًا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ",
+      "statementTr": "Aynı çoğunluk nitelemesi içinde Allah yolundan alıkoyma da eleştirilir.",
+      "predicate": {
+        "id": "s009_34_obstruction",
+        "labelTr": "Aynı çoğunluk nitelemesi içinde Allah yolundan alıkoyma da eleştirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Mal edinme ile engelleme iki ayrı fiildir; her kişiye otomatik isnat edilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1269/34-35-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-34-hoard",
+      "verseId": "9:34",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ",
+      "statementTr": "Altın ve gümüşü biriktirip Allah yolunda harcamayanlara acı azap uyarısı yapılır.",
+      "predicate": {
+        "id": "s009_34_hoard",
+        "labelTr": "Altın ve gümüşü biriktirip Allah yolunda harcamayanlara acı azap uyarısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "scopeTr": "Biriktirme ve harcamama birlikte zikredilir; zekât ve kenz ayrıntıları açık.",
+      "conditions": [
+        {
+          "verseId": "9:34",
+          "patternAr": "وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ",
+          "labelTr": "Altın gümüşü yığma ve Allah yolunda harcamama"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1269/34-35-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-35-consequence",
+      "verseId": "9:35",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "يَوْمَ يُحْمَىٰ عَلَيْهَا فِى نَارِ جَهَنَّمَ فَتُكْوَىٰ بِهَا جِبَاهُهُمْ وَجُنُوبُهُمْ وَظُهُورُهُمْ",
+      "statementTr": "Biriktirilenlerin cehennemde kızdırılarak sahiplerine azap aracı olması tasvir edilir.",
+      "predicate": {
+        "id": "s009_35_consequence",
+        "labelTr": "Biriktirilenlerin cehennemde kızdırılarak sahiplerine azap aracı olması tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "34'teki biriktirme ve harcamama nitelemesine bağlı âhiret anlatımıdır.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-35-address",
+      "verseId": "9:35",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "هَٰذَا مَا كَنَزْتُمْ لِأَنفُسِكُمْ فَذُوقُوا۟ مَا كُنتُمْ تَكْنِزُونَ",
+      "statementTr": "Âhiret tasvirindeki hitap, biriktirilenleri kişinin kendisi için yığdığıyla ilişkilendirir.",
+      "predicate": {
+        "id": "s009_35_address",
+        "labelTr": "Âhiret tasvirindeki hitap, biriktirilenleri kişinin kendisi için yığdığıyla ilişkilendirir."
+      },
+      "speaker": {
+        "id": "s009_35_passive_address",
+        "labelTr": "35. ayetteki âhiret hitabı; söyleyen açık değil"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Söyleyen açıkça adlandırılmaz; ilâhî anlatım içindeki hitap ayrı tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-36-months",
+      "verseId": "9:36",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِنَّ عِدَّةَ ٱلشُّهُورِ عِندَ ٱللَّهِ ٱثْنَا عَشَرَ شَهْرًا فِى كِتَٰبِ ٱللَّهِ يَوْمَ خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ",
+      "statementTr": "Ayların sayısı yaratılış günündeki ilâhî yazıya göre on ikidir.",
+      "predicate": {
+        "id": "s009_36_months",
+        "labelTr": "Ayların sayısı yaratılış günündeki ilâhî yazıya göre on ikidir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Takvim düzeni ile sonraki haram ay nitelemesi ayrı hükümler.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-36-sacred",
+      "verseId": "9:36",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "مِنْهَآ أَرْبَعَةٌ حُرُمٌ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ",
+      "statementTr": "On iki aydan dördünün haram olduğu, bunun doğru düzen olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_36_sacred",
+        "labelTr": "On iki aydan dördünün haram olduğu, bunun doğru düzen olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Ay isimleri ayette sayılmaz; tefsirdeki tarihî bilgi ayet metniyle karıştırılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-36-wrong",
+      "verseId": "9:36",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "فَلَا تَظْلِمُوا۟ فِيهِنَّ أَنفُسَكُمْ",
+      "statementTr": "O aylarda kendilerine zulmetmemeleri emredilir.",
+      "predicate": {
+        "id": "s009_36_wrong",
+        "labelTr": "O aylarda kendilerine zulmetmemeleri emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "command",
+      "scopeTr": "Fîhinne zamirinin dört aya mı bütün aylara mı döndüğü açık yorum konusudur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-36-reciprocal",
+      "verseId": "9:36",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَقَٰتِلُوا۟ ٱلْمُشْرِكِينَ كَآفَّةً كَمَا يُقَٰتِلُونَكُمْ كَآفَّةً",
+      "statementTr": "Çatışma cümlesi, karşı tarafın topluca savaşmasıyla mukabele ifadesini yan yana getirir.",
+      "predicate": {
+        "id": "s009_36_reciprocal",
+        "labelTr": "Çatışma cümlesi, karşı tarafın topluca savaşmasıyla mukabele ifadesini yan yana getirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Tarihî bağlam ve diğer savaş sınırları korunur; güncel bireysel şiddet yetkisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:4",
+        "9:6",
+        "9:29"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-36-companionship",
+      "verseId": "9:36",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَعَ ٱلْمُتَّقِينَ",
+      "statementTr": "Allah'ın takvâ sahipleriyle beraber olduğu bildirilir.",
+      "predicate": {
+        "id": "s009_36_companionship",
+        "labelTr": "Allah'ın takvâ sahipleriyle beraber olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Beraberlik mekânsal tasvir değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-37-nasi",
+      "verseId": "9:37",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِنَّمَا ٱلنَّسِىٓءُ زِيَادَةٌ فِى ٱلْكُفْرِ يُضَلُّ بِهِ ٱلَّذِينَ كَفَرُوا۟",
+      "statementTr": "Nesî uygulaması inkârın artışı ve sapma bağlamında nitelenir.",
+      "predicate": {
+        "id": "s009_37_nasi",
+        "labelTr": "Nesî uygulaması inkârın artışı ve sapma bağlamında nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Takvim uygulamasının tam tarihî mekanizması açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-37-manipulation",
+      "verseId": "9:37",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "يُحِلُّونَهُۥ عَامًا وَيُحَرِّمُونَهُۥ عَامًا لِّيُوَاطِـُٔوا۟ عِدَّةَ مَا حَرَّمَ ٱللَّهُ فَيُحِلُّوا۟ مَا حَرَّمَ ٱللَّهُ",
+      "statementTr": "Bir yıl helâl bir yıl haram sayarak yasaklı ayların sayısına uydurma ve yasağı meşrulaştırma amacı açıklanır.",
+      "predicate": {
+        "id": "s009_37_manipulation",
+        "labelTr": "Bir yıl helâl bir yıl haram sayarak yasaklı ayların sayısına uydurma ve yasağı meşrulaştırma amacı açıklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Sayısal uyum, yasağın özüne bağlılık sayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "9:37",
+          "patternAr": "لِّيُوَاطِـُٔوا۟ عِدَّةَ مَا حَرَّمَ ٱللَّهُ",
+          "labelTr": "Allah'ın haram kıldığının sayısına uydurma"
+        },
+        {
+          "verseId": "9:37",
+          "patternAr": "فَيُحِلُّوا۟ مَا حَرَّمَ ٱللَّهُ",
+          "labelTr": "Allah'ın haram kıldığını helâl sayma"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:36"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-37-adornment",
+      "verseId": "9:37",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "زُيِّنَ لَهُمْ سُوٓءُ أَعْمَٰلِهِمْ",
+      "statementTr": "Kötü amellerin kendilerine güzel gösterildiği bildirilir.",
+      "predicate": {
+        "id": "s009_37_adornment",
+        "labelTr": "Kötü amellerin kendilerine güzel gösterildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Edilgen ifadenin faili ayette açık değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-37-guidance",
+      "verseId": "9:37",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَٰفِرِينَ",
+      "statementTr": "Allah'ın inkârcı topluluğu hidayete erdirmediği belirtilir.",
+      "predicate": {
+        "id": "s009_37_guidance",
+        "labelTr": "Allah'ın inkârcı topluluğu hidayete erdirmediği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "declaration",
+      "scopeTr": "Metindeki topluluk niteliği korunur; bireysel son durum tayini yapılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-38-reluctance",
+      "verseId": "9:38",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ مَا لَكُمْ إِذَا قِيلَ لَكُمُ ٱنفِرُوا۟ فِى سَبِيلِ ٱللَّهِ ٱثَّاقَلْتُمْ إِلَى ٱلْأَرْضِ",
+      "statementTr": "İman eden muhataplar çağrı geldiğinde yere ağırlık vermeleri nedeniyle sorgulanır.",
+      "predicate": {
+        "id": "s009_38_reluctance",
+        "labelTr": "İman eden muhataplar çağrı geldiğinde yere ağırlık vermeleri nedeniyle sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Sefer bağlamındaki isteksizlik eleştirilir; meşru mazeretler 91–92'de ayrıca ele alınır.",
+      "conditions": [
+        {
+          "verseId": "9:38",
+          "patternAr": "إِذَا قِيلَ لَكُمُ ٱنفِرُوا۟ فِى سَبِيلِ ٱللَّهِ",
+          "labelTr": "Allah yolunda sefere çıkma çağrısı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-38-world",
+      "verseId": "9:38",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "أَرَضِيتُم بِٱلْحَيَوٰةِ ٱلدُّنْيَا مِنَ ٱلْـَٔاخِرَةِ فَمَا مَتَٰعُ ٱلْحَيَوٰةِ ٱلدُّنْيَا فِى ٱلْـَٔاخِرَةِ إِلَّا قَلِيلٌ",
+      "statementTr": "Dünya hayatını âhirete tercih etme sorgulanır; dünya yararının âhirete göre azlığı belirtilir.",
+      "predicate": {
+        "id": "s009_38_world",
+        "labelTr": "Dünya hayatını âhirete tercih etme sorgulanır; dünya yararının âhirete göre azlığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Karşılaştırma dünya nimetlerinin mutlak yasaklanması değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-39-warning",
+      "verseId": "9:39",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِلَّا تَنفِرُوا۟ يُعَذِّبْكُمْ عَذَابًا أَلِيمًا وَيَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ",
+      "statementTr": "Çağrıya çıkmama halinde acı azap ve başka bir toplulukla değiştirilme uyarısı yapılır.",
+      "predicate": {
+        "id": "s009_39_warning",
+        "labelTr": "Çağrıya çıkmama halinde acı azap ve başka bir toplulukla değiştirilme uyarısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "scopeTr": "Şart, sefer çağrısı bağlamında; mazeretli kişilere otomatik taşınmaz.",
+      "conditions": [
+        {
+          "verseId": "9:39",
+          "patternAr": "إِلَّا تَنفِرُوا۟",
+          "labelTr": "Çağrıya çıkmama"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:38",
+        "9:41"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-39-noharm",
+      "verseId": "9:39",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَلَا تَضُرُّوهُ شَيْـًٔا وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "statementTr": "Muhatapların Allah'a zarar veremeyeceği ve Allah'ın her şeye gücünün yettiği bildirilir.",
+      "predicate": {
+        "id": "s009_39_noharm",
+        "labelTr": "Muhatapların Allah'a zarar veremeyeceği ve Allah'ın her şeye gücünün yettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "declaration",
+      "scopeTr": "İnsan desteğinin ilâhî kudret için zorunlu olmadığı vurgusu.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:38"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-40-aid",
+      "verseId": "9:40",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ",
+      "statementTr": "Muhatapların resule yardım etmemesi varsayımına karşı Allah'ın mağara anlatısında ona daha önce yardım ettiği hatırlatılır.",
+      "predicate": {
+        "id": "s009_40_aid",
+        "labelTr": "Muhatapların resule yardım etmemesi varsayımına karşı Allah'ın mağara anlatısında ona daha önce yardım ettiği hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Tarihî iki kişi ve mağara anlatımı; kimlikler ayette isimle geçmez.",
+      "conditions": [
+        {
+          "verseId": "9:40",
+          "patternAr": "إِلَّا تَنصُرُوهُ",
+          "labelTr": "Resule yardım edilmemesi varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      },
+      "patient": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:40",
+          "9:39"
+        ],
+        "resolutionNoteTr": "Gönderge yakın pasajdaki sınırlı bağlamdan editoryal olarak çözümlendi."
+      }
+    },
+    {
+      "id": "s009-40-comfort",
+      "verseId": "9:40",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا",
+      "statementTr": "Resul arkadaşına üzülmemesini, Allah'ın kendileriyle beraber olduğunu söyler.",
+      "predicate": {
+        "id": "s009_40_comfort",
+        "labelTr": "Resul arkadaşına üzülmemesini, Allah'ın kendileriyle beraber olduğunu söyler."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Aktarılan konuşma; arkadaşın kimliği ve tarihî ayrıntı tefsir kaydı gerektirir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-40-tranquility",
+      "verseId": "9:40",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا",
+      "statementTr": "Allah'ın sekînet indirdiği ve görünmeyen ordularla desteklediği bildirilir.",
+      "predicate": {
+        "id": "s009_40_tranquility",
+        "labelTr": "Allah'ın sekînet indirdiği ve görünmeyen ordularla desteklediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Aleyhi zamirinin kime döndüğü hakkında yorum farkı açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-40-word",
+      "verseId": "9:40",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+      "statementTr": "İnkârcıların sözünün alçaltıldığı, Allah'ın sözünün yüce olduğu ve Allah'ın azîz, hakîm olduğu belirtilir.",
+      "predicate": {
+        "id": "s009_40_word",
+        "labelTr": "İnkârcıların sözünün alçaltıldığı, Allah'ın sözünün yüce olduğu ve Allah'ın azîz, hakîm olduğu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "İlâhî anlatımın değerlendirmesi; genelleştirilmiş kişisel üstünlük iddiası değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-41-mobilize",
+      "verseId": "9:41",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ٱنفِرُوا۟ خِفَافًا وَثِقَالًا وَجَٰهِدُوا۟ بِأَمْوَٰلِكُمْ وَأَنفُسِكُمْ فِى سَبِيلِ ٱللَّهِ",
+      "statementTr": "Hafif ve ağır olarak sefere çıkma ve mallarla canlarla Allah yolunda çaba emri yer alır.",
+      "predicate": {
+        "id": "s009_41_mobilize",
+        "labelTr": "Hafif ve ağır olarak sefere çıkma ve mallarla canlarla Allah yolunda çaba emri yer alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Tarihî sefer hitabı; muafiyetlerin kapsamı 91–92 ile değerlendirilmelidir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:38",
+        "9:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-41-good",
+      "verseId": "9:41",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+      "statementTr": "Bu davranışın, bilirlerse, muhataplar için daha hayırlı olduğu belirtilir.",
+      "predicate": {
+        "id": "s009_41_good",
+        "labelTr": "Bu davranışın, bilirlerse, muhataplar için daha hayırlı olduğu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "İşaret sözü aynı ayetin sefer ve çaba emrine döner.",
+      "conditions": [
+        {
+          "verseId": "9:41",
+          "patternAr": "إِن كُنتُمْ تَعْلَمُونَ",
+          "labelTr": "Muhatapların bilmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-42-counterfactual",
+      "verseId": "9:42",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَوْ كَانَ عَرَضًا قَرِيبًا وَسَفَرًا قَاصِدًا لَّٱتَّبَعُوكَ وَلَٰكِنۢ بَعُدَتْ عَلَيْهِمُ ٱلشُّقَّةُ",
+      "statementTr": "Yakın kazanç ve kolay yolculuk olsaydı izleme gerçekleşeceği, fakat mesafenin ağır geldiği bildirilir.",
+      "predicate": {
+        "id": "s009_42_counterfactual",
+        "labelTr": "Yakın kazanç ve kolay yolculuk olsaydı izleme gerçekleşeceği, fakat mesafenin ağır geldiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Gerçekleşmeyen varsayım; belirli bağlamdaki grup.",
+      "conditions": [
+        {
+          "verseId": "9:42",
+          "patternAr": "لَوْ كَانَ عَرَضًا قَرِيبًا وَسَفَرًا قَاصِدًا",
+          "labelTr": "Yakın kazanç ve kolay yolculuk varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_42_50_excuse_group",
+        "labelTr": "42–50 bağlamındaki mazeretçi grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:42"
+        ],
+        "resolutionNoteTr": "Gönderge yakın pasajdaki sınırlı bağlamdan editoryal olarak çözümlendi."
+      }
+    },
+    {
+      "id": "s009-42-excuse",
+      "verseId": "9:42",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَوِ ٱسْتَطَعْنَا لَخَرَجْنَا مَعَكُمْ",
+      "statementTr": "Grubun gücü yetseydi beraber çıkacağını ileri süreceği haber verilir.",
+      "predicate": {
+        "id": "s009_42_excuse",
+        "labelTr": "Grubun gücü yetseydi beraber çıkacağını ileri süreceği haber verilir."
+      },
+      "speaker": {
+        "id": "s009_42_excuse_speakers",
+        "labelTr": "42. ayette mazeret ileri sürecek olanlar"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Bu, ilâhî tasdik değil nakledilen mazerettir.",
+      "conditions": [
+        {
+          "verseId": "9:42",
+          "patternAr": "لَوِ ٱسْتَطَعْنَا",
+          "labelTr": "Gücümüz yetseydi şeklindeki iddia"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-42-assessment",
+      "verseId": "9:42",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "يُهْلِكُونَ أَنفُسَهُمْ وَٱللَّهُ يَعْلَمُ إِنَّهُمْ لَكَٰذِبُونَ",
+      "statementTr": "Bu davranışla kendilerini helâke sürükledikleri ve Allah'ın onların yalan söylediğini bildiği belirtilir.",
+      "predicate": {
+        "id": "s009_42_assessment",
+        "labelTr": "Bu davranışla kendilerini helâke sürükledikleri ve Allah'ın onların yalan söylediğini bildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Yalan hükmü bu anlatıdaki mazeretçilere aittir; her mazeret sahibine yayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-43-pardon",
+      "verseId": "9:43",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "عَفَا ٱللَّهُ عَنكَ",
+      "statementTr": "Resule yönelik af ifadesi yer alır.",
+      "predicate": {
+        "id": "s009_43_pardon",
+        "labelTr": "Resule yönelik af ifadesi yer alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Af cümlesi, sonraki soru ile birlikte fakat ayrı söylem olarak okunur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      },
+      "patient": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:43"
+        ],
+        "resolutionNoteTr": "Gönderge yakın pasajdaki sınırlı bağlamdan editoryal olarak çözümlendi."
+      }
+    },
+    {
+      "id": "s009-43-question",
+      "verseId": "9:43",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لِمَ أَذِنتَ لَهُمْ حَتَّىٰ يَتَبَيَّنَ لَكَ ٱلَّذِينَ صَدَقُوا۟ وَتَعْلَمَ ٱلْكَٰذِبِينَ",
+      "statementTr": "Doğru söyleyenler belirginleşip yalancılar bilinmeden niçin izin verildiği sorgulanır.",
+      "predicate": {
+        "id": "s009_43_question",
+        "labelTr": "Doğru söyleyenler belirginleşip yalancılar bilinmeden niçin izin verildiği sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "Belirli izin olayının sorgusu; her izin talebi için mutlak yasak değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:42"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-44-noexcuse",
+      "verseId": "9:44",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَا يَسْتَـْٔذِنُكَ ٱلَّذِينَ يُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ أَن يُجَٰهِدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ",
+      "statementTr": "Allah'a ve âhirete inananların malları ve canlarıyla çaba bağlamında geri kalma izni istemedikleri belirtilir.",
+      "predicate": {
+        "id": "s009_44_noexcuse",
+        "labelTr": "Allah'a ve âhirete inananların malları ve canlarıyla çaba bağlamında geri kalma izni istemedikleri belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "negative",
+      "modality": "declaration",
+      "scopeTr": "43–45 bağlamındaki izin türü; meşru mazeretleri kapsayan mutlak yargı değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:43",
+        "9:45"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-44-knowledge",
+      "verseId": "9:44",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَٱللَّهُ عَلِيمٌۢ بِٱلْمُتَّقِينَ",
+      "statementTr": "Allah'ın takvâ sahiplerini bildiği belirtilir.",
+      "predicate": {
+        "id": "s009_44_knowledge",
+        "labelTr": "Allah'ın takvâ sahiplerini bildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "İlâhî bilgi, insanların iç niyeti kesin bildiğini göstermez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-45-doubt",
+      "verseId": "9:45",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِنَّمَا يَسْتَـْٔذِنُكَ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَٱرْتَابَتْ قُلُوبُهُمْ",
+      "statementTr": "İzin isteyen grup iman etmeme ve kalplerindeki şüphe ile nitelenir.",
+      "predicate": {
+        "id": "s009_45_doubt",
+        "labelTr": "İzin isteyen grup iman etmeme ve kalplerindeki şüphe ile nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Bağlamdaki mazeretçi gruba dair hasr; bütün izin sahiplerine taşınmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:43",
+        "9:44"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-45-hesitation",
+      "verseId": "9:45",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "فَهُمْ فِى رَيْبِهِمْ يَتَرَدَّدُونَ",
+      "statementTr": "Bu kişilerin şüpheleri içinde bocaladığı belirtilir.",
+      "predicate": {
+        "id": "s009_45_hesitation",
+        "labelTr": "Bu kişilerin şüpheleri içinde bocaladığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Söylemdeki kişilerin iç durum tasviri; genel teşhis ölçütü değil.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:44"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-46-preparation",
+      "verseId": "9:46",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ لَأَعَدُّوا۟ لَهُۥ عُدَّةً",
+      "statementTr": "Çıkmak isteselerdi hazırlık yapacakları karşı-olgusal cümleyle bildirilir.",
+      "predicate": {
+        "id": "s009_46_preparation",
+        "labelTr": "Çıkmak isteselerdi hazırlık yapacakları karşı-olgusal cümleyle bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Bu gruba ilişkin niyet değerlendirmesi; her hazırlık eksiği aynı niyeti ispatlamaz.",
+      "conditions": [
+        {
+          "verseId": "9:46",
+          "patternAr": "وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ",
+          "labelTr": "Çıkmayı isteme varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:42"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_42_50_excuse_group",
+        "labelTr": "42–50 bağlamındaki mazeretçi grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:46",
+          "9:42"
+        ],
+        "resolutionNoteTr": "Gönderge yakın pasajdaki sınırlı bağlamdan editoryal olarak çözümlendi."
+      }
+    },
+    {
+      "id": "s009-46-hindrance",
+      "verseId": "9:46",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَلَٰكِن كَرِهَ ٱللَّهُ ٱنۢبِعَاثَهُمْ فَثَبَّطَهُمْ",
+      "statementTr": "Allah'ın harekete geçmelerini istemediği ve onları alıkoyduğu belirtilir.",
+      "predicate": {
+        "id": "s009_46_hindrance",
+        "labelTr": "Allah'ın harekete geçmelerini istemediği ve onları alıkoyduğu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Grup ve olayla sınırlı ilâhî değerlendirme.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:42",
+        "9:45"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-46-stay",
+      "verseId": "9:46",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ٱقْعُدُوا۟ مَعَ ٱلْقَٰعِدِينَ",
+      "statementTr": "Oturanlarla oturmaları sözü aktarılır.",
+      "predicate": {
+        "id": "s009_46_stay",
+        "labelTr": "Oturanlarla oturmaları sözü aktarılır."
+      },
+      "speaker": {
+        "id": "s009_46_passive_speaker",
+        "labelTr": "46. ayette söyleyeni açıkça belirtilmeyen söz"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Edilgen qîle ifadesinde söyleyen açıkça belirlenmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-47-disorder",
+      "verseId": "9:47",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَوْ خَرَجُوا۟ فِيكُم مَّا زَادُوكُمْ إِلَّا خَبَالًا",
+      "statementTr": "İçlerinde sefere çıksalardı bozgunculuktan başka katkı getirmeyecekleri bildirilir.",
+      "predicate": {
+        "id": "s009_47_disorder",
+        "labelTr": "İçlerinde sefere çıksalardı bozgunculuktan başka katkı getirmeyecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Gerçekleşmemiş koşula bağlı, belirli gruba ilişkin değerlendirme.",
+      "conditions": [
+        {
+          "verseId": "9:47",
+          "patternAr": "لَوْ خَرَجُوا۟ فِيكُم",
+          "labelTr": "Grubun birlikte sefere çıkması varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-47-sedition",
+      "verseId": "9:47",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَلَأَوْضَعُوا۟ خِلَٰلَكُمْ يَبْغُونَكُمُ ٱلْفِتْنَةَ",
+      "statementTr": "Aralarında dolaşıp fitne arayacakları tasvir edilir.",
+      "predicate": {
+        "id": "s009_47_sedition",
+        "labelTr": "Aralarında dolaşıp fitne arayacakları tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "47 başındaki karşı-olgusal koşul geçerlidir.",
+      "conditions": [
+        {
+          "verseId": "9:47",
+          "patternAr": "لَوْ خَرَجُوا۟ فِيكُم",
+          "labelTr": "Grubun birlikte çıkması varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "9:47",
+          "patternAr": "يَبْغُونَكُمُ ٱلْفِتْنَةَ",
+          "labelTr": "Muhataplar arasında fitne arama"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-47-listeners",
+      "verseId": "9:47",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَفِيكُمْ سَمَّٰعُونَ لَهُمْ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّٰلِمِينَ",
+      "statementTr": "Muhataplar arasında onlara kulak verenlerin bulunduğu ve Allah'ın zalimleri bildiği belirtilir.",
+      "predicate": {
+        "id": "s009_47_listeners",
+        "labelTr": "Muhataplar arasında onlara kulak verenlerin bulunduğu ve Allah'ın zalimleri bildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Semmâûn ifadesinin dinleyici/haber taşıyıcı yorumları ayrıca incelenir; herkese yayılmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-48-past",
+      "verseId": "9:48",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَقَدِ ٱبْتَغَوُا۟ ٱلْفِتْنَةَ مِن قَبْلُ وَقَلَّبُوا۟ لَكَ ٱلْأُمُورَ",
+      "statementTr": "Grubun daha önce de fitne aradığı ve resule karşı işleri çevirdiği belirtilir.",
+      "predicate": {
+        "id": "s009_48_past",
+        "labelTr": "Grubun daha önce de fitne aradığı ve resule karşı işleri çevirdiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Önceki tarihî olayların kimliği açık tutulur.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:47"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s009_42_50_excuse_group",
+        "labelTr": "42–50 bağlamındaki mazeretçi grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:48",
+          "9:47"
+        ],
+        "resolutionNoteTr": "Gönderge yakın pasajdaki sınırlı bağlamdan editoryal olarak çözümlendi."
+      }
+    },
+    {
+      "id": "s009-48-outcome",
+      "verseId": "9:48",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "حَتَّىٰ جَآءَ ٱلْحَقُّ وَظَهَرَ أَمْرُ ٱللَّهِ وَهُمْ كَٰرِهُونَ",
+      "statementTr": "Hak gelmiş ve Allah'ın emri onların hoşnutsuzluğuna rağmen ortaya çıkmıştır.",
+      "predicate": {
+        "id": "s009_48_outcome",
+        "labelTr": "Hak gelmiş ve Allah'ın emri onların hoşnutsuzluğuna rağmen ortaya çıkmıştır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "İlâhî emrin zuhurunun tarihî kapsamı ayrıca incelenir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:47"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-49-excuse",
+      "verseId": "9:49",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "ٱئْذَن لِّى وَلَا تَفْتِنِّىٓ",
+      "statementTr": "İçlerinden birinin izin istemesi ve fitneye düşürülmemeyi talep etmesi aktarılır.",
+      "predicate": {
+        "id": "s009_49_excuse",
+        "labelTr": "İçlerinden birinin izin istemesi ve fitneye düşürülmemeyi talep etmesi aktarılır."
+      },
+      "speaker": {
+        "id": "s009_49_individual",
+        "labelTr": "49. ayette sözü aktarılan kişi"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Mazeret söylemi; anlatıcının doğrulaması değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:42",
+        "9:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-49-reversal",
+      "verseId": "9:49",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "أَلَا فِى ٱلْفِتْنَةِ سَقَطُوا۟ وَإِنَّ جَهَنَّمَ لَمُحِيطَةٌۢ بِٱلْكَٰفِرِينَ",
+      "statementTr": "İlâhî anlatım onların zaten fitneye düştüğünü ve cehennemin inkârcıları kuşattığını bildirir.",
+      "predicate": {
+        "id": "s009_49_reversal",
+        "labelTr": "İlâhî anlatım onların zaten fitneye düştüğünü ve cehennemin inkârcıları kuşattığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Tek kişinin alıntısı ile çoğul değerlendirme ayrıdır; çağdaş kişi hakkında hüküm kurulmaz.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-50-good",
+      "verseId": "9:50",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "إِن تُصِبْكَ حَسَنَةٌ تَسُؤْهُمْ",
+      "statementTr": "Resule iyilik erişirse grubun üzüldüğü belirtilir.",
+      "predicate": {
+        "id": "s009_50_good",
+        "labelTr": "Resule iyilik erişirse grubun üzüldüğü belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Bu belirli grubun şartlı tepkisi.",
+      "conditions": [
+        {
+          "verseId": "9:50",
+          "patternAr": "إِن تُصِبْكَ حَسَنَةٌ",
+          "labelTr": "Resule iyilik erişmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-50-calamity",
+      "verseId": "9:50",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَإِن تُصِبْكَ مُصِيبَةٌ",
+      "statementTr": "Resule musibet erişmesi halinde sonraki söz ve sevinç tepkisi anlatılır.",
+      "predicate": {
+        "id": "s009_50_calamity",
+        "labelTr": "Resule musibet erişmesi halinde sonraki söz ve sevinç tepkisi anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "Musibet şartı sonraki konuşma ve davranışa aittir.",
+      "conditions": [
+        {
+          "verseId": "9:50",
+          "patternAr": "وَإِن تُصِبْكَ مُصِيبَةٌ",
+          "labelTr": "Resule musibet erişmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-50-claim",
+      "verseId": "9:50",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "قَدْ أَخَذْنَآ أَمْرَنَا مِن قَبْلُ",
+      "statementTr": "Grup önceden tedbir aldığını ileri sürer.",
+      "predicate": {
+        "id": "s009_50_claim",
+        "labelTr": "Grup önceden tedbir aldığını ileri sürer."
+      },
+      "speaker": {
+        "id": "s009_50_adverse_speakers",
+        "labelTr": "50. ayette sözü aktarılan grup"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Nakledilen söz, doğruluğu onaylanmış bir tedbir değildir.",
+      "conditions": [
+        {
+          "verseId": "9:50",
+          "patternAr": "وَإِن تُصِبْكَ مُصِيبَةٌ",
+          "labelTr": "Resule musibet erişmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-50-joy",
+      "verseId": "9:50",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَيَتَوَلَّوا۟ وَّهُمْ فَرِحُونَ",
+      "statementTr": "Musibet halinde grubun sevinerek dönüp gittiği belirtilir.",
+      "predicate": {
+        "id": "s009_50_joy",
+        "labelTr": "Musibet halinde grubun sevinerek dönüp gittiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "declaration",
+      "scopeTr": "50'nin ikinci şartına bağlı tepkidir.",
+      "conditions": [
+        {
+          "verseId": "9:50",
+          "patternAr": "وَإِن تُصِبْكَ مُصِيبَةٌ",
+          "labelTr": "Resule musibet erişmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-51-decree",
+      "verseId": "9:51",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا",
+      "statementTr": "Resule, Allah'ın kendileri için yazdığından başkasının erişmeyeceğini söylemesi emredilir.",
+      "predicate": {
+        "id": "s009_51_decree",
+        "labelTr": "Resule, Allah'ın kendileri için yazdığından başkasının erişmeyeceğini söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Nakledilen cevabın ilâhî takdir vurgusu; insan sorumluluğunu iptal etmez.",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "9:51",
+          "patternAr": "إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا",
+          "labelTr": "Allah'ın onlar için yazdığı"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-51-protector",
+      "verseId": "9:51",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "هُوَ مَوْلَىٰنَا",
+      "statementTr": "Cevapta Allah'ın onların mevlâsı olduğu belirtilir.",
+      "predicate": {
+        "id": "s009_51_protector",
+        "labelTr": "Cevapta Allah'ın onların mevlâsı olduğu belirtilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Mevlâ nitelemesi bağlamdaki çoğul konuşmacıya ilişkindir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-51-trust",
+      "verseId": "9:51",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+      "statementTr": "İman edenlerin Allah'a tevekkül etmesi istenir.",
+      "predicate": {
+        "id": "s009_51_trust",
+        "labelTr": "İman edenlerin Allah'a tevekkül etmesi istenir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "scopeTr": "Tevekkül, sorumlu davranışın terk edilmesi anlamına getirilmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_in_text"
+      }
+    },
+    {
+      "id": "s009-52-two-good",
+      "verseId": "9:52",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "هَلْ تَرَبَّصُونَ بِنَآ إِلَّآ إِحْدَى ٱلْحُسْنَيَيْنِ",
+      "statementTr": "Resulün cevabında muhatapların kendileri için iki iyilikten birini beklediği sorgulanır.",
+      "predicate": {
+        "id": "s009_52_two_good",
+        "labelTr": "Resulün cevabında muhatapların kendileri için iki iyilikten birini beklediği sorgulanır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "scopeTr": "İki iyiliğin açılımı tefsir gerektirir; ayet onları isimlendirmez.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:50",
+        "9:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-52-expectation",
+      "verseId": "9:52",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "وَنَحْنُ نَتَرَبَّصُ بِكُمْ أَن يُصِيبَكُمُ ٱللَّهُ بِعَذَابٍ مِّنْ عِندِهِۦٓ أَوْ بِأَيْدِينَا",
+      "statementTr": "Cevapta karşı grup için Allah'tan doğrudan veya kendi elleriyle bir azap bekledikleri söylenir.",
+      "predicate": {
+        "id": "s009_52_expectation",
+        "labelTr": "Cevapta karşı grup için Allah'tan doğrudan veya kendi elleriyle bir azap bekledikleri söylenir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Tarihî karşılıklı bekleyiş söylemi; kişisel şiddet yetkisi değildir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s009-52-wait",
+      "verseId": "9:52",
+      "familyIds": [
+        "s009-b-belief-accountability"
+      ],
+      "patternAr": "فَتَرَبَّصُوٓا۟ إِنَّا مَعَكُم مُّتَرَبِّصُونَ",
+      "statementTr": "Karşılıklı bekleyiş çağrısı aktarılır.",
+      "predicate": {
+        "id": "s009_52_wait",
+        "labelTr": "Karşılıklı bekleyiş çağrısı aktarılır."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed’in aktarılan sözü"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "scopeTr": "Aktarılan hitap, sonucun henüz beklendiğini bildirir.",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s009-b-r-1",
+      "from": "s009-30-critique",
+      "to": "s009-31-oneness",
+      "type": "supported_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Oğulluk isnatlarına yönelik eleştiri, Allah'ın birliği ve ortaklardan münezzeh oluşuyla gerekçeli okunur.",
+      "contributionTr": "Alıntı ile ilâhî tevhid bildirimini birbirinden ayırır.",
+      "differenceTr": "30 belirli sözleri eleştirir; 31 ilâhlık hakkında doğrudan bildirimdir.",
+      "scopeTr": "Tarihî söyleyenlerin kapsamı ayet dışı genellemeye açık değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-2",
+      "from": "s009-32-completion",
+      "to": "s009-33-mission",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Nurun tamamlanması ile resulün hidayet ve hak dinle gönderilmesi birbirini tamamlayan ilâhî irade anlatımlarıdır.",
+      "contributionTr": "Tamamlama bildirimi ile gönderiliş maksadını ayrı düzlemlerde gösterir.",
+      "differenceTr": "32 nurun tamamlanması; 33 gönderme ve zuhur amacı.",
+      "scopeTr": "Nur ve din kavramları otomatik özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-3",
+      "from": "s009-31-lords",
+      "to": "s009-34-wealth",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Dinî otoritenin rab edinilmesi eleştirisi, kimi din görevlilerinin haksız kazancı eleştirisiyle birlikte okunur.",
+      "contributionTr": "İnanç ve otorite sorunuyla iktisadî istismarın ayrı boyutlarını açar.",
+      "differenceTr": "31 rab edinme; 34 birçok din görevlisinin haksız kazancı.",
+      "scopeTr": "Biri diğerinin zorunlu sebebi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-4",
+      "from": "s009-34-hoard",
+      "to": "s009-35-consequence",
+      "type": "specified_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "34'teki azap uyarısı 35'te biriktirilenlerle ilişkili âhiret tasviriyle açıklanır.",
+      "contributionTr": "Uyarının somut tasvirini ve biriktirme nesnesinin rolünü gösterir.",
+      "differenceTr": "34 davranış ve uyarı; 35 sonuç sahnesi.",
+      "scopeTr": "Kenzin fıkhî eşiğini bu bağ tayin etmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-5",
+      "from": "s009-36-sacred",
+      "to": "s009-37-manipulation",
+      "type": "contrasted_with",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Dört haram ay düzeni ile sayıyı koruyor görünerek yasağı değiştiren uygulama karşılaştırılır.",
+      "contributionTr": "Sayısal uygunluk ile yasağın içeriğine sadakati ayırır.",
+      "differenceTr": "36 ilâhî takvim normu; 37 insan uygulaması.",
+      "scopeTr": "Nesînin tarihî takvim tekniği ayrıca araştırılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-6",
+      "from": "s009-38-reluctance",
+      "to": "s009-39-warning",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Çağrı karşısındaki isteksizlik sorgusu, çıkmama şartına bağlanan uyarıyla okunur.",
+      "contributionTr": "Eleştirilen tutum ile açık şartlı karşılığı ayırır.",
+      "differenceTr": "38 sorgulama; 39 şart ve yaptırım.",
+      "scopeTr": "Meşru muafiyetler yok sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-7",
+      "from": "s009-39-noharm",
+      "to": "s009-40-aid",
+      "type": "illustrated_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "İlâhî kudretin insan desteğinden zarar görmemesi, resulün daha önce yardım görmesi anlatısıyla somutlaşır.",
+      "contributionTr": "İnsan desteğinin zorunlu olmamasının tarihî örneğini verir.",
+      "differenceTr": "39 genel kudret bildirimi; 40 belirli mağara anlatısı.",
+      "scopeTr": "İnsanların sorumluluğunu ortadan kaldırmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-8",
+      "from": "s009-38-world",
+      "to": "s009-41-good",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Dünya yararının azlığı sorgusu, çağrıya cevap vermenin daha hayırlı sayılmasıyla okunur.",
+      "contributionTr": "Değer karşılaştırması ile pasajdaki davranış değerlendirmesini ilişkilendirir.",
+      "differenceTr": "38 dünya ve âhiret karşılaştırması; 41 sefer emrinin hayrı.",
+      "scopeTr": "Her dünyevî yarar kötü sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-9",
+      "from": "s009-42-assessment",
+      "to": "s009-43-question",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Mazeret söyleminin yalan olarak nitelenmesi, doğru ve yalancının ayrışmasından önce izin verilmesi sorgusuyla okunur.",
+      "contributionTr": "İlâhî bilgi ile insanın izin değerlendirme sürecini ayırır.",
+      "differenceTr": "42 ilâhî değerlendirme; 43 resule yöneltilen soru.",
+      "scopeTr": "Her mazeret yalan kabul edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-10",
+      "from": "s009-44-noexcuse",
+      "to": "s009-45-doubt",
+      "type": "contrasted_with",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "İman edenlerin ve şüphe içindeki mazeretçilerin izin tutumları karşılaştırılır.",
+      "contributionTr": "İki grup hakkındaki bağlamsal betimlemeyi ayrıştırır.",
+      "differenceTr": "44 olumsuz izin isteme; 45 şüpheyle birlikte izin isteme.",
+      "scopeTr": "İzin talebi tek başına iman teşhisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-11",
+      "from": "s009-42-counterfactual",
+      "to": "s009-46-preparation",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Kolay yol olsaydı katılma varsayımı, samimi çıkış isteği olsaydı hazırlık yapma varsayımıyla birlikte okunur.",
+      "contributionTr": "Dış kolaylık ile gerçek hazırlık niyetini ayrı göstergeler olarak ele alır.",
+      "differenceTr": "42 yol ve menfaat; 46 niyet ve hazırlık.",
+      "scopeTr": "Karşı-olgusal anlatımdan evrensel psikolojik test üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-12",
+      "from": "s009-46-hindrance",
+      "to": "s009-47-disorder",
+      "type": "supported_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Grubun alıkonulması, birlikte çıksalardı doğacak bozgunculuk tasviriyle okunur.",
+      "contributionTr": "İlâhî değerlendirmeyi anlatıdaki varsayımsal zarar bağlamına yerleştirir.",
+      "differenceTr": "46 gerçekleşen alıkonulma; 47 gerçekleşmeyen varsayım.",
+      "scopeTr": "Zarar varsayımı fiilen olmuş gibi gösterilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-13",
+      "from": "s009-47-sedition",
+      "to": "s009-48-past",
+      "type": "supported_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Fitne arayacağı varsayılan grubun daha önce fitne aradığı hatırlatılır.",
+      "contributionTr": "Varsayımsal tutum ile geçmiş davranış arasında metindeki bağlamı gösterir.",
+      "differenceTr": "47 gerçekleşmemiş çıkış koşulu; 48 geçmiş olay.",
+      "scopeTr": "Her kişinin aynı geçmişi olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-14",
+      "from": "s009-49-excuse",
+      "to": "s009-42-excuse",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "İzin talebindeki fitne mazereti ile güç yetirememe mazereti iki nakledilen söylemdir.",
+      "contributionTr": "Mazeretin türlerini ve alıntı konuşmacılarını ayırt eder.",
+      "differenceTr": "49 tek kişinin talebi; 42 çoğul grubun ilerideki sözü.",
+      "scopeTr": "İki konuşmacı özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-15",
+      "from": "s009-50-joy",
+      "to": "s009-51-decree",
+      "type": "contrasted_with",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Musibete sevinme tutumuna karşı Allah'ın takdirini merkeze alan cevap gelir.",
+      "contributionTr": "Karşı grubun tepkisi ile resule öğretilen cevabı ayrıştırır.",
+      "differenceTr": "50 dış grubun duygusu; 51 nakledilen inanç cevabı.",
+      "scopeTr": "Musibetin ahlâkî sorumluluğunu iptal etmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s009-b-r-16",
+      "from": "s009-51-trust",
+      "to": "s009-52-two-good",
+      "type": "complemented_by",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "Tevekkül çağrısı, karşı tarafın beklediği iki iyilik hakkındaki cevapla birlikte okunur.",
+      "contributionTr": "Takdir karşısındaki güven ile bekleyiş söylemini ilişkilendirir.",
+      "differenceTr": "51 davranış yönelimi; 52 retorik soru.",
+      "scopeTr": "İki iyiliğin açılımı ayet dışı yorum olarak kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "9:29",
+      "toVerse": "9:44",
+      "reasonTr": "İnanç nitelemesi ortak olsa bile farklı tarihî taraflara ve farklı eylemlere ilişkin hükümler özdeşleştirilemez."
+    }
+  ]
+}

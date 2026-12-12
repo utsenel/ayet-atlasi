@@ -1,21 +1,17 @@
-# Tevbe 9:1–28 · ilk editoryal inceleme
+# Tevbe 9:29–52 · ilk editoryal inceleme
 
-12 Aralık 2026. Başlangıç HEAD 1adcc667703e2cb7a0875a24f28421029b6088c9. Enfâl son paketi CI 48948009576: npm test, build, Worker ve progress başarılı. Bu tur 28 ayet, 68 yeni önerme, 18 anlamsal ve 7 analitik bağ. 9:4 mevcut eth-9-4-unbroken-pact kanonik önermesi yeniden kullanıldı. 9:1–28 partial; bağımsız uzman onayı yok. İlk geçiş toplamı önceki checkpoint 1235 + 28 = 1263/6236; Tevbe 28/129. Derlenmiş progress snapshot'ı eski; etkin manifestler ve checkpoint geçerli.
+12 Aralık 2026. Başlangıç HEAD fdadc3f38ce8f4b71824f88dbe534d4056b9c552. Önceki iki CI başarısızlığı (48953246409, 48957612709) aynı ayet içi anlam ilişkilerinden kaynaklandı; iki kayıt analitik katmana taşındı, derleyici gevşetilmedi. Düzeltmenin CI 48958192314 npm test, build, Worker ve progress adımları başarılı.
 
-## Erişilen kaynaklar
+Bu paket: 24 ayet, 63 önerme, 16 anlamsal ve 6 analitik karşılaştırma. Önceki etkin anlam paketlerinde 9:29–52 için kanonik önermeler bulunmadı. İlk geçiş toplamı 1287/6236, Tevbe 52/129; bütün yeni kayıtlar partial, uzman onayı yok. 29'un tarihî hukuk kapsamı, 30'un alıntıları, 34'ün nicelik sınırı, 36–37'nin takvim/zulüm ayrımları, 40'ın zamiri, 42–50'nin varsayımları ve 51–52'nin aktarılan cevapları ayrı tutuldu. Diyanet'e yeni ayet çifti atfedilmedi.
 
-- 9:1, 9:2, 9:3, 9:4 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1236/1-6-ayet-tefsiri — Görülen tefsir bölümü, fesih bildiriminin önceki fiilî antlaşma ihlalleri ve Enfâl 58'deki bildirim usulü bağlamında anlaşılmasını; ilâhî bildirim ile akdin insan taraflarını ayırmayı açıklıyor. 5–6'nın özel açıklaması görülen kısımda tamamlanmadı.
-- 9:7, 9:8, 9:9, 9:10, 9:11, 9:12, 9:13, 9:14, 9:15, 9:16 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1242/7-16-ayet-tefsiri — 7'yi 4'teki ahde vefanın somut uygulaması olarak okur; tarafların kimliğinde rivayet farkı, 12–13'te ahit ihlali ve düşmanlık bağlamı, 15'te dönüş imkânı ile 16'da imtihan vurgusu açıklanır. İnanç farklılığı tek başına saldırı gerekçesi olarak okunmaz.
-- 9:17, 9:18, 9:19, 9:20, 9:21, 9:22 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1252/17-22-ayet-tefsiri — İman ile dinî hizmetin değeri arasındaki ilişkiyi ele alır; imar için maddî bakım ve mânevî ihya anlamlarını ayırır. Nüzul rivayetlerinde tarih uyumsuzlukları belirtilir.
-- 9:23, 9:24 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1258/23-24-ayet-tefsiri — Nüzul rivayetleri farklıdır; yakınlara iyi ve adil davranmanın yasaklanmadığı, dünyevî sevgilerin Allah sevgisinden üstün tutulmamasının esas olduğu açıklanır.
-- 9:28 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1263/28-ayet-tefsiri — Harem bölgesi ile yalnız Mescid-i Harâm yorumları ve Ehl-i kitabın hükme dahil edilmesi konusundaki görüş ayrımları aktarılır.
+## Erişilen tefsir kısımları
+- 9:29 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1264/29-ayet-tefsiri — Cizyenin tarihî kamu düzeni ve güvence ilişkisi; küçük düşürme yorumuna yönelik eleştiriler ve nüzul rivayetlerindeki kronoloji sorunu açıkça tartışılır.
+- 9:34 — https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1269/34-35-ayet-tefsiri — İlk ayette dinî konumun haksız kazanç ve engelleme amacıyla istismarı açıklanır; görülen kısım biriktirme hükmünün tamamını içermiyor.
+- 9:36, 9:37 — https://kuran.diyanet.gov.tr/kuran?ayet=37&mode=tefsir&sure=9 — Haram ayların tarihî saygınlığı, dört ayın isimleri ve kabilelerin farklı uygulamaları açıklanır; nesî ayrıntısının tamamı görünmedi.
 
-İndeksli birincil tefsir bölümleri kullanıldı; canlı sayfa kabuğu içerik doğrulaması sayılmadı. 5–6 ve 25–27'nin tam tefsir gövdesi görülmedi (25–27 meal sayfası: https://kuran.diyanet.gov.tr/tefsir/Tevbe-suresi/1260/25-27-ayet-tefsiri). 1–4 ve 7–16 kaynaklarında Enfâl 58 ile 9:1 ve 9:4 ile 9:7 arasındaki açık yorum bağlantıları görüldü; bağlantılar bu turda editoryal statüde bırakıldı, ayrı çift atıf sicili değiştirilmedi. İmar, velâyet, antlaşma tarafı, süre ve mekân kapsamı ayrımları korundu.
+Diğer ayetlerde tefsir gövdesi doğrulanamadı. 38–41 sayfasının indeksli meal/Arapça kısmı görüldü ancak tefsir gövdesi görünmedi; kaynak kontrolü olarak sayılmadı. 34–35 ve 36–37'nin görülen kısımları sınırlı. Kaynaklar özgün özet; tam tefsir kopyası yok.
 
-Özgün korpusa karşı önerme ve facet ibareleri birebir ve tekil olarak ön kontrol edildi; gerçek derleyici/CI ayrı aşamadır. Yerel Git DNS erişimi yok; npm test/build/Worker yerelde çalıştırılmadı. Site yayın erişimi doğrulanmadı; canlı uygulama güncellenmedi.
+Arapça kanıtlar korpustan tekil dilim olarak alındı; derleyici/CI yeni committe doğrulanacak. Yerel test çalıştırılmadı; Site yayını yapılmadı. Android yayın planı ayrı iş paketi, bu çalışmanın sırasını değiştirmez.
 
 ## Sonraki iş
-
-Yeni paketin CI sonucunu denetle, hata varsa düzelt. Tevbe 29. ayetten sûre sırasıyla devam et. İlk geçişten sonra partial kuyruğuna dön.
-
-12 Aralık: CI 48953246409 ve 48957612709 başarısız; npm test aynı ayetteki anlam kenarını reddetti. 9:6 ve 9:9 ayet içi karşılaştırmaları analitik katmana taşındı (16 anlam, 9 analitik bağ). Derleyici değiştirilmedi. Yeni CI doğrulanacak. Sıradaki ayet 29.
+Yeni CI sonucunu doğrula, gerekirse düzelt. Tevbe 53. ayetten devam et; sonra partial kuyruğuna dön. Sûreler arası graf mevcut gerçek bağlardan derlenir.
