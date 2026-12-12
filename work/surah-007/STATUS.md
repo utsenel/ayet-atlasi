@@ -1,20 +1,24 @@
-# A‘râf 7:103–126 · ilk editoryal inceleme
+# A‘râf 7:127–151 · ilk editoryal inceleme
 
-12 Aralık 2026. Önceki HEAD 3d05871e8622601a861e0d2935b36ed0d97d47d5 CI 48907932615 başarılı. En‘âm 1–12 önceki checkpoint'lerde doğrulanmıştı. Bu tur 24 ayet, 42 yeni önerme, 17 anlam ve 4 analitik ilişki. 6:93, 2:250 ve 7:88 kanonik kayıtları yeniden kullanıldı. 24 ayetin kapsamı partial olarak korundu.
+12 Aralık 2026. Önceki HEAD d140aa0d7bc3a49f900796c330561ae8d0d65ebe; CI 48914574546 başarılı (npm test, build, Worker). En‘âm 1–12 önceki checkpoint'lerde doğrulandı. Bu tur 25 ayet, 67 yeni önerme, 21 anlam ve 5 analitik ilişki. 7:142 kırk gece önermesi s002a-x7-142-forty yeniden kullanıldı. Bakara 2:49–51 kanonik uçları kullanıldı. Tüm 25 ayet partial; bağımsız uzman onayı yok.
 
 ## Erişilen kaynaklar
 
-- 7:103 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1057/103-ayet-tefsiri — Zulüm fiili için inkâr ve inancı engelleme yorumları aktarılır.
-- 7:104, 7:105 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1058/104-105-ayet-tefsiri — Risâlet, doğru söz, delil ve özgür bırakma talebi açıklanır.
-- 7:106, 7:107, 7:108 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1060/106-108-ayet-tefsiri — İstenen delile karşı iki mûcize anlatılır; tevil tartışması aktarılır.
-- 7:109, 7:110 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1063/109-110-ayet-tefsiri — Sihir ve siyasî niyet ithamları yönetici çevresine aittir; Şuarâ paralelinde söyleyen farkı vardır.
-- 7:111, 7:112 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1065/111-112-ayet-tefsiri — Danışmanların Mûsâ'nın itibarını sarsmak için sihirbazları toplama önerisi açıklanır.
-- 7:123, 7:124 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1077/123-124-ayet-tefsiri — İzin sorusu tehdit olarak açıklanır; inanç üzerinde baskı vurgulanır.
-- 7:125, 7:126 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1079/125-126-ayet-tefsiri — İmanda sebat ve sabır duası açıklanır; tehditlerin uygulanıp uygulanmadığı bildirilmez.
-- 7:117, 7:118, 7:119, 7:120, 7:121, 7:122 — https://kuran.diyanet.gov.tr/kuran?ayet=107&mode=tefsir&sure=7 — Erişilen iki tefsir bölümü vahiy ile aldatma ayrımını ve yenilgi ardından secde ile iman ikrarını açıklar.
+- 7:127 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1081/127-ayet-tefsiri — Nisâ kelimesinin bağlamda kız çocuklarını ifade ettiği açıklanır.
+- 7:129 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1083/129-ayet-tefsiri — Kurtuluştan sonraki davranışların sorumluluğuna dikkat çekilir.
+- 7:130 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1084/130-ayet-tefsiri — Sinîn ifadesi kuraklık yıllarıyla açıklanır.
+- 7:131 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1085/131-ayet-tefsiri — Hasene ve seyyie burada maddî bolluk ve sıkıntıyla yorumlanır.
+- 7:132, 7:133 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1086/132-133-ayet-tefsiri — 130'daki kuraklığın ilk uyarı olarak okunabileceği belirtilir.
+- 7:141 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1095/141-ayet-tefsiri — Kurtuluş ve putperestliğe özenme arasındaki çelişki vurgulanır; 127'deki nisâ yorumuna gönderme yapılır.
+- 7:144 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1098/144-ayet-tefsiri — Risâlet ve kelâm iki ayrı nimet olarak açıklanır.
+- 7:145 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1099/145-ayet-tefsiri — Levhalar Mûsâ'ya verilen vahiy ve şeriat bağlamında açıklanır.
+- 7:151 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1105/151-ayet-tefsiri — Mûsâ'nın Hârûn'un açıklamasının ardından af dilemesi yorumlanır.
+- 7:138, 7:139 — https://kuran.diyanet.gov.tr/kuran?ayet=138&mode=tefsir&sure=7 — Karşılaşılan putperest topluluğun kimliği hakkında farklı görüşler aktarılır.
+- 7:142 — https://kuran.diyanet.gov.tr/tefsir/A%27r%C3%A2f-suresi/1096/142-ayet-tefsiri — Sînâ ve Tîh bağlamı açıklanır; bu bağlam kırk gecelik süreyle karıştırılmaz.
+- 7:148 — https://kuran.diyanet.gov.tr/tefsir/a%27r%C3%83%C2%A2f-suresi/1102/148-ayet-tefsiri — Buzağı edinme önceki put talebi ve Mûsâ'nın yokluğu bağlamında ele alınır.
 
-113–116 için yeterli tefsir metni doğrulanmadı. İlişkiler editoryal gerekçelidir; açık tefsir ayet çifti atfı veya bağımsız uzman onayı değildir. Arapça ibareler tekil kelime sınırı eşleşmesiyle ön kontrolden geçirildi. Yerel npm/Worker çalıştırılmadı; yeni HEAD CI ile doğrulanmalıdır. Canlı Site yayın erişimi yok; yayın güncellenmedi.
+Kaynaklar indekslenmiş birincil metin parçalarıdır; canlı portal açılışında bazı sayfalarda yalnız kabuk döndü. 128, 134–137, 140, 143, 146–147, 149–150 için yeterli tefsir metni doğrulanmadı. Anlam bağları editoryal gerekçelidir, doğrudan tefsir atfı değildir. Arapça ibareler doğrudan özgün korpus sözcük aralıklarından alındı. Yerel npm/Worker çalıştırılmadı; yeni CI sonucu kontrol edilmeli. Canlı Site yazma/yayın aracı bulunmadı; yayın güncellenmedi.
 
 ## Sonraki iş
 
-Yeni HEAD CI test, build ve Worker doğrulamalarını kontrol et; hata varsa düzelt. A‘râf 127. ayetten devam et. İlk editoryal inceleme 1080/6236, A‘râf 126/206 (açık kapsamlar dahil). Açık kapsam kuyruğu korunur.
+Yeni HEAD CI sonucunu kontrol et, hata varsa düzelt. A‘râf 152. ayetten devam et. İlk editoryal inceleme 1105/6236; A‘râf 151/206. Açık kapsam kuyruğu korunur.
