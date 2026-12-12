@@ -1,11 +1,15 @@
-# Yûnus 10:1–25 · ilk editoryal inceleme
+# Yûnus 10:26–53 · ilk editoryal inceleme
 
-12 Aralık 2026. Başlangıç HEAD 54640434f327a07d5d226d26c955b953216cbd75. Önceki Tevbe CI 48975707949: npm test, build, Worker ve ilerleme başarılı. 36 önceki önerme paketi tarandı; 10:17 kanonik s006-anchor-10-17-injustice yeniden kullanıldı. 25 ayet, 63 yeni önerme, 18 anlamsal ve 6 analitik bağ. İlk editoryal geçiş toplamı 1389/6236; Yûnus 25/109. Bütün yeni kayıtlar açık kapsamlarıyla partial.
+12 Aralık 2026. Başlangıç HEAD 050a282e630b3e4d0fec706eb7ee3f91c26e04db. CI 48981002653 npm test başarısız: s010-2-accusation söz edimi için Türkçe etiket yok; dört quoted_claim kaydı mevcut reported_claim kipine düzeltildi, test gevşetilmedi. Build/Worker önceki CI'da atlandı; yeni commit CI sonucu kontrol edilecek.
 
-- 10:7, 10:8 — https://kuran.diyanet.gov.tr/kuran?ayet=9&mode=tefsir&sure=10 — İndekslenen Kur’an Yolu 7–8 tefsir başlangıcında kavuşmayı ummama ahirete inanmama bağlamında ele alınır; hesap ve farklı sonuçlar açıklanır. Gövdenin bütünü doğrulanmadı.
-- 10:21, 10:22, 10:23 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1385/21-23-ayet-tefsiri — Kur’an Yolu III, 93–94 indekslenen tefsir paragrafında rahmetin yanlış merciye bağlanması ve kurtuluş sonrası sözden dönülmesi hile örnekleri olarak açıklanır. Bu kaynak belirli yeni ayet çiftlerinin açık atfı olarak kullanılmadı.
+28 ayet, 64 yeni önerme, 20 anlamsal ve 7 analitik ilişki; 10:38 s002a-x10-38-challenge yeniden kullanıldı. Bütün etkin önceki anlam paketleri tarandı. 1417/6236 ilk geçiş; Yûnus 53/109. Tüm kayıtlar partial. Özgün korpustan Arapça tam sözcük aralıkları tekil eşleşme ile kontrol edildi. Yerel npm test/build/Worker çalıştırılmadı. Kaynaklar açık yeni ayet çifti atfı olarak kullanılmadı.
 
-Diğer kaynak aramalarında portal kabuğu veya yalnız meal görüldü; tefsir kontrolü olarak kaydedilmedi. İki uçtaki ibareler özgün korpustan tam kelime sınırlarıyla alındı, bire bir tekil eşleşmeler kontrol edildi. Yerel npm/Worker çalıştırılmadı; yeni commit CI izlenecek. Bağımsız uzman onayı yok. Canlı Sites yayın yetkisi doğrulanamadığından güncellenmedi. Android planı değişmedi.
+- 10:36 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1400/36-ayet-tefsiri — Kur’an Yolu III, 101: zan kesin dayanağı bulunmayan kanaat olarak açıklanır; müşriklerin inanç bağlamından genel bilgi ilkesine geçiş yorum olarak yapılır.
+- 10:37 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1401/37-ayet-tefsiri — İndekslenen tefsir başlangıcı, kudret ve muhatapların ikrarı üzerinden vahiy itirazına dönüşü açıklar; tam gövde doğrulanmadı.
+- 10:44 — https://kuran.diyanet.gov.tr/tefsir/sure/10/ayet/44?kaynak=1 — Kur’an Yolu III, 107: ilâhî zulmün reddi ve insanın kendi yanlışındaki sorumluluğu; cebir tartışmasında farklı yorumlar aktarılır.
+- 10:45 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1409/45-ayet-tefsiri — Kur’an Yolu III, 108: kısa kalış algısı için dünya hayatı ve daha zayıf kabir süresi yorumu ayrılır; hesap ve hüsran bağlamı açıklanır.
+
+Canlı Site yayın erişimi doğrulanmadı; güncellenmedi. Bağımsız uzman onayı yok. Android planı korunur.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et, hata varsa düzelt. Yûnus 26. ayetten devam et. Tüm ilk geçişten sonra açık kapsam kuyruğuna dön.
+Yeni CI sonucunu kontrol et ve hata varsa düzelt; Yûnus 54. ayetten devam et. İlk geçiş tamamlanınca açık kapsam kuyruğuna dön.
