@@ -1,0 +1,2486 @@
+{
+  "metadata": {
+    "id": "surah-012-a",
+    "surahId": 12,
+    "range": [
+      1,
+      29
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s012-a-revelation-trial",
+      "titleTr": "Yûsuf: vahiy, aile sınavı ve doğruluk",
+      "questionTr": "Kıssanın girişinde rüya, kardeşlerin tasarısı, ilâhî yardım ve karşıt iddialar nasıl ayrılır?",
+      "summaryTr": "Rüya ve öğüt, güvence ile davranış arasındaki fark, kuyudan Mısır'a geçiş ve evdeki suçlama ayrı önermelerle incelenir.",
+      "searchTermsTr": [
+        "Yûsuf",
+        "rüya",
+        "kuyu",
+        "sabır",
+        "gömlek",
+        "tanık"
+      ],
+      "mainVerseIds": [
+        "12:1",
+        "12:2",
+        "12:3",
+        "12:4",
+        "12:5",
+        "12:6",
+        "12:7",
+        "12:8",
+        "12:9",
+        "12:10",
+        "12:11",
+        "12:12",
+        "12:13",
+        "12:14",
+        "12:15",
+        "12:16",
+        "12:17",
+        "12:18",
+        "12:19",
+        "12:20",
+        "12:21",
+        "12:22",
+        "12:23",
+        "12:24",
+        "12:25",
+        "12:26",
+        "12:27",
+        "12:28",
+        "12:29"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s012-1-book",
+      "verseId": "12:1",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "تِلْكَ ءَايَٰتُ ٱلْكِتَٰبِ ٱلْمُبِينِ",
+      "statementTr": "Bunlar açıklayıcı/açık kitabın ayetleri olarak bildirilir.",
+      "scopeTr": "Mukattaa ve mübîn ayrıntısı açık; besmele korpusun parçası olarak korunur.",
+      "predicate": {
+        "id": "s012_1_book",
+        "labelTr": "Bunlar açıklayıcı/açık kitabın ayetleri olarak bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-2-arabic",
+      "verseId": "12:2",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنَّآ أَنزَلْنَٰهُ قُرْءَٰنًا عَرَبِيًّا",
+      "statementTr": "Allah onu Arapça bir Kur’an olarak indirdiğini bildirir.",
+      "scopeTr": "Vahyin dili belirtilir; başka dillerde anlama çabası yasaklanmaz.",
+      "predicate": {
+        "id": "s012_2_arabic",
+        "labelTr": "Allah onu Arapça bir Kur’an olarak indirdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:1"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-2-understand",
+      "verseId": "12:2",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "لَّعَلَّكُمْ تَعْقِلُونَ",
+      "statementTr": "Hitabın muhataplarının akletmesi hedeflenir.",
+      "scopeTr": "Önceki indirme bildiriminin maksadı.",
+      "predicate": {
+        "id": "s012_2_understand",
+        "labelTr": "Hitabın muhataplarının akletmesi hedeflenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "12:1"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "12:2",
+          "patternAr": "لَّعَلَّكُمْ تَعْقِلُونَ",
+          "labelTr": "Muhatapların akletmesi."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s012-3-narrate",
+      "verseId": "12:3",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ ٱلْقَصَصِ بِمَآ أَوْحَيْنَآ إِلَيْكَ هَٰذَا ٱلْقُرْءَانَ",
+      "statementTr": "Allah bu Kur’an'ı vahyetmek suretiyle Peygambere en güzel anlatımı sunduğunu bildirir.",
+      "scopeTr": "Ahsenü’l-kasas tamlamasının anlatım/kıssa yorumları açık.",
+      "predicate": {
+        "id": "s012_3_narrate",
+        "labelTr": "Allah bu Kur’an'ı vahyetmek suretiyle Peygambere en güzel anlatımı sunduğunu bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:2"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-3-previous",
+      "verseId": "12:3",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَإِن كُنتَ مِن قَبْلِهِۦ لَمِنَ ٱلْغَٰفِلِينَ",
+      "statementTr": "Peygamberin bundan önce habersizlerden olduğu bildirilir.",
+      "scopeTr": "Bu vahyedilen anlatımla ilgilidir; genel ahlâkî gaflet nitelemesine genişletilmez.",
+      "predicate": {
+        "id": "s012_3_previous",
+        "labelTr": "Peygamberin bundan önce habersizlerden olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:2"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-5-enemy",
+      "verseId": "12:5",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-dreams"
+      ],
+      "patternAr": "إِنَّ ٱلشَّيْطَٰنَ لِلْإِنسَٰنِ عَدُوٌّ مُّبِينٌ",
+      "statementTr": "Ya‘kūb şeytanın insana açık düşman olduğunu söyler.",
+      "scopeTr": "Rüyayı anlatmama öğüdünün bağlamındadır.",
+      "predicate": {
+        "id": "s012_5_enemy",
+        "labelTr": "Ya‘kūb şeytanın insana açık düşman olduğunu söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:4"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-6-blessing",
+      "verseId": "12:6",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-dreams"
+      ],
+      "patternAr": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ وَعَلَىٰٓ ءَالِ يَعْقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيْكَ مِن قَبْلُ إِبْرَٰهِيمَ وَإِسْحَٰقَ",
+      "statementTr": "Ya‘kūb, Allah'ın Yûsuf ve Ya‘kūb ailesine nimetini İbrâhim ve İshak'a tamamladığı gibi tamamlayacağını söyler.",
+      "scopeTr": "Nimetin bütün türleri metinden belirlenmez.",
+      "predicate": {
+        "id": "s012_6_blessing",
+        "labelTr": "Ya‘kūb, Allah'ın Yûsuf ve Ya‘kūb ailesine nimetini İbrâhim ve İshak'a tamamladığı gibi tamamlayacağını söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "contextVerseIds": [
+        "12:5"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-6-knows",
+      "verseId": "12:6",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ",
+      "statementTr": "Ya‘kūb Yûsuf'a Rabbinin bilen ve hikmet sahibi olduğunu bildirir.",
+      "scopeTr": "Seçim ve öğretme vaadinin bağlamındadır.",
+      "predicate": {
+        "id": "s012_6_knows",
+        "labelTr": "Ya‘kūb Yûsuf'a Rabbinin bilen ve hikmet sahibi olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:5"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-7-signs",
+      "verseId": "12:7",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَٰتٌ لِّلسَّآئِلِينَ",
+      "statementTr": "Yûsuf ve kardeşlerinde soranlar için işaretler bulunduğu bildirilir.",
+      "scopeTr": "İşaretler kıssanın bütününe açılır; soranların kimliği sabitlenmez.",
+      "predicate": {
+        "id": "s012_7_signs",
+        "labelTr": "Yûsuf ve kardeşlerinde soranlar için işaretler bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:6"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-9-future-righteous",
+      "verseId": "12:9",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَتَكُونُوا۟ مِنۢ بَعْدِهِۦ قَوْمًا صَٰلِحِينَ",
+      "statementTr": "Kardeşler önerdikleri eylemden sonra iyi kimseler olmayı tasarlar.",
+      "scopeTr": "Kötülükten sonra iyilik tasarısı ilâhî izin veya gerçekleşmiş tövbe değildir.",
+      "predicate": {
+        "id": "s012_9_future_righteous",
+        "labelTr": "Kardeşler önerdikleri eylemden sonra iyi kimseler olmayı tasarlar."
+      },
+      "speaker": {
+        "id": "brothers_planners",
+        "labelTr": "Kardeşler arasındaki öneri sahipleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "contextVerseIds": [
+        "12:8"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-10-no-kill",
+      "verseId": "12:10",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "لَا تَقْتُلُوا۟ يُوسُفَ",
+      "statementTr": "Kardeşlerden biri Yûsuf'u öldürmemelerini söyler.",
+      "scopeTr": "Belirli öneriye itirazdır; söyleyenin adı verilmez.",
+      "predicate": {
+        "id": "s012_10_no_kill",
+        "labelTr": "Kardeşlerden biri Yûsuf'u öldürmemelerini söyler."
+      },
+      "speaker": {
+        "id": "brother_10",
+        "labelTr": "Kardeşlerden adı verilmeyen biri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "contextVerseIds": [
+        "12:9"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-10-well",
+      "verseId": "12:10",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَأَلْقُوهُ فِى غَيَٰبَتِ ٱلْجُبِّ يَلْتَقِطْهُ بَعْضُ ٱلسَّيَّارَةِ إِن كُنتُمْ فَٰعِلِينَ",
+      "statementTr": "Bir kardeş, bir şey yapacaklarsa Yûsuf'u kervanlardan birinin bulabileceği kuyuya bırakmayı önerir.",
+      "scopeTr": "Öldürmeye alternatif zararlı tasarıdır; meşru eylem sayılmaz.",
+      "predicate": {
+        "id": "s012_10_well",
+        "labelTr": "Bir kardeş, bir şey yapacaklarsa Yûsuf'u kervanlardan birinin bulabileceği kuyuya bırakmayı önerir."
+      },
+      "speaker": {
+        "id": "brother_10",
+        "labelTr": "Kardeşlerden adı verilmeyen biri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_command",
+      "contextVerseIds": [
+        "12:9"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:10",
+          "patternAr": "إِن كُنتُمْ فَٰعِلِينَ",
+          "labelTr": "Eğer bir şey yapacaklarsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "12:10",
+          "patternAr": "يَلْتَقِطْهُ بَعْضُ ٱلسَّيَّارَةِ",
+          "labelTr": "Kervanlardan birinin onu alması."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s012-11-trust",
+      "verseId": "12:11",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ",
+      "statementTr": "Kardeşler babalarına Yûsuf konusunda niçin kendilerine güvenmediğini sorar.",
+      "scopeTr": "Güven talebi gerçek güvenilirlik kanıtı değildir.",
+      "predicate": {
+        "id": "s012_11_trust",
+        "labelTr": "Kardeşler babalarına Yûsuf konusunda niçin kendilerine güvenmediğini sorar."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "12:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-11-goodwill",
+      "verseId": "12:11",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَإِنَّا لَهُۥ لَنَٰصِحُونَ",
+      "statementTr": "Kardeşler Yûsuf'un iyiliğini istediklerini ileri sürer.",
+      "scopeTr": "Kardeşlerin iddiasıdır; önceki tasarıdan ayrılır.",
+      "predicate": {
+        "id": "s012_11_goodwill",
+        "labelTr": "Kardeşler Yûsuf'un iyiliğini istediklerini ileri sürer."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "12:10"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-12-send",
+      "verseId": "12:12",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "أَرْسِلْهُ مَعَنَا غَدًا يَرْتَعْ وَيَلْعَبْ",
+      "statementTr": "Kardeşler Yûsuf'un ertesi gün kendileriyle yiyip oynaması için gönderilmesini ister.",
+      "scopeTr": "Aktarılan izin talebidir.",
+      "predicate": {
+        "id": "s012_12_send",
+        "labelTr": "Kardeşler Yûsuf'un ertesi gün kendileriyle yiyip oynaması için gönderilmesini ister."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "contextVerseIds": [
+        "12:11"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-12-guard",
+      "verseId": "12:12",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+      "statementTr": "Kardeşler Yûsuf'u koruyacaklarını söyler.",
+      "scopeTr": "Fiilen koruduklarına dair ilâhî doğrulama değildir.",
+      "predicate": {
+        "id": "s012_12_guard",
+        "labelTr": "Kardeşler Yûsuf'u koruyacaklarını söyler."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "12:11"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-13-sad",
+      "verseId": "12:13",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنِّى لَيَحْزُنُنِىٓ أَن تَذْهَبُوا۟ بِهِۦ",
+      "statementTr": "Ya‘kūb Yûsuf'u götürmelerinin kendisini üzeceğini söyler.",
+      "scopeTr": "Babanın duygusu, gerçekleşen olaydan önce aktarılır.",
+      "predicate": {
+        "id": "s012_13_sad",
+        "labelTr": "Ya‘kūb Yûsuf'u götürmelerinin kendisini üzeceğini söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:12"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-13-wolf",
+      "verseId": "12:13",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَأَخَافُ أَن يَأْكُلَهُ ٱلذِّئْبُ وَأَنتُمْ عَنْهُ غَٰفِلُونَ",
+      "statementTr": "Ya‘kūb kardeşler habersizken Yûsuf'u kurdun yemesinden korktuğunu söyler.",
+      "scopeTr": "Bir korku, gerçekleşmiş kurt saldırısı değildir.",
+      "predicate": {
+        "id": "s012_13_wolf",
+        "labelTr": "Ya‘kūb kardeşler habersizken Yûsuf'u kurdun yemesinden korktuğunu söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:12"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-14-loss",
+      "verseId": "12:14",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "لَئِنْ أَكَلَهُ ٱلذِّئْبُ وَنَحْنُ عُصْبَةٌ إِنَّآ إِذًا لَّخَٰسِرُونَ",
+      "statementTr": "Kardeşler güçlü bir grup olmalarına rağmen kurt onu yerse kaybedenlerden olacaklarını söyler.",
+      "scopeTr": "Varsayımsal cevap, fiilî kayıp kabulü değildir.",
+      "predicate": {
+        "id": "s012_14_loss",
+        "labelTr": "Kardeşler güçlü bir grup olmalarına rağmen kurt onu yerse kaybedenlerden olacaklarını söyler."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "12:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1607/11-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:14",
+          "patternAr": "لَئِنْ أَكَلَهُ ٱلذِّئْبُ وَنَحْنُ عُصْبَةٌ",
+          "labelTr": "Grup olmalarına rağmen kurt onu yerse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-15-reveal",
+      "verseId": "12:15",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَأَوْحَيْنَآ إِلَيْهِ لَتُنَبِّئَنَّهُم بِأَمْرِهِمْ هَٰذَا وَهُمْ لَا يَشْعُرُونَ",
+      "statementTr": "Allah Yûsuf'a kardeşlerine bu yaptıklarını onlar farkında değilken haber vereceğini vahyeder.",
+      "scopeTr": "Haber vermenin zaman ve biçimi sonraki kıssaya açıktır.",
+      "predicate": {
+        "id": "s012_15_reveal",
+        "labelTr": "Allah Yûsuf'a kardeşlerine bu yaptıklarını onlar farkında değilken haber vereceğini vahyeder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "contextVerseIds": [
+        "12:14"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-16-cry",
+      "verseId": "12:16",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
+      "statementTr": "Kardeşler akşam ağlayarak babalarına gelir.",
+      "scopeTr": "Ağlama tek başına haberin doğruluğunu kanıtlamaz.",
+      "predicate": {
+        "id": "s012_16_cry",
+        "labelTr": "Kardeşler akşam ağlayarak babalarına gelir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:15"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-17-story",
+      "verseId": "12:17",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "إِنَّا ذَهَبْنَا نَسْتَبِقُ وَتَرَكْنَا يُوسُفَ عِندَ مَتَٰعِنَا فَأَكَلَهُ ٱلذِّئْبُ",
+      "statementTr": "Kardeşler yarışmaya gidip Yûsuf'u eşyalarının yanında bıraktıklarını ve kurdun onu yediğini iddia eder.",
+      "scopeTr": "Anlatıcının doğruladığı olay değil, kardeşlerin sözüdür.",
+      "predicate": {
+        "id": "s012_17_story",
+        "labelTr": "Kardeşler yarışmaya gidip Yûsuf'u eşyalarının yanında bıraktıklarını ve kurdun onu yediğini iddia eder."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "12:16"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-17-not-believe",
+      "verseId": "12:17",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَمَآ أَنتَ بِمُؤْمِنٍ لَّنَا وَلَوْ كُنَّا صَٰدِقِينَ",
+      "statementTr": "Kardeşler doğru olsalar bile babalarının kendilerine inanmayacağını ileri sürer.",
+      "scopeTr": "Doğru olduklarının kabulü değildir.",
+      "predicate": {
+        "id": "s012_17_not_believe",
+        "labelTr": "Kardeşler doğru olsalar bile babalarının kendilerine inanmayacağını ileri sürer."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "12:16"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-18-suspicion",
+      "verseId": "12:18",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا",
+      "statementTr": "Ya‘kūb kardeşlerin nefislerinin bir işi kendilerine hoş gösterdiğini söyler.",
+      "scopeTr": "Tam olay örgüsünü bildiğini iddia etmez.",
+      "predicate": {
+        "id": "s012_18_suspicion",
+        "labelTr": "Ya‘kūb kardeşlerin nefislerinin bir işi kendilerine hoş gösterdiğini söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_evaluation",
+      "contextVerseIds": [
+        "12:17"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-18-patience",
+      "verseId": "12:18",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "فَصَبْرٌ جَمِيلٌ",
+      "statementTr": "Ya‘kūb güzel sabır tutumunu dile getirir.",
+      "scopeTr": "Duygusuzluk veya haksızlığı onaylama anlamına gelmez.",
+      "predicate": {
+        "id": "s012_18_patience",
+        "labelTr": "Ya‘kūb güzel sabır tutumunu dile getirir."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:17"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-18-help",
+      "verseId": "12:18",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+      "statementTr": "Ya‘kūb kardeşlerin anlattıkları karşısında Allah'tan yardım beklendiğini söyler.",
+      "scopeTr": "Aktarılan iddia karşısındaki tutumdur.",
+      "predicate": {
+        "id": "s012_18_help",
+        "labelTr": "Ya‘kūb kardeşlerin anlattıkları karşısında Allah'tan yardım beklendiğini söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:17"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-19-caravan",
+      "verseId": "12:19",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَجَآءَتْ سَيَّارَةٌ فَأَرْسَلُوا۟ وَارِدَهُمْ فَأَدْلَىٰ دَلْوَهُۥ",
+      "statementTr": "Kervan gelir, su alan kişiyi gönderir ve o kovasını indirir.",
+      "scopeTr": "Kıssanın kuyudan çıkış aşaması.",
+      "predicate": {
+        "id": "s012_19_caravan",
+        "labelTr": "Kervan gelir, su alan kişiyi gönderir ve o kovasını indirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:18"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1615/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-19-boy",
+      "verseId": "12:19",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "يَٰبُشْرَىٰ هَٰذَا غُلَٰمٌ",
+      "statementTr": "Su alan kişi bir oğlan bulduğunu sevinçle duyurur.",
+      "scopeTr": "Söyleyen pasajdan çözümlenir.",
+      "predicate": {
+        "id": "s012_19_boy",
+        "labelTr": "Su alan kişi bir oğlan bulduğunu sevinçle duyurur."
+      },
+      "speaker": {
+        "id": "water_drawer_12_19",
+        "labelTr": "Kervanın su alan kişisi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:18"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1615/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-19-hide",
+      "verseId": "12:19",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَأَسَرُّوهُ بِضَٰعَةً",
+      "statementTr": "Yûsuf'un ticaret malı olarak gizlendiği anlatılır.",
+      "scopeTr": "Gizleyenler için kervancılar ve kardeşler yorumları vardır; kesin rol kimliği atanmaz.",
+      "predicate": {
+        "id": "s012_19_hide",
+        "labelTr": "Yûsuf'un ticaret malı olarak gizlendiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:18"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1615/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-19-knowledge",
+      "verseId": "12:19",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَٱللَّهُ عَلِيمٌۢ بِمَا يَعْمَلُونَ",
+      "statementTr": "Allah onların yaptıklarını bilir.",
+      "scopeTr": "Zamir gizleyenlerin ihtilaflı göndergesiyle bağlantılıdır.",
+      "predicate": {
+        "id": "s012_19_knowledge",
+        "labelTr": "Allah onların yaptıklarını bilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:18"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1615/19-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-20-price",
+      "verseId": "12:20",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَشَرَوْهُ بِثَمَنٍۭ بَخْسٍ دَرَٰهِمَ مَعْدُودَةٍ",
+      "statementTr": "Yûsuf'un az bir bedel, sayılı dirhemler karşılığında satıldığı anlatılır.",
+      "scopeTr": "Satıcı kimliği ve dirhem sayısı açık.",
+      "predicate": {
+        "id": "s012_20_price",
+        "labelTr": "Yûsuf'un az bir bedel, sayılı dirhemler karşılığında satıldığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-20-little-value",
+      "verseId": "12:20",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَكَانُوا۟ فِيهِ مِنَ ٱلزَّٰهِدِينَ",
+      "statementTr": "İlgili kişilerin ona fazla rağbet etmediği bildirilir.",
+      "scopeTr": "Gönderge satıcı tartışmasına bağlıdır; Yûsuf'un gerçek değeriyle özdeş değildir.",
+      "predicate": {
+        "id": "s012_20_little_value",
+        "labelTr": "İlgili kişilerin ona fazla rağbet etmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-21-honor",
+      "verseId": "12:21",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "أَكْرِمِى مَثْوَىٰهُ",
+      "statementTr": "Mısır'da Yûsuf'u alan kişi eşinden ona iyi bir barınma sağlamasını ister.",
+      "scopeTr": "Ev içi barındırma talebidir.",
+      "predicate": {
+        "id": "s012_21_honor",
+        "labelTr": "Mısır'da Yûsuf'u alan kişi eşinden ona iyi bir barınma sağlamasını ister."
+      },
+      "speaker": {
+        "id": "egypt_buyer_12_21",
+        "labelTr": "Mısır'daki alıcı / ev sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-21-hope",
+      "verseId": "12:21",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "عَسَىٰٓ أَن يَنفَعَنَآ أَوْ نَتَّخِذَهُۥ وَلَدًا",
+      "statementTr": "Alıcı Yûsuf'un kendilerine fayda sağlamasını veya onu evlat edinmeyi umar.",
+      "scopeTr": "Ümit gerçekleşmiş evlat edinme değildir.",
+      "predicate": {
+        "id": "s012_21_hope",
+        "labelTr": "Alıcı Yûsuf'un kendilerine fayda sağlamasını veya onu evlat edinmeyi umar."
+      },
+      "speaker": {
+        "id": "egypt_buyer_12_21",
+        "labelTr": "Mısır'daki alıcı / ev sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_hope",
+      "contextVerseIds": [
+        "12:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-21-establish",
+      "verseId": "12:21",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِى ٱلْأَرْضِ",
+      "statementTr": "Allah Yûsuf'a ülkede yer ve imkân sağladığını bildirir.",
+      "scopeTr": "İlk yerleşme aşaması; daha sonraki yönetim yetkisiyle özdeşleştirilmez.",
+      "predicate": {
+        "id": "s012_21_establish",
+        "labelTr": "Allah Yûsuf'a ülkede yer ve imkân sağladığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-21-teach",
+      "verseId": "12:21",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-dreams"
+      ],
+      "patternAr": "وَلِنُعَلِّمَهُۥ مِن تَأْوِيلِ ٱلْأَحَادِيثِ",
+      "statementTr": "Yûsuf'a anlatılanların yorumundan öğretme amacı bildirilir.",
+      "scopeTr": "Te’vîlü’l-ehâdîs ifadesinin rüya ve başka anlam ayrıntıları açık.",
+      "predicate": {
+        "id": "s012_21_teach",
+        "labelTr": "Yûsuf'a anlatılanların yorumundan öğretme amacı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "12:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-21-prevail",
+      "verseId": "12:21",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَٱللَّهُ غَالِبٌ عَلَىٰٓ أَمْرِهِۦ",
+      "statementTr": "Allah'ın kendi emrine/işine galip olduğu bildirilir.",
+      "scopeTr": "Zamir ve takdirin işleyişine dair yorumlar açık.",
+      "predicate": {
+        "id": "s012_21_prevail",
+        "labelTr": "Allah'ın kendi emrine/işine galip olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-21-unknown",
+      "verseId": "12:21",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+      "statementTr": "İnsanların çoğunun bunu bilmediği bildirilir.",
+      "scopeTr": "Önceki ilâhî tasarruf bildirimi bağlamındadır.",
+      "predicate": {
+        "id": "s012_21_unknown",
+        "labelTr": "İnsanların çoğunun bunu bilmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:20"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-22-maturity",
+      "verseId": "12:22",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَلَمَّا بَلَغَ أَشُدَّهُۥٓ ءَاتَيْنَٰهُ حُكْمًا وَعِلْمًا",
+      "statementTr": "Yûsuf olgunluğa eriştiğinde Allah ona hüküm ve bilgi verdiğini bildirir.",
+      "scopeTr": "Yaş ve hüküm kavramının kesin yorumu açık.",
+      "predicate": {
+        "id": "s012_22_maturity",
+        "labelTr": "Yûsuf olgunluğa eriştiğinde Allah ona hüküm ve bilgi verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:21"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-22-reward",
+      "verseId": "12:22",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "statementTr": "Allah iyilik edenleri böyle ödüllendirdiğini bildirir.",
+      "scopeTr": "Her iyilik edene aynı tarihsel görev veya dünyevî nimet vaat edilmez.",
+      "predicate": {
+        "id": "s012_22_reward",
+        "labelTr": "Allah iyilik edenleri böyle ödüllendirdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:21"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-23-solicit",
+      "verseId": "12:23",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ",
+      "statementTr": "Yûsuf'un evinde bulunduğu kadın onu ayartmaya çalışır.",
+      "scopeTr": "Kadının eylemidir; Yûsuf'un rızası veya fiilin gerçekleşmesi değildir.",
+      "predicate": {
+        "id": "s012_23_solicit",
+        "labelTr": "Yûsuf'un evinde bulunduğu kadın onu ayartmaya çalışır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:22"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-23-doors",
+      "verseId": "12:23",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَغَلَّقَتِ ٱلْأَبْوَٰبَ",
+      "statementTr": "Kadının kapıları kapattığı anlatılır.",
+      "scopeTr": "Kapıların sayısı verilmez.",
+      "predicate": {
+        "id": "s012_23_doors",
+        "labelTr": "Kadının kapıları kapattığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:22"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-23-call",
+      "verseId": "12:23",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "هَيْتَ لَكَ",
+      "statementTr": "Kadın Yûsuf'u kendisine çağırır.",
+      "scopeTr": "Söyleyen kadın; kıraat ayrıntısı açık.",
+      "predicate": {
+        "id": "s012_23_call",
+        "labelTr": "Kadın Yûsuf'u kendisine çağırır."
+      },
+      "speaker": {
+        "id": "buyer_wife_12",
+        "labelTr": "Ev sahibinin eşi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:22"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-23-refuge",
+      "verseId": "12:23",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "مَعَاذَ ٱللَّهِ",
+      "statementTr": "Yûsuf Allah'a sığınır.",
+      "scopeTr": "Ayartma karşısındaki sözlü reddediş.",
+      "predicate": {
+        "id": "s012_23_refuge",
+        "labelTr": "Yûsuf Allah'a sığınır."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "invocation",
+      "contextVerseIds": [
+        "12:22"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-23-kindness",
+      "verseId": "12:23",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ",
+      "statementTr": "Yûsuf kendisine iyi barınma sağlandığını rabbî ifadesiyle hatırlatır.",
+      "scopeTr": "Rabbî için ev sahibi ve Allah yorumlarının ayrıntısı korunur.",
+      "predicate": {
+        "id": "s012_23_kindness",
+        "labelTr": "Yûsuf kendisine iyi barınma sağlandığını rabbî ifadesiyle hatırlatır."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:22"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-23-wrong",
+      "verseId": "12:23",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنَّهُۥ لَا يُفْلِحُ ٱلظَّٰلِمُونَ",
+      "statementTr": "Yûsuf zalimlerin kurtuluşa ermeyeceğini bildirir.",
+      "scopeTr": "Ayartmaya karşı gerekçedir; konuşmacı Yûsuf'tur.",
+      "predicate": {
+        "id": "s012_23_wrong",
+        "labelTr": "Yûsuf zalimlerin kurtuluşa ermeyeceğini bildirir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:22"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=23&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-24-her-intent",
+      "verseId": "12:24",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَلَقَدْ هَمَّتْ بِهِۦ",
+      "statementTr": "Kadının Yûsuf'a yöneldiği bildirilir.",
+      "scopeTr": "Kadının kastı, Yûsuf'un şartlı ifadesinden ayrıdır.",
+      "predicate": {
+        "id": "s012_24_her_intent",
+        "labelTr": "Kadının Yûsuf'a yöneldiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:23"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1620/24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-24-counterfactual",
+      "verseId": "12:24",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَهَمَّ بِهَا لَوْلَآ أَن رَّءَا بُرْهَٰنَ رَبِّهِۦ",
+      "statementTr": "Yûsuf hakkındaki yönelme ifadesi Rabbinin burhanını görmesiyle sınırlanır.",
+      "scopeTr": "Levlâ yapısının ve hemm fiilinin yorumları açık; günah fiilinin gerçekleştiği sonucu çıkarılmaz.",
+      "predicate": {
+        "id": "s012_24_counterfactual",
+        "labelTr": "Yûsuf hakkındaki yönelme ifadesi Rabbinin burhanını görmesiyle sınırlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_condition",
+      "contextVerseIds": [
+        "12:23"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1620/24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:24",
+          "patternAr": "لَوْلَآ أَن رَّءَا بُرْهَٰنَ رَبِّهِۦ",
+          "labelTr": "Rabbinin burhanını görmemiş olsaydı."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-24-protect",
+      "verseId": "12:24",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ",
+      "statementTr": "Kötülük ve çirkinliğin Yûsuf'tan uzaklaştırılmasının amaçlandığı bildirilir.",
+      "scopeTr": "Önceki burhan bağlamına bağlıdır.",
+      "predicate": {
+        "id": "s012_24_protect",
+        "labelTr": "Kötülük ve çirkinliğin Yûsuf'tan uzaklaştırılmasının amaçlandığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "12:23"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1620/24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "12:24",
+          "patternAr": "لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ",
+          "labelTr": "Kötülüğü ve çirkinliği ondan uzaklaştırmak."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s012-24-chosen",
+      "verseId": "12:24",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ",
+      "statementTr": "Yûsuf'un Allah'ın seçkin/ihlâsa erdirilmiş kullarından olduğu bildirilir.",
+      "scopeTr": "Kıraat ve sıfatın kapsamı açık.",
+      "predicate": {
+        "id": "s012_24_chosen",
+        "labelTr": "Yûsuf'un Allah'ın seçkin/ihlâsa erdirilmiş kullarından olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:23"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1620/24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-25-run",
+      "verseId": "12:25",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَٱسْتَبَقَا ٱلْبَابَ",
+      "statementTr": "İkisinin kapıya koştuğu anlatılır.",
+      "scopeTr": "İki kişinin niyetleri aynı sayılmaz.",
+      "predicate": {
+        "id": "s012_25_run",
+        "labelTr": "İkisinin kapıya koştuğu anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-25-tear",
+      "verseId": "12:25",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَقَدَّتْ قَمِيصَهُۥ مِن دُبُرٍ",
+      "statementTr": "Kadın Yûsuf'un gömleğini arkadan yırtar.",
+      "scopeTr": "Yırtılma yönü sonraki tanığın ölçütüyle ilgilidir.",
+      "predicate": {
+        "id": "s012_25_tear",
+        "labelTr": "Kadın Yûsuf'un gömleğini arkadan yırtar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-25-meet",
+      "verseId": "12:25",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَأَلْفَيَا سَيِّدَهَا لَدَا ٱلْبَابِ",
+      "statementTr": "Kapıda kadının efendisi/eşiyle karşılaşırlar.",
+      "scopeTr": "Seyyid göndergesi önceki ev sahibidir.",
+      "predicate": {
+        "id": "s012_25_meet",
+        "labelTr": "Kapıda kadının efendisi/eşiyle karşılaşırlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-25-accuse",
+      "verseId": "12:25",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "مَا جَزَآءُ مَنْ أَرَادَ بِأَهْلِكَ سُوٓءًا إِلَّآ أَن يُسْجَنَ أَوْ عَذَابٌ أَلِيمٌ",
+      "statementTr": "Kadın eşine ailesine kötülük isteyenin hapis veya acı azap dışında ne karşılığı olabileceğini sorar.",
+      "scopeTr": "İma yoluyla suçlama ve ceza talebidir; ilâhî ceza normu değildir.",
+      "predicate": {
+        "id": "s012_25_accuse",
+        "labelTr": "Kadın eşine ailesine kötülük isteyenin hapis veya acı azap dışında ne karşılığı olabileceğini sorar."
+      },
+      "speaker": {
+        "id": "buyer_wife_12",
+        "labelTr": "Ev sahibinin eşi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "12:24"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-26-defense",
+      "verseId": "12:26",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "هِىَ رَٰوَدَتْنِى عَن نَّفْسِى",
+      "statementTr": "Yûsuf kendisini kadının ayartmaya çalıştığını söyler.",
+      "scopeTr": "Kadının suçlamasına karşı savunmadır.",
+      "predicate": {
+        "id": "s012_26_defense",
+        "labelTr": "Yûsuf kendisini kadının ayartmaya çalıştığını söyler."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-26-witness",
+      "verseId": "12:26",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَشَهِدَ شَاهِدٌ مِّنْ أَهْلِهَآ",
+      "statementTr": "Kadının ailesinden bir tanığın konuştuğu bildirilir.",
+      "scopeTr": "Tanığın yaşı, adı ve yargıç olup olmadığı kesinleşmez.",
+      "predicate": {
+        "id": "s012_26_witness",
+        "labelTr": "Kadının ailesinden bir tanığın konuştuğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-26-front",
+      "verseId": "12:26",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِن كَانَ قَمِيصُهُۥ قُدَّ مِن قُبُلٍ فَصَدَقَتْ وَهُوَ مِنَ ٱلْكَٰذِبِينَ",
+      "statementTr": "Tanık gömlek önden yırtılmışsa kadının doğru, Yûsuf'un yalancı olduğunu söyler.",
+      "scopeTr": "Olaya özgü şartlı değerlendirme; şart gerçekleşmiş değildir.",
+      "predicate": {
+        "id": "s012_26_front",
+        "labelTr": "Tanık gömlek önden yırtılmışsa kadının doğru, Yûsuf'un yalancı olduğunu söyler."
+      },
+      "speaker": {
+        "id": "witness_12_26",
+        "labelTr": "Kadının ailesinden tanık",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "12:25"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:26",
+          "patternAr": "إِن كَانَ قَمِيصُهُۥ قُدَّ مِن قُبُلٍ",
+          "labelTr": "Gömlek önden yırtılmışsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-27-back",
+      "verseId": "12:27",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "وَإِن كَانَ قَمِيصُهُۥ قُدَّ مِن دُبُرٍ فَكَذَبَتْ وَهُوَ مِنَ ٱلصَّٰدِقِينَ",
+      "statementTr": "Tanık gömlek arkadan yırtılmışsa kadının yalan söylediğini, Yûsuf'un doğru olduğunu söyler.",
+      "scopeTr": "Aynı olaya ilişkin ikinci şart; evrensel adlî test değildir.",
+      "predicate": {
+        "id": "s012_27_back",
+        "labelTr": "Tanık gömlek arkadan yırtılmışsa kadının yalan söylediğini, Yûsuf'un doğru olduğunu söyler."
+      },
+      "speaker": {
+        "id": "witness_12_26",
+        "labelTr": "Kadının ailesinden tanık",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "12:26"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:27",
+          "patternAr": "وَإِن كَانَ قَمِيصُهُۥ قُدَّ مِن دُبُرٍ",
+          "labelTr": "Gömlek arkadan yırtılmışsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-28-observe",
+      "verseId": "12:28",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "فَلَمَّا رَءَا قَمِيصَهُۥ قُدَّ مِن دُبُرٍ",
+      "statementTr": "Gömleğin arkadan yırtıldığının görüldüğü anlatılır.",
+      "scopeTr": "Gözlem 27'deki ikinci ihtimale karşılık gelir.",
+      "predicate": {
+        "id": "s012_28_observe",
+        "labelTr": "Gömleğin arkadan yırtıldığının görüldüğü anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:27"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-28-plot",
+      "verseId": "12:28",
+      "familyIds": [
+        "s012-a-revelation-trial",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "إِنَّهُۥ مِن كَيْدِكُنَّ إِنَّ كَيْدَكُنَّ عَظِيمٌ",
+      "statementTr": "Ev sahibi bunun kadınların tuzağından olduğunu ve tuzağın büyük olduğunu söyler.",
+      "scopeTr": "Bir kıssa kişisinin çoğul hitabı; bütün kadınlara ilişkin ilâhî genelleme değildir.",
+      "predicate": {
+        "id": "s012_28_plot",
+        "labelTr": "Ev sahibi bunun kadınların tuzağından olduğunu ve tuzağın büyük olduğunu söyler."
+      },
+      "speaker": {
+        "id": "egypt_buyer_12_21",
+        "labelTr": "Mısır'daki alıcı / ev sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_evaluation",
+      "contextVerseIds": [
+        "12:27"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-29-turn",
+      "verseId": "12:29",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "يُوسُفُ أَعْرِضْ عَنْ هَٰذَا",
+      "statementTr": "Ev sahibi Yûsuf'tan bu olayı geçiştirmesini ister.",
+      "scopeTr": "Belirli kişinin isteğidir; mağdurlara genel susma emri değildir.",
+      "predicate": {
+        "id": "s012_29_turn",
+        "labelTr": "Ev sahibi Yûsuf'tan bu olayı geçiştirmesini ister."
+      },
+      "speaker": {
+        "id": "egypt_buyer_12_21",
+        "labelTr": "Mısır'daki alıcı / ev sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-29-forgive",
+      "verseId": "12:29",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَٱسْتَغْفِرِى لِذَنۢبِكِ",
+      "statementTr": "Ev sahibi eşine günahı için bağışlanma dilemesini söyler.",
+      "scopeTr": "Muhatap kadın; Yûsuf'a verilen istekle karışmaz.",
+      "predicate": {
+        "id": "s012_29_forgive",
+        "labelTr": "Ev sahibi eşine günahı için bağışlanma dilemesini söyler."
+      },
+      "speaker": {
+        "id": "egypt_buyer_12_21",
+        "labelTr": "Mısır'daki alıcı / ev sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-29-wrong",
+      "verseId": "12:29",
+      "familyIds": [
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "إِنَّكِ كُنتِ مِنَ ٱلْخَاطِـِٔينَ",
+      "statementTr": "Ev sahibi eşini hata edenlerden olarak niteler.",
+      "scopeTr": "Belirli olayda kadına hitap eder.",
+      "predicate": {
+        "id": "s012_29_wrong",
+        "labelTr": "Ev sahibi eşini hata edenlerden olarak niteler."
+      },
+      "speaker": {
+        "id": "egypt_buyer_12_21",
+        "labelTr": "Mısır'daki alıcı / ev sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_evaluation",
+      "contextVerseIds": [
+        "12:28"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BBresi-12/ayet-23/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s012-a-r-1",
+      "from": "s012-2-arabic",
+      "to": "s012-3-narrate",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Arapça vahiy bildirimi vahiy yoluyla kıssanın anlatılmasıyla birlikte okunur.",
+      "contributionTr": "Vahyin dili ile anlatım işlevi ayrılır.",
+      "differenceTr": "2 indirme ve dil; 3 anlatım.",
+      "scopeTr": "Arapça dışındaki dillerle açıklama yasaklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-2",
+      "from": "s012-3-narrate",
+      "to": "s012-7-signs",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Vahyedilen anlatımın ardından kıssada soranlar için işaretler olduğu bildirilir.",
+      "contributionTr": "Kıssanın anlatılması ve okuyan için inceleme değeri ayrılır.",
+      "differenceTr": "3 vahiy; 7 işaretlerin bulunması.",
+      "scopeTr": "Bütün işaretler tek yoruma indirgenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-3",
+      "from": "nar-12-6-interpretation-gift",
+      "to": "s012-21-teach",
+      "type": "complemented_by",
+      "familyId": "nar-yusuf-dreams",
+      "bridgeTr": "Babanın yorum bilgisi öğretileceği yönündeki sözü, Mısır'daki yerleşme bağlamında belirtilen öğretme amacıyla okunur.",
+      "contributionTr": "Önceki bildirim ile daha sonraki ilâhî amaç ifadesi ayrılır.",
+      "differenceTr": "6 Ya‘kūb'un sözü; 21 ilâhî anlatım.",
+      "scopeTr": "Öğretimin tamamlandığı zaman belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-4",
+      "from": "nar-12-9-harm-plan",
+      "to": "s012-10-well",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "Öldürme veya uzaklaştırma önerisine karşı kuyuya bırakma önerisi gelir.",
+      "contributionTr": "Zarar tasarısı içindeki farklı seçenekler ayrılır.",
+      "differenceTr": "9 ilk öneri; 10 değiştirilmiş öneri.",
+      "scopeTr": "Öldürmeye karşı çıkmak diğer zararı meşru yapmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-5",
+      "from": "s012-11-goodwill",
+      "to": "nar-12-15-well-act",
+      "type": "contrasted_with",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "İyilik istedikleri iddiası kuyunun dibine bırakma kararıyla çelişir.",
+      "contributionTr": "Sözlü güvence ile fiilî tasarı ayrılır.",
+      "differenceTr": "11 kardeşlerin iddiası; 15 ilâhî anlatım.",
+      "scopeTr": "Bütün kardeşlik ilişkilerine genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-6",
+      "from": "s012-12-guard",
+      "to": "nar-12-15-well-act",
+      "type": "contrasted_with",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "Koruma taahhüdü kuyuda bırakma kararıyla karşılaştırılır.",
+      "contributionTr": "Verilen güvence, gerçekleşen davranışın kanıtı değildir.",
+      "differenceTr": "12 söz; 15 karar.",
+      "scopeTr": "Kardeşlerin tek tek sorumluluğu belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-7",
+      "from": "s012-13-wolf",
+      "to": "s012-17-story",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Ya‘kūb'un kurt korkusu daha sonra kardeşlerin kurt iddiasında tekrar görünür.",
+      "contributionTr": "Önceki korku ve sonraki iddia iki ayrı söz olarak kalır.",
+      "differenceTr": "13 olasılık; 17 haber iddiası.",
+      "scopeTr": "Korkunun gerçekleştiği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-8",
+      "from": "s012-17-story",
+      "to": "s012-18-suspicion",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Kurt haberine karşı Ya‘kūb kardeşlerin kendi nefislerinin bir işi hoş gösterdiğini söyler.",
+      "contributionTr": "İddia ve ona yöneltilen şüphe ayrılır.",
+      "differenceTr": "17 kardeşler; 18 baba.",
+      "scopeTr": "Babanın bütün olay ayrıntılarını bildiği iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-9",
+      "from": "s012-13-sad",
+      "to": "s012-18-patience",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Yûsuf'un götürülmesinden üzüntü duyan baba, haber karşısında güzel sabır tutumunu dile getirir.",
+      "contributionTr": "Üzüntü ile sabrın birbirini dışlamadığı anlatı bağlamında görülür.",
+      "differenceTr": "13 öngörülen üzüntü; 18 sonraki tutum.",
+      "scopeTr": "Tıbbî veya psikolojik genelleme değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-10",
+      "from": "s012-10-well",
+      "to": "s012-19-caravan",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Kervanın bulması hedeflenen kuyu önerisini, kervanın gelip su alan kişiyi göndermesi izler.",
+      "contributionTr": "Tasarıdaki ihtimal ile sonraki gerçekleşen karşılaşma ayrılır.",
+      "differenceTr": "10 öneri; 19 anlatılan olay.",
+      "scopeTr": "Kardeşlerin kervanın hareketlerini önceden bildiği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-11",
+      "from": "s012-19-hide",
+      "to": "s012-20-price",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Ticaret malı olarak gizlenme, az bedelle satılma bildirimiyle okunur.",
+      "contributionTr": "Metalaştırma ve satış işlemi ayrılır.",
+      "differenceTr": "19 saklama; 20 bedel.",
+      "scopeTr": "Saklayan ve satan kişi kimlikleri kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-12",
+      "from": "s012-20-price",
+      "to": "s012-21-honor",
+      "type": "contrasted_with",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Az bedelle satış anlatısını, alıcının iyi barınma sağlama isteği izler.",
+      "contributionTr": "Ticarî değer biçme ile ev içi muamele farklıdır.",
+      "differenceTr": "20 satış; 21 alıcının isteği.",
+      "scopeTr": "Alıcının niyetinin tüm sonuçları belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-13",
+      "from": "s012-23-solicit",
+      "to": "s012-26-defense",
+      "type": "reformulated_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Anlatıcı kadının ayartma girişimini bildirir; Yûsuf savunmasında aynı eylemi kadına nispet eder.",
+      "contributionTr": "İlâhî anlatım ile Yûsuf'un aktarılan savunması ayrılır.",
+      "differenceTr": "23 anlatıcı; 26 Yûsuf.",
+      "scopeTr": "Kadının suçlama sözü doğrulanmış hüküm sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-14",
+      "from": "s012-23-refuge",
+      "to": "s012-24-protect",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Yûsuf'un Allah'a sığınması ile kötülüğün ondan uzaklaştırılması amacı birlikte okunur.",
+      "contributionTr": "İnsanın tutumu ve ilâhî koruma anlatısı ayrılır.",
+      "differenceTr": "23 Yûsuf'un sözü; 24 ilâhî amaç.",
+      "scopeTr": "Her sığınma sözünden aynı tarihsel sonuç çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-15",
+      "from": "s012-25-accuse",
+      "to": "s012-26-defense",
+      "type": "contrasted_with",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Kadının ceza talebi içeren ima yollu suçlaması Yûsuf'un karşı açıklamasıyla okunur.",
+      "contributionTr": "İki zıt iddia ve konuşmacı ayrılır.",
+      "differenceTr": "25 kadın; 26 Yûsuf.",
+      "scopeTr": "İki iddia sırf söylenmiş olmakla eşit derecede doğrulanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-16",
+      "from": "s012-26-front",
+      "to": "s012-27-back",
+      "type": "contrasted_with",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Tanığın önden ve arkadan yırtılmaya bağladığı farklı doğruluk değerlendirmeleri karşılaştırılır.",
+      "contributionTr": "İki koşul ve karşılık ayrılır.",
+      "differenceTr": "26 ön taraf; 27 arka taraf.",
+      "scopeTr": "Her benzer olay için evrensel ispat kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-17",
+      "from": "s012-27-back",
+      "to": "s012-28-observe",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Tanığın arka yırtığa bağladığı değerlendirmeyi gömleğin arkadan yırtıldığının görülmesi izler.",
+      "contributionTr": "Şart ile olayda gözlenen durum ayrılır.",
+      "differenceTr": "27 şartlı söz; 28 gözlem.",
+      "scopeTr": "Bu bağ tek başına genel yargı usulü oluşturmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-18",
+      "from": "s012-28-plot",
+      "to": "s012-29-wrong",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Ev sahibinin tuzak değerlendirmesi karısına doğrudan hata isnadıyla devam eder.",
+      "contributionTr": "Çoğul ifade ve belirli muhatap ayrılır.",
+      "differenceTr": "28 çoğul hitap; 29 kadına tekil hitap.",
+      "scopeTr": "Bütün kadınlar suçlu veya düzenbaz sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-a-r-19",
+      "from": "s012-15-reveal",
+      "to": "nar-12-91-brothers-admit",
+      "type": "complemented_by",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "Yûsuf'a kardeşlerin işini bildireceğine ilişkin vahiy, daha sonraki kardeşlerin hata kabulüyle birlikte okunur.",
+      "contributionTr": "Önceden verilen haber ile sonradan değişen kardeş tutumu ayrılır.",
+      "differenceTr": "15 ilâhî haber; 91 kardeşlerin kabulü.",
+      "scopeTr": "91'in tek başına 15'teki haber vermenin bütün gerçekleşme ayrıntılarını açıkladığı ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "12:13",
+      "toVerse": "12:17",
+      "reasonTr": "Önceki kurt korkusu sonraki kurt iddiasını doğru kılmaz."
+    },
+    {
+      "fromVerse": "12:24",
+      "toVerse": "12:25",
+      "reasonTr": "Kapıya koşma, gerçekleşmiş cinsel fiil veya karşılıklı rıza kanıtı değildir."
+    },
+    {
+      "fromVerse": "12:26",
+      "toVerse": "12:27",
+      "reasonTr": "Tanığın olaya bağlı alternatiflerinden evrensel adlî ölçüt çıkarılmaz."
+    },
+    {
+      "fromVerse": "12:28",
+      "toVerse": "12:29",
+      "reasonTr": "Kıssa kişisinin çoğul hitabı bütün kadınları niteleyen ilâhî hüküm değildir."
+    }
+  ]
+}
