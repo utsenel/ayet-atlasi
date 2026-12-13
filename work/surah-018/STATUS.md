@@ -1,3 +1,22 @@
+# Kehf 18:83–110 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD 123a291534b30b4b281b84aa24f41169c26c4064; CI 49141978937 başarılı. 51 yeni önerme, 21 anlam bağı, 8 analitik bağ; 76 özgün Arapça tekil ibare ön kontrolü. İlişki aileleri ve farklı ayet uçları ayrıca kontrol edildi. 28 ayet; 2250/6236 ilk inceleme, Kehf 110/110. Tüm kayıtlar partial. Önceki sûre çalışma belgesi, narratives, Kehf A/B ve İbrâhim paketi kontrol edildi; geniş kanonik tarama açık. Derlenmiş manifest elle değiştirilmedi; yerel npm çalıştırılmadı. Yeni CI bekleniyor.
+
+## Erişilen Kur’an Yolu kaynakları (indeksli birincil metin)
+- 18:83 — https://kuran.diyanet.gov.tr/tefsir/kehf-suresi/1832/83-99-ayet-tefsiri — Kur’an Yolu III, 576–578: 83. ayetin soru bağlamı, Zülkarneyn'in tarihî kimliği ve peygamberliği hakkında farklı görüşler; kimlik kesinleştirilmez. Yalnız 83 açıklaması görüldü.
+- 18:98, 18:99 — https://kuran.diyanet.gov.tr/kuran?ayet=98&mode=tefsir&sure=18 — İndeksli giriş, setin bozulması ve sûra üflenerek toplanma hakkında iki yorum bulunduğunu bildiriyor; ayrıntılar okunamadı, canlı portal boş.
+- 18:103, 18:104, 18:105, 18:106 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2243/103-106-ayet-tefsiri — Kur’an Yolu III, 584: iyi iş yaptığını sanma ile inkâr bağlamındaki âhiret karşılığı ayrılır; ortak koşma örneği ve Buhârî atfı açıklanır. Hadisin aslı ayrıca okunmadı.
+- 18:107, 18:108 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2247/107-108-ayet-tefsiri — Kur’an Yolu III, 584–585: iman ve iyi davranış karşılığı, firdevsin anlamı ve kalıcılık açıklanır.
+- 18:109 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2249/109-ayet-tefsiri — Kur’an Yolu III, 585: sınırlı mürekkep ile Allah'ın sınırsız ilim ve hikmeti karşılaştırılır; Lokmân 31:27 açıkça anılır.
+- 18:110 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2250/110-ayet-tefsiri — İndeksli giriş: elçinin beşer oluşu, vahiy yoluyla bildirilen bilgi ve tevhid. Son bölümün tamamı görülmedi.
+
+84–97 için DİB meal metni görüldü; özel tefsir metni doğrulanmadığından kaynak kontrolü sayılmadı. 98–99 yalnız indeksli giriş, 110 yalnız başlangıç; kaynak kontrolü tam tefsir onayı değil. 109 için Lokmân 31:27 açık atfı görüldü; kanonik dış uç ve atıf sicili ayrı turda işlenecek. Tüm anlam bağları editorial_reasoned. İkinci gözle 86–88 seçenek/şart, 94 teklif/95 cevap, 97 geçici sonuç/98 vaat, 99 gönderge, 104 öz kanaat/105 inkâr ve 110 birleşik emirler ayrıldı. Bağımsız uzman onayı yok. Canlı Sites yayın aracı yok; güncellenmedi. Android planı korundu.
+
+## Sıradaki iş
+CI sonucunu kontrol et; hata varsa düzelt. Meryem 1. ayetten itibaren ilerle. Açık kapsam kuyruğu korunur.
+
+---
+
 ## Ek CI düzeltmesi
 
 49141568024: anlam derleyicisi geçti; söz edimi sunum testi s018-40-disaster için reported_warning Türkçe etiketi eksik olduğundan başarısız. Etiket eklendi, testler gevşetilmedi. Yeni CI sonucu bekleniyor.
