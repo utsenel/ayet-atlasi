@@ -1,19 +1,20 @@
-# Yûsuf 12:58–87 · ilk editoryal inceleme
+# Yûsuf 12:88–111 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD e0b906e1e7789b4170dd497e314ddd7839d80f8e; önceki CI 49035663857 başarılı. 30 ayet, 88 yeni önerme, 24 anlam bağı, 8 analitik bağ. Derlenmiş sûre verisinde 58–87 için kanonik önerme bulunmadı; önceki Yûsuf ve Hûd önermeleri çapraz bağlantılarda yeniden kullanıldı. Özgün Arapça ibarelerin ve facet'lerin tekil tam eşleşmesi ile ilişki aileleri denetlendi. Yerel npm çalıştırılmadı; yeni CI bekleniyor. Önceki etkin review sayımı üzerinden 1683/6236; Yûsuf 87/111. Tüm 30 ayet partial. Derlenmiş manifest elle değiştirilmedi.
+13 Aralık 2026. Başlangıç HEAD 5ed9e4c0fc7f5839c05b9847c580b2d238bedb83; önceki CI 49041632873 başarılı. 24 ayet, 59 yeni önerme, 20 anlam bağı, 7 analitik bağ, 4 kanonik önerme yeniden kullanıldı. Özgün Arapça ibare ve facet'ler tekil tam eşleşmeyle, ilişki aileleri etkin kaynak paketlerindeki uçlarla kontrol edildi (derlenmiş snapshot eski). Yerel npm çalıştırılmadı; yeni CI bekleniyor. Önceki etkin review sayımı üzerinden 1707/6236; Yûsuf 111/111 ilk geçiş. Açık kapsam kuyruğu kapanmış değildir. Tüm yeni ayetler partial. Derlenmiş manifest elle değiştirilmedi.
 
 ## Erişilen kaynaklar
-- 12:66 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1662/66-ayet-tefsiri — İndeksli açıklama, geri getirme güvencesinde aşılamaz engel istisnasını belirtir.
-- 12:67 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1663/67-ayet-tefsiri — Kur’an Yolu III, 245: ayrı kapı tavsiyesi için nazar ve siyasal güvenlik kaygısı alternatifleri; Kalem 68:51 atfı ayrıca denetlenecek.
-- 12:68 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1664/68-ayet-tefsiri — Kur’an Yolu III, 246: tedbir ilâhî hükmü değiştirme garantisi değildir, fakat sorumluluk ve psikolojik rahatlık boyutu vardır.
-- 12:70 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1666/70-ayet-tefsiri — Kur’an Yolu III, 248: kardeşi yanında tutmak amacıyla kabın yüküne konması açıklanır; tellalın bilgisi ayrı belirlenmemiştir.
-- 12:76 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1672/76-ayet-tefsiri — Kur’an Yolu III, 249: iki hukukî uygulama farkıyla alıkoyma açıklanır; tarihsel yaptırım ayrıntıları ayet ibaresi değildir.
-- 12:77 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BCresi-12/ayet-70/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu III, 249: önceki hırsızlık iddiasına dair rivayetin tenkidi ve iftira yorumu aktarılır.
-- 12:78, 12:79 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1674/78-79-ayet-tefsiri — İkame talebinin reddi cezanın şahsîliğiyle yorumlanır. Bu yorum ile ayetteki buluntu eşyaya ilişkin ifade ayrılır.
-- 12:84, 12:86 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BCresi-12/ayet-79/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu III, 252: gözlerin beyazlaşması için görme kaybı ve gözyaşı yorumları; Ya‘kūb'un bilgisi önceki rüya ve sabırla ilişkilendirilir. 96 ve 4–6 atıfları ayrıca denetlenecek.
-- 12:87 — https://kuran.diyanet.gov.tr/kuran?ayet=87&mode=tefsir&sure=12 — Kur’an Yolu III, 252: Ya‘kūb'un kavuşma ümidini sürdürmesi açıklanır; 18 ve 83 atıfları ayrı sicil denetimine alınacak.
+- 12:88 — https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=12 — Kur’an Yolu III, 253–254: kıtlık ve yetersiz bedel sebebiyle alışverişe ek yardım istenmesi açıklanır.
+- 12:93 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1689/93-ayet-tefsiri — III, 254: görme kaybının mucizeyle giderilmesi veya psikolojik rahatlama yorumu aktarılır; genel tedavi kuralı değildir.
+- 12:96, 12:97, 12:98 — https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12 — III, 256–257: görmenin geri gelmesi, oğulların itirafı, Ya‘kūb'un duayı ertelemesinin farklı muhtemel sebepleri.
+- 12:100 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri — III, 258: saygı selâmı veya Allah'a şükür secdesi yorumları; 4. ayetle iki dilsel okuma.
+- 12:104, 12:105, 12:106, 12:107 — https://kuran.diyanet.gov.tr/kuran?ayet=111&mode=tefsir&sure=12 — İndeksli tefsir: ücret istememe, ayetin delil anlamı, Allah'ın varlığını kabul ile şirkten arınmış iman ayrımı, ansızın azap uyarısı.
+- 12:105 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BCresi-12/ayet-104/diyanet-isleri-baskanligi-meali-1 — Delillerden yüz çevirme ile tabiatı düşünerek inceleme karşılaştırılır.
+- 12:108 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1704/108-ayet-tefsiri — III, 261–262: basîretin delil, bilgi, kavrayış anlamları ve bilinçli davet; Nahl 16:125 açık atfı.
+- 12:109 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1705/109-ayet-tefsiri — III, 263: ricâl konusunda kadın peygamber tartışması, ehli'l-kurâ için yerleşik halk veya yeryüzü insanları yorumları.
+- 12:110 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1706/110-ayet-tefsiri — İndeksli başlangıç: Hz. Âişe'nin inkârcıların imanından ümit kesme ve inananların da yalanlaması endişesi yorumu. Tam gövde açık.
+- 12:111 — https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1707/111-ayet-tefsiri — III, 265–267: kıssaların göndergesi genel peygamberler veya Yûsuf ailesi; tafsil dinî-ahlâkî rehberlik çerçevesinde. 7,18,64,67,86–87,33,90,56,92 atıfları ayrı sicil işidir.
 
-58–65, 69, 71–75, 80–83 ve 85 ayrıntılı kaynak kontrolü açık. Yalnız meal/başlık erişimi kontrol sayılmadı. Açık ayet atıfları henüz sicile taşınmadı; ilişkiler editorial_reasoned. Güvence istisnası, tedbir sınırı, yerleştirme ile isnat farkı, iç içe konuşma ve ümit/keder ayrımı denetlendi. Kanonik tarama derlenmiş sûre verisi ve ilgili önceki paketlerle sınırlı; tüm etkin paketler yeniden taranmadı. Bağımsız uzman onayı yok. Canlı Site güncellenmedi; Android yayın planı korunur.
+89–92 doğrudan tefsir sayfası kabuk verdi, indeksli sonuçta yalnız meal okundu; kontrol sayılmadı. 94–95, 99, 101–103 özel tefsir kontrolü açık. Açık ayet atıfları sicile henüz yazılmadı; yeni bağlar editorial_reasoned. Kanonik tarama narratives ve ilgili Yûsuf/Hûd etkin paketleriyle sınırlı; tüm paketler taranmadı. Tıbbî genelleme, secde yorumları, 109–110 kıraat ve gönderge ihtilafı, 111 tafsil kapsamı ve kanonik 91–92 / 4–100 / 6–101 bağlarının tekrar edilmemesi denetlendi. Bağımsız uzman onayı yok. Yetkili Sites yayın aracı yok; canlı Site güncellenmedi. Android yayın planı korunur.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et, hata varsa düzelt. Yûsuf 88–111 (kavuşma ve kapanış) pasajını işle. Açık kapsam kuyruğunu koru.
+Yeni CI sonucunu denetle; hata varsa düzelt. Ra‘d sûresi 1. ayetten itibaren ilk anlamlı pasajı işle. Açık kapsam kuyruğunu koru.

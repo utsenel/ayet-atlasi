@@ -1,0 +1,2331 @@
+{
+  "metadata": {
+    "id": "surah-012-d",
+    "surahId": 12,
+    "range": [
+      88,
+      111
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s012-d-reunion-message",
+      "titleTr": "Yûsuf: kavuşma, bağışlanma ve kıssanın mesajı",
+      "questionTr": "Kavuşma ve bağışlanma ile kıssanın vahiy ve ibret niteliği hangi kapsamlarla okunur?",
+      "summaryTr": "İtiraf, Ya‘kūb'un kavuşması, Yûsuf'un duası ve davet ve ibret bildirimi ayrı önermelerdir.",
+      "searchTermsTr": [
+        "Yûsuf",
+        "kavuşma",
+        "bağışlanma",
+        "basîret",
+        "ibret"
+      ],
+      "mainVerseIds": [
+        "12:88",
+        "12:89",
+        "12:90",
+        "12:91",
+        "12:92",
+        "12:93",
+        "12:94",
+        "12:95",
+        "12:96",
+        "12:97",
+        "12:98",
+        "12:99",
+        "12:100",
+        "12:101",
+        "12:102",
+        "12:103",
+        "12:104",
+        "12:105",
+        "12:106",
+        "12:107",
+        "12:108",
+        "12:109",
+        "12:110",
+        "12:111"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s012-88-distress",
+      "verseId": "12:88",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "مَسَّنَا وَأَهْلَنَا ٱلضُّرُّ",
+      "statementTr": "Kardeşler kendilerine ve ailelerine sıkıntı dokunduğunu söyler.",
+      "scopeTr": "Mısır'daki erzak başvurusu.",
+      "predicate": {
+        "id": "s012_88_distress",
+        "labelTr": "Kardeşler kendilerine ve ailelerine sıkıntı dokunduğunu söyler."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:87"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-88-goods",
+      "verseId": "12:88",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَجِئْنَا بِبِضَٰعَةٍ مُّزْجَىٰةٍ",
+      "statementTr": "Kardeşler değeri düşük mal getirdiklerini bildirir.",
+      "scopeTr": "Malın türü belirlenmez.",
+      "predicate": {
+        "id": "s012_88_goods",
+        "labelTr": "Kardeşler değeri düşük mal getirdiklerini bildirir."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:87"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-88-measure",
+      "verseId": "12:88",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "فَأَوْفِ لَنَا ٱلْكَيْلَ",
+      "statementTr": "Kardeşler ölçünün tam verilmesini ister.",
+      "scopeTr": "Alışveriş bağlamında.",
+      "predicate": {
+        "id": "s012_88_measure",
+        "labelTr": "Kardeşler ölçünün tam verilmesini ister."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "contextVerseIds": [
+        "12:87"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-88-charity",
+      "verseId": "12:88",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَتَصَدَّقْ عَلَيْنَآ",
+      "statementTr": "Kardeşler ayrıca yardım ister.",
+      "scopeTr": "Verilen yardım miktarını bildirmez.",
+      "predicate": {
+        "id": "s012_88_charity",
+        "labelTr": "Kardeşler ayrıca yardım ister."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "contextVerseIds": [
+        "12:87"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-88-reward",
+      "verseId": "12:88",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ يَجْزِى ٱلْمُتَصَدِّقِينَ",
+      "statementTr": "Kardeşler Allah'ın sadaka verenleri ödüllendirdiğini söyler.",
+      "scopeTr": "Talebi gerekçelendiren aktarılan söz.",
+      "predicate": {
+        "id": "s012_88_reward",
+        "labelTr": "Kardeşler Allah'ın sadaka verenleri ödüllendirdiğini söyler."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:87"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=92&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-89-question",
+      "verseId": "12:89",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "هَلْ عَلِمْتُم مَّا فَعَلْتُم بِيُوسُفَ وَأَخِيهِ إِذْ أَنتُمْ جَٰهِلُونَ",
+      "statementTr": "Yûsuf kardeşlerine bilgisizlik döneminde Yûsuf ve kardeşine yaptıklarını bilip bilmediklerini sorar.",
+      "scopeTr": "Bilgisizlik sorumluluğu kendiliğinden kaldırmaz.",
+      "predicate": {
+        "id": "s012_89_question",
+        "labelTr": "Yûsuf kardeşlerine bilgisizlik döneminde Yûsuf ve kardeşine yaptıklarını bilip bilmediklerini sorar."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "12:88"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-90-recognition",
+      "verseId": "12:90",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَءِنَّكَ لَأَنتَ يُوسُفُ",
+      "statementTr": "Kardeşler karşılarındaki kişinin gerçekten Yûsuf olup olmadığını sorar.",
+      "scopeTr": "Kimlik sorusu.",
+      "predicate": {
+        "id": "s012_90_recognition",
+        "labelTr": "Kardeşler karşılarındaki kişinin gerçekten Yûsuf olup olmadığını sorar."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "12:89"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-90-identity",
+      "verseId": "12:90",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِى",
+      "statementTr": "Yûsuf kendisini ve yanındaki kardeşini tanıtır.",
+      "scopeTr": "İşaret yanındaki kardeşe döner.",
+      "predicate": {
+        "id": "s012_90_identity",
+        "labelTr": "Yûsuf kendisini ve yanındaki kardeşini tanıtır."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:89"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-90-favor",
+      "verseId": "12:90",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "قَدْ مَنَّ ٱللَّهُ عَلَيْنَآ",
+      "statementTr": "Yûsuf Allah'ın kendilerine lütufta bulunduğunu söyler.",
+      "scopeTr": "Kavuşma bağlamı.",
+      "predicate": {
+        "id": "s012_90_favor",
+        "labelTr": "Yûsuf Allah'ın kendilerine lütufta bulunduğunu söyler."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:89"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-90-patience",
+      "verseId": "12:90",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s011-b-noah-call-flood",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "إِنَّهُۥ مَن يَتَّقِ وَيَصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ",
+      "statementTr": "Yûsuf takvâ ve sabır şartıyla Allah'ın güzel davrananların karşılığını zayi etmeyeceğini bildirir.",
+      "scopeTr": "İki şart birlikte korunur; dünyevî makam garantisi değildir.",
+      "predicate": {
+        "id": "s012_90_patience",
+        "labelTr": "Yûsuf takvâ ve sabır şartıyla Allah'ın güzel davrananların karşılığını zayi etmeyeceğini bildirir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "12:89"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:90",
+          "patternAr": "مَن يَتَّقِ وَيَصْبِرْ",
+          "labelTr": "Takvâ ve sabır birlikte."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-91-preference",
+      "verseId": "12:91",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "تَٱللَّهِ لَقَدْ ءَاثَرَكَ ٱللَّهُ عَلَيْنَا",
+      "statementTr": "Kardeşler Allah'ın Yûsuf'u kendilerine üstün kıldığını yeminle kabul eder.",
+      "scopeTr": "Evrensel soy üstünlüğü değildir.",
+      "predicate": {
+        "id": "s012_91_preference",
+        "labelTr": "Kardeşler Allah'ın Yûsuf'u kendilerine üstün kıldığını yeminle kabul eder."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_oath",
+      "contextVerseIds": [
+        "12:90"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-92-merciful",
+      "verseId": "12:92",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "statementTr": "Yûsuf Allah'ın merhametlilerin en merhametlisi olduğunu bildirir.",
+      "scopeTr": "Kardeşler için bağışlanma dileğine eşlik eder.",
+      "predicate": {
+        "id": "s012_92_merciful",
+        "labelTr": "Yûsuf Allah'ın merhametlilerin en merhametlisi olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:91"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-93-shirt",
+      "verseId": "12:93",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "ٱذْهَبُوا۟ بِقَمِيصِى هَٰذَا فَأَلْقُوهُ عَلَىٰ وَجْهِ أَبِى",
+      "statementTr": "Yûsuf gömleğini babasının yüzüne koymalarını ister.",
+      "scopeTr": "Belirli kıssa emri; genel tedavi değil.",
+      "predicate": {
+        "id": "s012_93_shirt",
+        "labelTr": "Yûsuf gömleğini babasının yüzüne koymalarını ister."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:92"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1689/93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-93-sight",
+      "verseId": "12:93",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "يَأْتِ بَصِيرًا",
+      "statementTr": "Yûsuf babasının görür duruma geleceğini bildirir.",
+      "scopeTr": "Mekanizma metinde açıklanmaz.",
+      "predicate": {
+        "id": "s012_93_sight",
+        "labelTr": "Yûsuf babasının görür duruma geleceğini bildirir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "contextVerseIds": [
+        "12:92"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1689/93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-93-family",
+      "verseId": "12:93",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَأْتُونِى بِأَهْلِكُمْ أَجْمَعِينَ",
+      "statementTr": "Yûsuf ailelerinin tamamını getirmelerini ister.",
+      "scopeTr": "Kavuşma için belirli istek.",
+      "predicate": {
+        "id": "s012_93_family",
+        "labelTr": "Yûsuf ailelerinin tamamını getirmelerini ister."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:92"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1689/93-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-94-scent",
+      "verseId": "12:94",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "إِنِّى لَأَجِدُ رِيحَ يُوسُفَ لَوْلَآ أَن تُفَنِّدُونِ",
+      "statementTr": "Kervan ayrıldığında Ya‘kūb, kendisini bunamış sayacakları çekincesiyle Yûsuf'un kokusunu aldığını söyler.",
+      "scopeTr": "Duyusal mekanizma belirlenmez.",
+      "predicate": {
+        "id": "s012_94_scent",
+        "labelTr": "Kervan ayrıldığında Ya‘kūb, kendisini bunamış sayacakları çekincesiyle Yûsuf'un kokusunu aldığını söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:93"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-95-accuse",
+      "verseId": "12:95",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "تَٱللَّهِ إِنَّكَ لَفِى ضَلَٰلِكَ ٱلْقَدِيمِ",
+      "statementTr": "Ya‘kūb'un muhatapları onun eski yanılgısı içinde olduğunu ileri sürer.",
+      "scopeTr": "Anlatıcının hükmü değildir; konuşanların kesin kimliği açık.",
+      "predicate": {
+        "id": "s012_95_accuse",
+        "labelTr": "Ya‘kūb'un muhatapları onun eski yanılgısı içinde olduğunu ileri sürer."
+      },
+      "speaker": {
+        "id": "jacob_interlocutors_12_95",
+        "labelTr": "Ya‘kūb’un muhatapları (kimlik açık)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_accusation",
+      "contextVerseIds": [
+        "12:94"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-96-restore",
+      "verseId": "12:96",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "فَلَمَّآ أَن جَآءَ ٱلْبَشِيرُ أَلْقَىٰهُ عَلَىٰ وَجْهِهِۦ فَٱرْتَدَّ بَصِيرًا",
+      "statementTr": "Müjdeci gelip gömleği Ya‘kūb'un yüzüne koyunca Ya‘kūb yeniden görür olur.",
+      "scopeTr": "Zaman sırası korunur; genel nedensel tedavi çıkarılmaz.",
+      "predicate": {
+        "id": "s012_96_restore",
+        "labelTr": "Müjdeci gelip gömleği Ya‘kūb'un yüzüne koyunca Ya‘kūb yeniden görür olur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:95"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-96-knowledge",
+      "verseId": "12:96",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s012-c-brothers-return"
+      ],
+      "patternAr": "أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+      "statementTr": "Ya‘kūb Allah'tan onların bilmediğini bildiğine dair önceki sözünü hatırlatır.",
+      "scopeTr": "Sınırsız gayb bilgisi değildir.",
+      "predicate": {
+        "id": "s012_96_knowledge",
+        "labelTr": "Ya‘kūb Allah'tan onların bilmediğini bildiğine dair önceki sözünü hatırlatır."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "12:95"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-97-request",
+      "verseId": "12:97",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "يَٰٓأَبَانَا ٱسْتَغْفِرْ لَنَا ذُنُوبَنَآ",
+      "statementTr": "Oğullar babalarından günahları için bağışlanma dilemesini ister.",
+      "scopeTr": "Babadan dua talebi.",
+      "predicate": {
+        "id": "s012_97_request",
+        "labelTr": "Oğullar babalarından günahları için bağışlanma dilemesini ister."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "contextVerseIds": [
+        "12:96"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-97-admit",
+      "verseId": "12:97",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "nar-yusuf-trials"
+      ],
+      "patternAr": "إِنَّا كُنَّا خَٰطِـِٔينَ",
+      "statementTr": "Oğullar hatalı olduklarını kabul eder.",
+      "scopeTr": "Babaya yöneltilen itiraf; 91'deki kardeşe yönelik sözden ayrıdır.",
+      "predicate": {
+        "id": "s012_97_admit",
+        "labelTr": "Oğullar hatalı olduklarını kabul eder."
+      },
+      "speaker": {
+        "id": "joseph_brothers",
+        "labelTr": "Yûsuf’un kardeşleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:96"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-98-promise",
+      "verseId": "12:98",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "سَوْفَ أَسْتَغْفِرُ لَكُمْ رَبِّىٓ",
+      "statementTr": "Ya‘kūb onlar için Rabbinden bağışlanma dileyeceğini söyler.",
+      "scopeTr": "Duanın kesin vakti belirtilmez; bağışlanmanın gerçekleştiği beyanı değildir.",
+      "predicate": {
+        "id": "s012_98_promise",
+        "labelTr": "Ya‘kūb onlar için Rabbinden bağışlanma dileyeceğini söyler."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prediction",
+      "contextVerseIds": [
+        "12:97"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-98-mercy",
+      "verseId": "12:98",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+      "statementTr": "Ya‘kūb Allah'ın bağışlayıcı ve merhametli olduğunu bildirir.",
+      "scopeTr": "Dua vaadine eşlik eder.",
+      "predicate": {
+        "id": "s012_98_mercy",
+        "labelTr": "Ya‘kūb Allah'ın bağışlayıcı ve merhametli olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "jacob",
+        "labelTr": "Ya‘kūb",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:97"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=96&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-99-parents",
+      "verseId": "12:99",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "ءَاوَىٰٓ إِلَيْهِ أَبَوَيْهِ",
+      "statementTr": "Yûsuf anne babasını yanına alır.",
+      "scopeTr": "Anne-baba göndergesinin ayrıntısı açık.",
+      "predicate": {
+        "id": "s012_99_parents",
+        "labelTr": "Yûsuf anne babasını yanına alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:98"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-99-safety",
+      "verseId": "12:99",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "ٱدْخُلُوا۟ مِصْرَ إِن شَآءَ ٱللَّهُ ءَامِنِينَ",
+      "statementTr": "Yûsuf Allah dilerse güven içinde Mısır'a girmelerini söyler.",
+      "scopeTr": "İlâhî dileme kaydı taşır.",
+      "predicate": {
+        "id": "s012_99_safety",
+        "labelTr": "Yûsuf Allah dilerse güven içinde Mısır'a girmelerini söyler."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "12:98"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "12:99",
+          "patternAr": "إِن شَآءَ ٱللَّهُ",
+          "labelTr": "Allah dilerse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-100-raise",
+      "verseId": "12:100",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَرَفَعَ أَبَوَيْهِ عَلَى ٱلْعَرْشِ",
+      "statementTr": "Yûsuf anne babasını taht üzerine çıkarır.",
+      "scopeTr": "Karşılama sahnesi.",
+      "predicate": {
+        "id": "s012_100_raise",
+        "labelTr": "Yûsuf anne babasını taht üzerine çıkarır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:99"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-100-prostrate",
+      "verseId": "12:100",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "nar-yusuf-dreams"
+      ],
+      "patternAr": "وَخَرُّوا۟ لَهُۥ سُجَّدًا",
+      "statementTr": "Aile fertlerinin Yûsuf ile ilgili secdeye kapanma sahnesi anlatılır.",
+      "scopeTr": "Saygı selâmı veya Allah'a şükür yorumları ayrı; güncel ibadet hükmü çıkarılmaz.",
+      "predicate": {
+        "id": "s012_100_prostrate",
+        "labelTr": "Aile fertlerinin Yûsuf ile ilgili secdeye kapanma sahnesi anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:99"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-100-prison",
+      "verseId": "12:100",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَقَدْ أَحْسَنَ بِىٓ إِذْ أَخْرَجَنِى مِنَ ٱلسِّجْنِ",
+      "statementTr": "Yûsuf hapisten çıkarılmasını Rabbinin kendisine iyiliği olarak anar.",
+      "scopeTr": "Belirli lütuf ve şükür.",
+      "predicate": {
+        "id": "s012_100_prison",
+        "labelTr": "Yûsuf hapisten çıkarılmasını Rabbinin kendisine iyiliği olarak anar."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:99"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-100-reunion",
+      "verseId": "12:100",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَجَآءَ بِكُم مِّنَ ٱلْبَدْوِ مِنۢ بَعْدِ أَن نَّزَغَ ٱلشَّيْطَٰنُ بَيْنِى وَبَيْنَ إِخْوَتِىٓ",
+      "statementTr": "Yûsuf şeytan aralarını bozduktan sonra ailesinin kırdan getirilmesini Rabbinin lütfu olarak anar.",
+      "scopeTr": "Önceki sorumluluk itirafları kaldırılmaz.",
+      "predicate": {
+        "id": "s012_100_reunion",
+        "labelTr": "Yûsuf şeytan aralarını bozduktan sonra ailesinin kırdan getirilmesini Rabbinin lütfu olarak anar."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:99"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-100-gentle",
+      "verseId": "12:100",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "إِنَّ رَبِّى لَطِيفٌ لِّمَا يَشَآءُ",
+      "statementTr": "Yûsuf Rabbinin dilediği hususta latîf olduğunu bildirir.",
+      "scopeTr": "İlâhî lütuf ve irade.",
+      "predicate": {
+        "id": "s012_100_gentle",
+        "labelTr": "Yûsuf Rabbinin dilediği hususta latîf olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:99"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-100-wise",
+      "verseId": "12:100",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "إِنَّهُۥ هُوَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+      "statementTr": "Yûsuf Rabbinin bilen ve hikmet sahibi olduğunu bildirir.",
+      "scopeTr": "Şükür kapanışı.",
+      "predicate": {
+        "id": "s012_100_wise",
+        "labelTr": "Yûsuf Rabbinin bilen ve hikmet sahibi olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:99"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1696/100-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-101-creator",
+      "verseId": "12:101",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "statementTr": "Yûsuf Allah'a göklerin ve yerin yaratıcısı olarak yönelir.",
+      "scopeTr": "Dua hitabı.",
+      "predicate": {
+        "id": "s012_101_creator",
+        "labelTr": "Yûsuf Allah'a göklerin ve yerin yaratıcısı olarak yönelir."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "invocation",
+      "contextVerseIds": [
+        "12:100"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-101-guardian",
+      "verseId": "12:101",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+      "statementTr": "Yûsuf dünya ve âhirette velisinin Allah olduğunu söyler.",
+      "scopeTr": "Dua içinde bağlılık.",
+      "predicate": {
+        "id": "s012_101_guardian",
+        "labelTr": "Yûsuf dünya ve âhirette velisinin Allah olduğunu söyler."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "12:100"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-101-death",
+      "verseId": "12:101",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "تَوَفَّنِى مُسْلِمًا",
+      "statementTr": "Yûsuf Müslüman olarak vefat ettirilmesini diler.",
+      "scopeTr": "Hemen ölme talebi olarak kesinleştirilmez.",
+      "predicate": {
+        "id": "s012_101_death",
+        "labelTr": "Yûsuf Müslüman olarak vefat ettirilmesini diler."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "prayer",
+      "contextVerseIds": [
+        "12:100"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-101-righteous",
+      "verseId": "12:101",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ",
+      "statementTr": "Yûsuf salihler arasına katılmayı diler.",
+      "scopeTr": "Sonucun gerçekleştiğini bildirmez.",
+      "predicate": {
+        "id": "s012_101_righteous",
+        "labelTr": "Yûsuf salihler arasına katılmayı diler."
+      },
+      "speaker": {
+        "id": "joseph",
+        "labelTr": "Yûsuf",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "prayer",
+      "contextVerseIds": [
+        "12:100"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-102-revelation",
+      "verseId": "12:102",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "ذَٰلِكَ مِنْ أَنۢبَآءِ ٱلْغَيْبِ نُوحِيهِ إِلَيْكَ",
+      "statementTr": "Anlatılan gayb haberinin Peygambere vahyedildiği bildirilir.",
+      "scopeTr": "Gönderge Yûsuf kıssası.",
+      "predicate": {
+        "id": "s012_102_revelation",
+        "labelTr": "Anlatılan gayb haberinin Peygambere vahyedildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:101"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-102-absence",
+      "verseId": "12:102",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "وَمَا كُنتَ لَدَيْهِمْ إِذْ أَجْمَعُوٓا۟ أَمْرَهُمْ وَهُمْ يَمْكُرُونَ",
+      "statementTr": "Peygamberin kardeşler planlarını kararlaştırıp tuzak kurarken yanlarında olmadığı bildirilir.",
+      "scopeTr": "Belirli olayın şahidi olmama.",
+      "predicate": {
+        "id": "s012_102_absence",
+        "labelTr": "Peygamberin kardeşler planlarını kararlaştırıp tuzak kurarken yanlarında olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:101"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-103-majority",
+      "verseId": "12:103",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَمَآ أَكْثَرُ ٱلنَّاسِ وَلَوْ حَرَصْتَ بِمُؤْمِنِينَ",
+      "statementTr": "Peygamber çok istese bile insanların çoğunun iman etmeyeceği bildirilir.",
+      "scopeTr": "Çoğunluk herkes değildir.",
+      "predicate": {
+        "id": "s012_103_majority",
+        "labelTr": "Peygamber çok istese bile insanların çoğunun iman etmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "12:102"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-104-fee",
+      "verseId": "12:104",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَمَا تَسْـَٔلُهُمْ عَلَيْهِ مِنْ أَجْرٍ",
+      "statementTr": "Peygamberin bu tebliğ karşılığında ücret istemediği bildirilir.",
+      "scopeTr": "Genel meslek geliri hükmü değildir.",
+      "predicate": {
+        "id": "s012_104_fee",
+        "labelTr": "Peygamberin bu tebliğ karşılığında ücret istemediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:103"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=111&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-104-reminder",
+      "verseId": "12:104",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ",
+      "statementTr": "Bunun âlemlere yönelik öğüt olduğu hasırla bildirilir.",
+      "scopeTr": "Gönderge Kur’an/vahiy.",
+      "predicate": {
+        "id": "s012_104_reminder",
+        "labelTr": "Bunun âlemlere yönelik öğüt olduğu hasırla bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "12:103"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=111&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-105-signs",
+      "verseId": "12:105",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَكَأَيِّن مِّنْ ءَايَةٍ فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ يَمُرُّونَ عَلَيْهَا وَهُمْ عَنْهَا مُعْرِضُونَ",
+      "statementTr": "İnsanların göklerde ve yerdeki nice delilin yanından yüz çevirerek geçtikleri bildirilir.",
+      "scopeTr": "Görme ve ibret alma ayrıdır.",
+      "predicate": {
+        "id": "s012_105_signs",
+        "labelTr": "İnsanların göklerde ve yerdeki nice delilin yanından yüz çevirerek geçtikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:104"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=111&mode=tefsir&sure=12",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Y%C3%BBsuf-S%C3%BCresi-12/ayet-104/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-106-association",
+      "verseId": "12:106",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَمَا يُؤْمِنُ أَكْثَرُهُم بِٱللَّهِ إِلَّا وَهُم مُّشْرِكُونَ",
+      "statementTr": "Muhatapların çoğunun Allah'a iman ettikleri halde ortak koştukları bildirilir.",
+      "scopeTr": "Bireye tekfir hükmü çıkarılmaz.",
+      "predicate": {
+        "id": "s012_106_association",
+        "labelTr": "Muhatapların çoğunun Allah'a iman ettikleri halde ortak koştukları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "12:105"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=111&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-107-punishment",
+      "verseId": "12:107",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَفَأَمِنُوٓا۟ أَن تَأْتِيَهُمْ غَٰشِيَةٌ مِّنْ عَذَابِ ٱللَّهِ أَوْ تَأْتِيَهُمُ ٱلسَّاعَةُ بَغْتَةً وَهُمْ لَا يَشْعُرُونَ",
+      "statementTr": "Kuşatıcı azap veya farkında değilken ansızın kıyamet gelmesinden emin olup olmadıkları sorulur.",
+      "scopeTr": "İki ihtimal ayrı; tarih tayin edilmez.",
+      "predicate": {
+        "id": "s012_107_punishment",
+        "labelTr": "Kuşatıcı azap veya farkında değilken ansızın kıyamet gelmesinden emin olup olmadıkları sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "12:106"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=111&mode=tefsir&sure=12"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-108-way",
+      "verseId": "12:108",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "قُلْ هَٰذِهِۦ سَبِيلِىٓ",
+      "statementTr": "Peygambere bu yolun kendi yolu olduğunu söylemesi emredilir.",
+      "scopeTr": "Emir ilâhî; içerik Peygamberin beyanı.",
+      "predicate": {
+        "id": "s012_108_way",
+        "labelTr": "Peygambere bu yolun kendi yolu olduğunu söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "contextVerseIds": [
+        "12:107"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1704/108-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-108-insight",
+      "verseId": "12:108",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَدْعُوٓا۟ إِلَى ٱللَّهِ عَلَىٰ بَصِيرَةٍ أَنَا۠ وَمَنِ ٱتَّبَعَنِى",
+      "statementTr": "Peygamberin ve kendisine uyanların basîret üzere Allah'a davet ettiği bildirilir.",
+      "scopeTr": "Takipçilere eşit bilgi düzeyi yüklenmez.",
+      "predicate": {
+        "id": "s012_108_insight",
+        "labelTr": "Peygamberin ve kendisine uyanların basîret üzere Allah'a davet ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "contextVerseIds": [
+        "12:107"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1704/108-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-108-transcendence",
+      "verseId": "12:108",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَسُبْحَٰنَ ٱللَّهِ",
+      "statementTr": "Peygamberin Allah'ı tenzih etmesi istenir.",
+      "scopeTr": "Davetin tevhid boyutu.",
+      "predicate": {
+        "id": "s012_108_transcendence",
+        "labelTr": "Peygamberin Allah'ı tenzih etmesi istenir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "contextVerseIds": [
+        "12:107"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1704/108-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-108-no-shirk",
+      "verseId": "12:108",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
+      "statementTr": "Peygamber müşriklerden olmadığını beyan etmekle emrolunur.",
+      "scopeTr": "Kendi beyanı; başkalarına otomatik hüküm değil.",
+      "predicate": {
+        "id": "s012_108_no_shirk",
+        "labelTr": "Peygamber müşriklerden olmadığını beyan etmekle emrolunur."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "commanded_assertion",
+      "contextVerseIds": [
+        "12:107"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1704/108-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-109-messengers",
+      "verseId": "12:109",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِم مِّنْ أَهْلِ ٱلْقُرَىٰٓ",
+      "statementTr": "Önceki elçilerin yerleşim halkından kendilerine vahyedilen ricâl olduğu bildirilir.",
+      "scopeTr": "Ricâl ve ehli'l-kurâ alternatif yorumları açık.",
+      "predicate": {
+        "id": "s012_109_messengers",
+        "labelTr": "Önceki elçilerin yerleşim halkından kendilerine vahyedilen ricâl olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "qualified_assertion",
+      "contextVerseIds": [
+        "12:108"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1705/109-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-109-observe",
+      "verseId": "12:109",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبْلِهِمْ",
+      "statementTr": "Muhataplara yeryüzünde dolaşıp öncekilerin akıbetini inceleyip incelemedikleri sorulur.",
+      "scopeTr": "Her yıkıntıya belirli ilâhî ceza atfedilmez.",
+      "predicate": {
+        "id": "s012_109_observe",
+        "labelTr": "Muhataplara yeryüzünde dolaşıp öncekilerin akıbetini inceleyip incelemedikleri sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "12:108"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1705/109-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-109-afterlife",
+      "verseId": "12:109",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s011-b-noah-call-flood"
+      ],
+      "patternAr": "وَلَدَارُ ٱلْـَٔاخِرَةِ خَيْرٌ لِّلَّذِينَ ٱتَّقَوْا۟",
+      "statementTr": "Âhiret yurdunun takvâ sahipleri için daha iyi olduğu bildirilir.",
+      "scopeTr": "Dünya hayatını terk emri değildir.",
+      "predicate": {
+        "id": "s012_109_afterlife",
+        "labelTr": "Âhiret yurdunun takvâ sahipleri için daha iyi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:108"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1705/109-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-109-reason",
+      "verseId": "12:109",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "أَفَلَا تَعْقِلُونَ",
+      "statementTr": "Muhataplar akıllarını kullanmaya çağrılır.",
+      "scopeTr": "Önceki akıbet ve âhiret karşılaştırması bağlamı.",
+      "predicate": {
+        "id": "s012_109_reason",
+        "labelTr": "Muhataplar akıllarını kullanmaya çağrılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "12:108"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1705/109-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-110-help",
+      "verseId": "12:110",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "حَتَّىٰٓ إِذَا ٱسْتَيْـَٔسَ ٱلرُّسُلُ وَظَنُّوٓا۟ أَنَّهُمْ قَدْ كُذِبُوا۟ جَآءَهُمْ نَصْرُنَا",
+      "statementTr": "Elçilerin ümit kesme ve yalanlanma zannı ile anlatılan aşamasında ilâhî yardımın geldiği bildirilir.",
+      "scopeTr": "Zamir, kıraat ve ümit kesilen şey açık; Allah'ın vaadinden ümitsizlik kesinleştirilmez.",
+      "predicate": {
+        "id": "s012_110_help",
+        "labelTr": "Elçilerin ümit kesme ve yalanlanma zannı ile anlatılan aşamasında ilâhî yardımın geldiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "12:109"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1706/110-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-110-rescue",
+      "verseId": "12:110",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "فَنُجِّىَ مَن نَّشَآءُ",
+      "statementTr": "Allah'ın dilediğinin kurtarıldığı bildirilir.",
+      "scopeTr": "Kişi listesi verilmez.",
+      "predicate": {
+        "id": "s012_110_rescue",
+        "labelTr": "Allah'ın dilediğinin kurtarıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:109"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1706/110-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-110-punishment",
+      "verseId": "12:110",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَلَا يُرَدُّ بَأْسُنَا عَنِ ٱلْقَوْمِ ٱلْمُجْرِمِينَ",
+      "statementTr": "Suçlu kavimden ilâhî azabın geri çevrilmeyeceği bildirilir.",
+      "scopeTr": "İnsan eliyle ceza yetkisi değildir.",
+      "predicate": {
+        "id": "s012_110_punishment",
+        "labelTr": "Suçlu kavimden ilâhî azabın geri çevrilmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:109"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1706/110-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-111-lesson",
+      "verseId": "12:111",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s012-a-revelation-trial"
+      ],
+      "patternAr": "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌ لِّأُو۟لِى ٱلْأَلْبَٰبِ",
+      "statementTr": "Kıssalarda akıl sahipleri için ibret bulunduğu bildirilir.",
+      "scopeTr": "Yûsuf ailesi veya genel peygamberlere gönderge açık.",
+      "predicate": {
+        "id": "s012_111_lesson",
+        "labelTr": "Kıssalarda akıl sahipleri için ibret bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:110"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1707/111-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-111-not-invented",
+      "verseId": "12:111",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "مَا كَانَ حَدِيثًا يُفْتَرَىٰ",
+      "statementTr": "Anlatılanın uydurulan bir söz olmadığı bildirilir.",
+      "scopeTr": "Kıssa/vahiy bağlamı.",
+      "predicate": {
+        "id": "s012_111_not_invented",
+        "labelTr": "Anlatılanın uydurulan bir söz olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:110"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1707/111-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-111-confirm",
+      "verseId": "12:111",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَلَٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ",
+      "statementTr": "Önündeki vahyi tasdik etme niteliği bildirilir.",
+      "scopeTr": "Önceki ilâhî kitaplar yorumu; tüm tarihsel nüsha ayrıntılarına taşınmaz.",
+      "predicate": {
+        "id": "s012_111_confirm",
+        "labelTr": "Önündeki vahyi tasdik etme niteliği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:110"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1707/111-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-111-detail",
+      "verseId": "12:111",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَتَفْصِيلَ كُلِّ شَىْءٍ",
+      "statementTr": "Her şeyin ayrıntılandırılması niteliği bildirilir.",
+      "scopeTr": "Kur’an Yolu dinî ve ahlâkî ihtiyaçlarla yorumlar; teknik ansiklopedi iddiası değildir.",
+      "predicate": {
+        "id": "s012_111_detail",
+        "labelTr": "Her şeyin ayrıntılandırılması niteliği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:110"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1707/111-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s012-111-guidance",
+      "verseId": "12:111",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "patternAr": "وَهُدًى وَرَحْمَةً لِّقَوْمٍ يُؤْمِنُونَ",
+      "statementTr": "İman eden topluluk için hidayet ve rahmet olduğu bildirilir.",
+      "scopeTr": "104'teki genel hitabı iptal etmez.",
+      "predicate": {
+        "id": "s012_111_guidance",
+        "labelTr": "İman eden topluluk için hidayet ve rahmet olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "12:110"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBsuf-suresi/1707/111-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s012-d-r-1",
+      "from": "s012-88-distress",
+      "to": "s012-89-question",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Erzak sıkıntısıyla başvuru geçmişteki davranışlara yönelik soruyla birlikte okunur.",
+      "contributionTr": "İhtiyaç ve ahlâkî hesaplaşma ayrılır.",
+      "differenceTr": "88 başvuru; 89 soru.",
+      "scopeTr": "Sıkıntı otomatik ceza olarak kodlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-2",
+      "from": "s012-90-recognition",
+      "to": "s012-91-preference",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Kimlik sorusundan üstünlüğü kabul eden söze geçilir.",
+      "contributionTr": "Tanıma ile ahlâkî kabul ayrılır.",
+      "differenceTr": "90 soru; 91 yeminli beyan.",
+      "scopeTr": "Tanıma tek başına tövbe değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-3",
+      "from": "nar-12-91-brothers-admit",
+      "to": "s012-97-admit",
+      "type": "complemented_by",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "Kardeşler Yûsuf'a ve babalarına karşı hatalarını ayrı ayrı kabul ederler.",
+      "contributionTr": "İtirafın farklı muhatapları görünür.",
+      "differenceTr": "91 kardeşe; 97 babaya.",
+      "scopeTr": "Otomatik bağışlanma sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-4",
+      "from": "s012-93-sight",
+      "to": "s012-96-restore",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Görme hakkındaki haber sonraki olayda gerçekleşir.",
+      "contributionTr": "Haber ile anlatılan sonuç ayrılır.",
+      "differenceTr": "93 gelecek; 96 olay.",
+      "scopeTr": "Genel göz tedavisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-5",
+      "from": "s012-94-scent",
+      "to": "s012-95-accuse",
+      "type": "contrasted_with",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Ya‘kūb'un koku beyanına muhatapları yanılgı isnadıyla karşılık verir.",
+      "contributionTr": "Kişinin beyanı ile başkalarının değerlendirmesi ayrılır.",
+      "differenceTr": "94 Ya‘kūb; 95 muhataplar.",
+      "scopeTr": "İsnat anlatıcının onayı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-6",
+      "from": "s012-86-knowledge",
+      "to": "s012-96-knowledge",
+      "type": "reformulated_by",
+      "familyId": "s012-c-brothers-return",
+      "bridgeTr": "Ya‘kūb önceki bilgi beyanını müjde geldikten sonra hatırlatır.",
+      "contributionTr": "Sözün iki anlatı aşaması görünür.",
+      "differenceTr": "86 keder içindeki beyan; 96 müjde sonrası hatırlatma.",
+      "scopeTr": "Sınırsız gayb bilgisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-7",
+      "from": "s012-97-request",
+      "to": "s012-98-promise",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Dua talebine Ya‘kūb dua edeceğini söyleyerek cevap verir.",
+      "contributionTr": "Talep ile dua vaadi ayrılır.",
+      "differenceTr": "97 oğullar; 98 baba.",
+      "scopeTr": "Dua vakti veya bağışlanma sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-8",
+      "from": "s012-93-family",
+      "to": "s012-99-parents",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Aileyi getirme isteği anne babanın kavuşmasıyla okunur.",
+      "contributionTr": "Davet ve karşılama sahnesi ayrılır.",
+      "differenceTr": "93 çağrı; 99 olay.",
+      "scopeTr": "Göçün sayısal ayrıntıları belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-9",
+      "from": "nar-12-4-dream",
+      "to": "s012-100-prostrate",
+      "type": "complemented_by",
+      "familyId": "nar-yusuf-dreams",
+      "bridgeTr": "Rüyadaki secde sahnesi gerçekleşen kavuşmadaki secdeyle karşılaştırılır.",
+      "contributionTr": "Rüya imgesi ile olayın karşılığı görünür.",
+      "differenceTr": "4 rüya; 100 olay ve iki yorum.",
+      "scopeTr": "Kanonik rüya yorumlama bağı tekrar edilmez; secdenin ibadet olduğu kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-10",
+      "from": "s012-100-reunion",
+      "to": "s012-101-guardian",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Kavuşmayı lütuf olarak anma, dünya ve âhiret velisinin Allah olduğu duasıyla okunur.",
+      "contributionTr": "Geçmiş nimet ve sürekli bağlılık ayrılır.",
+      "differenceTr": "100 olay; 101 dua.",
+      "scopeTr": "Her kayıp aynı şekilde sonuçlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-11",
+      "from": "s012-102-revelation",
+      "to": "s011-49-revelation",
+      "type": "reformulated_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Nûh ve Yûsuf kıssalarının sonunda gayb haberinin vahyedildiği açıklanır.",
+      "contributionTr": "Farklı kıssaların ortak vahiy kaynağı görünür.",
+      "differenceTr": "Hûd 49 Nûh; Yûsuf 102 Yûsuf.",
+      "scopeTr": "Kıssaların içeriği özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-12",
+      "from": "s012-102-absence",
+      "to": "s012-3-previous",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Önceki habersizlik ile olay sırasında hazır olmama birlikte okunur.",
+      "contributionTr": "Vahiy öncesi bilgi ve doğrudan şahitlik ayrılır.",
+      "differenceTr": "3 giriş; 102 belirli plan.",
+      "scopeTr": "Tüm tarih bilgisi reddedilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-13",
+      "from": "s012-104-fee",
+      "to": "s011-29-no-fee",
+      "type": "reformulated_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "İki peygamberin davet karşılığında maddî ücret istememeleri karşılaştırılır.",
+      "contributionTr": "Davetin maddî talep olmaması görünür.",
+      "differenceTr": "11:29 Nûh'un sözü; 12:104 ilâhî hitap.",
+      "scopeTr": "Genel meslek ücreti hükmü değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-14",
+      "from": "s012-103-majority",
+      "to": "s012-108-insight",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "İman sonucunun istekle garanti edilmemesi basîretli davetle birlikte okunur.",
+      "contributionTr": "Davet eylemi ve kabul sonucu ayrılır.",
+      "differenceTr": "103 çoğunluk; 108 davet niteliği.",
+      "scopeTr": "Davet gereksiz sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-15",
+      "from": "s012-106-association",
+      "to": "s012-108-no-shirk",
+      "type": "contrasted_with",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Ortak koşarak iman etme, Peygamberin müşriklerden olmadığı beyanıyla karşılaştırılır.",
+      "contributionTr": "Allah'ı kabul ve tevhid ayrımı görünür.",
+      "differenceTr": "106 çoğunluk; 108 şahsî beyan.",
+      "scopeTr": "Bireye tekfir hükmü verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-16",
+      "from": "s012-105-signs",
+      "to": "s012-109-observe",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Tabiî delillerden yüz çevirme tarihsel akıbeti inceleme çağrısıyla okunur.",
+      "contributionTr": "Tabiî işaret ve tarihsel ibret ayrılır.",
+      "differenceTr": "105 betimleme; 109 soru.",
+      "scopeTr": "Her doğal olay ceza değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-17",
+      "from": "s012-90-patience",
+      "to": "s011-49-outcome",
+      "type": "complemented_by",
+      "familyId": "s011-b-noah-call-flood",
+      "bridgeTr": "Takvâ ve sabırla karşılığın zayi olmaması, akıbetin takvâ sahiplerine ait olmasıyla okunur.",
+      "contributionTr": "Karşılık ve iyi akıbetin ahlâkî yönü görünür.",
+      "differenceTr": "12:90 şartlı söz; 11:49 ilâhî hitap.",
+      "scopeTr": "Dünyevî başarı süresi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-18",
+      "from": "s012-110-help",
+      "to": "s012-111-lesson",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Elçilere yardımın gelişi kıssalardan ibret bildirimiyle okunur.",
+      "contributionTr": "Anlatı örüntüsü ve okuma amacı ayrılır.",
+      "differenceTr": "110 olay örüntüsü; 111 ibret.",
+      "scopeTr": "Her kişiye aynı yardım şekli vaat edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-19",
+      "from": "s012-111-lesson",
+      "to": "s012-7-signs",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Kapanıştaki ibret girişteki Yûsuf ve kardeşlerindeki işaretlerle okunur.",
+      "contributionTr": "Giriş ve kapanışın okuma amacı görünür.",
+      "differenceTr": "7 soranlar; 111 akıl sahipleri ve daha geniş gönderge ihtimali.",
+      "scopeTr": "Kaynak atfı sicile yazılana kadar editoryal statüde.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s012-d-r-20",
+      "from": "s012-104-reminder",
+      "to": "s012-111-guidance",
+      "type": "complemented_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "Âlemlere yönelik öğüt, iman edenlere hidayet ve rahmet niteliğiyle okunur.",
+      "contributionTr": "Genel hitap ve belirli faydalanma ayrılır.",
+      "differenceTr": "104 âlemler; 111 iman edenler.",
+      "scopeTr": "İki kapsam özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "12:93",
+      "toVerse": "12:96",
+      "reasonTr": "Gömlek ve görme olayından bütün göz hastalıkları için tedavi çıkarılmaz."
+    },
+    {
+      "fromVerse": "12:100",
+      "toVerse": "12:108",
+      "reasonTr": "Secde sahnesi genel ibadet ruhsatı veya şirk hükmü değildir."
+    },
+    {
+      "fromVerse": "12:103",
+      "toVerse": "12:106",
+      "reasonTr": "İki çoğunluk ifadesinden her bireyin inancına hüküm çıkarılmaz."
+    }
+  ]
+}
