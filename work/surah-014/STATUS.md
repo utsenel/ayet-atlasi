@@ -1,14 +1,14 @@
-# İbrâhim 14:1–23 · ilk editoryal inceleme
+# İbrâhim 14:24–52 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD 90cd9abc3cfbc2792dfd615f004000e4d613e3cb; Ra‘d düzeltmesinin CI 49061914190 test, build, Worker ve progress adımları başarılı görüldü. 23 ayet, 69 yeni önerme, 18 anlam bağı, 8 analitik bağ; 14:7 için nar-14-7-increase yeniden kullanıldı. Etkin review üzerinden 1773/6236; İbrâhim 23/52. Tümü partial. 98 yerel JS ibare ön kontrolü (mevcut sûre metninde); çapraz sûre uçları kayıtlı önermelerden alındı. Derlenmiş manifest elle değiştirilmedi. Yerel Git DNS erişimi yok; yeni CI bekleniyor.
+13 Aralık 2026. Başlangıç HEAD 96cfbfe09620e6723db6ce9afecf501bcd14f965; önceki CI 49062307162 başarılı. 29 ayet, 73 yeni önerme, 24 anlam bağı, 7 analitik bağ. İbrâhim 52/52 ilk tur; toplam etkin inceleme 1802/6236. 29 ayetin tamamı partial. Önceki kanonik Bakara 2:126, Tevbe 9:114 ve İbrâhim 14:2 uçları kullanıldı. Mevcut sûre çalışma verisi, narratives ve ilgili paketler tarandı; tüm etkin paketlerde geniş kanonik tarama açık. Özgün ibareler ve facet'ler tekil tam eşleşmeyle denetlendi. Yerel npm çalıştırılmadı; yeni CI bekleniyor. Derlenmiş manifest elle değiştirilmedi.
 
 ## Erişilen kaynaklar
-- 14:10, 14:11, 14:12 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri — Kur’an Yolu III, 308: elçilerin insan olmasının göreve engel olmadığı, mucizenin ilâhî izne bağlı olduğu ve tevekkülün Allah’a yöneltildiği açıklanır.
-- 14:13, 14:14 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1763/13-14-ayet-tefsiri — Kur’an Yolu III, 309–310: sürgün tehdidi karşısındaki vaat açıklanır; 14’te makam için hesap huzuru, gözetim ve azap yorumları ile vaadin genel veya özel olabileceği belirtilir.
-- 14:19, 14:20 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1769/19-20-ayet-tefsiri — Kur’an Yolu III, 313: yaratma ve toplulukları değiştirme kudreti, bunu uzak gören inkârcılara cevap olarak okunur.
-- 14:22 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri — Kur’an Yolu III, 314–315: şeytanın zorlayıcı gücünün bulunmaması, telkin ve muhatabın kabulü ayrılır; ortak koşmayı reddetmesi açıklanır.
+- 14:24, 14:25 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1774/24-25-ayet-tefsiri — Güzel söz için tevhid, sağlam inanç ve başka yorumlar aktarılır; ağacın meyvesi, imanın davranıştaki yararıyla açıklanır.
+- 14:27 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1777/27-ayet-tefsiri — Sağlam söz önceki güzel sözle tevhid/şehâdet kapsamında açıklanır. Buhârî atfının aslı bu turda okunmadı.
+- 14:35, 14:37, 14:39, 14:41 — https://kuran.diyanet.gov.tr/kuran?ayet=35&mode=tefsir&sure=14 — Kur’an Yolu III, 321–322: güvenli belde duası Bakara 2:126 ile okunur; 37'de insanların bir kısmı yorumu, 39'da yaşlılıkta çocuk nimeti ve 41 için Tevbe 9:114 göndermesi görülür.
+- 14:42, 14:43 — https://kuran.diyanet.gov.tr/kuran?ayet=48&mode=tefsir&sure=14 — İndeksli 42–43 açıklamasında mühlet, zulme rıza veya habersizlik değildir; müşrikler dışındaki zalimleri de kapsayabilen uyarı ve mazlumlar için teselli yorumu aktarılır.
 
-1–2, 4, 5–6, 7–8 ve 9 için doğrudan portal gövdesi erişilemedi; 5–6 ve 9 indeksli sonuçları tam tefsir olarak sayılmadı. 10–12 ve 22 indeksli birincil sayfa metinleri okundu. Kaynak atıf sicili değiştirilmedi; tüm anlam bağları editorial_reasoned. Kanonik tarama 22 etkin anlam paketi ve mevcut sûre çalışma verisiyle sınırlıdır. Bağımsız uzman onayı yok; yetkili Sites yayın aracı bulunmadı, canlı Site güncellenmedi. 9, 12 ve 22 söyleyen sınırları, 15 öznesi ve 14 vaat kapsamı açık kalır.
+Yalnız gerçekten görülen indeksli açıklamalar kaynak kontrolü olarak kaydedildi. 27'de 24'e, 35'te 2:126'ya ve 41'de 9:114'e açık göndermeler görüldü; sicil ayrıca doğrulanmadığı için bağlar editorial_reasoned. İkinci editoryal geçişte temsil/gerçek yargı, dua/gerçekleşme, 36 şartları, 41 ebeveyn kapsamı, 44 aktarılan talep ve 46 kıraat belirsizliği ayrıldı. Aynı ayet anlam bağı üretilmedi. Açık tefsir ve kapsam kuyruğu korunur; uzman onayı yok. Canlı Site yayın aracı yok; güncellenmedi. Android planı korundu.
 
 ## Sıradaki iş
-Yeni CI sonucunu kontrol et; hata varsa düzelt. İbrâhim 24. ayetten itibaren güzel söz temsili ve sonraki pasajları incele. Açık kapsam kuyruğu korunur.
+CI sonucunu kontrol et, hata varsa düzelt. Hicr 1. ayetten itibaren ilerle; ilk tur bitiminde açık kapsam kuyruğuna dön.
