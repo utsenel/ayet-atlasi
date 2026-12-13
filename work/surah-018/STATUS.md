@@ -1,3 +1,19 @@
+# Kehf 18:60–82 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD 50c7715b8132148482679851e6f44c4af92a55b7. Önceki CI 49135363014 aynı ayet uçları nedeniyle başarısız; beş kenar kaldırıldı, önermeler korundu. Düzeltme CI 49141568024: completed/failure. 37 yeni önerme, 11 kanonik önerme yeniden kullanımı, 16 yeni anlam bağı ve 8 analitik bağ; 78 Arapça ibare eşleşme ön kontrolü. 23 ayet, önceki checkpoint 2199 üzerinden 2222/6236 ilk inceleme; Kehf 82/110. Tümü partial. Tüm etkin paketlerin geniş kanonik taraması açık. Bağımsız uzman onayı yok. Yerel npm ve canlı Site yayın işlemi yapılmadı. Derlenmiş manifest elle değiştirilmedi.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları
+- 18:60, 18:61 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Kehf-S%C3%BCresi-18/ayet-54/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu 60–61 açıklamasında coğrafî yer kesinleşmez; kulun Hızır olarak tanınması geleneksel yorumdur, peygamberliği ihtilaflıdır.
+- 18:62, 18:63, 18:64, 18:65, 18:66, 18:67, 18:68, 18:69 — https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18 — III, 572 ve devamındaki metin: kaya yeri hakkındaki yorumlar ve kula verilen özel bilgi açıklaması; sonraki konuşmalarda bilgi sınırı ve Allah'ın dilemesine bağlı söz.
+- 18:70, 18:71, 18:72, 18:73, 18:74, 18:75, 18:76, 18:77, 18:78 — https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18 — 60–61 tefsirindeki hadis özeti, soru bekleme şartı, üç itiraz, unutma mazereti ve ayrılığı anlatır. Ayet özel açıklamasıyla hadis özeti ayrılır.
+- 18:81, 18:82 — https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18 — İndeksli metin karşılık isteğini, yetimlerin mülkiyetini, olgunluk amacını ve eylemlerin kişisel buyrukla yapılmadığı kaydını aktarır.
+79 ve 80 özel tefsir metni bu turda görülmedi; önceki kanonik kayıtlar korunup yeni kontrol gibi işaretlenmedi. Kaynak atıf sicili değiştirilmedi; yeni anlam ilişkileri editorial_reasoned. 65 kulun kimliği/ilmi, 69 dileme kapsamı, 74 masum can itirazı, 80–81 çoğul zamir ve 82 eylem kaynağı açık kapsamda. 71 soru gerçek amaç değildir; 82 genel şiddet veya zarar yetkisi oluşturmaz.
+
+## Sıradaki iş
+Yeni CI kontrolü ve gerekirse düzeltme; Kehf 83–110. Açık kapsam kuyruğunu koru.
+
+---
+
 # CI düzeltmesi · 13 Aralık 2026
 
 49135363014 pretest hatası: V5 farklı ayet uçları şartı. Aynı ayet içindeki beş bağ (r-15,19,20,27,28) graf kenarından çıkarıldı; önermeler korunuyor. Gerekçeler aşağıda ayet içi editoryal not olarak saklandı. Test sözleşmesi değiştirilmedi. Yeni CI bekleniyor.

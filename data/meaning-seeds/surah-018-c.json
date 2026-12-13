@@ -1,0 +1,1748 @@
+{
+  "metadata": {
+    "id": "surah-018-c",
+    "surahId": 18,
+    "range": [
+      60,
+      82
+    ],
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s018-60-resolve",
+      "verseId": "18:60",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ iki denizin birleştiği yere ulaşıncaya kadar, gerekirse uzun süre yol alacağını bildirir.",
+      "patternAr": "لَآ أَبْرَحُ حَتَّىٰٓ أَبْلُغَ مَجْمَعَ ٱلْبَحْرَيْنِ أَوْ أَمْضِىَ حُقُبًا",
+      "predicate": {
+        "id": "s018_60_resolve",
+        "labelTr": "Mûsâ iki denizin birleştiği yere ulaşıncaya kadar, gerekirse uzun süre yol alacağını bildirir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_intention",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "18:60",
+          "patternAr": "حَتَّىٰٓ أَبْلُغَ مَجْمَعَ ٱلْبَحْرَيْنِ",
+          "labelTr": "Birleşme yerine ulaşıncaya kadar"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu yolculuğa ait kararlılık sözü; denizlerin yeri ve süre kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Kehf-S%C3%BCresi-18/ayet-54/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-61-forget",
+      "verseId": "18:61",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "İki denizin birleşme yerine vardıklarında balıklarını unuttukları anlatılır.",
+      "patternAr": "فَلَمَّا بَلَغَا مَجْمَعَ بَيْنِهِمَا نَسِيَا حُوتَهُمَا",
+      "predicate": {
+        "id": "s018_61_forget",
+        "labelTr": "İki denizin birleşme yerine vardıklarında balıklarını unuttukları anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "conditions": [
+        {
+          "verseId": "18:61",
+          "patternAr": "فَلَمَّا بَلَغَا مَجْمَعَ بَيْنِهِمَا",
+          "labelTr": "İki denizin birleşme yerine varış"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:60"
+      ],
+      "scopeTr": "İkil özne korunur; 63. ayette gencin kendi unutması anlatılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Kehf-S%C3%BCresi-18/ayet-54/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-61-fish-path",
+      "verseId": "18:61",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Balık denizde kendine bir yol tutar.",
+      "patternAr": "فَٱتَّخَذَ سَبِيلَهُۥ فِى ٱلْبَحْرِ سَرَبًا",
+      "predicate": {
+        "id": "s018_61_fish_path",
+        "labelTr": "Balık denizde kendine bir yol tutar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "kahf_journey_fish",
+        "labelTr": "Yolculuktaki balık",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:60"
+      ],
+      "scopeTr": "Bu balığa ait kıssa olayı; oluş biçimi hakkında fiziksel açıklama çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Kehf-S%C3%BCresi-18/ayet-54/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-62-food",
+      "verseId": "18:62",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Buluşma yerini geçince Mûsâ gençten yiyeceklerini getirmesini ister.",
+      "patternAr": "فَلَمَّا جَاوَزَا قَالَ لِفَتَىٰهُ ءَاتِنَا غَدَآءَنَا",
+      "predicate": {
+        "id": "s018_62_food",
+        "labelTr": "Buluşma yerini geçince Mûsâ gençten yiyeceklerini getirmesini ister."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "conditions": [
+        {
+          "verseId": "18:62",
+          "patternAr": "فَلَمَّا جَاوَزَا",
+          "labelTr": "Yerini geçtikten sonra"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:61"
+      ],
+      "scopeTr": "Söz yolculuk yorgunluğu bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-62-fatigue",
+      "verseId": "18:62",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ bu yolculukta yorgunluk yaşadıklarını belirtir.",
+      "patternAr": "لَقَدْ لَقِينَا مِن سَفَرِنَا هَٰذَا نَصَبًا",
+      "predicate": {
+        "id": "s018_62_fatigue",
+        "labelTr": "Mûsâ bu yolculukta yorgunluk yaşadıklarını belirtir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:61"
+      ],
+      "scopeTr": "Kıssadaki yolculuğun yorgunluğudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-63-forgot",
+      "verseId": "18:63",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Genç, kayanın yanında konakladıklarında balığı unuttuğunu söyler.",
+      "patternAr": "إِذْ أَوَيْنَآ إِلَى ٱلصَّخْرَةِ فَإِنِّى نَسِيتُ ٱلْحُوتَ",
+      "predicate": {
+        "id": "s018_63_forgot",
+        "labelTr": "Genç, kayanın yanında konakladıklarında balığı unuttuğunu söyler."
+      },
+      "speaker": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:62"
+      ],
+      "scopeTr": "61'deki ikil anlatım ile gencin kendi sözü ayrı tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-63-exception",
+      "verseId": "18:63",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Genç, balığı anmayı kendisine unutturanın yalnız şeytan olduğunu söyler.",
+      "patternAr": "وَمَآ أَنسَىٰنِيهُ إِلَّا ٱلشَّيْطَٰنُ أَنْ أَذْكُرَهُۥ",
+      "predicate": {
+        "id": "s018_63_exception",
+        "labelTr": "Genç, balığı anmayı kendisine unutturanın yalnız şeytan olduğunu söyler."
+      },
+      "speaker": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "18:63",
+          "patternAr": "إِلَّا ٱلشَّيْطَٰنُ",
+          "labelTr": "Şeytan dışındaki failin dışlanması"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:62"
+      ],
+      "scopeTr": "Alıntıda hasır korunur; bütün unutmaların sebebi olduğu ileri sürülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-63-fish-wonder",
+      "verseId": "18:63",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Balığın denizde şaşılacak biçimde yol tuttuğu söylenir.",
+      "patternAr": "وَٱتَّخَذَ سَبِيلَهُۥ فِى ٱلْبَحْرِ عَجَبًا",
+      "predicate": {
+        "id": "s018_63_fish_wonder",
+        "labelTr": "Balığın denizde şaşılacak biçimde yol tuttuğu söylenir."
+      },
+      "speaker": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "kahf_journey_fish",
+        "labelTr": "Yolculuktaki balık",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:62"
+      ],
+      "scopeTr": "Gencin anlatımıdır; 61'deki ilâhî anlatımla söyleyen ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-64-sign",
+      "verseId": "18:64",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ bunun aradıkları şey olduğunu belirtir.",
+      "patternAr": "ذَٰلِكَ مَا كُنَّا نَبْغِ",
+      "predicate": {
+        "id": "s018_64_sign",
+        "labelTr": "Mûsâ bunun aradıkları şey olduğunu belirtir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:63"
+      ],
+      "scopeTr": "Bu işaret 63'teki balık olayıyla bağlamlıdır; coğrafya belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-64-return",
+      "verseId": "18:64",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "İkisi izlerini takip ederek geri döner.",
+      "patternAr": "فَٱرْتَدَّا عَلَىٰٓ ءَاثَارِهِمَا قَصَصًا",
+      "predicate": {
+        "id": "s018_64_return",
+        "labelTr": "İkisi izlerini takip ederek geri döner."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:63"
+      ],
+      "scopeTr": "Bu yolculuğun yön değiştirme olayıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-65-find",
+      "verseId": "18:65",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "İkisi Allah'ın kullarından bir kul bulur.",
+      "patternAr": "فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَآ",
+      "predicate": {
+        "id": "s018_65_find",
+        "labelTr": "İkisi Allah'ın kullarından bir kul bulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:64"
+      ],
+      "scopeTr": "Ayet kulun özel adını söylemez; Hızır adı tefsir geleneğine aittir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-65-mercy",
+      "verseId": "18:65",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Allah bu kula katından bir rahmet verdiğini bildirir.",
+      "patternAr": "ءَاتَيْنَٰهُ رَحْمَةً مِّنْ عِندِنَا",
+      "predicate": {
+        "id": "s018_65_mercy",
+        "labelTr": "Allah bu kula katından bir rahmet verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:64"
+      ],
+      "scopeTr": "Rahmetin peygamberlikle özdeşliği ayetin açık adı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-65-knowledge",
+      "verseId": "18:65",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Allah bu kula katından bir ilim öğrettiğini bildirir.",
+      "patternAr": "وَعَلَّمْنَٰهُ مِن لَّدُنَّا عِلْمًا",
+      "predicate": {
+        "id": "s018_65_knowledge",
+        "labelTr": "Allah bu kula katından bir ilim öğrettiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:64"
+      ],
+      "scopeTr": "Özel bilgi bildirimi; başkalarının gizli bilgi iddiasına yetki vermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-69-patience",
+      "verseId": "18:69",
+      "familyIds": [
+        "nar-kahf-explanations",
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Mûsâ, Allah dilerse kendisinin sabırlı bulunacağını söyler.",
+      "patternAr": "سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ صَابِرًا",
+      "predicate": {
+        "id": "s018_69_patience",
+        "labelTr": "Mûsâ, Allah dilerse kendisinin sabırlı bulunacağını söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "18:69",
+          "patternAr": "إِن شَآءَ ٱللَّهُ",
+          "labelTr": "Allah'ın dilemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Bu beraberlikteki gelecek sözü; gerçekleşmiş sabır değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-69-obedience",
+      "verseId": "18:69",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ kendisine verilen emre karşı gelmeyeceğini söyler.",
+      "patternAr": "وَلَآ أَعْصِى لَكَ أَمْرًا",
+      "predicate": {
+        "id": "s018_69_obedience",
+        "labelTr": "Mûsâ kendisine verilen emre karşı gelmeyeceğini söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_intention",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Bu yolculuktaki söz; genel ve sınırsız itaat buyruğu değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=65&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-71-objection-purpose",
+      "verseId": "18:71",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ geminin içindekileri boğmak için mi delindiğini sorar.",
+      "patternAr": "أَخَرَقْتَهَا لِتُغْرِقَ أَهْلَهَا",
+      "predicate": {
+        "id": "s018_71_objection_purpose",
+        "labelTr": "Mûsâ geminin içindekileri boğmak için mi delindiğini sorar."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Soru Mûsâ'nın o andaki kaygısıdır, kulun gerçek amacı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-71-objection",
+      "verseId": "18:71",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ yapılanı ağır bir iş olarak niteler.",
+      "patternAr": "لَقَدْ جِئْتَ شَيْـًٔا إِمْرًا",
+      "predicate": {
+        "id": "s018_71_objection",
+        "labelTr": "Mûsâ yapılanı ağır bir iş olarak niteler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "İtiraz ilk görülen olaya yöneliktir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-72-remind",
+      "verseId": "18:72",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul, Mûsâ'nın kendisiyle sabredemeyeceğini daha önce söylediğini hatırlatır.",
+      "patternAr": "أَلَمْ أَقُلْ إِنَّكَ لَن تَسْتَطِيعَ مَعِىَ صَبْرًا",
+      "predicate": {
+        "id": "s018_72_remind",
+        "labelTr": "Kul, Mûsâ'nın kendisiyle sabredemeyeceğini daha önce söylediğini hatırlatır."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "67. ayetteki belirli öngörünün hatırlatılmasıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-73-excuse",
+      "verseId": "18:73",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ unuttuğu şey nedeniyle sorumlu tutulmamasını ister.",
+      "patternAr": "لَا تُؤَاخِذْنِى بِمَا نَسِيتُ",
+      "predicate": {
+        "id": "s018_73_excuse",
+        "labelTr": "Mûsâ unuttuğu şey nedeniyle sorumlu tutulmamasını ister."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_request",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Kendi unutması nedeniyle mazeret talebidir, genel hukukî muafiyet değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-73-hardship",
+      "verseId": "18:73",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ işinde kendisine güçlük yüklenmemesini ister.",
+      "patternAr": "وَلَا تُرْهِقْنِى مِنْ أَمْرِى عُسْرًا",
+      "predicate": {
+        "id": "s018_73_hardship",
+        "labelTr": "Mûsâ işinde kendisine güçlük yüklenmemesini ister."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_request",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Bu beraberliğin sürmesine ilişkin istektir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-74-objection-life",
+      "verseId": "18:74",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ bir can karşılığı olmaksızın temiz bir canın öldürülmesine itiraz eder.",
+      "patternAr": "أَقَتَلْتَ نَفْسًا زَكِيَّةًۢ بِغَيْرِ نَفْسٍ",
+      "predicate": {
+        "id": "s018_74_objection_life",
+        "labelTr": "Mûsâ bir can karşılığı olmaksızın temiz bir canın öldürülmesine itiraz eder."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Canın temizliği Mûsâ'nın itirazındaki nitelemedir; önleyici öldürmeye izin çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-74-objection-grave",
+      "verseId": "18:74",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ yapılanı kabul edilemez ağır bir iş olarak niteler.",
+      "patternAr": "لَّقَدْ جِئْتَ شَيْـًٔا نُّكْرًا",
+      "predicate": {
+        "id": "s018_74_objection_grave",
+        "labelTr": "Mûsâ yapılanı kabul edilemez ağır bir iş olarak niteler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "İtirazı sonradan bildirilen bilgiyle geriye dönük olarak susturulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-75-remind",
+      "verseId": "18:75",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul sabredememe öngörüsünü Mûsâ'ya yeniden hatırlatır.",
+      "patternAr": "أَلَمْ أَقُل لَّكَ إِنَّكَ لَن تَسْتَطِيعَ مَعِىَ صَبْرًا",
+      "predicate": {
+        "id": "s018_75_remind",
+        "labelTr": "Kul sabredememe öngörüsünü Mûsâ'ya yeniden hatırlatır."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "İkinci hatırlatma 67 ve 72 ile bağlamlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-76-separation-condition",
+      "verseId": "18:76",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ bundan sonra soru sorarsa kulun kendisine eşlik etmemesini ister.",
+      "patternAr": "إِن سَأَلْتُكَ عَن شَىْءٍۭ بَعْدَهَا فَلَا تُصَٰحِبْنِى",
+      "predicate": {
+        "id": "s018_76_separation_condition",
+        "labelTr": "Mûsâ bundan sonra soru sorarsa kulun kendisine eşlik etmemesini ister."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_conditional_prohibition",
+      "conditions": [
+        {
+          "verseId": "18:76",
+          "patternAr": "إِن سَأَلْتُكَ عَن شَىْءٍۭ بَعْدَهَا",
+          "labelTr": "Bundan sonra yeniden soru sorması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Koşulu Mûsâ kendisi koyar; önceki yolculuk anlaşması bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-76-excuse-reached",
+      "verseId": "18:76",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ artık kulun kendisi yönünden mazerete ulaştığını bildirir.",
+      "patternAr": "قَدْ بَلَغْتَ مِن لَّدُنِّى عُذْرًا",
+      "predicate": {
+        "id": "s018_76_excuse_reached",
+        "labelTr": "Mûsâ artık kulun kendisi yönünden mazerete ulaştığını bildirir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Ayrılma için mazeret bağlamı; genel sözleşme hukuku değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-77-food",
+      "verseId": "18:77",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "İki yolcu bir yerleşime ulaşınca halkından yiyecek ister.",
+      "patternAr": "فَٱنطَلَقَا حَتَّىٰٓ إِذَآ أَتَيَآ أَهْلَ قَرْيَةٍ ٱسْتَطْعَمَآ أَهْلَهَا",
+      "predicate": {
+        "id": "s018_77_food",
+        "labelTr": "İki yolcu bir yerleşime ulaşınca halkından yiyecek ister."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Kıssa içindeki ihtiyaç talebidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-77-refusal",
+      "verseId": "18:77",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Yerleşim halkı onları misafir etmeyi reddeder.",
+      "patternAr": "فَأَبَوْا۟ أَن يُضَيِّفُوهُمَا",
+      "predicate": {
+        "id": "s018_77_refusal",
+        "labelTr": "Yerleşim halkı onları misafir etmeyi reddeder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "narration",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Halkın tutumu ile duvarın gerçek sahiplerinin tutumu özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-77-wage",
+      "verseId": "18:77",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Mûsâ, kul dileseydi duvar için ücret alabileceğini söyler.",
+      "patternAr": "لَوْ شِئْتَ لَتَّخَذْتَ عَلَيْهِ أَجْرًا",
+      "predicate": {
+        "id": "s018_77_wage",
+        "labelTr": "Mûsâ, kul dileseydi duvar için ücret alabileceğini söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "18:77",
+          "patternAr": "لَوْ شِئْتَ",
+          "labelTr": "Kulun dilemesi varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Gerçekleşmiş ücret değil karşı olgusal öneridir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-78-parting",
+      "verseId": "18:78",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul, bu olayın aralarındaki ayrılık olduğunu bildirir.",
+      "patternAr": "هَٰذَا فِرَاقُ بَيْنِى وَبَيْنِكَ",
+      "predicate": {
+        "id": "s018_78_parting",
+        "labelTr": "Kul, bu olayın aralarındaki ayrılık olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "76'daki Mûsâ'nın kendi koşulu ve 77'deki müdahale bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-78-explain",
+      "verseId": "18:78",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul sabredilemeyen olayların açıklamasını Mûsâ'ya bildireceğini söyler.",
+      "patternAr": "سَأُنَبِّئُكَ بِتَأْوِيلِ مَا لَمْ تَسْتَطِع عَّلَيْهِ صَبْرًا",
+      "predicate": {
+        "id": "s018_78_explain",
+        "labelTr": "Kul sabredilemeyen olayların açıklamasını Mûsâ'ya bildireceğini söyler."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:65",
+        "18:70"
+      ],
+      "scopeTr": "Sonraki üç açıklamaya yönelik vaattir; henüz açıklama verilmiş değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=54&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-79-ownership",
+      "verseId": "18:79",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul geminin denizde çalışan yoksullara ait olduğunu açıklar.",
+      "patternAr": "أَمَّا ٱلسَّفِينَةُ فَكَانَتْ لِمَسَٰكِينَ يَعْمَلُونَ فِى ٱلْبَحْرِ",
+      "predicate": {
+        "id": "s018_79_ownership",
+        "labelTr": "Kul geminin denizde çalışan yoksullara ait olduğunu açıklar."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "Mülkiyet ve geçim bağı özel gemi hakkındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-81-replacement",
+      "verseId": "18:81",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul, anne babaya daha temiz ve yakınlık yönünden daha iyi bir karşılık verilmesini istediklerini açıklar.",
+      "patternAr": "فَأَرَدْنَآ أَن يُبْدِلَهُمَا رَبُّهُمَا خَيْرًا مِّنْهُ زَكَوٰةً وَأَقْرَبَ رُحْمًا",
+      "predicate": {
+        "id": "s018_81_replacement",
+        "labelTr": "Kul, anne babaya daha temiz ve yakınlık yönünden daha iyi bir karşılık verilmesini istediklerini açıklar."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "Arzu edilen karşılık bildirilir; metin gerçekleştiğini bildirmez; çoğul söyleyişin yorumu açıktır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-82-wall-owners",
+      "verseId": "18:82",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul duvarın şehirdeki iki yetim çocuğa ait olduğunu açıklar.",
+      "patternAr": "وَأَمَّا ٱلْجِدَارُ فَكَانَ لِغُلَٰمَيْنِ يَتِيمَيْنِ فِى ٱلْمَدِينَةِ",
+      "predicate": {
+        "id": "s018_82_wall_owners",
+        "labelTr": "Kul duvarın şehirdeki iki yetim çocuğa ait olduğunu açıklar."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "Duvarın sahibi misafirliği reddeden halkla özdeş değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-82-treasure",
+      "verseId": "18:82",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Duvarın altında iki yetime ait bir hazine bulunduğu açıklanır.",
+      "patternAr": "وَكَانَ تَحْتَهُۥ كَنزٌ لَّهُمَا",
+      "predicate": {
+        "id": "s018_82_treasure",
+        "labelTr": "Duvarın altında iki yetime ait bir hazine bulunduğu açıklanır."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "Yalnız bu duvarla ilgili mülkiyet bildirimidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-82-father",
+      "verseId": "18:82",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul iki yetimin babasının iyi bir kimse olduğunu bildirir.",
+      "patternAr": "وَكَانَ أَبُوهُمَا صَٰلِحًا",
+      "predicate": {
+        "id": "s018_82_father",
+        "labelTr": "Kul iki yetimin babasının iyi bir kimse olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "Babanın niteliği bildirilir; her iyi kişinin çocuklarına aynı tür maddî sonuç garanti edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-82-mercy",
+      "verseId": "18:82",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Yetimlerin olgunlaşıp hazinelerini çıkarmaları Rabden bir rahmet olarak açıklanır.",
+      "patternAr": "رَحْمَةً مِّن رَّبِّكَ",
+      "predicate": {
+        "id": "s018_82_mercy",
+        "labelTr": "Yetimlerin olgunlaşıp hazinelerini çıkarmaları Rabden bir rahmet olarak açıklanır."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "14–23. kelimelerin birlikte okunmasına bağlı nitelemedir; bağımsız genel maddî garanti değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-82-closure",
+      "verseId": "18:82",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kul bunun Mûsâ'nın sabredemediği olayların açıklaması olduğunu bildirir.",
+      "patternAr": "ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرًا",
+      "predicate": {
+        "id": "s018_82_closure",
+        "labelTr": "Kul bunun Mûsâ'nın sabredemediği olayların açıklaması olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "knowledge_given_servant",
+        "labelTr": "Kendisine özel bilgi verilmiş kul",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:71",
+        "18:74",
+        "18:77",
+        "18:78"
+      ],
+      "scopeTr": "Üç olayın anlatısal kapanışıdır; genel gayb bilgisi yetkisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s018-c-r-1",
+      "from": "s018-60-resolve",
+      "to": "s018-64-sign",
+      "type": "complemented_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Yolculuğun başındaki hedef, aranan işaretin tanınmasıyla somutlaşır.",
+      "contributionTr": "Başlangıç kararlılığı ile işaretin fark edilmesi ayrılır.",
+      "differenceTr": "60 hedefe ulaşma iradesi, 64 aranan işaretin tanınmasıdır.",
+      "scopeTr": "İşaret belirli kıssaya aittir; coğrafi konum çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-2",
+      "from": "s018-61-forget",
+      "to": "s018-63-forgot",
+      "type": "specified_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "İkil unutma anlatımı, gencin kendi unutmasını bildirdiği sözle ayrıntılanır.",
+      "contributionTr": "Genel anlatıcı ile aktarılan kişinin özne kapsamı ayrılır.",
+      "differenceTr": "61 iki yolcudan söz eder, 63 gencin kendi unutmasına odaklanır.",
+      "scopeTr": "Mûsâ'nın zihinsel durumu hakkında ek hüküm kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-3",
+      "from": "s018-61-fish-path",
+      "to": "s018-63-fish-wonder",
+      "type": "complemented_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Balığın denizde yol tutması, gencin olayı şaşılacak biçimde anlatmasıyla tamamlanır.",
+      "contributionTr": "Olay bildirimi ve aktarılan tanıklık birbirinden ayrılır.",
+      "differenceTr": "61 anlatıcı, 63 genç yol arkadaşının sözüdür.",
+      "scopeTr": "Olayın fiziksel mekanizması kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-4",
+      "from": "s018-64-sign",
+      "to": "s018-65-find",
+      "type": "complemented_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Aranan işaretin tanınmasından sonra Allah'ın kullarından biri bulunur.",
+      "contributionTr": "Yolculuğun işaret ve buluşma aşamaları görünür.",
+      "differenceTr": "64 işaretin tanınması, 65 kulun bulunmasıdır.",
+      "scopeTr": "İşaretin evrensel bir yöntem olduğu ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-5",
+      "from": "nar-18-66-learning-request",
+      "to": "s018-65-knowledge",
+      "type": "explained_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Mûsâ'nın öğretilen bilgiden öğrenme talebi, kula Allah tarafından bilgi verilmesiyle bağlam kazanır.",
+      "contributionTr": "Talebin nesnesi ve bilginin metinde bildirilen kaynağı ayrılır.",
+      "differenceTr": "66 Mûsâ'nın talebi, 65 ilâhî bilgi bildirimi.",
+      "scopeTr": "Özel kıssa dışında gizli bilgi iddiaları doğrulanmış sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-6",
+      "from": "s018-69-patience",
+      "to": "nar-18-67-patience-difficulty",
+      "type": "contrasted_with",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Mûsâ'nın şartlı sabır sözü, kulun sabredemeyeceği öngörüsüyle karşılaşır.",
+      "contributionTr": "İki konuşmacının geleceğe ilişkin farklı ifadeleri görülür.",
+      "differenceTr": "69 Mûsâ'nın Allah'ın dilemesine bağlı sözü, 67 kulun öngörüsü.",
+      "scopeTr": "Söz verilmiş olması sabrın gerçekleştiği anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-7",
+      "from": "s018-24-will",
+      "to": "s018-69-patience",
+      "type": "illustrated_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Geleceğe ilişkin sözü Allah'ın iradesiyle sınırlama, Mûsâ'nın sözünde somut örnek bulur.",
+      "contributionTr": "Genel hitap ile kıssadaki şartlı söz ayrılır.",
+      "differenceTr": "24 önceki yasağın istisnası, 69 Mûsâ'nın kişisel sözüdür.",
+      "scopeTr": "Mûsâ'nın sonraki davranışı hakkında garanti çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-8",
+      "from": "s018-71-objection-purpose",
+      "to": "nar-18-79-ship-explanation",
+      "type": "contrasted_with",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Boğulma ihtimaline ilişkin soru, sonraki gasıp tehdidi açıklamasıyla karşılaştırılır.",
+      "contributionTr": "Mûsâ'nın ilk yorumu ile kulun bildirdiği amaç ayrılır.",
+      "differenceTr": "71 soru biçiminde kaygı, 79 gemiyi kusurlu kılma amacı.",
+      "scopeTr": "Sonraki açıklama genel mala zarar verme yetkisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-9",
+      "from": "s018-72-remind",
+      "to": "nar-18-67-patience-difficulty",
+      "type": "reformulated_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "İlk itirazdan sonra kul önceki sabredememe sözünü hatırlatır.",
+      "contributionTr": "Hatırlatma ile başlangıçtaki öngörü eşleştirilir.",
+      "differenceTr": "72 geçmiş söze dönüş, 67 ilk öngörüdür.",
+      "scopeTr": "Yalnız bu beraberlik hakkındaki öngörüdür.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-10",
+      "from": "s018-73-excuse",
+      "to": "s018-75-remind",
+      "type": "complemented_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "İlk unutma mazeretinden sonra ikinci itirazda sabır öngörüsü yeniden hatırlatılır.",
+      "contributionTr": "İki farklı aşama ve mazeret ile hatırlatma ayrılır.",
+      "differenceTr": "73 Mûsâ'nın talebi, 75 kulun ikinci hatırlatması.",
+      "scopeTr": "Her unutma ya da itiraz aynı hükme bağlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-11",
+      "from": "s018-74-objection-life",
+      "to": "nar-18-82-not-own-command",
+      "type": "complemented_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Canın korunmasına dair itiraz, olayın kendi inisiyatifiyle yapılmadığı açıklamasıyla birlikte okunur.",
+      "contributionTr": "İtirazın ahlâkî bağlamı ile kıssanın istisnai anlatımı ayrılır.",
+      "differenceTr": "74 Mûsâ'nın itirazı, 82 kulun eylem kaynağı açıklaması.",
+      "scopeTr": "Kimseye gelecekteki suç tahminiyle zarar verme yetkisi vermez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-12",
+      "from": "s018-76-separation-condition",
+      "to": "s018-78-parting",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Mûsâ'nın yeni soru halinde ayrılma şartı, duvar olayından sonraki ayrılık bildirimiyle karşılık bulur.",
+      "contributionTr": "Şartı koyan ve ayrılığı bildiren konuşmacılar ayrılır.",
+      "differenceTr": "76 Mûsâ'nın koşullu sözü, 78 kulun ayrılık bildirimi.",
+      "scopeTr": "Özel yolculuk anlaşmasıdır, genel eğitim kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-13",
+      "from": "s018-77-refusal",
+      "to": "s018-82-wall-owners",
+      "type": "contrasted_with",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Misafirliği reddeden halk ile onarılan duvarın iki yetim sahibi ayrılır.",
+      "contributionTr": "Görünen muhatap ile yardımın gerçek yararlanıcıları karıştırılmaz.",
+      "differenceTr": "77 halkın davranışı, 82 duvarın mülkiyeti.",
+      "scopeTr": "Yetimlerin misafirliği reddettikleri iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-14",
+      "from": "s018-77-wage",
+      "to": "nar-18-82-wall-purpose",
+      "type": "contrasted_with",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Ücret alma varsayımı, yetimlerin hazinesine erişmesini amaçlayan açıklamayla karşılaştırılır.",
+      "contributionTr": "Mûsâ'nın ilk önerisi ile sonradan bildirilen amaç ayrılır.",
+      "differenceTr": "77 karşı olgusal ücret önerisi, 82 olgunluk ve mülkiyet amacı.",
+      "scopeTr": "Emek karşılığı ücret almanın yanlışlığı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-15",
+      "from": "s018-78-explain",
+      "to": "s018-82-closure",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Açıklama vaadi, üç olayın sonunda yapılan kapanış bildirimiyle tamamlanır.",
+      "contributionTr": "Anlatıdaki vaat ile açıklamanın tamamlandığının bildirimi ayrılır.",
+      "differenceTr": "78 gelecek haber verme sözü, 82 açıklama sonu.",
+      "scopeTr": "Açıklama yalnız bu olayların anlatısına ilişkindir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-c-r-16",
+      "from": "nar-18-80-child-explanation",
+      "to": "s018-81-replacement",
+      "type": "complemented_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Anne baba hakkındaki kaygının ardından daha iyi bir karşılık isteği açıklanır.",
+      "contributionTr": "Kaygı ile istenen karşılık ayrı önermelerdir.",
+      "differenceTr": "80 geleceğe dair kaygı, 81 istenen karşılık.",
+      "scopeTr": "İstenen karşılığın gerçekleştiği veya genel öldürme izni iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "18:74",
+      "toVerse": "18:80",
+      "reasonTr": "Sonradan bildirilen özel kıssa gerekçesi genel önleyici zarar verme izni değildir."
+    },
+    {
+      "fromVerse": "18:71",
+      "toVerse": "18:79",
+      "reasonTr": "Mûsâ'nın boğma amacı sorusu kulun gerçekten bildirilen amacıyla özdeş değildir."
+    }
+  ]
+}
