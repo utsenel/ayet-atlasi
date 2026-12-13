@@ -13,3 +13,5 @@
 
 ## Sıradaki iş
 CI sonucunu kontrol et, hata varsa düzelt. İsrâ 61. ayetten itibaren devam et. Açık kapsam kuyruğunu koru.
+
+13 Aralık 2026: CI 49111136328 npm test aşamasında s017-b-a-2.bridgeTr kısa açıklaması nedeniyle durdu. Bütün analitik kayıtlar açıklama uzunluğu açısından kontrol edildi; üç açıklama somutlaştırıldı, test sınırı değiştirilmedi. Yeni CI bekleniyor.
