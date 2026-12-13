@@ -12,3 +12,6 @@ Yalnız gerçekten görülen indeksli açıklamalar kaynak kontrolü olarak kayd
 
 ## Sıradaki iş
 CI sonucunu kontrol et, hata varsa düzelt. Hicr 1. ayetten itibaren ilerle; ilk tur bitiminde açık kapsam kuyruğuna dön.
+
+## CI düzeltmesi
+49066689533: npm test ön derlemesinde s014-b-a-3.bridgeTr asgari açıklama uzunluğu nedeniyle başarısız oldu. Aynı paketteki a-4 kısa açıklaması da içerik açısından genişletildi. Test kuralı değiştirilmedi. Yeni CI kontrolü bekleniyor.
