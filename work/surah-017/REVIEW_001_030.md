@@ -1,0 +1,18 @@
+# İsrâ 17:1–30 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD fb856e3326c2f2b8a9065d6a48c00404feb5cccf; CI 49099602239 test, build, Worker ve progress başarılı. 30 ayet, 72 yeni önerme, 4 kanonik önerme yeniden kullanımı, 23 anlam bağı, 6 analitik bağ, 99 tekil tam Arapça ibare/facet ön kontrolü. Önceki 2029 kaydı üzerinden 2059/6236 ilk editoryal inceleme; tümü partial. 17:9,15,26,28 kanonik kayıtları korundu. 17. sûre çalışma belgesi ve ilgili 2,4,6,16 çalışma belgeleri tarandı; bütün etkin anlam paketlerinde geniş kanonik tarama henüz yapılmadı. Derlenmiş manifest elle değiştirilmedi. Yerel npm çalıştırılmadı, CI bekleniyor.
+
+## Gerçekten erişilen indeksli Kur’an Yolu açıklamaları
+- 17:1 — https://kuran.diyanet.gov.tr/tefsir/sure/17/ayet/1?kaynak=1 — İndeksli tefsir başlangıcı, gece yolculuğunu isrâ olarak, hadislerdeki göğe yükseliş anlatısının da dahil olduğu bütününü mi‘rac olarak ayırır; yolculuğun teselli boyutunu açıklar.
+- 17:16 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2045/16-ayet-tefsiri — Görülen tefsir başlangıcı emrin mahiyeti için Zemahşerî'nin nimetlerin bol verilmesi yorumunu ve çoğunluğun iyilik ve itaate çağrı yorumunu ayırır.
+- 17:18, 17:19 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/%C4%B0sr%C3%A2-S%C3%BCresi-17/ayet-18/diyanet-isleri-baskanligi-meali-1 — Kur’an Yolu III, 472–473: Râzî'nin 18'i 13'teki şahsî sorumlulukla ilişkilendirdiği aktarılır. Dünya ve âhiret hedefi niyet bakımından ayrılır; 19'da istek, ona uygun çaba ve iman birlikte değerlendirilir.
+- 17:21 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/%C4%B0sr%C3%A2-S%C3%BCresi-17/ayet-18/diyanet-isleri-baskanligi-meali-1 — III, 473: dünyadaki farklılık ile âhiretteki daha büyük dereceler ayrılır; âhirette farkların mahiyeti metnin bildirdikleriyle sınırlanır.
+- 17:22 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/%C4%B0sr%C3%A2-S%C3%BCresi-17/ayet-18/diyanet-isleri-baskanligi-meali-1 — III, 477: 22–40'ın temel dinî ve ahlâkî ödevler dizisi olduğu, peygamber şahsındaki hitabın insanlara yöneldiği açıklanır.
+- 17:23, 17:24 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2052/23-24-ayet-tefsiri — III, 477–478: Allah'a kullukla ebeveyne iyiliğin yan yana anılması ikinci ödevin önemini gösterir; ilgili hadisler zikredilir, hadislerin asılları bu turda denetlenmedi.
+- 17:25 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/%C4%B0sr%C3%A2-S%C3%BCresi-17/ayet-18/diyanet-isleri-baskanligi-meali-1 — III, 478: ebeveyne saygı ve ibadetin iç niyetle bağlantısı; iç dünyasını düzelten ve Allah'a dönenlere mağfiret açıklaması.
+- 17:26, 17:27 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/%C4%B0sr%C3%A2-S%C3%BCresi-17/ayet-18/diyanet-isleri-baskanligi-meali-1 — Görülen açıklamada yakınlara öncelik, malî yardımın zorunlu ve gönüllü biçimleri, savurganların şeytanlarla kardeşliğinin davranış benzerliği olarak yorumu yer alır.
+
+Canlı portal açılışları kabuk döndürdü; yalnız indeksli görülen tefsir gövdesi kullanıldı. 1 ve 16 için başlangıç açıklamalarıyla sınırlı kontrol. 18→13 bağlantısı Râzî'ye atıf olarak görülse de atıf sicili değiştirilmedi, bütün yeni bağlar editorial_reasoned. 4–8 tarihî göndergeleri açık; güncel etnik gruplara toplu suç veya ceza yüklenmez. 14'te söyleyen kesinleştirilmedi, 16'da emir alternatifleri, 19'da üç bileşik şart, 23'te yaşlılık şartı korundu. 1'de tenzih önermesi henüz ayrı modellenmedi; tüm ayetlerde aktör/patient ve kapsam eksikleri açık. Bağımsız uzman onayı yok. Yetkili Sites yayın aracı bulunmadı; canlı Site güncellenmedi.
+
+## Sıradaki iş
+CI sonucunu denetle; hata varsa düzelt. İsrâ 31'den başlayarak 40. ayetteki ahlâkî ödevler dizisinin sonunu ve devamındaki pasajları işle. Açık kapsam kuyruğu korunur.
