@@ -1,21 +1,17 @@
-# Nahl 16:35–64 · ilk editoryal inceleme
+# Nahl 16:65–89 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD 38e9189ace3c73dd1060f8968e188e7b67903b5f; CI 49083167933 npm test, build, Worker ve progress başarılı. 30 ayet, 74 yeni önerme, 23 anlam bağı, 8 analitik bağ; 103 tekil tam Arapça ibare/facet eşleşmesi ve ilişki aile/uç kontrolü başarılı. Sûre çalışma belgesi, narratives, ethics, practice, Yûnus 010-b, Yûsuf 012-d, İbrâhim ve Hicr paketleri tarandı; yeni aralıkta bu taramada kanonik çapa bulunmadı. Önceki Nahl ve İbrâhim uçları yeniden kullanıldı. Geniş kanonik tarama açık. Etkin inceleme 1965/6236, Nahl 64/128; tümü partial. Derlenmiş çıktı elle değiştirilmedi. Yerel npm çalıştırılmadı, yeni CI bekleniyor.
+13 Aralık 2026. Başlangıç HEAD 8c00400ca6c854aefae67b0c514075fcbf50ef6a; CI 49088466127 npm test, build, Worker ve progress başarılı. 25 ayet, 70 yeni önerme, 22 anlam bağı, 7 analitik bağ; 90 tekil tam Arapça ibare/facet eşleşmesi ve ilişki aile/uç kontrolü başarılı. 16:78 nar-16-78-faculties yeniden kullanıldı. Sûre çalışma belgesi, narratives, 014-b, 016-a, 016-b paketleri denetlendi; geniş kanonik tarama açık. Nahl 89/128; önceki kayıt üzerinden 1990/6236 ilk editoryal inceleme; tümü partial. Derlenmiş çıktılar elle düzenlenmedi; yerel npm çalıştırılmadı, yeni CI bekleniyor.
 
 ## Gerçekten erişilen indeksli Kur’an Yolu kaynakları
-- 16:36 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri — III, 396: ümmet geniş insan topluluğu olarak yorumlanır; tebliğin odağı tevhid, karşıt cevaplarda muhatap tutumları vurgulanır.
-- 16:40 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1941/40-ayet-tefsiri — III, 389 (indeks künyesi): dirilişi fiziksel imkânsızlıkla reddetmeye karşı ilâhî kudretin sınırlanmaması açıklanır.
-- 16:41, 16:42 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1942/41-42-ayet-tefsiri — III, 399–400: Habeşistan ve Medine bağlamları, güzel yerleştirme ve bilme zamiri yorumları; sabır, tevekkül ve âhiret ecri açıklanır.
-- 16:43 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1944/43-ayet-tefsiri — İndeksli başlangıç: önceki elçilerin insan oluşu, İsrâ 17:94 ve Yûsuf 12:109 göndermeleri, müşrik itirazı bağlamında sorma emri.
-- 16:44 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1945/44-ayet-tefsiri — III, 401–402: deliller ve yazılı metinler; Kur'an'ı açıklama görevi sözlü ve fiilî örneklikle yorumlanır.
-- 16:45, 16:46, 16:47 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri — III, 403: kötü düzenlere ilişkin farklı azap seçenekleri, mühletin acizlik değil merhamet kapsamında okunması; aşamalı karşılık yorumu.
-- 16:57 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1958/57-ayet-tefsiri — III, 410: tarihî melek isnadı ve çocuklar arasında cinsiyet ayrımına yönelik eleştiri.
-- 16:58, 16:59 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1959/58-59-ayet-tefsiri — İndeksli başlangıç: Câhiliye'de kız çocuklarına yönelik ayrımcılığın geçim ve namus anlayışlarıyla açıklanması.
-- 16:61 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1962/61-ayet-tefsiri — III, 411–412: zulme hemen karşılık verilmemesi mühlet olarak okunur; dâbbe için mecaz yorumu tercih edilir.
-- 16:62 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1963/62-ayet-tefsiri — III, 412: çocuk isnadı ile cinsiyet ayrımının iki ayrı yanlış oluşu, hüsnâ için güzel âkıbet yorumu.
-- 16:64 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1965/64-ayet-tefsiri — III, 413: ihtilâfta aydınlatma vurgusu, kitabın genel erişilebilirliği ile müminlerin fiilen rehberlikten yararlanması ayrılır.
+- 16:65 — https://kuran.diyanet.gov.tr/tefsir/nahl-suresi/1966/65-ayet-tefsiri — III, 414–415: suyla toprağın canlanması yaratıcı kudret ve lütuf delili olarak açıklanır; 3–16 pasajına gönderme yapılır.
+- 16:66 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1967/66-ayet-tefsiri — III, 415–416: en‘âmın kapsamı, sütün besleyiciliği, besin artığı ile kan arasındaki ilişkinin farklı açıklamaları aktarılır.
+- 16:67 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1968/67-ayet-tefsiri — III, 416: seker için sarhoşluk veren içki ve yasak olmayan içecek yorumları; güzel rızıktan ayrı zikri ilk yorumu destekler.
+- 16:71 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1972/71-ayet-tefsiri — İndeksli tefsir başlangıcı: rızık farklılıkları kabiliyetler, fırsatlar ve değerlendirme biçimleriyle açıklanır; metnin devamı görülmedi.
+- 16:74 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1975/74-ayet-tefsiri — III, 421–422: benzetme yasağı ilâhî benzersizliğe aykırı kıyas ve Allah'a mahsus sıfatların başka varlıklara isnadı bağlamında açıklanır.
+- 16:75, 16:76 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1976/75-76-ayet-tefsiri — III, 422: çoğunluk iki temsili tevhid bağlamında okur; 75 için mümin–kâfir karşılaştırması da aktarılır.
+- 16:89 — https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1990/89-ayet-tefsiri — III, 429–430: peygamberin tanıklığının muhatapları ve kitabın açıklayıcılığı, insanın ilâhî rehberliğe ihtiyaç duyduğu dinî konular bağlamında açıklanır.
 
-Diğer özel tefsirler bu turda tam okunmadı. Açık atıflar görülse de atıf sicili genişletilmedi; yeni bağlar editorial_reasoned. 35 mazeret ve 38 inkâr söyleyenleri ayrı; 41–42 vaat grubunun nitelikleri yeter şart sayılmadı; 54 bir grup, 58–59 eleştirilen tutum ve 61 karşıolgusal şart korunur. Açık kapsamlar manifestte. Bağımsız uzman onayı yok. Yetkili Site yayın aracı bulunmadı, canlı Site güncellenmedi.
+68–69 ve 70 özel tefsir portal gövdesi erişilemedi; meal ve üçüncü taraf sayfası tefsir kontrolü sayılmadı. 71 başlangıcı görüldü, devamı açık. 65'in 3–16 pasajına genel göndermesi görüldü, kesin ayet çifti atfı doğrulanmadı; sicil genişletilmedi, ilişkiler editorial_reasoned. 67 hukukî izin değil betimleme; 69 tıbbî garanti değil şifa bildirimi; 75–76 temsil kişileri insan onuru ölçütü değildir. 82 şart, 83 çoğu kaydı, 85 azabı görme şartı ve 86 ayrı konuşmacılar korunur. Bağımsız uzman onayı yok. Yetkili Site yayın aracı yok; canlı Site güncellenmedi.
 
 ## Sıradaki iş
-Yeni CI kontrolü, gerekirse düzeltme; Nahl 65. ayetten itibaren devam. Önceki açık kapsam kuyruğu korunur.
+Yeni CI kontrolü, gerekirse düzeltme. Nahl 90'dan itibaren devam; 90–92, 114 ve 126 kanonik etik ve diğer çapalara öncelik ver. Açık kapsam kuyruğu korunur.
