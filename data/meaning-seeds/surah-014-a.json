@@ -1,0 +1,2710 @@
+{
+  "metadata": {
+    "id": "surah-014-a",
+    "surahId": 14,
+    "range": [
+      1,
+      23
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s014-a-message-responsibility",
+      "titleTr": "İbrâhim: vahiy, elçilik ve sorumluluk",
+      "questionTr": "Vahyin amacı, elçilerin yetkisi ve muhatapların sorumluluğu nasıl ayrılır?",
+      "summaryTr": "Mûsâ kıssası, elçilerin karşılıklı konuşmaları, ahiret sahneleri ve ilâhî karşılık ayrı söylem ve kapsamlarla incelenir.",
+      "searchTermsTr": [
+        "vahiy",
+        "elçi",
+        "şükür",
+        "tevekkül",
+        "sorumluluk",
+        "ahiret"
+      ],
+      "mainVerseIds": [
+        "14:1",
+        "14:2",
+        "14:3",
+        "14:4",
+        "14:5",
+        "14:6",
+        "14:7",
+        "14:8",
+        "14:9",
+        "14:10",
+        "14:11",
+        "14:12",
+        "14:13",
+        "14:14",
+        "14:15",
+        "14:16",
+        "14:17",
+        "14:18",
+        "14:19",
+        "14:20",
+        "14:21",
+        "14:22",
+        "14:23"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s014-1-book",
+      "verseId": "14:1",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "كِتَٰبٌ أَنزَلْنَٰهُ إِلَيْكَ",
+      "statementTr": "Kitabın peygambere indirildiği bildirilir.",
+      "scopeTr": "Elif-lâm-râ harflerinin mahiyeti bu önermede çözülmez.",
+      "predicate": {
+        "id": "s014_1_book",
+        "labelTr": "Kitabın peygambere indirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "revealed_book",
+        "labelTr": "İndirilen kitap",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-1-purpose",
+      "verseId": "14:1",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ بِإِذْنِ رَبِّهِمْ",
+      "statementTr": "İndirilişin amacı insanları Rablerinin izniyle karanlıklardan aydınlığa çıkarmaktır.",
+      "scopeTr": "Peygamberin görevi ilâhî izinden bağımsız bir hidayet yetkisi sayılmaz.",
+      "predicate": {
+        "id": "s014_1_purpose",
+        "labelTr": "İndirilişin amacı insanları Rablerinin izniyle karanlıklardan aydınlığa çıkarmaktır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "بِإِذْنِ رَبِّهِمْ",
+          "labelTr": "Rablerinin izni",
+          "verseId": "14:1"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [
+        {
+          "patternAr": "لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ",
+          "labelTr": "İnsanları karanlıklardan aydınlığa çıkarma",
+          "verseId": "14:1"
+        }
+      ],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-1-path",
+      "verseId": "14:1",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِلَىٰ صِرَٰطِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+      "statementTr": "Aydınlığa çıkarma, güçlü ve övgüye lâyık olanın yoluna yönelme olarak açıklanır.",
+      "scopeTr": "Mecaz fiziksel ışık olayına indirgenmez.",
+      "predicate": {
+        "id": "s014_1_path",
+        "labelTr": "Aydınlığa çıkarma, güçlü ve övgüye lâyık olanın yoluna yönelme olarak açıklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:2"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-2-ownership",
+      "verseId": "14:2",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
+      "statementTr": "Göklerde ve yerde bulunanların Allah'a ait olduğu bildirilir.",
+      "scopeTr": "Mülkiyet bildirimi insanın dünyevî hukukî mülkiyetini doğrudan hükümsüz kılmaz.",
+      "predicate": {
+        "id": "s014_2_ownership",
+        "labelTr": "Göklerde ve yerde bulunanların Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-2-warning",
+      "verseId": "14:2",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَوَيْلٌ لِّلْكَٰفِرِينَ مِنْ عَذَابٍ شَدِيدٍ",
+      "statementTr": "İnkârcılara ağır azap uyarısı yapılır.",
+      "scopeTr": "Takip eden ayetteki niteliklerin bağlamı korunur.",
+      "predicate": {
+        "id": "s014_2_warning",
+        "labelTr": "İnkârcılara ağır azap uyarısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:3"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-3-prefer",
+      "verseId": "14:3",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "يَسْتَحِبُّونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا عَلَى ٱلْـَٔاخِرَةِ",
+      "statementTr": "Pasajdaki inkârcı grup dünya hayatını ahirete tercih etmekle nitelenir.",
+      "scopeTr": "Dünyevî ihtiyaçların karşılanması kendi başına bu niteleme değildir.",
+      "predicate": {
+        "id": "s014_3_prefer",
+        "labelTr": "Pasajdaki inkârcı grup dünya hayatını ahirete tercih etmekle nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:2"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "deniers_14",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-3-obstruct",
+      "verseId": "14:3",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ وَيَبْغُونَهَا عِوَجًا",
+      "statementTr": "Bu grup Allah'ın yolundan alıkoyma ve onu eğri kılmayı istemekle nitelenir.",
+      "scopeTr": "İki davranış önceki grup tanımına aittir.",
+      "predicate": {
+        "id": "s014_3_obstruct",
+        "labelTr": "Bu grup Allah'ın yolundan alıkoyma ve onu eğri kılmayı istemekle nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:2"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "deniers_14",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-3-error",
+      "verseId": "14:3",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "أُو۟لَٰٓئِكَ فِى ضَلَٰلٍۭ بَعِيدٍ",
+      "statementTr": "Bu niteliklerle anılan kişiler uzak bir sapma içinde gösterilir.",
+      "scopeTr": "Bileşik grup niteliği tek davranışa indirgenmez.",
+      "predicate": {
+        "id": "s014_3_error",
+        "labelTr": "Bu niteliklerle anılan kişiler uzak bir sapma içinde gösterilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:2"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-4-language",
+      "verseId": "14:4",
+      "familyIds": [
+        "s014-a-message-responsibility",
+        "s013-b-message-outcome"
+      ],
+      "patternAr": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ",
+      "statementTr": "Elçilerin kavimlerinin diliyle gönderilmesi, onlara açıklama yapma amacına bağlanır.",
+      "scopeTr": "Elçinin mesajının yalnız ilk kavmine geçerli olduğu sonucu çıkarılmaz.",
+      "predicate": {
+        "id": "s014_4_language",
+        "labelTr": "Elçilerin kavimlerinin diliyle gönderilmesi, onlara açıklama yapma amacına bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "patternAr": "إِلَّا بِلِسَانِ قَوْمِهِۦ",
+          "labelTr": "Kavminin diliyle gönderilme sınırı",
+          "verseId": "14:4"
+        }
+      ],
+      "purposes": [
+        {
+          "patternAr": "لِيُبَيِّنَ لَهُمْ",
+          "labelTr": "Kavmine açıklama yapma amacı",
+          "verseId": "14:4"
+        }
+      ],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-4-guide",
+      "verseId": "14:4",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ",
+      "statementTr": "Saptırma ve hidayet Allah'ın dilemesine nispet edilir.",
+      "scopeTr": "Açıklama görevi ile hidayet bildirimi özdeşleştirilmez.",
+      "predicate": {
+        "id": "s014_4_guide",
+        "labelTr": "Saptırma ve hidayet Allah'ın dilemesine nispet edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-4-attributes",
+      "verseId": "14:4",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+      "statementTr": "Allah güçlü ve hikmet sahibi olarak nitelenir.",
+      "scopeTr": "İki sıfat önceki hidayet bildiriminin bağlamındadır.",
+      "predicate": {
+        "id": "s014_4_attributes",
+        "labelTr": "Allah güçlü ve hikmet sahibi olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-5-send",
+      "verseId": "14:5",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَلَقَدْ أَرْسَلْنَا مُوسَىٰ بِـَٔايَٰتِنَآ",
+      "statementTr": "Mûsâ'nın ilâhî ayetlerle gönderildiği bildirilir.",
+      "scopeTr": "Mûsâ'nın gönderilişine ilişkin özel anlatıdır.",
+      "predicate": {
+        "id": "s014_5_send",
+        "labelTr": "Mûsâ'nın ilâhî ayetlerle gönderildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-5-light",
+      "verseId": "14:5",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "أَنْ أَخْرِجْ قَوْمَكَ مِنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ",
+      "statementTr": "Mûsâ'ya kavmini karanlıklardan aydınlığa çıkarma görevi verilir.",
+      "scopeTr": "Görev 1. ayetteki genel insan hitabıyla kapsam bakımından ayrılır.",
+      "predicate": {
+        "id": "s014_5_light",
+        "labelTr": "Mûsâ'ya kavmini karanlıklardan aydınlığa çıkarma görevi verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-5-days",
+      "verseId": "14:5",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَذَكِّرْهُم بِأَيَّىٰمِ ٱللَّهِ",
+      "statementTr": "Mûsâ'ya kavmine Allah'ın günlerini hatırlatması emredilir.",
+      "scopeTr": "Günlerin tam kapsamı için tefsir kontrolü açıktır.",
+      "predicate": {
+        "id": "s014_5_days",
+        "labelTr": "Mûsâ'ya kavmine Allah'ın günlerini hatırlatması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "14:6"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-5-signs",
+      "verseId": "14:5",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ",
+      "statementTr": "Anlatılanlarda çok sabreden ve şükreden kimseler için işaretler bulunduğu bildirilir.",
+      "scopeTr": "Sabır ve şükür birlikte nitelenir; birinin diğerinin yerine geçtiği söylenmez.",
+      "predicate": {
+        "id": "s014_5_signs",
+        "labelTr": "Anlatılanlarda çok sabreden ve şükreden kimseler için işaretler bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-6-remember",
+      "verseId": "14:6",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "ٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ إِذْ أَنجَىٰكُم مِّنْ ءَالِ فِرْعَوْنَ",
+      "statementTr": "Mûsâ kavmine Firavun ailesinden kurtarılmaları nimetini hatırlamalarını söyler.",
+      "scopeTr": "Hatırlatma tarihsel kurtuluş bağlamına bağlıdır.",
+      "predicate": {
+        "id": "s014_6_remember",
+        "labelTr": "Mûsâ kavmine Firavun ailesinden kurtarılmaları nimetini hatırlamalarını söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "moses_people",
+        "labelTr": "Mûsâ'nın kavmi",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-6-oppression",
+      "verseId": "14:6",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "يَسُومُونَكُمْ سُوٓءَ ٱلْعَذَابِ وَيُذَبِّحُونَ أَبْنَآءَكُمْ وَيَسْتَحْيُونَ نِسَآءَكُمْ",
+      "statementTr": "Mûsâ önceki baskıyı, ağır eziyeti, oğulların öldürülmesini ve kadınların sağ bırakılmasını hatırlatır.",
+      "scopeTr": "Fiiller anlatıdaki Firavun ailesine aittir; çağdaş bir gruba taşınmaz.",
+      "predicate": {
+        "id": "s014_6_oppression",
+        "labelTr": "Mûsâ önceki baskıyı, ağır eziyeti, oğulların öldürülmesini ve kadınların sağ bırakılmasını hatırlatır."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "pharaoh_people",
+        "labelTr": "Firavun ailesi",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-6-trial",
+      "verseId": "14:6",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَفِى ذَٰلِكُم بَلَآءٌ مِّن رَّبِّكُمْ عَظِيمٌ",
+      "statementTr": "Anlatılan durumun Rablerinden büyük bir sınanma olduğu bildirilir.",
+      "scopeTr": "İşaret zamirinin kurtuluş ve eziyet bağlamındaki kapsamı açık tutulur.",
+      "predicate": {
+        "id": "s014_6_trial",
+        "labelTr": "Anlatılan durumun Rablerinden büyük bir sınanma olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-7-ingratitude",
+      "verseId": "14:7",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+      "statementTr": "Nankörlük edilirse ilâhî azabın şiddetli olduğu uyarısı aktarılır.",
+      "scopeTr": "Şükür vaadiyle karşıt şarttır; tekil dünyevî felâketlere teşhis konulmaz.",
+      "predicate": {
+        "id": "s014_7_ingratitude",
+        "labelTr": "Nankörlük edilirse ilâhî azabın şiddetli olduğu uyarısı aktarılır."
+      },
+      "speaker": {
+        "id": "divine_reported_by_moses",
+        "labelTr": "Mûsâ’nın aktardığı ilâhî bildirim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_warning",
+      "contextVerseIds": [
+        "14:5",
+        "14:6"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "وَلَئِن كَفَرْتُمْ",
+          "labelTr": "Nankörlük edilmesi şartı",
+          "verseId": "14:7"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-8-independent",
+      "verseId": "14:8",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِن تَكْفُرُوٓا۟ أَنتُمْ وَمَن فِى ٱلْأَرْضِ جَمِيعًا فَإِنَّ ٱللَّهَ لَغَنِىٌّ حَمِيدٌ",
+      "statementTr": "Mûsâ bütün yeryüzü inkâr etse bile Allah'ın ihtiyaçsız ve övgüye lâyık olduğunu söyler.",
+      "scopeTr": "Varsayım bütün insanların fiilen inkâr ettiği bildirimi değildir.",
+      "predicate": {
+        "id": "s014_8_independent",
+        "labelTr": "Mûsâ bütün yeryüzü inkâr etse bile Allah'ın ihtiyaçsız ve övgüye lâyık olduğunu söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "إِن تَكْفُرُوٓا۟ أَنتُمْ وَمَن فِى ٱلْأَرْضِ جَمِيعًا",
+          "labelTr": "Bütün insanların inkârı varsayımı",
+          "verseId": "14:8"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-9-past",
+      "verseId": "14:9",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "أَلَمْ يَأْتِكُمْ نَبَؤُا۟ ٱلَّذِينَ مِن قَبْلِكُمْ قَوْمِ نُوحٍ وَعَادٍ وَثَمُودَ وَٱلَّذِينَ مِنۢ بَعْدِهِمْ",
+      "statementTr": "Önceki Nûh, Âd, Semûd ve sonraki toplulukların haberine ilişkin soru sorulur.",
+      "scopeTr": "9. ayetin Mûsâ'nın sözünün devamı veya yeni hitap oluşu açık tutulur.",
+      "predicate": {
+        "id": "s014_9_past",
+        "labelTr": "Önceki Nûh, Âd, Semûd ve sonraki toplulukların haberine ilişkin soru sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Söyleyen geçişi bağlam açısından ayrıca incelenmeli."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-9-knowledge",
+      "verseId": "14:9",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لَا يَعْلَمُهُمْ إِلَّا ٱللَّهُ",
+      "statementTr": "Anılan topluluklara ilişkin bilginin Allah'a mahsus olduğu bildirilir.",
+      "scopeTr": "İnsanların hiçbir tarihsel bilgiye erişemeyeceği anlamına genişletilmez.",
+      "predicate": {
+        "id": "s014_9_knowledge",
+        "labelTr": "Anılan topluluklara ilişkin bilginin Allah'a mahsus olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "patternAr": "إِلَّا ٱللَّهُ",
+          "labelTr": "Allah istisnası",
+          "verseId": "14:9"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-9-evidence",
+      "verseId": "14:9",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "جَآءَتْهُمْ رُسُلُهُم بِٱلْبَيِّنَٰتِ",
+      "statementTr": "Bu topluluklara elçilerinin açık kanıtlarla geldiği anlatılır.",
+      "scopeTr": "Kanıtların her bir tarihsel biçimi burada ayrıntılanmaz.",
+      "predicate": {
+        "id": "s014_9_evidence",
+        "labelTr": "Bu topluluklara elçilerinin açık kanıtlarla geldiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "messengers_14",
+        "labelTr": "Pasajdaki elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-9-gesture",
+      "verseId": "14:9",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "فَرَدُّوٓا۟ أَيْدِيَهُمْ فِىٓ أَفْوَٰهِهِمْ",
+      "statementTr": "Toplulukların ellerini ağızlarına götürmeleri şeklindeki tepki aktarılır.",
+      "scopeTr": "Jestin kesin anlamı ve zamir çözümü açık kapsamdır.",
+      "predicate": {
+        "id": "s014_9_gesture",
+        "labelTr": "Toplulukların ellerini ağızlarına götürmeleri şeklindeki tepki aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "İfade için öfke, şaşkınlık veya susturma gibi yorumlar ayrıca doğrulanmalı."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-9-reject",
+      "verseId": "14:9",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنَّا كَفَرْنَا بِمَآ أُرْسِلْتُم بِهِۦ",
+      "statementTr": "Topluluklar elçilere gönderilen mesajı inkâr ettiklerini söylerler.",
+      "scopeTr": "Aktarılan inkâr sözü ilâhî onay değildir.",
+      "predicate": {
+        "id": "s014_9_reject",
+        "labelTr": "Topluluklar elçilere gönderilen mesajı inkâr ettiklerini söylerler."
+      },
+      "speaker": {
+        "id": "deniers_14",
+        "labelTr": "Pasajda sözü aktarılan inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-9-doubt",
+      "verseId": "14:9",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَإِنَّا لَفِى شَكٍّ مِّمَّا تَدْعُونَنَآ إِلَيْهِ مُرِيبٍ",
+      "statementTr": "Topluluklar çağrıldıkları şeyden kuşku duyduklarını ifade ederler.",
+      "scopeTr": "Belirli tarihsel konuşmacıların beyanıdır.",
+      "predicate": {
+        "id": "s014_9_doubt",
+        "labelTr": "Topluluklar çağrıldıkları şeyden kuşku duyduklarını ifade ederler."
+      },
+      "speaker": {
+        "id": "deniers_14",
+        "labelTr": "Pasajda sözü aktarılan inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-10-creator",
+      "verseId": "14:10",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "أَفِى ٱللَّهِ شَكٌّ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "statementTr": "Elçiler göklerin ve yerin yaratıcısı Allah hakkında kuşku olup olamayacağını sorarlar.",
+      "scopeTr": "Soru önceki kuşku beyanına cevaptır.",
+      "predicate": {
+        "id": "s014_10_creator",
+        "labelTr": "Elçiler göklerin ve yerin yaratıcısı Allah hakkında kuşku olup olamayacağını sorarlar."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "contextVerseIds": [
+        "14:9"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-10-invite",
+      "verseId": "14:10",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "يَدْعُوكُمْ لِيَغْفِرَ لَكُم مِّن ذُنُوبِكُمْ وَيُؤَخِّرَكُمْ إِلَىٰٓ أَجَلٍ مُّسَمًّى",
+      "statementTr": "Elçiler Allah'ın bağışlama ve belli bir süreye kadar mühlet için çağırdığını bildirirler.",
+      "scopeTr": "Min ibaresinin kapsamı ve belirlenmiş sürenin mahiyeti açık tutulur.",
+      "predicate": {
+        "id": "s014_10_invite",
+        "labelTr": "Elçiler Allah'ın bağışlama ve belli bir süreye kadar mühlet için çağırdığını bildirirler."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:9"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "patternAr": "لِيَغْفِرَ لَكُم مِّن ذُنُوبِكُمْ",
+          "labelTr": "Günahları bağışlama amacı",
+          "verseId": "14:10"
+        }
+      ],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-10-human-objection",
+      "verseId": "14:10",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنْ أَنتُمْ إِلَّا بَشَرٌ مِّثْلُنَا",
+      "statementTr": "İnkârcılar elçilerin kendileri gibi insan olduklarını ileri sürerler.",
+      "scopeTr": "Beşer olma olgusu ile elçiliği reddetme çıkarımı ayrı tutulur.",
+      "predicate": {
+        "id": "s014_10_human_objection",
+        "labelTr": "İnkârcılar elçilerin kendileri gibi insan olduklarını ileri sürerler."
+      },
+      "speaker": {
+        "id": "deniers_14",
+        "labelTr": "Pasajda sözü aktarılan inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-10-ancestor",
+      "verseId": "14:10",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "تُرِيدُونَ أَن تَصُدُّونَا عَمَّا كَانَ يَعْبُدُ ءَابَآؤُنَا",
+      "statementTr": "İnkârcılar elçilerin kendilerini atalarının ibadetinden alıkoymak istediğini iddia ederler.",
+      "scopeTr": "Söz, karşı tarafın isnadıdır; elçilerin açıklanmış niyetinin tamamı sayılmaz.",
+      "predicate": {
+        "id": "s014_10_ancestor",
+        "labelTr": "İnkârcılar elçilerin kendilerini atalarının ibadetinden alıkoymak istediğini iddia ederler."
+      },
+      "speaker": {
+        "id": "deniers_14",
+        "labelTr": "Pasajda sözü aktarılan inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-10-demand",
+      "verseId": "14:10",
+      "familyIds": [
+        "s014-a-message-responsibility",
+        "s013-b-message-outcome"
+      ],
+      "patternAr": "فَأْتُونَا بِسُلْطَٰنٍ مُّبِينٍ",
+      "statementTr": "İnkârcılar açık bir kanıt getirilmesini talep ederler.",
+      "scopeTr": "Talep, elçinin bağımsız mucize gücü bulunduğunu ispatlamaz.",
+      "predicate": {
+        "id": "s014_10_demand",
+        "labelTr": "İnkârcılar açık bir kanıt getirilmesini talep ederler."
+      },
+      "speaker": {
+        "id": "deniers_14",
+        "labelTr": "Pasajda sözü aktarılan inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-11-human",
+      "verseId": "14:11",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِن نَّحْنُ إِلَّا بَشَرٌ مِّثْلُكُمْ",
+      "statementTr": "Elçiler kendilerinin de muhatapları gibi insan olduğunu kabul ederler.",
+      "scopeTr": "Beşerlik elçiliği dışlayan bir önerme değildir.",
+      "predicate": {
+        "id": "s014_11_human",
+        "labelTr": "Elçiler kendilerinin de muhatapları gibi insan olduğunu kabul ederler."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "messengers_14",
+        "labelTr": "Pasajdaki elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-11-favor",
+      "verseId": "14:11",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَلَٰكِنَّ ٱللَّهَ يَمُنُّ عَلَىٰ مَن يَشَآءُ مِنْ عِبَادِهِۦ",
+      "statementTr": "Elçiler Allah'ın kullarından dilediğine lütufta bulunduğunu söylerler.",
+      "scopeTr": "Bağlamda elçilik lütfu söz konusudur; lütfun tüm türleri sınırlandırılmaz.",
+      "predicate": {
+        "id": "s014_11_favor",
+        "labelTr": "Elçiler Allah'ın kullarından dilediğine lütufta bulunduğunu söylerler."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-11-permission",
+      "verseId": "14:11",
+      "familyIds": [
+        "s014-a-message-responsibility",
+        "s013-b-message-outcome"
+      ],
+      "patternAr": "وَمَا كَانَ لَنَآ أَن نَّأْتِيَكُم بِسُلْطَٰنٍ إِلَّا بِإِذْنِ ٱللَّهِ",
+      "statementTr": "Elçiler Allah'ın izni olmadan muhataplarına kanıt getiremeyeceklerini söylerler.",
+      "scopeTr": "İzin, talep edenin isteğinden veya elçinin şahsî yetkisinden ayrıdır.",
+      "predicate": {
+        "id": "s014_11_permission",
+        "labelTr": "Elçiler Allah'ın izni olmadan muhataplarına kanıt getiremeyeceklerini söylerler."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "patternAr": "إِلَّا بِإِذْنِ ٱللَّهِ",
+          "labelTr": "Allah'ın izni istisnası",
+          "verseId": "14:11"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "messengers_14",
+        "labelTr": "Pasajdaki elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-11-trust",
+      "verseId": "14:11",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+      "statementTr": "Elçilerin konuşmasında müminlerin Allah'a tevekkül etmesi istenir.",
+      "scopeTr": "Tevekkül sebeplere başvurmayı terk etme talimatı değildir.",
+      "predicate": {
+        "id": "s014_11_trust",
+        "labelTr": "Elçilerin konuşmasında müminlerin Allah'a tevekkül etmesi istenir."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-12-trust-reason",
+      "verseId": "14:12",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَمَا لَنَآ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدْ هَدَىٰنَا سُبُلَنَا",
+      "statementTr": "Elçiler yolları gösterilmişken Allah'a tevekkül etmemeleri için sebep bulunmadığını soru yoluyla bildirirler.",
+      "scopeTr": "Hidayet burada elçilerin tevekkül gerekçesidir.",
+      "predicate": {
+        "id": "s014_12_trust_reason",
+        "labelTr": "Elçiler yolları gösterilmişken Allah'a tevekkül etmemeleri için sebep bulunmadığını soru yoluyla bildirirler."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "messengers_14",
+        "labelTr": "Pasajdaki elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-12-patience",
+      "verseId": "14:12",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَلَنَصْبِرَنَّ عَلَىٰ مَآ ءَاذَيْتُمُونَا",
+      "statementTr": "Elçiler kendilerine verilen eziyete sabredeceklerini bildirirler.",
+      "scopeTr": "Belirli elçi konuşması, bütün mağdurlara pasif kalma emri değildir.",
+      "predicate": {
+        "id": "s014_12_patience",
+        "labelTr": "Elçiler kendilerine verilen eziyete sabredeceklerini bildirirler."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "messengers_14",
+        "labelTr": "Pasajdaki elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-12-trust",
+      "verseId": "14:12",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُتَوَكِّلُونَ",
+      "statementTr": "Tevekkül edenlerin Allah'a güvenmesi istenir.",
+      "scopeTr": "Son cümlenin anlatıcıya dönüşü veya konuşma devamı ayrıca incelenmelidir.",
+      "predicate": {
+        "id": "s014_12_trust",
+        "labelTr": "Tevekkül edenlerin Allah'a güvenmesi istenir."
+      },
+      "speaker": {
+        "id": "messengers_14",
+        "labelTr": "Pasajda sözü aktarılan elçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Söyleyen sınırı editoryal olarak açık bırakılmıştır."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1760/10-12-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-13-threat",
+      "verseId": "14:13",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لَنُخْرِجَنَّكُم مِّنْ أَرْضِنَآ أَوْ لَتَعُودُنَّ فِى مِلَّتِنَا",
+      "statementTr": "İnkârcılar elçileri sürgün veya kendi dinlerine dönme seçenekleriyle tehdit ederler.",
+      "scopeTr": "Dönüş sözü elçilerin önce aynı dini benimsediğini zorunlu olarak kanıtlamaz.",
+      "predicate": {
+        "id": "s014_13_threat",
+        "labelTr": "İnkârcılar elçileri sürgün veya kendi dinlerine dönme seçenekleriyle tehdit ederler."
+      },
+      "speaker": {
+        "id": "deniers_14",
+        "labelTr": "Pasajda sözü aktarılan inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1763/13-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "deniers_14",
+        "labelTr": "Pasajdaki inkârcılar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-13-destroy",
+      "verseId": "14:13",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لَنُهْلِكَنَّ ٱلظَّٰلِمِينَ",
+      "statementTr": "Elçilere zalimlerin helâk edileceği vahyedilir.",
+      "scopeTr": "Belirli tehdit ve vahiy bağlamıdır; beşerî şiddet yetkisi değildir.",
+      "predicate": {
+        "id": "s014_13_destroy",
+        "labelTr": "Elçilere zalimlerin helâk edileceği vahyedilir."
+      },
+      "speaker": {
+        "id": "divine_revelation_to_messengers",
+        "labelTr": "Elçilere bildirilen ilâhî vahiy",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1763/13-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-14-settle",
+      "verseId": "14:14",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَلَنُسْكِنَنَّكُمُ ٱلْأَرْضَ مِنۢ بَعْدِهِمْ",
+      "statementTr": "Elçilerin önceki zalimlerden sonra yurda yerleştirileceği vaat edilir.",
+      "scopeTr": "Vaadin genelliği konusunda yorum ayrımı vardır; güncel toprak hakkı türetilmez.",
+      "predicate": {
+        "id": "s014_14_settle",
+        "labelTr": "Elçilerin önceki zalimlerden sonra yurda yerleştirileceği vaat edilir."
+      },
+      "speaker": {
+        "id": "divine_revelation_to_messengers",
+        "labelTr": "Elçilere bildirilen ilâhî vahiy",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:13"
+      ],
+      "interpretationNotesTr": [
+        "Kur’an Yolu vaadin genel veya muhataplara özel yorumunu açık tutar."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1763/13-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-14-fear",
+      "verseId": "14:14",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "ذَٰلِكَ لِمَنْ خَافَ مَقَامِى وَخَافَ وَعِيدِ",
+      "statementTr": "Vaadin Allah'ın makamından ve tehdidinden çekinenlerle ilgili olduğu bildirilir.",
+      "scopeTr": "Makam için hesap huzuru, gözetim veya azap yorumları korunur.",
+      "predicate": {
+        "id": "s014_14_fear",
+        "labelTr": "Vaadin Allah'ın makamından ve tehdidinden çekinenlerle ilgili olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_revelation_to_messengers",
+        "labelTr": "Elçilere bildirilen ilâhî vahiy",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:13"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1763/13-14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "لِمَنْ خَافَ مَقَامِى وَخَافَ وَعِيدِ",
+          "labelTr": "Makamdan ve tehditten çekinme kapsamı",
+          "verseId": "14:14"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-15-seek",
+      "verseId": "14:15",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَٱسْتَفْتَحُوا۟",
+      "statementTr": "Hüküm veya zafer talep edildiği bildirilir.",
+      "scopeTr": "Talep edenlerin elçiler, inkârcılar veya her iki taraf oluşu açık kapsamdır.",
+      "predicate": {
+        "id": "s014_15_seek",
+        "labelTr": "Hüküm veya zafer talep edildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Özne ve isteğin anlamı tefsirden ayrıca denetlenmeli."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-15-fail",
+      "verseId": "14:15",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَخَابَ كُلُّ جَبَّارٍ عَنِيدٍ",
+      "statementTr": "Her inatçı zorbanın başarısızlığa uğradığı bildirilir.",
+      "scopeTr": "Niteleme kıssa ve karşılık bağlamındadır.",
+      "predicate": {
+        "id": "s014_15_fail",
+        "labelTr": "Her inatçı zorbanın başarısızlığa uğradığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-16-hell",
+      "verseId": "14:16",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "مِّن وَرَآئِهِۦ جَهَنَّمُ",
+      "statementTr": "Önceki zorba için cehennem bildirimi yapılır.",
+      "scopeTr": "Zamir 15. ayetteki zorba ile bağlamlandırılır.",
+      "predicate": {
+        "id": "s014_16_hell",
+        "labelTr": "Önceki zorba için cehennem bildirimi yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:15"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-16-drink",
+      "verseId": "14:16",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَيُسْقَىٰ مِن مَّآءٍ صَدِيدٍ",
+      "statementTr": "Ona irinli bir sudan içirileceği bildirilir.",
+      "scopeTr": "Ahiret tasviri dünyadaki cezalandırma yöntemi değildir.",
+      "predicate": {
+        "id": "s014_16_drink",
+        "labelTr": "Ona irinli bir sudan içirileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:15"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-17-swallow",
+      "verseId": "14:17",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "يَتَجَرَّعُهُۥ وَلَا يَكَادُ يُسِيغُهُۥ",
+      "statementTr": "Önceki içeceğin güçlükle yudumlanacağı ve yutulmasının zor olacağı bildirilir.",
+      "scopeTr": "Zamir önceki ayetteki içeceğe gider.",
+      "predicate": {
+        "id": "s014_17_swallow",
+        "labelTr": "Önceki içeceğin güçlükle yudumlanacağı ve yutulmasının zor olacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:16"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-17-death",
+      "verseId": "14:17",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَيَأْتِيهِ ٱلْمَوْتُ مِن كُلِّ مَكَانٍ وَمَا هُوَ بِمَيِّتٍ",
+      "statementTr": "Ölümün her yönden gelmesine rağmen o kişinin ölmeyeceği bildirilir.",
+      "scopeTr": "Ahiret tasvirindeki karşıtlık korunur; fiziksel ölüm modeli üretilmez.",
+      "predicate": {
+        "id": "s014_17_death",
+        "labelTr": "Ölümün her yönden gelmesine rağmen o kişinin ölmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:15",
+        "14:16"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-17-further",
+      "verseId": "14:17",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَمِن وَرَآئِهِۦ عَذَابٌ غَلِيظٌ",
+      "statementTr": "Bunun ötesinde ağır azap bulunduğu bildirilir.",
+      "scopeTr": "Azap dereceleri sayısallaştırılmaz.",
+      "predicate": {
+        "id": "s014_17_further",
+        "labelTr": "Bunun ötesinde ağır azap bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-18-ash",
+      "verseId": "14:18",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "مَّثَلُ ٱلَّذِينَ كَفَرُوا۟ بِرَبِّهِمْ أَعْمَٰلُهُمْ كَرَمَادٍ ٱشْتَدَّتْ بِهِ ٱلرِّيحُ فِى يَوْمٍ عَاصِفٍ",
+      "statementTr": "Rablerini inkâr edenlerin amelleri fırtınada savrulan küle benzetilir.",
+      "scopeTr": "Temsilin odağı amellerden elde edilecek sonuçtur; maddî kül iddiası değildir.",
+      "predicate": {
+        "id": "s014_18_ash",
+        "labelTr": "Rablerini inkâr edenlerin amelleri fırtınada savrulan küle benzetilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-18-gain",
+      "verseId": "14:18",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لَّا يَقْدِرُونَ مِمَّا كَسَبُوا۟ عَلَىٰ شَىْءٍ",
+      "statementTr": "Bu kişilerin kazandıklarından bir şeye güç yetiremeyecekleri bildirilir.",
+      "scopeTr": "Temsilin ahiret bağlamındaki kapsamı açık tutulur.",
+      "predicate": {
+        "id": "s014_18_gain",
+        "labelTr": "Bu kişilerin kazandıklarından bir şeye güç yetiremeyecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-18-error",
+      "verseId": "14:18",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "ذَٰلِكَ هُوَ ٱلضَّلَٰلُ ٱلْبَعِيدُ",
+      "statementTr": "Anlatılan durum uzak sapma olarak nitelenir.",
+      "scopeTr": "İşaret zamiri önceki temsil ve sonuçla birlikte okunur.",
+      "predicate": {
+        "id": "s014_18_error",
+        "labelTr": "Anlatılan durum uzak sapma olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-19-create",
+      "verseId": "14:19",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "أَلَمْ تَرَ أَنَّ ٱللَّهَ خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ",
+      "statementTr": "Allah'ın gökleri ve yeri hak ile yarattığı soru yoluyla hatırlatılır.",
+      "scopeTr": "Hak ile yaratmanın kapsamı tefsir ve bağlamla değerlendirilir.",
+      "predicate": {
+        "id": "s014_19_create",
+        "labelTr": "Allah'ın gökleri ve yeri hak ile yarattığı soru yoluyla hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1769/19-20-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-19-replace",
+      "verseId": "14:19",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِن يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ",
+      "statementTr": "Allah dilerse muhatapları giderip yeni bir yaratılmış topluluk getirebileceği bildirilir.",
+      "scopeTr": "Şartlı kudret bildirimi belirli bir olayın fiilen gerçekleşmesi değildir.",
+      "predicate": {
+        "id": "s014_19_replace",
+        "labelTr": "Allah dilerse muhatapları giderip yeni bir yaratılmış topluluk getirebileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1769/19-20-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "إِن يَشَأْ",
+          "labelTr": "Allah'ın dilemesi şartı",
+          "verseId": "14:19"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-20-easy",
+      "verseId": "14:20",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَمَا ذَٰلِكَ عَلَى ٱللَّهِ بِعَزِيزٍ",
+      "statementTr": "Önceki değiştirme fiilinin Allah'a zor olmadığı bildirilir.",
+      "scopeTr": "İşaret zamiri 19. ayetteki kudret bildirimine bağlıdır.",
+      "predicate": {
+        "id": "s014_20_easy",
+        "labelTr": "Önceki değiştirme fiilinin Allah'a zor olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "14:19"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1769/19-20-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-21-appear",
+      "verseId": "14:21",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَبَرَزُوا۟ لِلَّهِ جَمِيعًا",
+      "statementTr": "Herkesin Allah'ın huzuruna çıkması anlatılır.",
+      "scopeTr": "Ahiret sahnesidir; dünyadaki toplumsal karşılaşma değildir.",
+      "predicate": {
+        "id": "s014_21_appear",
+        "labelTr": "Herkesin Allah'ın huzuruna çıkması anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-21-follow",
+      "verseId": "14:21",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنَّا كُنَّا لَكُمْ تَبَعًا",
+      "statementTr": "Zayıf konumdakiler büyüklük taslayanların takipçileri olduklarını söylerler.",
+      "scopeTr": "Belirli konuşmacıların geçmişe dair beyanıdır.",
+      "predicate": {
+        "id": "s014_21_follow",
+        "labelTr": "Zayıf konumdakiler büyüklük taslayanların takipçileri olduklarını söylerler."
+      },
+      "speaker": {
+        "id": "weak_followers_14",
+        "labelTr": "Zayıf konumda olan takipçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-21-ask",
+      "verseId": "14:21",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "فَهَلْ أَنتُم مُّغْنُونَ عَنَّا مِنْ عَذَابِ ٱللَّهِ مِن شَىْءٍ",
+      "statementTr": "Takipçiler önderlerinin Allah'ın azabından bir şeyi savıp savamayacağını sorarlar.",
+      "scopeTr": "Soru kurtarma yetkisinin varlığına delil değildir.",
+      "predicate": {
+        "id": "s014_21_ask",
+        "labelTr": "Takipçiler önderlerinin Allah'ın azabından bir şeyi savıp savamayacağını sorarlar."
+      },
+      "speaker": {
+        "id": "weak_followers_14",
+        "labelTr": "Zayıf konumda olan takipçiler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "unmarked",
+      "modality": "question",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-21-reply",
+      "verseId": "14:21",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "لَوْ هَدَىٰنَا ٱللَّهُ لَهَدَيْنَٰكُمْ",
+      "statementTr": "Büyüklük taslayanlar Allah kendilerini hidayete erdirseydi takipçilerini de erdireceklerini söylerler.",
+      "scopeTr": "Bu söz onların karşı-olgusal savunmasıdır; ilâhî hüküm diye aktarılmaz.",
+      "predicate": {
+        "id": "s014_21_reply",
+        "labelTr": "Büyüklük taslayanlar Allah kendilerini hidayete erdirseydi takipçilerini de erdireceklerini söylerler."
+      },
+      "speaker": {
+        "id": "arrogant_leaders_14",
+        "labelTr": "Büyüklük taslayanlar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "لَوْ هَدَىٰنَا ٱللَّهُ",
+          "labelTr": "Onların ileri sürdüğü karşı-olgusal şart",
+          "verseId": "14:21"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-21-noescape",
+      "verseId": "14:21",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "سَوَآءٌ عَلَيْنَآ أَجَزِعْنَآ أَمْ صَبَرْنَا مَا لَنَا مِن مَّحِيصٍ",
+      "statementTr": "Önderler sabretseler de sızlansalar da kaçışları olmadığını söylerler.",
+      "scopeTr": "Ahiret sahnesindeki çaresizlik, dünyadaki sabrın değersizliği değildir.",
+      "predicate": {
+        "id": "s014_21_noescape",
+        "labelTr": "Önderler sabretseler de sızlansalar da kaçışları olmadığını söylerler."
+      },
+      "speaker": {
+        "id": "arrogant_leaders_14",
+        "labelTr": "Büyüklük taslayanlar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-22-promise",
+      "verseId": "14:22",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنَّ ٱللَّهَ وَعَدَكُمْ وَعْدَ ٱلْحَقِّ وَوَعَدتُّكُمْ فَأَخْلَفْتُكُمْ",
+      "statementTr": "Şeytan Allah'ın gerçek vaadini, kendi bozduğu vaadiyle karşılaştırır.",
+      "scopeTr": "Şeytanın itirafıdır; onun bütün sözleri ayrı ayrı ilâhî beyan değildir.",
+      "predicate": {
+        "id": "s014_22_promise",
+        "labelTr": "Şeytan Allah'ın gerçek vaadini, kendi bozduğu vaadiyle karşılaştırır."
+      },
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-22-power",
+      "verseId": "14:22",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَمَا كَانَ لِىَ عَلَيْكُم مِّن سُلْطَٰنٍ إِلَّآ أَن دَعَوْتُكُمْ فَٱسْتَجَبْتُمْ لِى",
+      "statementTr": "Şeytan zorlayıcı yetkisinin olmadığını, çağırdığını ve muhataplarının karşılık verdiğini söyler.",
+      "scopeTr": "İstisna çağrı ve kabulü gösterir; her tür etkisizliği veya ayartmanın yokluğunu söylemez.",
+      "predicate": {
+        "id": "s014_22_power",
+        "labelTr": "Şeytan zorlayıcı yetkisinin olmadığını, çağırdığını ve muhataplarının karşılık verdiğini söyler."
+      },
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "patternAr": "إِلَّآ أَن دَعَوْتُكُمْ فَٱسْتَجَبْتُمْ لِى",
+          "labelTr": "Çağrı ve muhatabın karşılık vermesi",
+          "verseId": "14:22"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-22-blame",
+      "verseId": "14:22",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "فَلَا تَلُومُونِى وَلُومُوٓا۟ أَنفُسَكُم",
+      "statementTr": "Şeytan kendisi yerine muhatapların kendilerini kınamalarını ister.",
+      "scopeTr": "Sözün şeytana ait oluşu korunur; şeytanın sorumluluğunu ortadan kaldıran norm değildir.",
+      "predicate": {
+        "id": "s014_22_blame",
+        "labelTr": "Şeytan kendisi yerine muhatapların kendilerini kınamalarını ister."
+      },
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-22-nohelp",
+      "verseId": "14:22",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "مَّآ أَنَا۠ بِمُصْرِخِكُمْ وَمَآ أَنتُم بِمُصْرِخِىَّ",
+      "statementTr": "Şeytan iki tarafın birbirini kurtaramayacağını söyler.",
+      "scopeTr": "Karşılıklı kurtarma olumsuzluğu ahiret sahnesine aittir.",
+      "predicate": {
+        "id": "s014_22_nohelp",
+        "labelTr": "Şeytan iki tarafın birbirini kurtaramayacağını söyler."
+      },
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-22-disown",
+      "verseId": "14:22",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنِّى كَفَرْتُ بِمَآ أَشْرَكْتُمُونِ مِن قَبْلُ",
+      "statementTr": "Şeytan daha önce kendisinin ortak koşulmasını reddettiğini bildirir.",
+      "scopeTr": "Reddin zamanı ve ifadenin yorumları ayrı inceleme konusudur.",
+      "predicate": {
+        "id": "s014_22_disown",
+        "labelTr": "Şeytan daha önce kendisinin ortak koşulmasını reddettiğini bildirir."
+      },
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-22-pain",
+      "verseId": "14:22",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنَّ ٱلظَّٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌ",
+      "statementTr": "Zalimlere acı azap bildirimi yapılır.",
+      "scopeTr": "Son cümlenin şeytan konuşmasının devamı veya anlatıcıya dönüş olması açık tutulur.",
+      "predicate": {
+        "id": "s014_22_pain",
+        "labelTr": "Zalimlere acı azap bildirimi yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [
+        "Söyleyen sınırı tefsir ve söylem açısından açık."
+      ],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0br%C3%A2h%C3%AEm-suresi/1772/22-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-23-gardens",
+      "verseId": "14:23",
+      "familyIds": [
+        "s014-a-message-responsibility",
+        "s013-b-message-outcome"
+      ],
+      "patternAr": "وَأُدْخِلَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+      "statementTr": "İman edip salih amel işleyenlerin ırmaklar akan cennetlere alınacağı bildirilir.",
+      "scopeTr": "İman ve salih amel bileşik niteleme olarak korunur.",
+      "predicate": {
+        "id": "s014_23_gardens",
+        "labelTr": "İman edip salih amel işleyenlerin ırmaklar akan cennetlere alınacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "believers_good_deeds",
+        "labelTr": "İman edip salih amel işleyenler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s014-23-lasting",
+      "verseId": "14:23",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "خَٰلِدِينَ فِيهَا بِإِذْنِ رَبِّهِمْ",
+      "statementTr": "Cennette Rablerinin izniyle sürekli kalacakları bildirilir.",
+      "scopeTr": "Önceki iman ve amel grubunun akıbetidir.",
+      "predicate": {
+        "id": "s014_23_lasting",
+        "labelTr": "Cennette Rablerinin izniyle sürekli kalacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "patternAr": "بِإِذْنِ رَبِّهِمْ",
+          "labelTr": "Rablerinin izni",
+          "verseId": "14:23"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s014-23-peace",
+      "verseId": "14:23",
+      "familyIds": [
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "تَحِيَّتُهُمْ فِيهَا سَلَٰمٌ",
+      "statementTr": "Cennetteki selamlaşmalarının esenlik olduğu bildirilir.",
+      "scopeTr": "Zamir önceki cennet sakinlerine aittir.",
+      "predicate": {
+        "id": "s014_23_peace",
+        "labelTr": "Cennetteki selamlaşmalarının esenlik olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s014-a-r-1",
+      "from": "s014-1-purpose",
+      "to": "s014-5-light",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Kitabın insanları aydınlığa çıkarma amacı Mûsâ'ya verilen benzer görevle birlikte okunur.",
+      "contributionTr": "Vahyin amacı ile belirli elçinin görevi arasındaki ortak yön görünür.",
+      "differenceTr": "1 insanlara dönük kitap; 5 Mûsâ'nın kavmine verilen emir.",
+      "scopeTr": "İki hitabın muhatapları ve izin kayıtları aynen korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-2",
+      "from": "s014-5-days",
+      "to": "s014-6-remember",
+      "type": "illustrated_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Allah'ın günlerini hatırlatma görevi kurtuluş nimetini hatırlatan Mûsâ sözüyle somutlaşır.",
+      "contributionTr": "Genel hatırlatma ile kıssadaki somut olay ayrılır.",
+      "differenceTr": "5 görev; 6 geçmiş kurtuluşun anılması.",
+      "scopeTr": "6. ayet günler ifadesinin tüm kapsamını tüketmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-3",
+      "from": "s014-7-ingratitude",
+      "to": "s014-8-independent",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Nankörlüğe ilişkin uyarı Allah'ın insanların inkârından bağımsız oluşuyla okunur.",
+      "contributionTr": "Uyarının Allah'ın bir ihtiyacından kaynaklandığı çıkarımı önlenir.",
+      "differenceTr": "7 koşullu uyarı; 8 evrensel inkâr varsayımı.",
+      "scopeTr": "İki ayrı şart tek bir olay veya tek bir hüküm yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-4",
+      "from": "s014-9-doubt",
+      "to": "s014-10-creator",
+      "type": "narrative_resolved_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Kuşku beyanına karşı elçiler yaratıcı Allah hakkında kuşku sorusuyla cevap verir.",
+      "contributionTr": "Konuşmanın iki tarafı ve cevap konusu belirginleşir.",
+      "differenceTr": "9 inkârcıların kuşkusu; 10 elçilerin sorusu.",
+      "scopeTr": "Kuşku beyanı ile elçi cevabı aynı konuşmacıya atfedilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-5",
+      "from": "s014-10-human-objection",
+      "to": "s014-11-human",
+      "type": "narrative_resolved_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Elçilerin beşerliği itirazına elçiler bu niteliği kabul ederek cevap verir.",
+      "contributionTr": "Olgunun kabulü ile elçiliğin reddi arasındaki ayrım görülür.",
+      "differenceTr": "10 itiraz; 11 beşerliğin kabulü.",
+      "scopeTr": "Beşerlikten elçiliğin imkânsızlığı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-6",
+      "from": "s014-10-demand",
+      "to": "s014-11-permission",
+      "type": "narrative_resolved_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Kanıt talebine elçiler ilâhî izin sınırını açıklayarak cevap verirler.",
+      "contributionTr": "Talep ve kanıt getirme yetkisinin ayrılığı gösterilir.",
+      "differenceTr": "10 inkârcıların talebi; 11 elçilerin sınır beyanı.",
+      "scopeTr": "Her talebin yerine getirileceği söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-7",
+      "from": "s014-11-trust",
+      "to": "s014-12-trust-reason",
+      "type": "supported_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Tevekkül çağrısı elçilerin kendilerine yol gösterilmiş olmasına dayanan tevekkül gerekçesiyle okunur.",
+      "contributionTr": "Güvenin anlatı içindeki gerekçesi görülür.",
+      "differenceTr": "11 müminlere çağrı; 12 elçilerin kendi gerekçesi.",
+      "scopeTr": "Elçilerin özel hidayet deneyimi bütün muhataplara aynen taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-8",
+      "from": "s014-12-patience",
+      "to": "s014-13-threat",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Eziyete sabır beyanı takip eden sürgün ve din değiştirme tehdidiyle aynı anlatıda okunur.",
+      "contributionTr": "Baskının daha sonra aldığı biçim görünür.",
+      "differenceTr": "12 elçilerin kararlılığı; 13 inkârcıların tehdidi.",
+      "scopeTr": "13. ayet daha önceki tüm eziyet biçimlerini listelemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-9",
+      "from": "s014-13-destroy",
+      "to": "s014-14-settle",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Zalimlerin helâkine ilişkin vahiy, elçilerin ardından yerleştirileceği vaadiyle tamamlanır.",
+      "contributionTr": "Vahyin iki farklı muhatap ve sonucu ayrılır.",
+      "differenceTr": "13 zalimlerin sonu; 14 elçilere vaat.",
+      "scopeTr": "Modern topluluklara otomatik siyasî veya hukukî sonuç yüklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-10",
+      "from": "s014-15-fail",
+      "to": "s014-16-hell",
+      "type": "specified_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "İnatçı zorbanın başarısızlığı, ardından onun için bildirilen cehennemle ayrıntılanır.",
+      "contributionTr": "Kıssa akıbetinin sonraki ayetteki boyutu görünür.",
+      "differenceTr": "15 başarısızlık; 16 cehennem bildirimi.",
+      "scopeTr": "Güncel kişiler hakkında kesin ahiret hükmü kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-11",
+      "from": "s014-16-drink",
+      "to": "s014-17-swallow",
+      "type": "specified_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "İçirilen sıvının ardından onun güçlükle yutulacağı açıklanır.",
+      "contributionTr": "Zamirin gönderdiği içecek ve tasvirin devamı görülür.",
+      "differenceTr": "16 içirilen şey; 17 içmenin güçlüğü.",
+      "scopeTr": "Ahiret tasviri dünyevî uygulamaya dönüştürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-12",
+      "from": "s014-3-error",
+      "to": "s014-18-error",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Dünya tercihi ve engelleme bağlamındaki sapma nitelemesi, amellerin kül temsili sonundaki sapma nitelemesiyle okunur.",
+      "contributionTr": "Aynı nitelemenin ayrı yargı bağlamları belirginleşir.",
+      "differenceTr": "3 davranış grubu; 18 amellerin sonuçsuzluğu temsili.",
+      "scopeTr": "İki grup bütün nitelikleriyle özdeş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-13",
+      "from": "s014-19-replace",
+      "to": "s014-20-easy",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Şartlı değiştirme kudreti, bunun Allah'a zor olmadığını bildiren sonraki ayetle okunur.",
+      "contributionTr": "İşaret zamirinin referenti ve kudret açıklaması görünür.",
+      "differenceTr": "19 şartlı fiil; 20 zorluk olumsuzluğu.",
+      "scopeTr": "Şartlı ifade fiilen gerçekleşen bir değişim değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-14",
+      "from": "s014-21-ask",
+      "to": "s014-22-nohelp",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Takipçilerin önderlerinden kurtuluş istemesi, şeytanın karşılıklı kurtarma yokluğunu beyan ettiği ayrı sahneyle okunur.",
+      "contributionTr": "Ahiret sahnesinde iki ayrı otorite ilişkisinin sınırı görünür.",
+      "differenceTr": "21 zayıflar ve önderler; 22 şeytan ve ona uyanlar.",
+      "scopeTr": "Konuşmacılar veya takipçi grupları özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-15",
+      "from": "s014-18-gain",
+      "to": "s014-23-gardens",
+      "type": "contrasted_with",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "İnkâr bağlamındaki kazançtan yararlanamama ile iman ve salih amel sahiplerinin cennet akıbeti karşılaştırılır.",
+      "contributionTr": "İki farklı grubun farklı karşılıkları ayrılır.",
+      "differenceTr": "18 kül temsili; 23 cennet bildirimi.",
+      "scopeTr": "Tekil kişilere yönelik sonuç veya eksiksiz amel hesabı üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-16",
+      "from": "s014-4-language",
+      "to": "s013-40-delivery",
+      "type": "complemented_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "Elçinin açıklama için kavminin diliyle gönderilmesi tebliğ göreviyle birlikte okunur.",
+      "contributionTr": "Açıklamanın dil boyutu ve tebliğin görev sınırı görünür.",
+      "differenceTr": "14 dil ve amaç; 13 tebliğ ile hesap ayrımı.",
+      "scopeTr": "İlk muhatap dili vahyin sonraki muhataplarını dışlamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-17",
+      "from": "s014-11-permission",
+      "to": "s013-38-permission",
+      "type": "reformulated_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "Elçilerin izin olmadan kanıt getirememe beyanı Ra‘d'daki elçi hakkında izin sınırıyla okunur.",
+      "contributionTr": "Aktarılan elçi sözü ile genel ilâhî bildirim ayrı katmanlarda görülür.",
+      "differenceTr": "14 elçilerin muhataplarına cevabı; 13 genel elçi bildirimi.",
+      "scopeTr": "Sultan ile ayet sözcüklerinin bütün kullanımları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s014-a-r-18",
+      "from": "s014-23-gardens",
+      "to": "s013-35-rivers",
+      "type": "complemented_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "İman ve salih amel sahiplerinin cennete girişi takva sahiplerine vaat edilen cennet tasviriyle okunur.",
+      "contributionTr": "Giriş bildirimi ve cennetin nitelikleri ayrılır.",
+      "differenceTr": "14 iman ve amel grubu; 13 takva grubu.",
+      "scopeTr": "Grup tanımları eksiksiz eşdeğer sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "14:7",
+      "toVerse": "14:23",
+      "reasonTr": "Şükür karşılığı artış vaadi ile cennete girişin bileşik nitelemesi aynı karşılık veya yeter şart değildir."
+    },
+    {
+      "fromVerse": "14:21",
+      "toVerse": "14:22",
+      "reasonTr": "Ahiret konuşmacılarının çaresizliğinden önderlerin ve şeytanın aynı varlık olduğu sonucu çıkarılmaz."
+    }
+  ]
+}
