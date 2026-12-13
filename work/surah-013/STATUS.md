@@ -1,15 +1,17 @@
-# Ra‘d 13:1–24 · ilk editoryal inceleme
+# Ra‘d 13:25–43 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD 023ba676f674165820c1a92ea8e34f8b45613885; Yûsuf 12:101 kısa scopeTr CI hatası ayrı commit ile düzeltildi. Düzeltme CI 49052210713: completed/success. 24 ayet, 81 yeni önerme, 21 anlam bağı, 8 analitik bağ; 2 kanonik önerme yeniden kullanıldı. Özgün Arapça tam ibare ve facet'ler tekil eşleşme ön kontrolünden geçti; asgari metin uzunlukları kontrol edildi. Yerel npm çalıştırılmadı (GitHub DNS erişimi yok). Etkin review üzerinden 1731/6236; Ra‘d 24/43. Tüm 24 ayet partial. Derlenmiş manifest elle değiştirilmedi.
+13 Aralık 2026. Başlangıç HEAD 293c13751d141e3f840ca18030e03170599c1e79; CI 49052659601 başarılı. 19 ayet, 68 yeni önerme, 21 anlam bağı, 7 analitik bağ; 13:25 için mevcut birleşik kanonik önerme yeniden kullanıldı. Özgün Arapça ibarelerin tekil eşleşmesi ve aile üyelikleri ön kontrolden geçti. Yerel npm çalıştırılmadı; CI sonucu bekleniyor. Etkin review üzerinden 1750/6236; Ra‘d 43/43 ilk tur, tüm yeni kayıtlar partial. Derlenmiş manifest elle değiştirilmedi.
 
 ## Erişilen kaynaklar
-- 13:1 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1708/1-ayet-tefsiri — Kur’an Yolu III, 270–271: kitap için Kur’an, sûre ve önceki kitaplar yorumları; âyetlerin kapsamı da farklı yorumlanır.
-- 13:14 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1721/14-ayet-tefsiri — İndeksli başlangıçta insanın sığınma ve yardım isteme ihtiyacı ile Allah'a yöneliş açıklanır; bütün tefsir gövdesi kontrol edilmedi.
-- 13:17 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ra%27d-S%C3%BBresi-13/ayet-14/kuran-yolu-meali-5 — İndeksli açıklamada su ve madenin yararlı özü hakka; köpük ve curuf geçici bâtıla benzetilir.
-- 13:19, 13:20, 13:21, 13:22 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1726/19-22-ayet-tefsiri — III, 284–285: görme benzetmesi iman ve kavrayış bağlamındadır; ahde vefa, korunacak ilişkiler, sabır, namaz, harcama ve iyilikle karşılık verme akıl sahiplerinin nitelikleri olarak açıklanır.
-- 13:23, 13:24 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1730/23-24-ayet-tefsiri — III, 285–286: cennette yakınların beraberliği liyakat şartına bağlıdır; Tûr 52:21 atfı ayrıca denetlenmelidir.
+- 13:27, 13:28 — https://kuran.diyanet.gov.tr/tefsir/Ra%C3%A2%E2%82%AC%E2%84%A2d-suresi/1734/27-28-ayet-tefsiri — İndeksli tefsir başlangıcı peygamberin aslî görevini doğruyu bildirme ve uyarma olarak açıklar; bütün gövde okunmadı.
+- 13:30 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1737/30-ayet-tefsiri — İndeksli tefsir başlangıcında müşriklerin kendi seçtikleri mucize taleplerinin reddi vurgulanır; tam gövde açık.
+- 13:36 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1743/36-ayet-tefsiri — Kur’an Yolu III, 294: kitap verilenlerin Müslümanlar veya önceki kitapların insaflı mensupları olabileceği, kısmen inkâr edenlerin kimliği hakkında farklı görüşler aktarılır.
+- 13:38 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1745/38-ayet-tefsiri — Kur’an Yolu III, 296–297: aile sahibi olmanın elçiliğe engel olmadığı, mucizenin Allah’ın iznine bağlılığı ve kayıt/şeriat kitabı yorumları açıklanır.
+- 13:40 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1747/40-ayet-tefsiri — Kur’an Yolu III, 297–298: elçinin cezanın gerçekleşmesini görmesinin zorunlu olmadığı ve tebliğ ile ilâhî hesabın ayrılığı vurgulanır; 38. ayete açık gönderme yapılır.
+- 13:35, 13:41 — https://kuran.diyanet.gov.tr/kuran?ayet=41&mode=tefsir&sure=13 — İndeksli Kur’an Yolu: 35 cennet gölgesi ve nimetleri; 41 yerin eksiltilmesi için doğal aşınma ve toprak kaybı yorumları aktarılır. 41'in bütün gövdesi kontrol edilmedi.
+- 13:43 — https://kuran.diyanet.gov.tr/tefsir/Ra%27d-suresi/1750/43-ayet-tefsiri — Kur’an Yolu III, 298–299: önceki kitap âlimleri, Varaka gibi bilgi sahipleri ve vahyi kavrayan daha geniş çevre yorumlarını aktarır; sonuncusunu tercih eder. 36 ve Mâide 48'e açık atıf vardır.
 
-2, 7, 11 özel tefsir aramaları ilgili gövdeye ulaşmadı; kaynak kontrolü sayılmadı. Diğer açık tefsir kapsamları review içinde. 19–22 ve 23–24 tefsirindeki açık bağlantılar ayrı sicile henüz alınmadı; bağlar editorial_reasoned. Kanonik tarama narratives ve derlenmiş sûre çalışma verisiyle sınırlı; Yûsuf 103 etkin uç kontrolü yapıldı, 13:25 mevcut birleşik karşı grup korundu. Yaratılış anlatımından bilimsel mekanizma, 11'den mağdur suçlaması, görme benzetmesinden engellilik hükmü ve 23'ten yakınlara koşulsuz kurtuluş çıkarılmadı. Bağımsız uzman onayı yok. Canlı Site güncellenmedi.
+25–26 yalnız meal bulundu; 31 yalnız meal başlangıcı okundu; 39 ve 41 doğrudan eski portal kabuğu verdi, 41 için indeksli birincil tefsir ayrıca bulundu. Kaynak atıf sicili güncellenmedi; tüm yeni bağlar editorial_reasoned. Kanonik tarama 7 etkin anlam paketiyle sınırlı, tüm paketlerin küresel taraması açık. Bağımsız uzman onayı yok. Yetkili Sites yayını doğrulanamadı, canlı Site güncellenmedi. Android planı korunur.
 
 ## Sıradaki iş
-Yeni CI sonucunu denetle; hata varsa düzelt. Ra‘d 25–43 kapanış pasajına geç. Açık kapsam kuyruğu korunur.
+Yeni CI sonucunu kontrol et; hata varsa düzelt. İbrâhim sûresi 1. ayetten itibaren başla. Açık kapsam kuyruğunu koru.
