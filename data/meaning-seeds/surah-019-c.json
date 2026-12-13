@@ -1,0 +1,2385 @@
+{
+  "metadata": {
+    "id": "surah-019-c",
+    "surahId": 19,
+    "range": [
+      66,
+      98
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s019-c-resurrection-account-tawhid",
+      "titleTr": "Meryem: diriliş, karşılık ve tevhid",
+      "questionTr": "Diriliş itirazı, dünyevî üstünlük iddiası, şefaat ve kulluk hangi kapsamlarla okunur?",
+      "summaryTr": "İlk yaratılış, âhiret karşılığı, alıntılanan sözler, tevhid ve tebliğ maksadı sınırlı önermelerle ayrılır.",
+      "searchTermsTr": [
+        "diriliş",
+        "vürûd",
+        "hidayet",
+        "şefaat",
+        "ahit",
+        "tevhid",
+        "sevgi"
+      ],
+      "mainVerseIds": [
+        "19:66",
+        "19:67",
+        "19:68",
+        "19:69",
+        "19:70",
+        "19:71",
+        "19:72",
+        "19:73",
+        "19:74",
+        "19:75",
+        "19:76",
+        "19:77",
+        "19:78",
+        "19:79",
+        "19:80",
+        "19:81",
+        "19:82",
+        "19:83",
+        "19:84",
+        "19:85",
+        "19:86",
+        "19:87",
+        "19:88",
+        "19:89",
+        "19:90",
+        "19:91",
+        "19:92",
+        "19:93",
+        "19:94",
+        "19:95",
+        "19:96",
+        "19:97",
+        "19:98"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s019-66-doubt",
+      "verseId": "19:66",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "İnsan öldükten sonra canlı olarak çıkarılıp çıkarılmayacağını sorar.",
+      "patternAr": "أَءِذَا مَا مِتُّ لَسَوْفَ أُخْرَجُ حَيًّا",
+      "predicate": {
+        "id": "s019_66_doubt",
+        "labelTr": "İnsan öldükten sonra canlı olarak çıkarılıp çıkarılmayacağını sorar."
+      },
+      "speaker": {
+        "id": "s019_human_66",
+        "labelTr": "66. ayetteki sorgulayan insan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:65"
+      ],
+      "scopeTr": "Dirilişi sorgulayan aktarılan söz; bütün insanların inancı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:66",
+          "patternAr": "أَءِذَا مَا مِتُّ",
+          "labelTr": "Ölümden sonraki durum."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-67-remember",
+      "verseId": "19:67",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "İnsanın hatırlamaması soru biçiminde ele alınır.",
+      "patternAr": "أَوَلَا يَذْكُرُ ٱلْإِنسَٰنُ",
+      "predicate": {
+        "id": "s019_67_remember",
+        "labelTr": "İnsanın hatırlamaması soru biçiminde ele alınır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "19:66"
+      ],
+      "scopeTr": "Soru önceki diriliş itirazına yöneliktir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-67-created",
+      "verseId": "19:67",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Allah insanı önceden hiçbir şey değilken yarattığını bildirir.",
+      "patternAr": "أَنَّا خَلَقْنَٰهُ مِن قَبْلُ وَلَمْ يَكُ شَيْـًٔا",
+      "predicate": {
+        "id": "s019_67_created",
+        "labelTr": "Allah insanı önceden hiçbir şey değilken yarattığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:66"
+      ],
+      "scopeTr": "İlk yaratılış diriliş itirazına cevap bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-68-gather",
+      "verseId": "19:68",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Allah onları ve şeytanları muhakkak toplayacağını bildirir.",
+      "patternAr": "فَوَرَبِّكَ لَنَحْشُرَنَّهُمْ وَٱلشَّيَٰطِينَ",
+      "predicate": {
+        "id": "s019_68_gather",
+        "labelTr": "Allah onları ve şeytanları muhakkak toplayacağını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:67"
+      ],
+      "scopeTr": "Önceki itiraz sahipleri bağlamı; şeytanların kimliği tefsirde yorumlanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-68-kneel",
+      "verseId": "19:68",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Ardından cehennem çevresinde diz çökmüş halde hazır edilecekleri bildirilir.",
+      "patternAr": "ثُمَّ لَنُحْضِرَنَّهُمْ حَوْلَ جَهَنَّمَ جِثِيًّا",
+      "predicate": {
+        "id": "s019_68_kneel",
+        "labelTr": "Ardından cehennem çevresinde diz çökmüş halde hazır edilecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:67"
+      ],
+      "scopeTr": "Mahşer tasviri; dünya cezası emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-69-select",
+      "verseId": "19:69",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Her gruptan Rahmân'a karşı en azgın olanların ayrılacağı bildirilir.",
+      "patternAr": "ثُمَّ لَنَنزِعَنَّ مِن كُلِّ شِيعَةٍ أَيُّهُمْ أَشَدُّ عَلَى ٱلرَّحْمَٰنِ عِتِيًّا",
+      "predicate": {
+        "id": "s019_69_select",
+        "labelTr": "Her gruptan Rahmân'a karşı en azgın olanların ayrılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:68"
+      ],
+      "scopeTr": "Ayırmanın sonucu ve grubun tümü hakkındaki farklı tefsirler saklıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-70-know",
+      "verseId": "19:70",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Allah ateşe girmeye daha lâyık olanları en iyi bildiğini bildirir.",
+      "patternAr": "ثُمَّ لَنَحْنُ أَعْلَمُ بِٱلَّذِينَ هُمْ أَوْلَىٰ بِهَا صِلِيًّا",
+      "predicate": {
+        "id": "s019_70_know",
+        "labelTr": "Allah ateşe girmeye daha lâyık olanları en iyi bildiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:69"
+      ],
+      "scopeTr": "Nihai değerlendirme Allah'a aittir; insanlara sınıflama yetkisi vermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-71-arrival",
+      "verseId": "19:71",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Muhataplardan oraya varmayacak kimse olmadığı bildirilir.",
+      "patternAr": "وَإِن مِّنكُمْ إِلَّا وَارِدُهَا",
+      "predicate": {
+        "id": "s019_71_arrival",
+        "labelTr": "Muhataplardan oraya varmayacak kimse olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:70"
+      ],
+      "scopeTr": "Vürûdun giriş, geçiş veya potansiyel durum anlamı ve muhatap kapsamı ihtilaflıdır; herkesin cezalandırılacağı şeklinde kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-71-decree",
+      "verseId": "19:71",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Bu durum Rabbin kesinleşmiş hükmü olarak bildirilir.",
+      "patternAr": "كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَّقْضِيًّا",
+      "predicate": {
+        "id": "s019_71_decree",
+        "labelTr": "Bu durum Rabbin kesinleşmiş hükmü olarak bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:70"
+      ],
+      "scopeTr": "Kesinlik vürûdun ihtilaflı mahiyetini ortadan kaldırmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-72-save",
+      "verseId": "19:72",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah takvâ sahiplerini kurtaracağını bildirir.",
+      "patternAr": "ثُمَّ نُنَجِّى ٱلَّذِينَ ٱتَّقَوا۟",
+      "predicate": {
+        "id": "s019_72_save",
+        "labelTr": "Allah takvâ sahiplerini kurtaracağını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:71"
+      ],
+      "scopeTr": "71'in muhatap ve vürûd yorumu açık kalır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-72-leave",
+      "verseId": "19:72",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Zalimlerin orada diz çökmüş halde bırakılacağı bildirilir.",
+      "patternAr": "وَّنَذَرُ ٱلظَّٰلِمِينَ فِيهَا جِثِيًّا",
+      "predicate": {
+        "id": "s019_72_leave",
+        "labelTr": "Zalimlerin orada diz çökmüş halde bırakılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:71"
+      ],
+      "scopeTr": "Âhiret karşılığı; kişilerin nihai durumu otomatik belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-73-status",
+      "verseId": "19:73",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Açık ayetler okununca inkâr edenler inananlara iki gruptan hangisinin konumu ve meclisinin daha iyi olduğunu sorar.",
+      "patternAr": "وَإِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُنَا بَيِّنَٰتٍ قَالَ ٱلَّذِينَ كَفَرُوا۟ لِلَّذِينَ ءَامَنُوٓا۟ أَىُّ ٱلْفَرِيقَيْنِ خَيْرٌ مَّقَامًا وَأَحْسَنُ نَدِيًّا",
+      "predicate": {
+        "id": "s019_73_status",
+        "labelTr": "Açık ayetler okununca inkâr edenler inananlara iki gruptan hangisinin konumu ve meclisinin daha iyi olduğunu sorar."
+      },
+      "speaker": {
+        "id": "s019_deniers_73",
+        "labelTr": "73. ayetteki inkâr edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:72"
+      ],
+      "scopeTr": "Aktarılan üstünlük iddiası ilâhî onay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2323/73-75-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:73",
+          "patternAr": "وَإِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُنَا بَيِّنَٰتٍ",
+          "labelTr": "Açık ayetler kendilerine okununca."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-74-past",
+      "verseId": "19:74",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Allah onlardan önce eşya ve görünüşçe daha iyi nice nesli helâk ettiğini bildirir.",
+      "patternAr": "وَكَمْ أَهْلَكْنَا قَبْلَهُم مِّن قَرْنٍ هُمْ أَحْسَنُ أَثَٰثًا وَرِءْيًا",
+      "predicate": {
+        "id": "s019_74_past",
+        "labelTr": "Allah onlardan önce eşya ve görünüşçe daha iyi nice nesli helâk ettiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:73"
+      ],
+      "scopeTr": "Servetin kendisi helâk nedeni diye belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-75-respite",
+      "verseId": "19:75",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Peygambere sapıklıkta olan kimseye Rahmân'ın mühlet vermesine ilişkin sözü söylemesi emredilir.",
+      "patternAr": "قُلْ مَن كَانَ فِى ٱلضَّلَٰلَةِ فَلْيَمْدُدْ لَهُ ٱلرَّحْمَٰنُ مَدًّا",
+      "predicate": {
+        "id": "s019_75_respite",
+        "labelTr": "Peygambere sapıklıkta olan kimseye Rahmân'ın mühlet vermesine ilişkin sözü söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "19:74"
+      ],
+      "scopeTr": "Lâmın dua/tehdit anlamı açık; sapmayı onaylayan emir değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:75",
+          "patternAr": "مَن كَانَ فِى ٱلضَّلَٰلَةِ",
+          "labelTr": "Sapıklık içinde olan."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-75-recognize",
+      "verseId": "19:75",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Vaat edilen azabı veya kıyameti gördüklerinde kimin konumca daha kötü ve destekçe daha zayıf olduğunu bilecekleri bildirilir.",
+      "patternAr": "حَتَّىٰٓ إِذَا رَأَوْا۟ مَا يُوعَدُونَ إِمَّا ٱلْعَذَابَ وَإِمَّا ٱلسَّاعَةَ فَسَيَعْلَمُونَ مَنْ هُوَ شَرٌّ مَّكَانًا وَأَضْعَفُ جُندًا",
+      "predicate": {
+        "id": "s019_75_recognize",
+        "labelTr": "Vaat edilen azabı veya kıyameti gördüklerinde kimin konumca daha kötü ve destekçe daha zayıf olduğunu bilecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "19:74"
+      ],
+      "scopeTr": "Azap ve saat alternatifleri korunur; belirli tarih çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:75",
+          "patternAr": "إِذَا رَأَوْا۟ مَا يُوعَدُونَ إِمَّا ٱلْعَذَابَ وَإِمَّا ٱلسَّاعَةَ",
+          "labelTr": "Vaat edilen azabı veya saati gördüklerinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-76-guidance",
+      "verseId": "19:76",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "nar-world-account"
+      ],
+      "statementTr": "Allah doğru yolu bulanların hidayetini artırır.",
+      "patternAr": "وَيَزِيدُ ٱللَّهُ ٱلَّذِينَ ٱهْتَدَوْا۟ هُدًى",
+      "predicate": {
+        "id": "s019_76_guidance",
+        "labelTr": "Allah doğru yolu bulanların hidayetini artırır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:75"
+      ],
+      "scopeTr": "Önceki sapma ve mühlet bağlamıyla karşılaştırılır; hidayetin merhaleleri tefsir yorumudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2326/76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-76-lasting",
+      "verseId": "19:76",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "nar-world-account"
+      ],
+      "statementTr": "Kalıcı iyi ameller Rab katında karşılık ve sonuç bakımından daha hayırlıdır.",
+      "patternAr": "وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ مَّرَدًّا",
+      "predicate": {
+        "id": "s019_76_lasting",
+        "labelTr": "Kalıcı iyi ameller Rab katında karşılık ve sonuç bakımından daha hayırlıdır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:75"
+      ],
+      "scopeTr": "Dünya statüsüyle karşılaştırma; her maddî nimetin değersiz olduğu anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2326/76-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-77-deny",
+      "verseId": "19:77",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Allah'ın ayetlerini inkâr eden kişi soru yoluyla muhataba gösterilir.",
+      "patternAr": "أَفَرَءَيْتَ ٱلَّذِى كَفَرَ بِـَٔايَٰتِنَا",
+      "predicate": {
+        "id": "s019_77_deny",
+        "labelTr": "Allah'ın ayetlerini inkâr eden kişi soru yoluyla muhataba gösterilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "19:76"
+      ],
+      "scopeTr": "Kişinin ismi ayette verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-77-claim",
+      "verseId": "19:77",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "O kişi kendisine mutlaka mal ve çocuk verileceğini iddia eder.",
+      "patternAr": "لَأُوتَيَنَّ مَالًا وَوَلَدًا",
+      "predicate": {
+        "id": "s019_77_claim",
+        "labelTr": "O kişi kendisine mutlaka mal ve çocuk verileceğini iddia eder."
+      },
+      "speaker": {
+        "id": "s019_claimant_77",
+        "labelTr": "77. ayetteki kişi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "19:76"
+      ],
+      "scopeTr": "İnsanın iddiasıdır, ilâhî vaat değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-78-challenge",
+      "verseId": "19:78",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Onun gayba erişip erişmediği veya Rahmân katında bir ahit alıp almadığı sorgulanır.",
+      "patternAr": "أَطَّلَعَ ٱلْغَيْبَ أَمِ ٱتَّخَذَ عِندَ ٱلرَّحْمَٰنِ عَهْدًا",
+      "predicate": {
+        "id": "s019_78_challenge",
+        "labelTr": "Onun gayba erişip erişmediği veya Rahmân katında bir ahit alıp almadığı sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "19:77"
+      ],
+      "scopeTr": "İddianın bilgi ve vaat temelini sorgulayan soru; ikisinin de gerçekleştiği anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-79-record",
+      "verseId": "19:79",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Önceki iddia reddedilir ve sözlerinin kaydedileceği bildirilir.",
+      "patternAr": "كَلَّا سَنَكْتُبُ مَا يَقُولُ",
+      "predicate": {
+        "id": "s019_79_record",
+        "labelTr": "Önceki iddia reddedilir ve sözlerinin kaydedileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:78"
+      ],
+      "scopeTr": "Kellâ önceki iddiayı reddeder; sözün Allah tarafından onaylanması değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-79-punishment",
+      "verseId": "19:79",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "O kişi için azabın artırılıp uzatılacağı bildirilir.",
+      "patternAr": "وَنَمُدُّ لَهُۥ مِنَ ٱلْعَذَابِ مَدًّا",
+      "predicate": {
+        "id": "s019_79_punishment",
+        "labelTr": "O kişi için azabın artırılıp uzatılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:78"
+      ],
+      "scopeTr": "77'de nitelenen kişi bağlamında; miktar ve süre belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-80-inherit",
+      "verseId": "19:80",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Onun söylediği şeylerin Allah'a kalacağı bildirilir.",
+      "patternAr": "وَنَرِثُهُۥ مَا يَقُولُ",
+      "predicate": {
+        "id": "s019_80_inherit",
+        "labelTr": "Onun söylediği şeylerin Allah'a kalacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:79"
+      ],
+      "scopeTr": "Mal ve çocuk iddiası bağlamında; miras hukuku kuralı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-80-alone",
+      "verseId": "19:80",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "O kişinin Allah'a tek başına geleceği bildirilir.",
+      "patternAr": "وَيَأْتِينَا فَرْدًا",
+      "predicate": {
+        "id": "s019_80_alone",
+        "labelTr": "O kişinin Allah'a tek başına geleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:79"
+      ],
+      "scopeTr": "İddia edilen dünyevî destekten ayrı bireysel geliş.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-81-gods",
+      "verseId": "19:81",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Allah dışında ilâhlar edinmelerinin amacı kendileri için izzet sağlamaktır.",
+      "patternAr": "وَٱتَّخَذُوا۟ مِن دُونِ ٱللَّهِ ءَالِهَةً لِّيَكُونُوا۟ لَهُمْ عِزًّا",
+      "predicate": {
+        "id": "s019_81_gods",
+        "labelTr": "Allah dışında ilâhlar edinmelerinin amacı kendileri için izzet sağlamaktır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "19:80"
+      ],
+      "scopeTr": "Tapınanların amacı; ilâhların gerçekten güç verdiği onaylanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2331/81-82-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "19:81",
+          "patternAr": "لِّيَكُونُوا۟ لَهُمْ عِزًّا",
+          "labelTr": "Kendilerine izzet sağlamaları amacı."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s019-82-reject",
+      "verseId": "19:82",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Bu beklenti reddedilir; ibadetin inkâr edileceği bildirilir.",
+      "patternAr": "كَلَّا سَيَكْفُرُونَ بِعِبَادَتِهِمْ",
+      "predicate": {
+        "id": "s019_82_reject",
+        "labelTr": "Bu beklenti reddedilir; ibadetin inkâr edileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "contextVerseIds": [
+        "19:81"
+      ],
+      "scopeTr": "İnkâr eden öznenin kimliği ve zamanına ilişkin iki yorum korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2331/81-82-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-82-oppose",
+      "verseId": "19:82",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Birbirlerine karşıt olacakları bildirilir.",
+      "patternAr": "وَيَكُونُونَ عَلَيْهِمْ ضِدًّا",
+      "predicate": {
+        "id": "s019_82_oppose",
+        "labelTr": "Birbirlerine karşıt olacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "contextVerseIds": [
+        "19:81"
+      ],
+      "scopeTr": "81'deki tapınan/tapınılan ilişkisi; zamirin yönü yorumlara bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2331/81-82-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-83-incite",
+      "verseId": "19:83",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Şeytanların inkâr edenler üzerine gönderilip onları kışkırttığı bildirilir.",
+      "patternAr": "أَنَّآ أَرْسَلْنَا ٱلشَّيَٰطِينَ عَلَى ٱلْكَٰفِرِينَ تَؤُزُّهُمْ أَزًّا",
+      "predicate": {
+        "id": "s019_83_incite",
+        "labelTr": "Şeytanların inkâr edenler üzerine gönderilip onları kışkırttığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:82"
+      ],
+      "scopeTr": "Korumama ve musallat kılma yorumları açık; insan sorumluluğunun kalktığı sonucu çıkmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2333/83-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-84-no-haste",
+      "verseId": "19:84",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Peygambere onlar hakkında acele etmemesi emredilir.",
+      "patternAr": "فَلَا تَعْجَلْ عَلَيْهِمْ",
+      "predicate": {
+        "id": "s019_84_no_haste",
+        "labelTr": "Peygambere onlar hakkında acele etmemesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "19:83"
+      ],
+      "scopeTr": "Önceki inkâr edenler bağlamı; her konuda acele yasağı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2334/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-84-count",
+      "verseId": "19:84",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Allah onlar için saydığını bildirir.",
+      "patternAr": "إِنَّمَا نَعُدُّ لَهُمْ عَدًّا",
+      "predicate": {
+        "id": "s019_84_count",
+        "labelTr": "Allah onlar için saydığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:83"
+      ],
+      "scopeTr": "Sayılanın gün/ömür oluşu tefsir yorumudur; tarih hesabı yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2334/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-85-delegation",
+      "verseId": "19:85",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Takvâ sahiplerinin o gün Rahmân'a heyet halinde toplanacağı bildirilir.",
+      "patternAr": "يَوْمَ نَحْشُرُ ٱلْمُتَّقِينَ إِلَى ٱلرَّحْمَٰنِ وَفْدًا",
+      "predicate": {
+        "id": "s019_85_delegation",
+        "labelTr": "Takvâ sahiplerinin o gün Rahmân'a heyet halinde toplanacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:84"
+      ],
+      "scopeTr": "Vefd için konuk/heyet tasviri; karşılık âhiret bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2334/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-86-drive",
+      "verseId": "19:86",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Suçluların cehenneme sürüleceği bildirilir.",
+      "patternAr": "وَنَسُوقُ ٱلْمُجْرِمِينَ إِلَىٰ جَهَنَّمَ وِرْدًا",
+      "predicate": {
+        "id": "s019_86_drive",
+        "labelTr": "Suçluların cehenneme sürüleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:85"
+      ],
+      "scopeTr": "Vird tasviri ve karşılık Allah'a aittir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2334/84-86-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-87-intercession",
+      "verseId": "19:87",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Rahmân katında ahit alan dışında şefaat yetkisine sahip olunmadığı bildirilir.",
+      "patternAr": "لَّا يَمْلِكُونَ ٱلشَّفَٰعَةَ إِلَّا مَنِ ٱتَّخَذَ عِندَ ٱلرَّحْمَٰنِ عَهْدًا",
+      "predicate": {
+        "id": "s019_87_intercession",
+        "labelTr": "Rahmân katında ahit alan dışında şefaat yetkisine sahip olunmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:86"
+      ],
+      "scopeTr": "İstisnanın şefaat eden veya şefaate hak kazanan kişiye dönmesi ihtilaflı; koşulsuz şefaat hakkı yok.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2337/87-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "19:87",
+          "patternAr": "إِلَّا مَنِ ٱتَّخَذَ عِندَ ٱلرَّحْمَٰنِ عَهْدًا",
+          "labelTr": "Rahmân katında ahit alan."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-88-claim",
+      "verseId": "19:88",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Bir grubun Rahmân'ın çocuk edindiğini iddia ettiği aktarılır.",
+      "patternAr": "ٱتَّخَذَ ٱلرَّحْمَٰنُ وَلَدًا",
+      "predicate": {
+        "id": "s019_88_claim",
+        "labelTr": "Bir grubun Rahmân'ın çocuk edindiğini iddia ettiği aktarılır."
+      },
+      "speaker": {
+        "id": "s019_claimants_88",
+        "labelTr": "88. ayetteki iddia sahipleri",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "contextVerseIds": [
+        "19:87"
+      ],
+      "scopeTr": "İddia izleyen ayetlerde reddedilir; ilâhî bildirim olarak okunmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-89-rebuke",
+      "verseId": "19:89",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Bu sözün çok ağır bir şey olduğu bildirilir.",
+      "patternAr": "لَّقَدْ جِئْتُمْ شَيْـًٔا إِدًّا",
+      "predicate": {
+        "id": "s019_89_rebuke",
+        "labelTr": "Bu sözün çok ağır bir şey olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:88"
+      ],
+      "scopeTr": "Önceki isnada yönelik kınama; kişilere saldırı çağrısı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-90-heavens",
+      "verseId": "19:90",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Göklerin bu sözden dolayı neredeyse yarılacağı tasvir edilir.",
+      "patternAr": "تَكَادُ ٱلسَّمَٰوَٰتُ يَتَفَطَّرْنَ مِنْهُ",
+      "predicate": {
+        "id": "s019_90_heavens",
+        "labelTr": "Göklerin bu sözden dolayı neredeyse yarılacağı tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:89"
+      ],
+      "scopeTr": "Yaklaşma ifadesi korunur; fiziksel gerçekleşme iddiasına dönüşmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-90-earth-mountains",
+      "verseId": "19:90",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Yerin yarılması ve dağların çökmesi tasviri sürer.",
+      "patternAr": "وَتَنشَقُّ ٱلْأَرْضُ وَتَخِرُّ ٱلْجِبَالُ هَدًّا",
+      "predicate": {
+        "id": "s019_90_earth_mountains",
+        "labelTr": "Yerin yarılması ve dağların çökmesi tasviri sürer."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:89"
+      ],
+      "scopeTr": "Önceki tekâd kapsamı ve 91'deki sebep birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-91-cause",
+      "verseId": "19:91",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Tasvirin bağlamı Rahmân'a çocuk isnat etmeleridir.",
+      "patternAr": "أَن دَعَوْا۟ لِلرَّحْمَٰنِ وَلَدًا",
+      "predicate": {
+        "id": "s019_91_cause",
+        "labelTr": "Tasvirin bağlamı Rahmân'a çocuk isnat etmeleridir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:90"
+      ],
+      "scopeTr": "90'daki tasvirin metinsel gerekçesi; afetlerin güncel nedenini açıklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-92-no-child",
+      "verseId": "19:92",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Rahmân'ın çocuk edinmesinin söz konusu olmadığı bildirilir.",
+      "patternAr": "وَمَا يَنۢبَغِى لِلرَّحْمَٰنِ أَن يَتَّخِذَ وَلَدًا",
+      "predicate": {
+        "id": "s019_92_no_child",
+        "labelTr": "Rahmân'ın çocuk edinmesinin söz konusu olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:91"
+      ],
+      "scopeTr": "İlâhî tevhid bildirimi; insan aile ilişkileri hakkında değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-93-servants",
+      "verseId": "19:93",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid",
+        "s017-b-ethics-revelation-resurrection"
+      ],
+      "statementTr": "Göklerde ve yerde bulunan herkesin Rahmân'a kul olarak geleceği bildirilir.",
+      "patternAr": "إِن كُلُّ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ إِلَّآ ءَاتِى ٱلرَّحْمَٰنِ عَبْدًا",
+      "predicate": {
+        "id": "s019_93_servants",
+        "labelTr": "Göklerde ve yerde bulunan herkesin Rahmân'a kul olarak geleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:92"
+      ],
+      "scopeTr": "Hasr yapısı; varlıkların Allah'a kulluk konumunu bildirir, hepsinin iradî tutumlarının aynı olduğu anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2343/93-95-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-94-enumerate",
+      "verseId": "19:94",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Allah onları kuşatıp tek tek saydığını bildirir.",
+      "patternAr": "لَّقَدْ أَحْصَىٰهُمْ وَعَدَّهُمْ عَدًّا",
+      "predicate": {
+        "id": "s019_94_enumerate",
+        "labelTr": "Allah onları kuşatıp tek tek saydığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:93"
+      ],
+      "scopeTr": "İlâhî bilgi; nicelik verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2343/93-95-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-95-individual",
+      "verseId": "19:95",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Hepsinin kıyamet günü Allah'a tek tek geleceği bildirilir.",
+      "patternAr": "وَكُلُّهُمْ ءَاتِيهِ يَوْمَ ٱلْقِيَٰمَةِ فَرْدًا",
+      "predicate": {
+        "id": "s019_95_individual",
+        "labelTr": "Hepsinin kıyamet günü Allah'a tek tek geleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:94"
+      ],
+      "scopeTr": "Bireysel geliş, başka ayetlerdeki toplu haşri reddetmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2343/93-95-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-96-love",
+      "verseId": "19:96",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "Rahmân'ın iman edip iyi işler yapanlar için sevgi yaratacağı bildirilir.",
+      "patternAr": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ سَيَجْعَلُ لَهُمُ ٱلرَّحْمَٰنُ وُدًّا",
+      "predicate": {
+        "id": "s019_96_love",
+        "labelTr": "Rahmân'ın iman edip iyi işler yapanlar için sevgi yaratacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "contextVerseIds": [
+        "19:95"
+      ],
+      "scopeTr": "İman ve amel birlikte; herkesin onları dünyevî olarak seveceği garantisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2346/96-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-97-easy",
+      "verseId": "19:97",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s012-a-revelation-trial",
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah onu peygamberin diliyle kolaylaştırdığını bildirir.",
+      "patternAr": "فَإِنَّمَا يَسَّرْنَٰهُ بِلِسَانِكَ",
+      "predicate": {
+        "id": "s019_97_easy",
+        "labelTr": "Allah onu peygamberin diliyle kolaylaştırdığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:96"
+      ],
+      "scopeTr": "Kur’an göndergesi ve Arapça yorumu bağlamsal; her yorumun kolaylığı iddia edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2347/97-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "19:97",
+          "patternAr": "لِتُبَشِّرَ بِهِ ٱلْمُتَّقِينَ",
+          "labelTr": "Takvâ sahiplerini müjdelemek."
+        },
+        {
+          "verseId": "19:97",
+          "patternAr": "وَتُنذِرَ بِهِۦ قَوْمًا لُّدًّا",
+          "labelTr": "İnatla direnen topluluğu uyarmak."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s019-97-good-news",
+      "verseId": "19:97",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s012-a-revelation-trial",
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Kolaylaştırmanın amaçlarından biri peygamberin takvâ sahiplerini müjdelemesidir.",
+      "patternAr": "لِتُبَشِّرَ بِهِ ٱلْمُتَّقِينَ",
+      "predicate": {
+        "id": "s019_97_good_news",
+        "labelTr": "Kolaylaştırmanın amaçlarından biri peygamberin takvâ sahiplerini müjdelemesidir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "19:96"
+      ],
+      "scopeTr": "Vahyin tebliği bağlamındaki maksat.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2347/97-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-97-warn",
+      "verseId": "19:97",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s012-a-revelation-trial",
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Diğer maksat peygamberin inatla direnen topluluğu uyarmasıdır.",
+      "patternAr": "وَتُنذِرَ بِهِۦ قَوْمًا لُّدًّا",
+      "predicate": {
+        "id": "s019_97_warn",
+        "labelTr": "Diğer maksat peygamberin inatla direnen topluluğu uyarmasıdır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "19:96"
+      ],
+      "scopeTr": "Uyarı insanlara zarar verme emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2347/97-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-98-destroy",
+      "verseId": "19:98",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Allah onlardan önce nice nesli helâk ettiğini bildirir.",
+      "patternAr": "وَكَمْ أَهْلَكْنَا قَبْلَهُم مِّن قَرْنٍ",
+      "predicate": {
+        "id": "s019_98_destroy",
+        "labelTr": "Allah onlardan önce nice nesli helâk ettiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:97"
+      ],
+      "scopeTr": "Tarihî uyarı; her güncel felâketin ilâhî ceza olduğu çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2348/98-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-98-trace",
+      "verseId": "19:98",
+      "familyIds": [
+        "s019-c-resurrection-account-tawhid",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Onlardan kimsenin hissedilip bir seslerinin işitilip işitilmediği sorulur.",
+      "patternAr": "هَلْ تُحِسُّ مِنْهُم مِّنْ أَحَدٍ أَوْ تَسْمَعُ لَهُمْ رِكْزًۢا",
+      "predicate": {
+        "id": "s019_98_trace",
+        "labelTr": "Onlardan kimsenin hissedilip bir seslerinin işitilip işitilmediği sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "19:97"
+      ],
+      "scopeTr": "Önceki helâk edilen nesiller hakkında retorik soru; arkeolojik iz bulunamayacağı iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2348/98-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s019-c-r-1",
+      "from": "s019-66-doubt",
+      "to": "s019-67-created",
+      "type": "explained_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Dirilişe ilişkin itiraz ilk yaratılışın hatırlatılmasıyla karşılanır.",
+      "contributionTr": "Soru ile yaratma kudreti delili ayrılır.",
+      "differenceTr": "66 insanın sorusu; 67 ilâhî cevap.",
+      "scopeTr": "Dirilişin fiziksel ayrıntısı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-2",
+      "from": "s019-67-created",
+      "to": "s019-9-created",
+      "type": "reformulated_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "İlk yaratılış gerekçesi Zekeriyyâ'ya verilen cevaptaki yaratma hatırlatmasıyla okunur.",
+      "contributionTr": "Aynı gerekçe iki farklı imkân sorusunda görülür.",
+      "differenceTr": "67 diriliş; 9 çocuk müjdesi.",
+      "scopeTr": "İki olay aynı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-3",
+      "from": "s019-69-select",
+      "to": "s019-70-know",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Gruplardan en azgınların ayrılması, kimin ateşe daha lâyık olduğunun Allah tarafından bilinmesiyle okunur.",
+      "contributionTr": "Seçme ile değerlendirme yetkisi ayrılır.",
+      "differenceTr": "69 gruplardan ayırma; 70 ilâhî bilgi.",
+      "scopeTr": "Ayırmanın tefsirdeki alternatif sonuçları açık kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-4",
+      "from": "s019-71-arrival",
+      "to": "s019-72-save",
+      "type": "specified_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Vürûd bildiriminin ardından takvâ sahiplerinin kurtarılması belirtilir.",
+      "contributionTr": "Varma ifadesi tek başına nihai azap anlamına getirilmez.",
+      "differenceTr": "71 genel ifade; 72 takvâ sahipleri.",
+      "scopeTr": "Vürûdun hangi anlama geldiği kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-5",
+      "from": "s019-71-arrival",
+      "to": "s019-72-leave",
+      "type": "specified_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Vürûd anlatısında zalimlerin orada bırakılması ayrı sonuçtur.",
+      "contributionTr": "İlk bildirim ve belirli grubun sonucu ayrılır.",
+      "differenceTr": "71 vürûd; 72 zalimler.",
+      "scopeTr": "Her muhatabın zalim olduğu sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-6",
+      "from": "s019-63-inherit",
+      "to": "s019-72-save",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Takvâya bağlanan cennet bildirimi takvâ sahiplerinin kurtarılmasıyla okunur.",
+      "contributionTr": "Olumlu karşılık ve kurtuluş ayrı ifadelerde görülür.",
+      "differenceTr": "63 cennet; 72 kurtarma.",
+      "scopeTr": "Vürûdun ayrıntısı bu bağdan belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-7",
+      "from": "s019-73-status",
+      "to": "s019-74-past",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Dünyevî konum iddiası daha iyi eşyalara sahip geçmiş nesillerin helâkiyle karşılaştırılır.",
+      "contributionTr": "Servetin korunma garantisi olmadığı görünür.",
+      "differenceTr": "73 aktarılan iddia; 74 geçmiş olay.",
+      "scopeTr": "Servet helâkin tek nedeni sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-8",
+      "from": "s019-73-status",
+      "to": "s019-75-recognize",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Konum ve topluluk üstünlüğü iddiası vaat edilen karşılık görüldüğündeki değerlendirmeyle karşılaştırılır.",
+      "contributionTr": "Dünya ölçüsü ile sonraki değerlendirme ayrılır.",
+      "differenceTr": "73 mevcut meclis; 75 gelecekteki konum.",
+      "scopeTr": "Geleceğin tarihi hesaplanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-9",
+      "from": "s019-75-respite",
+      "to": "s019-76-guidance",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Sapma içinde olana mühlet ile doğru yolu bulana artan hidayet ayrı tutum ve karşılık olarak okunur.",
+      "contributionTr": "Mühletin hidayet veya onayla aynı olmadığı görülür.",
+      "differenceTr": "75 mühlet; 76 hidayet.",
+      "scopeTr": "İlâhî irade ve insan iradesi hakkında kapsamlı nedensellik kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-10",
+      "from": "s019-73-status",
+      "to": "s019-76-lasting",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Meclis ve konum üstünlüğü iddiası Rab katındaki kalıcı amel değeriyle karşılaştırılır.",
+      "contributionTr": "Karşılık ölçüsü yeniden belirginleşir.",
+      "differenceTr": "73 aktarılan dünyevî ölçü; 76 kalıcı amel.",
+      "scopeTr": "Dünyevî varlıkların tümü yasaklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-11",
+      "from": "s019-76-lasting",
+      "to": "nar-18-46-lasting-deeds",
+      "type": "reformulated_by",
+      "familyId": "nar-world-account",
+      "bridgeTr": "Kalıcı iyi işlerin daha hayırlı karşılığı iki sûrede birlikte okunur.",
+      "contributionTr": "Ümit ve sonuç vurgusunun farkı görülür.",
+      "differenceTr": "19:76 sonuç; 18:46 ümit ve dünya süsü bağlamı.",
+      "scopeTr": "İki ayetin tüm ifadeleri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-12",
+      "from": "s019-77-claim",
+      "to": "s019-78-challenge",
+      "type": "explained_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Mal ve çocuk iddiası gayb bilgisi veya ahit açısından sorgulanır.",
+      "contributionTr": "İddia ile iddianın bilgi temeli ayrılır.",
+      "differenceTr": "77 insan sözü; 78 ilâhî soru.",
+      "scopeTr": "Ahit alındığı iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-13",
+      "from": "s019-77-claim",
+      "to": "s019-79-record",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Kişinin iddiasına karşı sözünün kaydedileceği bildirilir.",
+      "contributionTr": "Kişinin beklentisi ile sorumluluk kaydı ayrılır.",
+      "differenceTr": "77 iddia; 79 kayıt.",
+      "scopeTr": "Sözün kaydedilme mahiyeti teknik olarak belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-14",
+      "from": "s019-77-claim",
+      "to": "s019-80-inherit",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Mal ve çocuk vaadi iddiası bunların Allah'a kalmasıyla karşılaştırılır.",
+      "contributionTr": "Mülkiyet beklentisi ile nihai sahiplik ayrılır.",
+      "differenceTr": "77 kişinin beklentisi; 80 ilâhî bildirim.",
+      "scopeTr": "Dünya miras hukuku hükmü çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-15",
+      "from": "s019-80-alone",
+      "to": "s019-95-individual",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Belirli kişinin tek başına gelişi bütün kişilerin kıyamet günü bireysel gelişiyle okunur.",
+      "contributionTr": "Özel anlatı ve genel bildirimin kapsamı ayrılır.",
+      "differenceTr": "80 tek kişi; 95 bütün kişiler.",
+      "scopeTr": "Toplu haşir reddedilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-16",
+      "from": "s019-80-inherit",
+      "to": "s019-40-inherit",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Kişinin söylediği şeylerin Allah'a kalması yeryüzü ve üzerindekilerin Allah'a kalışıyla birlikte okunur.",
+      "contributionTr": "Özel ve genel kapsam farkı görülür.",
+      "differenceTr": "80 mal/çocuk iddiası; 40 yeryüzü ve sakinleri.",
+      "scopeTr": "Fıkhî miras payları türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-17",
+      "from": "s019-81-gods",
+      "to": "s019-82-reject",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "İzzet beklentisi ibadetin reddedilmesiyle karşılaştırılır.",
+      "contributionTr": "Amaç ile gerçekleşmeyeceği bildirilen beklenti ayrılır.",
+      "differenceTr": "81 tapınma amacı; 82 ret.",
+      "scopeTr": "82 özne/zaman yorumları saklıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-18",
+      "from": "s019-82-reject",
+      "to": "s018-52-no-answer",
+      "type": "complemented_by",
+      "familyId": "s018-b-wealth-account-response",
+      "bridgeTr": "İbadetin reddedilmesi, iddia edilen ortakların çağrıya karşılık vermemesiyle birlikte okunur.",
+      "contributionTr": "Tapınılan varlıklara ilişkin iki farklı ret görünür.",
+      "differenceTr": "19:82 ibadet reddi; 18:52 çağrıya cevap yok.",
+      "scopeTr": "19:82'nin dünya/âhiret yorumları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-19",
+      "from": "s019-75-respite",
+      "to": "s019-84-no-haste",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Sapma içinde olana mühlet söylemi, peygambere acele etmemesi emriyle okunur.",
+      "contributionTr": "Mühlet ile elçinin tutumu ayrılır.",
+      "differenceTr": "75 mühlet; 84 acele etmeme.",
+      "scopeTr": "Her topluluk için aynı süre belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-20",
+      "from": "s019-84-count",
+      "to": "s018-58-appointment",
+      "type": "complemented_by",
+      "familyId": "s018-b-wealth-account-response",
+      "bridgeTr": "İnkâr edenler için sayma bildirimi önceki sûredeki belirli vakit ifadesiyle okunur.",
+      "contributionTr": "Azabın hemen gerçekleşmemesi ve zaman sınırı ayrılır.",
+      "differenceTr": "19:84 sayma; 18:58 belirli vakit.",
+      "scopeTr": "Sayılanın mahiyeti ve zaman kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-21",
+      "from": "s019-85-delegation",
+      "to": "s019-86-drive",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Takvâ sahiplerinin Rahmân'a toplanması suçluların cehenneme sürülmesiyle karşılaştırılır.",
+      "contributionTr": "İki âhiret karşılığı ayrı görünür.",
+      "differenceTr": "85 takvâ; 86 suçlular.",
+      "scopeTr": "Tek tek kişilerin sonucu hakkında hüküm verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-22",
+      "from": "s019-78-challenge",
+      "to": "s019-87-intercession",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Ahit iddiasının sorgulanması şefaat için ahit istisnasıyla birlikte okunur.",
+      "contributionTr": "İddia ile istisnanın ilâhî sınırı ayrılır.",
+      "differenceTr": "78 mal/çocuk iddiası; 87 şefaat.",
+      "scopeTr": "İki ahdin kapsamı aynı kabul edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-23",
+      "from": "s019-88-claim",
+      "to": "s019-92-no-child",
+      "type": "contrasted_with",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Rahmân'a çocuk isnadı, bunun O'na uygun olmadığının bildirimiyle reddedilir.",
+      "contributionTr": "Alıntılanan iddia ve ilâhî bildirim ayrılır.",
+      "differenceTr": "88 grup sözü; 92 ret.",
+      "scopeTr": "İnsanların çocuk edinmesine hüküm taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-24",
+      "from": "s019-90-heavens",
+      "to": "s019-91-cause",
+      "type": "explained_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Göklerin neredeyse yarılması tasvirinin ardından çocuk isnadı sebep olarak belirtilir.",
+      "contributionTr": "Retorik tasvir ve metinsel gerekçe ayrılır.",
+      "differenceTr": "90 tasvir; 91 isnat.",
+      "scopeTr": "Güncel doğal afetlerle nedensellik kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-25",
+      "from": "s019-92-no-child",
+      "to": "s019-93-servants",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Çocuk edinmenin reddi bütün varlıkların kul olarak gelişinin bildirilmesiyle okunur.",
+      "contributionTr": "İlâhlık ve kulluk konumu ayrılır.",
+      "differenceTr": "92 ret; 93 kulluk bildirimi.",
+      "scopeTr": "İradî tutumların hepsi özdeş değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-26",
+      "from": "s019-92-no-child",
+      "to": "s019-35-no-child",
+      "type": "reformulated_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Allah'a çocuk isnadının reddi sûrenin önceki Îsâ pasajındaki bildirimle birlikte okunur.",
+      "contributionTr": "İki bağlamdaki tevhid vurgusu görülür.",
+      "differenceTr": "92 genel ret; 35 Îsâ bağlamı ve tenzih.",
+      "scopeTr": "İki pasajın bütün muhatapları özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-27",
+      "from": "s019-93-servants",
+      "to": "s019-30-servant",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Göklerde ve yerdekilerin kul oluşu Îsâ'nın kendisini Allah'ın kulu olarak tanıtmasıyla okunur.",
+      "contributionTr": "Genel kulluk bildirimi ile belirli peygamberin beyanı ayrılır.",
+      "differenceTr": "93 genel; 30 Îsâ'nın sözü.",
+      "scopeTr": "Peygamberlerin diğer özellikleri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-28",
+      "from": "s019-93-servants",
+      "to": "s017-44-praise",
+      "type": "complemented_by",
+      "familyId": "s017-b-ethics-revelation-resurrection",
+      "bridgeTr": "Bütün varlıkların kul olarak gelişi göklerin ve yerin tesbihiyle birlikte okunur.",
+      "contributionTr": "Kulluk konumu ile tesbih bildirimi ayrılır.",
+      "differenceTr": "19:93 kul olarak geliş; 17:44 tesbih.",
+      "scopeTr": "Tesbihin mahiyeti veya iradî ibadetle özdeşliği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-29",
+      "from": "s019-94-enumerate",
+      "to": "s019-95-individual",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Allah'ın onları sayması her birinin tek tek huzura gelişiyle okunur.",
+      "contributionTr": "İlâhî bilgi ile bireysel geliş ayrılır.",
+      "differenceTr": "94 ihsâ; 95 kıyamet günü.",
+      "scopeTr": "Hesabın teknik işleyişi türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-30",
+      "from": "s019-97-easy",
+      "to": "s012-2-arabic",
+      "type": "complemented_by",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "Vahyin elçinin diliyle kolaylaştırılması Kur’an'ın Arapça indirilmesiyle birlikte okunur.",
+      "contributionTr": "Dil ve tebliğ amacı ayrılır.",
+      "differenceTr": "19:97 kolaylaştırma; 12:2 Arapça vahiy.",
+      "scopeTr": "Bütün anlamların yorumsuz ve tek olduğu iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-31",
+      "from": "s019-97-good-news",
+      "to": "s018-2-reward",
+      "type": "complemented_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Takvâ sahiplerini müjdeleme amacı iman ve iyi amel sahiplerine güzel ecir müjdesiyle okunur.",
+      "contributionTr": "Tebliğ görevi ile müjdenin içeriği ayrılır.",
+      "differenceTr": "19:97 maksat; 18:2 karşılık.",
+      "scopeTr": "İki ayetteki grup nitelikleri ayrı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-32",
+      "from": "s019-97-warn",
+      "to": "s019-98-destroy",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "İnatla direnenleri uyarma amacı geçmiş nesillerin helâkinin hatırlatılmasıyla okunur.",
+      "contributionTr": "Uyarının ardından verilen tarihî hatırlatma görülür.",
+      "differenceTr": "97 tebliğ maksadı; 98 geçmiş olay.",
+      "scopeTr": "Her güncel olay ilâhî helâk sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-c-r-33",
+      "from": "s019-74-past",
+      "to": "s019-98-trace",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "Daha zengin geçmiş nesillerin yok oluşu sûrenin sonundaki iz ve ses sorusuyla okunur.",
+      "contributionTr": "Statüye güvenin sınırı ile kapanış uyarısı ayrılır.",
+      "differenceTr": "74 karşılaştırma; 98 retorik soru.",
+      "scopeTr": "İki ayetin işaret ettiği nesillerin aynı olduğu kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "19:71",
+      "toVerse": "19:72",
+      "reasonTr": "Vürûdun ihtilaflı anlamından herkesin nihai azaba uğrayacağı sonucu çıkarılamaz."
+    },
+    {
+      "fromVerse": "19:78",
+      "toVerse": "19:87",
+      "reasonTr": "İki ahit ibaresinin aynı içeriği veya aynı muhatabı olduğu varsayılmaz."
+    },
+    {
+      "fromVerse": "19:88",
+      "toVerse": "19:92",
+      "reasonTr": "Aktarılan iddia ilâhî bildirim olarak okunamaz."
+    }
+  ]
+}

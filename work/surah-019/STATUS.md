@@ -1,3 +1,29 @@
+# Meryem 19:66–98 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD a2e8a294c3f06d4c7293256c98f76ddc0ebd0473; CI 49154266742 npm test, build, Worker ve progress başarılı. 48 yeni önerme, 33 anlam bağı (6 sûreler arası), 8 analitik bağ; 72 özgün Arapça tekil ibare ön kontrolü. 33 ayet; önceki checkpoint 2315 üzerinden 2348/6236 ilk inceleme, Meryem 98/98. Tümü partial. Derlenmiş 019 ve 9 etkin paket incelendi, bu aralıkta kanonik önerme bulunmadı; geniş tarama açık. Derlenmiş manifest elle değiştirilmedi; yerel npm çalıştırılmadı. Canlı Site yayın aracı bulunmadı; güncellenmedi. Bağımsız uzman onayı yok.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları (indeksli birincil metin, 13 Aralık 2026)
+- 19:66–72 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2316/66-72-ayet-tefsiri — III, 612–613: İlk yaratılış diriliş için delil; 69 ayırmanın kapsamı ihtilaflı. 71 için sırattan geçme, yalnız inkârcıların girişi ve amele göre potansiyel imkân yorumları ayrı aktarılır. 72'de korunma ve orada kalma ayrılır.
+- 19:73–75 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2323/73-75-ayet-tefsiri — İndeksli başlangıç: servet ve statünün inananlara karşı üstünlük iddiasında kullanılması; Ahkāf 46:11 anılır. 74–75 özel açıklamasının tamamı görülmedi.
+- 19:76 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2326/76-ayet-tefsiri — III, 615–616: Hidayetin farklı anlamları ve merhaleleri açıklanır; 76'da doğru yolu benimseyenlere ilâhî yardım ve âhiret karşılığı öne çıkar.
+- 19:77–80 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2327/77-80-ayet-tefsiri — III, 617: Habbâb b. Eret ile Âs b. Vâil arasında alacak konusuna dair nüzul rivayeti aktarılır. İsimler ayette geçmez; hadis aslı ayrıca denetlenmedi.
+- 19:81–82 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2331/81-82-ayet-tefsiri — III, 617: Güç ve itibar için tapınma; 82 için dünyada müşriklerin eski inancı reddetmesi veya âhirette ilâhların ibadeti reddetmesi alternatifleri, mealde ikincisi tercih edilir.
+- 19:83 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2333/83-ayet-tefsiri — III, 618: Şeytanların gönderilmesi için ilâhî korumanın kaldırılması ve musallat kılınması yorumları; İbrâhim 14:22 ve Zuhruf 43:36 anılır.
+- 19:84–86 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2334/84-86-ayet-tefsiri — III, 618: Sayılan şeyin ömür/günler olduğu yorumu, acele etmeme emri ve iki ayrı âhiret topluluğu açıklanır.
+- 19:87 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2337/87-ayet-tefsiri — III, 618: Ahit istisnası şefaat izni verilenler veya iman ve amelle şefaate lâyık olanlar şeklinde yorumlanır; Bakara 2:255 anılır.
+- 19:88–92 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri — III, 619–620: Allah'a çocuk isnadı reddedilir; tefsir farklı tarihî inanç söylemlerini örnekler ve ilâhî ihtiyaçsızlığı vurgular.
+- 19:93–95 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2343/93-95-ayet-tefsiri — III, 620: Yaratılanların Allah'a kulluğu, ilâhî bilgi ve bireysel hesap açıklanır; İsrâ 17:44 anılır.
+- 19:96 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2346/96-ayet-tefsiri — III, 620–621: Vüdd için Allah'ın sevgisi ve kulları arasında sevgi yaratması yorumu; hadis rivayeti anılır, aslı ayrıca denetlenmedi.
+- 19:97 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2347/97-ayet-tefsiri — III, 621: Mesajın muhatapların diliyle açıklanması ve müjde/uyarı görevi; Yûsuf 12:2 anılır.
+- 19:98 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2348/98-ayet-tefsiri — III, 621: Geçmiş nesillerin yok oluşu sonraki muhataplara uyarı olarak yorumlanır.
+
+73–75 kaynak metninin yalnız başlangıcı görüldü; 74–75 kaynak kontrolü sayılmadı. 71 için üç yorum, 82 için özne/zaman alternatifleri ve 87 için iki istisna yorumu kaydedildi. 93–95 ile 17:44 ve 97 ile 12:2 açık kaynak atıfları görüldü; ilişki sicili ayrıca denetlenmedi, tüm yeni anlam bağları editorial_reasoned. 66/67 itiraz ve cevap, 73/75 statü ölçüsü, 77/78 iddia ve bilgi temeli, 81/82 amaç ve ret, 88/92 alıntı ile ilâhî ret ayrımları kontrol edildi. Açık kapsam kuyruğu korunuyor.
+
+## Sıradaki iş
+Yeni CI sonucunu kontrol et; gerekirse düzelt. Tâhâ 1. ayetten itibaren ilerle; mevcut dış çapaları yeniden kullan. Meryem'in ilk turu tamam, açık kapsamları tamamlanmış sayma.
+
+---
+
 # Meryem 19:41–65 · ilk editoryal inceleme
 
 13 Aralık 2026. Başlangıç HEAD 4255a2d17811df9deb915910999f37a4913ba3b1; CI 49147781958 başarılı. 57 yeni önerme, 25 anlam bağı (6 sûreler arası), 8 analitik bağ; 81 Arapça tekil ibare ön kontrolü. 25 ayet; önceki kaynak checkpoint 2290 üzerinden 2315/6236 ilk inceleme, Meryem 65/98. Tümü partial. Derlenmiş 019 dosyasında bu aralıkta eski önerme yok; 019-a, 006-e, 009-e, 014-b, 013-a, 018-d, narratives ve practice paketleri kontrol edildi, geniş kanonik tarama açık. Derlenmiş manifest elle değiştirilmedi; yerel npm çalıştırılmadı. Bağımsız uzman onayı yok. Yetkili canlı Site yayın aracı mevcut değil; yayın değişmedi.
