@@ -1,3 +1,15 @@
+# CI düzeltmesi · 13 Aralık 2026
+
+49135363014 pretest hatası: V5 farklı ayet uçları şartı. Aynı ayet içindeki beş bağ (r-15,19,20,27,28) graf kenarından çıkarıldı; önermeler korunuyor. Gerekçeler aşağıda ayet içi editoryal not olarak saklandı. Test sözleşmesi değiştirilmedi. Yeni CI bekleniyor.
+
+- s018-b-r-15: Dünya süsü ile kalıcı iyi amelin karşılık ve ümit değeri ayrılır. Mal ve çocuklar haram veya özünde kötü ilan edilmez.
+- s018-b-r-19: Yapılanların hazır bulunması, suçluların kaydın kapsamına ilişkin sözleriyle tamamlanır. Kayıt mahiyeti hakkında teknik çıkarım yapılmaz.
+- s018-b-r-20: Yapılanların karşıda bulunması ilâhî adalet bildirimiyle birlikte okunur. Her eyleme uygulanacak karşılık miktarı türetilmez.
+- s018-b-r-27: Hatırlatılan ayetlerden yüz çevirme kınaması ile o gruba ilişkin davetin sonucu birlikte okunur. Bütün inkârcılara veya sonradan iman edenlere genellenmez.
+- s018-b-r-28: Bağışlayıcı ve merhametli oluş bildirimi, hemen azap verilmesi varsayımının reddedilen bağlamıyla açıklık kazanır. Merhametin bütün anlamları bu tek varsayımla sınırlanmaz.
+
+---
+
 # Kehf 18:27–59 · ilk editoryal inceleme
 
 13 Aralık 2026. Başlangıç HEAD 756c61cd32fab779eba92e2bca801c0da10b17e7; CI 49129211600 npm test, build, Worker ve progress başarılı. 83 yeni önerme, 29 anlam bağı, 8 analitik bağ; 3 mevcut kanonik önerme yeniden kullanıldı (18:46,49,50). 122 özgün ibare tam ve tekil eşleşme ön kontrolü; tam derleyici/CI ayrıca gerekli. 33 ayet; önceki checkpoint 2166 üzerinden 2199/6236 ilk inceleme, Kehf 59/110. Tüm kayıtlar partial. Derlenmiş manifest depoda eski; elle değiştirilmedi. Geniş kanonik tarama, aktör/gönderge ayrıntıları açık. Bağlar editorial_reasoned; açık tefsir atıfları kaynak notlarında ayrı, atıf sicili değiştirilmedi. Yerel npm çalıştırılmadı; canlı Site yayını yapılmadı.
