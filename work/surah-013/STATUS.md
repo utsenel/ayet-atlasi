@@ -15,3 +15,7 @@
 
 ## Sıradaki iş
 Yeni CI sonucunu kontrol et; hata varsa düzelt. İbrâhim sûresi 1. ayetten itibaren başla. Açık kapsam kuyruğunu koru.
+
+
+## CI düzeltmesi
+49057258371 npm pretest: s013-b-r-1 aynı ayetteki iki önermeyi bağladığı için derleyici reddetti. Paketteki altı ayet içi anlam oku kaldırıldı; beşi iki özgün ibareyle ayet içi analitik karşılaştırmaya taşındı, 43'te mevcut analitik karşılaştırma korundu. Önermeler ve review kapsamı değişmedi. Test kuralları değiştirilmedi. Yerel Git DNS erişimi yok. Yeni CI bekleniyor.
