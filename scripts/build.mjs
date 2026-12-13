@@ -30,6 +30,10 @@ const manifest=JSON.parse(await readFile(resolve(root,'.openai/hosting.json'),'u
 if(!manifest.project_id||manifest.static||manifest.d1!=='DB') throw new Error('Worker / D1 hosting manifest invalid');
 await writeFile(resolve(root,'dist/build-info.json'),JSON.stringify({version:'0.7.0',builtAt:new Date().toISOString(),verses:corpus.verses.length,relations:relations.relations.length,hadiths:relations.hadiths.length,ontologySnapshotId:ontology.metadata.snapshotId,semanticClaims:ontology.claims.length,semanticRelations:ontology.relations.length,atlasSnapshotId:atlas.metadata.snapshotId,atlasCounts:atlas.metadata.counts,meaningSnapshotId:meaning.metadata.snapshotId,meaningCounts:meaning.metadata.counts,surahProgress:surahStudies.manifest.metadata.counts}));
 async function listFiles(dir){const out=[];for(const entry of await readdir(dir,{withFileTypes:true})){const path=resolve(dir,entry.name);if(entry.isDirectory())out.push(...await listFiles(path));else out.push(relative(resolve(root,'dist'),path));}return out;}
+if(process.argv.includes('--pages')){
+ const {buildPages}=await import('./build-pages.mjs');
+ await buildPages(root);
+}
 const assets=await listFiles(resolve(root,'dist'));
 const built=await buildWorker(root,assets);
 // The Worker already embeds these exact assets. Avoid a second copy in deployment.
