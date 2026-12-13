@@ -1,3 +1,21 @@
+# Tâhâ 20:37–76 · ilk editoryal inceleme
+
+14 Aralık 2026. Başlangıç HEAD ff2a5c14024084a2770ddec7325753132da1e5ff. Önceki CI 49166829457 ve mobil 49166829427 başarısız: pretest s020-a-a-6.bridgeTr 15 karakter altındaydı. Açıklama gerçek ibare ilişkisiyle genişletildi, testler değiştirilmedi. Önceki 7 analitik kaydın ve yeni 8 kaydın açıklama uzunlukları kontrol edildi. 76 yeni önerme, 2 kanonik önerme yeniden kullanımı, 30 anlam bağı, 8 analitik bağ; 102 tekil özgün Arapça ibare ön kontrolü. 40 ayet; önceki checkpoint 2384 üzerinden 2424/6236 ilk inceleme, Tâhâ 76/135. Tümü partial. Derlenmiş 020, narratives ve önceki paketler kontrol edildi; tüm etkin paketlerin geniş kanonik taraması açık. Derlenmiş manifest elle değiştirilmedi. Yerel npm ve tarayıcı testleri yapılmadı. Yeni CI ve Pages bekleniyor. Özel Site yayın aracı kullanılmadı, özel Site güncellenmedi.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları
+- 20:37, 20:38, 20:39, 20:40, 20:41 — https://kuran.diyanet.gov.tr/kuran?ayet=38&mode=tefsir&sure=20 — İndeksli 25–55 tefsiri Mûsâ'nın çocukluk ve yetişkinlikte korunmasını gelecekteki görevi bağlamında yorumlar; Bakara 2:49–59 ve Kasas 28:3 ve devamını açıkça anarak karşılaştırmaya yönlendirir.
+- 20:43, 20:44, 20:45, 20:46, 20:47, 20:49, 20:50, 20:51, 20:52 — https://kuran.diyanet.gov.tr/kuran?ayet=38&mode=tefsir&sure=20 — 43–44'te azgın muhataba rağmen yumuşak üslup; 45'teki kaygı; 49–52'de yaratma ve yöneltme ile önceki nesiller hakkında Allah'ın bilgisi açıklanır. 51'in soru amacı için alternatif yorumlar aktarılır. 24,28,45, Şuarâ 26:23–29 ve Kasas 28:38 anılır.
+- 20:55 — https://kuran.diyanet.gov.tr/kuran?ayet=13&mode=tefsir&sure=20 — Yaratılış, toprağa dönüş ve yeniden dirilme açıklanır; reenkarnasyon çıkarımı reddedilir; Bakara 2:28 açıkça anılır.
+- 20:56, 20:58, 20:59, 20:63, 20:67, 20:68, 20:69 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2404/56-76-ayet-tefsiri — 56'da bütün kanıtlar ifadesinin bağlamsal kapsamı; 58'de buluşma yeri seçenekleri; 59'da gün ve konuşmacı alternatifleri; 63'te seçkin yol/konum yorumları; 67–69'da korku, teselli ve sihir ile mucizenin ayrımı. A‘râf 7:103–126 ve Bakara 2:102 anılır.
+- 20:70, 20:71, 20:72, 20:73 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2404/56-76-ayet-tefsiri — Genel pasaj açıklaması, sihirbazların imanından sonra Firavun'un baskısını ve dünya ödüllerinin âhiret karşısındaki sınırını ele alır; ayetlerin özel tefsirinin tamamı görülmedi.
+
+Canlı portal sorguları kabuk döndürdü; arama dizinindeki birincil açıklamalar okundu. Kapsam yalnız yukarıdaki notlarda gerçekten görülen açıklamalardır; diğer ayetlerin özel tefsiri açık. Atıf sicili güncellenmedi; yeni bağlar editorial_reasoned. 49–50 kanonik kayıtları korundu; mevcut soru-cevap bağı tekrar üretilmedi. 74–76 konuşmacı geçişi, 59 konuşmacısı ve 63 grup kimliği kesinleştirilmedi. 47–48 söyleminde emredilen söz ayrıldı; ayrıntılı rol denetimi açık. Bağımsız uzman onayı yok.
+
+## Sıradaki iş
+CI ve Pages sonucunu kontrol et; hata varsa gider. Tâhâ 77–98 veya anlamlı pasaj sınırına kadar devam et, ardından 99–135. Açık kapsam kuyruğu korunur.
+
+---
+
 # Tâhâ 20:1–36 · ilk editoryal inceleme
 
 14 Aralık 2026. Başlangıç HEAD 245af31302315acfd358c3786f837f671a8f1751. Önceki CI 49161584967 ve mobil PWA 49161584964 başarılı. 39 yeni önerme, 13 kanonik önerme yeniden kullanımı; 17 anlam bağı (1 sûreler arası), 7 analitik bağ; 59 özgün tekil Arapça ibare ön kontrolü. 36 ayet; önceki checkpoint 2348 üzerinden 2384/6236 ilk inceleme, Tâhâ 36/135. Tümü partial. Derlenmiş 020, narratives, practice ve Meryem B kontrol edildi; tüm etkin paketlerin geniş kanonik taraması açık. Derlenmiş manifest elle değiştirilmedi. Yerel npm ve tarayıcı testi yapılmadı. Yeni CI bekleniyor. Özel Site yayın aracı bulunmadı; özel Site değiştirilmedi. GitHub Pages akışı mevcut; bu kaynak güncellemesinin deploy sonucu ayrıca kontrol edilmeli.
