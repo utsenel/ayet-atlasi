@@ -18,3 +18,6 @@
 
 ## Sıradaki iş
 Yeni CI sonucunu denetle; hata varsa düzelt. Ra‘d sûresi 1. ayetten itibaren ilk anlamlı pasajı işle. Açık kapsam kuyruğunu koru.
+
+## CI düzeltmesi — 13 Aralık 2026
+49047527360 pretest derleyicisi s012-101-creator.scopeTr için yetersiz kapsam açıklamasını reddetti. Açıklama gerçek dua bağlamı ve sınırla genişletildi; test veya doğrulayıcı gevşetilmedi. Yeni CI sonucu bekleniyor.
