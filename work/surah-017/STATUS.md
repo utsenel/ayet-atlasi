@@ -1,17 +1,18 @@
-# İsrâ 17:31–60 · ilk editoryal inceleme
+# İsrâ 17:61–89 · ilk editoryal inceleme
 
-13 Aralık 2026. Başlangıç HEAD ff36d3b933c910c48d2af134a93ef13970ce1c9e; CI 49104540269 test, build, Worker ve progress başarılı. 30 ayet, 66 yeni önerme, 6 kanonik önerme yeniden kullanımı, 19 anlam bağı, 7 analitik bağ, 88 tekil tam Arapça ibare/facet ön kontrolü. Önceki 2059 üzerinden 2089/6236 ilk inceleme; İsrâ 60/111. Tümü partial. Sûre çalışma belgesi ve önceki etkin 017-a paketi tarandı; çalışma belgesi derlenmiş eski snapshot olduğundan yeni uçlar etkin paketten alındı. Geniş kanonik tarama açık. npm yerel çalıştırılmadı; yeni CI bekleniyor. Derlenmiş manifest elle değiştirilmedi.
+13 Aralık 2026. Başlangıçta 5ec687c6e9ed6ff68b9830076dcb79fe2aefcbbb CI 49111136328 kısa analitik açıklama hatası verdi; üç açıklama e0cf555cea3bddec9de63bd1a461bf2cae46382a ile düzeltildi. Yeni paket 29 ayet, 65 önerme, 21 anlam bağı, 7 analitik bağ, 98 tekil tam Arapça ibare kontrolü. Önceki 2089 üzerinden 2118/6236 ilk inceleme, İsrâ 89/111. Tümü partial. Mevcut sûre çalışma verisi ile 11 ilgili etkin paket tarandı; daha geniş paket taraması araç çağrısı sınırına takıldı, bu nedenle kanonik tarama kapsamı açık. 2:34, 14:22, 14:32 ve 15:42 mevcut kanonik uçlar kullanıldı. Yerel Git DNS engeli nedeniyle npm çalıştırılmadı. Derlenmiş manifest elle değiştirilmedi. CI sonucu kontrol edilecek.
 
-## Gerçekten erişilen indeksli Kur’an Yolu açıklamaları
-- 17:31 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2060/31-ayet-tefsiri — Kur’an Yolu III, 480: çocukların yaşamını koruma ödevi; geçim korkusu tarihî bağlamda açıklanır, öldürmenin kötülüğü bu saikle sınırlanmaz.
-- 17:41 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2070/41-ayet-tefsiri — III, 484–485: açıklamaların düşünmeyi amaçladığı, bazı muhatapların önyargıları nedeniyle aksi tepki gösterdiği açıklanır.
-- 17:42, 17:43 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/%C4%B0sr%C3%A2-S%C3%BBresi-17/ayet-39/kuran-yolu-meali-5 — III, 485: arş sahibine ulaşma için egemenlik mücadelesi ve yakınlık arayışı yorumları aktarılır; Enbiyâ 21:22'ye gönderme yapılır.
-- 17:44 — https://kuran.diyanet.gov.tr/tefsir/isr%C3%A2-suresi/2179/44-ayet-tefsiri — Varlıkların tesbihi için kendi diliyle tesbih ve varoluş/işleyiş yoluyla tesbih yorumları ayrılır.
-- 17:59 — https://kuran.diyanet.gov.tr/kuran?ayet=59&mode=tefsir&sure=17 — Görülen tefsir başlangıcında işaretler müşriklerin talep ettikleri türden mucizeler bağlamında açıklanır; tam tefsir kontrolü açık.
+## Erişilen Kur’an Yolu kaynakları
+- 17:61, 17:62, 17:63 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri — Kur’an Yolu III, 499: secde anlatısında insanın seçkinliği, İblîs'in kibri ve insanın sınanması vurgulanır.
+- 17:65 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2094/65-ayet-tefsiri — III, 500–501: Allah'a bağlı kulların şeytana direnebileceği ve peygamberin Allah'a güvenmesi açıklanır.
+- 17:66 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2095/66-ayet-tefsiri — III, 502: deniz ulaşımı ve ticaretinden yararlanma ilâhî rahmet bağlamında okunur.
+- 17:73 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2102/73-ayet-tefsiri — İndeksli başlangıçta Mekke müşriklerinin peygamberi vahiy çizgisinden uzaklaştırma çabası, önceki körlük anlatısıyla ilişkilendirilir; tamamı görülmedi.
+- 17:78 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2107/78-ayet-tefsiri — İndeksli başlangıç beş vakit namaza işaret yorumunu ve güneşin zevalden sonra yönelişi anlamındaki dülûk açıklamasını içerir; ayrıntılı devamı görülmedi.
+- 17:82 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2111/82-ayet-tefsiri — İndeksli başlangıçta hak kavramının Kur’an'ı da kapsadığı, şifa ve rahmetin çoğunlukla manevî yorumlandığı belirtilir; tamamı görülmedi.
+- 17:83 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2112/83-ayet-tefsiri — III, 516: insan ifadesi önceki zalim inkârcılarla sınırlanır; nimet karşısında şükür ve sıkıntıda sabır açıklaması yapılır.
+- 17:88, 17:89 — https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2117/88-89-ayet-tefsiri — III, 519–520: benzerini ortaya koyamama bildirimi Kur’an'ın ilâhî kaynak ve i‘caz tartışmasıyla okunur; Bakara 2:23'e gönderme vardır.
 
-59 için yalnız tefsir başlangıcı görüldü; diğer kaynak kontrolleri açık. 42'de 21:22 göndermesi görülse de atıf sicili değiştirilmedi; tüm bağlar editorial_reasoned. 33 hak istisnası ve veli sınırı, 34 istisna, 42 farazî öncül, 47 ve 49–51 söyleyen ayrımı, 54 dileme, 59 mucize kapsamı ve 60 belirsiz gönderge korundu. Aktör/hasta modellemesi kısmi; bağımsız uzman onayı yok. Yetkili Sites yayın aracı bulunmadı; canlı Site güncellenmedi.
+73, 78 ve 82 için yalnız indeksli başlangıç görüldü. Kaynak atıf sicili değiştirilmedi; ilişkiler editorial_reasoned. 61–65 söyleyen ve şart ayrımı, 72 manevî körlük, 74–75 karşıolgusal ifade, 78–79 ibadet kapsamı, 82 manevî şifa yorumu, 85 ruh göndergesi, 86–87 şart ve istisna korundu. Aktör/hasta modellemesi kısmi; bağımsız uzman onayı yok. Yetkili Sites yayın aracı bulunmadı; canlı Site güncellenmedi.
 
 ## Sıradaki iş
-CI sonucunu kontrol et, hata varsa düzelt. İsrâ 61. ayetten itibaren devam et. Açık kapsam kuyruğunu koru.
-
-13 Aralık 2026: CI 49111136328 npm test aşamasında s017-b-a-2.bridgeTr kısa açıklaması nedeniyle durdu. Bütün analitik kayıtlar açıklama uzunluğu açısından kontrol edildi; üç açıklama somutlaştırıldı, test sınırı değiştirilmedi. Yeni CI bekleniyor.
+CI sonucunu kontrol et, hata varsa düzelt. İsrâ 90–111 pasajını incele ve sûrenin ilk turunu tamamla. Açık kapsam kuyruğu korunur.

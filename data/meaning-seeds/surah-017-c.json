@@ -1,0 +1,2594 @@
+{
+  "metadata": {
+    "id": "surah-017-c",
+    "surahId": 17,
+    "range": [
+      61,
+      89
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s017-c-human-revelation-worship",
+      "titleTr": "İsrâ: insanın sorumluluğu, vahiy ve ibadet",
+      "questionTr": "İblîs'in iddiası, insanın nimet karşısındaki tutumu ve vahyin korunması hangi sınırlarla okunur?",
+      "summaryTr": "61–65 İblîs, 66–72 nimet ve hesap, 73–77 vahye baskı, 78–89 ibadet ve vahiy.",
+      "searchTermsTr": [
+        "İblîs",
+        "nimet",
+        "hesap",
+        "vahiy",
+        "namaz",
+        "ruh"
+      ],
+      "mainVerseIds": [
+        "17:61",
+        "17:62",
+        "17:63",
+        "17:64",
+        "17:65",
+        "17:66",
+        "17:67",
+        "17:68",
+        "17:69",
+        "17:70",
+        "17:71",
+        "17:72",
+        "17:73",
+        "17:74",
+        "17:75",
+        "17:76",
+        "17:77",
+        "17:78",
+        "17:79",
+        "17:80",
+        "17:81",
+        "17:82",
+        "17:83",
+        "17:84",
+        "17:85",
+        "17:86",
+        "17:87",
+        "17:88",
+        "17:89"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s017-61-command",
+      "verseId": "17:61",
+      "familyIds": [
+        "s017-c-human-revelation-worship",
+        "s002a-adam"
+      ],
+      "patternAr": "قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ",
+      "statementTr": "Meleklere Âdem'e secde etmeleri emredildiği aktarılır.",
+      "scopeTr": "Belirli yaratılış anlatısının emri; genel ibadet normu değildir.",
+      "predicate": {
+        "id": "s017_61_command",
+        "labelTr": "Meleklere Âdem'e secde etmeleri emredildiği aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-61-prostrate",
+      "verseId": "17:61",
+      "familyIds": [
+        "s017-c-human-revelation-worship",
+        "s002a-adam"
+      ],
+      "patternAr": "فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ",
+      "statementTr": "İblîs dışında secde ettikleri bildirilir.",
+      "scopeTr": "İstisna anlatılan secde fiiline aittir; İblîs'in varlık türü bundan tek başına çıkarılmaz.",
+      "predicate": {
+        "id": "s017_61_prostrate",
+        "labelTr": "İblîs dışında secde ettikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "17:61",
+          "patternAr": "إِلَّآ إِبْلِيسَ",
+          "labelTr": "İblîs dışarıda kalır."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-61-objection",
+      "verseId": "17:61",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًا",
+      "statementTr": "İblîs çamurdan yaratılana secde etmeyi sorgulayan itirazını söyler.",
+      "scopeTr": "Aktarılan İblîs sözü; ilâhî değer ölçüsü değildir.",
+      "predicate": {
+        "id": "s017_61_objection",
+        "labelTr": "İblîs çamurdan yaratılana secde etmeyi sorgulayan itirazını söyler."
+      },
+      "speaker": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "17:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-62-challenge",
+      "verseId": "17:62",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "أَرَءَيْتَكَ هَٰذَا ٱلَّذِى كَرَّمْتَ عَلَىَّ",
+      "statementTr": "İblîs kendisine üstün kılındığını söylediği Âdem'e işaret eder.",
+      "scopeTr": "İblîs'in itiraz söylemi.",
+      "predicate": {
+        "id": "s017_62_challenge",
+        "labelTr": "İblîs kendisine üstün kılındığını söylediği Âdem'e işaret eder."
+      },
+      "speaker": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "17:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-62-threat",
+      "verseId": "17:62",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "لَئِنْ أَخَّرْتَنِ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ لَأَحْتَنِكَنَّ ذُرِّيَّتَهُۥٓ إِلَّا قَلِيلًا",
+      "statementTr": "İblîs kıyamete kadar mühlet verilirse Âdem'in neslinden az bir kısım hariç onları peşine takacağını ileri sürer.",
+      "scopeTr": "İblîs'in iddiası gerçekleşmiş ilâhî hüküm değildir.",
+      "predicate": {
+        "id": "s017_62_threat",
+        "labelTr": "İblîs kıyamete kadar mühlet verilirse Âdem'in neslinden az bir kısım hariç onları peşine takacağını ileri sürer."
+      },
+      "speaker": {
+        "id": "iblis",
+        "labelTr": "İblîs",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_assertion",
+      "contextVerseIds": [
+        "17:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:62",
+          "patternAr": "لَئِنْ أَخَّرْتَنِ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ",
+          "labelTr": "Kıyamete kadar ertelenirse."
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "17:62",
+          "patternAr": "إِلَّا قَلِيلًا",
+          "labelTr": "Az bir kısmı hariç."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-63-response",
+      "verseId": "17:63",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "قَالَ ٱذْهَبْ",
+      "statementTr": "İblîs'e gitmesi söylenir.",
+      "scopeTr": "Anlatıdaki hitap; ahlâkî onay olarak okunmaz.",
+      "predicate": {
+        "id": "s017_63_response",
+        "labelTr": "İblîs'e gitmesi söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-63-following",
+      "verseId": "17:63",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "فَمَن تَبِعَكَ مِنْهُمْ فَإِنَّ جَهَنَّمَ جَزَآؤُكُمْ جَزَآءً مَّوْفُورًا",
+      "statementTr": "İblîs'e uyanlarla birlikte cehennemin eksiksiz karşılık olacağı bildirilir.",
+      "scopeTr": "İblîs'e uyma şartı korunur.",
+      "predicate": {
+        "id": "s017_63_following",
+        "labelTr": "İblîs'e uyanlarla birlikte cehennemin eksiksiz karşılık olacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2090/61-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:63",
+          "patternAr": "فَمَن تَبِعَكَ مِنْهُمْ",
+          "labelTr": "Onlardan sana uyan."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-64-tempt",
+      "verseId": "17:64",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَٱسْتَفْزِزْ مَنِ ٱسْتَطَعْتَ مِنْهُم بِصَوْتِكَ",
+      "statementTr": "İblîs'e sesiyle gücü yetenleri ayartması yönünde hitap aktarılır.",
+      "scopeTr": "Sınama bağlamındaki tehdit/izin üslubu, insanlara emir değildir.",
+      "predicate": {
+        "id": "s017_64_tempt",
+        "labelTr": "İblîs'e sesiyle gücü yetenleri ayartması yönünde hitap aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:64",
+          "patternAr": "مَنِ ٱسْتَطَعْتَ مِنْهُم",
+          "labelTr": "Onlardan gücü yetenler."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-64-forces",
+      "verseId": "17:64",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَأَجْلِبْ عَلَيْهِم بِخَيْلِكَ وَرَجِلِكَ",
+      "statementTr": "İblîs'e atlı ve yaya güçleriyle üzerlerine yönelmesi şeklinde hitap edilir.",
+      "scopeTr": "Temsil ve gerçek gönderge yorumu açık.",
+      "predicate": {
+        "id": "s017_64_forces",
+        "labelTr": "İblîs'e atlı ve yaya güçleriyle üzerlerine yönelmesi şeklinde hitap edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-64-share",
+      "verseId": "17:64",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَشَارِكْهُمْ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَٰدِ",
+      "statementTr": "İblîs'e mallar ve çocuklar konusunda ortak olma hitabı aktarılır.",
+      "scopeTr": "Ortaklığın somut anlamı tefsir denetimine açık; genel suçlama değildir.",
+      "predicate": {
+        "id": "s017_64_share",
+        "labelTr": "İblîs'e mallar ve çocuklar konusunda ortak olma hitabı aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-64-promise",
+      "verseId": "17:64",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَعِدْهُمْ",
+      "statementTr": "İblîs'e onlara vaatlerde bulunması hitabı aktarılır.",
+      "scopeTr": "İlâhî onay veya vaadin doğruluğu değildir.",
+      "predicate": {
+        "id": "s017_64_promise",
+        "labelTr": "İblîs'e onlara vaatlerde bulunması hitabı aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-64-deception",
+      "verseId": "17:64",
+      "familyIds": [
+        "s017-c-human-revelation-worship",
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "وَمَا يَعِدُهُمُ ٱلشَّيْطَٰنُ إِلَّا غُرُورًا",
+      "statementTr": "Şeytanın vaatlerinin aldatmadan ibaret olduğu bildirilir.",
+      "scopeTr": "Şeytanın vaadiyle sınırlı hasr.",
+      "predicate": {
+        "id": "s017_64_deception",
+        "labelTr": "Şeytanın vaatlerinin aldatmadan ibaret olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-65-no-power",
+      "verseId": "17:65",
+      "familyIds": [
+        "s017-c-human-revelation-worship",
+        "s015-b-creation-responsibility",
+        "s014-a-message-responsibility"
+      ],
+      "patternAr": "إِنَّ عِبَادِى لَيْسَ لَكَ عَلَيْهِمْ سُلْطَٰنٌ",
+      "statementTr": "Allah kulları üzerinde İblîs'in hâkimiyetinin bulunmadığını bildirir.",
+      "scopeTr": "Kulların kapsamı ve hâkimiyetin niteliği korunur; hiç ayartma olmayacağı çıkarılmaz.",
+      "predicate": {
+        "id": "s017_65_no_power",
+        "labelTr": "Allah kulları üzerinde İblîs'in hâkimiyetinin bulunmadığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:64"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2094/65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-65-trust",
+      "verseId": "17:65",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَكَفَىٰ بِرَبِّكَ وَكِيلًا",
+      "statementTr": "Rabbin güvenilip dayanılan olarak yeterli olduğu bildirilir.",
+      "scopeTr": "İnsan sorumluluğu veya tedbir ortadan kalkmaz.",
+      "predicate": {
+        "id": "s017_65_trust",
+        "labelTr": "Rabbin güvenilip dayanılan olarak yeterli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:64"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2094/65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-66-ships",
+      "verseId": "17:66",
+      "familyIds": [
+        "s017-c-human-revelation-worship",
+        "s014-b-word-prayer-account"
+      ],
+      "patternAr": "رَّبُّكُمُ ٱلَّذِى يُزْجِى لَكُمُ ٱلْفُلْكَ فِى ٱلْبَحْرِ لِتَبْتَغُوا۟ مِن فَضْلِهِۦٓ",
+      "statementTr": "Rabbin insanların lütfundan yararlanması için gemileri denizde yürüttüğü bildirilir.",
+      "scopeTr": "Denizcilik ve insan emeği yok sayılmaz.",
+      "predicate": {
+        "id": "s017_66_ships",
+        "labelTr": "Rabbin insanların lütfundan yararlanması için gemileri denizde yürüttüğü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2095/66-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "17:66",
+          "patternAr": "لِتَبْتَغُوا۟ مِن فَضْلِهِۦٓ",
+          "labelTr": "Lütfundan yararlanmaya çalışmaları."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s017-66-mercy",
+      "verseId": "17:66",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "إِنَّهُۥ كَانَ بِكُمْ رَحِيمًا",
+      "statementTr": "Rabbin muhataplara merhametli olduğu bildirilir.",
+      "scopeTr": "Önceki nimet bağlamı; her deniz yolculuğunun güvenli olacağı iddiası değil.",
+      "predicate": {
+        "id": "s017_66_mercy",
+        "labelTr": "Rabbin muhataplara merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:65"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2095/66-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-67-danger",
+      "verseId": "17:67",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِذَا مَسَّكُمُ ٱلضُّرُّ فِى ٱلْبَحْرِ ضَلَّ مَن تَدْعُونَ إِلَّآ إِيَّاهُ",
+      "statementTr": "Denizde sıkıntı geldiğinde Allah dışında çağrılanların kaybolduğu bildirilir.",
+      "scopeTr": "Tehlike bağlamındaki yakarış; gündelik yardım istemeye yasak değil.",
+      "predicate": {
+        "id": "s017_67_danger",
+        "labelTr": "Denizde sıkıntı geldiğinde Allah dışında çağrılanların kaybolduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:67",
+          "patternAr": "وَإِذَا مَسَّكُمُ ٱلضُّرُّ فِى ٱلْبَحْرِ",
+          "labelTr": "Denizde sıkıntı geldiğinde."
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "17:67",
+          "patternAr": "إِلَّآ إِيَّاهُ",
+          "labelTr": "Allah hariç."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-67-turn",
+      "verseId": "17:67",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "فَلَمَّا نَجَّىٰكُمْ إِلَى ٱلْبَرِّ أَعْرَضْتُمْ",
+      "statementTr": "Karaya kurtarılınca muhatapların yüz çevirdiği bildirilir.",
+      "scopeTr": "Anlatılan nankör tutum; her kurtulan insanın davranışı sayılmaz.",
+      "predicate": {
+        "id": "s017_67_turn",
+        "labelTr": "Karaya kurtarılınca muhatapların yüz çevirdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:67",
+          "patternAr": "فَلَمَّا نَجَّىٰكُمْ إِلَى ٱلْبَرِّ",
+          "labelTr": "Karaya kurtarılınca."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-67-ingratitude",
+      "verseId": "17:67",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَكَانَ ٱلْإِنسَٰنُ كَفُورًا",
+      "statementTr": "İnsan nankörlük nitelemesiyle anılır.",
+      "scopeTr": "Önceki yüz çevirme bağlamı; her birey hakkında değişmez hüküm değil.",
+      "predicate": {
+        "id": "s017_67_ingratitude",
+        "labelTr": "İnsan nankörlük nitelemesiyle anılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:66"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-68-land-risk",
+      "verseId": "17:68",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "أَفَأَمِنتُمْ أَن يَخْسِفَ بِكُمْ جَانِبَ ٱلْبَرِّ أَوْ يُرْسِلَ عَلَيْكُمْ حَاصِبًا",
+      "statementTr": "Karada yere geçirilme veya taş savuran bir felakete karşı güvende oldukları varsayımı sorgulanır.",
+      "scopeTr": "Olası ilâhî karşılık uyarısı; her doğal felakette belirli kişilerin suçunu göstermez.",
+      "predicate": {
+        "id": "s017_68_land_risk",
+        "labelTr": "Karada yere geçirilme veya taş savuran bir felakete karşı güvende oldukları varsayımı sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "17:67"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-68-no-protector",
+      "verseId": "17:68",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "ثُمَّ لَا تَجِدُوا۟ لَكُمْ وَكِيلًا",
+      "statementTr": "Bu durumda kendileri için bir koruyucu bulamayacakları bildirilir.",
+      "scopeTr": "Önceki farazî felaket bağlamı.",
+      "predicate": {
+        "id": "s017_68_no_protector",
+        "labelTr": "Bu durumda kendileri için bir koruyucu bulamayacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:67"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-69-sea-risk",
+      "verseId": "17:69",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "أَمْ أَمِنتُمْ أَن يُعِيدَكُمْ فِيهِ تَارَةً أُخْرَىٰ فَيُرْسِلَ عَلَيْكُمْ قَاصِفًا مِّنَ ٱلرِّيحِ فَيُغْرِقَكُم بِمَا كَفَرْتُمْ",
+      "statementTr": "Yeniden denize gönderilip şiddetli rüzgârla nankörlükleri nedeniyle boğulma ihtimalinden emin olmaları sorgulanır.",
+      "scopeTr": "Retorik uyarıdır; bütün boğulmaların nedenine genellenmez.",
+      "predicate": {
+        "id": "s017_69_sea_risk",
+        "labelTr": "Yeniden denize gönderilip şiddetli rüzgârla nankörlükleri nedeniyle boğulma ihtimalinden emin olmaları sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "17:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-69-no-claim",
+      "verseId": "17:69",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "ثُمَّ لَا تَجِدُوا۟ لَكُمْ عَلَيْنَا بِهِۦ تَبِيعًا",
+      "statementTr": "Anılan durumda Allah'a karşı hak takibi yapacak kimse bulamayacakları bildirilir.",
+      "scopeTr": "Tebî‘ kelimesinin ayrıntılı yorumu açık.",
+      "predicate": {
+        "id": "s017_69_no_claim",
+        "labelTr": "Anılan durumda Allah'a karşı hak takibi yapacak kimse bulamayacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:68"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-70-honor",
+      "verseId": "17:70",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ",
+      "statementTr": "Âdem oğullarının değerli kılındığı bildirilir.",
+      "scopeTr": "İnsan türünün değeri; her fiilinin doğru olması değildir.",
+      "predicate": {
+        "id": "s017_70_honor",
+        "labelTr": "Âdem oğullarının değerli kılındığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-70-transport",
+      "verseId": "17:70",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَحَمَلْنَٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ",
+      "statementTr": "İnsanların karada ve denizde taşındığı bildirilir.",
+      "scopeTr": "Nimet ve taşıma bağlamı.",
+      "predicate": {
+        "id": "s017_70_transport",
+        "labelTr": "İnsanların karada ve denizde taşındığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-70-provision",
+      "verseId": "17:70",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ",
+      "statementTr": "İnsanlara iyi ve temiz şeylerden rızık verildiği bildirilir.",
+      "scopeTr": "Her rızkın fıkhî hükmü ayrı değerlendirilir.",
+      "predicate": {
+        "id": "s017_70_provision",
+        "labelTr": "İnsanlara iyi ve temiz şeylerden rızık verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-70-preference",
+      "verseId": "17:70",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَفَضَّلْنَٰهُمْ عَلَىٰ كَثِيرٍ مِّمَّنْ خَلَقْنَا تَفْضِيلًا",
+      "statementTr": "İnsanların yaratılanların birçoğuna üstün kılındığı bildirilir.",
+      "scopeTr": "Birçoğuna kaydı bütün varlıklara mutlak üstünlük olarak genişletilmez.",
+      "predicate": {
+        "id": "s017_70_preference",
+        "labelTr": "İnsanların yaratılanların birçoğuna üstün kılındığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:69"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-71-summon",
+      "verseId": "17:71",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "يَوْمَ نَدْعُوا۟ كُلَّ أُنَاسٍۭ بِإِمَٰمِهِمْ",
+      "statementTr": "Her topluluğun imamıyla çağrılacağı gün bildirilir.",
+      "scopeTr": "İmamın önder, kitap veya amel kaydı yorumu kesinleştirilmez.",
+      "predicate": {
+        "id": "s017_71_summon",
+        "labelTr": "Her topluluğun imamıyla çağrılacağı gün bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "17:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-71-right-book",
+      "verseId": "17:71",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "فَمَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَأُو۟لَٰٓئِكَ يَقْرَءُونَ كِتَٰبَهُمْ",
+      "statementTr": "Kitabı sağından verilenlerin kendi kitaplarını okuyacağı bildirilir.",
+      "scopeTr": "Şart belirli hesap sahnesine aittir.",
+      "predicate": {
+        "id": "s017_71_right_book",
+        "labelTr": "Kitabı sağından verilenlerin kendi kitaplarını okuyacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:71",
+          "patternAr": "فَمَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ",
+          "labelTr": "Kitabı sağından verilirse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-71-no-wrong",
+      "verseId": "17:71",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَا يُظْلَمُونَ فَتِيلًا",
+      "statementTr": "Kitabı sağından verilenlere en küçük bir haksızlık yapılmayacağı bildirilir.",
+      "scopeTr": "Önceki gruba bağlıdır.",
+      "predicate": {
+        "id": "s017_71_no_wrong",
+        "labelTr": "Kitabı sağından verilenlere en küçük bir haksızlık yapılmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:70"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-72-blindness",
+      "verseId": "17:72",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَمَن كَانَ فِى هَٰذِهِۦٓ أَعْمَىٰ فَهُوَ فِى ٱلْـَٔاخِرَةِ أَعْمَىٰ وَأَضَلُّ سَبِيلًا",
+      "statementTr": "Burada kör olanın ahirette de kör ve yol bakımından daha sapmış olacağı bildirilir.",
+      "scopeTr": "Manevî körlük bağlamı; görme engelli kişilere hüküm değildir.",
+      "predicate": {
+        "id": "s017_72_blindness",
+        "labelTr": "Burada kör olanın ahirette de kör ve yol bakımından daha sapmış olacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:71"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:72",
+          "patternAr": "وَمَن كَانَ فِى هَٰذِهِۦٓ أَعْمَىٰ",
+          "labelTr": "Burada kör olan."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-73-pressure",
+      "verseId": "17:73",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِن كَادُوا۟ لَيَفْتِنُونَكَ عَنِ ٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ لِتَفْتَرِىَ عَلَيْنَا غَيْرَهُۥ",
+      "statementTr": "Muhatapların peygamberi vahyedilenden ayırıp başka şeyi Allah'a isnat ettirmeye neredeyse yönelttikleri bildirilir.",
+      "scopeTr": "Yaklaşma ve amaç; gerçekleşmiş vahiy tahrifi değildir.",
+      "predicate": {
+        "id": "s017_73_pressure",
+        "labelTr": "Muhatapların peygamberi vahyedilenden ayırıp başka şeyi Allah'a isnat ettirmeye neredeyse yönelttikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:72"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2102/73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "17:73",
+          "patternAr": "لِتَفْتَرِىَ عَلَيْنَا غَيْرَهُۥ",
+          "labelTr": "Başka şeyi Allah'a isnat ettirmek."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s017-73-friendship",
+      "verseId": "17:73",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِذًا لَّٱتَّخَذُوكَ خَلِيلًا",
+      "statementTr": "Öyle olsaydı onu dost edinecekleri bildirilir.",
+      "scopeTr": "Önceki gerçekleşmemiş durumun varsayımsal sonucu.",
+      "predicate": {
+        "id": "s017_73_friendship",
+        "labelTr": "Öyle olsaydı onu dost edinecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:72"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2102/73-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-74-steadfast",
+      "verseId": "17:74",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَوْلَآ أَن ثَبَّتْنَٰكَ لَقَدْ كِدتَّ تَرْكَنُ إِلَيْهِمْ شَيْـًٔا قَلِيلًا",
+      "statementTr": "Allah peygamberi sağlam tutmasaydı onlara az da olsa eğilim göstermeye yaklaşacağı bildirilir.",
+      "scopeTr": "Karşıolgusal ifade; fiilen yöneldiği söylenmez.",
+      "predicate": {
+        "id": "s017_74_steadfast",
+        "labelTr": "Allah peygamberi sağlam tutmasaydı onlara az da olsa eğilim göstermeye yaklaşacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:73"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:74",
+          "patternAr": "وَلَوْلَآ أَن ثَبَّتْنَٰكَ",
+          "labelTr": "Sağlam tutmasaydık."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-75-hypothetical",
+      "verseId": "17:75",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "إِذًا لَّأَذَقْنَٰكَ ضِعْفَ ٱلْحَيَوٰةِ وَضِعْفَ ٱلْمَمَاتِ",
+      "statementTr": "Öyle olsaydı hayat ve ölümün katlanmış karşılığının tattırılacağı bildirilir.",
+      "scopeTr": "74'ün gerçekleşmemiş varsayımına bağlı uyarı.",
+      "predicate": {
+        "id": "s017_75_hypothetical",
+        "labelTr": "Öyle olsaydı hayat ve ölümün katlanmış karşılığının tattırılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:74"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-75-no-aid",
+      "verseId": "17:75",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "ثُمَّ لَا تَجِدُ لَكَ عَلَيْنَا نَصِيرًا",
+      "statementTr": "Anılan varsayımda Allah'a karşı yardım edici bulunamayacağı bildirilir.",
+      "scopeTr": "Gerçekleşmiş ceza bildirimi değildir.",
+      "predicate": {
+        "id": "s017_75_no_aid",
+        "labelTr": "Anılan varsayımda Allah'a karşı yardım edici bulunamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:74"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-76-expulsion",
+      "verseId": "17:76",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِن كَادُوا۟ لَيَسْتَفِزُّونَكَ مِنَ ٱلْأَرْضِ لِيُخْرِجُوكَ مِنْهَا",
+      "statementTr": "Peygamberi bulunduğu yerden çıkarmak için baskı kurmaya yaklaştıkları bildirilir.",
+      "scopeTr": "Mekânın kesin tarihî göndergesi açık.",
+      "predicate": {
+        "id": "s017_76_expulsion",
+        "labelTr": "Peygamberi bulunduğu yerden çıkarmak için baskı kurmaya yaklaştıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "17:76",
+          "patternAr": "لِيُخْرِجُوكَ مِنْهَا",
+          "labelTr": "Onu oradan çıkarmak."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s017-76-short-stay",
+      "verseId": "17:76",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِذًا لَّا يَلْبَثُونَ خِلَٰفَكَ إِلَّا قَلِيلًا",
+      "statementTr": "Öyle olsaydı ardından ancak az bir süre kalabilecekleri bildirilir.",
+      "scopeTr": "Önceki çıkarma varsayımı; süre tayin edilmez.",
+      "predicate": {
+        "id": "s017_76_short_stay",
+        "labelTr": "Öyle olsaydı ardından ancak az bir süre kalabilecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:75"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-77-practice",
+      "verseId": "17:77",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "سُنَّةَ مَن قَدْ أَرْسَلْنَا قَبْلَكَ مِن رُّسُلِنَا",
+      "statementTr": "Önceki elçiler hakkında yürütülen ilâhî uygulamaya işaret edilir.",
+      "scopeTr": "76'nın bağlamındaki elçi uygulaması.",
+      "predicate": {
+        "id": "s017_77_practice",
+        "labelTr": "Önceki elçiler hakkında yürütülen ilâhî uygulamaya işaret edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:76"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-77-unchanged",
+      "verseId": "17:77",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَا تَجِدُ لِسُنَّتِنَا تَحْوِيلًا",
+      "statementTr": "Bu ilâhî uygulamada değişim bulunamayacağı bildirilir.",
+      "scopeTr": "Önceki uygulama kapsamı korunur.",
+      "predicate": {
+        "id": "s017_77_unchanged",
+        "labelTr": "Bu ilâhî uygulamada değişim bulunamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:76"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-78-prayer",
+      "verseId": "17:78",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ",
+      "statementTr": "Peygambere güneşin dülûkundan gece karanlığına kadar namazı ikame etmesi emredilir.",
+      "scopeTr": "Vakitlerin ayrıntılı fıkhî taksimi bu ibareden tek başına çıkarılmaz.",
+      "predicate": {
+        "id": "s017_78_prayer",
+        "labelTr": "Peygambere güneşin dülûkundan gece karanlığına kadar namazı ikame etmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:77"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2107/78-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-78-dawn",
+      "verseId": "17:78",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَقُرْءَانَ ٱلْفَجْرِ",
+      "statementTr": "Sabah okuyuşu da ibadet emri bağlamında anılır.",
+      "scopeTr": "Kur’an Yolu sabah namazı olarak yorumlar.",
+      "predicate": {
+        "id": "s017_78_dawn",
+        "labelTr": "Sabah okuyuşu da ibadet emri bağlamında anılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:77"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2107/78-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-78-witnessed",
+      "verseId": "17:78",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "إِنَّ قُرْءَانَ ٱلْفَجْرِ كَانَ مَشْهُودًا",
+      "statementTr": "Sabah okuyuşunun şahitli olduğu bildirilir.",
+      "scopeTr": "Şahitlerin kimliği rivayet ve tefsir denetimine açık.",
+      "predicate": {
+        "id": "s017_78_witnessed",
+        "labelTr": "Sabah okuyuşunun şahitli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:77"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2107/78-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-79-night",
+      "verseId": "17:79",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَمِنَ ٱلَّيْلِ فَتَهَجَّدْ بِهِۦ نَافِلَةً لَّكَ",
+      "statementTr": "Peygambere gecenin bir bölümünde onunla teheccüd etmesi, kendisine ek ibadet olarak emredilir.",
+      "scopeTr": "Nafile ve peygambere özel yükümlülük yorumları ayrı tutulur.",
+      "predicate": {
+        "id": "s017_79_night",
+        "labelTr": "Peygambere gecenin bir bölümünde onunla teheccüd etmesi, kendisine ek ibadet olarak emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "17:78"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-79-praised",
+      "verseId": "17:79",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "عَسَىٰٓ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا",
+      "statementTr": "Rabbin peygamberi övülmüş bir makama yükseltmesi umudu bildirilir.",
+      "scopeTr": "Makamın mahiyeti hakkında rivayetler ayrıca incelenir.",
+      "predicate": {
+        "id": "s017_79_praised",
+        "labelTr": "Rabbin peygamberi övülmüş bir makama yükseltmesi umudu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:78"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-80-entry-exit",
+      "verseId": "17:80",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍ",
+      "statementTr": "Peygambere Rabbinden doğruluk üzere giriş ve çıkış istemesi öğretilir.",
+      "scopeTr": "Mekân ve tarih yorumu kesinleştirilmez.",
+      "predicate": {
+        "id": "s017_80_entry_exit",
+        "labelTr": "Peygambere Rabbinden doğruluk üzere giriş ve çıkış istemesi öğretilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "contextVerseIds": [
+        "17:79"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-80-aid",
+      "verseId": "17:80",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَٰنًا نَّصِيرًا",
+      "statementTr": "Peygambere Rabbinden destekleyici bir güç istemesi öğretilir.",
+      "scopeTr": "Dua; sınırsız siyasî yetki iddiası değildir.",
+      "predicate": {
+        "id": "s017_80_aid",
+        "labelTr": "Peygambere Rabbinden destekleyici bir güç istemesi öğretilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "contextVerseIds": [
+        "17:79"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-81-truth",
+      "verseId": "17:81",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَٰطِلُ",
+      "statementTr": "Peygambere hakkın geldiğini ve bâtılın yok olduğunu söylemesi emredilir.",
+      "scopeTr": "Aktarılması istenen beyan; belirli tarihî uygulamalar ayrıca incelenir.",
+      "predicate": {
+        "id": "s017_81_truth",
+        "labelTr": "Peygambere hakkın geldiğini ve bâtılın yok olduğunu söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "17:80"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-81-vanishing",
+      "verseId": "17:81",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "إِنَّ ٱلْبَٰطِلَ كَانَ زَهُوقًا",
+      "statementTr": "Bâtılın yok olmaya mahkûm olduğu bildirilir.",
+      "scopeTr": "Her dünyevî yanlışın hemen sona ereceği garantisi değildir.",
+      "predicate": {
+        "id": "s017_81_vanishing",
+        "labelTr": "Bâtılın yok olmaya mahkûm olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:80"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-82-healing",
+      "verseId": "17:82",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
+      "statementTr": "Kur’an'dan müminlere şifa ve rahmet olanın indirildiği bildirilir.",
+      "scopeTr": "Manevî şifa yorumu korunur; tıbbî tedavi yerine geçme iddiası değildir.",
+      "predicate": {
+        "id": "s017_82_healing",
+        "labelTr": "Kur’an'dan müminlere şifa ve rahmet olanın indirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:81"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2111/82-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-82-loss",
+      "verseId": "17:82",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارًا",
+      "statementTr": "Zalimlerin ise yalnızca kaybını artırdığı bildirilir.",
+      "scopeTr": "Önceki vahiy ve muhatap bağlamındaki hasr.",
+      "predicate": {
+        "id": "s017_82_loss",
+        "labelTr": "Zalimlerin ise yalnızca kaybını artırdığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:81"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2111/82-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-83-blessing",
+      "verseId": "17:83",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِذَآ أَنْعَمْنَا عَلَى ٱلْإِنسَٰنِ أَعْرَضَ وَنَـَٔا بِجَانِبِهِۦ",
+      "statementTr": "Nimet verildiğinde insanın yüz çevirip uzaklaşması anlatılır.",
+      "scopeTr": "Kur’an Yolu önceki zalimleri kastettiğini açıklar; bütün insanlar için değişmez davranış değildir.",
+      "predicate": {
+        "id": "s017_83_blessing",
+        "labelTr": "Nimet verildiğinde insanın yüz çevirip uzaklaşması anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:82"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2112/83-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:83",
+          "patternAr": "وَإِذَآ أَنْعَمْنَا عَلَى ٱلْإِنسَٰنِ",
+          "labelTr": "İnsana nimet verildiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-83-despair",
+      "verseId": "17:83",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَإِذَا مَسَّهُ ٱلشَّرُّ كَانَ يَـُٔوسًا",
+      "statementTr": "Kötülük dokunduğunda insanın ümitsizliğe düşmesi anlatılır.",
+      "scopeTr": "Önceki insan nitelemesinin kapsamı; klinik teşhis değil.",
+      "predicate": {
+        "id": "s017_83_despair",
+        "labelTr": "Kötülük dokunduğunda insanın ümitsizliğe düşmesi anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:82"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2112/83-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:83",
+          "patternAr": "وَإِذَا مَسَّهُ ٱلشَّرُّ",
+          "labelTr": "Kötülük dokunduğunda."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-84-disposition",
+      "verseId": "17:84",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "كُلٌّ يَعْمَلُ عَلَىٰ شَاكِلَتِهِۦ",
+      "statementTr": "Herkesin kendi şâkilesine göre davrandığının söylenmesi emredilir.",
+      "scopeTr": "Şâkilenin karakter, yönelim veya yöntem yorumu açık; değişmez kaderci kişilik hükmü değildir.",
+      "predicate": {
+        "id": "s017_84_disposition",
+        "labelTr": "Herkesin kendi şâkilesine göre davrandığının söylenmesi emredilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "17:83"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-84-knows",
+      "verseId": "17:84",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "فَرَبُّكُمْ أَعْلَمُ بِمَنْ هُوَ أَهْدَىٰ سَبِيلًا",
+      "statementTr": "Kimin yolca daha doğru olduğunun Rab tarafından en iyi bilindiği bildirilir.",
+      "scopeTr": "İnsanlar hakkında kesin nihai hüküm yetkisi vermez.",
+      "predicate": {
+        "id": "s017_84_knows",
+        "labelTr": "Kimin yolca daha doğru olduğunun Rab tarafından en iyi bilindiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:83"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-85-ask",
+      "verseId": "17:85",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَيَسْـَٔلُونَكَ عَنِ ٱلرُّوحِ",
+      "statementTr": "Peygambere ruh hakkında soru yöneltildiği bildirilir.",
+      "scopeTr": "Sorunun tarihî bağlamı ve ruhun göndergesi açık.",
+      "predicate": {
+        "id": "s017_85_ask",
+        "labelTr": "Peygambere ruh hakkında soru yöneltildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:84"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-85-answer",
+      "verseId": "17:85",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "قُلِ ٱلرُّوحُ مِنْ أَمْرِ رَبِّى",
+      "statementTr": "Peygambere ruhun Rabbinin emrinden olduğunu söylemesi emredilir.",
+      "scopeTr": "Ruhun mahiyetine dair kesin fiziksel tanım değildir.",
+      "predicate": {
+        "id": "s017_85_answer",
+        "labelTr": "Peygambere ruhun Rabbinin emrinden olduğunu söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "17:84"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-85-knowledge",
+      "verseId": "17:85",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَمَآ أُوتِيتُم مِّنَ ٱلْعِلْمِ إِلَّا قَلِيلًا",
+      "statementTr": "Muhataplara bilgiden ancak az bir şey verildiği bildirilir.",
+      "scopeTr": "Hasr, bilimsel araştırma yasağı değildir.",
+      "predicate": {
+        "id": "s017_85_knowledge",
+        "labelTr": "Muhataplara bilgiden ancak az bir şey verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:84"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-86-withdraw",
+      "verseId": "17:86",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَئِن شِئْنَا لَنَذْهَبَنَّ بِٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ",
+      "statementTr": "Allah dilerse peygambere vahyettiğini giderebileceğini bildirir.",
+      "scopeTr": "Farazî ilâhî kudret bildirimi, vahyin fiilen kaldırıldığı anlamına gelmez.",
+      "predicate": {
+        "id": "s017_86_withdraw",
+        "labelTr": "Allah dilerse peygambere vahyettiğini giderebileceğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:85"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:86",
+          "patternAr": "وَلَئِن شِئْنَا",
+          "labelTr": "Dilersek."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-86-no-agent",
+      "verseId": "17:86",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "ثُمَّ لَا تَجِدُ لَكَ بِهِۦ عَلَيْنَا وَكِيلًا",
+      "statementTr": "Bu durumda Allah'a karşı vahiy için vekil bulamayacağı bildirilir.",
+      "scopeTr": "Önceki farazî durumla sınırlıdır.",
+      "predicate": {
+        "id": "s017_86_no_agent",
+        "labelTr": "Bu durumda Allah'a karşı vahiy için vekil bulamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:85"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-87-mercy",
+      "verseId": "17:87",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "إِلَّا رَحْمَةً مِّن رَّبِّكَ",
+      "statementTr": "Önceki anlatı Rabbin rahmeti istisnasıyla kayıtlanır.",
+      "scopeTr": "İstisnanın muttasıl veya munkatı‘ bağlantısı açık; 86 ile okunur.",
+      "predicate": {
+        "id": "s017_87_mercy",
+        "labelTr": "Önceki anlatı Rabbin rahmeti istisnasıyla kayıtlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:86"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-87-favor",
+      "verseId": "17:87",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "إِنَّ فَضْلَهُۥ كَانَ عَلَيْكَ كَبِيرًا",
+      "statementTr": "Rabbin peygamber üzerindeki lütfunun büyük olduğu bildirilir.",
+      "scopeTr": "Önceki vahiy bağlamı.",
+      "predicate": {
+        "id": "s017_87_favor",
+        "labelTr": "Rabbin peygamber üzerindeki lütfunun büyük olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:86"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-88-challenge",
+      "verseId": "17:88",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "قُل لَّئِنِ ٱجْتَمَعَتِ ٱلْإِنسُ وَٱلْجِنُّ عَلَىٰٓ أَن يَأْتُوا۟ بِمِثْلِ هَٰذَا ٱلْقُرْءَانِ لَا يَأْتُونَ بِمِثْلِهِۦ وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَهِيرًا",
+      "statementTr": "İnsanlar ve cinler Kur’an'ın benzerini getirmek için birleşip birbirine destek olsa bile benzerini getiremeyeceklerinin söylenmesi emredilir.",
+      "scopeTr": "Benzerlik ölçütünün i‘caz yorumları ayrı; keyfî nicel ölçüt kurulmaz.",
+      "predicate": {
+        "id": "s017_88_challenge",
+        "labelTr": "İnsanlar ve cinler Kur’an'ın benzerini getirmek için birleşip birbirine destek olsa bile benzerini getiremeyeceklerinin söylenmesi emredilir."
+      },
+      "speaker": {
+        "id": "prophet_muhammad",
+        "labelTr": "Hz. Muhammed (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "17:87"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2117/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "17:88",
+          "patternAr": "لَّئِنِ ٱجْتَمَعَتِ ٱلْإِنسُ وَٱلْجِنُّ عَلَىٰٓ أَن يَأْتُوا۟ بِمِثْلِ هَٰذَا ٱلْقُرْءَانِ",
+          "labelTr": "İnsan ve cinlerin benzerini getirmek için birleşmesi."
+        },
+        {
+          "verseId": "17:88",
+          "patternAr": "وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَهِيرًا",
+          "labelTr": "Birbirlerine destek olsalar bile."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-89-examples",
+      "verseId": "17:89",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "وَلَقَدْ صَرَّفْنَا لِلنَّاسِ فِى هَٰذَا ٱلْقُرْءَانِ مِن كُلِّ مَثَلٍ",
+      "statementTr": "Kur’an'da insanlara türlü temsillerin çeşitli biçimlerde açıklandığı bildirilir.",
+      "scopeTr": "Her bilimsel verinin metinde bulunması iddiası değildir.",
+      "predicate": {
+        "id": "s017_89_examples",
+        "labelTr": "Kur’an'da insanlara türlü temsillerin çeşitli biçimlerde açıklandığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:88"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2117/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s017-89-refusal",
+      "verseId": "17:89",
+      "familyIds": [
+        "s017-c-human-revelation-worship"
+      ],
+      "patternAr": "فَأَبَىٰٓ أَكْثَرُ ٱلنَّاسِ إِلَّا كُفُورًا",
+      "statementTr": "İnsanların çoğunun inkâr dışında tutumu kabul etmediği bildirilir.",
+      "scopeTr": "Bağlamdaki çoğunluk; bütün insanlara ya da çağlara sabit oran değildir.",
+      "predicate": {
+        "id": "s017_89_refusal",
+        "labelTr": "İnsanların çoğunun inkâr dışında tutumu kabul etmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "17:88"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/%C4%B0sr%C3%A2-suresi/2117/88-89-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s017-c-r-1",
+      "from": "s017-61-command",
+      "to": "s002a-034-command",
+      "type": "reformulated_by",
+      "familyId": "s002a-adam",
+      "bridgeTr": "Meleklere Âdem'e secde emri iki ayrı anlatıda aynı emri aktarır.",
+      "contributionTr": "İsrâ'daki İblîs itirazı Bakara'daki yaratılış bağlamına açılır.",
+      "differenceTr": "İsrâ 61 itiraz sözünü; Bakara 34 direnme nitelemesini de verir.",
+      "scopeTr": "Anlatıların tüm ayrıntıları otomatik eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-2",
+      "from": "s017-61-prostrate",
+      "to": "s002a-034-prostration",
+      "type": "reformulated_by",
+      "familyId": "s002a-adam",
+      "bridgeTr": "Secde fiili ve İblîs istisnası iki anlatıda tekrar edilir.",
+      "contributionTr": "İstisnanın aynı olayla sınırlı olduğu görülür.",
+      "differenceTr": "İsrâ 61 sözlü itiraz; Bakara 34 kibir ve inkâr bağlamı.",
+      "scopeTr": "İstisnadan varlık türü hakkında hüküm çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-3",
+      "from": "s017-62-threat",
+      "to": "s017-63-following",
+      "type": "contrasted_with",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "İblîs'in insanları peşine takma iddiası ilâhî karşılık uyarısıyla okunur.",
+      "contributionTr": "İddia ile uymanın şartlı karşılığı ayrılır.",
+      "differenceTr": "62 mühlet şartı ve az kişi istisnası; 63 uyma şartı.",
+      "scopeTr": "İblîs'in iddiası bütün nesil için hüküm sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-4",
+      "from": "s017-62-threat",
+      "to": "s017-65-no-power",
+      "type": "contrasted_with",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "İblîs'in peşine takma iddiası kullar üzerinde hâkimiyetinin bulunmaması bildirimiyle sınırları bakımından karşılaştırılır.",
+      "contributionTr": "İddia ile ilâhî bildirim birbirinden ayrılır.",
+      "differenceTr": "62 İblîs'in sözü; 65 Allah'ın hâkimiyet sınırı.",
+      "scopeTr": "İki ayetin istisna kapsamı özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-5",
+      "from": "s017-65-no-power",
+      "to": "s015-42-no-power",
+      "type": "complemented_by",
+      "familyId": "s015-b-creation-responsibility",
+      "bridgeTr": "İblîs'in hâkimiyetinin bulunmaması Hicr'deki sapıp ona uyanlara ilişkin istisna ile birlikte okunur.",
+      "contributionTr": "Hâkimiyet ve uyma bağlamının iki anlatıdaki ayrımı görünür.",
+      "differenceTr": "İsrâ 65 genel kul ifadesi; Hicr 42 açık istisna.",
+      "scopeTr": "İstisna İsrâ metnine eklenmez, iki söylem ayrı saklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-6",
+      "from": "s017-65-no-power",
+      "to": "s014-22-power",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "İsrâ'daki ilâhî hâkimiyet sınırı şeytanın hesap günündeki zorlayıcı güç reddiyle okunur.",
+      "contributionTr": "İlâhî bildirim ve şeytanın kendi itirafı ayrılır.",
+      "differenceTr": "İsrâ 65 kullar; İbrâhim 22 çağrıya uyan muhataplar.",
+      "scopeTr": "Ayartma ile zorlayıcı yetki eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-7",
+      "from": "s017-64-deception",
+      "to": "s014-22-promise",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Şeytanın vaatlerinin aldatma oluşu kendi vaadini bozduğunu söylediği hesap sahnesiyle birlikte okunur.",
+      "contributionTr": "Vaat nitelemesi ve itirafın farkı görünür.",
+      "differenceTr": "İsrâ 64 ilâhî niteleme; İbrâhim 22 şeytanın sözü.",
+      "scopeTr": "Aktarılan söylem ayrı kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-8",
+      "from": "s017-66-ships",
+      "to": "s014-32-ships",
+      "type": "complemented_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "Deniz ulaşımının ilâhî nimet oluşu iki farklı amaç kaydıyla okunur.",
+      "contributionTr": "Gemilerin işlemesi ile insanların lütuf araması ayrılır.",
+      "differenceTr": "İsrâ 66 lütuf arayışı; İbrâhim 32 emirle işlemesi.",
+      "scopeTr": "İnsan emeğinin yokluğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-9",
+      "from": "s017-66-ships",
+      "to": "s017-67-danger",
+      "type": "contrasted_with",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Denizdeki yararlanma imkânı denizde sıkıntı anındaki yakarışla karşılaştırılır.",
+      "contributionTr": "Nimet ile tehlike anındaki tutum ayrılır.",
+      "differenceTr": "66 gemilerin yararı; 67 çağrılanların kaybolması.",
+      "scopeTr": "Denizde her zaman güvenlik garantisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-10",
+      "from": "s017-67-turn",
+      "to": "s017-68-land-risk",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Karada kurtarılınca yüz çevirme, karada da mutlak güvenlik varsayımının sorgulanmasıyla okunur.",
+      "contributionTr": "Kurtuluşun sürekli dokunulmazlık olmadığı anlaşılır.",
+      "differenceTr": "67 gerçekleşen kurtuluş anlatısı; 68 farazî uyarı.",
+      "scopeTr": "Belirli doğal afetlerin günah cezası olduğu sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-11",
+      "from": "s017-68-land-risk",
+      "to": "s017-69-sea-risk",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Karadaki ve denize dönüşteki güvenlik varsayımları iki uyarıda sorgulanır.",
+      "contributionTr": "Tehlikenin tek mekâna özgü sayılmadığı görünür.",
+      "differenceTr": "68 kara; 69 deniz ve nankörlük kaydı.",
+      "scopeTr": "Nankörlük kaydı bütün felaketlere genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-12",
+      "from": "s017-66-ships",
+      "to": "s017-70-transport",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Deniz ulaşımının nimeti insanların kara ve denizde taşınması bildirimiyle geniş bağlamda okunur.",
+      "contributionTr": "Özel deniz ulaşımı ile insan türüne verilen taşıma nimeti ayrılır.",
+      "differenceTr": "66 gemi ve lütuf arama; 70 kara ve deniz.",
+      "scopeTr": "Teknolojiye ilişkin zorunlu ayrıntı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-13",
+      "from": "s017-67-turn",
+      "to": "s017-83-blessing",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Kurtuluş sonrası yüz çevirme, nimet sonrası yüz çevirmenin başka anlatımıyla okunur.",
+      "contributionTr": "Özel kurtuluş sahnesi ile genel tutum tasviri ayrılır.",
+      "differenceTr": "67 denizden kurtarılma; 83 nimet verilmesi.",
+      "scopeTr": "Her insanın böyle olduğu sonucuna varılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-14",
+      "from": "s017-73-pressure",
+      "to": "s017-74-steadfast",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Vahiyden uzaklaştırma çabası ilâhî sağlam tutma karşıolgusuyla okunur.",
+      "contributionTr": "Baskı ile korunma ayrılır.",
+      "differenceTr": "73 dış baskı; 74 sağlam tutma olmasaydı varsayımı.",
+      "scopeTr": "Fiilen vahiy tahrifi olduğu ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-15",
+      "from": "s017-74-steadfast",
+      "to": "s017-75-hypothetical",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Gerçekleşmemiş eğilim varsayımı katlanmış karşılık uyarısıyla birlikte okunur.",
+      "contributionTr": "Karşıolgusal öncül ve varsayımsal sonuç ayrılır.",
+      "differenceTr": "74 sağlam tutma; 75 öyle olsaydı karşılık.",
+      "scopeTr": "Ceza gerçekleşmiş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-16",
+      "from": "s017-76-short-stay",
+      "to": "s017-77-practice",
+      "type": "explained_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Sürgün varsayımı ardından az kalma bildirimi önceki elçilere ilişkin ilâhî uygulama ile açıklanır.",
+      "contributionTr": "Belirli uyarının daha önceki elçilerle bağlamı görülür.",
+      "differenceTr": "76 şartlı uyarı; 77 uygulama bildirimi.",
+      "scopeTr": "Her göç veya sürgün olayına otomatik aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-17",
+      "from": "s017-78-prayer",
+      "to": "s017-79-night",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Namaz vakti emri gece ibadetine dair ek hitapla birlikte okunur.",
+      "contributionTr": "Vakitli ibadet ve ek gece ibadeti ayrılır.",
+      "differenceTr": "78 vakit; 79 peygambere nafile kaydı.",
+      "scopeTr": "Hukukî yükümlülük dereceleri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-18",
+      "from": "s017-81-truth",
+      "to": "s017-82-healing",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Hakkın gelişi ve bâtılın yok oluşu Kur’an'ın müminlere şifa ve rahmet oluşuyla okunur.",
+      "contributionTr": "Hak beyanı ve vahyin mümin üzerindeki işlevi ayrılır.",
+      "differenceTr": "81 hak/bâtıl; 82 müminlere rahmet.",
+      "scopeTr": "Şifa tıbbî tedavi garantisi sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-19",
+      "from": "s017-82-loss",
+      "to": "s017-83-blessing",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Zalimlerin vahiy karşısında kaybı, nimet karşısındaki yüz çevirme tasviriyle okunur.",
+      "contributionTr": "Muhatapların farklı nimetlere tepkileri ayrılır.",
+      "differenceTr": "82 vahiy karşısındaki kayıp; 83 nimet sonrası tutum.",
+      "scopeTr": "Her nimet alan kişi zalim olarak nitelenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-20",
+      "from": "s017-86-withdraw",
+      "to": "s017-87-mercy",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Vahyi giderme kudreti ardından gelen rahmet istisnasıyla okunur.",
+      "contributionTr": "İlâhî dileme ile vahyin lütuf olması ayrı görünür.",
+      "differenceTr": "86 farazî kudret; 87 rahmet kaydı.",
+      "scopeTr": "İstisnanın gramer bağlantısı kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s017-c-r-21",
+      "from": "s017-88-challenge",
+      "to": "s017-89-refusal",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Kur’an'ın benzerini getirememe bildirimi çeşitli temsillere rağmen inkârın sürmesiyle okunur.",
+      "contributionTr": "İ‘caz beyanı ve muhatap tepkisi ayrılır.",
+      "differenceTr": "88 koşullu meydan okuma; 89 açıklama ve inkâr.",
+      "scopeTr": "İnkâr eden kişinin benzer metin üretmeye çalıştığı varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "17:72",
+      "toVerse": "17:71",
+      "reasonTr": "Manevî körlük, görme engelli kişinin kitap alma durumu hakkında hüküm değildir."
+    },
+    {
+      "fromVerse": "17:74",
+      "toVerse": "17:86",
+      "reasonTr": "Karşıolgusal ve şartlı ifadeler vahyin fiilen tahrif edildiğini veya kaldırıldığını bildirmez."
+    }
+  ]
+}
