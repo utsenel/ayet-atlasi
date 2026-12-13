@@ -1,0 +1,1711 @@
+{
+  "metadata": {
+    "id": "surah-020-a",
+    "surahId": 20,
+    "range": [
+      1,
+      36
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s020-a-revelation-call",
+      "titleTr": "Tâhâ: vahiy, tevhid ve Mûsâ'nın çağrısı",
+      "questionTr": "Vahyin amacı ve Mûsâ'nın görevine hazırlanması nasıl açıklanır?",
+      "summaryTr": "Sûre girişindeki öğüt, tevhid ve ilâhî bilgi ile Mûsâ kıssasının hitapları, işaretleri ve duası ayrı kapsamlarla okunur.",
+      "searchTermsTr": [
+        "vahiy",
+        "Mûsâ",
+        "tevhid",
+        "dua",
+        "Hârûn"
+      ],
+      "mainVerseIds": [
+        "20:1",
+        "20:2",
+        "20:3",
+        "20:4",
+        "20:5",
+        "20:6",
+        "20:7",
+        "20:8",
+        "20:9",
+        "20:10",
+        "20:11",
+        "20:12",
+        "20:13",
+        "20:14",
+        "20:15",
+        "20:16",
+        "20:17",
+        "20:18",
+        "20:19",
+        "20:20",
+        "20:21",
+        "20:22",
+        "20:23",
+        "20:24",
+        "20:25",
+        "20:26",
+        "20:27",
+        "20:28",
+        "20:29",
+        "20:30",
+        "20:31",
+        "20:32",
+        "20:33",
+        "20:34",
+        "20:35",
+        "20:36"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s020-1-letters",
+      "verseId": "20:1",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "Sûrenin başındaki tâ-hâ ibaresi kaydedilir; kesin anlam belirlenmez.",
+      "patternAr": "طه",
+      "predicate": {
+        "id": "s020_1_letters",
+        "labelTr": "Sûrenin başındaki tâ-hâ ibaresi kaydedilir; kesin anlam belirlenmez."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "textual_observation",
+      "contextVerseIds": [],
+      "scopeTr": "Harf veya anlamlı kelime yorumları ihtilaflıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2349/1-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-2-not-distress",
+      "verseId": "20:2",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "Kur’an'ın muhatap peygamberin sıkıntıya düşmesi amacıyla indirilmediği bildirilir.",
+      "patternAr": "مَآ أَنزَلْنَا عَلَيْكَ ٱلْقُرْءَانَ لِتَشْقَىٰٓ",
+      "predicate": {
+        "id": "s020_2_not_distress",
+        "labelTr": "Kur’an'ın muhatap peygamberin sıkıntıya düşmesi amacıyla indirilmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:1"
+      ],
+      "scopeTr": "Hayatta veya ibadette hiçbir güçlük olmayacağı söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=20"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "20:2",
+          "patternAr": "لِتَشْقَىٰٓ",
+          "labelTr": "Reddedilen amaç: sıkıntıya düşme"
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s020-3-reminder",
+      "verseId": "20:3",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "İndirme, sakınan kimse için hatırlatma olarak açıklanır.",
+      "patternAr": "إِلَّا تَذْكِرَةً لِّمَن يَخْشَىٰ",
+      "predicate": {
+        "id": "s020_3_reminder",
+        "labelTr": "İndirme, sakınan kimse için hatırlatma olarak açıklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "20:2"
+      ],
+      "scopeTr": "2. ayetteki olumsuz amaçla birlikte; diğer muhataplara tebliğin yasaklandığı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=20"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "20:3",
+          "patternAr": "تَذْكِرَةً لِّمَن يَخْشَىٰ",
+          "labelTr": "Sakınan kimseye hatırlatma"
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s020-4-origin",
+      "verseId": "20:4",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "Vahyin yeri ve yüce gökleri yaratandan indirildiği belirtilir.",
+      "patternAr": "تَنزِيلًا مِّمَّنْ خَلَقَ ٱلْأَرْضَ وَٱلسَّمَٰوَٰتِ ٱلْعُلَى",
+      "predicate": {
+        "id": "s020_4_origin",
+        "labelTr": "Vahyin yeri ve yüce gökleri yaratandan indirildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:3"
+      ],
+      "scopeTr": "İndirme kaynağını belirler; fiziksel süreç tarifi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=1&mode=tefsir&sure=20"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-5-istiva",
+      "verseId": "20:5",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "Rahmân'ın arşa istivâ ettiği bildirilir.",
+      "patternAr": "ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ",
+      "predicate": {
+        "id": "s020_5_istiva",
+        "labelTr": "Rahmân'ın arşa istivâ ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:4"
+      ],
+      "scopeTr": "İstivâya maddî konum veya insanî oturma biçimi yüklenmez; tefsir yorumları açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-6-ownership",
+      "verseId": "20:6",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "Göklerde, yerde, aralarında ve toprağın altında olanların Allah'a ait olduğu bildirilir.",
+      "patternAr": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ ٱلثَّرَىٰ",
+      "predicate": {
+        "id": "s020_6_ownership",
+        "labelTr": "Göklerde, yerde, aralarında ve toprağın altında olanların Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:5"
+      ],
+      "scopeTr": "Toprak altının jeolojik ayrıntısı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-7-knowledge",
+      "verseId": "20:7",
+      "familyIds": [
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "Söz açıktan söylense de Allah'ın gizliyi ve daha gizlisini bildiği ifade edilir.",
+      "patternAr": "وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُۥ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى",
+      "predicate": {
+        "id": "s020_7_knowledge",
+        "labelTr": "Söz açıktan söylense de Allah'ın gizliyi ve daha gizlisini bildiği ifade edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "20:6"
+      ],
+      "scopeTr": "İlâhî bilginin yalnız sesli sözle sınırlı olduğu anlamı yoktur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:7",
+          "patternAr": "وَإِن تَجْهَرْ بِٱلْقَوْلِ",
+          "labelTr": "Sözü açıktan söyleme varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-8-one",
+      "verseId": "20:8",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-tawhid"
+      ],
+      "statementTr": "Allah'tan başka ilâh bulunmadığı bildirilir.",
+      "patternAr": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ",
+      "predicate": {
+        "id": "s020_8_one",
+        "labelTr": "Allah'tan başka ilâh bulunmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion_with_exception",
+      "contextVerseIds": [
+        "20:7"
+      ],
+      "scopeTr": "Tevhid bildirimi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "20:8",
+          "patternAr": "إِلَّا هُوَ",
+          "labelTr": "Allah dışında ilâh yok"
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-8-names",
+      "verseId": "20:8",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-tawhid"
+      ],
+      "statementTr": "En güzel isimlerin Allah'a ait olduğu bildirilir.",
+      "patternAr": "لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ",
+      "predicate": {
+        "id": "s020_8_names",
+        "labelTr": "En güzel isimlerin Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:7"
+      ],
+      "scopeTr": "İsim sayısı veya listesi bu ayette belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-9-question",
+      "verseId": "20:9",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ haberinin muhataba ulaşıp ulaşmadığı sorulur.",
+      "patternAr": "وَهَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+      "predicate": {
+        "id": "s020_9_question",
+        "labelTr": "Mûsâ haberinin muhataba ulaşıp ulaşmadığı sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "20:8"
+      ],
+      "scopeTr": "Kıssaya giriş; tarihsel bilgi sınırı belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-10-fire",
+      "verseId": "20:10",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'nın bir ateş gördüğü anlatılır.",
+      "patternAr": "إِذْ رَءَا نَارًا",
+      "predicate": {
+        "id": "s020_10_fire",
+        "labelTr": "Mûsâ'nın bir ateş gördüğü anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:9"
+      ],
+      "scopeTr": "Ateşin fiziksel mahiyeti açıklanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-10-wait",
+      "verseId": "20:10",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ ailesinden beklemelerini ister ve ateşi fark ettiğini söyler.",
+      "patternAr": "ٱمْكُثُوٓا۟ إِنِّىٓ ءَانَسْتُ نَارًا",
+      "predicate": {
+        "id": "s020_10_wait",
+        "labelTr": "Mûsâ ailesinden beklemelerini ister ve ateşi fark ettiğini söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "20:9"
+      ],
+      "scopeTr": "Aileye yönelik belirli yolculuk sözü.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-11-call",
+      "verseId": "20:11",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Ateşe varınca Mûsâ'ya adıyla seslenildiği anlatılır.",
+      "patternAr": "فَلَمَّآ أَتَىٰهَا نُودِىَ يَٰمُوسَىٰٓ",
+      "predicate": {
+        "id": "s020_11_call",
+        "labelTr": "Ateşe varınca Mûsâ'ya adıyla seslenildiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:10"
+      ],
+      "scopeTr": "Seslenenin kimliği 12–14'te açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:11",
+          "patternAr": "فَلَمَّآ أَتَىٰهَا",
+          "labelTr": "Ateşin yanına geldiğinde"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-12-shoes",
+      "verseId": "20:12",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'dan ayakkabılarını çıkarması istenir.",
+      "patternAr": "فَٱخْلَعْ نَعْلَيْكَ",
+      "predicate": {
+        "id": "s020_12_shoes",
+        "labelTr": "Mûsâ'dan ayakkabılarını çıkarması istenir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:11"
+      ],
+      "scopeTr": "Belirli kutsal vadi hitabı; bütün yerler için genel hüküm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-12-valley",
+      "verseId": "20:12",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'nın kutsal vadide olduğu bildirilir.",
+      "patternAr": "إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+      "predicate": {
+        "id": "s020_12_valley",
+        "labelTr": "Mûsâ'nın kutsal vadide olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:11"
+      ],
+      "scopeTr": "Tuvâ yer adı veya iki kez yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-14-worship",
+      "verseId": "20:14",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'dan yalnız Allah'a kulluk etmesi istenir.",
+      "patternAr": "فَٱعْبُدْنِى",
+      "predicate": {
+        "id": "s020_14_worship",
+        "labelTr": "Mûsâ'dan yalnız Allah'a kulluk etmesi istenir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:13"
+      ],
+      "scopeTr": "Önceki tevhid beyanıyla birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-15-hour",
+      "verseId": "20:15",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Kıyametin geleceği bildirilir.",
+      "patternAr": "إِنَّ ٱلسَّاعَةَ ءَاتِيَةٌ",
+      "predicate": {
+        "id": "s020_15_hour",
+        "labelTr": "Kıyametin geleceği bildirilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:14"
+      ],
+      "scopeTr": "Tarih verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-15-hidden",
+      "verseId": "20:15",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Kıyametle ilgili gizleme ifadesi aktarılır.",
+      "patternAr": "أَكَادُ أُخْفِيهَا",
+      "predicate": {
+        "id": "s020_15_hidden",
+        "labelTr": "Kıyametle ilgili gizleme ifadesi aktarılır."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:14"
+      ],
+      "scopeTr": "İlâhî bilgisizlik çıkarılmaz; dilsel mübalağa ve alternatif tefsir açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-15-recompense",
+      "verseId": "20:15",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Her kişinin çabasına göre karşılık görmesi kıyametin amacı olarak bildirilir.",
+      "patternAr": "لِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا تَسْعَىٰ",
+      "predicate": {
+        "id": "s020_15_recompense",
+        "labelTr": "Her kişinin çabasına göre karşılık görmesi kıyametin amacı olarak bildirilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "20:14"
+      ],
+      "scopeTr": "Karşılık ölçüsünün tüm ayrıntıları burada verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2-H%C3%A2-suresi/2362/14-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-16-warning",
+      "verseId": "20:16",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'nın kıyamete inanmayan ve arzusuna uyan kişi tarafından ondan alıkonulmaması istenir; aksi durumun helâk tehlikesi belirtilir.",
+      "patternAr": "فَلَا يَصُدَّنَّكَ عَنْهَا مَن لَّا يُؤْمِنُ بِهَا وَٱتَّبَعَ هَوَىٰهُ فَتَرْدَىٰ",
+      "predicate": {
+        "id": "s020_16_warning",
+        "labelTr": "Mûsâ'nın kıyamete inanmayan ve arzusuna uyan kişi tarafından ondan alıkonulmaması istenir; aksi durumun helâk tehlikesi belirtilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "20:15"
+      ],
+      "scopeTr": "Kıyamet göndergesi ve iki nitelik birlikte tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "20:16",
+          "patternAr": "فَتَرْدَىٰ",
+          "labelTr": "Alıkonulma durumundaki helâk tehlikesi"
+        }
+      ]
+    },
+    {
+      "id": "s020-17-question",
+      "verseId": "20:17",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'ya sağ elindekinin ne olduğu sorulur.",
+      "patternAr": "وَمَا تِلْكَ بِيَمِينِكَ يَٰمُوسَىٰ",
+      "predicate": {
+        "id": "s020_17_question",
+        "labelTr": "Mûsâ'ya sağ elindekinin ne olduğu sorulur."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "question",
+      "contextVerseIds": [
+        "20:16"
+      ],
+      "scopeTr": "İlâhî bilginin eksikliği anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-18-staff",
+      "verseId": "20:18",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ elindekinin kendi asası olduğunu bildirir.",
+      "patternAr": "هِىَ عَصَاىَ",
+      "predicate": {
+        "id": "s020_18_staff",
+        "labelTr": "Mûsâ elindekinin kendi asası olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "20:17"
+      ],
+      "scopeTr": "17'deki sorunun cevabı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-18-lean",
+      "verseId": "20:18",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ asasına dayandığını söyler.",
+      "patternAr": "أَتَوَكَّؤُا۟ عَلَيْهَا",
+      "predicate": {
+        "id": "s020_18_lean",
+        "labelTr": "Mûsâ asasına dayandığını söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "20:17"
+      ],
+      "scopeTr": "Asanın olağan kullanımını bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-18-flock",
+      "verseId": "20:18",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ asasını koyunları için yaprak silkelemede kullandığını söyler.",
+      "patternAr": "وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى",
+      "predicate": {
+        "id": "s020_18_flock",
+        "labelTr": "Mûsâ asasını koyunları için yaprak silkelemede kullandığını söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "20:17"
+      ],
+      "scopeTr": "Kıssadaki olağan kullanım.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-18-uses",
+      "verseId": "20:18",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ asasında başka ihtiyaçlarını da gördüğünü söyler.",
+      "patternAr": "وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
+      "predicate": {
+        "id": "s020_18_uses",
+        "labelTr": "Mûsâ asasında başka ihtiyaçlarını da gördüğünü söyler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "20:17"
+      ],
+      "scopeTr": "Diğer ihtiyaçlar listelenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-19-throw",
+      "verseId": "20:19",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'dan asayı atması istenir.",
+      "patternAr": "أَلْقِهَا يَٰمُوسَىٰ",
+      "predicate": {
+        "id": "s020_19_throw",
+        "labelTr": "Mûsâ'dan asayı atması istenir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:18"
+      ],
+      "scopeTr": "Belirli işaret bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-21-take",
+      "verseId": "20:21",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'dan onu alması istenir.",
+      "patternAr": "خُذْهَا",
+      "predicate": {
+        "id": "s020_21_take",
+        "labelTr": "Mûsâ'dan onu alması istenir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:20"
+      ],
+      "scopeTr": "20'deki dönüşen asa göndergesi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-21-fear",
+      "verseId": "20:21",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'ya korkmaması söylenir.",
+      "patternAr": "وَلَا تَخَفْ",
+      "predicate": {
+        "id": "s020_21_fear",
+        "labelTr": "Mûsâ'ya korkmaması söylenir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "20:20"
+      ],
+      "scopeTr": "Belirli işaret ve vaat bağlamı; her korkunun kınanması değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-21-restore",
+      "verseId": "20:21",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Asanın ilk durumuna döndürüleceği vaat edilir.",
+      "patternAr": "سَنُعِيدُهَا سِيرَتَهَا ٱلْأُولَىٰ",
+      "predicate": {
+        "id": "s020_21_restore",
+        "labelTr": "Asanın ilk durumuna döndürüleceği vaat edilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "contextVerseIds": [
+        "20:20"
+      ],
+      "scopeTr": "Belirli mûcize anlatımı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-22-hand",
+      "verseId": "20:22",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'ya elini yanına sokması emredilir.",
+      "patternAr": "وَٱضْمُمْ يَدَكَ إِلَىٰ جَنَاحِكَ",
+      "predicate": {
+        "id": "s020_22_hand",
+        "labelTr": "Mûsâ'ya elini yanına sokması emredilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:21"
+      ],
+      "scopeTr": "Ayetin sonraki işaret bildirimine bağlı belirli buyruk.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-23-signs",
+      "verseId": "20:23",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ'ya büyük işaretlerden gösterilmesi amaç olarak bildirilir.",
+      "patternAr": "لِنُرِيَكَ مِنْ ءَايَٰتِنَا ٱلْكُبْرَى",
+      "predicate": {
+        "id": "s020_23_signs",
+        "labelTr": "Mûsâ'ya büyük işaretlerden gösterilmesi amaç olarak bildirilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "20:22"
+      ],
+      "scopeTr": "İşaretlerin tümünü kapsadığı söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-25-heart",
+      "verseId": "20:25",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ Rabbinden göğsüne genişlik vermesini diler.",
+      "patternAr": "رَبِّ ٱشْرَحْ لِى صَدْرِى",
+      "predicate": {
+        "id": "s020_25_heart",
+        "labelTr": "Mûsâ Rabbinden göğsüne genişlik vermesini diler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication",
+      "contextVerseIds": [
+        "20:24"
+      ],
+      "scopeTr": "24'te verilen görev bağlamındaki dua.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-26-ease",
+      "verseId": "20:26",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ işinin kolaylaştırılmasını diler.",
+      "patternAr": "وَيَسِّرْ لِىٓ أَمْرِى",
+      "predicate": {
+        "id": "s020_26_ease",
+        "labelTr": "Mûsâ işinin kolaylaştırılmasını diler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication",
+      "contextVerseIds": [
+        "20:25"
+      ],
+      "scopeTr": "Belirli görev bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-27-tongue",
+      "verseId": "20:27",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ dilindeki bağın çözülmesini ister.",
+      "patternAr": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى",
+      "predicate": {
+        "id": "s020_27_tongue",
+        "labelTr": "Mûsâ dilindeki bağın çözülmesini ister."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication",
+      "contextVerseIds": [
+        "20:26"
+      ],
+      "scopeTr": "Tıbbî tanı veya bağın sebebi belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-28-understand",
+      "verseId": "20:28",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ sözünün anlaşılmasını önceki duanın amacı olarak belirtir.",
+      "patternAr": "يَفْقَهُوا۟ قَوْلِى",
+      "predicate": {
+        "id": "s020_28_understand",
+        "labelTr": "Mûsâ sözünün anlaşılmasını önceki duanın amacı olarak belirtir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication_purpose",
+      "contextVerseIds": [
+        "20:27"
+      ],
+      "scopeTr": "Muhatapların kabulü garanti edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-31-support",
+      "verseId": "20:31",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call",
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Mûsâ Hârûn ile gücünün pekiştirilmesini diler.",
+      "patternAr": "ٱشْدُدْ بِهِۦٓ أَزْرِى",
+      "predicate": {
+        "id": "s020_31_support",
+        "labelTr": "Mûsâ Hârûn ile gücünün pekiştirilmesini diler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication",
+      "contextVerseIds": [
+        "20:30"
+      ],
+      "scopeTr": "30'daki kardeş göndergesi; görev desteği.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-32-share",
+      "verseId": "20:32",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call",
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Mûsâ Hârûn'un işine ortak edilmesini diler.",
+      "patternAr": "وَأَشْرِكْهُ فِىٓ أَمْرِى",
+      "predicate": {
+        "id": "s020_32_share",
+        "labelTr": "Mûsâ Hârûn'un işine ortak edilmesini diler."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication",
+      "contextVerseIds": [
+        "20:31"
+      ],
+      "scopeTr": "Görev ortaklığı; ilâhî ortaklık anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-34-remember",
+      "verseId": "20:34",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ birlikte Allah'ı çokça anmalarını yardım isteğinin amacı olarak belirtir.",
+      "patternAr": "وَنَذْكُرَكَ كَثِيرًا",
+      "predicate": {
+        "id": "s020_34_remember",
+        "labelTr": "Mûsâ birlikte Allah'ı çokça anmalarını yardım isteğinin amacı olarak belirtir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication_purpose",
+      "contextVerseIds": [
+        "20:33"
+      ],
+      "scopeTr": "33'teki tesbih amacıyla birlikte.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-35-seeing",
+      "verseId": "20:35",
+      "familyIds": [
+        "s020-a-revelation-call",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ Allah'ın kendilerini gördüğünü bildirir.",
+      "patternAr": "إِنَّكَ كُنتَ بِنَا بَصِيرًا",
+      "predicate": {
+        "id": "s020_35_seeing",
+        "labelTr": "Mûsâ Allah'ın kendilerini gördüğünü bildirir."
+      },
+      "speaker": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "supplication_acknowledgment",
+      "contextVerseIds": [
+        "20:34"
+      ],
+      "scopeTr": "Dua bağlamındaki ilâhî bilgi kabulü.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s020-a-r-1",
+      "from": "s020-2-not-distress",
+      "to": "s020-3-reminder",
+      "type": "explained_by",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Reddedilen sıkıntı amacı, olumlu öğüt amacıyla birlikte açıklanır.",
+      "contributionTr": "Vahyin hedefi ile muhatabın yaşadığı güçlük ayrılır.",
+      "differenceTr": "2 amaç reddi; 3 olumlu amaç.",
+      "scopeTr": "Her güçlüğün yokluğu iddiası değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-2",
+      "from": "s020-4-origin",
+      "to": "s020-6-ownership",
+      "type": "complemented_by",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Vahyin kaynağı olarak belirtilen yaratıcı, varlıkların kendisine ait oluşuyla birlikte tanıtılır.",
+      "contributionTr": "Yaratma ve mülkiyet boyutları ayrılır.",
+      "differenceTr": "4 vahiy kaynağı; 6 varlıkların aidiyeti.",
+      "scopeTr": "Fiziksel mekanizma çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-3",
+      "from": "s020-5-istiva",
+      "to": "s020-6-ownership",
+      "type": "complemented_by",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Arşa istivâ ifadesi sonraki kuşatıcı aidiyet bildirimiyle birlikte okunur.",
+      "contributionTr": "Egemenlik bağlamı görünür; istivâ yorumlarının ayrımı korunur.",
+      "differenceTr": "5 istivâ; 6 mülkiyet.",
+      "scopeTr": "Maddî konum çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-4",
+      "from": "s020-8-one",
+      "to": "nar-20-14-no-other-god",
+      "type": "reformulated_by",
+      "familyId": "nar-tawhid",
+      "bridgeTr": "Sûre başındaki tevhid bildirimi Mûsâ'ya yöneltilen birinci şahıs hitabında yeniden ifade edilir.",
+      "contributionTr": "Anlatıcı bildirimi ile doğrudan hitap ayrılır.",
+      "differenceTr": "8 üçüncü şahıs; 14 ilâhî hitap.",
+      "scopeTr": "Aynı ilâhın tevhidi; tarihsel muhataplar aynı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-5",
+      "from": "s020-11-call",
+      "to": "nar-20-12-call-identity",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Mûsâ'ya seslenilmesi sonraki rablik beyanıyla açıklığa kavuşur.",
+      "contributionTr": "Seslenme olayı ve konuşmacının açıklaması ayrılır.",
+      "differenceTr": "11 olay; 12 kimlik beyanı.",
+      "scopeTr": "Sesin fiziksel mahiyeti belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-6",
+      "from": "s020-12-shoes",
+      "to": "nar-20-13-chosen",
+      "type": "complemented_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Kutsal vadiye ilişkin buyruk ardından seçilme ve vahyi dinleme çağrısıyla okunur.",
+      "contributionTr": "Mekân bağlamı ve görev çağrısı ayrılır.",
+      "differenceTr": "12 ayakkabı çıkarma; 13 vahyi dinleme.",
+      "scopeTr": "Her ibadet mekânına aynı kural taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-7",
+      "from": "s020-15-hour",
+      "to": "s020-16-warning",
+      "type": "complemented_by",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Kıyametin geleceği bildirimi, ona inanmayanların alıkoymasına karşı uyarıyla okunur.",
+      "contributionTr": "İnanç konusu ve sakındırma birbirinden ayrılır.",
+      "differenceTr": "15 gelecek bildirimi; 16 uyarı.",
+      "scopeTr": "Mûsâ hitabının kapsamı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-8",
+      "from": "s020-17-question",
+      "to": "s020-18-staff",
+      "type": "explained_by",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Sağ eldeki nesneye ilişkin soru Mûsâ'nın asa cevabıyla açıklanır.",
+      "contributionTr": "Soru ve insanın kendi nesnesini tanıtması ayrılır.",
+      "differenceTr": "17 ilâhî soru; 18 Mûsâ cevabı.",
+      "scopeTr": "Soru ilâhî bilgisizlik göstermez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-9",
+      "from": "s020-19-throw",
+      "to": "nar-20-20-staff-sign",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Asayı atma buyruğunu onun atılması ve dönüşmesi izler.",
+      "contributionTr": "Buyruk ve gerçekleşen işaret ayrılır.",
+      "differenceTr": "19 emir; 20 anlatı sonucu.",
+      "scopeTr": "Genel fizik kuralı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-10",
+      "from": "nar-20-20-staff-sign",
+      "to": "s020-21-restore",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Asanın dönüşmesi, ilk haline döndürüleceği vaadiyle birlikte okunur.",
+      "contributionTr": "Mûcize ve sonraki vaat ayrılır.",
+      "differenceTr": "20 gözlenen dönüşüm; 21 vaat.",
+      "scopeTr": "Vaat bu belirli asaya ilişkindir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-11",
+      "from": "nar-20-22-hand-sign",
+      "to": "s020-23-signs",
+      "type": "means_to_goal",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Elin işaret olarak beyaz çıkması büyük işaretlerden gösterme amacıyla bağlanır.",
+      "contributionTr": "İşaret ve gösterme amacı ayrılır.",
+      "differenceTr": "22 belirli işaret; 23 amaç.",
+      "scopeTr": "Tıbbî veya fiziksel genelleme yoktur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-12",
+      "from": "nar-20-24-mission",
+      "to": "s020-25-heart",
+      "type": "complemented_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Firavun'a gitme emri ardından Mûsâ iç genişliği diler.",
+      "contributionTr": "Görev ve göreve hazırlanma duası ayrılır.",
+      "differenceTr": "24 ilâhî buyruk; 25 kulun duası.",
+      "scopeTr": "Duanın kabul biçimi burada belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-13",
+      "from": "s020-27-tongue",
+      "to": "s020-28-understand",
+      "type": "means_to_goal",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Dilindeki bağın çözülmesi isteği sözünün anlaşılması amacına bağlanır.",
+      "contributionTr": "İletişim aracının kolaylaşması ile anlaşılma amacı ayrılır.",
+      "differenceTr": "27 istek; 28 amaç.",
+      "scopeTr": "Muhatapların iman etmesi garanti edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-14",
+      "from": "nar-20-30-aaron",
+      "to": "s020-31-support",
+      "type": "complemented_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "İstenen yardımcı Hârûn olarak belirtilir; onu güç desteği olarak isteme izler.",
+      "contributionTr": "Yardımcının kimliği ve desteğin amacı ayrılır.",
+      "differenceTr": "30 kimlik; 31 destek duası.",
+      "scopeTr": "Görev bağlamı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-15",
+      "from": "s020-32-share",
+      "to": "nar-20-33-joint-remembrance",
+      "type": "means_to_goal",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Göreve ortak edilme duası birlikte tesbih amacıyla okunur.",
+      "contributionTr": "Görev ortaklığının manevî amacı görünür.",
+      "differenceTr": "32 ortaklık isteği; 33 amaç.",
+      "scopeTr": "İlâhî ortaklık değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-16",
+      "from": "s020-32-share",
+      "to": "s019-53-harun",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Mûsâ'nın Hârûn'u görevine ortak etme isteği Meryem'deki Hârûn'un peygamber olarak verilmesi bildirimiyle okunur.",
+      "contributionTr": "Dua ile ilâhî lütuf anlatımı ayrılır.",
+      "differenceTr": "20:32 görev ortaklığı isteği; 19:53 kardeşin peygamber olarak verilmesi.",
+      "scopeTr": "Her destek talebi peygamberlik veya aynı sonuç anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-a-r-17",
+      "from": "s020-26-ease",
+      "to": "nar-20-36-granted",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "İşin kolaylaştırılması duası isteklerin verildiği bildirimiyle birlikte okunur.",
+      "contributionTr": "Talep ile anlatıdaki ilâhî cevap ayrılır.",
+      "differenceTr": "26 dua; 36 cevap.",
+      "scopeTr": "Kabulün her ayrıntısı bu ibarede açıklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "20:5",
+      "toVerse": "20:12",
+      "reasonTr": "İstivâ bildirimi ile kutsal vadideki insanın konumu aynı maddî yer ilişkisi olarak modellenmez."
+    },
+    {
+      "fromVerse": "20:27",
+      "toVerse": "20:28",
+      "reasonTr": "Sözün anlaşılması isteği muhatapların imanını veya tıbbî tanıyı garanti etmez."
+    }
+  ]
+}
