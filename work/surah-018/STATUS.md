@@ -1,3 +1,7 @@
+## Ek CI düzeltmesi
+
+49141568024: anlam derleyicisi geçti; söz edimi sunum testi s018-40-disaster için reported_warning Türkçe etiketi eksik olduğundan başarısız. Etiket eklendi, testler gevşetilmedi. Yeni CI sonucu bekleniyor.
+
 # Kehf 18:60–82 · ilk editoryal inceleme
 
 13 Aralık 2026. Başlangıç HEAD 50c7715b8132148482679851e6f44c4af92a55b7. Önceki CI 49135363014 aynı ayet uçları nedeniyle başarısız; beş kenar kaldırıldı, önermeler korundu. Düzeltme CI 49141568024: completed/failure. 37 yeni önerme, 11 kanonik önerme yeniden kullanımı, 16 yeni anlam bağı ve 8 analitik bağ; 78 Arapça ibare eşleşme ön kontrolü. 23 ayet, önceki checkpoint 2199 üzerinden 2222/6236 ilk inceleme; Kehf 82/110. Tümü partial. Tüm etkin paketlerin geniş kanonik taraması açık. Bağımsız uzman onayı yok. Yerel npm ve canlı Site yayın işlemi yapılmadı. Derlenmiş manifest elle değiştirilmedi.

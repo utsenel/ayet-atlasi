@@ -16,6 +16,7 @@ const FACET_LABELS = { conditions: 'Şart', exceptions: 'İstisna', purposes: 'A
 const MODALITY_LABELS = {
   counterfactual: "Karşı-olgusal değerlendirme",
   explanation: "Açıklama",
+  reported_warning: "Aktarılan uyarı",
   reported_hope: "Aktarılan ümit",
   evaluation: "Değerlendirme",
   intention: "İrade ve amaç bildirimi",
