@@ -1,0 +1,19 @@
+# Meryem 19:1–40 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD 723db4e0af6cef9cad3ed583f3d1a1e55d6c7b6c; önceki CI 49145964481 başarılı. 78 yeni önerme, 32 anlam bağı (10 sûreler arası), 8 analitik bağ; 97 özgün Arapça tekil ibare ön kontrolü. 40 ayet; önceki checkpoint 2250 üzerinden 2290/6236 ilk inceleme, Meryem 40/98. Tüm kayıtlar partial. Derlenmiş manifest elle değiştirilmedi; yerel npm çalıştırılmadı. Bağımsız uzman onayı yok. Canlı Site yayın erişimi bulunmadı; güncellenmedi.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları (indeksli birincil metin, 13 Aralık 2026)
+- 19:2, 19:3, 19:4, 19:7 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5 — III, 589–590: dua üslubu ve Zekeriyyâ'nın devam edecek dinî sorumluluğa dair kaygısı; semiyy için ad ve benzerlik seçenekleri, mutlak üstünlük çıkarılmaması. Âl-i İmrân 3:37–41 ve Enbiyâ 21:90 anılır.
+- 19:5, 19:6 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2255/5-6-ayet-tefsiri — III, 589: velî ve mevâlî sözlerinin akrabalık/haleflik anlamları; dinî miras yorumu yanında İbn Âşûr'un maddî miras ihtimalini kabul eden görüşü aktarılır. 3:38 ve 21:89 açık atıfları var.
+- 19:11 — https://kuran.diyanet.gov.tr/tefsir/sure/19/ayet/11?kaynak=1 — III, 591: mihrab özel ibadet yeri olarak açıklanır; halka işaretle sabah akşam tesbih çağrısı. 3:37 anılır.
+- 19:12 — https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=19 — III, 591–592: Yahyâ'ya ayrı kitap verildiği söylenmez; Tevrat'a bağlılık ve hüküm için anlama, ilim, akıl veya peygamberlik yorumları aktarılır.
+- 19:15 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-12/kuran-yolu-meali-5 — III, 592: önceki erdemler ve doğum, ölüm, dirilişte esenlik birlikte değerlendirilir; 3:39 anılır.
+- 19:24, 19:25, 19:26 — https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19 — Görülen indeksli açıklamada teselli, hurma ve su nimeti; seriyy için su kaynağı veya Îsâ yorumları aktarılır. 27 ithamının özel açıklaması burada görülmedi.
+- 19:29, 19:30, 19:31, 19:32, 19:33 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri — III, 597–598: beşikteki cevap, kulluk ve peygamberlik; verilen kitap için İncil, geçmiş fiiller için önceden takdir yorumu tercih edilir. 32 ile 14'teki anne/ebeveyn ayrımı açıkça karşılaştırılır.
+- 19:34, 19:35, 19:36, 19:37 — https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19 — III, 598–599: hak sözün üç yorum imkânı; 4:171 açık atfı; tevhid ve grupların kimliği hakkında farklı görüşler, meşhedin yer/zaman anlamları.
+- 19:38, 19:39, 19:40 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri — Pişmanlık günü için kıyamet veya hesap günü; yeryüzünün Allah'a kalması için kalıcılık veya mülkiyetin sona ermesi açıklamaları.
+
+1, 8–10, 13–14, 16–23, 27–28 özel tefsir metinleri yeterince görünmedi; kaynak kontrolü yazılmadı. 16–21 sayfasında Arapça ve meal görüldü, ayrıntılı tefsir görünmedi. 24–26 kontrolü sınırlı. 5–6 ve 29–33 açık atıflar araştırma notunda tutuldu; ilişki atıf sicili henüz değişmedi, bütün yeni anlam bağları editorial_reasoned. Eski 3, 4, 5, 6-c, 17-d, 18-d, narratives, practice, ethics paketleri ve derlenmiş 019 dosyası incelendi; 19:1–40 için eski kanonik önerme bulunmadı, tüm etkin paketlerin geniş taraması açık. Yeni rol kimliği olarak kimliği belirsiz elçi/seslenen ve topluluk ayrı tutuldu, kanonik Zekeriyyâ/Yahyâ/Meryem/Îsâ/Allah kullanıldı. 1. ayette harflerin kesin anlamı önerilmedi. 10 işaret ve 26 adak, 18 şartın sakındırıcı niteliği, 24 seriyy ve seslenen, 27 itham, 30 kitap zamanı, 36 alıntı sınırı, 39–40 alternatif yorumlar açık kapsamda.
+
+## Sıradaki iş
+Yeni CI sonucunu kontrol et; hata varsa gider. Meryem 41–65 İbrâhim ve diğer peygamberler pasajıyla devam et. Açık kapsam kuyruğunu koru.

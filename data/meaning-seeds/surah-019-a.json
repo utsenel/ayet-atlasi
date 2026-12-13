@@ -1,0 +1,3395 @@
+{
+  "metadata": {
+    "id": "surah-019-a",
+    "surahId": 19,
+    "range": [
+      1,
+      40
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s019-a-mercy-birth-tawhid",
+      "titleTr": "Meryem: rahmet, iki doğum kıssası ve tevhid",
+      "questionTr": "Zekeriyyâ ve Meryem kıssalarında dua, ilâhî müjde, konuşmacı ve kulluk hangi sınırlarla okunur?",
+      "summaryTr": "İki doğum anlatısının farklı şartları, alıntıların söyleyenleri ve kapanışın tevhid/âhiret vurgusu ayrı tutulur.",
+      "searchTermsTr": [
+        "Zekeriyyâ",
+        "Yahyâ",
+        "Meryem",
+        "Îsâ",
+        "dua",
+        "rahmet",
+        "tevhid"
+      ],
+      "mainVerseIds": [
+        "19:1",
+        "19:2",
+        "19:3",
+        "19:4",
+        "19:5",
+        "19:6",
+        "19:7",
+        "19:8",
+        "19:9",
+        "19:10",
+        "19:11",
+        "19:12",
+        "19:13",
+        "19:14",
+        "19:15",
+        "19:16",
+        "19:17",
+        "19:18",
+        "19:19",
+        "19:20",
+        "19:21",
+        "19:22",
+        "19:23",
+        "19:24",
+        "19:25",
+        "19:26",
+        "19:27",
+        "19:28",
+        "19:29",
+        "19:30",
+        "19:31",
+        "19:32",
+        "19:33",
+        "19:34",
+        "19:35",
+        "19:36",
+        "19:37",
+        "19:38",
+        "19:39",
+        "19:40"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s019-1-letters",
+      "verseId": "19:1",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Sûre ayrı okunan harflerle açılır.",
+      "patternAr": "كٓهيعٓصٓ",
+      "predicate": {
+        "id": "s019_1_letters",
+        "labelTr": "Sûre ayrı okunan harflerle açılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "textual_observation",
+      "contextVerseIds": [],
+      "scopeTr": "Hurûf-ı mukattaa için kesin bir anlam önerilmez; korpustaki besmele ayrı inceleme konusu.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-2-mercy",
+      "verseId": "19:2",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Anlatı Rabbin Zekeriyyâ kuluna rahmetinin anılması olarak sunulur.",
+      "patternAr": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ",
+      "predicate": {
+        "id": "s019_2_mercy",
+        "labelTr": "Anlatı Rabbin Zekeriyyâ kuluna rahmetinin anılması olarak sunulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:1"
+      ],
+      "scopeTr": "Rahmetin örneği izleyen kıssada açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-3-call",
+      "verseId": "19:3",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ Rabbine gizli bir sesle seslenir.",
+      "patternAr": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+      "predicate": {
+        "id": "s019_3_call",
+        "labelTr": "Zekeriyyâ Rabbine gizli bir sesle seslenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:2"
+      ],
+      "scopeTr": "Belirli dua; bütün sesli duaların geçersizliği çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-4-age",
+      "verseId": "19:4",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ kemiklerinin zayıflığını ve başının ağarmasını dile getirir.",
+      "patternAr": "إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا",
+      "predicate": {
+        "id": "s019_4_age",
+        "labelTr": "Zekeriyyâ kemiklerinin zayıflığını ve başının ağarmasını dile getirir."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:3"
+      ],
+      "scopeTr": "Dua bağlamında yaşlılık tasviri.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-4-hope",
+      "verseId": "19:4",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ Rabbine duasında bedbaht olmadığını söyler.",
+      "patternAr": "وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
+      "predicate": {
+        "id": "s019_4_hope",
+        "labelTr": "Zekeriyyâ Rabbine duasında bedbaht olmadığını söyler."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:3"
+      ],
+      "scopeTr": "Geçmiş tecrübe; her talebin aynı biçimde karşılanma garantisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-5-fear",
+      "verseId": "19:5",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ arkasından gelecek yakınları hakkında endişesini bildirir.",
+      "patternAr": "وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى",
+      "predicate": {
+        "id": "s019_5_fear",
+        "labelTr": "Zekeriyyâ arkasından gelecek yakınları hakkında endişesini bildirir."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:4"
+      ],
+      "scopeTr": "Endişe bütün akrabaların kötü olduğu hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2255/5-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-5-barren",
+      "verseId": "19:5",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ eşinin çocuk sahibi olamadığını belirtir.",
+      "patternAr": "وَكَانَتِ ٱمْرَأَتِى عَاقِرًا",
+      "predicate": {
+        "id": "s019_5_barren",
+        "labelTr": "Zekeriyyâ eşinin çocuk sahibi olamadığını belirtir."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:4"
+      ],
+      "scopeTr": "Kıssaya özgü durum.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2255/5-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-5-successor",
+      "verseId": "19:5",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Zekeriyyâ Allah'tan kendisine bir halef bağışlamasını ister.",
+      "patternAr": "فَهَبْ لِى مِن لَّدُنكَ وَلِيًّا",
+      "predicate": {
+        "id": "s019_5_successor",
+        "labelTr": "Zekeriyyâ Allah'tan kendisine bir halef bağışlamasını ister."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "contextVerseIds": [
+        "19:4"
+      ],
+      "scopeTr": "İstenen halefin niteliği 6'da açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2255/5-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-6-inherit",
+      "verseId": "19:6",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "İstenen halefin Zekeriyyâ'ya ve Ya‘kūb ailesine vâris olması dilenir.",
+      "patternAr": "يَرِثُنِى وَيَرِثُ مِنْ ءَالِ يَعْقُوبَ",
+      "predicate": {
+        "id": "s019_6_inherit",
+        "labelTr": "İstenen halefin Zekeriyyâ'ya ve Ya‘kūb ailesine vâris olması dilenir."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "contextVerseIds": [
+        "19:5"
+      ],
+      "scopeTr": "Dinî miras ile maddî miras yorumları açık tutulur; hukukî sonuç türetilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2255/5-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-6-pleasing",
+      "verseId": "19:6",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ istenen halefin Rabbin hoşnut olacağı biri kılınmasını diler.",
+      "patternAr": "وَٱجْعَلْهُ رَبِّ رَضِيًّا",
+      "predicate": {
+        "id": "s019_6_pleasing",
+        "labelTr": "Zekeriyyâ istenen halefin Rabbin hoşnut olacağı biri kılınmasını diler."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "contextVerseIds": [
+        "19:5"
+      ],
+      "scopeTr": "Duanın ahlâkî niteliği.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2255/5-6-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-7-announcement",
+      "verseId": "19:7",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Zekeriyyâ'ya Yahyâ adlı bir erkek çocuk müjdelenir.",
+      "patternAr": "يَٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَٰمٍ ٱسْمُهُۥ يَحْيَىٰ",
+      "predicate": {
+        "id": "s019_7_announcement",
+        "labelTr": "Zekeriyyâ'ya Yahyâ adlı bir erkek çocuk müjdelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "contextVerseIds": [
+        "19:6"
+      ],
+      "scopeTr": "Belirli ilâhî müjde.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-7-unique",
+      "verseId": "19:7",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ için önceden bir semiyy kılınmadığı bildirilir.",
+      "patternAr": "لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّا",
+      "predicate": {
+        "id": "s019_7_unique",
+        "labelTr": "Yahyâ için önceden bir semiyy kılınmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:6"
+      ],
+      "scopeTr": "Semiyy ad veya benzerlik anlamı taşıyabilir; mutlak peygamber üstünlüğü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-1/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-8-question",
+      "verseId": "19:8",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Zekeriyyâ eşinin kısırlığı ve ileri yaşı karşısında nasıl oğlu olacağını sorar.",
+      "patternAr": "أَنَّىٰ يَكُونُ لِى غُلَٰمٌ وَكَانَتِ ٱمْرَأَتِى عَاقِرًا وَقَدْ بَلَغْتُ مِنَ ٱلْكِبَرِ عِتِيًّا",
+      "predicate": {
+        "id": "s019_8_question",
+        "labelTr": "Zekeriyyâ eşinin kısırlığı ve ileri yaşı karşısında nasıl oğlu olacağını sorar."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:7"
+      ],
+      "scopeTr": "Soru, inkâr hükmü olarak modellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-9-easy",
+      "verseId": "19:9",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Rabbin bu işin kendisine kolay olduğunu söylediği aktarılır.",
+      "patternAr": "قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌ",
+      "predicate": {
+        "id": "s019_9_easy",
+        "labelTr": "Rabbin bu işin kendisine kolay olduğunu söylediği aktarılır."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:8"
+      ],
+      "scopeTr": "İç alıntı Allah'a aittir; dış aktaranın kimliği açık bırakılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-9-created",
+      "verseId": "19:9",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Allah Zekeriyyâ'yı önceden hiçbir şey değilken yarattığını bildirir.",
+      "patternAr": "وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًٔا",
+      "predicate": {
+        "id": "s019_9_created",
+        "labelTr": "Allah Zekeriyyâ'yı önceden hiçbir şey değilken yarattığını bildirir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:8"
+      ],
+      "scopeTr": "Doğum müjdesine verilen yaratılış gerekçesi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-10-ask-sign",
+      "verseId": "19:10",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Zekeriyyâ Rabbinden bir işaret ister.",
+      "patternAr": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةً",
+      "predicate": {
+        "id": "s019_10_ask_sign",
+        "labelTr": "Zekeriyyâ Rabbinden bir işaret ister."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_prayer",
+      "contextVerseIds": [
+        "19:9"
+      ],
+      "scopeTr": "Müjde bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-10-sign",
+      "verseId": "19:10",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "İşaretin, sağlıklı olduğu halde üç gece insanlarla konuşmaması olduğu bildirilir.",
+      "patternAr": "ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَٰثَ لَيَالٍ سَوِيًّا",
+      "predicate": {
+        "id": "s019_10_sign",
+        "labelTr": "İşaretin, sağlıklı olduğu halde üç gece insanlarla konuşmaması olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "sign_prediction",
+      "contextVerseIds": [
+        "19:9"
+      ],
+      "scopeTr": "Süre ve seviّ anlamı 3:41 ile birlikte incelenir; genel susma buyruğu değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-11-exit",
+      "verseId": "19:11",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zekeriyyâ mihrabdan halkının yanına çıkar.",
+      "patternAr": "فَخَرَجَ عَلَىٰ قَوْمِهِۦ مِنَ ٱلْمِحْرَابِ",
+      "predicate": {
+        "id": "s019_11_exit",
+        "labelTr": "Zekeriyyâ mihrabdan halkının yanına çıkar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:10"
+      ],
+      "scopeTr": "Mekânın kesin mimarisi verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/19/ayet/11?kaynak=1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-11-glorify",
+      "verseId": "19:11",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Zekeriyyâ halka sabah akşam tesbih etmelerini iletir.",
+      "patternAr": "فَأَوْحَىٰٓ إِلَيْهِمْ أَن سَبِّحُوا۟ بُكْرَةً وَعَشِيًّا",
+      "predicate": {
+        "id": "s019_11_glorify",
+        "labelTr": "Zekeriyyâ halka sabah akşam tesbih etmelerini iletir."
+      },
+      "speaker": {
+        "id": "zakariyya",
+        "labelTr": "Zekeriyyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:10"
+      ],
+      "scopeTr": "Buradaki vahy sözcüğü işaret/iletim bağlamındadır; halka peygamberlik vahyi iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/sure/19/ayet/11?kaynak=1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-12-book",
+      "verseId": "19:12",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ'ya kitaba kuvvetle sarılması emredilir.",
+      "patternAr": "يَٰيَحْيَىٰ خُذِ ٱلْكِتَٰبَ بِقُوَّةٍ",
+      "predicate": {
+        "id": "s019_12_book",
+        "labelTr": "Yahyâ'ya kitaba kuvvetle sarılması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "yahya",
+        "labelTr": "Yahyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:11"
+      ],
+      "scopeTr": "Kitabın Tevrat olduğu tefsir açıklamasıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-12-judgment",
+      "verseId": "19:12",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Allah Yahyâ'ya çocukken hüküm verdiğini bildirir.",
+      "patternAr": "وَءَاتَيْنَٰهُ ٱلْحُكْمَ صَبِيًّا",
+      "predicate": {
+        "id": "s019_12_judgment",
+        "labelTr": "Allah Yahyâ'ya çocukken hüküm verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:11"
+      ],
+      "scopeTr": "Hüküm için ilim, kavrayış veya peygamberlik yorumları vardır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-13-gifts",
+      "verseId": "19:13",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ bağlamında Allah katından şefkat ve arınmışlık bildirimi vardır.",
+      "patternAr": "وَحَنَانًا مِّن لَّدُنَّا وَزَكَوٰةً",
+      "predicate": {
+        "id": "s019_13_gifts",
+        "labelTr": "Yahyâ bağlamında Allah katından şefkat ve arınmışlık bildirimi vardır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "yahya",
+        "labelTr": "Yahyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:12"
+      ],
+      "scopeTr": "Hanan ve zekâtın anlam çeşitliliği açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-13-piety",
+      "verseId": "19:13",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ takvâ sahibi olarak nitelenir.",
+      "patternAr": "وَكَانَ تَقِيًّا",
+      "predicate": {
+        "id": "s019_13_piety",
+        "labelTr": "Yahyâ takvâ sahibi olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "yahya",
+        "labelTr": "Yahyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:12"
+      ],
+      "scopeTr": "Belirli şahıs nitelemesi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-14-parents",
+      "verseId": "19:14",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ anne babasına iyi davranan biri olarak nitelenir.",
+      "patternAr": "وَبَرًّۢا بِوَٰلِدَيْهِ",
+      "predicate": {
+        "id": "s019_14_parents",
+        "labelTr": "Yahyâ anne babasına iyi davranan biri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "yahya",
+        "labelTr": "Yahyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:13"
+      ],
+      "scopeTr": "İki ebeveyne ilişkin niteleme.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-14-not-tyrant",
+      "verseId": "19:14",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ'nın zorba ve isyankâr olmadığı bildirilir.",
+      "patternAr": "وَلَمْ يَكُن جَبَّارًا عَصِيًّا",
+      "predicate": {
+        "id": "s019_14_not_tyrant",
+        "labelTr": "Yahyâ'nın zorba ve isyankâr olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "yahya",
+        "labelTr": "Yahyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:13"
+      ],
+      "scopeTr": "Olumsuz niteleme belirli şahsa aittir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-15-peace",
+      "verseId": "19:15",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yahyâ için doğum, ölüm ve diri diriltilme günlerinde esenlik bildirilir.",
+      "patternAr": "وَسَلَٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا",
+      "predicate": {
+        "id": "s019_15_peace",
+        "labelTr": "Yahyâ için doğum, ölüm ve diri diriltilme günlerinde esenlik bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "yahya",
+        "labelTr": "Yahyâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:14"
+      ],
+      "scopeTr": "Üç ayrı zaman korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-12/kuran-yolu-meali-5"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-16-mention",
+      "verseId": "19:16",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Kitapta Meryem'in anılması emredilir.",
+      "patternAr": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ",
+      "predicate": {
+        "id": "s019_16_mention",
+        "labelTr": "Kitapta Meryem'in anılması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:15"
+      ],
+      "scopeTr": "Yeni kıssa başlangıcı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-16-withdraw",
+      "verseId": "19:16",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem ailesinden ayrılıp doğu tarafında bir yere çekilir.",
+      "patternAr": "إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا",
+      "predicate": {
+        "id": "s019_16_withdraw",
+        "labelTr": "Meryem ailesinden ayrılıp doğu tarafında bir yere çekilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:15"
+      ],
+      "scopeTr": "Kesin coğrafya verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-17-screen",
+      "verseId": "19:17",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem ailesiyle arasına bir perde koyar.",
+      "patternAr": "فَٱتَّخَذَتْ مِن دُونِهِمْ حِجَابًا",
+      "predicate": {
+        "id": "s019_17_screen",
+        "labelTr": "Meryem ailesiyle arasına bir perde koyar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:16"
+      ],
+      "scopeTr": "Kıssa eylemi; genel giyim hükmü çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-17-spirit",
+      "verseId": "19:17",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Allah Meryem'e ruhunu gönderdiğini bildirir.",
+      "patternAr": "فَأَرْسَلْنَآ إِلَيْهَا رُوحَنَا",
+      "predicate": {
+        "id": "s019_17_spirit",
+        "labelTr": "Allah Meryem'e ruhunu gönderdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:16"
+      ],
+      "scopeTr": "Ruhun Cebrâil olarak tanınması yorumla çözümlenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-17-appearance",
+      "verseId": "19:17",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Gönderilen ruh Meryem'e düzgün bir insan biçiminde görünür.",
+      "patternAr": "فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا",
+      "predicate": {
+        "id": "s019_17_appearance",
+        "labelTr": "Gönderilen ruh Meryem'e düzgün bir insan biçiminde görünür."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:16"
+      ],
+      "scopeTr": "Görünüm ile varlık kimliği ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-18-refuge",
+      "verseId": "19:18",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem karşısındaki kişiden Rahmân'a sığındığını, takvâ şartını dile getirerek söyler.",
+      "patternAr": "إِنِّىٓ أَعُوذُ بِٱلرَّحْمَٰنِ مِنكَ إِن كُنتَ تَقِيًّا",
+      "predicate": {
+        "id": "s019_18_refuge",
+        "labelTr": "Meryem karşısındaki kişiden Rahmân'a sığındığını, takvâ şartını dile getirerek söyler."
+      },
+      "speaker": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:17"
+      ],
+      "scopeTr": "Şartın sakındırıcı hitap oluşu, Allah'a sığınmanın karşıdakine bağlılığı olarak okunmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:18",
+          "patternAr": "إِن كُنتَ تَقِيًّا",
+          "labelTr": "Muhatabın takvâ sahibi olması."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-19-messenger",
+      "verseId": "19:19",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Karşısındaki kişi yalnızca Rabbinin elçisi olduğunu söyler.",
+      "patternAr": "إِنَّمَآ أَنَا۠ رَسُولُ رَبِّكِ",
+      "predicate": {
+        "id": "s019_19_messenger",
+        "labelTr": "Karşısındaki kişi yalnızca Rabbinin elçisi olduğunu söyler."
+      },
+      "speaker": {
+        "id": "s019_messenger",
+        "labelTr": "Meryem'e gönderilen elçi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:18"
+      ],
+      "scopeTr": "Elçinin kimliği ayette adıyla verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-19-gift",
+      "verseId": "19:19",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Elçi geliş amacının temiz bir oğul bağışlanması olduğunu bildirir.",
+      "patternAr": "لِأَهَبَ لَكِ غُلَٰمًا زَكِيًّا",
+      "predicate": {
+        "id": "s019_19_gift",
+        "labelTr": "Elçi geliş amacının temiz bir oğul bağışlanması olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "s019_messenger",
+        "labelTr": "Meryem'e gönderilen elçi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "19:18"
+      ],
+      "scopeTr": "Bağışlama Allah'ın iradesinden bağımsız yaratma gücü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-20-question",
+      "verseId": "19:20",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Meryem kendisine insan dokunmamış ve iffetsiz olmamışken nasıl oğlu olacağını sorar.",
+      "patternAr": "أَنَّىٰ يَكُونُ لِى غُلَٰمٌ وَلَمْ يَمْسَسْنِى بَشَرٌ وَلَمْ أَكُ بَغِيًّا",
+      "predicate": {
+        "id": "s019_20_question",
+        "labelTr": "Meryem kendisine insan dokunmamış ve iffetsiz olmamışken nasıl oğlu olacağını sorar."
+      },
+      "speaker": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:19"
+      ],
+      "scopeTr": "İki olumsuzluk sorunun gerekçesidir; suçlama değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-21-easy",
+      "verseId": "19:21",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Rabbin bu işin kendisine kolay olduğunu söylediği aktarılır.",
+      "patternAr": "قَالَ رَبُّكِ هُوَ عَلَىَّ هَيِّنٌ",
+      "predicate": {
+        "id": "s019_21_easy",
+        "labelTr": "Rabbin bu işin kendisine kolay olduğunu söylediği aktarılır."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:20"
+      ],
+      "scopeTr": "İç alıntı ilâhîdir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-21-sign-mercy",
+      "verseId": "19:21",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Çocuğun insanlara bir işaret ve Allah katından rahmet kılınması amaç olarak bildirilir.",
+      "patternAr": "وَلِنَجْعَلَهُۥٓ ءَايَةً لِّلنَّاسِ وَرَحْمَةً مِّنَّا",
+      "predicate": {
+        "id": "s019_21_sign_mercy",
+        "labelTr": "Çocuğun insanlara bir işaret ve Allah katından rahmet kılınması amaç olarak bildirilir."
+      },
+      "speaker": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "19:20"
+      ],
+      "scopeTr": "İlâhlık değil, kılınmış işaret ve rahmet.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-21-decree",
+      "verseId": "19:21",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "İşin hükme bağlandığı bildirilir.",
+      "patternAr": "وَكَانَ أَمْرًا مَّقْضِيًّا",
+      "predicate": {
+        "id": "s019_21_decree",
+        "labelTr": "İşin hükme bağlandığı bildirilir."
+      },
+      "speaker": {
+        "id": "s019_messenger",
+        "labelTr": "Meryem'e gönderilen elçi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:20"
+      ],
+      "scopeTr": "Belirli doğum müjdesi; zaman ayrıntısı açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-22-pregnancy",
+      "verseId": "19:22",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem çocuğa gebe kalır.",
+      "patternAr": "فَحَمَلَتْهُ",
+      "predicate": {
+        "id": "s019_22_pregnancy",
+        "labelTr": "Meryem çocuğa gebe kalır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:21"
+      ],
+      "scopeTr": "Gebelik süresi belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-22-withdraw",
+      "verseId": "19:22",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem onunla uzak bir yere çekilir.",
+      "patternAr": "فَٱنتَبَذَتْ بِهِۦ مَكَانًا قَصِيًّا",
+      "predicate": {
+        "id": "s019_22_withdraw",
+        "labelTr": "Meryem onunla uzak bir yere çekilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:21"
+      ],
+      "scopeTr": "Yer kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-23-labor",
+      "verseId": "19:23",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Doğum sancısı Meryem'i hurma gövdesine getirir.",
+      "patternAr": "فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ",
+      "predicate": {
+        "id": "s019_23_labor",
+        "labelTr": "Doğum sancısı Meryem'i hurma gövdesine getirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:22"
+      ],
+      "scopeTr": "Doğum bağlamında anlatı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-23-wish",
+      "verseId": "19:23",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem yaşadığı sıkıntı içinde daha önce ölmüş ve unutulmuş olmayı dilediğini söyler.",
+      "patternAr": "يَٰلَيْتَنِى مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا",
+      "predicate": {
+        "id": "s019_23_wish",
+        "labelTr": "Meryem yaşadığı sıkıntı içinde daha önce ölmüş ve unutulmuş olmayı dilediğini söyler."
+      },
+      "speaker": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_desire",
+      "contextVerseIds": [
+        "19:22"
+      ],
+      "scopeTr": "Sıkıntı içindeki tarihsel söz; davranış emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-24-comfort",
+      "verseId": "19:24",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem'e üzülmemesi söylenir.",
+      "patternAr": "أَلَّا تَحْزَنِى",
+      "predicate": {
+        "id": "s019_24_comfort",
+        "labelTr": "Meryem'e üzülmemesi söylenir."
+      },
+      "speaker": {
+        "id": "s019_caller",
+        "labelTr": "Meryem'e seslenen kişi (kimliği açık)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:23"
+      ],
+      "scopeTr": "Seslenenin Îsâ veya melek olması ihtilafı açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-24-provision",
+      "verseId": "19:24",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Seslenen, Rabbin Meryem'in altında seriyy kıldığını bildirir.",
+      "patternAr": "قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا",
+      "predicate": {
+        "id": "s019_24_provision",
+        "labelTr": "Seslenen, Rabbin Meryem'in altında seriyy kıldığını bildirir."
+      },
+      "speaker": {
+        "id": "s019_caller",
+        "labelTr": "Meryem'e seslenen kişi (kimliği açık)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:23"
+      ],
+      "scopeTr": "Su kaynağı veya Îsâ açıklaması; bir yorum kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-25-shake",
+      "verseId": "19:25",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem'e hurma gövdesini kendine doğru silkelemesi söylenir.",
+      "patternAr": "وَهُزِّىٓ إِلَيْكِ بِجِذْعِ ٱلنَّخْلَةِ",
+      "predicate": {
+        "id": "s019_25_shake",
+        "labelTr": "Meryem'e hurma gövdesini kendine doğru silkelemesi söylenir."
+      },
+      "speaker": {
+        "id": "s019_caller",
+        "labelTr": "Meryem'e seslenen kişi (kimliği açık)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:24"
+      ],
+      "scopeTr": "Belirli kıssa buyruğu; tıbbî talimat değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-25-fruit",
+      "verseId": "19:25",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Üzerine taze hurmalar döküleceği bildirilir.",
+      "patternAr": "تُسَٰقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
+      "predicate": {
+        "id": "s019_25_fruit",
+        "labelTr": "Üzerine taze hurmalar döküleceği bildirilir."
+      },
+      "speaker": {
+        "id": "s019_caller",
+        "labelTr": "Meryem'e seslenen kişi (kimliği açık)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:24"
+      ],
+      "scopeTr": "Önceki eylem bağlamında verilen nimet.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-26-comfort",
+      "verseId": "19:26",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem'e yiyip içmesi ve gönlünü hoş tutması söylenir.",
+      "patternAr": "فَكُلِى وَٱشْرَبِى وَقَرِّى عَيْنًا",
+      "predicate": {
+        "id": "s019_26_comfort",
+        "labelTr": "Meryem'e yiyip içmesi ve gönlünü hoş tutması söylenir."
+      },
+      "speaker": {
+        "id": "s019_caller",
+        "labelTr": "Meryem'e seslenen kişi (kimliği açık)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:25"
+      ],
+      "scopeTr": "Doğum kıssası; genel beslenme tedavisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-26-vow",
+      "verseId": "19:26",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Bir insan görürse Rahmân'a oruç adadığını bildirmesi Meryem'e söylenir.",
+      "patternAr": "فَإِمَّا تَرَيِنَّ مِنَ ٱلْبَشَرِ أَحَدًا فَقُولِىٓ إِنِّى نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًا",
+      "predicate": {
+        "id": "s019_26_vow",
+        "labelTr": "Bir insan görürse Rahmân'a oruç adadığını bildirmesi Meryem'e söylenir."
+      },
+      "speaker": {
+        "id": "s019_caller",
+        "labelTr": "Meryem'e seslenen kişi (kimliği açık)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_conditional_command",
+      "contextVerseIds": [
+        "19:25"
+      ],
+      "scopeTr": "Şartlı hitap ve aktarması istenen söz ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:26",
+          "patternAr": "فَإِمَّا تَرَيِنَّ مِنَ ٱلْبَشَرِ أَحَدًا",
+          "labelTr": "İnsanlardan birini görmesi."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-26-silence",
+      "verseId": "19:26",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem'in o gün hiçbir insanla konuşmayacağını bildirmesi istenir.",
+      "patternAr": "فَلَنْ أُكَلِّمَ ٱلْيَوْمَ إِنسِيًّا",
+      "predicate": {
+        "id": "s019_26_silence",
+        "labelTr": "Meryem'in o gün hiçbir insanla konuşmayacağını bildirmesi istenir."
+      },
+      "speaker": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_intention",
+      "contextVerseIds": [
+        "19:25"
+      ],
+      "scopeTr": "Aktarması istenen adak sözü; o günle sınırlı, bugünkü oruç hukukuna aktarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=26&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-27-return",
+      "verseId": "19:27",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem çocuğu taşıyarak halkının yanına gelir.",
+      "patternAr": "فَأَتَتْ بِهِۦ قَوْمَهَا تَحْمِلُهُۥ",
+      "predicate": {
+        "id": "s019_27_return",
+        "labelTr": "Meryem çocuğu taşıyarak halkının yanına gelir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:26"
+      ],
+      "scopeTr": "Çocuk Îsâ'dır; bağlamla çözülür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-27-accusation",
+      "verseId": "19:27",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Halk Meryem'i ağır bir fiil işlemekle itham eder.",
+      "patternAr": "يَٰمَرْيَمُ لَقَدْ جِئْتِ شَيْـًٔا فَرِيًّا",
+      "predicate": {
+        "id": "s019_27_accusation",
+        "labelTr": "Halk Meryem'i ağır bir fiil işlemekle itham eder."
+      },
+      "speaker": {
+        "id": "s019_people",
+        "labelTr": "Meryem'in karşısına çıktığı topluluk",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_accusation",
+      "contextVerseIds": [
+        "19:26"
+      ],
+      "scopeTr": "Halkın iddiası anlatıcının hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-28-address",
+      "verseId": "19:28",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Halk Meryem'e Hârûn'un kız kardeşi diye hitap eder.",
+      "patternAr": "يَٰٓأُخْتَ هَٰرُونَ",
+      "predicate": {
+        "id": "s019_28_address",
+        "labelTr": "Halk Meryem'e Hârûn'un kız kardeşi diye hitap eder."
+      },
+      "speaker": {
+        "id": "s019_people",
+        "labelTr": "Meryem'in karşısına çıktığı topluluk",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "contextVerseIds": [
+        "19:27"
+      ],
+      "scopeTr": "Hârûn'un kimliği ve kardeşlik ifadesinin yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-28-parents",
+      "verseId": "19:28",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Halk Meryem'in babasının kötü, annesinin iffetsiz olmadığını söyler.",
+      "patternAr": "مَا كَانَ أَبُوكِ ٱمْرَأَ سَوْءٍ وَمَا كَانَتْ أُمُّكِ بَغِيًّا",
+      "predicate": {
+        "id": "s019_28_parents",
+        "labelTr": "Halk Meryem'in babasının kötü, annesinin iffetsiz olmadığını söyler."
+      },
+      "speaker": {
+        "id": "s019_people",
+        "labelTr": "Meryem'in karşısına çıktığı topluluk",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:27"
+      ],
+      "scopeTr": "İthamın içindeki aileye dair söz; Meryem'e suç isnadının doğruluğunu göstermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-29-point",
+      "verseId": "19:29",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Meryem çocuğa işaret eder.",
+      "patternAr": "فَأَشَارَتْ إِلَيْهِ",
+      "predicate": {
+        "id": "s019_29_point",
+        "labelTr": "Meryem çocuğa işaret eder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "maryam",
+        "labelTr": "Meryem",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:28"
+      ],
+      "scopeTr": "Söz yerine işaret anlatılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-29-question",
+      "verseId": "19:29",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Halk beşikteki çocukla nasıl konuşacaklarını sorar.",
+      "patternAr": "كَيْفَ نُكَلِّمُ مَن كَانَ فِى ٱلْمَهْدِ صَبِيًّا",
+      "predicate": {
+        "id": "s019_29_question",
+        "labelTr": "Halk beşikteki çocukla nasıl konuşacaklarını sorar."
+      },
+      "speaker": {
+        "id": "s019_people",
+        "labelTr": "Meryem'in karşısına çıktığı topluluk",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:28"
+      ],
+      "scopeTr": "İtirazın cevabı 30–33'te gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-30-servant",
+      "verseId": "19:30",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s005-messiah"
+      ],
+      "statementTr": "Îsâ kendisinin Allah'ın kulu olduğunu söyler.",
+      "patternAr": "إِنِّى عَبْدُ ٱللَّهِ",
+      "predicate": {
+        "id": "s019_30_servant",
+        "labelTr": "Îsâ kendisinin Allah'ın kulu olduğunu söyler."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:29"
+      ],
+      "scopeTr": "Beşikteki alıntı; ilâhlık iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-30-book",
+      "verseId": "19:30",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Îsâ Allah'ın kendisine kitap verdiğini bildirir.",
+      "patternAr": "ءَاتَىٰنِىَ ٱلْكِتَٰبَ",
+      "predicate": {
+        "id": "s019_30_book",
+        "labelTr": "Îsâ Allah'ın kendisine kitap verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:29"
+      ],
+      "scopeTr": "Geçmiş fiil için önceden takdir yorumu açık; kitabın İncil olduğu tefsir açıklamasıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-30-prophet",
+      "verseId": "19:30",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-jesus"
+      ],
+      "statementTr": "Îsâ Allah'ın kendisini peygamber kıldığını söyler.",
+      "patternAr": "وَجَعَلَنِى نَبِيًّا",
+      "predicate": {
+        "id": "s019_30_prophet",
+        "labelTr": "Îsâ Allah'ın kendisini peygamber kıldığını söyler."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:29"
+      ],
+      "scopeTr": "Peygamberliğin zamanına dair yorum ayrımı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-31-blessed",
+      "verseId": "19:31",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Îsâ bulunduğu her yerde Allah'ın kendisini bereketli kıldığını söyler.",
+      "patternAr": "وَجَعَلَنِى مُبَارَكًا أَيْنَ مَا كُنتُ",
+      "predicate": {
+        "id": "s019_31_blessed",
+        "labelTr": "Îsâ bulunduğu her yerde Allah'ın kendisini bereketli kıldığını söyler."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:30"
+      ],
+      "scopeTr": "Îsâ'ya ait niteleme.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-31-worship",
+      "verseId": "19:31",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Îsâ yaşadığı sürece namaz ve zekâtın kendisine emredildiğini bildirir.",
+      "patternAr": "وَأَوْصَٰنِى بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ مَا دُمْتُ حَيًّا",
+      "predicate": {
+        "id": "s019_31_worship",
+        "labelTr": "Îsâ yaşadığı sürece namaz ve zekâtın kendisine emredildiğini bildirir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:30"
+      ],
+      "scopeTr": "Ömür sınırı ve şahıs korunur; ibadetlerin ayrıntılı usulü eşitlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-32-mother",
+      "verseId": "19:32",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Îsâ annesine iyi davranan biri kılındığını bildirir.",
+      "patternAr": "وَبَرًّۢا بِوَٰلِدَتِى",
+      "predicate": {
+        "id": "s019_32_mother",
+        "labelTr": "Îsâ annesine iyi davranan biri kılındığını bildirir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:31"
+      ],
+      "scopeTr": "Tek ebeveyn göndergesi; Yahyâ'nın iki ebeveyniyle karıştırılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-32-not-tyrant",
+      "verseId": "19:32",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Îsâ Allah'ın kendisini zorba ve bedbaht kılmadığını söyler.",
+      "patternAr": "وَلَمْ يَجْعَلْنِى جَبَّارًا شَقِيًّا",
+      "predicate": {
+        "id": "s019_32_not_tyrant",
+        "labelTr": "Îsâ Allah'ın kendisini zorba ve bedbaht kılmadığını söyler."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:31"
+      ],
+      "scopeTr": "Şahsa ilişkin olumsuz niteleme.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-33-peace",
+      "verseId": "19:33",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Îsâ doğum, ölüm ve diri diriltilme günlerinde esenliğin üzerinde olduğunu bildirir.",
+      "patternAr": "وَٱلسَّلَٰمُ عَلَىَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا",
+      "predicate": {
+        "id": "s019_33_peace",
+        "labelTr": "Îsâ doğum, ölüm ve diri diriltilme günlerinde esenliğin üzerinde olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:32"
+      ],
+      "scopeTr": "Üç zaman korunur; ölümün tarihi ve mahiyeti belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2279/29-33-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-34-identity",
+      "verseId": "19:34",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Önceki anlatıdaki kişi Meryem oğlu Îsâ olarak tanıtılır.",
+      "patternAr": "ذَٰلِكَ عِيسَى ٱبْنُ مَرْيَمَ",
+      "predicate": {
+        "id": "s019_34_identity",
+        "labelTr": "Önceki anlatıdaki kişi Meryem oğlu Îsâ olarak tanıtılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:33"
+      ],
+      "scopeTr": "Anlatıcının tanıtımı; alıntı sona erer.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-34-truth",
+      "verseId": "19:34",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Hakkında ihtilaf edilen hak söz vurgulanır.",
+      "patternAr": "قَوْلَ ٱلْحَقِّ ٱلَّذِى فِيهِ يَمْتَرُونَ",
+      "predicate": {
+        "id": "s019_34_truth",
+        "labelTr": "Hakkında ihtilaf edilen hak söz vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:33"
+      ],
+      "scopeTr": "Hak sözün sentaktik ve tefsirî yorumları açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-35-no-child",
+      "verseId": "19:35",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s004-witness-scripture",
+        "s017-d-message-response"
+      ],
+      "statementTr": "Allah'ın çocuk edinmesinin söz konusu olmadığı bildirilir.",
+      "patternAr": "مَا كَانَ لِلَّهِ أَن يَتَّخِذَ مِن وَلَدٍ سُبْحَٰنَهُۥٓ",
+      "predicate": {
+        "id": "s019_35_no_child",
+        "labelTr": "Allah'ın çocuk edinmesinin söz konusu olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:34"
+      ],
+      "scopeTr": "İlâhî tenzih; yaratılmış insanlara ilişkin yasak değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-35-create",
+      "verseId": "19:35",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s003-maryam"
+      ],
+      "statementTr": "Allah bir işe hükmettiğinde ol buyruğuyla onun gerçekleştiği bildirilir.",
+      "patternAr": "إِذَا قَضَىٰٓ أَمْرًا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+      "predicate": {
+        "id": "s019_35_create",
+        "labelTr": "Allah bir işe hükmettiğinde ol buyruğuyla onun gerçekleştiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "19:34"
+      ],
+      "scopeTr": "İlâhî yaratma bildirimi; fiziksel mekanizma çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:35",
+          "patternAr": "إِذَا قَضَىٰٓ أَمْرًا",
+          "labelTr": "Bir işe hükmettiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-36-lord",
+      "verseId": "19:36",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Allah'ın konuşanın ve muhataplarının Rabbi olduğu bildirilir.",
+      "patternAr": "وَإِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ",
+      "predicate": {
+        "id": "s019_36_lord",
+        "labelTr": "Allah'ın konuşanın ve muhataplarının Rabbi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:35"
+      ],
+      "scopeTr": "Konuşmacı Îsâ yorumu yaygın; alıntı sınırı ayrıca incelenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-36-worship",
+      "verseId": "19:36",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid",
+        "s005-messiah"
+      ],
+      "statementTr": "Allah'a kulluk edilmesi istenir.",
+      "patternAr": "فَٱعْبُدُوهُ",
+      "predicate": {
+        "id": "s019_36_worship",
+        "labelTr": "Allah'a kulluk edilmesi istenir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:35"
+      ],
+      "scopeTr": "Önceki ortak Rab beyanına bağlı hitap.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-36-path",
+      "verseId": "19:36",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Bu yöneliş dosdoğru yol olarak nitelenir.",
+      "patternAr": "هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+      "predicate": {
+        "id": "s019_36_path",
+        "labelTr": "Bu yöneliş dosdoğru yol olarak nitelenir."
+      },
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:35"
+      ],
+      "scopeTr": "Önceki tevhid ve kulluk bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-37-division",
+      "verseId": "19:37",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Grupların kendi aralarında ihtilafa düştüğü bildirilir.",
+      "patternAr": "فَٱخْتَلَفَ ٱلْأَحْزَابُ مِنۢ بَيْنِهِمْ",
+      "predicate": {
+        "id": "s019_37_division",
+        "labelTr": "Grupların kendi aralarında ihtilafa düştüğü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:36"
+      ],
+      "scopeTr": "Grupların tarihî kimliğinde yorumlar vardır; çağdaş kişilere genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-37-warning",
+      "verseId": "19:37",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "İnkâr edenlere büyük günün meşhedi dolayısıyla uyarı yöneltilir.",
+      "patternAr": "فَوَيْلٌ لِّلَّذِينَ كَفَرُوا۟ مِن مَّشْهَدِ يَوْمٍ عَظِيمٍ",
+      "predicate": {
+        "id": "s019_37_warning",
+        "labelTr": "İnkâr edenlere büyük günün meşhedi dolayısıyla uyarı yöneltilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "contextVerseIds": [
+        "19:36"
+      ],
+      "scopeTr": "Meşhed yer/zaman/şahitlik anlamları açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=28&mode=tefsir&sure=19"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-38-perception",
+      "verseId": "19:38",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Allah'ın huzuruna geldikleri gün işitme ve görmeleri hayret üslubuyla anlatılır.",
+      "patternAr": "أَسْمِعْ بِهِمْ وَأَبْصِرْ يَوْمَ يَأْتُونَنَا",
+      "predicate": {
+        "id": "s019_38_perception",
+        "labelTr": "Allah'ın huzuruna geldikleri gün işitme ve görmeleri hayret üslubuyla anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:37"
+      ],
+      "scopeTr": "Emir görünümündeki taaccüp; fiziksel engellilik hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-38-error",
+      "verseId": "19:38",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Zalimlerin bugün açık bir sapma içinde olduğu bildirilir.",
+      "patternAr": "لَٰكِنِ ٱلظَّٰلِمُونَ ٱلْيَوْمَ فِى ضَلَٰلٍ مُّبِينٍ",
+      "predicate": {
+        "id": "s019_38_error",
+        "labelTr": "Zalimlerin bugün açık bir sapma içinde olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:37"
+      ],
+      "scopeTr": "Âhiret günüyle karşıtlık; bağlamdaki grup.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-39-warn",
+      "verseId": "19:39",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Pişmanlık günü ve işin hükme bağlanması hakkında uyarılmaları emredilir.",
+      "patternAr": "وَأَنذِرْهُمْ يَوْمَ ٱلْحَسْرَةِ إِذْ قُضِىَ ٱلْأَمْرُ",
+      "predicate": {
+        "id": "s019_39_warn",
+        "labelTr": "Pişmanlık günü ve işin hükme bağlanması hakkında uyarılmaları emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:38"
+      ],
+      "scopeTr": "Kıyamet veya hesap günü yorumları açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-39-heedless",
+      "verseId": "19:39",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Uyarılan grubun gaflet ve iman etmeme hali bildirilir.",
+      "patternAr": "وَهُمْ فِى غَفْلَةٍ وَهُمْ لَا يُؤْمِنُونَ",
+      "predicate": {
+        "id": "s019_39_heedless",
+        "labelTr": "Uyarılan grubun gaflet ve iman etmeme hali bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:38"
+      ],
+      "scopeTr": "Belirli bağlamdaki tutum; kişisel nihai hüküm kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-40-inherit",
+      "verseId": "19:40",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Yeryüzü ve üzerindekilerin nihayet Allah'a kalacağı bildirilir.",
+      "patternAr": "إِنَّا نَحْنُ نَرِثُ ٱلْأَرْضَ وَمَنْ عَلَيْهَا",
+      "predicate": {
+        "id": "s019_40_inherit",
+        "labelTr": "Yeryüzü ve üzerindekilerin nihayet Allah'a kalacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:39"
+      ],
+      "scopeTr": "İnsan mirasıyla özdeş hukukî işlem değil; kalıcılık ve mülkiyetin sona ermesi yorumları.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-40-return",
+      "verseId": "19:40",
+      "familyIds": [
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "Onların Allah'a döndürüleceği bildirilir.",
+      "patternAr": "وَإِلَيْنَا يُرْجَعُونَ",
+      "predicate": {
+        "id": "s019_40_return",
+        "labelTr": "Onların Allah'a döndürüleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:39"
+      ],
+      "scopeTr": "Âhiret dönüşü; dünyevî hareket değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2288/38-40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s019-a-r-1",
+      "from": "s019-2-mercy",
+      "to": "s019-7-announcement",
+      "type": "illustrated_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Zekeriyyâ'ya rahmetin anılması Yahyâ müjdesiyle somutlaşır.",
+      "contributionTr": "Kıssa çerçevesi ile müjdenin içeriği ayrılır.",
+      "differenceTr": "2 rahmet başlığı; 7 belirli müjde.",
+      "scopeTr": "Her dua aynı sonuçla karşılanacak denmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-2",
+      "from": "s019-5-successor",
+      "to": "s019-6-inherit",
+      "type": "specified_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Halef talebi vâris olma isteğiyle ayrıntılanır.",
+      "contributionTr": "İstenen kişinin görevi görünür.",
+      "differenceTr": "5 halef; 6 miras niteliği.",
+      "scopeTr": "Mirasın türü kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-3",
+      "from": "s019-5-successor",
+      "to": "s019-7-announcement",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Halef duası Yahyâ müjdesiyle karşılık bulur.",
+      "contributionTr": "Talep ve anlatıdaki cevap ayrılır.",
+      "differenceTr": "5 dua; 7 ilâhî müjde.",
+      "scopeTr": "Genel doğurganlık vaadi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-4",
+      "from": "s019-8-question",
+      "to": "s019-9-easy",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Yaşlılık ve kısırlık sorusuna Allah için kolaylık cevabı gelir.",
+      "contributionTr": "İnsan şartı ile ilâhî kudret ayrılır.",
+      "differenceTr": "8 soru; 9 iç alıntı.",
+      "scopeTr": "Tıbbî genelleme yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-5",
+      "from": "s019-7-announcement",
+      "to": "s019-10-sign",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Çocuk müjdesi üç gecelik işaretle birlikte okunur.",
+      "contributionTr": "Müjde ve işaret ayrılır.",
+      "differenceTr": "7 çocuk; 10 konuşmama.",
+      "scopeTr": "Her susma müjde işareti değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-6",
+      "from": "s019-10-sign",
+      "to": "s019-11-glorify",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Konuşmama işareti ardından halka tesbih çağrısının iletilmesiyle okunur.",
+      "contributionTr": "İşaret ve iletişim yolu birlikte görülür.",
+      "differenceTr": "10 konuşmama; 11 işaretle iletim.",
+      "scopeTr": "Vahy sözcüğü burada peygamberlik görevi vermez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-7",
+      "from": "s019-6-pleasing",
+      "to": "s019-13-piety",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Hoşnut olunacak halef duası Yahyâ'nın takvâ niteliğiyle okunur.",
+      "contributionTr": "Duanın ahlâkî yönü ile sonraki niteleme ayrılır.",
+      "differenceTr": "6 dilek; 13 Yahyâ.",
+      "scopeTr": "Rızanın bütün koşulları bu iki ayetten çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-8",
+      "from": "s019-17-appearance",
+      "to": "s019-19-messenger",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "İnsan biçiminde görünme, gelenin elçi olduğunu söylemesiyle açıklanır.",
+      "contributionTr": "Görünüş ile bildirilen görev ayrılır.",
+      "differenceTr": "17 görünüm; 19 alıntı.",
+      "scopeTr": "Kimlik ayette isimle verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-9",
+      "from": "s019-20-question",
+      "to": "s019-21-easy",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Meryem'in doğum sorusuna Rab için kolaylık cevabı gelir.",
+      "contributionTr": "İnsan şartı ve ilâhî imkân ayrılır.",
+      "differenceTr": "20 Meryem; 21 aktarılan ilâhî cevap.",
+      "scopeTr": "Kıssaya özgü mucize.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-10",
+      "from": "s019-19-gift",
+      "to": "s019-22-pregnancy",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Oğul müjdesinin ardından gebelik anlatılır.",
+      "contributionTr": "Müjde ve gerçekleşme ayrılır.",
+      "differenceTr": "19 elçinin sözü; 22 anlatı.",
+      "scopeTr": "Gebelik süresi belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-11",
+      "from": "s019-23-wish",
+      "to": "s019-24-comfort",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Doğum sıkıntısındaki dileği teselli hitabı izler.",
+      "contributionTr": "Sıkıntı ve teselli ayrılır.",
+      "differenceTr": "23 Meryem'in sözü; 24 seslenen kişi.",
+      "scopeTr": "Ölüm dileği buyruk değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-12",
+      "from": "s019-25-fruit",
+      "to": "s019-26-comfort",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Hurma nimeti yiyip içme ve teselli çağrısıyla birlikte okunur.",
+      "contributionTr": "Nimet ve kullanım buyruğu ayrılır.",
+      "differenceTr": "25 meyve; 26 teselli.",
+      "scopeTr": "Genel tedavi tarifi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-13",
+      "from": "s019-26-silence",
+      "to": "s019-29-point",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "O gün konuşmama sözü çocuğa işaret edilmesiyle birlikte okunur.",
+      "contributionTr": "Söz yerine işaret eylemi görülür.",
+      "differenceTr": "26 adak beyanı; 29 eylem.",
+      "scopeTr": "Bugünkü oruç usulüne aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-14",
+      "from": "s019-29-question",
+      "to": "s019-30-servant",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Beşikteki çocukla konuşma itirazını çocuğun kulluk beyanı izler.",
+      "contributionTr": "İtiraz ve verilen cevap ayrılır.",
+      "differenceTr": "29 halk; 30 Îsâ.",
+      "scopeTr": "Kulluk beyanı ilâhlık anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-15",
+      "from": "s019-30-servant",
+      "to": "s019-31-worship",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Kulluk beyanı Îsâ'ya yüklenen ibadetlerle okunur.",
+      "contributionTr": "Kimlik ve kulluk görevi ayrılır.",
+      "differenceTr": "30 kul; 31 namaz ve zekât.",
+      "scopeTr": "İbadet biçimlerinin tüm ayrıntıları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-16",
+      "from": "s019-14-parents",
+      "to": "s019-32-mother",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "İki kıssada ebeveyne iyi davranma niteliği farklı göndergelerle bildirilir.",
+      "contributionTr": "Yahyâ'nın anne babası ile Îsâ'nın annesi ayrılır.",
+      "differenceTr": "14 iki ebeveyn; 32 anne.",
+      "scopeTr": "Aile göndergeleri özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-17",
+      "from": "s019-15-peace",
+      "to": "s019-33-peace",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Doğum, ölüm ve diriliş esenliği iki şahıs için farklı söyleyenlerle bildirilir.",
+      "contributionTr": "Aynı üç zaman ve anlatıcı/alıntı farkı görünür.",
+      "differenceTr": "15 Yahyâ hakkında; 33 Îsâ'nın sözü.",
+      "scopeTr": "Ölüm tarihleri veya peygamberlik dereceleri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-18",
+      "from": "s019-30-servant",
+      "to": "s019-35-no-child",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Îsâ'nın kulluk beyanı Allah'ın çocuk edinmekten tenzihiyle birlikte okunur.",
+      "contributionTr": "Kulun kimliği ve ilâhî tenzih ayrılır.",
+      "differenceTr": "30 alıntı; 35 ilâhî bildirim.",
+      "scopeTr": "Dinî gruplardaki kişilere toplu hüküm verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-19",
+      "from": "s019-30-servant",
+      "to": "s019-36-worship",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Îsâ'nın kulluk beyanı Allah'a yönelen ibadet çağrısıyla birlikte okunur.",
+      "contributionTr": "Kul kimliği ile muhataplara yönelen çağrı ayrılır.",
+      "differenceTr": "30 kendisi hakkında; 36 muhataplara emir.",
+      "scopeTr": "Alıntı sınırı 36 için ayrıca incelenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-20",
+      "from": "s019-37-warning",
+      "to": "s019-39-warn",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Büyük gün uyarısı pişmanlık günü uyarısıyla ayrıntılanır.",
+      "contributionTr": "Uyarının muhatabı ve sonuç zamanı görünür.",
+      "differenceTr": "37 inkâr bağlamı; 39 uyarı emri.",
+      "scopeTr": "Kıyamet ve hesap yorumu açık.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-21",
+      "from": "s019-38-error",
+      "to": "s019-39-heedless",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Bugünkü sapma, uyarılanların gaflet ve iman etmeme haliyle birlikte okunur.",
+      "contributionTr": "Durum ve nitelikler ayrılır.",
+      "differenceTr": "38 sapma; 39 gaflet.",
+      "scopeTr": "Fiziksel engellilik veya bireysel tekfir çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-22",
+      "from": "s019-39-warn",
+      "to": "s019-40-return",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Pişmanlık günü uyarısı Allah'a döndürülme bildirimiyle birlikte okunur.",
+      "contributionTr": "Uyarı ve âhiret dönüşü ayrılır.",
+      "differenceTr": "39 emir; 40 dönüş.",
+      "scopeTr": "Dönüş zamanı hesaplanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-23",
+      "from": "s019-5-successor",
+      "to": "s003-038-offspring-prayer",
+      "type": "complemented_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Zekeriyyâ'nın halef talebi temiz nesil duasıyla birlikte okunur.",
+      "contributionTr": "İki dua birbirinin ahlâkî ve nesil bağlamını açar.",
+      "differenceTr": "19:5 halef; 3:38 temiz nesil.",
+      "scopeTr": "Maddî miras hakkında tek yorum dayatılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-24",
+      "from": "s019-7-announcement",
+      "to": "s003-039-yahya-announcement",
+      "type": "reformulated_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Yahyâ müjdesi iki kıssada ayrı hitap biçimleriyle verilir.",
+      "contributionTr": "Müjdelenen kişi aynı; aktarım bağlamı farklıdır.",
+      "differenceTr": "19:7 ilâhî hitap; 3:39 meleklerin müjdesi.",
+      "scopeTr": "Söyleyenler özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-25",
+      "from": "s019-8-question",
+      "to": "s003-040-question",
+      "type": "reformulated_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Zekeriyyâ'nın yaşlılık ve kısırlık gerekçeli sorusu diğer anlatıda da aktarılır.",
+      "contributionTr": "Ortak soru iki farklı ibareden izlenir.",
+      "differenceTr": "19:8 ileri yaş sınırı; 3:40 yaşlılık ve eşinin kısırlığı.",
+      "scopeTr": "Her yaşlı veya kısır kişiye aynı müjde verilmiş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-26",
+      "from": "s019-10-sign",
+      "to": "s003-041-silence-sign",
+      "type": "complemented_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Üç gece konuşmama işareti, üç gün ve işaret istisnası bildirimiyle okunur.",
+      "contributionTr": "Süre ifade farkı ve 3:41'deki istisna görünür.",
+      "differenceTr": "19:10 üç gece, sağlık; 3:41 üç gün, işaret istisnası.",
+      "scopeTr": "İstisna diğer ayete metinde varmış gibi taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-27",
+      "from": "s019-20-question",
+      "to": "s003-047-question",
+      "type": "reformulated_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Meryem'in temas olmadan çocuk sahibi olma sorusu iki anlatıda geçer.",
+      "contributionTr": "19:20 iffetsizlik reddini ayrıca dile getirir.",
+      "differenceTr": "19:20 iki olumsuzluk; 3:47 temas yokluğu.",
+      "scopeTr": "İki ayetin bütün cümleleri aynı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-28",
+      "from": "s019-19-gift",
+      "to": "s003-045-jesus-announcement",
+      "type": "complemented_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Temiz oğul müjdesi diğer anlatıdaki adı ve Meryem oğlu Îsâ kimliğiyle okunur.",
+      "contributionTr": "Müjdenin niteliği ve kimliği tamamlanır.",
+      "differenceTr": "19:19 elçinin amaç sözü; 3:45 meleklerin müjdesi.",
+      "scopeTr": "Elçiye bağımsız yaratma gücü atfedilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-29",
+      "from": "s019-30-book",
+      "to": "s003-048-teach",
+      "type": "complemented_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "Kitap verildiği beyanı, kitap ve hikmet öğretilmesi vaadiyle birlikte okunur.",
+      "contributionTr": "Verme ile öğretme ayrı yargılardır.",
+      "differenceTr": "19:30 Îsâ'nın sözü; 3:48 geleceğe ilişkin bildirim.",
+      "scopeTr": "Kitabın verilme zamanı tek başına belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-30",
+      "from": "s019-35-create",
+      "to": "s003-047-creative-command",
+      "type": "reformulated_by",
+      "familyId": "s003-maryam",
+      "bridgeTr": "İlâhî hüküm ve ol buyruğunun gerçekleşmesi iki bağlamda aynı açık ifadeyle bildirilir.",
+      "contributionTr": "Doğum sorusuna cevap ile tenzih bağlamı ayrılır.",
+      "differenceTr": "19:35 çocuk edinmenin reddi; 3:47 Meryem'e cevap.",
+      "scopeTr": "Yaratmanın fiziksel mekanizması çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-31",
+      "from": "s019-35-no-child",
+      "to": "s004-171-no-child",
+      "type": "reformulated_by",
+      "familyId": "s004-witness-scripture",
+      "bridgeTr": "Allah'ın çocuk edinmekten tenzihi Ehl-i kitap hitabında da bildirilir.",
+      "contributionTr": "Ortak tenzih farklı hitap bağlamlarında görülür.",
+      "differenceTr": "19:35 doğum anlatısı sonrası; 4:171 Ehl-i kitap hitabı.",
+      "scopeTr": "Topluluk içindeki her kişinin inancı aynı sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-a-r-32",
+      "from": "s019-36-worship",
+      "to": "s005-072-isa-worship-command",
+      "type": "complemented_by",
+      "familyId": "s005-messiah",
+      "bridgeTr": "Allah'a kulluk çağrısı Mesih'in İsrâiloğulları'na kendi Rabbi ve onların Rabbi Allah'a kulluk çağrısıyla okunur.",
+      "contributionTr": "Çağrı ve 5:72'de belirlenen muhatap görülür.",
+      "differenceTr": "19:36 alıntı sınırı açık; 5:72 açıkça Mesih'in sözü.",
+      "scopeTr": "Her iki hitabın tarihî muhatabı özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "19:10",
+      "toVerse": "19:26",
+      "reasonTr": "Konuşmama ibaresi ortak olsa da işaret ve adak ayrı söz edimleridir."
+    },
+    {
+      "fromVerse": "19:8",
+      "toVerse": "19:20",
+      "reasonTr": "Aynı soru kalıbı farklı doğum şartlarını özdeşleştirmez."
+    },
+    {
+      "fromVerse": "19:27",
+      "toVerse": "19:30",
+      "reasonTr": "Topluluğun ithamı anlatıcının hükmü değildir."
+    }
+  ]
+}
