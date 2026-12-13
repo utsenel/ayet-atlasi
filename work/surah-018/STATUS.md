@@ -1,3 +1,30 @@
+# Kehf 18:27–59 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD 756c61cd32fab779eba92e2bca801c0da10b17e7; CI 49129211600 npm test, build, Worker ve progress başarılı. 83 yeni önerme, 29 anlam bağı, 8 analitik bağ; 3 mevcut kanonik önerme yeniden kullanıldı (18:46,49,50). 122 özgün ibare tam ve tekil eşleşme ön kontrolü; tam derleyici/CI ayrıca gerekli. 33 ayet; önceki checkpoint 2166 üzerinden 2199/6236 ilk inceleme, Kehf 59/110. Tüm kayıtlar partial. Derlenmiş manifest depoda eski; elle değiştirilmedi. Geniş kanonik tarama, aktör/gönderge ayrıntıları açık. Bağlar editorial_reasoned; açık tefsir atıfları kaynak notlarında ayrı, atıf sicili değiştirilmedi. Yerel npm çalıştırılmadı; canlı Site yayını yapılmadı.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları (indeksli birincil metin, 13 Aralık 2026)
+- 18:27 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2167/27-ayet-tefsiri — III, 549: Vahyi değiştirme talepleri bağlamında peygamberin vahye bağlılığı açıklanır.
+- 18:28 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2168/28-ayet-tefsiri — III, 549–550: Yoksul müminlerin servet sahipleri lehine dışlanmaması; En‘âm 6:52 açıkça anılır.
+- 18:30, 18:31 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2170/30-31-ayet-tefsiri — III, 552: İman ve iyi amelin karşılığı, âhiret nimetlerinin dünyadaki nesnelerle özdeşleştirilemeyeceği kaydıyla açıklanır.
+- 18:32, 18:33, 18:34, 18:35, 18:36, 18:37, 18:38, 18:39, 18:40, 18:41, 18:42, 18:43, 18:44 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2172/32-44-ayet-tefsiri — İki kişinin tarihsel kimliği hakkında farklı rivayetler ve temsil okuması vardır; servet ile yoksulluk sınama olarak ele alınır.
+- 18:45, 18:46 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2185/45-46-ayet-tefsiri — Geçicilik ve kalıcı iyi ameller karşılaştırılır; helâl nimetlerden yararlanma yasaklanmış sayılmaz. A‘râf 7:32 açıkça anılır.
+- 18:47, 18:48 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2187/47-48-ayet-tefsiri — III, 557–558: Toplanma ve ilk yaratılış benzetmesi; En‘âm 6:94 ve Meryem 19:80 anılır; dağ tasvirinin fiziksel yorumu kesinleştirilmez.
+- 18:49 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2189/49-ayet-tefsiri — III, 558–559: Amellerin kaydının kapsamı ve hesap sahnesi; Câsiye 45:29 ve İnfitâr 82:10–12 anılır.
+- 18:51 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2191/51-ayet-tefsiri — III, 561: Zamirler İblîs ve nesline yahut onları dost edinen insanlara dönebilir; iki yorum açık tutulur.
+- 18:52, 18:53 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2192/52-53-ayet-tefsiri — III, 561–562: İddia edilen ortakların cevap verememesi ve suçluların kaçış yolu bulamaması âhiret bağlamındadır.
+- 18:54, 18:55, 18:56 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2194/54-56-ayet-tefsiri — III, 563–564: Örneklerin öğüt amacı, azabı görmeyi bekleyen tutum ve bâtılla tartışma açıklanır; Enfâl 8:32 anılır.
+- 18:57 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2197/57-ayet-tefsiri — III, 564: İnatla yüz çevirme ile idrak engeli ilişkilendirilir; Nisâ 4:155 anılır.
+- 18:58, 18:59 — https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2198/58-59-ayet-tefsiri — III, 564: Cezanın ertelenmesi ve geçmiş zalim topluluklara verilen mühlet açıklanır.
+
+29 ve 50 birincil portal yalnız kabuk döndürdü; Kur’an Yolu ikincil aktarımı görüldü fakat birincil kontrol sayılmadı. 29 tercih/uyarı, 50 tür ve zürriyet ayrıntıları açık. 51 iki zamir yorumu, 39–41 ihtimal/gerçekleşme ayrımı, 57 muhatap sınırı ve 58 karşı olgusal şart korunmuştur.
+
+## Sıradaki iş
+Yeni CI sonucunu kontrol et; gerekirse hata düzelt. Kehf 60–82 Mûsâ ve beraberindeki kul kıssasını, ardından 83–110 Zülkarneyn ve son pasajı incele. Açık kapsam kuyruğu korunur.
+
+---
+
+## Önceki checkpoint
+
 # Kehf 18:1–26 · ilk editoryal inceleme
 
 13 Aralık 2026. Başlangıç HEAD 1a8bd593d8ed3090695d3133c8af80630844e826; CI 49123200764 npm test, build, Worker ve progress başarılı. 68 yeni önerme, 20 anlam bağı, 6 analitik bağ, 4 mevcut kanonik önerme yeniden kullanıldı. 100 özgün ibare ön kontrolü (tam eşleşme ve tekrar kontrolü). 26 ayet; önceki kaynak checkpoint 2140 üzerinden 2166/6236 ilk inceleme. Kehf 26/110, tüm kayıtlar partial. Depoda takip edilen türetilmiş manifest eski (789); elle değiştirilmedi, CI derlemesi kaynak paketlerinden üretir. Önceki sûre durum kaydı, mevcut Kehf çalışma belgesi, review dizini ve İsrâ son paketi kontrol edildi; tüm etkin paketlerde geniş kanonik tarama açık. Yeni ilişkiler editorial_reasoned; kaynak atıf sicili değiştirilmedi. Yerel Git DNS erişimi yok, npm yerelde çalıştırılmadı. Yetkili Site yayını aracı yok; canlı Site değişmedi.
