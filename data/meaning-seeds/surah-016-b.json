@@ -1,0 +1,2970 @@
+{
+  "metadata": {
+    "id": "surah-016-b",
+    "surahId": 16,
+    "range": [
+      35,
+      64
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s016-b-message-account",
+      "titleTr": "Nahl: tebliğ, nimet ve sorumluluk",
+      "questionTr": "Elçinin görevi, muhatabın tutumu, nimet ve âhiret uyarısı nasıl ayrılır?",
+      "summaryTr": "Mazeret, diriliş, hicret, açıklama, secde, tevhid, nankörlük ve mühlet pasajları ayrı bağlamlarda okunur.",
+      "searchTermsTr": [
+        "tebliğ",
+        "diriliş",
+        "hicret",
+        "tevhid",
+        "nimet",
+        "mühlet"
+      ],
+      "mainVerseIds": [
+        "16:35",
+        "16:36",
+        "16:37",
+        "16:38",
+        "16:39",
+        "16:40",
+        "16:41",
+        "16:42",
+        "16:43",
+        "16:44",
+        "16:45",
+        "16:46",
+        "16:47",
+        "16:48",
+        "16:49",
+        "16:50",
+        "16:51",
+        "16:52",
+        "16:53",
+        "16:54",
+        "16:55",
+        "16:56",
+        "16:57",
+        "16:58",
+        "16:59",
+        "16:60",
+        "16:61",
+        "16:62",
+        "16:63",
+        "16:64"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s016-35-excuse",
+      "verseId": "16:35",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لَوْ شَآءَ ٱللَّهُ مَا عَبَدْنَا مِن دُونِهِۦ مِن شَىْءٍ نَّحْنُ وَلَآ ءَابَآؤُنَا",
+      "statementTr": "Ortak koşanlar Allah dileseydi kendileri ve atalarının O'ndan başkasına tapmayacaklarını ileri sürer.",
+      "scopeTr": "Aktarılan mazeret ilâhî onay değildir.",
+      "predicate": {
+        "id": "s016_35_excuse",
+        "labelTr": "Ortak koşanlar Allah dileseydi kendileri ve atalarının O'ndan başkasına tapmayacaklarını ileri sürer."
+      },
+      "speaker": {
+        "id": "s016_shirk",
+        "labelTr": "35. ayette ortak koşanlar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:35",
+          "patternAr": "لَوْ شَآءَ ٱللَّهُ",
+          "labelTr": "Allah dileseydi."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-35-ban",
+      "verseId": "16:35",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَا حَرَّمْنَا مِن دُونِهِۦ مِن شَىْءٍ",
+      "statementTr": "Aynı grup kendi yasak koyma davranışına da Allah'ın dilemesini mazeret olarak ileri sürer.",
+      "scopeTr": "Önceki şart ve alıntı söyleyeni korunur.",
+      "predicate": {
+        "id": "s016_35_ban",
+        "labelTr": "Aynı grup kendi yasak koyma davranışına da Allah'ın dilemesini mazeret olarak ileri sürer."
+      },
+      "speaker": {
+        "id": "s016_shirk",
+        "labelTr": "35. ayette ortak koşanlar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:35",
+          "patternAr": "لَوْ شَآءَ ٱللَّهُ",
+          "labelTr": "Allah dileseydi."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-35-precedent",
+      "verseId": "16:35",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "كَذَٰلِكَ فَعَلَ ٱلَّذِينَ مِن قَبْلِهِمْ",
+      "statementTr": "Öncekilerin de benzer biçimde davrandığı bildirilir.",
+      "scopeTr": "Bütün toplulukların aynı sözleri birebir söylediği çıkarılmaz.",
+      "predicate": {
+        "id": "s016_35_precedent",
+        "labelTr": "Öncekilerin de benzer biçimde davrandığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-35-delivery",
+      "verseId": "16:35",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَهَلْ عَلَى ٱلرُّسُلِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+      "statementTr": "Elçilere düşenin açık tebliğ olduğu hasr içeren soruyla bildirilir.",
+      "scopeTr": "Tebliğ zorla iman ettirme değildir; 44 açıklama görevi dışlanmaz.",
+      "predicate": {
+        "id": "s016_35_delivery",
+        "labelTr": "Elçilere düşenin açık tebliğ olduğu hasr içeren soruyla bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:34"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-36-send",
+      "verseId": "16:36",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَقَدْ بَعَثْنَا فِى كُلِّ أُمَّةٍ رَّسُولًا",
+      "statementTr": "Her ümmete bir elçi gönderildiği bildirilir.",
+      "scopeTr": "Ümmetin tarihî birimleri ve tebliğe erişmeyenler hakkında ayrıntı verilmez.",
+      "predicate": {
+        "id": "s016_36_send",
+        "labelTr": "Her ümmete bir elçi gönderildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-36-worship",
+      "verseId": "16:36",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَنِ ٱعْبُدُوا۟ ٱللَّهَ",
+      "statementTr": "Elçi gönderilmesinin içeriğinde Allah'a kulluk emri vardır.",
+      "scopeTr": "Aktarılan tebliğ içeriği.",
+      "predicate": {
+        "id": "s016_36_worship",
+        "labelTr": "Elçi gönderilmesinin içeriğinde Allah'a kulluk emri vardır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "16:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-36-avoid",
+      "verseId": "16:36",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَٱجْتَنِبُوا۟ ٱلطَّٰغُوتَ",
+      "statementTr": "Tâğuttan uzak durulması emredilir.",
+      "scopeTr": "Tâğutun kapsamı açık; keyfî kişi etiketleme değildir.",
+      "predicate": {
+        "id": "s016_36_avoid",
+        "labelTr": "Tâğuttan uzak durulması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "16:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-36-guided",
+      "verseId": "16:36",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَمِنْهُم مَّنْ هَدَى ٱللَّهُ",
+      "statementTr": "Elçi gönderilenlerden bir kısmına Allah'ın hidayet verdiği bildirilir.",
+      "scopeTr": "Bütün muhataplar için tek sonuç değildir.",
+      "predicate": {
+        "id": "s016_36_guided",
+        "labelTr": "Elçi gönderilenlerden bir kısmına Allah'ın hidayet verdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-36-strayed",
+      "verseId": "16:36",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَمِنْهُم مَّنْ حَقَّتْ عَلَيْهِ ٱلضَّلَٰلَةُ",
+      "statementTr": "Diğer bir kısmı hakkında sapmanın gerçekleştiği bildirilir.",
+      "scopeTr": "İrade ve sorumluluk yorumu açıktır.",
+      "predicate": {
+        "id": "s016_36_strayed",
+        "labelTr": "Diğer bir kısmı hakkında sapmanın gerçekleştiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-36-observe",
+      "verseId": "16:36",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُكَذِّبِينَ",
+      "statementTr": "Yeryüzünde dolaşıp yalanlayanların akıbetini gözlemleme çağrısı yapılır.",
+      "scopeTr": "Her felâkete aynı sebep isnat edilmez.",
+      "predicate": {
+        "id": "s016_36_observe",
+        "labelTr": "Yeryüzünde dolaşıp yalanlayanların akıbetini gözlemleme çağrısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "16:35"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1937/36-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-37-guide",
+      "verseId": "16:37",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "إِن تَحْرِصْ عَلَىٰ هُدَىٰهُمْ فَإِنَّ ٱللَّهَ لَا يَهْدِى مَن يُضِلُّ",
+      "statementTr": "Peygamber onların hidayetini çok istese de Allah'ın saptırdığı kişiye hidayet vermediği bildirilir.",
+      "scopeTr": "Kıraat ve irade açıklamaları açık; insanın nihaî akıbeti tayin edilmez.",
+      "predicate": {
+        "id": "s016_37_guide",
+        "labelTr": "Peygamber onların hidayetini çok istese de Allah'ın saptırdığı kişiye hidayet vermediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:36"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:37",
+          "patternAr": "إِن تَحْرِصْ عَلَىٰ هُدَىٰهُمْ",
+          "labelTr": "Peygamber hidayetlerini çok istese de."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-37-helpers",
+      "verseId": "16:37",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَمَا لَهُم مِّن نَّٰصِرِينَ",
+      "statementTr": "Anılan kişilere yardımcı bulunmadığı bildirilir.",
+      "scopeTr": "Önceki grup ve akıbet bağlamı.",
+      "predicate": {
+        "id": "s016_37_helpers",
+        "labelTr": "Anılan kişilere yardımcı bulunmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:36"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-38-deny",
+      "verseId": "16:38",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لَا يَبْعَثُ ٱللَّهُ مَن يَمُوتُ",
+      "statementTr": "Muhatapların Allah'ın öleni diriltmeyeceğine yemin ettikleri aktarılır.",
+      "scopeTr": "İnkârcıların sözü; ayetin onayladığı yargı değildir.",
+      "predicate": {
+        "id": "s016_38_deny",
+        "labelTr": "Muhatapların Allah'ın öleni diriltmeyeceğine yemin ettikleri aktarılır."
+      },
+      "speaker": {
+        "id": "s016_deniers",
+        "labelTr": "38. ayette yemin edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:37"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-38-promise",
+      "verseId": "16:38",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "بَلَىٰ وَعْدًا عَلَيْهِ حَقًّا",
+      "statementTr": "Diriliş inkârı reddedilerek bunun gerçek bir ilâhî vaat olduğu bildirilir.",
+      "scopeTr": "Diriliş zamanı belirtilmez.",
+      "predicate": {
+        "id": "s016_38_promise",
+        "labelTr": "Diriliş inkârı reddedilerek bunun gerçek bir ilâhî vaat olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:37"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-38-knowledge",
+      "verseId": "16:38",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+      "statementTr": "İnsanların çoğunun bunu bilmediği bildirilir.",
+      "scopeTr": "Çoğunluk kaydı; bütün insanlar değildir.",
+      "predicate": {
+        "id": "s016_38_knowledge",
+        "labelTr": "İnsanların çoğunun bunu bilmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:37"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-39-clarify",
+      "verseId": "16:39",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لِيُبَيِّنَ لَهُمُ ٱلَّذِى يَخْتَلِفُونَ فِيهِ",
+      "statementTr": "Diriliş bağlamında ihtilâf ettikleri konunun onlara açıklanması amaç olarak bildirilir.",
+      "scopeTr": "38 ile bağlı amaç; dünyevî tüm anlaşmazlıkların çözüm garantisi değildir.",
+      "predicate": {
+        "id": "s016_39_clarify",
+        "labelTr": "Diriliş bağlamında ihtilâf ettikleri konunun onlara açıklanması amaç olarak bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:38"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-39-recognize",
+      "verseId": "16:39",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلِيَعْلَمَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّهُمْ كَانُوا۟ كَٰذِبِينَ",
+      "statementTr": "İnkârcıların yalancı olduklarını bilmeleri amaç olarak bildirilir.",
+      "scopeTr": "Diriliş inkârı bağlamı.",
+      "predicate": {
+        "id": "s016_39_recognize",
+        "labelTr": "İnkârcıların yalancı olduklarını bilmeleri amaç olarak bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:38"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-40-will",
+      "verseId": "16:40",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "إِنَّمَا قَوْلُنَا لِشَىْءٍ إِذَآ أَرَدْنَٰهُ أَن نَّقُولَ لَهُۥ كُن فَيَكُونُ",
+      "statementTr": "Allah bir şeyi dilediğinde ol demesi ve onun olması bildirilir.",
+      "scopeTr": "İlâhî kudret ifadesi fiziksel zaman ölçüsü değildir.",
+      "predicate": {
+        "id": "s016_40_will",
+        "labelTr": "Allah bir şeyi dilediğinde ol demesi ve onun olması bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:39"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1941/40-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:40",
+          "patternAr": "إِذَآ أَرَدْنَٰهُ",
+          "labelTr": "Bir şeyi dilediğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-41-settle",
+      "verseId": "16:41",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَٱلَّذِينَ هَاجَرُوا۟ فِى ٱللَّهِ مِنۢ بَعْدِ مَا ظُلِمُوا۟ لَنُبَوِّئَنَّهُمْ فِى ٱلدُّنْيَا حَسَنَةً",
+      "statementTr": "Zulümden sonra Allah uğrunda hicret edenlere dünyada güzel yerleştirme vaat edilir.",
+      "scopeTr": "Habeşistan/Medine ve güzellik yorumu açık; her göç için maddî başarı garantisi değil.",
+      "predicate": {
+        "id": "s016_41_settle",
+        "labelTr": "Zulümden sonra Allah uğrunda hicret edenlere dünyada güzel yerleştirme vaat edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:40"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1942/41-42-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:41",
+          "patternAr": "هَاجَرُوا۟ فِى ٱللَّهِ مِنۢ بَعْدِ مَا ظُلِمُوا۟",
+          "labelTr": "Zulümden sonra Allah uğrunda hicret edenler."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-41-reward",
+      "verseId": "16:41",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَأَجْرُ ٱلْـَٔاخِرَةِ أَكْبَرُ",
+      "statementTr": "Âhiret ecrinin daha büyük olduğu bildirilir.",
+      "scopeTr": "Önceki hicret bağlamı; büyüklük salt nicelik değildir.",
+      "predicate": {
+        "id": "s016_41_reward",
+        "labelTr": "Âhiret ecrinin daha büyük olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:40"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1942/41-42-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-41-wish",
+      "verseId": "16:41",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لَوْ كَانُوا۟ يَعْلَمُونَ",
+      "statementTr": "Bilmiş olmalarına ilişkin temenni ifadesi gelir.",
+      "scopeTr": "Zamir için müminler ve inkârcılar yorumları açık.",
+      "predicate": {
+        "id": "s016_41_wish",
+        "labelTr": "Bilmiş olmalarına ilişkin temenni ifadesi gelir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:40"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1942/41-42-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-42-patience",
+      "verseId": "16:42",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "ٱلَّذِينَ صَبَرُوا۟",
+      "statementTr": "Önceki hicret edenler sabredenler olarak nitelenir.",
+      "scopeTr": "Zulmün sürmesine izin emri değildir.",
+      "predicate": {
+        "id": "s016_42_patience",
+        "labelTr": "Önceki hicret edenler sabredenler olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:41"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1942/41-42-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-42-trust",
+      "verseId": "16:42",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+      "statementTr": "Önceki grup Rabbine tevekkül edenler olarak nitelenir.",
+      "scopeTr": "Tevekkül eylemsizlik değildir.",
+      "predicate": {
+        "id": "s016_42_trust",
+        "labelTr": "Önceki grup Rabbine tevekkül edenler olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:41"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1942/41-42-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-43-human",
+      "verseId": "16:43",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ",
+      "statementTr": "Önceki gönderilenlerin kendilerine vahyedilen erkekler olduğu hasr ile bildirilir.",
+      "scopeTr": "Beşer elçiye itiraz bağlamı; nübüvvet tartışmasının tümü çözülmez.",
+      "predicate": {
+        "id": "s016_43_human",
+        "labelTr": "Önceki gönderilenlerin kendilerine vahyedilen erkekler olduğu hasr ile bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:42"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1944/43-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-43-ask",
+      "verseId": "16:43",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+      "statementTr": "Muhataplar bilmiyorlarsa zikir ehline sormaya çağrılır.",
+      "scopeTr": "Önceki elçiler hakkındaki bilgi bağlamı; sorgusuz uyma emri değil.",
+      "predicate": {
+        "id": "s016_43_ask",
+        "labelTr": "Muhataplar bilmiyorlarsa zikir ehline sormaya çağrılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "contextVerseIds": [
+        "16:42"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1944/43-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:43",
+          "patternAr": "إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "labelTr": "Bilmiyorlarsa."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-44-proofs",
+      "verseId": "16:44",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "بِٱلْبَيِّنَٰتِ وَٱلزُّبُرِ",
+      "statementTr": "Önceki elçilerin açık deliller ve yazılı kutsal metinlerle gönderilişi belirtilir.",
+      "scopeTr": "43 ile cümle bağı; her elçiye ayrı yeni kitap verildiği çıkarılmaz.",
+      "predicate": {
+        "id": "s016_44_proofs",
+        "labelTr": "Önceki elçilerin açık deliller ve yazılı kutsal metinlerle gönderilişi belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1945/44-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-44-explain",
+      "verseId": "16:44",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَأَنزَلْنَآ إِلَيْكَ ٱلذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
+      "statementTr": "Peygambere zikir indirilmesinin amacı insanlara indirileni açıklamasıdır.",
+      "scopeTr": "Her sonraki yorum aynı yetkiye sahip değildir.",
+      "predicate": {
+        "id": "s016_44_explain",
+        "labelTr": "Peygambere zikir indirilmesinin amacı insanlara indirileni açıklamasıdır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1945/44-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "16:44",
+          "patternAr": "لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ",
+          "labelTr": "İnsanlara indirileni açıklaması."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s016-44-reflect",
+      "verseId": "16:44",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَعَلَّهُمْ يَتَفَكَّرُونَ",
+      "statementTr": "İnsanların düşünmeleri umulur.",
+      "scopeTr": "Amaç düşünmenin gerçekleştiğini bildirmez.",
+      "predicate": {
+        "id": "s016_44_reflect",
+        "labelTr": "İnsanların düşünmeleri umulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:43"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1945/44-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-45-earth",
+      "verseId": "16:45",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَفَأَمِنَ ٱلَّذِينَ مَكَرُوا۟ ٱلسَّيِّـَٔاتِ أَن يَخْسِفَ ٱللَّهُ بِهِمُ ٱلْأَرْضَ",
+      "statementTr": "Kötü düzen kuranların yerin kendilerini yutmasından emin olmaları sorgulanır.",
+      "scopeTr": "Uyarı seçeneği; gerçekleşmiş olay değildir.",
+      "predicate": {
+        "id": "s016_45_earth",
+        "labelTr": "Kötü düzen kuranların yerin kendilerini yutmasından emin olmaları sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:44"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-45-unexpected",
+      "verseId": "16:45",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَوْ يَأْتِيَهُمُ ٱلْعَذَابُ مِنْ حَيْثُ لَا يَشْعُرُونَ",
+      "statementTr": "Fark etmedikleri yönden azap gelmesi başka bir uyarı seçeneğidir.",
+      "scopeTr": "45–47 seçeneklerinden biri; tarih verilmez.",
+      "predicate": {
+        "id": "s016_45_unexpected",
+        "labelTr": "Fark etmedikleri yönden azap gelmesi başka bir uyarı seçeneğidir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:44"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-46-seize",
+      "verseId": "16:46",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَوْ يَأْخُذَهُمْ فِى تَقَلُّبِهِمْ",
+      "statementTr": "Dolaşıp işlerini sürdürürken yakalanmaları başka bir seçenek olarak belirtilir.",
+      "scopeTr": "Önceki sorgulama cümlesi devam eder.",
+      "predicate": {
+        "id": "s016_46_seize",
+        "labelTr": "Dolaşıp işlerini sürdürürken yakalanmaları başka bir seçenek olarak belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:45"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-46-cannot",
+      "verseId": "16:46",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَمَا هُم بِمُعْجِزِينَ",
+      "statementTr": "Anılan kişilerin Allah'ı âciz bırakamayacakları bildirilir.",
+      "scopeTr": "İlâhî kudret bağlamı.",
+      "predicate": {
+        "id": "s016_46_cannot",
+        "labelTr": "Anılan kişilerin Allah'ı âciz bırakamayacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:45"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-47-fear",
+      "verseId": "16:47",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَوْ يَأْخُذَهُمْ عَلَىٰ تَخَوُّفٍ",
+      "statementTr": "Korku veya eksilterek yakalama anlamlarıyla açıklanan tehavvuf başka bir seçenek olarak geçer.",
+      "scopeTr": "Sözlük ve tefsir ayrımı açık.",
+      "predicate": {
+        "id": "s016_47_fear",
+        "labelTr": "Korku veya eksilterek yakalama anlamlarıyla açıklanan tehavvuf başka bir seçenek olarak geçer."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-47-mercy",
+      "verseId": "16:47",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَإِنَّ رَبَّكُمْ لَرَءُوفٌ رَّحِيمٌ",
+      "statementTr": "Rabbin şefkatli ve merhametli olduğu bildirilir.",
+      "scopeTr": "Önceki uyarı ile okunur; azabın kesin iptali değil.",
+      "predicate": {
+        "id": "s016_47_mercy",
+        "labelTr": "Rabbin şefkatli ve merhametli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:46"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1946/45-47-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-48-shadows",
+      "verseId": "16:48",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "يَتَفَيَّؤُا۟ ظِلَٰلُهُۥ عَنِ ٱلْيَمِينِ وَٱلشَّمَآئِلِ سُجَّدًا لِّلَّهِ وَهُمْ دَٰخِرُونَ",
+      "statementTr": "Yaratılmışların gölgelerinin yön değiştirerek Allah'a secde ve boyun eğmesi tasvir edilir.",
+      "scopeTr": "Secdenin mahiyeti açık; ritüel secde ile özdeşleştirilmez.",
+      "predicate": {
+        "id": "s016_48_shadows",
+        "labelTr": "Yaratılmışların gölgelerinin yön değiştirerek Allah'a secde ve boyun eğmesi tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:47"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-49-creation",
+      "verseId": "16:49",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلِلَّهِ يَسْجُدُ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ مِن دَآبَّةٍ وَٱلْمَلَٰٓئِكَةُ",
+      "statementTr": "Göklerde ve yerdeki canlıların ve meleklerin Allah'a secde ettiği bildirilir.",
+      "scopeTr": "Secdenin farklı varlıklardaki mahiyeti açık.",
+      "predicate": {
+        "id": "s016_49_creation",
+        "labelTr": "Göklerde ve yerdeki canlıların ve meleklerin Allah'a secde ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:48"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-49-humility",
+      "verseId": "16:49",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَهُمْ لَا يَسْتَكْبِرُونَ",
+      "statementTr": "Büyüklük taslamadıkları bildirilir.",
+      "scopeTr": "Zamirin kapsamı, özellikle melekler bağlantısı açık.",
+      "predicate": {
+        "id": "s016_49_humility",
+        "labelTr": "Büyüklük taslamadıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:48"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-50-fear",
+      "verseId": "16:50",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "يَخَافُونَ رَبَّهُم مِّن فَوْقِهِمْ",
+      "statementTr": "Önceki bağlamda üzerlerindeki Rablerinden korktukları bildirilir.",
+      "scopeTr": "Melekler bağlamı; fevk ifadesinden fiziksel konum teorisi türetilmez.",
+      "predicate": {
+        "id": "s016_50_fear",
+        "labelTr": "Önceki bağlamda üzerlerindeki Rablerinden korktukları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-50-obey",
+      "verseId": "16:50",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَيَفْعَلُونَ مَا يُؤْمَرُونَ",
+      "statementTr": "Kendilerine emredileni yaptıkları bildirilir.",
+      "scopeTr": "Önceki zamirin göndergesi korunur.",
+      "predicate": {
+        "id": "s016_50_obey",
+        "labelTr": "Kendilerine emredileni yaptıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:49"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-51-no-two",
+      "verseId": "16:51",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لَا تَتَّخِذُوٓا۟ إِلَٰهَيْنِ ٱثْنَيْنِ",
+      "statementTr": "Allah iki ilâh edinilmesini yasaklar.",
+      "scopeTr": "İki ifadesi ikiden fazlasına izin değildir.",
+      "predicate": {
+        "id": "s016_51_no_two",
+        "labelTr": "Allah iki ilâh edinilmesini yasaklar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "16:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-51-one",
+      "verseId": "16:51",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "إِنَّمَا هُوَ إِلَٰهٌ وَٰحِدٌ",
+      "statementTr": "Allah'ın tek ilâh olduğu hasr ile bildirilir.",
+      "scopeTr": "Tevhid yargısı.",
+      "predicate": {
+        "id": "s016_51_one",
+        "labelTr": "Allah'ın tek ilâh olduğu hasr ile bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-51-revere",
+      "verseId": "16:51",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَإِيَّٰىَ فَٱرْهَبُونِ",
+      "statementTr": "Allah yalnız kendisinden korkup sakınmaya çağırır.",
+      "scopeTr": "İbadet ve ilâhî saygı bağlamı.",
+      "predicate": {
+        "id": "s016_51_revere",
+        "labelTr": "Allah yalnız kendisinden korkup sakınmaya çağırır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "16:50"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-52-belongs",
+      "verseId": "16:52",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "statementTr": "Göklerde ve yerde olanların Allah'a ait olduğu bildirilir.",
+      "scopeTr": "İlâhî mülkiyet bildirimi.",
+      "predicate": {
+        "id": "s016_52_belongs",
+        "labelTr": "Göklerde ve yerde olanların Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-52-religion",
+      "verseId": "16:52",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَهُ ٱلدِّينُ وَاصِبًا",
+      "statementTr": "Dinin/itaatin sürekli olarak Allah'a ait olduğu bildirilir.",
+      "scopeTr": "Vâsıb ve din kelimelerinin yorum ayrımı açık.",
+      "predicate": {
+        "id": "s016_52_religion",
+        "labelTr": "Dinin/itaatin sürekli olarak Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-52-revere",
+      "verseId": "16:52",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَفَغَيْرَ ٱللَّهِ تَتَّقُونَ",
+      "statementTr": "Allah'tan başkasına yönelik takvâ soru ile reddedilir.",
+      "scopeTr": "Olağan sakınma ile ibadet karıştırılmaz.",
+      "predicate": {
+        "id": "s016_52_revere",
+        "labelTr": "Allah'tan başkasına yönelik takvâ soru ile reddedilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:51"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-53-blessing",
+      "verseId": "16:53",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَمَا بِكُم مِّن نِّعْمَةٍ فَمِنَ ٱللَّهِ",
+      "statementTr": "Muhatapların sahip olduğu her nimetin Allah'tan olduğu bildirilir.",
+      "scopeTr": "İnsan emeği ve aracı sebepler reddedilmez.",
+      "predicate": {
+        "id": "s016_53_blessing",
+        "labelTr": "Muhatapların sahip olduğu her nimetin Allah'tan olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:52"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-53-call",
+      "verseId": "16:53",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "ثُمَّ إِذَا مَسَّكُمُ ٱلضُّرُّ فَإِلَيْهِ تَجْـَٔرُونَ",
+      "statementTr": "Sıkıntı dokunduğunda muhatapların Allah'a yalvardıkları bildirilir.",
+      "scopeTr": "Her kişinin bütün davranışları hakkında hüküm değil.",
+      "predicate": {
+        "id": "s016_53_call",
+        "labelTr": "Sıkıntı dokunduğunda muhatapların Allah'a yalvardıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:52"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:53",
+          "patternAr": "إِذَا مَسَّكُمُ ٱلضُّرُّ",
+          "labelTr": "Sıkıntı dokunduğunda."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-54-associate",
+      "verseId": "16:54",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "ثُمَّ إِذَا كَشَفَ ٱلضُّرَّ عَنكُمْ إِذَا فَرِيقٌ مِّنكُم بِرَبِّهِمْ يُشْرِكُونَ",
+      "statementTr": "Sıkıntı giderildiğinde muhatapların bir kısmının Rablerine ortak koştuğu bildirilir.",
+      "scopeTr": "Bir grup kaydı korunur.",
+      "predicate": {
+        "id": "s016_54_associate",
+        "labelTr": "Sıkıntı giderildiğinde muhatapların bir kısmının Rablerine ortak koştuğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:53"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:54",
+          "patternAr": "إِذَا كَشَفَ ٱلضُّرَّ عَنكُمْ",
+          "labelTr": "Sıkıntı kaldırıldığında."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-55-ingrate",
+      "verseId": "16:55",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لِيَكْفُرُوا۟ بِمَآ ءَاتَيْنَٰهُمْ",
+      "statementTr": "Önceki davranış verilen nimete nankörlük ile ilişkilendirilir.",
+      "scopeTr": "Lâmın amaç/sonuç yorumu açık; kesin iç niyet atfedilmez.",
+      "predicate": {
+        "id": "s016_55_ingrate",
+        "labelTr": "Önceki davranış verilen nimete nankörlük ile ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:54"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-55-warning",
+      "verseId": "16:55",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَتَمَتَّعُوا۟ فَسَوْفَ تَعْلَمُونَ",
+      "statementTr": "Geçici yararlanma ve sonra bilecek olma uyarısı yapılır.",
+      "scopeTr": "Tehdit bağlamı, davranışa izin değildir.",
+      "predicate": {
+        "id": "s016_55_warning",
+        "labelTr": "Geçici yararlanma ve sonra bilecek olma uyarısı yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:54"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-56-share",
+      "verseId": "16:56",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَيَجْعَلُونَ لِمَا لَا يَعْلَمُونَ نَصِيبًا مِّمَّا رَزَقْنَٰهُمْ",
+      "statementTr": "Anılan kişiler verilen rızıktan bilgi sahibi olmadıkları varlıklara pay ayırırlar.",
+      "scopeTr": "Put ve gönderge açıklaması açık.",
+      "predicate": {
+        "id": "s016_56_share",
+        "labelTr": "Anılan kişiler verilen rızıktan bilgi sahibi olmadıkları varlıklara pay ayırırlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:55"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-56-question",
+      "verseId": "16:56",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "تَٱللَّهِ لَتُسْـَٔلُنَّ عَمَّا كُنتُمْ تَفْتَرُونَ",
+      "statementTr": "Uydurduklarından sorgulanacakları yeminle vurgulanır.",
+      "scopeTr": "Önceki isnat ve iftiralarla sınırlı.",
+      "predicate": {
+        "id": "s016_56_question",
+        "labelTr": "Uydurduklarından sorgulanacakları yeminle vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:55"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-57-attribute",
+      "verseId": "16:57",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَيَجْعَلُونَ لِلَّهِ ٱلْبَنَٰتِ",
+      "statementTr": "Anılan kişiler kızları Allah'a isnat ederler.",
+      "scopeTr": "Eleştirilen müşrik inancı; ilâhî gerçeklik bildirimi değil.",
+      "predicate": {
+        "id": "s016_57_attribute",
+        "labelTr": "Anılan kişiler kızları Allah'a isnat ederler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1958/57-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-57-transcend",
+      "verseId": "16:57",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "سُبْحَٰنَهُۥ",
+      "statementTr": "Allah'ın bu isnattan münezzeh olduğu bildirilir.",
+      "scopeTr": "Önceki çocuk isnadını reddeder.",
+      "predicate": {
+        "id": "s016_57_transcend",
+        "labelTr": "Allah'ın bu isnattan münezzeh olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1958/57-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-57-prefer",
+      "verseId": "16:57",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَهُم مَّا يَشْتَهُونَ",
+      "statementTr": "Anılan kişilerin kendileri için arzuladıklarını ayırdıkları bildirilir.",
+      "scopeTr": "Erkek çocuk tercihi bağlamı; cinsiyet değer farkı onaylanmaz.",
+      "predicate": {
+        "id": "s016_57_prefer",
+        "labelTr": "Anılan kişilerin kendileri için arzuladıklarını ayırdıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:56"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1958/57-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-58-reaction",
+      "verseId": "16:58",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَإِذَا بُشِّرَ أَحَدُهُم بِٱلْأُنثَىٰ ظَلَّ وَجْهُهُۥ مُسْوَدًّا وَهُوَ كَظِيمٌ",
+      "statementTr": "Onlardan birine kız çocuğu müjdelendiğinde öfke ve yüz kararmasıyla tepkisi tasvir edilir.",
+      "scopeTr": "Eleştirilen tarihî tutum; kızın değerini azaltmaz.",
+      "predicate": {
+        "id": "s016_58_reaction",
+        "labelTr": "Onlardan birine kız çocuğu müjdelendiğinde öfke ve yüz kararmasıyla tepkisi tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:57"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1959/58-59-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:58",
+          "patternAr": "إِذَا بُشِّرَ أَحَدُهُم بِٱلْأُنثَىٰ",
+          "labelTr": "Onlardan birine kız müjdelendiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-59-hide",
+      "verseId": "16:59",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "يَتَوَٰرَىٰ مِنَ ٱلْقَوْمِ مِن سُوٓءِ مَا بُشِّرَ بِهِۦٓ",
+      "statementTr": "Kendi kötü algısı nedeniyle kişinin toplumdan gizlenmesi tasvir edilir.",
+      "scopeTr": "Müjdenin kendisi kötülenmez.",
+      "predicate": {
+        "id": "s016_59_hide",
+        "labelTr": "Kendi kötü algısı nedeniyle kişinin toplumdan gizlenmesi tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:58"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1959/58-59-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-59-options",
+      "verseId": "16:59",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَيُمْسِكُهُۥ عَلَىٰ هُونٍ أَمْ يَدُسُّهُۥ فِى ٱلتُّرَابِ",
+      "statementTr": "Kız çocuğunu aşağılanma içinde tutma veya toprağa gömme seçenekleri kişinin ikilemi olarak aktarılır.",
+      "scopeTr": "Eleştiri konusu tutum; hiçbir zarar emri veya izni değildir.",
+      "predicate": {
+        "id": "s016_59_options",
+        "labelTr": "Kız çocuğunu aşağılanma içinde tutma veya toprağa gömme seçenekleri kişinin ikilemi olarak aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:58"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1959/58-59-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-59-condemn",
+      "verseId": "16:59",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "أَلَا سَآءَ مَا يَحْكُمُونَ",
+      "statementTr": "Bu kişilerin yargılarının kötü olduğu vurgulanır.",
+      "scopeTr": "58–59 tutumunun ilâhî eleştirisi.",
+      "predicate": {
+        "id": "s016_59_condemn",
+        "labelTr": "Bu kişilerin yargılarının kötü olduğu vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:58"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1959/58-59-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-60-bad",
+      "verseId": "16:60",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لِلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ مَثَلُ ٱلسَّوْءِ",
+      "statementTr": "Âhirete inanmayanlara kötü niteleme nispet edilir.",
+      "scopeTr": "Önceki isnat bağlamı; keyfî kişisel hüküm değil.",
+      "predicate": {
+        "id": "s016_60_bad",
+        "labelTr": "Âhirete inanmayanlara kötü niteleme nispet edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:59"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-60-highest",
+      "verseId": "16:60",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلِلَّهِ ٱلْمَثَلُ ٱلْأَعْلَىٰ",
+      "statementTr": "En yüce nitelemenin Allah'a ait olduğu bildirilir.",
+      "scopeTr": "Mesel kavramının tefsirî sınırı açık.",
+      "predicate": {
+        "id": "s016_60_highest",
+        "labelTr": "En yüce nitelemenin Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:59"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-60-attributes",
+      "verseId": "16:60",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+      "statementTr": "Allah güçlü ve hikmet sahibi olarak nitelenir.",
+      "scopeTr": "Önceki tevhid vurgusu.",
+      "predicate": {
+        "id": "s016_60_attributes",
+        "labelTr": "Allah güçlü ve hikmet sahibi olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:59"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-61-counterfactual",
+      "verseId": "16:61",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَوْ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِظُلْمِهِم مَّا تَرَكَ عَلَيْهَا مِن دَآبَّةٍ",
+      "statementTr": "Allah insanları zulümlerinden dolayı hemen sorumlu tutup cezalandırsaydı yeryüzünde canlı bırakmayacağı bildirilir.",
+      "scopeTr": "Karşıolgusal ifade; hayvanların dinî sorumluluğu çıkarılmaz.",
+      "predicate": {
+        "id": "s016_61_counterfactual",
+        "labelTr": "Allah insanları zulümlerinden dolayı hemen sorumlu tutup cezalandırsaydı yeryüzünde canlı bırakmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1962/61-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:61",
+          "patternAr": "وَلَوْ يُؤَاخِذُ ٱللَّهُ ٱلنَّاسَ بِظُلْمِهِم",
+          "labelTr": "Allah insanları zulümlerinden dolayı sorumlu tutsaydı."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-61-delay",
+      "verseId": "16:61",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account",
+        "s014-b-word-prayer-account"
+      ],
+      "patternAr": "وَلَٰكِن يُؤَخِّرُهُمْ إِلَىٰٓ أَجَلٍ مُّسَمًّى",
+      "statementTr": "İnsanlara belirlenmiş süreye kadar mühlet verildiği bildirilir.",
+      "scopeTr": "Mühlet zulme onay değildir.",
+      "predicate": {
+        "id": "s016_61_delay",
+        "labelTr": "İnsanlara belirlenmiş süreye kadar mühlet verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1962/61-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-61-deadline",
+      "verseId": "16:61",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَـْٔخِرُونَ سَاعَةً وَلَا يَسْتَقْدِمُونَ",
+      "statementTr": "Süreleri gelince ne geciktirebilecekleri ne öne alabilecekleri bildirilir.",
+      "scopeTr": "Ecelin topluluk ve kişi kapsamı açık; tıbbî müdahalenin reddi değildir.",
+      "predicate": {
+        "id": "s016_61_deadline",
+        "labelTr": "Süreleri gelince ne geciktirebilecekleri ne öne alabilecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "16:60"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1962/61-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "16:61",
+          "patternAr": "فَإِذَا جَآءَ أَجَلُهُمْ",
+          "labelTr": "Süreleri geldiğinde."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-62-ascribe",
+      "verseId": "16:62",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَيَجْعَلُونَ لِلَّهِ مَا يَكْرَهُونَ",
+      "statementTr": "Hoşlanmadıklarını Allah'a isnat ettikleri bildirilir.",
+      "scopeTr": "57–59 bağlamındaki ayrımcılık eleştirisi.",
+      "predicate": {
+        "id": "s016_62_ascribe",
+        "labelTr": "Hoşlanmadıklarını Allah'a isnat ettikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1963/62-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-62-lie",
+      "verseId": "16:62",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَتَصِفُ أَلْسِنَتُهُمُ ٱلْكَذِبَ أَنَّ لَهُمُ ٱلْحُسْنَىٰ",
+      "statementTr": "En güzel sonucun kendilerine ait olacağı şeklindeki sözleri yalan olarak nitelenir.",
+      "scopeTr": "Hüsnâ yorumu açık; iddia doğrulanmaz.",
+      "predicate": {
+        "id": "s016_62_lie",
+        "labelTr": "En güzel sonucun kendilerine ait olacağı şeklindeki sözleri yalan olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1963/62-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-62-fire",
+      "verseId": "16:62",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "لَا جَرَمَ أَنَّ لَهُمُ ٱلنَّارَ وَأَنَّهُم مُّفْرَطُونَ",
+      "statementTr": "Anılan kişilerin ateşle karşılaşacağı ve müfretûn nitelemesiyle anıldığı bildirilir.",
+      "scopeTr": "Müfretûn için kıraat ve sözlük ayrımları açık.",
+      "predicate": {
+        "id": "s016_62_fire",
+        "labelTr": "Anılan kişilerin ateşle karşılaşacağı ve müfretûn nitelemesiyle anıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:61"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1963/62-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-63-send",
+      "verseId": "16:63",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "تَٱللَّهِ لَقَدْ أَرْسَلْنَآ إِلَىٰٓ أُمَمٍ مِّن قَبْلِكَ",
+      "statementTr": "Peygamberden önceki ümmetlere de elçiler gönderildiği yeminle vurgulanır.",
+      "scopeTr": "Önceki gönderim anlatısı.",
+      "predicate": {
+        "id": "s016_63_send",
+        "labelTr": "Peygamberden önceki ümmetlere de elçiler gönderildiği yeminle vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-63-adorn",
+      "verseId": "16:63",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَزَيَّنَ لَهُمُ ٱلشَّيْطَٰنُ أَعْمَٰلَهُمْ",
+      "statementTr": "Şeytanın önceki topluluklara amellerini süslü gösterdiği bildirilir.",
+      "scopeTr": "İnsan sorumluluğunu kaldıran zorlayıcı güç iddiası değil.",
+      "predicate": {
+        "id": "s016_63_adorn",
+        "labelTr": "Şeytanın önceki topluluklara amellerini süslü gösterdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-63-ally",
+      "verseId": "16:63",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "فَهُوَ وَلِيُّهُمُ ٱلْيَوْمَ",
+      "statementTr": "Şeytanın onların bugün velisi olduğu bildirilir.",
+      "scopeTr": "Onlar ve bugün ifadelerinin bağlamı açık.",
+      "predicate": {
+        "id": "s016_63_ally",
+        "labelTr": "Şeytanın onların bugün velisi olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-63-pain",
+      "verseId": "16:63",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "statementTr": "Anılan kişiler için acı azap bildirimi yapılır.",
+      "scopeTr": "Önceki grup bağlamı.",
+      "predicate": {
+        "id": "s016_63_pain",
+        "labelTr": "Anılan kişiler için acı azap bildirimi yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:62"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s016-64-clarify",
+      "verseId": "16:64",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَمَآ أَنزَلْنَا عَلَيْكَ ٱلْكِتَٰبَ إِلَّا لِتُبَيِّنَ لَهُمُ ٱلَّذِى ٱخْتَلَفُوا۟ فِيهِ",
+      "statementTr": "Kitabın indirilmesinde ihtilâf ettikleri konunun peygamberce açıklanması vurgulanır.",
+      "scopeTr": "Hasr bağlamsal; diğer amaçlar yok sayılmaz.",
+      "predicate": {
+        "id": "s016_64_clarify",
+        "labelTr": "Kitabın indirilmesinde ihtilâf ettikleri konunun peygamberce açıklanması vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1965/64-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "16:64",
+          "patternAr": "لِتُبَيِّنَ لَهُمُ ٱلَّذِى ٱخْتَلَفُوا۟ فِيهِ",
+          "labelTr": "İhtilâf konusunu onlara açıklaması."
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s016-64-guidance",
+      "verseId": "16:64",
+      "familyIds": [
+        "s016-b-message-account",
+        "s016-a-creation-revelation-account"
+      ],
+      "patternAr": "وَهُدًى وَرَحْمَةً لِّقَوْمٍ يُؤْمِنُونَ",
+      "statementTr": "Kitap iman eden topluluğa hidayet ve rahmet olarak belirtilir.",
+      "scopeTr": "Fiilî yararlanma kaydı; kitabın başka insanlara okunmasını dışlamaz.",
+      "predicate": {
+        "id": "s016_64_guidance",
+        "labelTr": "Kitap iman eden topluluğa hidayet ve rahmet olarak belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "16:63"
+      ],
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1965/64-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s016-b-r-1",
+      "from": "s016-35-excuse",
+      "to": "s016-36-worship",
+      "type": "contrasted_with",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Şirk mazereti tevhid emriyle karşılaştırılır.",
+      "contributionTr": "Muhatabın iddiası ile tebliğin emri ayrılır.",
+      "differenceTr": "35 karşıolgusal mazeret; 36 emir.",
+      "scopeTr": "İlâhî irade şirk izni gibi okunmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-2",
+      "from": "s016-35-delivery",
+      "to": "s016-44-explain",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Açık tebliğ, indirilenin açıklanmasıyla okunur.",
+      "contributionTr": "Tebliğ ve açıklama görevi yan yana görülür.",
+      "differenceTr": "35 hasr sorusu; 44 açıklama amacı.",
+      "scopeTr": "Açıklama görevi dışlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-3",
+      "from": "s016-36-send",
+      "to": "s016-63-send",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Her ümmete elçi gönderimi önceki ümmetlere gönderimle okunur.",
+      "contributionTr": "Genel gönderim ve önceki topluluk vurgusu ayrılır.",
+      "differenceTr": "36 her ümmet; 63 önceki ümmetler.",
+      "scopeTr": "Tarihî elçi adları çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-4",
+      "from": "s016-36-guided",
+      "to": "s016-37-guide",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Bazı muhatapların hidayeti peygamberin hidayeti arzulamasıyla okunur.",
+      "contributionTr": "Elçinin isteği ve ilâhî hidayet ayrılır.",
+      "differenceTr": "36 grup bildirimi; 37 şartlı hitap.",
+      "scopeTr": "Kişisel nihaî akıbet tayin edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-5",
+      "from": "s016-38-promise",
+      "to": "s016-39-clarify",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Diriliş vaadi ihtilâfın açıklanması amacıyla okunur.",
+      "contributionTr": "Olay ve açıklama amacı ayrılır.",
+      "differenceTr": "38 vaat; 39 amaç.",
+      "scopeTr": "Dünya ihtilâfları için garanti değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-6",
+      "from": "s016-38-promise",
+      "to": "s016-40-will",
+      "type": "supported_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Diriliş vaadi ilâhî dilemenin gerçekleşmesiyle desteklenir.",
+      "contributionTr": "Diriliş imkânının kudret dayanağı görünür.",
+      "differenceTr": "38 belirli vaat; 40 genel kudret.",
+      "scopeTr": "Fiziksel mekanizma çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-7",
+      "from": "s016-41-settle",
+      "to": "s016-42-patience",
+      "type": "specified_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Hicret edenler sabır niteliğiyle ayrıntılanır.",
+      "contributionTr": "Vaat grubunun niteliği belirginleşir.",
+      "differenceTr": "41 zulüm sonrası hicret; 42 sabır.",
+      "scopeTr": "Sabır tek başına yeter şart değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-8",
+      "from": "s016-41-settle",
+      "to": "s016-42-trust",
+      "type": "specified_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Hicret edenler tevekkül niteliğiyle ayrıntılanır.",
+      "contributionTr": "Vaat grubunun manevi niteliği görünür.",
+      "differenceTr": "41 hicret; 42 tevekkül.",
+      "scopeTr": "Her tevekkül eden için aynı dünyevî sonuç çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-9",
+      "from": "s016-43-human",
+      "to": "s016-44-proofs",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Vahiy alan beşer elçiler deliller ve metinlerle gönderim kaydıyla okunur.",
+      "contributionTr": "Elçinin niteliği ve gönderimin dayanakları ayrılır.",
+      "differenceTr": "43 elçiler; 44 deliller ve metinler.",
+      "scopeTr": "Her elçiye ayrı yeni kitap çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-10",
+      "from": "s016-44-explain",
+      "to": "s016-64-clarify",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "İndirilenin açıklanması ihtilâfın açıklanmasıyla okunur.",
+      "contributionTr": "Genel açıklama ve ihtilâf bağlamı ayrılır.",
+      "differenceTr": "44 indirilen; 64 ihtilâf konusu.",
+      "scopeTr": "Kapsamlar tam özdeş değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-11",
+      "from": "s016-46-cannot",
+      "to": "s016-47-mercy",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Kudreti engelleyememe merhamet bildirimiyle okunur.",
+      "contributionTr": "Kudret ve mühlet bağlamındaki merhamet ayrılır.",
+      "differenceTr": "46 aciz bırakma reddi; 47 sıfat.",
+      "scopeTr": "Merhamet kesin cezasızlık değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-12",
+      "from": "s016-48-shadows",
+      "to": "s016-49-creation",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Gölgelerin secde tasviri geniş yaratılmışlar bildirimiyle okunur.",
+      "contributionTr": "Somut tasvir ve geniş varlık kapsamı ayrılır.",
+      "differenceTr": "48 gölgeler; 49 canlılar ve melekler.",
+      "scopeTr": "Secde biçimleri fiziksel olarak eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-13",
+      "from": "s016-49-humility",
+      "to": "s016-50-obey",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Büyüklük taslamama emredileni yapma ile okunur.",
+      "contributionTr": "Tutum ve itaat fiili ayrılır.",
+      "differenceTr": "49 olumsuz niteleme; 50 fiil.",
+      "scopeTr": "Zamir kapsamı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-14",
+      "from": "s016-51-revere",
+      "to": "s016-52-revere",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Allah'a yönelen korku emri başkasına takvâyı sorgulayan hitapla okunur.",
+      "contributionTr": "Emir ve retorik soru ayrılır.",
+      "differenceTr": "51 emir; 52 soru.",
+      "scopeTr": "Olağan insanî korku yasaklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-15",
+      "from": "s016-53-call",
+      "to": "s016-54-associate",
+      "type": "contrasted_with",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Sıkıntıda yalvarma, sıkıntı kalkınca bir grubun şirk davranışıyla karşılaştırılır.",
+      "contributionTr": "İki zaman ve tutum ayrılır.",
+      "differenceTr": "53 sıkıntı; 54 kaldırılma ve bir grup.",
+      "scopeTr": "Bütün muhataplar aynı tutumda değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-16",
+      "from": "s016-57-prefer",
+      "to": "s016-58-reaction",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Kendine arzuladığını ayırma, kız çocuğu haberine olumsuz tepkiyle okunur.",
+      "contributionTr": "Cinsiyet ayrımının tutarsızlığı görünür.",
+      "differenceTr": "57 tercih; 58 tepki.",
+      "scopeTr": "Eleştirilen tutum onaylanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-17",
+      "from": "s016-58-reaction",
+      "to": "s016-59-condemn",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Kız haberine tepki kötü yargı eleştirisiyle okunur.",
+      "contributionTr": "Davranış ile ilâhî değerlendirme ayrılır.",
+      "differenceTr": "58 tasvir; 59 değerlendirme.",
+      "scopeTr": "Çocuğun değeri hakkında olumsuz hüküm değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-18",
+      "from": "s016-57-attribute",
+      "to": "s016-62-ascribe",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Allah'a kız isnadı hoşlanmadıklarını Allah'a nispet etme eleştirisiyle okunur.",
+      "contributionTr": "İsnat ve ayrımcılık bağlamı belirginleşir.",
+      "differenceTr": "57 kız isnadı; 62 hoşlanılmayanın isnadı.",
+      "scopeTr": "İsnat gerçek olarak onaylanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-19",
+      "from": "s016-47-mercy",
+      "to": "s016-61-delay",
+      "type": "complemented_by",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Merhamet bildirimi zulme rağmen verilen mühletle okunur.",
+      "contributionTr": "Sıfat ve mühlet fiili ayrılır.",
+      "differenceTr": "47 uyarı sonrası sıfat; 61 süre.",
+      "scopeTr": "Her cezanın iptali değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-20",
+      "from": "s016-63-adorn",
+      "to": "s016-64-guidance",
+      "type": "contrasted_with",
+      "familyId": "s016-b-message-account",
+      "bridgeTr": "Şeytanın amelleri süslü göstermesi kitabın rehberliğiyle karşılaştırılır.",
+      "contributionTr": "Yanıltıcı süsleme ile ilâhî rehberlik ayrılır.",
+      "differenceTr": "63 önceki topluluklar; 64 kitap ve iman edenler.",
+      "scopeTr": "Kişisel niyet tayin edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-21",
+      "from": "s016-45-unexpected",
+      "to": "s016-26-unexpected",
+      "type": "complemented_by",
+      "familyId": "s016-a-creation-revelation-account",
+      "bridgeTr": "Beklenmedik azap uyarısı önceki toplulukların böyle azapla karşılaşmasıyla okunur.",
+      "contributionTr": "İhtimal uyarısı ve geçmiş örnek ayrılır.",
+      "differenceTr": "45 uyarı; 26 geçmiş olay.",
+      "scopeTr": "Her olay bu anlatının örneği sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-22",
+      "from": "s016-51-one",
+      "to": "s016-22-one",
+      "type": "reformulated_by",
+      "familyId": "s016-a-creation-revelation-account",
+      "bridgeTr": "Tek ilâh bildirimi sûrenin önceki tek ilâh cümlesiyle okunur.",
+      "contributionTr": "Hasr ve isim cümlesi bağlamları görünür.",
+      "differenceTr": "51 yasak ve korku; 22 âhireti inkâr bağlamı.",
+      "scopeTr": "Bağlamlar silinmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s016-b-r-23",
+      "from": "s016-61-delay",
+      "to": "s014-42-delay",
+      "type": "complemented_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "Belirli süreye kadar mühlet, zalimlerin hesap gününe ertelenmesiyle okunur.",
+      "contributionTr": "Mühlet ve hesap bağlamları görünür.",
+      "differenceTr": "16:61 belirlenmiş süre; 14:42 gözlerin dikileceği gün.",
+      "scopeTr": "İki sürenin her durumda aynı tarih olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "16:35",
+      "toVerse": "16:36",
+      "reasonTr": "Müşriklerin mazereti tevhid emrinin onayı değildir."
+    },
+    {
+      "fromVerse": "16:58",
+      "toVerse": "16:59",
+      "reasonTr": "Aktarılan kız çocuğuna kötü tutum ilâhî norm değildir."
+    }
+  ]
+}
