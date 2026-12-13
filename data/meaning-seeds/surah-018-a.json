@@ -1,0 +1,2864 @@
+{
+  "metadata": {
+    "id": "surah-018-a",
+    "surahId": 18,
+    "range": [
+      1,
+      26
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s018-a-revelation-cave",
+      "titleTr": "Kehf: vahyin amacı ve mağara gençlerinin kıssası",
+      "questionTr": "Vahyin uyarısı, geçici dünya, tevhid bağlılığı ve kıssanın bilgi sınırları nasıl birlikte okunur?",
+      "summaryTr": "1–8 vahiy ve dünya sınaması; 9–26 mağara halkı, iman, korunma, uyanış, kıyamet işareti ve bilgi sınırları.",
+      "searchTermsTr": [
+        "Kehf",
+        "mağara",
+        "vahiy",
+        "diriliş",
+        "bilgi",
+        "tevhid"
+      ],
+      "mainVerseIds": [
+        "18:1",
+        "18:2",
+        "18:3",
+        "18:4",
+        "18:5",
+        "18:6",
+        "18:7",
+        "18:8",
+        "18:9",
+        "18:10",
+        "18:11",
+        "18:12",
+        "18:13",
+        "18:14",
+        "18:15",
+        "18:16",
+        "18:17",
+        "18:18",
+        "18:19",
+        "18:20",
+        "18:21",
+        "18:22",
+        "18:23",
+        "18:24",
+        "18:25",
+        "18:26"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s018-1-praise",
+      "verseId": "18:1",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "s017-d-message-response"
+      ],
+      "statementTr": "Hamd Allah’a aittir.",
+      "patternAr": "ٱلْحَمْدُ لِلَّهِ",
+      "predicate": {
+        "id": "s018_1_praise",
+        "labelTr": "Hamd Allah’a aittir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hamdın bağlamı vahyin indirilmesi ve niteliğidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-1-revelation",
+      "verseId": "18:1",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah kuluna kitabı indirmiştir.",
+      "patternAr": "ٱلَّذِىٓ أَنزَلَ عَلَىٰ عَبْدِهِ ٱلْكِتَٰبَ",
+      "predicate": {
+        "id": "s018_1_revelation",
+        "labelTr": "Allah kuluna kitabı indirmiştir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kul ifadesi vahyin muhatabını belirtir; kitabın kaynağı ile muhatabı ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "quran",
+        "labelTr": "İndirilen kitap",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-1-no-crookedness",
+      "verseId": "18:1",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "İndirilen kitapta eğrilik oluşturulmadığı bildirilir.",
+      "patternAr": "وَلَمْ يَجْعَل لَّهُۥ عِوَجَا",
+      "predicate": {
+        "id": "s018_1_no_crookedness",
+        "labelTr": "İndirilen kitapta eğrilik oluşturulmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:2"
+      ],
+      "scopeTr": "Zamir kitabı gösterir; anlam 2. ayetteki kayyim nitelemesiyle sürer.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-2-upright",
+      "verseId": "18:2",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Kitap dosdoğru olarak nitelenir.",
+      "patternAr": "قَيِّمًا",
+      "predicate": {
+        "id": "s018_2_upright",
+        "labelTr": "Kitap dosdoğru olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:1"
+      ],
+      "scopeTr": "Kayyim kelimesi önceki ayetin kitabına döner; dildeki bağlantı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-2-warn",
+      "verseId": "18:2",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Vahyin amaçlarından biri Allah katından gelen şiddetli azapla uyarmaktır.",
+      "patternAr": "لِّيُنذِرَ بَأْسًا شَدِيدًا مِّن لَّدُنْهُ",
+      "predicate": {
+        "id": "s018_2_warn",
+        "labelTr": "Vahyin amaçlarından biri Allah katından gelen şiddetli azapla uyarmaktır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "18:2",
+          "patternAr": "لِّيُنذِرَ بَأْسًا شَدِيدًا مِّن لَّدُنْهُ",
+          "labelTr": "Şiddetli azapla uyarma amacı"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:1"
+      ],
+      "scopeTr": "Uyarı, bir olayın şimdi gerçekleştiği iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-2-reward",
+      "verseId": "18:2",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "İman edip iyi işler yapanlara güzel karşılık müjdelenir.",
+      "patternAr": "وَيُبَشِّرَ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ أَجْرًا حَسَنًا",
+      "predicate": {
+        "id": "s018_2_reward",
+        "labelTr": "İman edip iyi işler yapanlara güzel karşılık müjdelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_promise",
+      "conditions": [
+        {
+          "verseId": "18:2",
+          "patternAr": "ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ",
+          "labelTr": "İman eden ve iyi işler yapan muhataplar"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:1",
+        "18:3"
+      ],
+      "scopeTr": "Müjde iman ve iyi amel ile nitelenen muhataplara yönelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-3-duration",
+      "verseId": "18:3",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Müjdelenenlerin orada sürekli kalacakları bildirilir.",
+      "patternAr": "مَّٰكِثِينَ فِيهِ أَبَدًا",
+      "predicate": {
+        "id": "s018_3_duration",
+        "labelTr": "Müjdelenenlerin orada sürekli kalacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:2"
+      ],
+      "scopeTr": "2. ayetin güzel karşılık müjdesinin devamıdır; zamirin bağlamı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-4-child-claim-warning",
+      "verseId": "18:4",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "s017-d-message-response"
+      ],
+      "statementTr": "Allah’ın çocuk edindiğini ileri sürenler uyarılır.",
+      "patternAr": "وَيُنذِرَ ٱلَّذِينَ قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًا",
+      "predicate": {
+        "id": "s018_4_child_claim_warning",
+        "labelTr": "Allah’ın çocuk edindiğini ileri sürenler uyarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:1",
+        "18:2"
+      ],
+      "scopeTr": "Çocuk edinme sözü uyarılanların iddiasıdır, ilâhî onay değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-5-no-knowledge",
+      "verseId": "18:5",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Bu iddia hakkında ne onların ne de atalarının bilgisi vardır.",
+      "patternAr": "مَّا لَهُم بِهِۦ مِنْ عِلْمٍ وَلَا لِـَٔابَآئِهِمْ",
+      "predicate": {
+        "id": "s018_5_no_knowledge",
+        "labelTr": "Bu iddia hakkında ne onların ne de atalarının bilgisi vardır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:4"
+      ],
+      "scopeTr": "Bilgi yokluğu 4. ayetteki belirli iddiaya ilişkindir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-5-grave-speech",
+      "verseId": "18:5",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Ağızlarından çıkan sözün vahameti vurgulanır.",
+      "patternAr": "كَبُرَتْ كَلِمَةً تَخْرُجُ مِنْ أَفْوَٰهِهِمْ",
+      "predicate": {
+        "id": "s018_5_grave_speech",
+        "labelTr": "Ağızlarından çıkan sözün vahameti vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:4"
+      ],
+      "scopeTr": "Eleştiri, 4. ayetteki Allah’a çocuk isnadı bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-5-false-claim",
+      "verseId": "18:5",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Söylediklerinin yalandan ibaret olduğu bildirilir.",
+      "patternAr": "إِن يَقُولُونَ إِلَّا كَذِبًا",
+      "predicate": {
+        "id": "s018_5_false_claim",
+        "labelTr": "Söylediklerinin yalandan ibaret olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "18:5",
+          "patternAr": "إِلَّا كَذِبًا",
+          "labelTr": "Yalandan başka olmama hasrı"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:4"
+      ],
+      "scopeTr": "Hasr, bu bağlamdaki isnadı niteler; konuşanların bütün sözlerini kapsamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-6-grief",
+      "verseId": "18:6",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Bu söze iman etmemeleri halinde peygamberin yoğun üzüntüsüne dikkat çekilir.",
+      "patternAr": "فَلَعَلَّكَ بَٰخِعٌ نَّفْسَكَ عَلَىٰٓ ءَاثَٰرِهِمْ إِن لَّمْ يُؤْمِنُوا۟ بِهَٰذَا ٱلْحَدِيثِ أَسَفًا",
+      "predicate": {
+        "id": "s018_6_grief",
+        "labelTr": "Bu söze iman etmemeleri halinde peygamberin yoğun üzüntüsüne dikkat çekilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:6",
+          "patternAr": "إِن لَّمْ يُؤْمِنُوا۟ بِهَٰذَا ٱلْحَدِيثِ",
+          "labelTr": "Bu söze iman etmemeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Lealle ifadesi uyarı ve teselli bağlamındadır; kendine zarar verme emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s018_revelation_addressee",
+        "labelTr": "Vahyin muhatabı olan peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-7-test",
+      "verseId": "18:7",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Yerdeki şeylerin süs yapılması, kimin daha güzel iş yapacağının sınanması amacına bağlanır.",
+      "patternAr": "إِنَّا جَعَلْنَا مَا عَلَى ٱلْأَرْضِ زِينَةً لَّهَا لِنَبْلُوَهُمْ أَيُّهُمْ أَحْسَنُ عَمَلًا",
+      "predicate": {
+        "id": "s018_7_test",
+        "labelTr": "Yerdeki şeylerin süs yapılması, kimin daha güzel iş yapacağının sınanması amacına bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "18:7",
+          "patternAr": "لِنَبْلُوَهُمْ أَيُّهُمْ أَحْسَنُ عَمَلًا",
+          "labelTr": "Kimin daha güzel amel yapacağını sınama"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Güzellik kendi başına nihai değer ölçüsü veya yasak nesne sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-8-barren",
+      "verseId": "18:8",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Yeryüzündeki şeylerin çorak bir zemine dönüştürüleceği bildirilir.",
+      "patternAr": "وَإِنَّا لَجَٰعِلُونَ مَا عَلَيْهَا صَعِيدًا جُرُزًا",
+      "predicate": {
+        "id": "s018_8_barren",
+        "labelTr": "Yeryüzündeki şeylerin çorak bir zemine dönüştürüleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:7"
+      ],
+      "scopeTr": "7. ayetin süsünün kalıcı olmadığını gösterir; zaman ve mekanizma belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-9-wonder",
+      "verseId": "18:9",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Mağara ve rakîm halkının ilâhî işaretler içinde şaşırtıcı oluşu soru biçiminde gündeme getirilir.",
+      "patternAr": "أَمْ حَسِبْتَ أَنَّ أَصْحَٰبَ ٱلْكَهْفِ وَٱلرَّقِيمِ كَانُوا۟ مِنْ ءَايَٰتِنَا عَجَبًا",
+      "predicate": {
+        "id": "s018_9_wonder",
+        "labelTr": "Mağara ve rakîm halkının ilâhî işaretler içinde şaşırtıcı oluşu soru biçiminde gündeme getirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru kıssaya giriş niteliğindedir; rakîmin mahiyeti ve kesin coğrafya açık bırakılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-10-refuge",
+      "verseId": "18:10",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Gençler mağaraya sığınırlar.",
+      "patternAr": "إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ",
+      "predicate": {
+        "id": "s018_10_refuge",
+        "labelTr": "Gençler mağaraya sığınırlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Mekân ve tarihin kesin teşhisi ayette yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-10-mercy-prayer",
+      "verseId": "18:10",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler Rablerinden kendilerine rahmet vermesini isterler.",
+      "patternAr": "رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةً",
+      "predicate": {
+        "id": "s018_10_mercy_prayer",
+        "labelTr": "Gençler Rablerinden kendilerine rahmet vermesini isterler."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Dua gençlerin sözüdür; belirli kurtuluş mekanizmasını tek başına bildirmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-10-guidance-prayer",
+      "verseId": "18:10",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler işleri için doğru bir çıkış hazırlanmasını isterler.",
+      "patternAr": "وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+      "predicate": {
+        "id": "s018_10_guidance_prayer",
+        "labelTr": "Gençler işleri için doğru bir çıkış hazırlanmasını isterler."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Rüşd isteği anlatıdaki sıkışmışlıkla ilişkilidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-11-sleep",
+      "verseId": "18:11",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Allah gençleri mağarada yıllarca dış seslerden kesilmiş halde bırakır.",
+      "patternAr": "فَضَرَبْنَا عَلَىٰٓ ءَاذَانِهِمْ فِى ٱلْكَهْفِ سِنِينَ عَدَدًا",
+      "predicate": {
+        "id": "s018_11_sleep",
+        "labelTr": "Allah gençleri mağarada yıllarca dış seslerden kesilmiş halde bırakır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kulaklara vurma ibaresi uyku bağlamında okunur; süre burada sayı olarak belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-12-wake-test",
+      "verseId": "18:12",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs",
+        "s017-d-message-response"
+      ],
+      "statementTr": "Gençlerin kaldırılması, iki grubun kalış süresini hangisinin daha iyi hesapladığının ortaya çıkmasıyla ilişkilendirilir.",
+      "patternAr": "ثُمَّ بَعَثْنَٰهُمْ لِنَعْلَمَ أَىُّ ٱلْحِزْبَيْنِ أَحْصَىٰ لِمَا لَبِثُوٓا۟ أَمَدًا",
+      "predicate": {
+        "id": "s018_12_wake_test",
+        "labelTr": "Gençlerin kaldırılması, iki grubun kalış süresini hangisinin daha iyi hesapladığının ortaya çıkmasıyla ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "18:12",
+          "patternAr": "لِنَعْلَمَ أَىُّ ٱلْحِزْبَيْنِ أَحْصَىٰ لِمَا لَبِثُوٓا۟ أَمَدًا",
+          "labelTr": "İki grubun süre hesabının ortaya çıkması"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İki grubun kimliği kesinleştirilmez; ilâhî bilginin sonradan edinildiği sonucu çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-13-true-report",
+      "verseId": "18:13",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençlerin haberinin peygambere hak ile anlatıldığı bildirilir.",
+      "patternAr": "نَّحْنُ نَقُصُّ عَلَيْكَ نَبَأَهُم بِٱلْحَقِّ",
+      "predicate": {
+        "id": "s018_13_true_report",
+        "labelTr": "Gençlerin haberinin peygambere hak ile anlatıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Anlatıcının doğruluk beyanı sonraki alıntıların her birini tasdik anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-13-faith",
+      "verseId": "18:13",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençlerin Rablerine iman etmiş oldukları bildirilir.",
+      "patternAr": "إِنَّهُمْ فِتْيَةٌ ءَامَنُوا۟ بِرَبِّهِمْ",
+      "predicate": {
+        "id": "s018_13_faith",
+        "labelTr": "Gençlerin Rablerine iman etmiş oldukları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli gençlerin tanıtımıdır; isimleri ve sayıları bu ifadede yoktur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-13-increase",
+      "verseId": "18:13",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah gençlerin hidayetini artırmıştır.",
+      "patternAr": "وَزِدْنَٰهُمْ هُدًى",
+      "predicate": {
+        "id": "s018_13_increase",
+        "labelTr": "Allah gençlerin hidayetini artırmıştır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:13"
+      ],
+      "scopeTr": "İman tanıtımıyla aynı pasajda yer alır; artışın nicel ölçüsü belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-14-steadfast",
+      "verseId": "18:14",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah gençler ayağa kalktığında kalplerini sağlamlaştırmıştır.",
+      "patternAr": "وَرَبَطْنَا عَلَىٰ قُلُوبِهِمْ إِذْ قَامُوا۟",
+      "predicate": {
+        "id": "s018_14_steadfast",
+        "labelTr": "Allah gençler ayağa kalktığında kalplerini sağlamlaştırmıştır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:14",
+          "patternAr": "إِذْ قَامُوا۟",
+          "labelTr": "Gençlerin ayağa kalktığı sırada"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayağa kalkışın yeri ve tam muhatabı belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-14-lord",
+      "verseId": "18:14",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler Rablerinin göklerin ve yerin Rabbi olduğunu söylerler.",
+      "patternAr": "رَبُّنَا رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "predicate": {
+        "id": "s018_14_lord",
+        "labelTr": "Gençler Rablerinin göklerin ve yerin Rabbi olduğunu söylerler."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tevhid beyanı gençlerin doğrudan sözüdür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-14-no-other",
+      "verseId": "18:14",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler Allah’ın dışında bir ilâha yalvarmayacaklarını bildirirler.",
+      "patternAr": "لَن نَّدْعُوَا۟ مِن دُونِهِۦٓ إِلَٰهًا",
+      "predicate": {
+        "id": "s018_14_no_other",
+        "labelTr": "Gençler Allah’ın dışında bir ilâha yalvarmayacaklarını bildirirler."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kendi tevhid bağlılıklarını ifade ederler; alıntı sınırı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-14-excess",
+      "verseId": "18:14",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Aksi halde aşırı ve doğru olmayan bir söz söylemiş olacaklarını ifade ederler.",
+      "patternAr": "لَّقَدْ قُلْنَآ إِذًا شَطَطًا",
+      "predicate": {
+        "id": "s018_14_excess",
+        "labelTr": "Aksi halde aşırı ve doğru olmayan bir söz söylemiş olacaklarını ifade ederler."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:14"
+      ],
+      "scopeTr": "Farazî sonuç 14. ayetteki başka ilâha yönelme alternatifiyle ilgilidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-15-people-gods",
+      "verseId": "18:15",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler kavimlerinin Allah dışında ilâhlar edindiğini söylerler.",
+      "patternAr": "هَٰٓؤُلَآءِ قَوْمُنَا ٱتَّخَذُوا۟ مِن دُونِهِۦٓ ءَالِهَةً",
+      "predicate": {
+        "id": "s018_15_people_gods",
+        "labelTr": "Gençler kavimlerinin Allah dışında ilâhlar edindiğini söylerler."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kavmin tutumu gençlerin alıntısında bildirilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s018_youth_people",
+        "labelTr": "Gençlerin kavmi",
+        "resolution": "explicit_text"
+      }
+    },
+    {
+      "id": "s018-15-proof",
+      "verseId": "18:15",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler kavimlerinin iddiaları için açık delil getirmelerini sorgularlar.",
+      "patternAr": "لَّوْلَا يَأْتُونَ عَلَيْهِم بِسُلْطَٰنٍۭ بَيِّنٍ",
+      "predicate": {
+        "id": "s018_15_proof",
+        "labelTr": "Gençler kavimlerinin iddiaları için açık delil getirmelerini sorgularlar."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru belirli ilâh edinme iddiasına yönelir; bütün ispat standartlarını belirlemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-15-fabrication",
+      "verseId": "18:15",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah’a yalan isnat edenden daha zalim kimsenin bulunup bulunmadığı sorulur.",
+      "patternAr": "فَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا",
+      "predicate": {
+        "id": "s018_15_fabrication",
+        "labelTr": "Allah’a yalan isnat edenden daha zalim kimsenin bulunup bulunmadığı sorulur."
+      },
+      "speaker": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:14"
+      ],
+      "scopeTr": "Soru kınama niteliğindedir; bağlam şirk iddiasıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-16-retreat",
+      "verseId": "18:16",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Kavimden ve Allah dışındaki ibadet edilenlerden ayrılma bağlamında mağaraya sığınma önerilir.",
+      "patternAr": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ",
+      "predicate": {
+        "id": "s018_16_retreat",
+        "labelTr": "Kavimden ve Allah dışındaki ibadet edilenlerden ayrılma bağlamında mağaraya sığınma önerilir."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [
+        {
+          "verseId": "18:16",
+          "patternAr": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ",
+          "labelTr": "Kavimden ve ibadet ettiklerinden ayrılma"
+        }
+      ],
+      "exceptions": [
+        {
+          "verseId": "18:16",
+          "patternAr": "إِلَّا ٱللَّهَ",
+          "labelTr": "Allah’ın istisna edilmesi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Allah istisna edilir; konuşmacı pasajdan gençlerin içindeki öğüt veren kişi olarak okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-16-mercy-hope",
+      "verseId": "18:16",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Rablerinin onlara rahmetini yayacağı ümidi dile getirilir.",
+      "patternAr": "يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ",
+      "predicate": {
+        "id": "s018_16_mercy_hope",
+        "labelTr": "Rablerinin onlara rahmetini yayacağı ümidi dile getirilir."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:10"
+      ],
+      "scopeTr": "Sığınma önerisini izleyen güven ifadesidir; genel dünyevî garanti olarak okunmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-16-ease-hope",
+      "verseId": "18:16",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Rablerinin işlerinde kolaylık hazırlayacağı belirtilir.",
+      "patternAr": "وَيُهَيِّئْ لَكُم مِّنْ أَمْرِكُم مِّرْفَقًا",
+      "predicate": {
+        "id": "s018_16_ease_hope",
+        "labelTr": "Rablerinin işlerinde kolaylık hazırlayacağı belirtilir."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli kıssadaki çıkış ümidi; her zorluğun aynı biçimde çözülmesi iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=16&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-17-sunrise",
+      "verseId": "18:17",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Güneş doğduğunda mağaradan sağ tarafa yönelir görünür.",
+      "patternAr": "وَتَرَى ٱلشَّمْسَ إِذَا طَلَعَت تَّزَٰوَرُ عَن كَهْفِهِمْ ذَاتَ ٱلْيَمِينِ",
+      "predicate": {
+        "id": "s018_17_sunrise",
+        "labelTr": "Güneş doğduğunda mağaradan sağ tarafa yönelir görünür."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:17",
+          "patternAr": "إِذَا طَلَعَت",
+          "labelTr": "Güneş doğduğunda"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tasvir mağaraya göredir; kesin yön ve coğrafya ayetten tek başına çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2157/17-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-17-sunset",
+      "verseId": "18:17",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Güneş battığında sol taraftan geçer.",
+      "patternAr": "وَإِذَا غَرَبَت تَّقْرِضُهُمْ ذَاتَ ٱلشِّمَالِ",
+      "predicate": {
+        "id": "s018_17_sunset",
+        "labelTr": "Güneş battığında sol taraftan geçer."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:17",
+          "patternAr": "وَإِذَا غَرَبَت",
+          "labelTr": "Güneş battığında"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sabah tasvirinin tamamlayıcısıdır; fiziksel ayrıntı tefsire açık kalır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2157/17-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-17-space",
+      "verseId": "18:17",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler mağaranın genişçe bir bölümündedir.",
+      "patternAr": "وَهُمْ فِى فَجْوَةٍ مِّنْهُ",
+      "predicate": {
+        "id": "s018_17_space",
+        "labelTr": "Gençler mağaranın genişçe bir bölümündedir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tasvirin ölçü ve tam konumu belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2157/17-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-17-sign",
+      "verseId": "18:17",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Bu durum Allah’ın işaretlerinden biri olarak nitelenir.",
+      "patternAr": "ذَٰلِكَ مِنْ ءَايَٰتِ ٱللَّهِ",
+      "predicate": {
+        "id": "s018_17_sign",
+        "labelTr": "Bu durum Allah’ın işaretlerinden biri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gönderge önceki mağara tasvirine döner; işaretin kapsamı bütün anlatıyla okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2157/17-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-17-guided",
+      "verseId": "18:17",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah’ın hidayet verdiği kimse doğru yolu bulmuştur.",
+      "patternAr": "مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِ",
+      "predicate": {
+        "id": "s018_17_guided",
+        "labelTr": "Allah’ın hidayet verdiği kimse doğru yolu bulmuştur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:17",
+          "patternAr": "مَن يَهْدِ ٱللَّهُ",
+          "labelTr": "Allah’ın hidayet vermesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şart cümlesi hidayeti Allah’a bağlar; insan sorumluluğu tek cümlede tüketilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2157/17-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-17-no-guide",
+      "verseId": "18:17",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah’ın saptırdığı kimseye doğruya yöneltecek bir veli bulunamayacağı bildirilir.",
+      "patternAr": "وَمَن يُضْلِلْ فَلَن تَجِدَ لَهُۥ وَلِيًّا مُّرْشِدًا",
+      "predicate": {
+        "id": "s018_17_no_guide",
+        "labelTr": "Allah’ın saptırdığı kimseye doğruya yöneltecek bir veli bulunamayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:17",
+          "patternAr": "وَمَن يُضْلِلْ",
+          "labelTr": "Allah’ın saptırması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Olumsuz sonuç belirtilen şart altındadır; başka insanların tüm rehberlik görevlerini kaldırmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2157/17-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-18-appearance",
+      "verseId": "18:18",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler uyanık sanılabilirken gerçekte uyumaktadırlar.",
+      "patternAr": "وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ",
+      "predicate": {
+        "id": "s018_18_appearance",
+        "labelTr": "Gençler uyanık sanılabilirken gerçekte uyumaktadırlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Algı ile anlatıcının bildirdiği durum ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-18-turning",
+      "verseId": "18:18",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah gençleri sağa ve sola çevirdiğini bildirir.",
+      "patternAr": "وَنُقَلِّبُهُمْ ذَاتَ ٱلْيَمِينِ وَذَاتَ ٱلشِّمَالِ",
+      "predicate": {
+        "id": "s018_18_turning",
+        "labelTr": "Allah gençleri sağa ve sola çevirdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Mekanizma ve zaman aralığı açıklanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-18-dog",
+      "verseId": "18:18",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Köpeklerinin girişte ön ayaklarını uzattığı tasvir edilir.",
+      "patternAr": "وَكَلْبُهُم بَٰسِطٌ ذِرَاعَيْهِ بِٱلْوَصِيدِ",
+      "predicate": {
+        "id": "s018_18_dog",
+        "labelTr": "Köpeklerinin girişte ön ayaklarını uzattığı tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Vasîdin kesin fiziksel yorumu ve köpeğin kimliği açık kalır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-18-fear",
+      "verseId": "18:18",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Onları görme varsayımında kaçış ve korkuyla dolma sonucu betimlenir.",
+      "patternAr": "لَوِ ٱطَّلَعْتَ عَلَيْهِمْ لَوَلَّيْتَ مِنْهُمْ فِرَارًا وَلَمُلِئْتَ مِنْهُمْ رُعْبًا",
+      "predicate": {
+        "id": "s018_18_fear",
+        "labelTr": "Onları görme varsayımında kaçış ve korkuyla dolma sonucu betimlenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:18",
+          "patternAr": "لَوِ ٱطَّلَعْتَ عَلَيْهِمْ",
+          "labelTr": "Onları görmüş olma varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "18:18",
+          "patternAr": "لَوَلَّيْتَ مِنْهُمْ فِرَارًا وَلَمُلِئْتَ مِنْهُمْ رُعْبًا",
+          "labelTr": "Kaçıp korkuyla dolma"
+        }
+      ],
+      "contextVerseIds": [],
+      "scopeTr": "Lev karşıolgusal şarttır; belirli bir ziyaretin gerçekleştiği bildirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-19-question",
+      "verseId": "18:19",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençlerden biri ne kadar kaldıklarını sorar.",
+      "patternAr": "قَالَ قَآئِلٌ مِّنْهُمْ كَمْ لَبِثْتُمْ",
+      "predicate": {
+        "id": "s018_19_question",
+        "labelTr": "Gençlerden biri ne kadar kaldıklarını sorar."
+      },
+      "speaker": {
+        "id": "s018_youth_questioner",
+        "labelTr": "Gençlerden soru soran kişi",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:12"
+      ],
+      "scopeTr": "Soru, uyanıştan sonraki konuşmada geçer.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-19-estimate",
+      "verseId": "18:19",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Bazıları bir gün veya günün bir bölümü kaldıklarını söyler.",
+      "patternAr": "قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ",
+      "predicate": {
+        "id": "s018_19_estimate",
+        "labelTr": "Bazıları bir gün veya günün bir bölümü kaldıklarını söyler."
+      },
+      "speaker": {
+        "id": "s018_youth_reply_group",
+        "labelTr": "Süre hakkında konuşan gençler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu bir insan tahminidir; anlatıcının kesin süre bildirimi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-19-knowledge",
+      "verseId": "18:19",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Gençler kalış süresini Rablerinin daha iyi bildiğini söylerler.",
+      "patternAr": "قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ",
+      "predicate": {
+        "id": "s018_19_knowledge",
+        "labelTr": "Gençler kalış süresini Rablerinin daha iyi bildiğini söylerler."
+      },
+      "speaker": {
+        "id": "s018_youth_reply_group",
+        "labelTr": "Süre hakkında konuşan gençler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Alıntı, süre hakkındaki tahminden ilâhî bilgiye geçiştir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-19-send",
+      "verseId": "18:19",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "İçlerinden birinin eldeki parayla şehre gönderilmesi önerilir.",
+      "patternAr": "فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ",
+      "predicate": {
+        "id": "s018_19_send",
+        "labelTr": "İçlerinden birinin eldeki parayla şehre gönderilmesi önerilir."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli ihtiyaç için önerilen görevdir; genel hukuk kuralı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-19-food",
+      "verseId": "18:19",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gönderilen kişinin en temiz veya uygun yiyeceği araştırıp onlara rızık getirmesi istenir.",
+      "patternAr": "فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ",
+      "predicate": {
+        "id": "s018_19_food",
+        "labelTr": "Gönderilen kişinin en temiz veya uygun yiyeceği araştırıp onlara rızık getirmesi istenir."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ezkâ nitelemesinin temizlik, uygunluk ve helallik yorumu açık bırakılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-19-care",
+      "verseId": "18:19",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gönderilecek kişinin dikkatli davranması ve onları kimseye sezdirmemesi istenir.",
+      "patternAr": "وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا",
+      "predicate": {
+        "id": "s018_19_care",
+        "labelTr": "Gönderilecek kişinin dikkatli davranması ve onları kimseye sezdirmemesi istenir."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:20"
+      ],
+      "scopeTr": "Gizlilik önerisi 20. ayetteki somut tehlikeyle ilgilidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-20-risk",
+      "verseId": "18:20",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Gençler, ortaya çıkarılmaları halinde taşlanma veya kavmin inancına geri döndürülme tehlikesini dile getirirler.",
+      "patternAr": "إِنَّهُمْ إِن يَظْهَرُوا۟ عَلَيْكُمْ يَرْجُمُوكُمْ أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ",
+      "predicate": {
+        "id": "s018_20_risk",
+        "labelTr": "Gençler, ortaya çıkarılmaları halinde taşlanma veya kavmin inancına geri döndürülme tehlikesini dile getirirler."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:20",
+          "patternAr": "إِن يَظْهَرُوا۟ عَلَيْكُمْ",
+          "labelTr": "Kavmin kendilerini ele geçirmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şartlı tehlike anlatımıdır; yaşanmış sonuç veya genel şiddet emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-20-no-success",
+      "verseId": "18:20",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Bu halde asla kurtuluşa eremeyeceklerini söylerler.",
+      "patternAr": "وَلَن تُفْلِحُوٓا۟ إِذًا أَبَدًا",
+      "predicate": {
+        "id": "s018_20_no_success",
+        "labelTr": "Bu halde asla kurtuluşa eremeyeceklerini söylerler."
+      },
+      "speaker": {
+        "id": "s018_youth_advisers",
+        "labelTr": "Tedbir öneren gençler; kimliği belirtilmeyen konuşmacı",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [
+        {
+          "verseId": "18:20",
+          "patternAr": "يُعِيدُوكُمْ فِى مِلَّتِهِمْ",
+          "labelTr": "Kavmin inancına geri döndürülme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İzâ ifadesi önceki tehlikeye, özellikle inanca döndürülmeye bağlanır; ayrıntılı kapsam açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-21-building",
+      "verseId": "18:21",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Bir grup üzerlerine bir yapı yapılmasını teklif eder.",
+      "patternAr": "فَقَالُوا۟ ٱبْنُوا۟ عَلَيْهِم بُنْيَٰنًا",
+      "predicate": {
+        "id": "s018_21_building",
+        "labelTr": "Bir grup üzerlerine bir yapı yapılmasını teklif eder."
+      },
+      "speaker": {
+        "id": "s018_building_proposers",
+        "labelTr": "Bina teklifini dile getirenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Teklif tarihsel konuşmacının sözüdür, ilâhî emir değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=21&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-21-knowledge",
+      "verseId": "18:21",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Rablerinin onları daha iyi bildiği ifade edilir.",
+      "patternAr": "رَّبُّهُمْ أَعْلَمُ بِهِمْ",
+      "predicate": {
+        "id": "s018_21_knowledge",
+        "labelTr": "Rablerinin onları daha iyi bildiği ifade edilir."
+      },
+      "speaker": {
+        "id": "s018_building_proposers",
+        "labelTr": "Bina teklifini dile getirenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Alıntının kesin konuşmacı sınırı ve zamirler ayrıca incelenmelidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=21&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-21-mosque",
+      "verseId": "18:21",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Kararda üstün gelenler üzerlerine mescit yapacaklarını söylerler.",
+      "patternAr": "قَالَ ٱلَّذِينَ غَلَبُوا۟ عَلَىٰٓ أَمْرِهِمْ لَنَتَّخِذَنَّ عَلَيْهِم مَّسْجِدًا",
+      "predicate": {
+        "id": "s018_21_mosque",
+        "labelTr": "Kararda üstün gelenler üzerlerine mescit yapacaklarını söylerler."
+      },
+      "speaker": {
+        "id": "s018_prevalent_group",
+        "labelTr": "Kararda üstün gelen kişiler",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tarihsel grup kararıdır; kabir üzerine mescit yapma izni çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=21&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-22-three-five",
+      "verseId": "18:22",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Üç ve beş kişi oldukları yönündeki sözler aktarılır; gayba taş atma nitelemesi geçer.",
+      "patternAr": "سَيَقُولُونَ ثَلَٰثَةٌ رَّابِعُهُمْ كَلْبُهُمْ وَيَقُولُونَ خَمْسَةٌ سَادِسُهُمْ كَلْبُهُمْ رَجْمًۢا بِٱلْغَيْبِ",
+      "predicate": {
+        "id": "s018_22_three_five",
+        "labelTr": "Üç ve beş kişi oldukları yönündeki sözler aktarılır; gayba taş atma nitelemesi geçer."
+      },
+      "speaker": {
+        "id": "s018_number_speculators",
+        "labelTr": "Gençlerin sayısı hakkında söz söyleyenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sayılar iddiadır; kesin bilgi olarak kodlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=24&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-22-seven",
+      "verseId": "18:22",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Yedi kişi oldukları ve sekizincinin köpekleri olduğu sözü aktarılır.",
+      "patternAr": "وَيَقُولُونَ سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ",
+      "predicate": {
+        "id": "s018_22_seven",
+        "labelTr": "Yedi kişi oldukları ve sekizincinin köpekleri olduğu sözü aktarılır."
+      },
+      "speaker": {
+        "id": "s018_number_speculators",
+        "labelTr": "Gençlerin sayısı hakkında söz söyleyenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Üçüncü sözün farklı dil yapısı kesin sayı tayini için tek başına yeterli sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=24&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-22-count-knowledge",
+      "verseId": "18:22",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Sayılarını Rabbin daha iyi bildiğinin söylenmesi emredilir.",
+      "patternAr": "قُل رَّبِّىٓ أَعْلَمُ بِعِدَّتِهِم",
+      "predicate": {
+        "id": "s018_22_count_knowledge",
+        "labelTr": "Sayılarını Rabbin daha iyi bildiğinin söylenmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnsan tahminleriyle ilâhî bilgi ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=24&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-22-few-know",
+      "verseId": "18:22",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Onları bilenlerin az olduğu bildirilir.",
+      "patternAr": "مَّا يَعْلَمُهُمْ إِلَّا قَلِيلٌ",
+      "predicate": {
+        "id": "s018_22_few_know",
+        "labelTr": "Onları bilenlerin az olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "18:22",
+          "patternAr": "إِلَّا قَلِيلٌ",
+          "labelTr": "Az sayıda bilenin istisnası"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Az kişiye işaret edilir; kimlikleri ve sayı bilgisi ayette tayin edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=24&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-22-no-consult",
+      "verseId": "18:22",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Onlar hakkında bu kişilerden kimseye danışılmaması istenir.",
+      "patternAr": "وَلَا تَسْتَفْتِ فِيهِم مِّنْهُمْ أَحَدًا",
+      "predicate": {
+        "id": "s018_22_no_consult",
+        "labelTr": "Onlar hakkında bu kişilerden kimseye danışılmaması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli kıssaya dair hitaptır; her konuda danışmayı yasaklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/kuran?ayet=24&mode=tefsir&sure=18"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s018_revelation_addressee",
+        "labelTr": "Vahyin muhatabı olan peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-23-tomorrow",
+      "verseId": "18:23",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Peygambere herhangi bir iş için yarın kesin yapacağını söylememesi bildirilir.",
+      "patternAr": "وَلَا تَقُولَنَّ لِشَا۟ىْءٍ إِنِّى فَاعِلٌ ذَٰلِكَ غَدًا",
+      "predicate": {
+        "id": "s018_23_tomorrow",
+        "labelTr": "Peygambere herhangi bir iş için yarın kesin yapacağını söylememesi bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "18:24",
+          "patternAr": "إِلَّآ أَن يَشَآءَ ٱللَّهُ",
+          "labelTr": "Allah’ın dilemesi istisnası"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:24"
+      ],
+      "scopeTr": "24. ayetin Allah’ın dilemesi istisnası bu yasağın kapsamını tamamlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2163/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s018_revelation_addressee",
+        "labelTr": "Vahyin muhatabı olan peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-24-will",
+      "verseId": "18:24",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Geleceğe yönelik söz Allah’ın dilemesi istisnasına bağlanır.",
+      "patternAr": "إِلَّآ أَن يَشَآءَ ٱللَّهُ",
+      "predicate": {
+        "id": "s018_24_will",
+        "labelTr": "Geleceğe yönelik söz Allah’ın dilemesi istisnasına bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:23"
+      ],
+      "scopeTr": "23. ayetin devamıdır; insanın plan yapmasını veya çaba göstermesini yasaklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2163/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-24-remember",
+      "verseId": "18:24",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Unutulduğunda Rabbin anılması istenir.",
+      "patternAr": "وَٱذْكُر رَّبَّكَ إِذَا نَسِيتَ",
+      "predicate": {
+        "id": "s018_24_remember",
+        "labelTr": "Unutulduğunda Rabbin anılması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "conditions": [
+        {
+          "verseId": "18:24",
+          "patternAr": "إِذَا نَسِيتَ",
+          "labelTr": "Unutulduğunda"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Unutma şartı önceki gelecek sözüyle bağlamlıdır; uygulama ayrıntısı tefsire açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2163/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s018_revelation_addressee",
+        "labelTr": "Vahyin muhatabı olan peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-24-guidance",
+      "verseId": "18:24",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Rabbin daha doğru olana yöneltmesi umudunun dile getirilmesi istenir.",
+      "patternAr": "وَقُلْ عَسَىٰٓ أَن يَهْدِيَنِ رَبِّى لِأَقْرَبَ مِنْ هَٰذَا رَشَدًا",
+      "predicate": {
+        "id": "s018_24_guidance",
+        "labelTr": "Rabbin daha doğru olana yöneltmesi umudunun dile getirilmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Söylenmesi istenen dua ve umut ifadesidir; kesin bilgi iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Kehf-suresi/2163/23-24-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s018_revelation_addressee",
+        "labelTr": "Vahyin muhatabı olan peygamber",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-25-duration",
+      "verseId": "18:25",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Mağarada üç yüz yıl kaldıkları ve dokuz daha ekledikleri ifadesi yer alır.",
+      "patternAr": "وَلَبِثُوا۟ فِى كَهْفِهِمْ ثَلَٰثَ مِا۟ئَةٍ سِنِينَ وَٱزْدَادُوا۟ تِسْعًا",
+      "predicate": {
+        "id": "s018_25_duration",
+        "labelTr": "Mağarada üç yüz yıl kaldıkları ve dokuz daha ekledikleri ifadesi yer alır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:26"
+      ],
+      "scopeTr": "26. ayetle birlikte okunur; sayı söyleminin tefsir ayrıntısı ve takvim yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "cave_youth",
+        "labelTr": "Mağara gençleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "18:10",
+          "18:13"
+        ]
+      }
+    },
+    {
+      "id": "s018-26-unseen",
+      "verseId": "18:26",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Göklerin ve yerin gaybının Allah’a ait olduğu bildirilir.",
+      "patternAr": "لَهُۥ غَيْبُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "predicate": {
+        "id": "s018_26_unseen",
+        "labelTr": "Göklerin ve yerin gaybının Allah’a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kalış süresi hakkındaki bilgi sınırını izleyen daha genel beyandır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-26-perception",
+      "verseId": "18:26",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Allah’ın görme ve işitmesinin üstünlüğü hayret üslubuyla dile getirilir.",
+      "patternAr": "أَبْصِرْ بِهِۦ وَأَسْمِعْ",
+      "predicate": {
+        "id": "s018_26_perception",
+        "labelTr": "Allah’ın görme ve işitmesinin üstünlüğü hayret üslubuyla dile getirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Beşerî görme ve işitme mekanizmasıyla özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s018-26-no-guardian",
+      "verseId": "18:26",
+      "familyIds": [
+        "s018-a-revelation-cave"
+      ],
+      "statementTr": "Onlar için Allah dışında bir veli bulunmadığı bildirilir.",
+      "patternAr": "مَا لَهُم مِّن دُونِهِۦ مِن وَلِىٍّ",
+      "predicate": {
+        "id": "s018_26_no_guardian",
+        "labelTr": "Onlar için Allah dışında bir veli bulunmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zamirin gönderge kapsamı ayrıca tefsir kontrolü gerektirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s018-26-no-partner",
+      "verseId": "18:26",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "s017-d-message-response"
+      ],
+      "statementTr": "Allah hükmüne kimseyi ortak etmez.",
+      "patternAr": "وَلَا يُشْرِكُ فِى حُكْمِهِۦٓ أَحَدًا",
+      "predicate": {
+        "id": "s018_26_no_partner",
+        "labelTr": "Allah hükmüne kimseyi ortak etmez."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hükümde ortak olmama ilâhî beyanıdır; insan yönetim modelleri hakkında doğrudan hüküm çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "s018-a-r-1",
+      "from": "s018-1-no-crookedness",
+      "to": "s018-2-upright",
+      "type": "complemented_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Eğriliğin reddini olumlu doğruluk nitelemesi izler.",
+      "contributionTr": "Kitaba ilişkin iki farklı nitelemenin aynı cümle akışındaki tamamlayıcılığı görülür.",
+      "differenceTr": "1 olumsuz eğrilik kaydı, 2 olumlu kayyim niteliği taşır.",
+      "scopeTr": "Kayyim kelimesinin gramer ayrıntısı ayrıca araştırılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-2",
+      "from": "s018-2-reward",
+      "to": "s018-3-duration",
+      "type": "specified_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Güzel karşılığın süre niteliği takip eden ayette açıklanır.",
+      "contributionTr": "Müjde yalnız karşılığın niteliği değil devamlılığıyla da okunur.",
+      "differenceTr": "2 muhatap ve ödül; 3 o karşılıkta kalış.",
+      "scopeTr": "Zamir 2. ayetin müjdesiyle sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-3",
+      "from": "s018-4-child-claim-warning",
+      "to": "s018-5-no-knowledge",
+      "type": "supported_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Uyarılan iddianın bilgi temeli bulunmadığı sonraki ayette belirtilir.",
+      "contributionTr": "Uyarının epistemik gerekçesiyle iddianın konusu ayrıştırılır.",
+      "differenceTr": "4 uyarının muhatabı, 5 isnadın bilgi bakımından reddidir.",
+      "scopeTr": "Her bilgisizlik biçimi bu isnatla eş tutulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-4",
+      "from": "s018-4-child-claim-warning",
+      "to": "s017-111-no-child",
+      "type": "explained_by",
+      "familyId": "s017-d-message-response",
+      "bridgeTr": "Kehf’te uyarılan isnat İsrâ’da açıkça reddedilir.",
+      "contributionTr": "Uyarının konusu ile Allah hakkında olumlanan tenzih sınırı birlikte belirginleşir.",
+      "differenceTr": "Kehf iddiayı dile getirenleri uyarır; İsrâ çocuk edinmeyi doğrudan nefyeder.",
+      "scopeTr": "İsnadın alıntı oluşu korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-5",
+      "from": "s018-7-test",
+      "to": "s018-8-barren",
+      "type": "complemented_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Yeryüzü süsünün sınama amacı, sonradan yok oluş bildirimiyle birlikte okunur.",
+      "contributionTr": "Sınamanın geçici nimet ortamında gerçekleştiği belirginleşir.",
+      "differenceTr": "7 süs ve amaç; 8 çoraklaşma bildirimi.",
+      "scopeTr": "Süsün varlığı kendi başına ahlâkî kötülük değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-6",
+      "from": "s018-10-refuge",
+      "to": "s018-11-sleep",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Sığınma olayını uzun uyku anlatımı takip eder.",
+      "contributionTr": "Gençlerin seçimiyle anlatılan ilâhî müdahale ayrılır.",
+      "differenceTr": "10 gençlerin eylemi, 11 Allah’ın bildirdiği müdahale.",
+      "scopeTr": "Her sığınma için aynı sonucun garantisi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-7",
+      "from": "s018-11-sleep",
+      "to": "s018-12-wake-test",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Uzun uyku anlatımını kaldırılma ve süre hesabı izler.",
+      "contributionTr": "Kıssanın zaman akışı ve uyanışın belirtilen amacı görünür.",
+      "differenceTr": "11 uyku; 12 uyanış ve iki grubun hesabı.",
+      "scopeTr": "Kıyamet dirilişi ile dünya içindeki uyanış özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-8",
+      "from": "s018-13-faith",
+      "to": "s018-14-steadfast",
+      "type": "complemented_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Gençlerin iman tanıtımı kalplerinin sağlamlaştırılmasıyla tamamlanır.",
+      "contributionTr": "İnanç beyanı öncesindeki ilâhî destek anlatısı ayırt edilir.",
+      "differenceTr": "13 iman ve hidayet bağlamı, 14 kalbin sağlamlaştırılması.",
+      "scopeTr": "Bu kıssanın anlatımı bütün iman deneyimlerinin tek şeması değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-9",
+      "from": "s018-14-no-other",
+      "to": "s018-15-people-gods",
+      "type": "contrasted_with",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Gençlerin başka ilâha yönelmeme beyanı kavimlerinin tutumuyla karşılaştırılır.",
+      "contributionTr": "Çatışmanın konusu iki farklı ibadet yönelimi olarak görülür.",
+      "differenceTr": "14 gençlerin kendi sözü; 15 kavimleri hakkındaki söz.",
+      "scopeTr": "Kavme dair alıntı tarihsel bağlamından koparılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-10",
+      "from": "s018-10-mercy-prayer",
+      "to": "s018-16-mercy-hope",
+      "type": "complemented_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "İlk rahmet duası sığınma öğüdündeki rahmet ümidiyle yankılanır.",
+      "contributionTr": "Dua ile güven ifade eden öğüt arasındaki anlam yakınlığı görülür.",
+      "differenceTr": "10 talep; 16 anlatı içindeki ümit.",
+      "scopeTr": "Dua sonucu mekanik veya evrensel bir garanti değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-11",
+      "from": "s018-17-sunrise",
+      "to": "s018-18-appearance",
+      "type": "complemented_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Mağaranın güneş tasviri içerideki gençlerin görünümüyle tamamlanır.",
+      "contributionTr": "Mekân betimi ve algı-gerçek ayrımı aynı sahnenin parçalarıdır.",
+      "differenceTr": "17 dış mekân ve ışık, 18 gençlerin uykusu.",
+      "scopeTr": "Tıbbi veya coğrafi kesinlik iddiası oluşturmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-12",
+      "from": "s018-12-wake-test",
+      "to": "nar-18-19-awakening",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Uyanışa bağlanan süre hesabı, sonradan gençlerin kendi aralarındaki sorularıyla tamamlanır.",
+      "contributionTr": "Uyanışın iki farklı amaç ifadesi ve muhatap çevresi ayrılır.",
+      "differenceTr": "12 iki grubun hesabı; 19 gençlerin birbirini sorgulaması.",
+      "scopeTr": "İki grubun kimliği bu bağla kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-13",
+      "from": "s018-19-care",
+      "to": "s018-20-risk",
+      "type": "supported_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Gizlilik ve tedbir önerisinin gerekçesi sonraki tehlike anlatımıdır.",
+      "contributionTr": "Dikkatli davranma isteğinin bağlam içi nedeni anlaşılır.",
+      "differenceTr": "19 tedbir emri; 20 yakalanma halinde dile getirilen risk.",
+      "scopeTr": "Belirli gençlerin güvenlik bağlamı dışında genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-14",
+      "from": "s018-19-estimate",
+      "to": "s018-25-duration",
+      "type": "contrasted_with",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Gençlerin kısa süre tahmini üç yüz ve dokuz yıl ifadesiyle karşılaştırılır.",
+      "contributionTr": "Öznel süre algısı ile anlatıdaki sayısal süre arasındaki fark görünür.",
+      "differenceTr": "19 uyananların tahmini; 25 sayısal ifade.",
+      "scopeTr": "25’in söyleyen ve takvim yorumu açık tutulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-15",
+      "from": "s018-19-knowledge",
+      "to": "nar-18-26-duration-limit",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Gençlerin süreyi Rablerinin daha iyi bildiği sözü ilâhî hitapta verilen cevapla birlikte okunur.",
+      "contributionTr": "Kıssa kişisinin bilgi sınırı ile peygambere öğretilen cevap ayrılır.",
+      "differenceTr": "19 gençlerin sözü; 26 söylenmesi istenen cevap.",
+      "scopeTr": "Bütün zaman hesabı geçersiz ilan edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-16",
+      "from": "s018-22-count-knowledge",
+      "to": "nar-18-26-duration-limit",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Sayı ve süre için ayrı ayrı ilâhî bilgiye başvurulur.",
+      "contributionTr": "İki farklı belirsizlik alanının ortak epistemik sınırı belirginleşir.",
+      "differenceTr": "22 kişi sayısı; 26 kalış süresi.",
+      "scopeTr": "İki belirsizlik aynı veri veya aynı soru değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-17",
+      "from": "s018-25-duration",
+      "to": "nar-18-26-duration-limit",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Sayısal kalış ifadesini ilâhî bilginin üstünlüğü izler.",
+      "contributionTr": "Süre bilgisinin nasıl sunulduğu ile epistemik sınır birlikte görülür.",
+      "differenceTr": "25 sayı; 26 bilgiye ilişkin hitap.",
+      "scopeTr": "Tefsir ihtilafları ve takvim yorumu kapatılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-18",
+      "from": "s018-23-tomorrow",
+      "to": "s018-24-will",
+      "type": "conditioned_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Yarın yapma sözü 24. ayette açık istisnayla sınırlandırılır.",
+      "contributionTr": "Yasağın plan yapmaya değil ilâhî iradeden bağımsız kesin ifadeye yöneldiği anlaşılır.",
+      "differenceTr": "23 nehiy; 24 istisna cümlesi.",
+      "scopeTr": "İstisna yalnız ilgili gelecek sözüne uygulanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-19",
+      "from": "s018-26-no-partner",
+      "to": "s017-111-no-partner",
+      "type": "complemented_by",
+      "familyId": "s017-d-message-response",
+      "bridgeTr": "Hükümde ortak etmeme ve mülkte ortağın bulunmaması tenzih açısından birlikte okunur.",
+      "contributionTr": "İlâhî hüküm ve mülk kavramları birbirine karıştırılmadan ortaklık reddi görünür.",
+      "differenceTr": "26 hükme ortak etmeme; 17:111 mülkte ortak olmama.",
+      "scopeTr": "İki ayrı ifade aynı kanonik önerme veya insanlara ilişkin siyasal kural değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s018-a-r-20",
+      "from": "s018-1-praise",
+      "to": "s017-111-praise",
+      "type": "reformulated_by",
+      "familyId": "s017-d-message-response",
+      "bridgeTr": "Kehf’in başlangıcındaki hamd İsrâ’nın sonunda söylenmesi istenen hamd ile aynı ilâhî yönelişi dile getirir.",
+      "contributionTr": "Sûre geçişinde haber ile söylenmesi istenen ifade arasındaki bağ görülür.",
+      "differenceTr": "18:1 vahyin niteliği bağlamı; 17:111 tenzih emri bağlamı.",
+      "scopeTr": "Haber ile emir kipleri özdeş sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "18:21",
+      "toVerse": "18:16",
+      "reasonTr": "Bir grubun mescit teklifi ile gençlerin mağaraya sığınma öğüdü aynı ilâhî emir değildir."
+    },
+    {
+      "fromVerse": "18:12",
+      "toVerse": "17:99",
+      "reasonTr": "Uykudan kaldırılma ve yeniden yaratma sırf diriliş teması nedeniyle aynı olay kabul edilmez."
+    }
+  ]
+}
