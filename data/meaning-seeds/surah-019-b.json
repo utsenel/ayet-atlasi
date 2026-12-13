@@ -1,0 +1,2593 @@
+{
+  "metadata": {
+    "id": "surah-019-b",
+    "surahId": 19,
+    "range": [
+      41,
+      65
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s019-b-prophetic-worship-return",
+      "titleTr": "Meryem: peygamberlerin tebliği, kulluk ve dönüş",
+      "questionTr": "İbrâhim ve diğer peygamberlerin sözleri, ibadet ve tövbe bağlamı nasıl okunur?",
+      "summaryTr": "Kıssaların ayrı konuşmacıları, nesillerin tutum farkı, istisna ve ilâhî emir sınırları ayrı tutulur.",
+      "searchTermsTr": [
+        "İbrâhim",
+        "Mûsâ",
+        "İsmâil",
+        "İdrîs",
+        "namaz",
+        "tövbe",
+        "vahiy"
+      ],
+      "mainVerseIds": [
+        "19:41",
+        "19:42",
+        "19:43",
+        "19:44",
+        "19:45",
+        "19:46",
+        "19:47",
+        "19:48",
+        "19:49",
+        "19:50",
+        "19:51",
+        "19:52",
+        "19:53",
+        "19:54",
+        "19:55",
+        "19:56",
+        "19:57",
+        "19:58",
+        "19:59",
+        "19:60",
+        "19:61",
+        "19:62",
+        "19:63",
+        "19:64",
+        "19:65"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s019-41-mention",
+      "verseId": "19:41",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Kitapta İbrâhim'in anılması emredilir.",
+      "patternAr": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ إِبْرَٰهِيمَ",
+      "predicate": {
+        "id": "s019_41_mention",
+        "labelTr": "Kitapta İbrâhim'in anılması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:40"
+      ],
+      "scopeTr": "İzleyen kıssaya giriş.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2291/41-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-41-truth",
+      "verseId": "19:41",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim özü sözü doğru bir peygamber olarak nitelenir.",
+      "patternAr": "إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا",
+      "predicate": {
+        "id": "s019_41_truth",
+        "labelTr": "İbrâhim özü sözü doğru bir peygamber olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:40"
+      ],
+      "scopeTr": "Nebî nitelemesi resul oluşunu dışlamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2291/41-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-42-question",
+      "verseId": "19:42",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s006-prophetic-guidance",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim babasına işitmeyen, görmeyen ve yarar sağlamayan şeye neden taptığını sorar.",
+      "patternAr": "يَٰٓأَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِى عَنكَ شَيْـًٔا",
+      "predicate": {
+        "id": "s019_42_question",
+        "labelTr": "İbrâhim babasına işitmeyen, görmeyen ve yarar sağlamayan şeye neden taptığını sorar."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:41"
+      ],
+      "scopeTr": "İbadet edilen nesneler hakkındaki sorgudur; insanın fiziksel engelliliğine değer hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-43-knowledge",
+      "verseId": "19:43",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim babasına kendisine ulaşan fakat babasına ulaşmamış bilgiden söz eder.",
+      "patternAr": "إِنِّى قَدْ جَآءَنِى مِنَ ٱلْعِلْمِ مَا لَمْ يَأْتِكَ",
+      "predicate": {
+        "id": "s019_43_knowledge",
+        "labelTr": "İbrâhim babasına kendisine ulaşan fakat babasına ulaşmamış bilgiden söz eder."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:42"
+      ],
+      "scopeTr": "Bilgi iddiası peygamberin bu konuşmasına özgüdür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-43-follow",
+      "verseId": "19:43",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim babasını kendisine uymaya çağırır ve doğru yola yönelteceğini söyler.",
+      "patternAr": "فَٱتَّبِعْنِىٓ أَهْدِكَ صِرَٰطًا سَوِيًّا",
+      "predicate": {
+        "id": "s019_43_follow",
+        "labelTr": "İbrâhim babasını kendisine uymaya çağırır ve doğru yola yönelteceğini söyler."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:42"
+      ],
+      "scopeTr": "Her genç veya öğreticinin mutlak itaati çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-44-prohibit",
+      "verseId": "19:44",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim babasından şeytana kulluk etmemesini ister.",
+      "patternAr": "لَا تَعْبُدِ ٱلشَّيْطَٰنَ",
+      "predicate": {
+        "id": "s019_44_prohibit",
+        "labelTr": "İbrâhim babasından şeytana kulluk etmemesini ister."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:43"
+      ],
+      "scopeTr": "Şeytanî itaate ilişkin tefsir açıklaması ayrı tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-44-rebellion",
+      "verseId": "19:44",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim şeytanın Rahmân'a karşı asi olduğunu bildirir.",
+      "patternAr": "إِنَّ ٱلشَّيْطَٰنَ كَانَ لِلرَّحْمَٰنِ عَصِيًّا",
+      "predicate": {
+        "id": "s019_44_rebellion",
+        "labelTr": "İbrâhim şeytanın Rahmân'a karşı asi olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:43"
+      ],
+      "scopeTr": "44'teki sakındırmanın gerekçesidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-45-fear",
+      "verseId": "19:45",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim babasının ilâhî azaba uğrayıp şeytanın velisi olmasından korktuğunu söyler.",
+      "patternAr": "إِنِّىٓ أَخَافُ أَن يَمَسَّكَ عَذَابٌ مِّنَ ٱلرَّحْمَٰنِ فَتَكُونَ لِلشَّيْطَٰنِ وَلِيًّا",
+      "predicate": {
+        "id": "s019_45_fear",
+        "labelTr": "İbrâhim babasının ilâhî azaba uğrayıp şeytanın velisi olmasından korktuğunu söyler."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:44"
+      ],
+      "scopeTr": "Endişe ifadesidir, babanın akıbetine dair gerçekleşmiş haber değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "19:45",
+          "patternAr": "فَتَكُونَ لِلشَّيْطَٰنِ وَلِيًّا",
+          "labelTr": "Endişe edilen sonuç: şeytanın velisi olmak."
+        }
+      ]
+    },
+    {
+      "id": "s019-46-question",
+      "verseId": "19:46",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Babası İbrâhim'in kendi ilâhlarından yüz çevirip çevirmediğini sorar.",
+      "patternAr": "أَرَاغِبٌ أَنتَ عَنْ ءَالِهَتِى يَٰٓإِبْرَٰهِيمُ",
+      "predicate": {
+        "id": "s019_46_question",
+        "labelTr": "Babası İbrâhim'in kendi ilâhlarından yüz çevirip çevirmediğini sorar."
+      },
+      "speaker": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:45"
+      ],
+      "scopeTr": "Babanın ilâh iddiası anlatıcının tasdiki değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-46-threat",
+      "verseId": "19:46",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Babası İbrâhim vazgeçmezse onu taşlayacağını söyler.",
+      "patternAr": "لَئِن لَّمْ تَنتَهِ لَأَرْجُمَنَّكَ",
+      "predicate": {
+        "id": "s019_46_threat",
+        "labelTr": "Babası İbrâhim vazgeçmezse onu taşlayacağını söyler."
+      },
+      "speaker": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:45"
+      ],
+      "scopeTr": "Şartlı tehdit aktarılır; onay veya genel ceza kuralı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:46",
+          "patternAr": "لَئِن لَّمْ تَنتَهِ",
+          "labelTr": "Vazgeçmezse."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-46-leave",
+      "verseId": "19:46",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Babası İbrâhim'den uzun süre uzak durmasını ister.",
+      "patternAr": "وَٱهْجُرْنِى مَلِيًّا",
+      "predicate": {
+        "id": "s019_46_leave",
+        "labelTr": "Babası İbrâhim'den uzun süre uzak durmasını ister."
+      },
+      "speaker": {
+        "id": "abraham_father",
+        "labelTr": "İbrâhim'in babası",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "contextVerseIds": [
+        "19:45"
+      ],
+      "scopeTr": "Babanın tehdidiyle aynı konuşmadadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-47-peace",
+      "verseId": "19:47",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim babasına esenlik sözüyle cevap verir.",
+      "patternAr": "سَلَٰمٌ عَلَيْكَ",
+      "predicate": {
+        "id": "s019_47_peace",
+        "labelTr": "İbrâhim babasına esenlik sözüyle cevap verir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "contextVerseIds": [
+        "19:46"
+      ],
+      "scopeTr": "Kıssa cevabı; bütün karşılaşmalara tek bir hitap kuralı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-47-forgive",
+      "verseId": "19:47",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s009-e-return-and-discerning"
+      ],
+      "statementTr": "İbrâhim babası için Rabbinden bağışlanma dileyeceğini söyler.",
+      "patternAr": "سَأَسْتَغْفِرُ لَكَ رَبِّىٓ",
+      "predicate": {
+        "id": "s019_47_forgive",
+        "labelTr": "İbrâhim babası için Rabbinden bağışlanma dileyeceğini söyler."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "contextVerseIds": [
+        "19:46"
+      ],
+      "scopeTr": "Duanın kabul edildiği veya sınırsız sürdüğü söylenmez; 9:114 zaman sınırını açıklar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-47-kind",
+      "verseId": "19:47",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim Rabbinin kendisine lütufkâr olduğunu bildirir.",
+      "patternAr": "إِنَّهُۥ كَانَ بِى حَفِيًّا",
+      "predicate": {
+        "id": "s019_47_kind",
+        "labelTr": "İbrâhim Rabbinin kendisine lütufkâr olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:46"
+      ],
+      "scopeTr": "Kendi Rabbiyle ilişkisine dair sözdür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-48-withdraw",
+      "verseId": "19:48",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim muhataplarından ve Allah dışında çağırdıklarından ayrılacağını bildirir.",
+      "patternAr": "وَأَعْتَزِلُكُمْ وَمَا تَدْعُونَ مِن دُونِ ٱللَّهِ",
+      "predicate": {
+        "id": "s019_48_withdraw",
+        "labelTr": "İbrâhim muhataplarından ve Allah dışında çağırdıklarından ayrılacağını bildirir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "contextVerseIds": [
+        "19:47"
+      ],
+      "scopeTr": "Belli inanç ve baskı bağlamı; tüm aile ilişkilerini koparma emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-48-pray",
+      "verseId": "19:48",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim Rabbine dua edeceğini bildirir.",
+      "patternAr": "وَأَدْعُوا۟ رَبِّى",
+      "predicate": {
+        "id": "s019_48_pray",
+        "labelTr": "İbrâhim Rabbine dua edeceğini bildirir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "contextVerseIds": [
+        "19:47"
+      ],
+      "scopeTr": "Önceki ayrılma beyanıyla birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-48-hope",
+      "verseId": "19:48",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İbrâhim Rabbine duasında bedbaht olmamayı umar.",
+      "patternAr": "عَسَىٰٓ أَلَّآ أَكُونَ بِدُعَآءِ رَبِّى شَقِيًّا",
+      "predicate": {
+        "id": "s019_48_hope",
+        "labelTr": "İbrâhim Rabbine duasında bedbaht olmamayı umar."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_desire",
+      "contextVerseIds": [
+        "19:47"
+      ],
+      "scopeTr": "Ümit, belirli dünyevî sonucun garantisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-49-gift",
+      "verseId": "19:49",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s014-b-word-prayer-account"
+      ],
+      "statementTr": "İbrâhim onlardan ve taptıklarından ayrılınca Allah ona İshak ve Ya‘kūb'u bağışladığını bildirir.",
+      "patternAr": "فَلَمَّا ٱعْتَزَلَهُمْ وَمَا يَعْبُدُونَ مِن دُونِ ٱللَّهِ وَهَبْنَا لَهُۥٓ إِسْحَٰقَ وَيَعْقُوبَ",
+      "predicate": {
+        "id": "s019_49_gift",
+        "labelTr": "İbrâhim onlardan ve taptıklarından ayrılınca Allah ona İshak ve Ya‘kūb'u bağışladığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:48"
+      ],
+      "scopeTr": "Anlatıdaki ardışıklık her ayrılmaya aynı nesil vaadi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2299/49-50-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:49",
+          "patternAr": "فَلَمَّا ٱعْتَزَلَهُمْ وَمَا يَعْبُدُونَ مِن دُونِ ٱللَّهِ",
+          "labelTr": "Onlardan ve Allah dışında taptıklarından ayrılınca."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-49-prophets",
+      "verseId": "19:49",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah anılanların her birini peygamber kıldığını bildirir.",
+      "patternAr": "وَكُلًّا جَعَلْنَا نَبِيًّا",
+      "predicate": {
+        "id": "s019_49_prophets",
+        "labelTr": "Allah anılanların her birini peygamber kıldığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:48"
+      ],
+      "scopeTr": "Her soy üyesine peygamberlik genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2299/49-50-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-50-mercy",
+      "verseId": "19:50",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah onlara rahmetinden bağışta bulunduğunu bildirir.",
+      "patternAr": "وَوَهَبْنَا لَهُم مِّن رَّحْمَتِنَا",
+      "predicate": {
+        "id": "s019_50_mercy",
+        "labelTr": "Allah onlara rahmetinden bağışta bulunduğunu bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:49"
+      ],
+      "scopeTr": "49'da anılan kişilere gönderge; rahmetin tüm ayrıntısı verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2299/49-50-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-50-renown",
+      "verseId": "19:50",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah onlara yüksek bir doğrulukla anılma nasip ettiğini bildirir.",
+      "patternAr": "وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا",
+      "predicate": {
+        "id": "s019_50_renown",
+        "labelTr": "Allah onlara yüksek bir doğrulukla anılma nasip ettiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:49"
+      ],
+      "scopeTr": "Lisan-ı sıdkın kapsamı ayrıntılı incelemeye açıktır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2299/49-50-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-51-mention",
+      "verseId": "19:51",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Kitapta Mûsâ'nın anılması emredilir.",
+      "patternAr": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مُوسَىٰٓ",
+      "predicate": {
+        "id": "s019_51_mention",
+        "labelTr": "Kitapta Mûsâ'nın anılması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:50"
+      ],
+      "scopeTr": "Yeni kıssa girişi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-51-chosen",
+      "verseId": "19:51",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Mûsâ muhlas olarak nitelenir.",
+      "patternAr": "إِنَّهُۥ كَانَ مُخْلَصًا",
+      "predicate": {
+        "id": "s019_51_chosen",
+        "labelTr": "Mûsâ muhlas olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:50"
+      ],
+      "scopeTr": "Seçilmişlik ve ihlâs/kıraat açıklaması açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-51-messenger",
+      "verseId": "19:51",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Mûsâ elçi ve peygamber olarak nitelenir.",
+      "patternAr": "وَكَانَ رَسُولًا نَّبِيًّا",
+      "predicate": {
+        "id": "s019_51_messenger",
+        "labelTr": "Mûsâ elçi ve peygamber olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:50"
+      ],
+      "scopeTr": "İki nitelemenin bütün kelâmî ayrımı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-52-call",
+      "verseId": "19:52",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah Mûsâ'ya Tûr'un sağ tarafından seslendiğini bildirir.",
+      "patternAr": "وَنَٰدَيْنَٰهُ مِن جَانِبِ ٱلطُّورِ ٱلْأَيْمَنِ",
+      "predicate": {
+        "id": "s019_52_call",
+        "labelTr": "Allah Mûsâ'ya Tûr'un sağ tarafından seslendiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:51"
+      ],
+      "scopeTr": "Coğrafyanın kesin koordinatı verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-52-near",
+      "verseId": "19:52",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah Mûsâ'yı gizli söyleşi için yakınlaştırdığını bildirir.",
+      "patternAr": "وَقَرَّبْنَٰهُ نَجِيًّا",
+      "predicate": {
+        "id": "s019_52_near",
+        "labelTr": "Allah Mûsâ'yı gizli söyleşi için yakınlaştırdığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:51"
+      ],
+      "scopeTr": "Yakınlık maddî mesafe olarak kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-53-harun",
+      "verseId": "19:53",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah Mûsâ'ya rahmetinden kardeşi Hârûn'u peygamber olarak verdiğini bildirir.",
+      "patternAr": "وَوَهَبْنَا لَهُۥ مِن رَّحْمَتِنَآ أَخَاهُ هَٰرُونَ نَبِيًّا",
+      "predicate": {
+        "id": "s019_53_harun",
+        "labelTr": "Allah Mûsâ'ya rahmetinden kardeşi Hârûn'u peygamber olarak verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:52"
+      ],
+      "scopeTr": "Hârûn'un ayrı peygamberlik niteliği korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-54-mention",
+      "verseId": "19:54",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Kitapta İsmâil'in anılması emredilir.",
+      "patternAr": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ إِسْمَٰعِيلَ",
+      "predicate": {
+        "id": "s019_54_mention",
+        "labelTr": "Kitapta İsmâil'in anılması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:53"
+      ],
+      "scopeTr": "Yeni kıssa girişi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2304/54-55-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-54-promise",
+      "verseId": "19:54",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İsmâil sözünde doğru biri olarak nitelenir.",
+      "patternAr": "إِنَّهُۥ كَانَ صَادِقَ ٱلْوَعْدِ",
+      "predicate": {
+        "id": "s019_54_promise",
+        "labelTr": "İsmâil sözünde doğru biri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "ismail",
+        "labelTr": "İsmâil",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:53"
+      ],
+      "scopeTr": "Belirli tarihî rivayet ayetle özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2304/54-55-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-54-messenger",
+      "verseId": "19:54",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İsmâil elçi ve peygamber olarak nitelenir.",
+      "patternAr": "وَكَانَ رَسُولًا نَّبِيًّا",
+      "predicate": {
+        "id": "s019_54_messenger",
+        "labelTr": "İsmâil elçi ve peygamber olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "ismail",
+        "labelTr": "İsmâil",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:53"
+      ],
+      "scopeTr": "İki niteleme birlikte korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2304/54-55-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-55-worship",
+      "verseId": "19:55",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s014-b-word-prayer-account",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "İsmâil ehline namazı ve zekâtı emrederdi.",
+      "patternAr": "وَكَانَ يَأْمُرُ أَهْلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ",
+      "predicate": {
+        "id": "s019_55_worship",
+        "labelTr": "İsmâil ehline namazı ve zekâtı emrederdi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "ismail",
+        "labelTr": "İsmâil",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:54"
+      ],
+      "scopeTr": "Ehl için aile/halk kapsamı açık; ibadetlerin tarihî biçimi belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2304/54-55-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-55-pleasing",
+      "verseId": "19:55",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İsmâil Rabbi katında hoşnut olunan biri olarak nitelenir.",
+      "patternAr": "وَكَانَ عِندَ رَبِّهِۦ مَرْضِيًّا",
+      "predicate": {
+        "id": "s019_55_pleasing",
+        "labelTr": "İsmâil Rabbi katında hoşnut olunan biri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "ismail",
+        "labelTr": "İsmâil",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:54"
+      ],
+      "scopeTr": "Rıza bildirimi tek bir fiile otomatik formül değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2304/54-55-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-56-mention",
+      "verseId": "19:56",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Kitapta İdrîs'in anılması emredilir.",
+      "patternAr": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ إِدْرِيسَ",
+      "predicate": {
+        "id": "s019_56_mention",
+        "labelTr": "Kitapta İdrîs'in anılması emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:55"
+      ],
+      "scopeTr": "Yeni kıssa girişi.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2306/56-57-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-56-truth",
+      "verseId": "19:56",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "İdrîs özü sözü doğru bir peygamber olarak nitelenir.",
+      "patternAr": "إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا",
+      "predicate": {
+        "id": "s019_56_truth",
+        "labelTr": "İdrîs özü sözü doğru bir peygamber olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "idris",
+        "labelTr": "İdrîs",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:55"
+      ],
+      "scopeTr": "İbrâhim ile aynı kişi veya aynı tarihî rol değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2306/56-57-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-57-raise",
+      "verseId": "19:57",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah İdrîs'i yüksek bir konuma yükselttiğini bildirir.",
+      "patternAr": "وَرَفَعْنَٰهُ مَكَانًا عَلِيًّا",
+      "predicate": {
+        "id": "s019_57_raise",
+        "labelTr": "Allah İdrîs'i yüksek bir konuma yükselttiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:56"
+      ],
+      "scopeTr": "Mânevî derece ve mekân yorumu açık; konumun ayrıntısı kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2306/56-57-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-58-favor",
+      "verseId": "19:58",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Anılanlar Allah'ın nimet verdiği peygamberler içinde gösterilir.",
+      "patternAr": "أُو۟لَٰٓئِكَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ",
+      "predicate": {
+        "id": "s019_58_favor",
+        "labelTr": "Anılanlar Allah'ın nimet verdiği peygamberler içinde gösterilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:57"
+      ],
+      "scopeTr": "Önceki kıssaların kişi göndergesi; Meryem'in peygamberliği bu ibareden otomatik çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-58-lineage",
+      "verseId": "19:58",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Anılan seçkin kişiler Âdem'in soyu, Nûh ile taşınanlar ve İbrâhim ile İsrâil'in soyu bağlamında tanıtılır.",
+      "patternAr": "مِن ذُرِّيَّةِ ءَادَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوحٍ وَمِن ذُرِّيَّةِ إِبْرَٰهِيمَ وَإِسْرَٰٓءِيلَ",
+      "predicate": {
+        "id": "s019_58_lineage",
+        "labelTr": "Anılan seçkin kişiler Âdem'in soyu, Nûh ile taşınanlar ve İbrâhim ile İsrâil'in soyu bağlamında tanıtılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:57"
+      ],
+      "scopeTr": "Bütün grupların tek tek hangi kişiyi içerdiği tefsirden ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-58-guidance",
+      "verseId": "19:58",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Anılanlar Allah'ın hidayete erdirip seçtikleri arasında belirtilir.",
+      "patternAr": "وَمِمَّنْ هَدَيْنَا وَٱجْتَبَيْنَآ",
+      "predicate": {
+        "id": "s019_58_guidance",
+        "labelTr": "Anılanlar Allah'ın hidayete erdirip seçtikleri arasında belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:57"
+      ],
+      "scopeTr": "Soy tek başına seçilmişlik ölçütü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-58-prostrate",
+      "verseId": "19:58",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Rahmân'ın ayetleri okunduğunda bu kişilerin ağlayarak secdeye kapandığı bildirilir.",
+      "patternAr": "إِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُ ٱلرَّحْمَٰنِ خَرُّوا۟ سُجَّدًا وَبُكِيًّا",
+      "predicate": {
+        "id": "s019_58_prostrate",
+        "labelTr": "Rahmân'ın ayetleri okunduğunda bu kişilerin ağlayarak secdeye kapandığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "19:57"
+      ],
+      "scopeTr": "Anılan grubun cevabı; her okuma için aynı bedensel tepki şartı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:58",
+          "patternAr": "إِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُ ٱلرَّحْمَٰنِ",
+          "labelTr": "Rahmân'ın ayetleri kendilerine okunduğunda."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-59-successors",
+      "verseId": "19:59",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Anılanlardan sonra bir neslin geldiği bildirilir.",
+      "patternAr": "فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ",
+      "predicate": {
+        "id": "s019_59_successors",
+        "labelTr": "Anılanlardan sonra bir neslin geldiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "19:58"
+      ],
+      "scopeTr": "Bütün sonraki insanlar aynı grupta değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-59-neglect",
+      "verseId": "19:59",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Bu neslin namazı zayi ettiği bildirilir.",
+      "patternAr": "أَضَاعُوا۟ ٱلصَّلَوٰةَ",
+      "predicate": {
+        "id": "s019_59_neglect",
+        "labelTr": "Bu neslin namazı zayi ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:58"
+      ],
+      "scopeTr": "Terk ve gereği gibi eda etmeme yorumları açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-59-desires",
+      "verseId": "19:59",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Bu neslin arzuların peşinden gittiği bildirilir.",
+      "patternAr": "وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ",
+      "predicate": {
+        "id": "s019_59_desires",
+        "labelTr": "Bu neslin arzuların peşinden gittiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:58"
+      ],
+      "scopeTr": "Her meşru arzu aynı niteleme altında değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-59-consequence",
+      "verseId": "19:59",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Önceki nitelikleri taşıyanların gayy ile karşılaşacağı bildirilir.",
+      "patternAr": "فَسَوْفَ يَلْقَوْنَ غَيًّا",
+      "predicate": {
+        "id": "s019_59_consequence",
+        "labelTr": "Önceki nitelikleri taşıyanların gayy ile karşılaşacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "contextVerseIds": [
+        "19:58"
+      ],
+      "scopeTr": "60'taki tövbe istisnası korunur; gayyın mahiyeti açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-60-repent",
+      "verseId": "19:60",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s018-d-justice-promise-account"
+      ],
+      "statementTr": "Tövbe edip iman eden ve iyi amel işleyenler önceki uyarıdan istisna edilir; cennete girecekleri bildirilir.",
+      "patternAr": "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ صَٰلِحًا فَأُو۟لَٰٓئِكَ يَدْخُلُونَ ٱلْجَنَّةَ",
+      "predicate": {
+        "id": "s019_60_repent",
+        "labelTr": "Tövbe edip iman eden ve iyi amel işleyenler önceki uyarıdan istisna edilir; cennete girecekleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:59"
+      ],
+      "scopeTr": "Üç nitelik birlikte ve 59'un bağlamında korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "19:60",
+          "patternAr": "إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ صَٰلِحًا",
+          "labelTr": "Tövbe, iman ve iyi amel sahibi olanlar."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-60-justice",
+      "verseId": "19:60",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Bu kişilerin hiçbir haksızlığa uğratılmayacağı bildirilir.",
+      "patternAr": "وَلَا يُظْلَمُونَ شَيْـًٔا",
+      "predicate": {
+        "id": "s019_60_justice",
+        "labelTr": "Bu kişilerin hiçbir haksızlığa uğratılmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:59"
+      ],
+      "scopeTr": "60'taki istisna grubuna ilişkin söz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-61-gardens",
+      "verseId": "19:61",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s013-a-signs-response"
+      ],
+      "statementTr": "Önceki cennet, Rahmân'ın kullarına gaybda vaat ettiği Adn cennetleri olarak nitelenir.",
+      "patternAr": "جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدَ ٱلرَّحْمَٰنُ عِبَادَهُۥ بِٱلْغَيْبِ",
+      "predicate": {
+        "id": "s019_61_gardens",
+        "labelTr": "Önceki cennet, Rahmân'ın kullarına gaybda vaat ettiği Adn cennetleri olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:60"
+      ],
+      "scopeTr": "Gayb ve Adn nitelemesinin ayrıntısı açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-61-promise",
+      "verseId": "19:61",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah'ın vaadinin gerçekleşeceği bildirilir.",
+      "patternAr": "إِنَّهُۥ كَانَ وَعْدُهُۥ مَأْتِيًّا",
+      "predicate": {
+        "id": "s019_61_promise",
+        "labelTr": "Allah'ın vaadinin gerçekleşeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "19:60"
+      ],
+      "scopeTr": "Bu cennet vaadi bağlamıdır; zaman hesaplanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-62-peace",
+      "verseId": "19:62",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Cennet ehlinin orada boş söz değil esenlik sözü işiteceği bildirilir.",
+      "patternAr": "لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَٰمًا",
+      "predicate": {
+        "id": "s019_62_peace",
+        "labelTr": "Cennet ehlinin orada boş söz değil esenlik sözü işiteceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "negative",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:61"
+      ],
+      "scopeTr": "İstisnanın dilsel türü ve selâmın söyleyeni açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "19:62",
+          "patternAr": "إِلَّا سَلَٰمًا",
+          "labelTr": "Esenlik sözü."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-62-provision",
+      "verseId": "19:62",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Cennet ehline orada sabah akşam rızık bulunduğu bildirilir.",
+      "patternAr": "وَلَهُمْ رِزْقُهُمْ فِيهَا بُكْرَةً وَعَشِيًّا",
+      "predicate": {
+        "id": "s019_62_provision",
+        "labelTr": "Cennet ehline orada sabah akşam rızık bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:61"
+      ],
+      "scopeTr": "Dünyevî astronomik saat düzeni kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-63-inherit",
+      "verseId": "19:63",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Bu cennetin Allah'ın kullarından takvâ sahibi olanlara verileceği bildirilir.",
+      "patternAr": "تِلْكَ ٱلْجَنَّةُ ٱلَّتِى نُورِثُ مِنْ عِبَادِنَا مَن كَانَ تَقِيًّا",
+      "predicate": {
+        "id": "s019_63_inherit",
+        "labelTr": "Bu cennetin Allah'ın kullarından takvâ sahibi olanlara verileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "19:62"
+      ],
+      "scopeTr": "Miras ifadesi dünya miras hukuku değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "19:63",
+          "patternAr": "مَن كَانَ تَقِيًّا",
+          "labelTr": "Takvâ sahibi kullar."
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-64-descent",
+      "verseId": "19:64",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Konuşan çoğul grubun ancak Rabbin emriyle indiği bildirilir.",
+      "patternAr": "وَمَا نَتَنَزَّلُ إِلَّا بِأَمْرِ رَبِّكَ",
+      "predicate": {
+        "id": "s019_64_descent",
+        "labelTr": "Konuşan çoğul grubun ancak Rabbin emriyle indiği bildirilir."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:63"
+      ],
+      "scopeTr": "Melek/Cebrâil çözümlemesi tefsir ve bağlamdandır; ayette isim açık değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "19:64",
+          "patternAr": "إِلَّا بِأَمْرِ رَبِّكَ",
+          "labelTr": "Ancak Rabbin emriyle."
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-64-ownership",
+      "verseId": "19:64",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Konuşanlar önlerindeki, arkalarındaki ve aradakilerin Allah'a ait olduğunu bildirir.",
+      "patternAr": "لَهُۥ مَا بَيْنَ أَيْدِينَا وَمَا خَلْفَنَا وَمَا بَيْنَ ذَٰلِكَ",
+      "predicate": {
+        "id": "s019_64_ownership",
+        "labelTr": "Konuşanlar önlerindeki, arkalarındaki ve aradakilerin Allah'a ait olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:63"
+      ],
+      "scopeTr": "Zaman ve mekân yorumları ayrı tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-64-forget",
+      "verseId": "19:64",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Rabbin unutkan olmadığı bildirilir.",
+      "patternAr": "وَمَا كَانَ رَبُّكَ نَسِيًّا",
+      "predicate": {
+        "id": "s019_64_forget",
+        "labelTr": "Rabbin unutkan olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "19:63"
+      ],
+      "scopeTr": "Vahyin gecikmesine dair tefsir bağlamı; iniş tarihi hesaplanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-65-lord",
+      "verseId": "19:65",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah göklerin, yerin ve aralarındakilerin Rabbi olarak nitelenir.",
+      "patternAr": "رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا",
+      "predicate": {
+        "id": "s019_65_lord",
+        "labelTr": "Allah göklerin, yerin ve aralarındakilerin Rabbi olarak nitelenir."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "contextVerseIds": [
+        "19:64"
+      ],
+      "scopeTr": "64–65 konuşma sınırı ve söyleyen çözümlemesi açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-65-worship",
+      "verseId": "19:65",
+      "familyIds": [
+        "s019-b-prophetic-worship-return",
+        "s019-a-mercy-birth-tawhid"
+      ],
+      "statementTr": "O'na kulluk edilmesi emredilir.",
+      "patternAr": "فَٱعْبُدْهُ",
+      "predicate": {
+        "id": "s019_65_worship",
+        "labelTr": "O'na kulluk edilmesi emredilir."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:64"
+      ],
+      "scopeTr": "Önceki Rab nitelemesiyle bağlantılı emir; hitap sınırı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-65-steadfast",
+      "verseId": "19:65",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "O'na kullukta sabır ve sebat istenir.",
+      "patternAr": "وَٱصْطَبِرْ لِعِبَٰدَتِهِۦ",
+      "predicate": {
+        "id": "s019_65_steadfast",
+        "labelTr": "O'na kullukta sabır ve sebat istenir."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "19:64"
+      ],
+      "scopeTr": "Kullukta süreklilik; başka sabır bağlamlarının hepsine indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s019-65-unique",
+      "verseId": "19:65",
+      "familyIds": [
+        "s019-b-prophetic-worship-return"
+      ],
+      "statementTr": "Allah'a semiyy bilip bilmediği muhataba sorulur.",
+      "patternAr": "هَلْ تَعْلَمُ لَهُۥ سَمِيًّا",
+      "predicate": {
+        "id": "s019_65_unique",
+        "labelTr": "Allah'a semiyy bilip bilmediği muhataba sorulur."
+      },
+      "speaker": {
+        "id": "s019_64_speakers",
+        "labelTr": "64–65 bağlamındaki aktarılan hitap (melek yorumu)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "19:64"
+      ],
+      "scopeTr": "Semiyy için adaş veya benzer yorumu; 7'deki Yahyâ nitelemesine özdeşlik taşınmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s019-b-r-1",
+      "from": "s019-42-question",
+      "to": "s019-43-follow",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "İbadet edilen nesneyi sorgulama, doğru yola çağrıyla devam eder.",
+      "contributionTr": "Eleştiri ile olumlu yönlendirme ayrılır.",
+      "differenceTr": "42 soru; 43 çağrı.",
+      "scopeTr": "Bütün bilgi sahiplerine mutlak itaat çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-2",
+      "from": "s019-44-prohibit",
+      "to": "s019-45-fear",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Şeytana kulluk etmeme çağrısı, babasının akıbetine ilişkin endişeyle birlikte okunur.",
+      "contributionTr": "Sakındırmanın ilişki bağlamı görünür.",
+      "differenceTr": "44 yasak; 45 korku.",
+      "scopeTr": "Korku gerçekleşmiş sonuç değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-3",
+      "from": "s019-43-follow",
+      "to": "s019-46-threat",
+      "type": "contrasted_with",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "İbrâhim'in yönlendirme çağrısına babasının vazgeçme tehdidi karşılık gelir.",
+      "contributionTr": "İki konuşmacının ayrı tutumu görünür.",
+      "differenceTr": "43 davet; 46 tehdit.",
+      "scopeTr": "Tehdit onaylanmış kural değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-4",
+      "from": "s019-46-threat",
+      "to": "s019-47-peace",
+      "type": "contrasted_with",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Tehdide karşı İbrâhim esenlik sözü söyler.",
+      "contributionTr": "Çatışmada söylem farkı görünür.",
+      "differenceTr": "46 baba tehdidi; 47 oğul cevabı.",
+      "scopeTr": "Her tehdit durumunda tek tepki zorunlu kılınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-5",
+      "from": "s019-47-forgive",
+      "to": "s019-48-withdraw",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Bağışlanma dileme niyeti ile inanç ayrılığı nedeniyle uzaklaşma birlikte okunur.",
+      "contributionTr": "Yakınlık duası ve inanç ayrımı karıştırılmaz.",
+      "differenceTr": "47 dua vaadi; 48 ayrılma kararı.",
+      "scopeTr": "Af duası sınırsız veya sonucu kesin değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-6",
+      "from": "s019-48-withdraw",
+      "to": "s019-49-gift",
+      "type": "narrative_resolved_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Ayrılma beyanını anlatıdaki gerçekleşme ve bağış izler.",
+      "contributionTr": "Niyet ve anlatılan sonuç ayrılır.",
+      "differenceTr": "48 İbrâhim'in sözü; 49 ilâhî anlatı.",
+      "scopeTr": "Her ayrılmaya evlat vaadi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-7",
+      "from": "s019-49-gift",
+      "to": "s019-50-mercy",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Belirli aile bağışı, sonraki rahmet bildirimiyle birlikte okunur.",
+      "contributionTr": "Belirli nimet ve geniş rahmet vurgusu ayrılır.",
+      "differenceTr": "49 İshak ve Ya‘kūb; 50 rahmet.",
+      "scopeTr": "Rahmet yalnız biyolojik soy anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-8",
+      "from": "s019-51-messenger",
+      "to": "s019-52-call",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Mûsâ'nın peygamberliği ona seslenilmesi anlatısıyla birlikte okunur.",
+      "contributionTr": "Elçilik niteliği ve belirli hitap olayı ayrılır.",
+      "differenceTr": "51 niteleme; 52 seslenme.",
+      "scopeTr": "Bütün peygamberlere aynı biçimde hitap edildiği çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-9",
+      "from": "s019-52-call",
+      "to": "s019-53-harun",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Mûsâ'ya hitap ve Hârûn'un peygamber olarak verilmesi iki ayrı bağış boyutudur.",
+      "contributionTr": "Mûsâ'nın tebliğ bağlamındaki destek görünür.",
+      "differenceTr": "52 hitap; 53 kardeş peygamber.",
+      "scopeTr": "Hârûn'un ayrı peygamberliği silinmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-10",
+      "from": "s019-56-truth",
+      "to": "s019-57-raise",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "İdrîs'in doğruluğu ve peygamberliği yükseltilme bildirimiyle birlikte okunur.",
+      "contributionTr": "Kişi niteliği ile ilâhî lütuf ayrılır.",
+      "differenceTr": "56 niteleme; 57 konum.",
+      "scopeTr": "Kesin fiziksel yer veya nedensel formül çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-11",
+      "from": "s019-55-worship",
+      "to": "s019-59-neglect",
+      "type": "contrasted_with",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "İsmâil'in namazı emretmesi sonraki neslin namazı zayi etmesiyle karşılaştırılır.",
+      "contributionTr": "İbadet sorumluluğu ve ihmali ayrılır.",
+      "differenceTr": "55 peygamberin tutumu; 59 sonraki nesil.",
+      "scopeTr": "Bütün sonraki nesiller itham edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-12",
+      "from": "s019-58-prostrate",
+      "to": "s019-59-desires",
+      "type": "contrasted_with",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Ayete secdeyle karşılık verenler ile arzulara uyan sonraki nesil karşılaştırılır.",
+      "contributionTr": "Pasajın nesiller arasındaki tutum ayrımı görünür.",
+      "differenceTr": "58 seçkin kişilerin cevabı; 59 yeni nesil.",
+      "scopeTr": "Her arzu veya duygu günah sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-13",
+      "from": "s019-59-consequence",
+      "to": "s019-60-repent",
+      "type": "specified_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Gayy uyarısının ardından tövbe, iman ve iyi amel istisnası gelir.",
+      "contributionTr": "Uyarının mutlaklaştırılmasını önler.",
+      "differenceTr": "59 uyarı; 60 istisna ve karşılık.",
+      "scopeTr": "İstisnanın üç niteliği birlikte tutulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-14",
+      "from": "s019-60-repent",
+      "to": "s019-61-gardens",
+      "type": "specified_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Cennete giriş vaadi Adn cennetleri nitelemesiyle ayrıntılanır.",
+      "contributionTr": "Giriş ve vaat edilen yer ayrılır.",
+      "differenceTr": "60 istisna grubu; 61 cennet niteliği.",
+      "scopeTr": "Cennetin fiziksel mahiyeti türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-15",
+      "from": "s019-61-gardens",
+      "to": "s019-62-peace",
+      "type": "specified_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Adn cennetlerinin bildirimi oradaki esenlik sözüyle ayrıntılanır.",
+      "contributionTr": "Vaat edilen yer ve iletişim niteliği birlikte görünür.",
+      "differenceTr": "61 cennet; 62 işitilen söz.",
+      "scopeTr": "Dünyevî konuşma kuralları çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-16",
+      "from": "s019-60-repent",
+      "to": "s019-63-inherit",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Tövbe, iman ve iyi amel istisnası takvâ sahiplerine verilen cennetle birlikte okunur.",
+      "contributionTr": "İki ayrı niteleme ve aynı pasajdaki vaadin bağlantısı görülür.",
+      "differenceTr": "60 istisna şartları; 63 takvâ.",
+      "scopeTr": "Takvânın bütün tanımı bu üç fiile indirgenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-17",
+      "from": "s019-64-ownership",
+      "to": "s019-65-lord",
+      "type": "complemented_by",
+      "familyId": "s019-b-prophetic-worship-return",
+      "bridgeTr": "Ön, arka ve aradakilerin Allah'a ait olması, gökler ve yerin Rabbinin anılmasıyla okunur.",
+      "contributionTr": "Mülkiyet ve rubûbiyet vurgusu ayrılır.",
+      "differenceTr": "64 konuşanların konumu; 65 âlemlerin Rabbi.",
+      "scopeTr": "Söyleyenin kesin sınırı tefsir incelemesine açıktır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-18",
+      "from": "s019-42-question",
+      "to": "s006-074-idols-question",
+      "type": "complemented_by",
+      "familyId": "s006-prophetic-guidance",
+      "bridgeTr": "İbrâhim'in babasının putlarını sorgulaması, bu sûrede işitme, görme ve fayda yokluğuyla gerekçelendirilir.",
+      "contributionTr": "Kıssa konuşmalarındaki farklı vurgu korunur.",
+      "differenceTr": "19:42 gerekçeli soru; 6:74 putları ilâh edinme sorusu.",
+      "scopeTr": "İki konuşmanın birebir aynı anda geçtiği ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-19",
+      "from": "s019-47-forgive",
+      "to": "s009-114-disavowal",
+      "type": "conditioned_by",
+      "familyId": "s009-e-return-and-discerning",
+      "bridgeTr": "Babaya af dileme vaadi, düşmanlık açıklık kazanınca uzaklaşma bildirimiyle sınırlandırılır.",
+      "contributionTr": "Dua niyeti ile sonraki zaman sınırı görünür.",
+      "differenceTr": "19:47 gelecek niyeti; 9:114 sonraki ayrılma.",
+      "scopeTr": "Bütün aile ilişkileri için otomatik kopuş kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-20",
+      "from": "s019-49-gift",
+      "to": "s014-39-gift",
+      "type": "complemented_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "İshak'ın bağışlanması, İbrâhim'in yaşlılığında İsmâil ve İshak için hamdiyle birlikte okunur.",
+      "contributionTr": "İlâhî anlatı ile peygamberin şükrü ayrılır.",
+      "differenceTr": "19:49 İshak ve Ya‘kūb; 14:39 İsmâil ve İshak.",
+      "scopeTr": "Ya‘kūb ile İsmâil özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-21",
+      "from": "s019-55-worship",
+      "to": "s014-40-prayer",
+      "type": "complemented_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "İbrâhim'in soyundan namazı ikame edenler için duası İsmâil'in ehline namaz çağrısıyla okunur.",
+      "contributionTr": "Dua ve peygamberin fiilî sorumluluğu ayrılır.",
+      "differenceTr": "19:55 emir alışkanlığı; 14:40 dua.",
+      "scopeTr": "Bütün nesil için gerçekleşme garantisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-22",
+      "from": "s019-55-worship",
+      "to": "s019-31-worship",
+      "type": "complemented_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "İsmâil'in ehline namaz ve zekât çağrısı, Îsâ'nın kendisine bu ibadetlerin emredildiğini söylemesiyle birlikte okunur.",
+      "contributionTr": "İbadetin kişisel ve topluluğa yönelik boyutu ayrılır.",
+      "differenceTr": "55 İsmâil'in çağrısı; 31 Îsâ'nın sözü.",
+      "scopeTr": "İbadetlerin tarihî biçimleri aynı varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-23",
+      "from": "s019-61-gardens",
+      "to": "s013-23-gardens",
+      "type": "complemented_by",
+      "familyId": "s013-a-signs-response",
+      "bridgeTr": "Adn cennetleri vaadi Ra‘d'daki giriş bildirimiyle birlikte okunur.",
+      "contributionTr": "İki pasajın farklı niteliklerle aynı cennet adını kullanması görülür.",
+      "differenceTr": "19:61 gaybda vaat; 13:23 önceki niteliklere bağlı giriş.",
+      "scopeTr": "Aile kapsamı veya önceki koşullar otomatik aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-24",
+      "from": "s019-65-worship",
+      "to": "s019-36-worship",
+      "type": "reformulated_by",
+      "familyId": "s019-a-mercy-birth-tawhid",
+      "bridgeTr": "Allah'a kulluk çağrısı sûrenin önceki Rab nitelemesinden sonraki kulluk çağrısıyla yeniden okunur.",
+      "contributionTr": "Sûre içindeki tevhid vurgusu görünür.",
+      "differenceTr": "65 göklerin ve yerin Rabbi bağlamı; 36 konuşanın ve muhatabın Rabbi.",
+      "scopeTr": "Konuşmacılar otomatik birleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s019-b-r-25",
+      "from": "s019-60-repent",
+      "to": "s018-107-paradise",
+      "type": "complemented_by",
+      "familyId": "s018-d-justice-promise-account",
+      "bridgeTr": "Tövbe istisnasındaki iman ve iyi amel, Kehf'teki cennet karşılığıyla birlikte okunur.",
+      "contributionTr": "Tövbe bağlamı ile genel müjde ayrılır.",
+      "differenceTr": "19:60 önceki uyarıdan istisna; 18:107 Firdevs müjdesi.",
+      "scopeTr": "Adn ve Firdevs bütün ayrıntılarıyla eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "19:41",
+      "toVerse": "19:56",
+      "reasonTr": "Aynı niteleme iki farklı peygamberi özdeşleştirmez."
+    },
+    {
+      "fromVerse": "19:46",
+      "toVerse": "19:47",
+      "reasonTr": "Aktarılan tehdit ilâhî onay veya evrensel ceza yetkisi değildir."
+    },
+    {
+      "fromVerse": "19:59",
+      "toVerse": "19:60",
+      "reasonTr": "Uyarı istisnasız genellenemez."
+    }
+  ]
+}

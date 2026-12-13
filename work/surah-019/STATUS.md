@@ -1,3 +1,25 @@
+# Meryem 19:41–65 · ilk editoryal inceleme
+
+13 Aralık 2026. Başlangıç HEAD 4255a2d17811df9deb915910999f37a4913ba3b1; CI 49147781958 başarılı. 57 yeni önerme, 25 anlam bağı (6 sûreler arası), 8 analitik bağ; 81 Arapça tekil ibare ön kontrolü. 25 ayet; önceki kaynak checkpoint 2290 üzerinden 2315/6236 ilk inceleme, Meryem 65/98. Tümü partial. Derlenmiş 019 dosyasında bu aralıkta eski önerme yok; 019-a, 006-e, 009-e, 014-b, 013-a, 018-d, narratives ve practice paketleri kontrol edildi, geniş kanonik tarama açık. Derlenmiş manifest elle değiştirilmedi; yerel npm çalıştırılmadı. Bağımsız uzman onayı yok. Yetkili canlı Site yayın aracı mevcut değil; yayın değişmedi.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları (indeksli birincil metin, 13 Aralık 2026)
+- 19:41 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2291/41-ayet-tefsiri — III, 601–602: İbrâhim kıssası Mekke'deki tevhid ve baskı bağlamıyla okunur; nebî ve resul ayrımı için Necm 53:36–37 ve A‘lâ sûresine atıf yapılır.
+- 19:42, 19:43, 19:44, 19:45, 19:46, 19:47, 19:48 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2292/42-48-ayet-tefsiri — III, 602: Babaya saygılı hitap ile inanç ayrılığı ve tehdit ayrılır. Şeytana kulluk için 4:117, babaya af dileme vaadinin sınırı için 9:114 açıkça anılır.
+- 19:49, 19:50 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2299/49-50-ayet-tefsiri — İndeksli tefsir başlangıcında hicretin muhtemel güzergâhı tarihçi ve müfessirlerin anlatımıyla aktarılır; ayetteki rahmet ve övgü ifadelerinin ayrıntılı tefsiri görülmedi.
+- 19:51, 19:52, 19:53 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1 — Muhlas için seçilmişlik yorumu, ilâhî yakınlığın maddîleştirilmemesi ve Hârûn'un desteği açıklanır; Tâhâ 20:25–32 ve Kasas 28:34 anılır.
+- 19:54, 19:55 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2304/54-55-ayet-tefsiri — III, 606: Ahde vefa, namaz ve zekât vurgusu; Tâhâ 20:132 ile aileye namaz emri açıkça ilişkilendirilir.
+- 19:56, 19:57 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2306/56-57-ayet-tefsiri — III, 606–607: İdrîs'in yüksek konumu için erdem ve mânevî âlem yorumları ayrılır. Tarihî rivayetler ayetin kesin bilgisi değildir.
+- 19:58, 19:59 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Meryem-S%C3%BCresi-19/ayet-52/diyanet-isleri-baskanligi-meali-1 — III, 607–609: Peygamberlerin soy ve hidayet bağları, ayetlere duyarlılık; namazı zayi etmenin farklı biçimleri ve gayy için ceza/vadi yorumları açıklanır.
+- 19:60, 19:61, 19:62, 19:63 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2310/60-63-ayet-tefsiri — III, 609: Tövbe, iman ve iyi davranış birlikte ele alınır; Adn cennetleri için Ra‘d 13:23 anılır. İndeksli tefsir okundu; canlı sayfa kabuk döndürdü.
+- 19:64, 19:65 — https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2314/64-65-ayet-tefsiri — Vahyin gecikmesine ilişkin farklı rivayetler; Cebrâil aracılığıyla hitap açıklaması, zaman/mekân ve semiyy için ad/benzer anlamları.
+
+49–50 kaynağı kısmi; ayrıntılı tefsir açık. 42–48 kaynakta 9:114 açık atfı, 60–63 kaynakta 13:23 açık atfı görüldü; bunlar kaynak notlarında tutuldu, atıf sicili henüz güncellenmedi ve bütün yeni anlam bağları editorial_reasoned. 55/20:132 ve 53/20:25–32 dış uçları sonraki sûre çalışmasına bırakıldı. 46 tehdit onay değildir; 47 dua vaadi, 58 soy/gönderge ayrımı, 59 gayy, 60 istisna, 64–65 Cebrâil yorumu ve semiyy alternatifleri açık kapsamda. 64–65 için geçici ayrı konuşmacı kimliği kullanıldı; kişi kimliği ayette açık olmadığı için gabriel ile otomatik birleştirilmedi.
+
+## Sıradaki iş
+Yeni CI sonucunu kontrol et ve gerekirse düzelt. Meryem 66–98; açık kapsam kuyruğunu koru.
+
+---
+
 # Meryem 19:1–40 · ilk editoryal inceleme
 
 13 Aralık 2026. Başlangıç HEAD 723db4e0af6cef9cad3ed583f3d1a1e55d6c7b6c; önceki CI 49145964481 başarılı. 78 yeni önerme, 32 anlam bağı (10 sûreler arası), 8 analitik bağ; 97 özgün Arapça tekil ibare ön kontrolü. 40 ayet; önceki checkpoint 2250 üzerinden 2290/6236 ilk inceleme, Meryem 40/98. Tüm kayıtlar partial. Derlenmiş manifest elle değiştirilmedi; yerel npm çalıştırılmadı. Bağımsız uzman onayı yok. Canlı Site yayın erişimi bulunmadı; güncellenmedi.
