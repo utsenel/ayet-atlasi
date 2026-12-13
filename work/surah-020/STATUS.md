@@ -1,3 +1,20 @@
+# Tâhâ 20:77–98 · ilk editoryal inceleme
+
+14 Aralık 2026. Başlangıç HEAD bd5d65d47612101dfe430ca53ad64bcb761eaa69; CI 49173876469 ve Pages 49173876419 başarılı. 50 yeni önerme, 24 anlam bağı (5 sûreler arası), 8 analitik bağ; 72 özgün Arapça ibare tekil eşleşme ön kontrolü. 22 ayet, önceki checkpoint 2424 üzerinden 2446/6236 ilk inceleme, Tâhâ 98/135. Tümü partial. Derlenmiş 020, Bakara A, Tâhâ B, narratives, practice, ethics kontrol edildi; geniş kanonik tarama açık. Yerel npm/tarayıcı testleri yapılmadı. Yeni CI bekleniyor. Özel Site yayın aracı kullanılmadı; özel Site güncellenmedi. Türetilmiş veriler elle değiştirilmedi.
+
+## Gerçekten erişilen Kur’an Yolu kaynakları
+- 20:77, 20:78, 20:79 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2425/77-79-ayet-tefsiri — Kur’an Yolu III, 642: kurtuluş ve denizde yol açılması farklı Kur’an pasajlarıyla açıklanır; A‘râf 7:135–136 ve Yûnus 12:90–93 açıkça anılır.
+- 20:80, 20:81, 20:82 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2428/80-82-ayet-tefsiri — Kur’an Yolu III, 643: İsrâiloğullarına nimet hatırlatmasından ölçülü yararlanma ve bağışlanma ümidi mesajı çıkarılır. Bakara 2:57–63 açıkça anılır.
+- 20:85, 20:87, 20:95, 20:96, 20:97 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2443/95-104-ayet-tefsiri — İndeksli açıklamada Sâmirî'nin kökeni ihtilaflıdır. 96'da elçinin Cebrâil veya Mûsâ olması ve iz ibaresinin somut veya öğretiye ilişkin yorumu ayrılır. 97'de tecrit veya fiziksel rahatsızlık yorumları aktarılır.
+- 20:98 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2446/98-ayet-tefsiri — İndeksli tefsir alanı tek ilâh ve ilmin kuşatıcılığı bildirimini tekrar eder; ek yorum görülmedi.
+
+83–94 (85 ve 87 için yukarıdaki köken açıklaması dışında) özel tefsir metni yerine yalnız meal görüldü; https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2431/83-94-ayet-tefsiri canlı portal kabuk döndürdü. 95–104 sayfasının indeksli açıklaması görüldü; bu tur 99–104 inceleme kapsamına alınmadı. Yeni kenarlar editorial_reasoned; atıf sicili açık. 88 ve 98 konuşmacı belirsizlikleri açık; 96'da Cebrâil ve Mûsâ yorumları birbirine karıştırılmadı. 82 birleşik şart, 84 amaç, 91 süre sınırı ve 94 varsayımsal suçlama ayrıldı. Bağımsız uzman onayı yok.
+
+## Sıradaki iş
+CI/Pages sonucunu kontrol et; hata varsa gider. Tâhâ 99–135. Açık kapsam kuyruğunu koru.
+
+---
+
 # Tâhâ 20:37–76 · ilk editoryal inceleme
 
 14 Aralık 2026. Başlangıç HEAD ff2a5c14024084a2770ddec7325753132da1e5ff. Önceki CI 49166829457 ve mobil 49166829427 başarısız: pretest s020-a-a-6.bridgeTr 15 karakter altındaydı. Açıklama gerçek ibare ilişkisiyle genişletildi, testler değiştirilmedi. Önceki 7 analitik kaydın ve yeni 8 kaydın açıklama uzunlukları kontrol edildi. 76 yeni önerme, 2 kanonik önerme yeniden kullanımı, 30 anlam bağı, 8 analitik bağ; 102 tekil özgün Arapça ibare ön kontrolü. 40 ayet; önceki checkpoint 2384 üzerinden 2424/6236 ilk inceleme, Tâhâ 76/135. Tümü partial. Derlenmiş 020, narratives ve önceki paketler kontrol edildi; tüm etkin paketlerin geniş kanonik taraması açık. Derlenmiş manifest elle değiştirilmedi. Yerel npm ve tarayıcı testleri yapılmadı. Yeni CI ve Pages bekleniyor. Özel Site yayın aracı kullanılmadı, özel Site güncellenmedi.
