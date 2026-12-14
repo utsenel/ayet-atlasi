@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "98056fe8b6fd6aa779c844ccea5626052bd458bf",
+  "previous_research_head": "9fbceb5616bf6c99701d70d894bf97d11b04cf17",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -227,6 +227,34 @@
         "2:153"
       ],
       "note": "İndeksli tefsir 2:45'e açık atıf yapar; farklı muhatapları ayırır. Fâtiha için doğrudan atıf yok."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/M%C3%BC%27min-suresi/4198/65-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "40:65"
+      ],
+      "date": "2026-12-14",
+      "note": "Kur’an Yolu 4/673: 60. ayetteki dua çağrısının tekrarı; samimi dua, insan yardımının reddedilmemesi. Fâtiha'ya açık atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0hl%C3%A2s-suresi/6223/2-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "112:2"
+      ],
+      "date": "2026-12-14",
+      "note": "Samed, varlığı bakımından muhtaç olmama ve diğer varlıkların O'na muhtaçlığı; ahad ve doğurmama/doğmama hükümleriyle açık tefsir bağlantısı. Fâtiha'ya açık atıf yok."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Y%C3%A2s%C3%AEn-suresi/3765/60-67-ayet-tefsiri",
+      "status": "indexed_passage_tafsir_read_live_61_shell_only",
+      "verses": [
+        "36:60",
+        "36:61"
+      ],
+      "date": "2026-12-14",
+      "note": "60–67 pasajının indeksli tefsiri: şeytanın telkinine uyma ve yalnız Allah'a kulluk uyarısı. 61 canlı sayfası kabuk döndürdü; Fâtiha atfı görülmedi."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -240,7 +268,8 @@
     "16:35: 3/3 source/resume tests verified in job logs. Direct Fatiha 1:3→1:1 source read and added; 23 effective required directions, no new discovery candidates. Nine additional second-pass provisional notes, two first-pass notes. Draft 1:2→6:45 not active; prior artifact and current graph require reconciliation. No independent labels/review, no final decisions, no V5 graph delta. New draft checks await CI.",
     "17:35: compared full checked-in graph with discovery historical required directions (17 vs 19); 1:2→6:45 and 1:2→6:3 missing from checked-in snapshot. Build-time graph reconciliation pending. 8 priority candidates and 3 second provisional checks added; no final decisions. New source evidence indexed only; H01–H06 open.",
     "18:30: deterministic rebuild confirms both disputed V5 edges; duplicate draft blocked. Three new priority pair notes with exact original corpus evidence and indexed tafsir context. Corrected coverage counter. No final decisions, independent labels/reviewer or page completion. No active seeds or publication changed.",
-    "19:33: scope clarified to verse-to-verse only. Three source-backed preliminary pairs and one second preliminary note; no independent review, final decisions or page completion. No active graph/publication change. No new workflow for work-only checkpoint."
+    "19:33: scope clarified to verse-to-verse only. Three source-backed preliminary pairs and one second preliminary note; no independent review, final decisions or page completion. No active graph/publication change. No new workflow for work-only checkpoint.",
+    "20:35: three new provisional negative candidates with corpus spans; five additional second provisional notes; no independent review or final decision. No further discovery because Bakara prefetch ready. Indexed sources only; no new seed/publication."
   ],
   "discovery": {
     "run": 49245632427,
@@ -1033,14 +1062,59 @@
         ],
         "source": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri",
         "pending": "Kanonik uç ve bağımsız ikinci inceleme; doğrudan kaynak atfı iddiası yok."
+      },
+      {
+        "from": "1:1",
+        "to": "112:2",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "ٱللَّهُ ٱلصَّمَدُ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Besmele kullanımını samed hükmü doğrudan açıklamaz.",
+        "contribution": "Aynı ilahî gönderge dışında kaynak önermeyi açıklayan özgül katkı kanıtlanmadı.",
+        "difference": "Örtük eylemli başlangıç ifadesi ve İhlâs 1'deki de ki emri bağlamında isim cümlesi.",
+        "scope": "Ortak Allah ismi tek başına anlam kenarı değildir; samed rahmân/rahîm tanımı sayılmaz. İki metinde açık şart/istisna yok.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0hl%C3%A2s-suresi/6223/2-ayet-tefsiri",
+        "pending": "Bağımsız ikinci kontrol; nihai ret değil."
+      },
+      {
+        "from": "1:3",
+        "to": "112:2",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "ٱللَّهُ ٱلصَّمَدُ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Rahmet sıfatları ile mutlak bağımsızlık arasında özgün metinlerde doğrudan yüklem bağı gösterilmedi.",
+        "contribution": "Aynı ilahî gönderge dışında kaynak önermeyi açıklayan özgül katkı kanıtlanmadı.",
+        "difference": "Fâtiha'da Rabbe ilişkin rahmet sıfatları; İhlâs'ta tevhid cevabı.",
+        "scope": "Sebep-sonuç ya da eş anlam çıkarılmaz; genel sıfat ailesi tek başına yeterli değil. İki metinde açık şart/istisna yok.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0hl%C3%A2s-suresi/6223/2-ayet-tefsiri",
+        "pending": "Bağımsız ikinci kontrol; nihai ret değil."
+      },
+      {
+        "from": "1:4",
+        "to": "112:2",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "ٱللَّهُ ٱلصَّمَدُ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Samed oluş hesabın gününe veya yargı yetkisine özgü bir hüküm getirmez.",
+        "contribution": "Aynı ilahî gönderge dışında kaynak önermeyi açıklayan özgül katkı kanıtlanmadı.",
+        "difference": "Zaman kapsamı belirli mâliklik ile zamansal sınırlaması belirtilmeyen bağımsızlık sıfatı.",
+        "scope": "Dünya hukukuna veya hesap günü hakkında yeni hükme genelleme yapılmaz. İki metinde açık şart/istisna yok.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0hl%C3%A2s-suresi/6223/2-ayet-tefsiri",
+        "pending": "Bağımsız ikinci kontrol; nihai ret değil."
       }
     ],
-    "next": "Continue priority verse pairs in Fatiha; preserve candidate queues; no new surah graph work.",
+    "next": "Continue Fatiha priority pairs; secure blind independent second review; preserve all pending and rejected hypotheses. Verse graph only.",
     "coverage": {
-      "unique_pair_notes": 33,
+      "unique_pair_notes": 36,
       "required_unique_pairs": 18,
       "required_directional_candidates": 23,
-      "provisional_nonrequired_pairs": 15,
+      "provisional_nonrequired_pairs": 18,
       "final_decisions": 0
     }
   },
@@ -1150,7 +1224,7 @@
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "17_unique_pair_second_provisional_notes_not_independent",
+    "status": "22_unique_pair_second_provisional_notes_not_independent",
     "notes": [
       {
         "pair": [
@@ -1323,6 +1397,61 @@
         "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
         "review": "Yardım isteme fiili ortak. 2:45'te araçlar ve huşû istisnası korunur. 2:153 Kur’an Yolu tefsiri 2:45'e atıf yaparak muhatap farkını doğrular. Fâtiha'ya doğrudan tefsir atfı değil; kanonik uç kontrolü ve bağımsız ikinci inceleme gerekir.",
         "source": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:2",
+          "40:65"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "İki uçta aynı ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ibaresi. Mümin 65'te hayat ve tevhid bildiriminin ardından ihlâsla dua çağrısı gelir. Hamd yeniden ifade edilir; emir ve hamd ayrı önermeler. İnsan yardımının dışlanması veya bütün bağlamın özdeşliği çıkarılmaz. Tefsir 60'a atıf yapar, Fâtiha'ya değil.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/M%C3%BC%27min-suresi/4198/65-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:6",
+          "36:61"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Korpusta ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ ve وَأَنِ ٱعْبُدُونِى هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ. Dua talebi ile Âdemoğullarına önceki uyarının aktarılan ilahî hitabı farklı. 36:60 şeytana kulluk yasağı ve düşmanlık gerekçesini taşır. 61 Allah'a kulluğu yol olarak bildirir. Hidayetin tüm şartları olarak genellenmez.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Y%C3%A2s%C3%AEn-suresi/3765/60-67-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:1",
+          "2:163"
+        ],
+        "canonicalRelation": null,
+        "direction": "source reference 2:163 → 1:1",
+        "decision": "source_reference_confirmed_semantic_edge_pending",
+        "review": "Sicilde rahmân/rahîm sıfatları için besmele açıklamasına açık yönlendirme var. 2:163'teki tek ilâh önermesi ile besmelenin örtük eylemi ayrı. Tefsir yönü otomatik anlam yönü değildir.",
+        "source": "https://kuran.diyanet.gov.tr/kuran?ayet=154&mode=tefsir&sure=2"
+      },
+      {
+        "pair": [
+          "1:1",
+          "55:1"
+        ],
+        "canonicalRelation": null,
+        "direction": "source reference 55:1 → 1:1",
+        "decision": "source_reference_confirmed_semantic_edge_pending",
+        "review": "Korpusta 55:1'in haricî besmele öneki ayet kanıtı değildir; yalnız ٱلرَّحْمَٰنُ gerçek ayet kısmı. 55:2 öğretme yüklemi bağlam. İsim açıklamasının Fâtiha 1'e yönlendirmesi ayetlerin özdeşliği değildir.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Rahm%C3%A2n-suresi/4902/1-2-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:6",
+          "6:153"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "retain_existing_provisional",
+        "review": "Doğru yol ibaresi iki uçta var. 6:153 işaret zamiri önceki 151–152 emirlerine bağlanır. Fâtiha çoğul dua, Enam takip emri ve başka yolların ayırma sonucu. Mükerrer kenar oluşturulmaz. Kanonik ID bu tur tekrar doğrulanmadı.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
       }
     ],
     "independentExpertApproved": false
