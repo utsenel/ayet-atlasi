@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "df510bc634e0a544fa4bf3e06d66ff3551b3d67a",
+  "previous_research_head": "4bbbce9630691671050d627d48e5f42822fb930e",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -27,7 +27,7 @@
     "rejected": 0,
     "pending": 869
   },
-  "status": "review_in_progress",
+  "status": "required_first_pass_complete_provisional; final_review_pending",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -48,6 +48,56 @@
         "1:7"
       ],
       "note": "İsimler, mâlik/melik, kulluk ve yardım, hidayet duası bağlamı. İndekslenmiş metin; canlı portal metni doğrulanamadı."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BBresi-6/ayet-45/diyanet-isleri-baskanligi-meali-1",
+      "verses": [
+        "6:45"
+      ],
+      "note": "Indexed tafsir: hamd in narrative of wrongdoing and destruction; not universal explanation of disasters.",
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1596/123-ayet-tefsiri",
+      "verses": [
+        "11:123"
+      ],
+      "note": "Indexed full tafsir: worship and trust; human effort still required, success sought from Allah.",
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0nfit%C3%A2r-suresi/5846/17-19-ayet-tefsiri",
+      "verses": [
+        "82:17",
+        "82:18",
+        "82:19"
+      ],
+      "note": "Indexed tafsir: authority on judgment day, intercession by permission.",
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri",
+      "verses": [
+        "6:151",
+        "6:152",
+        "6:153"
+      ],
+      "note": "Indexed tafsir opening: straight path encompasses preceding divine commands; not all subsequent discussion read.",
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C3%82l-i%20%C4%B0mr%C3%A2n-suresi/343/50-51-ayet-tefsiri",
+      "verses": [
+        "3:50",
+        "3:51"
+      ],
+      "note": "Indexed meal read; tafsir snippet truncated, not a full tafsir source.",
+      "status": "indexed_meal_only",
+      "date": "2026-12-14"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -55,7 +105,8 @@
     "No independent labels, H04–H06 open; H01–H03 partial (no full resume replay, fresh source/proposition channels).",
     "All 869 directed candidates remain pending final decisions; 8 provisional pair notes, no graph delta.",
     "Artifact raw rank/score data expires 2026-12-17; compact all target IDs preserved here, not full scores.",
-    "Cross-run cache not enabled; quota not verified. Live Sites unchanged."
+    "Cross-run cache not enabled; quota not verified. Live Sites unchanged.",
+    "13:35 turn: all required Fatiha pair notes covered provisionally; no independent second review or graph delta; Bakara prefetch now verified and candidate IDs preserved, full scores remain expiring artifact. Existing V5 tests passed on Bakara job; not evidence of a new seed test."
   ],
   "discovery": {
     "run": 49245632427,
@@ -152,7 +203,7 @@
     ]
   },
   "first_pass": {
-    "status": "provisional_only_second_review_pending",
+    "status": "17_unique_pair_notes_all_15_required_pairs_covered_provisionally",
     "notes": [
       {
         "from": "1:1",
@@ -266,9 +317,142 @@
         "difference": "Yol duası ile önceki inkâr anlatısından istisna.",
         "scope": "İki grubu yalnız genel olumlu nitelik üzerinden özdeşleştirme.",
         "pending": "İkinci değerlendirme; henüz nihai ret değil"
+      },
+      {
+        "from": "1:2",
+        "to": "1:3",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Aynı Rabbin hamd ve rahmet nitelikleri art arda gelir.",
+        "contribution": "Hamd edilenin merhamet sıfatı görünür.",
+        "difference": "Hamd beyanı ile sıfat farklı yüklemler; aynı dua bağlamı.",
+        "scope": "Rahmet hamdin tek nedeni olarak gösterilmez.",
+        "pending": "Fatiha 1:2–3; mevcut s001-praise/lord ve s001-mercy; mevcut yön kontrolü."
+      },
+      {
+        "from": "1:2",
+        "to": "6:1",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Hamd aynı Allah'a yönelir; hedef yaratmayı açıkça belirtir.",
+        "contribution": "Rab oluşun yaratma yönünü somutlaştırır.",
+        "difference": "Dua beyanı ile ilahi hitap; hedefin devamında inkâr edenlerin ortak koşması eleştirilir.",
+        "scope": "Âlemler yalnız gök ve yere indirgenmez; dışsal besmele delil değil.",
+        "pending": "Enam 1 tefsiri henüz okunmadı; s001-creation-praise mevcut."
+      },
+      {
+        "from": "1:2",
+        "to": "6:3",
+        "ar": [
+          "رَبِّ ٱلْعَٰلَمِينَ",
+          "وَهُوَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ وَفِى ٱلْأَرْضِ يَعْلَمُ سِرَّكُمْ وَجَهْرَكُمْ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Aynı ilahi gönderge; hedef ilim sıfatını bildirir.",
+        "contribution": "Rab nitelemesinin ilahi bilgi açısından tamamlayıcı okuması olası.",
+        "difference": "Rab olma ile bilme aynı yüklem değil; dua ile hitap ayrı.",
+        "scope": "Mekânsal yerleşme ya da mantıksal gereklilik sonucu çıkarılmaz.",
+        "pending": "Enam 3 tefsir ve mevcut kanonik uç gereklidir."
+      },
+      {
+        "from": "1:3",
+        "to": "1:4",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Aynı ilahi göndergenin iki ayrı niteliği.",
+        "contribution": "Rahmet ve hesap niteliklerinin birlikte anıldığını gösterir.",
+        "difference": "Rahmet genel niteleme; hesap sahipliği belirli günle kayıtlı.",
+        "scope": "Rahmetten yargı sonucunun zorunlu biçimi çıkarılmaz.",
+        "pending": "Fatiha kaynak notu mevcut; yönü koru, s001-mercy/judgment."
+      },
+      {
+        "from": "1:5",
+        "to": "1:6",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Yardım talebinden hidayet duasına geçiş.",
+        "contribution": "Yardımın bu duadaki somut istemini gösterir.",
+        "difference": "Kulluk beyanı ve isteme ile belirli hidayet duası farklı söz edimleri.",
+        "scope": "Kulluk beyanı hidayetin otomatik yeter şartı değildir.",
+        "pending": "Fatiha 1:5–6 kaynak notu mevcut; kanonik yön kontrolü."
+      },
+      {
+        "from": "1:6",
+        "to": "3:51",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Doğru yol istemi ile Allah'a kulluğun doğru yol olarak nitelenmesi.",
+        "contribution": "Duanın kulluk yönünü açar.",
+        "difference": "Çoğul dua ile İsa'nın muhataplarına aktarılan söz ve emir; 3:50'de önceki mesaj bağlamı.",
+        "scope": "Yolun tüm ayrıntıları bu tek ifadeye indirgenmez.",
+        "pending": "Kur'an Yolu 3:50–51 meal/bağlam okundu; tefsir kesik, tam metin gerekir."
+      },
+      {
+        "from": "1:6",
+        "to": "1:7",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "İkinci ayet istemin yol göndergesini açar.",
+        "contribution": "Olumlu gönderge ve iki olumsuz sınırı korur.",
+        "difference": "İlk ayet istem fiili, ikincisi yolun nitelenmesi; aynı dua söyleyeni.",
+        "scope": "Belirli tarihsel kimliklere otomatik hüküm çıkarılmaz.",
+        "pending": "Mevcut s001-favored-path/excluded-path; yön ve iki ayrı uç kontrolü."
+      },
+      {
+        "from": "1:6",
+        "to": "2:2",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "هُدًى لِّلْمُتَّقِينَ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Hidayet talebi ve kitabın müttakilere rehber oluşu.",
+        "contribution": "Dua ile rehber olarak kitabı birlikte okumaya yarar.",
+        "difference": "Dua ile ilahi bildirim; muhatap niteliği takva kayıtlı.",
+        "scope": "Bütün okuyucular için koşulsuz aynı sonuç veya yalnız bu grubun okuyabileceği anlamı çıkarılmaz.",
+        "pending": "Bakara 2 kaynak kontrolü bekliyor."
+      },
+      {
+        "from": "1:7",
+        "to": "6:153",
+        "ar": [
+          "غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+          "وَلَا تَتَّبِعُوا۟ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِۦ"
+        ],
+        "proposal": "retain_existing_pending_second_review",
+        "bridge": "Olumsuz yol sınırı ile başka yolları izlememe emri birlikte okunabilir.",
+        "contribution": "Yoldan ayrılma riskini eylem düzeyinde somutlaştırır.",
+        "difference": "Dua ile emir ve hedefte sonuç; Enam 151–152 bu yolu ahlaki buyruklarla açar.",
+        "scope": "Gazap/sapma grupları ile bütün diğer yollar bire bir özdeş değildir.",
+        "pending": "Kur'an Yolu 6:151–153 tefsir metni okundu; kanonik yön ve aile kontrolü."
       }
     ],
-    "next": "Review remaining required directed pairs first, then declared priority; do not duplicate reverse pairs as independent editorial judgments."
+    "next": "Second editorial review and explicit canonical proposition/edge direction checks for 15 unique required pairs (19 directed candidates); then priority queue. No final acceptance or rejection yet.",
+    "coverage": {
+      "unique_pair_notes": 17,
+      "required_unique_pairs": 15,
+      "required_directional_candidates": 19,
+      "provisional_nonrequired_pairs": 2,
+      "final_decisions": 0
+    }
   },
   "prefetch": {
     "surah": 2,
@@ -280,11 +464,72 @@
     "run": [
       {
         "id": 49255884948,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
-    "status": "run_observed",
-    "note": "Only discovery, not editorial progress; check this commit for run before any retry. Fatiha remains first editorial cursor."
+    "status": "discovery_verified_review_not_started",
+    "note": "Single prefetched page complete. Do not launch another until Fatiha review progresses; not editorial completion.",
+    "job": 151537295102,
+    "artifact": 16736392892,
+    "artifactSha256": "de55197f360f19aae309435463319eeb69e3fc95edb4e17fd78c1a38a166c2df",
+    "artifactVerified": "downloaded ZIP SHA256 matched; five JSON files parsed; all queries report 6235 targets and same fingerprint",
+    "expiry": "2026-12-17T09:53:42Z",
+    "fingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
+    "verses_scanned": 5,
+    "comparisons": 31175,
+    "candidates": 621,
+    "queueCounts": {
+      "required": 7,
+      "priority": 181,
+      "deferred": 433
+    },
+    "reviewed": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "pending": 621,
+    "queries": [
+      {
+        "query": "2:1",
+        "required": "",
+        "priority": "3:1 29:1 30:1 31:1 32:1 74:41 2:107 37:181 70:22 69:1 7:1 40:1 41:1 43:1 42:1 46:1 44:1 45:1 52:1 36:1 114:3 26:1 28:1 38:48 9:78 55:1 89:1 22:43 1:1 20:1 73:1 77:16 50:1 10:1 12:1",
+        "deferred": "75:37 42:2 19:47 20:41 22:70 56:12 103:1 20:28 96:14 52:4 1:3 37:172 80:13 77:22 52:5 56:11 85:22 19:1 77:25 26:125 26:143 26:162 26:107 26:178 15:38 78:1 78:6 18:75 15:89 90:8 74:1 26:195 77:13 86:16 107:7 37:130 43:2 44:2 53:19 112:2 18:72 68:6 105:2 56:66 20:34 78:3 52:6 80:35 83:27 26:114 94:1 52:3 36:60 15:1 37:109 56:26 53:15 20:33 23:105 75:35 17:29 77:20 37:104 20:13 39:39 75:34 53:57 40:69 93:6 19:83 68:28 74:2 71:15 14:1 89:6 37:4 111:1 26:225 70:10 20:17 5:28 37:93 11:1 13:1 36:31 105:1"
+      },
+      {
+        "query": "2:2",
+        "required": "17:9 2:3 1:6",
+        "priority": "3:138 98:3 69:48 78:31 28:2 26:2 38:49 44:2 43:2 10:37 28:49 15:75 15:77 44:51 31:2 32:2 12:1 10:1 45:20 7:52 27:1 15:1 50:31 3:3 26:90 5:46 6:155 27:77 3:98 39:57 28:52 7:2 2:66 46:2 40:2 46:12",
+        "deferred": "7:196 39:23 2:176 7:170 45:11 35:31 69:40 32:23 27:2 18:49 37:117 68:34 42:17 2:121 31:3 22:7 3:199 39:33 2:159 5:48 39:1 45:2 3:115 52:17 4:159 13:39 24:34 29:51 39:41 4:105 21:94 43:4 41:41 6:92 15:45 51:15 18:1 77:41 54:54 28:86 41:3 11:110 41:45 23:62 10:64 21:48 31:5 47:15 39:2 6:90 42:52 6:82 29:47 3:17 2:177 22:16 3:99 12:111 2:185 3:133 11:49 19:97 14:1 87:3 6:89 28:83 43:35 2:62 6:114 19:51 3:76 14:52 7:128 30:38 10:94 27:6 107:6 73:19 76:29 6:32 19:85 7:186 81:28 25:74 4:150 26:192 11:19 2:194 11:1 26:62 70:31 79:18 16:63"
+      },
+      {
+        "query": "2:3",
+        "required": "2:2",
+        "priority": "8:3 14:31 35:29 13:22 22:35 2:254 31:4 27:3 42:38 40:69 28:54 2:4 16:75 4:162 4:142 3:134 4:39 2:110 14:37 32:16 23:4 107:5 23:2 2:43 9:71 2:265 16:56 4:38 5:55 23:58 7:170 23:9 22:41 2:277 2:121 3:114",
+        "deferred": "2:274 21:49 8:36 25:64 19:59 6:72 16:50 23:8 70:32 9:11 70:34 9:54 39:52 23:92 8:49 24:56 70:33 23:55 27:4 4:37 2:46 52:41 68:47 30:31 30:37 24:37 2:262 98:5 28:52 67:12 70:26 16:105 57:24 23:74 9:18 29:45 29:66 10:63 4:103 14:40 2:25 21:73 84:20 2:172 53:35 4:51 34:53 84:25 2:212 42:37 81:24 6:92 57:19 32:15 8:4 43:37 10:96 30:15 22:58 22:50 16:42 29:59 42:18 52:21 6:89 38:54 10:70 41:18 29:9 21:86 4:68 6:20 2:156 46:16 72:14 36:4 21:90"
+      },
+      {
+        "query": "2:4",
+        "required": "2:5",
+        "priority": "4:162 5:81 4:60 12:102 3:199 2:3 10:63 45:4 2:91 39:55 2:46 28:52 16:22 2:121 9:44 29:47 23:58 27:3 31:4 2:118 59:15 41:7 70:36 3:72 12:37 27:4 15:96 5:59 13:36 16:33 4:136 29:51 42:3 47:2 4:166 3:114 6:92 13:19 34:6 13:1",
+        "deferred": "5:47 17:10 10:94 58:18 3:7 23:74 6:69 34:8 16:108 2:183 23:8 16:44 84:20 2:8 17:45 47:16 9:124 23:60 35:25 2:145 10:40 39:45 9:45 64:5 7:153 39:65 5:68 35:4 2:285 53:27 17:107 52:36 45:20 22:35 59:9 24:62 6:150 47:20 65:10 30:60 6:113 2:136 22:76 33:10 7:3 6:82 6:132 17:105 29:46 7:2 52:21 4:47 44:59 16:30 6:120 57:19 4:39 48:10 16:55 30:34 58:3 16:64 8:75 70:26 2:62 2:212 64:8 5:69 3:84 48:18 39:18 32:15 9:29 43:44 26:55 25:41 8:44 42:18 9:62 3:100 15:6 62:8 8:64 30:56 48:9 85:3 56:80 83:22"
+      },
+      {
+        "query": "2:5",
+        "required": "2:4 2:6",
+        "priority": "31:5 39:18 16:108 56:11 23:1 58:22 3:104 2:157 37:41 24:51 44:57 7:157 23:10 30:38 9:88 6:127 23:102 6:90 59:9 57:19 8:4 23:61 16:42 29:59 7:8 2:202 23:58 24:52 17:57 64:16 3:136 45:11 39:34 9:20",
+        "deferred": "58:20 51:16 3:10 11:23 47:17 11:18 100:11 4:69 13:5 6:88 11:21 27:2 39:33 29:23 3:116 9:21 4:63 78:36 91:9 2:46 36:58 19:76 20:84 87:14 16:105 70:35 6:4 36:46 7:178 28:67 75:23 36:51 6:82 15:25 34:6 22:77 68:19 9:10 18:13 26:113 18:55 52:37 15:40 75:30 42:9 7:154 2:121 46:18 42:38 8:74 25:16 37:126 16:50 70:27 16:100 83:15 109:6 76:29 73:19 21:92 42:46 52:18 47:3 6:117 45:30 23:52 68:7 10:8 19:71 53:30 15:98 23:72 7:206 22:54 6:51 98:8 10:69 10:32 69:17 27:5 80:42 7:203 47:23 16:125 4:121 34:27 11:58 41:35 85:11"
+      }
+    ]
+  },
+  "totalsIncludingPrefetch": {
+    "verses_scanned": 12,
+    "comparisons": 74820,
+    "candidates": 1490,
+    "final_reviewed": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "pending": 1490,
+    "pages_complete": 0,
+    "surahs_complete": 0
   }
 }
