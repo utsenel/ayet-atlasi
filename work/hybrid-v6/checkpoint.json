@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "257d9ac3871fea55ef9d0e01a9787faca4213c71",
+  "previous_research_head": "98056fe8b6fd6aa779c844ccea5626052bd458bf",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -203,6 +203,30 @@
       "note": "İndeksli tefsir: sabır ve namazın irade ve davranışı desteklemesi, huşû ve Rabbe dönüş inancı. Açık Fâtiha atfı görülmedi.",
       "status": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Necm-suresi/4839/55-62-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "53:62"
+      ],
+      "note": "İndeksli tefsirde gaflet eleştirisi ve kulluk çağrısı; doğrudan Fâtiha atfı görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-17/kuran-yolu-meali-5",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "2:21"
+      ],
+      "note": "İndeksli tefsir parçasında bütün insanlara yaratıcı Rabbe kulluk çağrısı; Fâtiha atfı görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "2:153"
+      ],
+      "note": "İndeksli tefsir 2:45'e açık atıf yapar; farklı muhatapları ayırır. Fâtiha için doğrudan atıf yok."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -215,7 +239,8 @@
     "15:35: two verified indexed source cross-references registered and source-channel/resume preflight code added. Old candidate IDs already contain these two; editorial overlay changes priority only. Four canonical relationships received a second provisional editorial check, not independent review. Tests pending actual CI; H01–H06 not closed. No graph delta.",
     "16:35: 3/3 source/resume tests verified in job logs. Direct Fatiha 1:3→1:1 source read and added; 23 effective required directions, no new discovery candidates. Nine additional second-pass provisional notes, two first-pass notes. Draft 1:2→6:45 not active; prior artifact and current graph require reconciliation. No independent labels/review, no final decisions, no V5 graph delta. New draft checks await CI.",
     "17:35: compared full checked-in graph with discovery historical required directions (17 vs 19); 1:2→6:45 and 1:2→6:3 missing from checked-in snapshot. Build-time graph reconciliation pending. 8 priority candidates and 3 second provisional checks added; no final decisions. New source evidence indexed only; H01–H06 open.",
-    "18:30: deterministic rebuild confirms both disputed V5 edges; duplicate draft blocked. Three new priority pair notes with exact original corpus evidence and indexed tafsir context. Corrected coverage counter. No final decisions, independent labels/reviewer or page completion. No active seeds or publication changed."
+    "18:30: deterministic rebuild confirms both disputed V5 edges; duplicate draft blocked. Three new priority pair notes with exact original corpus evidence and indexed tafsir context. Corrected coverage counter. No final decisions, independent labels/reviewer or page completion. No active seeds or publication changed.",
+    "19:33: scope clarified to verse-to-verse only. Three source-backed preliminary pairs and one second preliminary note; no independent review, final decisions or page completion. No active graph/publication change. No new workflow for work-only checkpoint."
   ],
   "discovery": {
     "run": 49245632427,
@@ -921,14 +946,101 @@
         ],
         "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-38/diyanet-vakfi-meali-4",
         "pending": "Kanonik önerme/uç kontrolü ve bağımsız ikinci inceleme; açık Fâtiha atfı gözlenmedi."
+      },
+      {
+        "from": "1:5",
+        "to": "53:62",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ",
+          "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Allah'a kulluk beyanı ile secde ve kulluk emri aynı yönelişte buluşur.",
+        "contribution": "Kulluk beyanını uyarıya cevap olarak yapılan ibadetle ilişkilendirir.",
+        "difference": "Birinci çoğul dua/beyan; Necm muhataplara emir ve gaflet eleştirisi.",
+        "scope": "Secdenin fıkhî ayrıntılarına veya kulluğun yalnız secdeden oluştuğuna genellenmez. Yardım isteme yargısı burada açıklanmaz.",
+        "contextVerseIds": [
+          "53:59",
+          "53:60",
+          "53:61"
+        ],
+        "contextArabic": [
+          {
+            "id": "53:59",
+            "ar": "أَفَمِنْ هَٰذَا ٱلْحَدِيثِ تَعْجَبُونَ"
+          },
+          {
+            "id": "53:60",
+            "ar": "وَتَضْحَكُونَ وَلَا تَبْكُونَ"
+          },
+          {
+            "id": "53:61",
+            "ar": "وَأَنتُمْ سَٰمِدُونَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Necm-suresi/4839/55-62-ayet-tefsiri",
+        "pending": "Kanonik uç ve bağımsız ikinci inceleme; doğrudan kaynak atfı iddiası yok."
+      },
+      {
+        "from": "1:5",
+        "to": "2:21",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ",
+          "ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Kulluk beyanı ile yaratıcı Rabbe kulluk emri arasında ortak yüklem ve gönderge.",
+        "contribution": "Kulluğun yöneldiği varlığı, yaratma gerekçesini ve takvâ amacını birlikte okutur.",
+        "difference": "Fâtiha toplu dua ve hasr; Bakara bütün insanlara emir ve umulan takvâ.",
+        "scope": "Takvâ amacı otomatik sonuç garantisi değildir; yardım isteme yargısı bu hedefte açıklanmaz.",
+        "contextVerseIds": [
+          "2:22"
+        ],
+        "contextArabic": [
+          {
+            "id": "2:22",
+            "ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًا وَٱلسَّمَآءَ بِنَآءً وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًا لَّكُمْ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-17/kuran-yolu-meali-5",
+        "pending": "Kanonik uç ve bağımsız ikinci inceleme; doğrudan kaynak atfı iddiası yok."
+      },
+      {
+        "from": "1:5",
+        "to": "2:153",
+        "ar": [
+          "وَإِيَّاكَ نَسْتَعِينُ",
+          "ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Yalnız Allah'a yardım yönelişi ve sabır/namazla yardım dileme emri ilişkilenir.",
+        "contribution": "Yardım istemenin iki uygulama unsurunu ve sabredenlerle beraberlik bildirimini gösterir.",
+        "difference": "Fâtiha birinci çoğul beyan; Bakara iman edenlere emir; araç ile yönelinen varlık ayrıdır.",
+        "scope": "Sabır ve namaz bağımsız ilahî yardımcı değildir; insani yardımlaşma dışlanmaz. 2:45 atfı Fâtiha'ya kaynak atfı değildir.",
+        "contextVerseIds": [
+          "2:152",
+          "2:154"
+        ],
+        "contextArabic": [
+          {
+            "id": "2:152",
+            "ar": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ"
+          },
+          {
+            "id": "2:154",
+            "ar": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ بَلْ أَحْيَآءٌ وَلَٰكِن لَّا تَشْعُرُونَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri",
+        "pending": "Kanonik uç ve bağımsız ikinci inceleme; doğrudan kaynak atfı iddiası yok."
       }
     ],
-    "next": "Second review and reconciliation remain prior to publication; continue priority candidates in Fatiha, no additional prefetch until progress.",
+    "next": "Continue priority verse pairs in Fatiha; preserve candidate queues; no new surah graph work.",
     "coverage": {
-      "unique_pair_notes": 30,
+      "unique_pair_notes": 33,
       "required_unique_pairs": 18,
       "required_directional_candidates": 23,
-      "provisional_nonrequired_pairs": 12,
+      "provisional_nonrequired_pairs": 15,
       "final_decisions": 0
     }
   },
@@ -1038,7 +1150,7 @@
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "16_unique_pair_second_provisional_notes_not_independent",
+    "status": "17_unique_pair_second_provisional_notes_not_independent",
     "notes": [
       {
         "pair": [
@@ -1200,6 +1312,17 @@
         "direction": "1:2 → 1:3 complemented_by",
         "decision": "retain_existing_provisional",
         "review": "Kanonik kaynak hamd değil Rab oluş önermesidir; rahmet sıfatlarıyla aynı ilahî göndergede tamamlanır. İki ayrı yüklem, sebep-sonuç veya eş anlam olarak sunulmaz. Önceki Fâtiha kaynak notları bağlamı destekler."
+      },
+      {
+        "pair": [
+          "1:5",
+          "2:45"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Yardım isteme fiili ortak. 2:45'te araçlar ve huşû istisnası korunur. 2:153 Kur’an Yolu tefsiri 2:45'e atıf yaparak muhatap farkını doğrular. Fâtiha'ya doğrudan tefsir atfı değil; kanonik uç kontrolü ve bağımsız ikinci inceleme gerekir.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri"
       }
     ],
     "independentExpertApproved": false
@@ -1269,5 +1392,22 @@
       }
     ],
     "draftBlockedByCanonicalPair": true
-  }
+  },
+  "scope": {
+    "effective": "2026-12-14",
+    "output": "verse_to_verse_only",
+    "preserveLegacyV5": true,
+    "excludeNewSurahGraph": true,
+    "grouping": "surah/page for ordering and progress only",
+    "comparisonTargetPerVerse": 6235,
+    "completion": "6236 verses; all candidate decision queues and final proposition rescan; no new surah-pair output"
+  },
+  "deferredSourceReferences": [
+    {
+      "from": "2:153",
+      "to": "2:45",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri",
+      "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage"
+    }
+  ]
 }
