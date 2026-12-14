@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "0e9938e26de575a442fd9378445d5dc02fa4a629",
+  "previous_research_head": "257d9ac3871fea55ef9d0e01a9787faca4213c71",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -27,7 +27,7 @@
     "rejected": 0,
     "pending": 869
   },
-  "status": "snapshot_reconciliation_pending; priority_editorial_progress",
+  "status": "snapshot_reconciled; editorial_review_in_progress",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -176,6 +176,33 @@
       "status": "indexed_tafsir_read_no_direct_pair_attribution",
       "date": "2026-12-14",
       "note": "Sûrenin sonunda tenzih, peygamberlere selam ve hamd; dua/okuma sonunda bu pasajın okunma geleneği açıklanır. Fâtiha'ya açık atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=9&mode=tefsir&sure=10",
+      "verses": [
+        "10:10"
+      ],
+      "note": "İndeksli metin: cennet ehlinin dua, selam ve hamd ifadeleri. Açık Fâtiha atfı görülmedi.",
+      "status": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=39",
+      "verses": [
+        "39:75"
+      ],
+      "note": "İndeksli tefsir kesiti: ahiret yargısı ve iki grubun akıbeti. Açık Fâtiha atfı görülmedi.",
+      "status": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-38/diyanet-vakfi-meali-4",
+      "verses": [
+        "2:45"
+      ],
+      "note": "İndeksli tefsir: sabır ve namazın irade ve davranışı desteklemesi, huşû ve Rabbe dönüş inancı. Açık Fâtiha atfı görülmedi.",
+      "status": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+      "date": "2026-12-14"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -187,7 +214,8 @@
     "13:35 turn: all required Fatiha pair notes covered provisionally; no independent second review or graph delta; Bakara prefetch now verified and candidate IDs preserved, full scores remain expiring artifact. Existing V5 tests passed on Bakara job; not evidence of a new seed test.",
     "15:35: two verified indexed source cross-references registered and source-channel/resume preflight code added. Old candidate IDs already contain these two; editorial overlay changes priority only. Four canonical relationships received a second provisional editorial check, not independent review. Tests pending actual CI; H01–H06 not closed. No graph delta.",
     "16:35: 3/3 source/resume tests verified in job logs. Direct Fatiha 1:3→1:1 source read and added; 23 effective required directions, no new discovery candidates. Nine additional second-pass provisional notes, two first-pass notes. Draft 1:2→6:45 not active; prior artifact and current graph require reconciliation. No independent labels/review, no final decisions, no V5 graph delta. New draft checks await CI.",
-    "17:35: compared full checked-in graph with discovery historical required directions (17 vs 19); 1:2→6:45 and 1:2→6:3 missing from checked-in snapshot. Build-time graph reconciliation pending. 8 priority candidates and 3 second provisional checks added; no final decisions. New source evidence indexed only; H01–H06 open."
+    "17:35: compared full checked-in graph with discovery historical required directions (17 vs 19); 1:2→6:45 and 1:2→6:3 missing from checked-in snapshot. Build-time graph reconciliation pending. 8 priority candidates and 3 second provisional checks added; no final decisions. New source evidence indexed only; H01–H06 open.",
+    "18:30: deterministic rebuild confirms both disputed V5 edges; duplicate draft blocked. Three new priority pair notes with exact original corpus evidence and indexed tafsir context. Corrected coverage counter. No final decisions, independent labels/reviewer or page completion. No active seeds or publication changed."
   ],
   "discovery": {
     "run": 49245632427,
@@ -811,14 +839,96 @@
         ],
         "source": null,
         "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:2",
+        "to": "10:10",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Aynı hamd ifadesi cennetteki duanın sonu olarak aktarılır.",
+        "contribution": "Genel hamdin ahiretteki dua bağlamındaki kullanımını gösterir.",
+        "difference": "Fâtiha okuma ifadesi; Yûnus 9–10 iman ve salih amel sahiplerinin cennetteki sözünü aktarır.",
+        "scope": "9. ayetin nitelikleri ve ahiret bağlamı korunur; her hamd söyleyen için cennet garantisi çıkarılmaz.",
+        "contextVerseIds": [
+          "10:9"
+        ],
+        "contextArabic": [
+          {
+            "id": "10:9",
+            "ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ يَهْدِيهِمْ رَبُّهُم بِإِيمَٰنِهِمْ تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَٰرُ فِى جَنَّٰتِ ٱلنَّعِيمِ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/kuran?ayet=9&mode=tefsir&sure=10",
+        "pending": "Kanonik önerme/uç kontrolü ve bağımsız ikinci inceleme; açık Fâtiha atfı gözlenmedi."
+      },
+      {
+        "from": "1:2",
+        "to": "39:75",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "وَقُضِىَ بَيْنَهُم بِٱلْحَقِّ وَقِيلَ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Aynı hamd bildirimi adaletle hükmedilmesinin ardından geçer.",
+        "contribution": "Hamd ifadesinin ahiret yargısı anlatısındaki konumunu gösterir.",
+        "difference": "Fâtiha genel hamd; Zümer 71–75 yargı ve grupların akıbeti; hamdi kimin söylediği edilgen biçimde aktarılır.",
+        "scope": "Konuşmacıyı kesin olarak melekler diye atama; dünyevî her yargıya genelleme yapma.",
+        "contextVerseIds": [
+          "39:71",
+          "39:73"
+        ],
+        "contextArabic": [
+          {
+            "id": "39:71",
+            "ar": "وَسِيقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ جَهَنَّمَ زُمَرًا حَتَّىٰٓ إِذَا جَآءُوهَا فُتِحَتْ أَبْوَٰبُهَا وَقَالَ لَهُمْ خَزَنَتُهَآ أَلَمْ يَأْتِكُمْ رُسُلٌ مِّنكُمْ يَتْلُونَ عَلَيْكُمْ ءَايَٰتِ رَبِّكُمْ وَيُنذِرُونَكُمْ لِقَآءَ يَوْمِكُمْ هَٰذَا قَالُوا۟ بَلَىٰ وَلَٰكِنْ حَقَّتْ كَلِمَةُ ٱلْعَذَابِ عَلَى ٱلْكَٰفِرِينَ"
+          },
+          {
+            "id": "39:73",
+            "ar": "وَسِيقَ ٱلَّذِينَ ٱتَّقَوْا۟ رَبَّهُمْ إِلَى ٱلْجَنَّةِ زُمَرًا حَتَّىٰٓ إِذَا جَآءُوهَا وَفُتِحَتْ أَبْوَٰبُهَا وَقَالَ لَهُمْ خَزَنَتُهَا سَلَٰمٌ عَلَيْكُمْ طِبْتُمْ فَٱدْخُلُوهَا خَٰلِدِينَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/kuran?ayet=75&mode=tefsir&sure=39",
+        "pending": "Kanonik önerme/uç kontrolü ve bağımsız ikinci inceleme; açık Fâtiha atfı gözlenmedi."
+      },
+      {
+        "from": "1:5",
+        "to": "2:45",
+        "ar": [
+          "وَإِيَّاكَ نَسْتَعِينُ",
+          "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Yardım isteme beyanı ile sabır ve namaz aracılığıyla yardım isteme buyruğu ilişkilenir.",
+        "contribution": "Duanın uygulamadaki iki somut aracını gösterir.",
+        "difference": "Fâtiha çoğul dua ve hasr; Bakara 40–46 ilahî hitap, İsrailoğulları bağlamı, huşû istisnası.",
+        "scope": "İstisna görevin ağırlığına ilişkindir; başka yardımlaşma yollarını dışlamaz ve sabır/namazı bağımsız yardım eden varlık olarak göstermez.",
+        "contextVerseIds": [
+          "2:44",
+          "2:46"
+        ],
+        "contextArabic": [
+          {
+            "id": "2:44",
+            "ar": "أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَٰبَ أَفَلَا تَعْقِلُونَ"
+          },
+          {
+            "id": "2:46",
+            "ar": "ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَٰجِعُونَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-38/diyanet-vakfi-meali-4",
+        "pending": "Kanonik önerme/uç kontrolü ve bağımsız ikinci inceleme; açık Fâtiha atfı gözlenmedi."
       }
     ],
     "next": "Second review and reconciliation remain prior to publication; continue priority candidates in Fatiha, no additional prefetch until progress.",
     "coverage": {
-      "unique_pair_notes": 19,
+      "unique_pair_notes": 30,
       "required_unique_pairs": 18,
       "required_directional_candidates": 23,
-      "provisional_nonrequired_pairs": 1,
+      "provisional_nonrequired_pairs": 12,
       "final_decisions": 0
     }
   },
@@ -1035,20 +1145,20 @@
           "1:2",
           "6:45"
         ],
-        "canonicalRelation": null,
-        "direction": "proposed 1:2 → 6:45 illustrated_by",
-        "decision": "draft_non_active_pending_canonical_reconciliation_and_independent_review",
-        "review": "Mevcut derlenmiş graf sorgusunda bu çiftin kanonik kenarı/6:45 önermesi görünmedi, önceki keşif artifact'i required olarak işaretliyor. Kaynak ve eski kenar karşılaştırması yapılmadan mevcut bağ silinemez veya yeni bağ yayımlanamaz. Aynı hamd ibaresi gerçek; 6:42–45 anlatı bağlamıyla sınırlı. Taslak V5 paket yalnız work/ altında."
+        "canonicalRelation": "s006-c-r-1-45",
+        "direction": "1:2 → 6:45 reformulated_by",
+        "decision": "retain_existing_provisional",
+        "review": "Mevcut derlenmiş graf sorgusunda bu çiftin kanonik kenarı/6:45 önermesi görünmedi, önceki keşif artifact'i required olarak işaretliyor. Kaynak ve eski kenar karşılaştırması yapılmadan mevcut bağ silinemez veya yeni bağ yayımlanamaz. Aynı hamd ibaresi gerçek; 6:42–45 anlatı bağlamıyla sınırlı. Taslak V5 paket yalnız work/ altında. | Audit confirms canonical endpoints s001-praise / s006-045-praise. Draft superseded; independent review outstanding."
       },
       {
         "pair": [
           "1:2",
           "6:3"
         ],
-        "canonicalRelation": null,
-        "direction": null,
-        "decision": "pending_canonical_reconciliation",
-        "review": "Aynı ilahî gönderge, farklı yüklem (Rab oluş / bilme). Önceki keşif required, güncel derlenmiş graf sorgusunda eşleşen kenar görünmedi; kesin yeni ilişki veya mevcut kenar kararı verilmez."
+        "canonicalRelation": "s006-r-lord-universe",
+        "direction": "1:2 → 6:3 complemented_by",
+        "decision": "retain_existing_provisional",
+        "review": "Aynı ilahî gönderge, farklı yüklem (Rab oluş / bilme). Önceki keşif required, güncel derlenmiş graf sorgusunda eşleşen kenar görünmedi; kesin yeni ilişki veya mevcut kenar kararı verilmez. | Audit confirms s001-lord / s006-003-divine. Keep distinct predicates; independent review outstanding."
       },
       {
         "pair": [
@@ -1102,21 +1212,21 @@
   },
   "pendingDraft": {
     "path": "work/hybrid-v6/surah-001/draft-6-45-seed.json",
-    "status": "non_active_research_only",
+    "status": "superseded_blocked_by_existing_canonical_pair_do_not_stage",
     "pair": [
       "1:2",
       "6:45"
     ],
-    "reason": "Previous artifact required pair vs current compiled graph discrepancy; draft preflight must fail closed if current pair exists. Independent second review and full V5 CI needed before staging."
+    "reason": "CI rebuild proves s006-c-r-1-45 exists; preserve work-only draft history, never stage it."
   },
   "testsLatestVerified": {
-    "run": 49299452933,
-    "job": 151687566927,
+    "run": 49311131989,
+    "job": 151728668533,
     "conclusion": "success",
-    "tests": "3 source/resume + 1 non-active draft static preflight tests logged OK. No V5 full rebuild in this run."
+    "tests": "154 npm tests passed, 0 failed; npm run build, validate:worker, progress:surahs and read-only snapshot audit successful. No active seed delta."
   },
   "snapshotReconciliation": {
-    "status": "checked_in_graph_compared_rebuilt_graph_pending",
+    "status": "resolved_rebuild_matches_historical_required_set",
     "main": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
     "checkedInContentHash": "c4422152ae5944b90c7bd1cbbbdb4c18cb814321165bfae964812eeffa026343",
     "checkedInDirectional": 17,
@@ -1126,7 +1236,38 @@
       "1:2>6:45"
     ],
     "addedInCheckedIn": [],
-    "reason": "Discovery workflow ran npm test/build before reading graph, whereas static draft check read checked-in graph; test whether rebuild accounts for discrepancy. Do not stage draft or treat missing as deleted canonical edges.",
-    "auditWorkflow": ".github/workflows/hybrid-v6-snapshot-audit.yml"
+    "reason": "Checked-in graph is older than deterministic rebuild from current seeds. Rebuilt set equals all 19 historical directions.",
+    "auditWorkflow": ".github/workflows/hybrid-v6-snapshot-audit.yml",
+    "run": 49311131989,
+    "job": 151728668533,
+    "conclusion": "success",
+    "rebuiltContentHash": "dff3497400083460eeeb4e0cbf44b23b287e811ffa8ba357e491bf0ca7913457",
+    "rebuiltDirectional": 19,
+    "missingFromHistorical": [],
+    "addedToHistorical": [],
+    "rebuiltRemoved": [],
+    "canonicalRelations": [
+      {
+        "pair": [
+          "1:2",
+          "6:3"
+        ],
+        "id": "s006-r-lord-universe",
+        "from": "s001-lord",
+        "to": "s006-003-divine",
+        "type": "complemented_by"
+      },
+      {
+        "pair": [
+          "1:2",
+          "6:45"
+        ],
+        "id": "s006-c-r-1-45",
+        "from": "s001-praise",
+        "to": "s006-045-praise",
+        "type": "reformulated_by"
+      }
+    ],
+    "draftBlockedByCanonicalPair": true
   }
 }
