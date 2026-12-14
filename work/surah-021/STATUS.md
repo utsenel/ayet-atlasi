@@ -1,6 +1,6 @@
 # Enbiyâ 21:1–35 · ilk editoryal inceleme
 
-14 Aralık 2026. Başlangıç HEAD f3bd884b0c8d4e0407bd200bbffe145e34149615. Önceki CI 49186097235 ve PWA 49186097243 başarılı. Derlenmiş manifest eski snapshot olduğundan kaynak inceleme paketleri esas alındı; elle türetilmiş veri düzenlenmedi. 35 ayet, 72 yeni önerme, 2 kanonik önerme yeniden kullanımı, 26 anlam bağı (3 sûreler arası), 9 analitik bağ, 107 özgün Arapça ibare ve facet ön kontrolü. Önceki checkpoint 2483 üzerinden 2518/6236 ilk inceleme; Enbiyâ 35/112. Hepsi partial. Narratives ve 16–20 paketleri, mevcut derlenmiş anlam grafı incelendi; diğer etkin paketlerin tümünü tarama araç çağrısı sınırına takıldı, geniş kanonik tarama açık. Yerel npm ve tarayıcı testleri çalıştırılmadı. Yeni CI/Pages bekleniyor; özel Site yayınlanmadı.
+14 Aralık 2026. Başlangıç HEAD f3bd884b0c8d4e0407bd200bbffe145e34149615. Önceki CI 49186097235 ve PWA 49186097243 başarılı. Derlenmiş manifest eski snapshot olduğundan kaynak inceleme paketleri esas alındı; elle türetilmiş veri düzenlenmedi. 35 ayet, 72 yeni önerme, 2 kanonik önerme yeniden kullanımı, 26 anlam bağı (3 sûreler arası), 9 analitik bağ, 107 özgün Arapça ibare ve facet ön kontrolü (son kapsam daraltmasında 1 belirsiz facet çıkarıldı; 106 kaldı). Önceki checkpoint 2483 üzerinden 2518/6236 ilk inceleme; Enbiyâ 35/112. Hepsi partial. Narratives ve 16–20 paketleri, mevcut derlenmiş anlam grafı incelendi; diğer etkin paketlerin tümünü tarama araç çağrısı sınırına takıldı, geniş kanonik tarama açık. Yerel npm ve tarayıcı testleri çalıştırılmadı. Yeni CI/Pages bekleniyor; özel Site yayınlanmadı.
 
 ## Gerçekten erişilen Kur’an Yolu kaynakları (indeksli birincil metin)
 - 21:1 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2484/1-ayet-tefsiri — Kur’an Yolu III, 665–666: yaklaşan hesabın kesinliği, gafletin mümin ve inkârcı açısından farklı anlamları ve hazırlık uyarısı açıklanır.
@@ -16,3 +16,6 @@
 
 ## Sıradaki iş
 CI/Pages sonucunu kontrol et; hata varsa testleri gevşetmeden gider. Enbiyâ 36–70 (pasaj sınırlarına göre), sonra kalan ayetler. Açık kapsam kuyruğu korunur.
+
+## Son kapsam denetimi
+17. ayette yorum ihtilaflı son ibare şart facet'i olarak kesinleştirilmedi. 19–20'deki Allah katındakiler, 26–28'deki kullarla kanonik olarak birleştirilmedi; 25'te emrin muhatabı açık inceleme notuna alındı. Test ve yayın sonuçları yeni HEAD için kontrol edilmelidir.
