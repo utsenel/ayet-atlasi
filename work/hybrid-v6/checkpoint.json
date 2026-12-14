@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-15",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "bf48e246550b695ccca898db904f7f55f67250d3",
+  "previous_research_head": "0c538628c7ea4b812b88fc53e779d043c9c746f2",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -533,6 +533,57 @@
       ],
       "status": "indexed_meal_only_live_shell",
       "note": "Ayet ve meal görüldü; doğrudan sayfa kabuk döndürdü, tefsir doğrulanmadı.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C5%9Euar%C3%A2-suresi/3146/214-220-ayet-tefsiri",
+      "verses": [
+        "26:214",
+        "26:215",
+        "26:216",
+        "26:217",
+        "26:218",
+        "26:219",
+        "26:220"
+      ],
+      "note": "İndeksli tefsir kesiti: yakın akrabaları uyarma ve kişisel sorumluluk; 217 tevekkül. Fâtiha atfı görülmedi.",
+      "status": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/a%27r%C3%83%C2%A2f-suresi/1008/54-ayet-tefsiri",
+      "verses": [
+        "7:54"
+      ],
+      "note": "Kur’an Yolu 2/535–537: rablik, yaratma/yönetme, altı gün ve istivâ yorumları. Fâtiha atfı görülmedi.",
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Z%C3%BCmer-S%C3%BCresi-39/ayet-57/kuran-yolu-meali-5",
+      "verses": [
+        "39:60",
+        "39:61"
+      ],
+      "note": "Kur’an Yolu 4/629: karşıt ahiret akıbeti ve mefâze yorumları. 3:106 atfı var, Fâtiha'ya açık atıf yok.",
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Hicr-suresi/1838/36-44-ayet-tefsiri",
+      "verses": [
+        "15:36",
+        "15:37",
+        "15:38",
+        "15:39",
+        "15:40",
+        "15:41",
+        "15:42",
+        "15:43",
+        "15:44"
+      ],
+      "note": "İndeksli meal pasajı okundu, tefsir kesiti erişilemedi; konuşan ve istisna ayrıldı.",
+      "status": "indexed_meal_only_tafsir_pending",
       "date": "2026-12-15"
     }
   ],
@@ -2890,14 +2941,454 @@
         ],
         "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
         "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:1",
+        "to": "26:217",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "وَتَوَكَّلْ عَلَى ٱلْعَزِيزِ ٱلرَّحِيمِ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Rahîm sıfatı ortak, tevekkül ile isim anma ayrı eylemler.",
+        "contribution": "İsim ve güven ilişkisini ayırır.",
+        "difference": "Besmele başlangıç; peygambere tevekkül emri.",
+        "scope": "216 itaatsizlik şartı, 218–220 ilahî görme ve işitme; tüm besmele kullanımlarına hüküm taşınmaz.",
+        "contextVerseIds": [
+          "26:216",
+          "26:218",
+          "26:219",
+          "26:220"
+        ],
+        "contextArabic": [
+          {
+            "id": "26:216",
+            "ar": "فَإِنْ عَصَوْكَ فَقُلْ إِنِّى بَرِىٓءٌ مِّمَّا تَعْمَلُونَ"
+          },
+          {
+            "id": "26:218",
+            "ar": "ٱلَّذِى يَرَىٰكَ حِينَ تَقُومُ"
+          },
+          {
+            "id": "26:219",
+            "ar": "وَتَقَلُّبَكَ فِى ٱلسَّٰجِدِينَ"
+          },
+          {
+            "id": "26:220",
+            "ar": "إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/%C5%9Euar%C3%A2-suresi/3146/214-220-ayet-tefsiri"
+      },
+      {
+        "from": "1:1",
+        "to": "55:78",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Rabbin adı iki farklı söz ediminde geçer.",
+        "contribution": "İsimle başlama ve yüceltmeyi ayırır.",
+        "difference": "Rahmân/Rahîm ile celâl/ikram eşanlamlı değil.",
+        "scope": "77 nimetlere ilişkin ikil hitap, 78 kapanış bildirimi.",
+        "contextVerseIds": [
+          "55:77"
+        ],
+        "contextArabic": [
+          {
+            "id": "55:77",
+            "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:2",
+        "to": "7:54",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "تَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Âlemlerin Rabbi aynı Allah; yaratma ve yönetme rablik içeriğine somut bağlam sağlar.",
+        "contribution": "Rablik önermesini tamamlar.",
+        "difference": "Hamd ile yaratılış/yönetim bildirimi farklı.",
+        "scope": "Altı gün ve istivâ yorumları ayrı; hamd ile tebâreke eşitlenmez; cismanî yorum dayatılmaz.",
+        "contextVerseIds": [
+          "7:53",
+          "7:55"
+        ],
+        "contextArabic": [
+          {
+            "id": "7:53",
+            "ar": "هَلْ يَنظُرُونَ إِلَّا تَأْوِيلَهُۥ يَوْمَ يَأْتِى تَأْوِيلُهُۥ يَقُولُ ٱلَّذِينَ نَسُوهُ مِن قَبْلُ قَدْ جَآءَتْ رُسُلُ رَبِّنَا بِٱلْحَقِّ فَهَل لَّنَا مِن شُفَعَآءَ فَيَشْفَعُوا۟ لَنَآ أَوْ نُرَدُّ فَنَعْمَلَ غَيْرَ ٱلَّذِى كُنَّا نَعْمَلُ قَدْ خَسِرُوٓا۟ أَنفُسَهُمْ وَضَلَّ عَنْهُم مَّا كَانُوا۟ يَفْتَرُونَ"
+          },
+          {
+            "id": "7:55",
+            "ar": "ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً إِنَّهُۥ لَا يُحِبُّ ٱلْمُعْتَدِينَ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/a%27r%C3%83%C2%A2f-suresi/1008/54-ayet-tefsiri"
+      },
+      {
+        "from": "1:2",
+        "to": "38:87",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Âlemler sözcüğünün rolü farklı.",
+        "contribution": "Rablik ile mesaj muhatabını ayırır.",
+        "difference": "İlahî nispet ile vahyin öğüt oluşu.",
+        "scope": "86 ücret istememe, 88 haberin bilinmesi; öğüt rabliğin açıklaması değil.",
+        "contextVerseIds": [
+          "38:86",
+          "38:88"
+        ],
+        "contextArabic": [
+          {
+            "id": "38:86",
+            "ar": "قُلْ مَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ وَمَآ أَنَا۠ مِنَ ٱلْمُتَكَلِّفِينَ"
+          },
+          {
+            "id": "38:88",
+            "ar": "وَلَتَعْلَمُنَّ نَبَأَهُۥ بَعْدَ حِينٍۭ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:3",
+        "to": "45:36",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Hamd ve rablik Rahmân/Rahîm sıfatlarının tanımı değil.",
+        "contribution": "1:2 hamd adayının yanlış uca taşınmasını önler.",
+        "difference": "Sıfatlar ile hamd/rablik ayrı.",
+        "scope": "35 azap, 37 azamet; özel rahmet hükmü çıkarılmaz.",
+        "contextVerseIds": [
+          "45:35",
+          "45:37"
+        ],
+        "contextArabic": [
+          {
+            "id": "45:35",
+            "ar": "ذَٰلِكُم بِأَنَّكُمُ ٱتَّخَذْتُمْ ءَايَٰتِ ٱللَّهِ هُزُوًا وَغَرَّتْكُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا فَٱلْيَوْمَ لَا يُخْرَجُونَ مِنْهَا وَلَا هُمْ يُسْتَعْتَبُونَ"
+          },
+          {
+            "id": "45:37",
+            "ar": "وَلَهُ ٱلْكِبْرِيَآءُ فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:3",
+        "to": "85:20",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Kuşatma ile rahmet sıfatı arasında belirli köprü yok.",
+        "contribution": "Ortak gönderge tek başına yetersiz.",
+        "difference": "Farklı yüklemler.",
+        "scope": "19 inkârcılar, 21 Kur’an; kuşatma rahmet açıklaması değil.",
+        "contextVerseIds": [
+          "85:19",
+          "85:21"
+        ],
+        "contextArabic": [
+          {
+            "id": "85:19",
+            "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ"
+          },
+          {
+            "id": "85:21",
+            "ar": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:4",
+        "to": "56:56",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "هَٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Aynı din günü referenti, belirli grubun akıbetiyle tamamlanabilir.",
+        "contribution": "Hesap gününe ait sonuç sahnesi.",
+        "difference": "Hükümranlık ile ceza tasviri farklı.",
+        "scope": "51 sapmış ve yalanlayan muhataplar, 52–55 tasvir; herkesin akıbetine genellenmez.",
+        "contextVerseIds": [
+          "56:51",
+          "56:52",
+          "56:53",
+          "56:54",
+          "56:55",
+          "56:57"
+        ],
+        "contextArabic": [
+          {
+            "id": "56:51",
+            "ar": "ثُمَّ إِنَّكُمْ أَيُّهَا ٱلضَّآلُّونَ ٱلْمُكَذِّبُونَ"
+          },
+          {
+            "id": "56:52",
+            "ar": "لَـَٔاكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ"
+          },
+          {
+            "id": "56:53",
+            "ar": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ"
+          },
+          {
+            "id": "56:54",
+            "ar": "فَشَٰرِبُونَ عَلَيْهِ مِنَ ٱلْحَمِيمِ"
+          },
+          {
+            "id": "56:55",
+            "ar": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ"
+          },
+          {
+            "id": "56:57",
+            "ar": "نَحْنُ خَلَقْنَٰكُمْ فَلَوْلَا تُصَدِّقُونَ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:4",
+        "to": "114:2",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "مَلِكِ ٱلنَّاسِ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Melik/mâlik aynı ilahî göndergeye farklı tamlayanlarla nispet edilir.",
+        "contribution": "Hükümranlık kapsamının dilsel farkı.",
+        "difference": "Din günü ile insanlar; Nâs sığınma bağlamı.",
+        "scope": "1–3 sığınma ve üç unvan; Fâtiha kıraat farkı korunur.",
+        "contextVerseIds": [
+          "114:1",
+          "114:3"
+        ],
+        "contextArabic": [
+          {
+            "id": "114:1",
+            "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+          },
+          {
+            "id": "114:3",
+            "ar": "إِلَٰهِ ٱلنَّاسِ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:5",
+        "to": "92:13",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "وَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Dünya ve ahiretin Allah'a ait oluşu kulluk ve istiânenin doğrudan karşılığı değil.",
+        "contribution": "Mülkiyet ve ibadeti ayırır.",
+        "difference": "Beyan/dua ve aidiyet bildirimi.",
+        "scope": "12 hidayet, 14 uyarı; yardım garantisi çıkarılmaz.",
+        "contextVerseIds": [
+          "92:12",
+          "92:14"
+        ],
+        "contextArabic": [
+          {
+            "id": "92:12",
+            "ar": "إِنَّ عَلَيْنَا لَلْهُدَىٰ"
+          },
+          {
+            "id": "92:14",
+            "ar": "فَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:5",
+        "to": "54:35",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "نِّعْمَةً مِّنْ عِندِنَا كَذَٰلِكَ نَجْزِى مَن شَكَرَ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Şükür karşılığı ve Lût ailesinin kurtarılması istiânenin eşdeğeri değil.",
+        "contribution": "Nimet, şükür ve yardım ayrı.",
+        "difference": "Kulluk/dua ile kurtuluş bildirimi.",
+        "scope": "34 belirli kıssa istisnası, 36 uyarı; koşulsuz kurtuluş değil.",
+        "contextVerseIds": [
+          "54:34",
+          "54:36"
+        ],
+        "contextArabic": [
+          {
+            "id": "54:34",
+            "ar": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ حَاصِبًا إِلَّآ ءَالَ لُوطٍ نَّجَّيْنَٰهُم بِسَحَرٍ"
+          },
+          {
+            "id": "54:36",
+            "ar": "وَلَقَدْ أَنذَرَهُم بَطْشَتَنَا فَتَمَارَوْا۟ بِٱلنُّذُرِ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:6",
+        "to": "15:41",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "قَالَ هَٰذَا صِرَٰطٌ عَلَىَّ مُسْتَقِيمٌ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Doğru yol talebi İblîs kıssasındaki doğru yol bildirimiyle sınırlı okunabilir.",
+        "contribution": "İlahî yol ile saptırma karşıtlığını somutlaştırır.",
+        "difference": "Talep ile Allah'ın aktarılan cevabı.",
+        "scope": "39–40 İblîs'in sözü/istisnası, 42 Allah'ın cevabı ve otorite sınırı; yorum farkı incelenmeli.",
+        "contextVerseIds": [
+          "15:39",
+          "15:40",
+          "15:42"
+        ],
+        "contextArabic": [
+          {
+            "id": "15:39",
+            "ar": "قَالَ رَبِّ بِمَآ أَغْوَيْتَنِى لَأُزَيِّنَنَّ لَهُمْ فِى ٱلْأَرْضِ وَلَأُغْوِيَنَّهُمْ أَجْمَعِينَ"
+          },
+          {
+            "id": "15:40",
+            "ar": "إِلَّا عِبَادَكَ مِنْهُمُ ٱلْمُخْلَصِينَ"
+          },
+          {
+            "id": "15:42",
+            "ar": "إِنَّ عِبَادِى لَيْسَ لَكَ عَلَيْهِمْ سُلْطَٰنٌ إِلَّا مَنِ ٱتَّبَعَكَ مِنَ ٱلْغَاوِينَ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "indexed_meal_only_tafsir_pending",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Hicr-suresi/1838/36-44-ayet-tefsiri"
+      },
+      {
+        "from": "1:6",
+        "to": "26:84",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Güzel anılma talebi doğru yola iletilme ile aynı önerme değil.",
+        "contribution": "Dua türlerini ayırır.",
+        "difference": "Hidayet ile İbrahim'in güzel anılma talebi.",
+        "scope": "83 salihlere katılma, 85 cennet talebi ayrı; sonuç garantisi yok.",
+        "contextVerseIds": [
+          "26:83",
+          "26:85"
+        ],
+        "contextArabic": [
+          {
+            "id": "26:83",
+            "ar": "رَبِّ هَبْ لِى حُكْمًا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ"
+          },
+          {
+            "id": "26:85",
+            "ar": "وَٱجْعَلْنِى مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:7",
+        "to": "30:57",
+        "ar": [
+          "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+          "فَيَوْمَئِذٍ لَّا يَنفَعُ ٱلَّذِينَ ظَلَمُوا۟ مَعْذِرَتُهُمْ وَلَا هُمْ يُسْتَعْتَبُونَ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Zalimlerin mazeretinin faydasız olması iki dışlanan grubun tam tanımı değil.",
+        "contribution": "Grup adlarının özdeşleşmesini önler.",
+        "difference": "Yol duası ile yeniden dirilişte akıbet.",
+        "scope": "56 yeniden diriliş, 58 vahye itiraz; zulüm türlerine genelleme yok.",
+        "contextVerseIds": [
+          "30:56",
+          "30:58"
+        ],
+        "contextArabic": [
+          {
+            "id": "30:56",
+            "ar": "وَقَالَ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ وَٱلْإِيمَٰنَ لَقَدْ لَبِثْتُمْ فِى كِتَٰبِ ٱللَّهِ إِلَىٰ يَوْمِ ٱلْبَعْثِ فَهَٰذَا يَوْمُ ٱلْبَعْثِ وَلَٰكِنَّكُمْ كُنتُمْ لَا تَعْلَمُونَ"
+          },
+          {
+            "id": "30:58",
+            "ar": "وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِى هَٰذَا ٱلْقُرْءَانِ مِن كُلِّ مَثَلٍ وَلَئِن جِئْتَهُم بِـَٔايَةٍ لَّيَقُولَنَّ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ أَنتُمْ إِلَّا مُبْطِلُونَ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "corpus_context_only_tafsir_pending"
+      },
+      {
+        "from": "1:7",
+        "to": "39:61",
+        "ar": [
+          "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+          "وَيُنَجِّى ٱللَّهُ ٱلَّذِينَ ٱتَّقَوْا۟ بِمَفَازَتِهِمْ لَا يَمَسُّهُمُ ٱلسُّوٓءُ وَلَا هُمْ يَحْزَنُونَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Takva sahiplerinin kurtuluşu olumlu akıbet örneği olarak okunabilir.",
+        "contribution": "Nitelikle akıbet ilişkisini gösterir.",
+        "difference": "Yol talebi ve kurtuluş bildirimi.",
+        "scope": "60 karşıt sahne; mefâze yorum farkı korunur; nimet verilenlerin tamamıyla özdeşleştirilmez.",
+        "contextVerseIds": [
+          "39:60",
+          "39:62"
+        ],
+        "contextArabic": [
+          {
+            "id": "39:60",
+            "ar": "وَيَوْمَ ٱلْقِيَٰمَةِ تَرَى ٱلَّذِينَ كَذَبُوا۟ عَلَى ٱللَّهِ وُجُوهُهُم مُّسْوَدَّةٌ أَلَيْسَ فِى جَهَنَّمَ مَثْوًى لِّلْمُتَكَبِّرِينَ"
+          },
+          {
+            "id": "39:62",
+            "ar": "ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ وَكِيلٌ"
+          }
+        ],
+        "pending": "Kanonik önerme/aile ve bağımsız ikinci inceleme; etkin kenar değil.",
+        "sourceStatus": "indexed_tafsir_excerpt_read_no_direct_pair_attribution",
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Z%C3%BCmer-S%C3%BCresi-39/ayet-57/kuran-yolu-meali-5"
       }
     ],
-    "next": "Continue Fatiha priority queue; first pass 87, second provisional 70. Bakara prefetch ready; no duplicate discovery. H04/H05 independent review and H06 stage remain open.",
+    "next": "Continue Fatiha priority queue; first pass 101, second provisional 87. Bakara prefetch ready; no duplicate discovery. H04/H05 independent review and H06 stage remain open.",
     "coverage": {
-      "unique_pair_notes": 87,
+      "unique_pair_notes": 101,
       "required_unique_pairs": 19,
       "required_directional_candidates": 24,
-      "provisional_nonrequired_pairs": 68,
+      "provisional_nonrequired_pairs": 82,
       "final_decisions": 0
     }
   },
@@ -3724,6 +4215,176 @@
         "direction": null,
         "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
         "review": "Ahiret inkârı ve sapma örnek düzeyinde bağ; 73 davet, 75 koşullu tasvir korunur."
+      },
+      {
+        "pair": [
+          "1:1",
+          "1:2"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "Ortak referent yeterli değil; anlam adayı analitiğe daraltıldı. Başlangıç ve hamd farklı, besmele sayım ihtilafı korunur."
+      },
+      {
+        "pair": [
+          "1:1",
+          "45:36"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "İsim ortaklığı; 1:2 hamd adayıyla karıştırma, 45:35–37 kapanış."
+      },
+      {
+        "pair": [
+          "1:1",
+          "56:74"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "İsimle yöneliş sınırlı; tesbih emri besmeleyle eşit değil."
+      },
+      {
+        "pair": [
+          "1:1",
+          "56:96"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "95 yakîn bildirimi sonrası tesbih; 74 tekrarını bağımsız delil sayma."
+      },
+      {
+        "pair": [
+          "1:1",
+          "69:52"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "51 hakka’l-yakîn sonrası tesbih; besmele her tesbihin şartı değil."
+      },
+      {
+        "pair": [
+          "1:2",
+          "6:162"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Rablik ortak; peygamberin ibadet/yaşam/ölüm tahsisi ayrı önermeler. 163 şirkten uzaklık."
+      },
+      {
+        "pair": [
+          "1:3",
+          "2:163"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "İki sıfat aynı referent; tevhid ayrı. Tefsir atfı 1:1'e yönelir, 1:3'e taşınmaz."
+      },
+      {
+        "pair": [
+          "1:3",
+          "41:32"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "30–31 istikamet/müjde; 32 yalnız Rahîm ile bağlanır. Rahmetin tüm kapsamı çıkarılmaz."
+      },
+      {
+        "pair": [
+          "1:3",
+          "42:19"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "Lütuf/rızık rahmetle eşanlamlı değil; rızıkta ilahî dileme korunur."
+      },
+      {
+        "pair": [
+          "1:4",
+          "82:18"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "Soru tekrarını 82:19 açıklamasıyla karıştırma; ayrı anlam bağı değil."
+      },
+      {
+        "pair": [
+          "1:4",
+          "75:30"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "26–30 ölüm sahnesinde sevk; 1:4 hesap günü sahipliği. Önceki anlam adayı ortak zaman/yargı kanıtı yokluğunda analitiğe daraltıldı."
+      },
+      {
+        "pair": [
+          "1:5",
+          "36:22"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Kıssa kişisinin yaratana kulluk gerekçesi; 23 başka ilâhların yarar sağlamaması koşullu soru; istiâne ile eşleştirme yok."
+      },
+      {
+        "pair": [
+          "1:6",
+          "10:25"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Allah'ın dilediğine hidayeti dua edene sonuç garantisi değil; 26–27 farklı karşılık."
+      },
+      {
+        "pair": [
+          "1:6",
+          "6:161"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Doğru yol/dosdoğru din peygamber bildirimi; İbrahim'in hanifliği ayrı, dua eden aynı statüde değil."
+      },
+      {
+        "pair": [
+          "1:6",
+          "3:101"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Allah'a bağlanma şartı, 100 belirli gruba itaat uyarısı; tüm Ehl-i kitap genellemesi yok."
+      },
+      {
+        "pair": [
+          "1:7",
+          "95:6"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_candidate_pending_independent_review",
+        "review": "5–6 istisna ve ecir, nimet verilenlerin tam tanımı değil; ret özdeşleştirmeye."
+      },
+      {
+        "pair": [
+          "1:7",
+          "27:70"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_candidate_pending_independent_review",
+        "review": "Teselli nesnesi ve tuzak zamiri pasajdan; dışlananlarla eşitlenemez."
       }
     ],
     "independentExpertApproved": false
@@ -3819,7 +4480,7 @@
   ],
   "queueIntegrityLatest": {
     "date": "2026-12-15",
-    "checkedAgainst": "bf48e246550b695ccca898db904f7f55f67250d3",
+    "checkedAgainst": "0c538628c7ea4b812b88fc53e779d043c9c746f2",
     "corpusVerses": 6236,
     "discoveryDirectionalCandidates": [
       869,
@@ -3827,10 +4488,10 @@
     ],
     "allCandidateIdsExist": true,
     "noSelfOrDuplicateTargetsPerQuery": true,
-    "firstPassArabicSpansVerified": 174,
+    "firstPassArabicSpansVerified": 202,
     "contextArabicExact": true,
-    "secondPassUniquePairs": 70,
+    "secondPassUniquePairs": 87,
     "finalDecisionCount": 0,
-    "method": "Actual pinned corpus; every first-pass evidence span, context and queue membership checked; second pass not independent."
+    "method": "Pinned corpus, exact spans and supplied context, queue IDs and duplicate checks executed; second pass same assistant, not independent."
   }
 }
