@@ -1,0 +1,2227 @@
+{
+  "metadata": {
+    "id": "surah-021-b",
+    "surahId": 21,
+    "range": [
+      36,
+      70
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s021-b-warning-abraham",
+      "titleTr": "Enbiyâ: uyarı, hesap ve İbrâhim’in tevhid sorgusu",
+      "questionTr": "Alay ve hesap uyarısı, İbrâhim’in kavmiyle konuşması ve kıssa sonucu hangi sınırlarla okunur?",
+      "summaryTr": "Vahye tepki, adalet ve tevhid sorgusu; farklı söyleyenler, şartlar ve kıssaya özgü olaylar ayrılır.",
+      "searchTermsTr": [
+        "hesap",
+        "uyarı",
+        "İbrâhim",
+        "putlar",
+        "tevhid",
+        "şart"
+      ],
+      "mainVerseIds": [
+        "21:36",
+        "21:37",
+        "21:38",
+        "21:39",
+        "21:40",
+        "21:41",
+        "21:42",
+        "21:43",
+        "21:44",
+        "21:45",
+        "21:46",
+        "21:47",
+        "21:48",
+        "21:49",
+        "21:50",
+        "21:51",
+        "21:52",
+        "21:53",
+        "21:54",
+        "21:55",
+        "21:56",
+        "21:57",
+        "21:58",
+        "21:59",
+        "21:60",
+        "21:61",
+        "21:62",
+        "21:63",
+        "21:64",
+        "21:65",
+        "21:66",
+        "21:67",
+        "21:68",
+        "21:69",
+        "21:70"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s021-36-mock",
+      "verseId": "21:36",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "İnkâr edenler elçiyi gördüklerinde onu alay konusu yaparlar.",
+      "patternAr": "وَإِذَا رَءَاكَ ٱلَّذِينَ كَفَرُوٓا۟ إِن يَتَّخِذُونَكَ إِلَّا هُزُوًا",
+      "predicate": {
+        "id": "s021_36_mock",
+        "labelTr": "İnkâr edenler elçiyi gördüklerinde onu alay konusu yaparlar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "recurrent_assertion",
+      "conditions": [
+        {
+          "verseId": "21:36",
+          "patternAr": "وَإِذَا رَءَاكَ ٱلَّذِينَ كَفَرُوٓا۟",
+          "labelTr": "İnkâr edenlerin elçiyi görmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:35"
+      ],
+      "scopeTr": "Görme durumu ile sınırlandırılmış muhalif tutum.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-36-quote",
+      "verseId": "21:36",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhalifler ilâhlarını anan kişinin bu olup olmadığını küçümseyici biçimde sorar.",
+      "patternAr": "أَهَٰذَا ٱلَّذِى يَذْكُرُ ءَالِهَتَكُمْ",
+      "predicate": {
+        "id": "s021_36_quote",
+        "labelTr": "Muhalifler ilâhlarını anan kişinin bu olup olmadığını küçümseyici biçimde sorar."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:35"
+      ],
+      "scopeTr": "İlâh nitelemesi onların sözüdür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-36-reject",
+      "verseId": "21:36",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Aynı muhatapların Rahmân'ın zikrini inkâr ettiği belirtilir.",
+      "patternAr": "وَهُم بِذِكْرِ ٱلرَّحْمَٰنِ هُمْ كَٰفِرُونَ",
+      "predicate": {
+        "id": "s021_36_reject",
+        "labelTr": "Aynı muhatapların Rahmân'ın zikrini inkâr ettiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:35"
+      ],
+      "scopeTr": "Zikir göndergesinin ayrıntıları açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-37-haste",
+      "verseId": "21:37",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "İnsanın aceleci yaratılışı vurgulanır.",
+      "patternAr": "خُلِقَ ٱلْإِنسَٰنُ مِنْ عَجَلٍ",
+      "predicate": {
+        "id": "s021_37_haste",
+        "labelTr": "İnsanın aceleci yaratılışı vurgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Maddî yaratılış bileşeni olarak okunmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-37-signs",
+      "verseId": "21:37",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Allah ayetlerini göstereceğini bildirir.",
+      "patternAr": "سَأُو۟رِيكُمْ ءَايَٰتِى",
+      "predicate": {
+        "id": "s021_37_signs",
+        "labelTr": "Allah ayetlerini göstereceğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Vaktin ne zaman olduğu açıklanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-37-forbid",
+      "verseId": "21:37",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhataplara ilâhî bildirimin gerçekleşmesini acele istememeleri söylenir.",
+      "patternAr": "فَلَا تَسْتَعْجِلُونِ",
+      "predicate": {
+        "id": "s021_37_forbid",
+        "labelTr": "Muhataplara ilâhî bildirimin gerçekleşmesini acele istememeleri söylenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "38’deki meydan okuma bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-38-when",
+      "verseId": "21:38",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhalifler doğruluk iddiasını öne sürerek vaadin zamanını sorar.",
+      "patternAr": "مَتَىٰ هَٰذَا ٱلْوَعْدُ إِن كُنتُمْ صَٰدِقِينَ",
+      "predicate": {
+        "id": "s021_38_when",
+        "labelTr": "Muhalifler doğruluk iddiasını öne sürerek vaadin zamanını sorar."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [
+        {
+          "verseId": "21:38",
+          "patternAr": "إِن كُنتُمْ صَٰدِقِينَ",
+          "labelTr": "Doğru söyleme iddiası"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru vaadin tarihini bildirmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-39-fire",
+      "verseId": "21:39",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "İnkâr edenlerin ateşi iki yönden savamayacakları ve yardım görmeyecekleri zamanı bilmeleri varsayımsal olarak dile getirilir.",
+      "patternAr": "لَوْ يَعْلَمُ ٱلَّذِينَ كَفَرُوا۟ حِينَ لَا يَكُفُّونَ عَن وُجُوهِهِمُ ٱلنَّارَ وَلَا عَن ظُهُورِهِمْ وَلَا هُمْ يُنصَرُونَ",
+      "predicate": {
+        "id": "s021_39_fire",
+        "labelTr": "İnkâr edenlerin ateşi iki yönden savamayacakları ve yardım görmeyecekleri zamanı bilmeleri varsayımsal olarak dile getirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "hypothetical",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Levv şartının cevabı açık değildir; Bedir ve âhiret yorumları ayrı kalır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-40-sudden",
+      "verseId": "21:40",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Beklenen olayın ansızın gelerek onları şaşkına çevireceği bildirilir.",
+      "patternAr": "بَلْ تَأْتِيهِم بَغْتَةً فَتَبْهَتُهُمْ",
+      "predicate": {
+        "id": "s021_40_sudden",
+        "labelTr": "Beklenen olayın ansızın gelerek onları şaşkına çevireceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "39 ile bağlamlı, belirli takvim tarihi yok.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-40-unable",
+      "verseId": "21:40",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Onu geri çeviremeyecekleri ve kendilerine süre tanınmayacağı belirtilir.",
+      "patternAr": "فَلَا يَسْتَطِيعُونَ رَدَّهَا وَلَا هُمْ يُنظَرُونَ",
+      "predicate": {
+        "id": "s021_40_unable",
+        "labelTr": "Onu geri çeviremeyecekleri ve kendilerine süre tanınmayacağı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki olayın sonucudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-41-mocked",
+      "verseId": "21:41",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Önceki elçilerin de alaya alındığı hatırlatılır.",
+      "patternAr": "وَلَقَدِ ٱسْتُهْزِئَ بِرُسُلٍ مِّن قَبْلِكَ",
+      "predicate": {
+        "id": "s021_41_mocked",
+        "labelTr": "Önceki elçilerin de alaya alındığı hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki elçilerin isimleri burada sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-41-enclosed",
+      "verseId": "21:41",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Alay ettikleri şeyin alaycıları kuşattığı bildirilir.",
+      "patternAr": "فَحَاقَ بِٱلَّذِينَ سَخِرُوا۟ مِنْهُم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+      "predicate": {
+        "id": "s021_41_enclosed",
+        "labelTr": "Alay ettikleri şeyin alaycıları kuşattığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Geçmiş örnek, her dünyevî ceza hakkında takvim değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-42-protect",
+      "verseId": "21:42",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Elçiye Rahmân karşısında gece gündüz kimin koruyabileceği sorusunu yöneltmesi bildirilir.",
+      "patternAr": "مَن يَكْلَؤُكُم بِٱلَّيْلِ وَٱلنَّهَارِ مِنَ ٱلرَّحْمَٰنِ",
+      "predicate": {
+        "id": "s021_42_protect",
+        "labelTr": "Elçiye Rahmân karşısında gece gündüz kimin koruyabileceği sorusunu yöneltmesi bildirilir."
+      },
+      "speaker": {
+        "id": "s021_prophet",
+        "labelTr": "Muhatap peygamber",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Min edatı için Rahmân'dan başka koruyucu okuması da vardır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-42-turn",
+      "verseId": "21:42",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhatapların Rablerinin zikrinden yüz çevirdikleri belirtilir.",
+      "patternAr": "بَلْ هُمْ عَن ذِكْرِ رَبِّهِم مُّعْرِضُونَ",
+      "predicate": {
+        "id": "s021_42_turn",
+        "labelTr": "Muhatapların Rablerinin zikrinden yüz çevirdikleri belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki muhataplara ilişkindir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-43-gods",
+      "verseId": "21:43",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Allah dışında kendilerini savunacak ilâhları olup olmadığı sorgulanır.",
+      "patternAr": "أَمْ لَهُمْ ءَالِهَةٌ تَمْنَعُهُم مِّن دُونِنَا",
+      "predicate": {
+        "id": "s021_43_gods",
+        "labelTr": "Allah dışında kendilerini savunacak ilâhları olup olmadığı sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru sözde ilâhları tasdik etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-43-helpless",
+      "verseId": "21:43",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Sözde ilâhların kendilerine yardım edemedikleri ve ilâhî destek görmedikleri belirtilir.",
+      "patternAr": "لَا يَسْتَطِيعُونَ نَصْرَ أَنفُسِهِمْ وَلَا هُم مِّنَّا يُصْحَبُونَ",
+      "predicate": {
+        "id": "s021_43_helpless",
+        "labelTr": "Sözde ilâhların kendilerine yardım edemedikleri ve ilâhî destek görmedikleri belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Son zamir ve yushabûn anlamı ayrıca denetlenmeli.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-44-enjoy",
+      "verseId": "21:44",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhataplar ve atalarının uzun süre geçim imkânlarından yararlandırıldığı bildirilir.",
+      "patternAr": "بَلْ مَتَّعْنَا هَٰٓؤُلَآءِ وَءَابَآءَهُمْ حَتَّىٰ طَالَ عَلَيْهِمُ ٱلْعُمُرُ",
+      "predicate": {
+        "id": "s021_44_enjoy",
+        "labelTr": "Muhataplar ve atalarının uzun süre geçim imkânlarından yararlandırıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Uzun ömür onay veya dokunulmazlık değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-44-land",
+      "verseId": "21:44",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Yerin uçlarından eksiltilmesini görüp görmedikleri sorulur.",
+      "patternAr": "أَفَلَا يَرَوْنَ أَنَّا نَأْتِى ٱلْأَرْضَ نَنقُصُهَا مِنْ أَطْرَافِهَآ",
+      "predicate": {
+        "id": "s021_44_land",
+        "labelTr": "Yerin uçlarından eksiltilmesini görüp görmedikleri sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Eksilmenin yorumu açık; jeofizik teorisi türetilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-44-victory",
+      "verseId": "21:44",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Üstün gelenin bu muhataplar olup olmadığı sorgulanır.",
+      "patternAr": "أَفَهُمُ ٱلْغَٰلِبُونَ",
+      "predicate": {
+        "id": "s021_44_victory",
+        "labelTr": "Üstün gelenin bu muhataplar olup olmadığı sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki eksiltme sorusunun devamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-45-warn",
+      "verseId": "21:45",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Elçi uyarısını vahiy ile yaptığını bildirir.",
+      "patternAr": "إِنَّمَآ أُنذِرُكُم بِٱلْوَحْىِ",
+      "predicate": {
+        "id": "s021_45_warn",
+        "labelTr": "Elçi uyarısını vahiy ile yaptığını bildirir."
+      },
+      "speaker": {
+        "id": "s021_prophet",
+        "labelTr": "Muhatap peygamber",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hasr uyarının kaynağına ilişkindir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-45-unheard",
+      "verseId": "21:45",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Uyarıldıklarında sağırların çağrıyı işitmedikleri ifade edilir.",
+      "patternAr": "وَلَا يَسْمَعُ ٱلصُّمُّ ٱلدُّعَآءَ إِذَا مَا يُنذَرُونَ",
+      "predicate": {
+        "id": "s021_45_unheard",
+        "labelTr": "Uyarıldıklarında sağırların çağrıyı işitmedikleri ifade edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "21:45",
+          "patternAr": "إِذَا مَا يُنذَرُونَ",
+          "labelTr": "Uyarılmaları"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Pasajda uyarıya kapanma tasviridir; fiziksel işitme engeli hakkında hüküm kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-46-confess",
+      "verseId": "21:46",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Rabbinin azabından bir esinti dokunursa muhatapların itirafta bulunacakları bildirilir.",
+      "patternAr": "وَلَئِن مَّسَّتْهُمْ نَفْحَةٌ مِّنْ عَذَابِ رَبِّكَ لَيَقُولُنَّ",
+      "predicate": {
+        "id": "s021_46_confess",
+        "labelTr": "Rabbinin azabından bir esinti dokunursa muhatapların itirafta bulunacakları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "21:46",
+          "patternAr": "وَلَئِن مَّسَّتْهُمْ نَفْحَةٌ مِّنْ عَذَابِ رَبِّكَ",
+          "labelTr": "Azaptan bir esintinin dokunması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şartlı bildirim gerçekleşmiş olay sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-46-quote",
+      "verseId": "21:46",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhatapların yazıklanıp zulmettiklerini itiraf edecekleri aktarılır.",
+      "patternAr": "يَٰوَيْلَنَآ إِنَّا كُنَّا ظَٰلِمِينَ",
+      "predicate": {
+        "id": "s021_46_quote",
+        "labelTr": "Muhatapların yazıklanıp zulmettiklerini itiraf edecekleri aktarılır."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "21:46",
+          "patternAr": "وَلَئِن مَّسَّتْهُمْ نَفْحَةٌ مِّنْ عَذَابِ رَبِّكَ",
+          "labelTr": "Azaptan bir esintinin dokunması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "46 başındaki şart geçerlidir; anlatıcının kendi sözü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-47-mustard",
+      "verseId": "21:47",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-world-account"
+      ],
+      "statementTr": "Hardal tanesi ağırlığında olsa dahi hesaba getirileceği bildirilir.",
+      "patternAr": "وَإِن كَانَ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا",
+      "predicate": {
+        "id": "s021_47_mustard",
+        "labelTr": "Hardal tanesi ağırlığında olsa dahi hesaba getirileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "21:47",
+          "patternAr": "وَإِن كَانَ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ",
+          "labelTr": "Hardal tanesi ağırlığında dahi olması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kıyamet hesabına ilişkin en küçük miktarın gözden kaçmaması; fiziksel terazi modeli kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-47-sufficient",
+      "verseId": "21:47",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-world-account"
+      ],
+      "statementTr": "Allah hesap görücü olarak yeterli olduğunu bildirir.",
+      "patternAr": "وَكَفَىٰ بِنَا حَٰسِبِينَ",
+      "predicate": {
+        "id": "s021_47_sufficient",
+        "labelTr": "Allah hesap görücü olarak yeterli olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî hesap bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-48-furqan",
+      "verseId": "21:48",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Mûsâ ve Hârûn'a ayırıcı ölçü, ışık ve sakınanlar için hatırlatma verildiği bildirilir.",
+      "patternAr": "وَلَقَدْ ءَاتَيْنَا مُوسَىٰ وَهَٰرُونَ ٱلْفُرْقَانَ وَضِيَآءً وَذِكْرًا لِّلْمُتَّقِينَ",
+      "predicate": {
+        "id": "s021_48_furqan",
+        "labelTr": "Mûsâ ve Hârûn'a ayırıcı ölçü, ışık ve sakınanlar için hatırlatma verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Niteliklerin tek kitapla ilişkisi ayrıntılı kontrol bekler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-49-fear",
+      "verseId": "21:49",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Takvâ sahiplerinin gaybda Rablerine saygı duydukları belirtilir.",
+      "patternAr": "ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ",
+      "predicate": {
+        "id": "s021_49_fear",
+        "labelTr": "Takvâ sahiplerinin gaybda Rablerine saygı duydukları belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "48’deki muttakilere bağlı sıfat; gaybın ifade kapsamı açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-49-hour",
+      "verseId": "21:49",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Aynı kişilerin kıyamet saatinden kaygı duydukları belirtilir.",
+      "patternAr": "وَهُم مِّنَ ٱلسَّاعَةِ مُشْفِقُونَ",
+      "predicate": {
+        "id": "s021_49_hour",
+        "labelTr": "Aynı kişilerin kıyamet saatinden kaygı duydukları belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "48’deki grup.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-50-revelation",
+      "verseId": "21:50",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "İndirilen bu hatırlatmanın bereketli olduğu bildirilir.",
+      "patternAr": "وَهَٰذَا ذِكْرٌ مُّبَارَكٌ أَنزَلْنَٰهُ",
+      "predicate": {
+        "id": "s021_50_revelation",
+        "labelTr": "İndirilen bu hatırlatmanın bereketli olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bağlamda Kur’an; önceki kitapla bütünüyle özdeşlik kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-50-reject",
+      "verseId": "21:50",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Muhatapların bu hatırlatmayı inkâr etmeleri sorgulanır.",
+      "patternAr": "أَفَأَنتُمْ لَهُۥ مُنكِرُونَ",
+      "predicate": {
+        "id": "s021_50_reject",
+        "labelTr": "Muhatapların bu hatırlatmayı inkâr etmeleri sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru bütün muhatapların aynı durumda olduğu anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-51-rushd",
+      "verseId": "21:51",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "İbrâhim'e daha önce rüşd verildiği bildirilir.",
+      "patternAr": "وَلَقَدْ ءَاتَيْنَآ إِبْرَٰهِيمَ رُشْدَهُۥ مِن قَبْلُ",
+      "predicate": {
+        "id": "s021_51_rushd",
+        "labelTr": "İbrâhim'e daha önce rüşd verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Rüşdün nübüvvet veya öncesindeki fikrî olgunluk yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-51-known",
+      "verseId": "21:51",
+      "familyIds": [
+        "s021-b-warning-abraham"
+      ],
+      "statementTr": "Allah İbrâhim'i bildiğini bildirir.",
+      "patternAr": "وَكُنَّا بِهِۦ عَٰلِمِينَ",
+      "predicate": {
+        "id": "s021_51_known",
+        "labelTr": "Allah İbrâhim'i bildiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gönderge İbrâhim'dir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-54-error",
+      "verseId": "21:54",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim kavmini ve atalarını açık sapma içinde niteler.",
+      "patternAr": "لَقَدْ كُنتُمْ أَنتُمْ وَءَابَآؤُكُمْ فِى ضَلَٰلٍ مُّبِينٍ",
+      "predicate": {
+        "id": "s021_54_error",
+        "labelTr": "İbrâhim kavmini ve atalarını açık sapma içinde niteler."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:53"
+      ],
+      "scopeTr": "Kınama putlara ibadet bağlamındadır, bütün geleneklere genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-55-question",
+      "verseId": "21:55",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmi İbrâhim'e gerçeği mi getirdiğini yoksa oyun mu oynadığını sorar.",
+      "patternAr": "أَجِئْتَنَا بِٱلْحَقِّ أَمْ أَنتَ مِنَ ٱللَّٰعِبِينَ",
+      "predicate": {
+        "id": "s021_55_question",
+        "labelTr": "Kavmi İbrâhim'e gerçeği mi getirdiğini yoksa oyun mu oynadığını sorar."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:54"
+      ],
+      "scopeTr": "İki seçenek kavmin sorusudur, İbrâhim'i oyunbaz ilan etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-56-creator",
+      "verseId": "21:56",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim onların Rabbinin gökleri ve yeri yaratan Rab olduğunu bildirir.",
+      "patternAr": "بَل رَّبُّكُمْ رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ٱلَّذِى فَطَرَهُنَّ",
+      "predicate": {
+        "id": "s021_56_creator",
+        "labelTr": "İbrâhim onların Rabbinin gökleri ve yeri yaratan Rab olduğunu bildirir."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:55"
+      ],
+      "scopeTr": "İbrâhim'in tevhid cevabı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-56-witness",
+      "verseId": "21:56",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim buna şahitlik edenlerden olduğunu söyler.",
+      "patternAr": "وَأَنَا۠ عَلَىٰ ذَٰلِكُم مِّنَ ٱلشَّٰهِدِينَ",
+      "predicate": {
+        "id": "s021_56_witness",
+        "labelTr": "İbrâhim buna şahitlik edenlerden olduğunu söyler."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:55"
+      ],
+      "scopeTr": "56 başındaki yaratıcı Rab bildirimi; yargı şahitliği değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-57-oath",
+      "verseId": "21:57",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim kavmi ayrıldıktan sonra putlarına karşı bir düzen kuracağına yemin eder.",
+      "patternAr": "وَتَٱللَّهِ لَأَكِيدَنَّ أَصْنَٰمَكُم بَعْدَ أَن تُوَلُّوا۟ مُدْبِرِينَ",
+      "predicate": {
+        "id": "s021_57_oath",
+        "labelTr": "İbrâhim kavmi ayrıldıktan sonra putlarına karşı bir düzen kuracağına yemin eder."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "21:57",
+          "patternAr": "بَعْدَ أَن تُوَلُّوا۟ مُدْبِرِينَ",
+          "labelTr": "Kavmin ayrılıp gitmesinden sonra"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:56"
+      ],
+      "scopeTr": "Yemin edilen gelecek eylem, fiilen yapılmış eylem değildir; kıssa bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-58-break",
+      "verseId": "21:58",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim putları büyük olanı hariç parçalara ayırır; ona dönmeleri umulur.",
+      "patternAr": "فَجَعَلَهُمْ جُذَٰذًا إِلَّا كَبِيرًا لَّهُمْ لَعَلَّهُمْ إِلَيْهِ يَرْجِعُونَ",
+      "predicate": {
+        "id": "s021_58_break",
+        "labelTr": "İbrâhim putları büyük olanı hariç parçalara ayırır; ona dönmeleri umulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "21:58",
+          "patternAr": "إِلَّا كَبِيرًا لَّهُمْ",
+          "labelTr": "Büyük put hariç"
+        }
+      ],
+      "purposes": [
+        {
+          "verseId": "21:58",
+          "patternAr": "لَعَلَّهُمْ إِلَيْهِ يَرْجِعُونَ",
+          "labelTr": "Ona dönmeleri ümidi; gönderge yorumu açık"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:57"
+      ],
+      "scopeTr": "Kıssaya özgü eylem; zamirin ve maksadın yorumu açık, genel tahrip izni değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-59-ask",
+      "verseId": "21:59",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmi ilâh dedikleri nesnelere bunu kimin yaptığını sorar.",
+      "patternAr": "مَن فَعَلَ هَٰذَا بِـَٔالِهَتِنَآ",
+      "predicate": {
+        "id": "s021_59_ask",
+        "labelTr": "Kavmi ilâh dedikleri nesnelere bunu kimin yaptığını sorar."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:58"
+      ],
+      "scopeTr": "Kavmin nitelemesi aktarılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-59-blame",
+      "verseId": "21:59",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmi eylemi yapanı zalim olarak niteler.",
+      "patternAr": "إِنَّهُۥ لَمِنَ ٱلظَّٰلِمِينَ",
+      "predicate": {
+        "id": "s021_59_blame",
+        "labelTr": "Kavmi eylemi yapanı zalim olarak niteler."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:58"
+      ],
+      "scopeTr": "Kavmin değerlendirmesi ilâhî hüküm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-60-heard",
+      "verseId": "21:60",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Bir grup İbrâhim denen gencin putları andığını duyduklarını bildirir.",
+      "patternAr": "سَمِعْنَا فَتًى يَذْكُرُهُمْ يُقَالُ لَهُۥٓ إِبْرَٰهِيمُ",
+      "predicate": {
+        "id": "s021_60_heard",
+        "labelTr": "Bir grup İbrâhim denen gencin putları andığını duyduklarını bildirir."
+      },
+      "speaker": {
+        "id": "s021_abraham_reporters",
+        "labelTr": "Kavim içinden haberi aktaranlar",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:59"
+      ],
+      "scopeTr": "İşitilen söz, kırma fiilinin görgü tanıklığı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-61-bring",
+      "verseId": "21:61",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim'i insanların önüne getirmeleri istenir; insanların şahit olması umulur.",
+      "patternAr": "فَأْتُوا۟ بِهِۦ عَلَىٰٓ أَعْيُنِ ٱلنَّاسِ لَعَلَّهُمْ يَشْهَدُونَ",
+      "predicate": {
+        "id": "s021_61_bring",
+        "labelTr": "İbrâhim'i insanların önüne getirmeleri istenir; insanların şahit olması umulur."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "21:61",
+          "patternAr": "لَعَلَّهُمْ يَشْهَدُونَ",
+          "labelTr": "İnsanların şahit olması ümidi"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:60"
+      ],
+      "scopeTr": "Kavmin emri, genel yargı usulü hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-62-ask",
+      "verseId": "21:62",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmi İbrâhim'e putlara bu işi kendisinin yapıp yapmadığını sorar.",
+      "patternAr": "ءَأَنتَ فَعَلْتَ هَٰذَا بِـَٔالِهَتِنَا يَٰٓإِبْرَٰهِيمُ",
+      "predicate": {
+        "id": "s021_62_ask",
+        "labelTr": "Kavmi İbrâhim'e putlara bu işi kendisinin yapıp yapmadığını sorar."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:61"
+      ],
+      "scopeTr": "Soru suçun sabit olduğunu bildirmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-64-return",
+      "verseId": "21:64",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmin kendi içine döndüğü anlatılır.",
+      "patternAr": "فَرَجَعُوٓا۟ إِلَىٰٓ أَنفُسِهِمْ",
+      "predicate": {
+        "id": "s021_64_return",
+        "labelTr": "Kavmin kendi içine döndüğü anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:63"
+      ],
+      "scopeTr": "İç muhasebe kalıcı inanç değişimi olarak kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-64-blame",
+      "verseId": "21:64",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavim kendi aralarında zalimlerin kendileri olduğunu söyler.",
+      "patternAr": "إِنَّكُمْ أَنتُمُ ٱلظَّٰلِمُونَ",
+      "predicate": {
+        "id": "s021_64_blame",
+        "labelTr": "Kavim kendi aralarında zalimlerin kendileri olduğunu söyler."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:63"
+      ],
+      "scopeTr": "Söylem 59'daki suçlamaya karşılık gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-65-reverse",
+      "verseId": "21:65",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Ardından kavmin tersine döndüğü anlatılır.",
+      "patternAr": "ثُمَّ نُكِسُوا۟ عَلَىٰ رُءُوسِهِمْ",
+      "predicate": {
+        "id": "s021_65_reverse",
+        "labelTr": "Ardından kavmin tersine döndüğü anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:64"
+      ],
+      "scopeTr": "Mecazın psikolojik ayrıntısı ve rivayetleri açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-67-rebuke",
+      "verseId": "21:67",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim kavmini ve Allah dışında taptıklarını kınar.",
+      "patternAr": "أُفٍّ لَّكُمْ وَلِمَا تَعْبُدُونَ مِن دُونِ ٱللَّهِ",
+      "predicate": {
+        "id": "s021_67_rebuke",
+        "labelTr": "İbrâhim kavmini ve Allah dışında taptıklarını kınar."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:66"
+      ],
+      "scopeTr": "Kınama belirli ibadet tutumuna yöneliktir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-67-reason",
+      "verseId": "21:67",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "İbrâhim kavminin akletmemesini sorgular.",
+      "patternAr": "أَفَلَا تَعْقِلُونَ",
+      "predicate": {
+        "id": "s021_67_reason",
+        "labelTr": "İbrâhim kavminin akletmemesini sorgular."
+      },
+      "speaker": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:66"
+      ],
+      "scopeTr": "66’daki fayda ve zarar sorgusunu izler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-68-burn",
+      "verseId": "21:68",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmi bir şey yapacaklarsa İbrâhim'i yakıp ilâhlarına yardım etmelerini ister.",
+      "patternAr": "حَرِّقُوهُ وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ إِن كُنتُمْ فَٰعِلِينَ",
+      "predicate": {
+        "id": "s021_68_burn",
+        "labelTr": "Kavmi bir şey yapacaklarsa İbrâhim'i yakıp ilâhlarına yardım etmelerini ister."
+      },
+      "speaker": {
+        "id": "abraham_people",
+        "labelTr": "İbrâhim’in kavmi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [
+        {
+          "verseId": "21:68",
+          "patternAr": "إِن كُنتُمْ فَٰعِلِينَ",
+          "labelTr": "Bir şey yapacaklarsa"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:67"
+      ],
+      "scopeTr": "Aktarılan düşmanca emir ilâhî norm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-69-cool",
+      "verseId": "21:69",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Allah ateşe İbrâhim için serinlik ve selâmet olmasını emreder.",
+      "patternAr": "يَٰنَارُ كُونِى بَرْدًا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+      "predicate": {
+        "id": "s021_69_cool",
+        "labelTr": "Allah ateşe İbrâhim için serinlik ve selâmet olmasını emreder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:68"
+      ],
+      "scopeTr": "Kıssadaki özel hitap; genel fiziksel güvence değil.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-70-plot",
+      "verseId": "21:70",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Kavmin İbrâhim'e tuzak kurmak istediği bildirilir.",
+      "patternAr": "وَأَرَادُوا۟ بِهِۦ كَيْدًا",
+      "predicate": {
+        "id": "s021_70_plot",
+        "labelTr": "Kavmin İbrâhim'e tuzak kurmak istediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:69"
+      ],
+      "scopeTr": "İstek, başarı anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-70-loss",
+      "verseId": "21:70",
+      "familyIds": [
+        "s021-b-warning-abraham",
+        "nar-abraham-reasoning"
+      ],
+      "statementTr": "Allah onları en çok kaybeden taraf yaptığını bildirir.",
+      "patternAr": "فَجَعَلْنَٰهُمُ ٱلْأَخْسَرِينَ",
+      "predicate": {
+        "id": "s021_70_loss",
+        "labelTr": "Allah onları en çok kaybeden taraf yaptığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:69"
+      ],
+      "scopeTr": "Kıssa sonucudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s021-b-r-1",
+      "from": "s021-36-mock",
+      "to": "s021-41-mocked",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Güncel alay önceki elçilere yapılan alayla karşılaştırılır.",
+      "contributionTr": "Elçiye yönelik küçümsemenin tarihsel tekil olmadığını gösterir.",
+      "differenceTr": "36 karşılaşma koşulu, 41 geçmiş anlatı.",
+      "scopeTr": "Her muhalefet alay değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-2",
+      "from": "s021-36-reject",
+      "to": "s021-42-turn",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Rahmân’ın zikrini inkâr, Rabbin zikrinden yüz çevirme ile birlikte ele alınır.",
+      "contributionTr": "İnkâr ve kaçınma tutumları ayrılır.",
+      "differenceTr": "36 inkâr, 42 yüz çevirme.",
+      "scopeTr": "Zikir göndergeleri kesin özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-3",
+      "from": "s021-37-forbid",
+      "to": "s021-38-when",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Acele istememe uyarısı vaadin zamanını soran meydan okumayla birlikte okunur.",
+      "contributionTr": "Uyarının karşılaştığı konuşma biçimi görünür.",
+      "differenceTr": "37 ilâhî uyarı, 38 muhalif soru.",
+      "scopeTr": "Samimi bütün zaman soruları aynı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-4",
+      "from": "s021-38-when",
+      "to": "s021-40-sudden",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Zamanı sorulan vaadin ansızın gerçekleşmesi bildirilir.",
+      "contributionTr": "Tarih sorusuna takvim değil beklenmedik geliş vurgusu gelir.",
+      "differenceTr": "38 soru, 40 gerçekleşme tasviri.",
+      "scopeTr": "Olayın tarihi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-5",
+      "from": "s021-39-fire",
+      "to": "s021-40-unable",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Ateşten korunamama geri çevirememe ve mühlet yokluğuyla okunur.",
+      "contributionTr": "Yardım yoksunluğuna müdahale ve süre yoksunluğu eklenir.",
+      "differenceTr": "39 varsayımsal bilme, 40 olayın gelişi.",
+      "scopeTr": "39’un tarihsel veya uhrevî yorumu açık.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-6",
+      "from": "s021-40-sudden",
+      "to": "s021-40-unable",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Ansızın gelip şaşırtan olayın ardından geri çevirememe ve mühlet verilmemesi anlatılır.",
+      "contributionTr": "Geliş ile karşılık verme imkânsızlığı ayrı kayıtlarda izlenir.",
+      "differenceTr": "İlk kayıt geliş, ikinci kayıt tepki imkânsızlığı.",
+      "scopeTr": "Ansızın geliş tek başına evrensel nedensellik kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-7",
+      "from": "s021-41-mocked",
+      "to": "s021-41-enclosed",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Geçmişte elçilere alay edenlerle alay konusunun onları kuşatması beraber anlatılır.",
+      "contributionTr": "Geçmiş anlatının sonuç kısmı korunur.",
+      "differenceTr": "İlk kayıt alay, ikinci sonuç.",
+      "scopeTr": "Her alayın dünyadaki sonucu hakkında hüküm yok.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-8",
+      "from": "s021-42-protect",
+      "to": "s021-43-gods",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Koruyucu sorusu başka ilâhların koruma iddiasının sorgulanmasıyla sürer.",
+      "contributionTr": "Koruma iddiasının tevhid bağlamı netleşir.",
+      "differenceTr": "42 Rahmân karşısında koruma, 43 sözde ilâhlar.",
+      "scopeTr": "42’deki min edatının iki okuması korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-9",
+      "from": "s021-43-gods",
+      "to": "s021-43-helpless",
+      "type": "explained_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Kendilerini bile savunamama, sözde ilâhların koruyuculuğu sorusunu açıklar.",
+      "contributionTr": "Koruma iddiasıyla kapasite arasındaki çelişki görünür.",
+      "differenceTr": "İlk kayıt soru, ikinci acizlik bildirimi.",
+      "scopeTr": "Zamir kapsamı özel tefsir incelemesine açık.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-10",
+      "from": "s021-44-enjoy",
+      "to": "s021-44-victory",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Uzun süre yararlandırılma üstünlük sorusuyla karşılaştırılır.",
+      "contributionTr": "Mühlet ile galibiyet birbirine karıştırılmaz.",
+      "differenceTr": "İlk nimet ve zaman, ikinci sorgu.",
+      "scopeTr": "Her dünyevî nimeti kınamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-11",
+      "from": "s021-45-warn",
+      "to": "s021-45-unheard",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Vahye dayalı uyarı ile çağrının işitilmemesi yan yana gelir.",
+      "contributionTr": "Uyarının kaynağı ile muhatabın karşılığı ayrılır.",
+      "differenceTr": "İlk elçinin sözü, ikinci tutum tasviri.",
+      "scopeTr": "İşitme engeline yönelik ahlâkî yargı kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-12",
+      "from": "s021-45-unheard",
+      "to": "s021-46-confess",
+      "type": "contrasted_with",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Uyarıyı duymama ile azap dokunursa itiraf etme farklı tepkilerdir.",
+      "contributionTr": "Gönüllü uyarı karşılaşması ile baskı altındaki itiraf ayrılır.",
+      "differenceTr": "45 uyarılma, 46 azap şartı.",
+      "scopeTr": "İtirafın kurtuluş sağladığı söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-13",
+      "from": "s021-47-mustard",
+      "to": "nar-21-47-just-account",
+      "type": "complemented_by",
+      "familyId": "nar-world-account",
+      "bridgeTr": "En küçük miktarın hesaba getirilmesi adalet ve haksızlık yapılmamasıyla birlikte okunur.",
+      "contributionTr": "Hesabın inceliği genel adalet bildirimiyle görünür.",
+      "differenceTr": "Hardal tanesi ayrıntısı ile genel kıyamet adaleti.",
+      "scopeTr": "Dünyevî ispat standardı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-14",
+      "from": "s021-47-mustard",
+      "to": "nar-99-7-small-good",
+      "type": "complemented_by",
+      "familyId": "nar-world-account",
+      "bridgeTr": "Hardal tanesi ağırlığı ile zerre ağırlığı iyiliğin görülmesi beraber okunur.",
+      "contributionTr": "Küçük amelin hesaptan dışlanmaması iki ifadede görünür.",
+      "differenceTr": "21:47 genel hesap; 99:7 iyilik ve görme.",
+      "scopeTr": "Ölçü birimleri eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-15",
+      "from": "s021-48-furqan",
+      "to": "s021-49-fear",
+      "type": "specified_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "48’de zikrin muhatabı olarak anılan muttakiler 49’da Rablerine saygı duyanlar diye nitelenir.",
+      "contributionTr": "Takvâ muhatabının pasaj içi niteliği anlaşılır.",
+      "differenceTr": "48 verilenler ve muhataplar, 49 muhatap niteliği.",
+      "scopeTr": "Takvânın tüm tanımı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-16",
+      "from": "s021-49-fear",
+      "to": "s021-49-hour",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Gaybda Rabbe saygı, kıyamet kaygısıyla birlikte aynı grubu niteler.",
+      "contributionTr": "İki yön ayrı tutulur.",
+      "differenceTr": "Rabbe saygı ile kıyamet kaygısı.",
+      "scopeTr": "İki nitelik mantıksal olarak özdeş değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-17",
+      "from": "s021-48-furqan",
+      "to": "s021-50-revelation",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Mûsâ ve Hârûn’a verilen hatırlatma ile indirilen bereketli zikir beraber okunur.",
+      "contributionTr": "Önceki vahiy ve mevcut vahyin öğüt işlevi karşılaştırılır.",
+      "differenceTr": "48 önceki elçilere verilen, 50 bu indirilen.",
+      "scopeTr": "Kitaplar veya bütün hükümler özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-18",
+      "from": "nar-21-53-ancestral-reason",
+      "to": "s021-54-error",
+      "type": "contrasted_with",
+      "familyId": "nar-abraham-reasoning",
+      "bridgeTr": "Ataları örnek gösteren kavme İbrâhim sapma değerlendirmesiyle cevap verir.",
+      "contributionTr": "Miras alınmış uygulamanın tek başına doğruluk kanıtı olmadığı görünür.",
+      "differenceTr": "53 kavmin açıklaması, 54 İbrâhim’in cevabı.",
+      "scopeTr": "Bütün gelenekler reddedilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-19",
+      "from": "s021-55-question",
+      "to": "s021-56-creator",
+      "type": "narrative_resolved_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Gerçek mi oyun mu sorusuna yaratıcı Rab bildirimiyle cevap verilir.",
+      "contributionTr": "İbrâhim’in ciddiyetinin tevhid içeriği görünür.",
+      "differenceTr": "55 kavim sorusu, 56 İbrâhim cevabı.",
+      "scopeTr": "Söyleyenler ayrıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-20",
+      "from": "s021-56-creator",
+      "to": "nar-6-79-turn-creator",
+      "type": "complemented_by",
+      "familyId": "nar-abraham-reasoning",
+      "bridgeTr": "İbrâhim’in yaratıcı Rab bildirimi, gökleri ve yeri var edene yönelişiyle birlikte okunur.",
+      "contributionTr": "Tevhid bildiriminin şahsî yöneliş karşılığı görünür.",
+      "differenceTr": "21:56 kavme bildirim, 6:79 kendi yönelişi.",
+      "scopeTr": "Kıssaların bütün kronolojisi özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-21",
+      "from": "s021-57-oath",
+      "to": "s021-58-break",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Putlar hakkında geleceğe yönelik yemin, ardından anlatılan parçalama ile birlikte okunur.",
+      "contributionTr": "Niyet ve anlatılan eylem ayrılır.",
+      "differenceTr": "57 yemin, 58 istisnalı eylem.",
+      "scopeTr": "Yemin tek başına fiilin kanıtı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-22",
+      "from": "s021-58-break",
+      "to": "s021-59-ask",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Büyük putun bırakıldığı eylemi kavmin faili sorması izler.",
+      "contributionTr": "Kıssada eylem ve soruşturma aşamaları ayrılır.",
+      "differenceTr": "58 anlatıcı, 59 kavim.",
+      "scopeTr": "Genel tahrip veya soruşturma normu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-23",
+      "from": "s021-59-ask",
+      "to": "s021-60-heard",
+      "type": "narrative_resolved_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Faili soran kavme İbrâhim hakkında duyulan söz bildirilir.",
+      "contributionTr": "Şüphenin kaynağı anlaşılır.",
+      "differenceTr": "59 kim sorusu, 60 duyulan söz.",
+      "scopeTr": "Duyum kırmanın doğrudan tanıklığı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-24",
+      "from": "s021-60-heard",
+      "to": "s021-61-bring",
+      "type": "complemented_by",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Duyulan sözün bildirilmesini İbrâhim’in halk önüne getirilmesi emri izler.",
+      "contributionTr": "Bilgi ve topluluk önündeki sorgulama ayrılır.",
+      "differenceTr": "60 haber, 61 emir ve amaç.",
+      "scopeTr": "Yargı normu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-25",
+      "from": "s021-62-ask",
+      "to": "nar-21-63-challenge",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-abraham-reasoning",
+      "bridgeTr": "Fail sorusuna İbrâhim büyük put hakkındaki söz ve konuşma şartıyla cevap verir.",
+      "contributionTr": "Sözün soruşturmayı putların konuşma kapasitesine çevirdiği görülür.",
+      "differenceTr": "62 kavim sorusu, 63 İbrâhim cevabı.",
+      "scopeTr": "Büyük putun gerçekten fiili yaptığı sonucuna varılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-26",
+      "from": "s021-59-blame",
+      "to": "s021-64-blame",
+      "type": "contrasted_with",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "İlk olarak faili zalim sayan kavim daha sonra kendilerini zalim diye niteler.",
+      "contributionTr": "Kıssadaki değerlendirme dönüşü görünür.",
+      "differenceTr": "59 dışarıya suçlama, 64 kendilerine yöneliş.",
+      "scopeTr": "Kalıcı iman değişimi kanıtlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-27",
+      "from": "s021-64-return",
+      "to": "s021-65-reverse",
+      "type": "contrasted_with",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Kendi içine dönme ile ardından tersine dönme anlatılır.",
+      "contributionTr": "İç muhasebe ile sürdürülen tutum ayrılır.",
+      "differenceTr": "64 ilk dönüş, 65 ardından değişim.",
+      "scopeTr": "Mecazın bütün yorumları tüketilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-28",
+      "from": "nar-21-66-no-benefit",
+      "to": "s021-67-reason",
+      "type": "complemented_by",
+      "familyId": "nar-abraham-reasoning",
+      "bridgeTr": "Fayda ve zarar veremeyenlere ibadet sorgusu akletme çağrısıyla sürer.",
+      "contributionTr": "Akletmenin hangi iddiaya yöneldiği somutlaşır.",
+      "differenceTr": "66 ibadet nesnesi, 67 akletme sorusu.",
+      "scopeTr": "Bütün akıl yürütme yöntemleri tanımlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-29",
+      "from": "nar-21-66-no-benefit",
+      "to": "s021-68-burn",
+      "type": "contrasted_with",
+      "familyId": "nar-abraham-reasoning",
+      "bridgeTr": "Putların fayda ve zarar verememesi eleştirisine kavmin ilâhlarına yardım etme çağrısı karşılık gelir.",
+      "contributionTr": "Korunması gereken ilâh tasavvurunun tersliği görünür.",
+      "differenceTr": "66 İbrâhim sorgusu, 68 kavmin emri.",
+      "scopeTr": "Şiddet emri onaylanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-30",
+      "from": "s021-68-burn",
+      "to": "s021-69-cool",
+      "type": "contrasted_with",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "Kavmin yakma emrine ateşe yönelik serinlik ve selâmet emri karşılık gelir.",
+      "contributionTr": "İnsanların niyeti ile ilâhî müdahale ayrılır.",
+      "differenceTr": "68 kavim emri, 69 ilâhî hitap.",
+      "scopeTr": "Kıssanın özel olayı genel fizik kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-b-r-31",
+      "from": "s021-70-plot",
+      "to": "s021-70-loss",
+      "type": "contrasted_with",
+      "familyId": "s021-b-warning-abraham",
+      "bridgeTr": "İbrâhim’e yönelik tuzak isteği kavmin kaybeden taraf olmasıyla karşıtlık kazanır.",
+      "contributionTr": "Niyet ile sonuç ayrılır.",
+      "differenceTr": "İlk istek, ikinci ilâhî sonuç.",
+      "scopeTr": "Her tuzağın dünyada aynı şekilde sonuçlanacağı söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "21:59",
+      "toVerse": "21:64",
+      "reasonTr": "Zalim nitelemesinin ortaklığı aynı gönderge veya ilâhî hüküm oluşturmaz."
+    },
+    {
+      "fromVerse": "21:57",
+      "toVerse": "21:68",
+      "reasonTr": "İki aktarılan eylem sözü genel şiddet veya tahrip izni değildir."
+    },
+    {
+      "fromVerse": "21:39",
+      "toVerse": "21:69",
+      "reasonTr": "Ateş ortaklığı iki farklı olay ve muhatap için aynı hükmü oluşturmaz."
+    }
+  ]
+}
