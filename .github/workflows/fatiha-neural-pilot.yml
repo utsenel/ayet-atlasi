@@ -1,0 +1,153 @@
+name: Fatiha neural retrieval pilot
+on:
+  push:
+    branches: [research/fatiha-neural-pilot]
+    paths: ['.github/workflows/fatiha-neural-pilot.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fatiha-neural-pilot
+  cancel-in-progress: true
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: |
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install sentence-transformers==3.4.1 transformers==4.48.3 scikit-learn==1.6.1
+      - name: Retrieve, rerank and compare against the same V9 reference
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p pilot-results
+          git show e927cf7b5d35b091f59eaa06042f42d6a3b58a6c:data/corpus.json > /tmp/corpus-v9.json
+          git show e927cf7b5d35b091f59eaa06042f42d6a3b58a6c:data/meaning-graph.json > /tmp/meaning-v9.json
+          python -u - <<'PY'
+          import json, hashlib, unicodedata, re, os
+          from collections import defaultdict
+          from pathlib import Path
+          import numpy as np
+          import torch
+          from huggingface_hub import HfApi
+          from sentence_transformers import SentenceTransformer, CrossEncoder
+          from sklearn.feature_extraction.text import TfidfVectorizer
+          from sklearn.decomposition import TruncatedSVD
+          from sklearn.preprocessing import normalize
+          from sklearn.metrics.pairwise import cosine_similarity
+
+          torch.set_num_threads(min(4,os.cpu_count() or 1))
+          raw=Path('/tmp/corpus-v9.json').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3', 'Corpus changed from original pilot'
+          vs=json.loads(raw)['verses']
+          graph=json.loads(Path('/tmp/meaning-v9.json').read_text())
+          assert len(vs)==6236 and len(graph['propositions'])==2572
+          ids=[v['id'] for v in vs]; idx={s:i for i,s in enumerate(ids)}
+          qs=[idx[f'1:{i}'] for i in range(1,8)]
+          def an(s):
+              s=unicodedata.normalize('NFKD',s)
+              s=''.join(c for c in s if unicodedata.category(c)[0]!='M' and c!='ـ')
+              return re.sub(r'\s+',' ',s.translate(str.maketrans('ٱأإآى','ااااي'))).strip()
+          def tn(s): return s.replace('İ','i').replace('I','ı').lower()
+          ar=[an(v['arabic']) for v in vs]; basmala=ar[0]
+          for i,v in enumerate(vs):
+              if v['surah']!=1 and v['ayah']==1 and ar[i].startswith(basmala+' '):
+                  ar[i]=ar[i][len(basmala):].strip()
+          props=graph['propositions']; pp=defaultdict(list)
+          for p in props: pp[p['verseId']].append(p['statementTr'])
+          tr=[tn(v['translation']+' '+' '.join(pp[v['id']])) for v in vs]
+          texts=[a+'\n'+t for a,t in zip(ar,tr)]
+          known=defaultdict(set)
+          for rel in graph['relations']:
+              a,b=rel['fromVerseId'],rel['toVerseId']
+              if a.startswith('1:'):known[a].add(b)
+              if b.startswith('1:'):known[b].add(a)
+          assert sum(len(known[ids[q]]) for q in qs)==17
+          def ranks(scores,q):
+              return [int(i) for i in np.argsort(-np.asarray(scores),kind='stable') if int(i)!=q]
+          def recall(order,q,k=None):
+              return len(known[ids[q]] & {ids[i] for i in order[:k]})
+          def rrf(orders):
+              x=np.zeros(len(vs),dtype=np.float64)
+              for o in orders:
+                  for rank,i in enumerate(o,1): x[i]+=1/(60+rank)
+              return x
+
+          # Recreate the statistical baseline with identical preprocessing and candidates.
+          A=TfidfVectorizer(analyzer='char_wb',ngram_range=(2,5),min_df=2,sublinear_tf=True).fit_transform(ar)
+          T=TfidfVectorizer(analyzer='char_wb',ngram_range=(3,5),min_df=2,sublinear_tf=True).fit_transform(tr)
+          W=TfidfVectorizer(ngram_range=(1,2),min_df=2,sublinear_tf=True,token_pattern=r'(?u)\b\w+\b').fit_transform(tr)
+          L=normalize(TruncatedSVD(n_components=96,n_iter=7,random_state=42).fit_transform(W))
+          matrices=[cosine_similarity(A[qs],A),cosine_similarity(T[qs],T),L[qs]@L.T]
+          qp=[i for i,p in enumerate(props) if p['verseId'].startswith('1:')]
+          P=TfidfVectorizer(analyzer='char_wb',ngram_range=(3,5),min_df=2,sublinear_tf=True).fit_transform([tn(p['statementTr']) for p in props])
+          S=cosine_similarity(P[qp],P)
+          baseline=[]
+          for j,q in enumerate(qs):
+              orders=[ranks(m[j],q) for m in matrices]
+              f=rrf(orders); order=ranks(f,q)
+              union=set(i for o in orders for i in o[:30]); union.update(order[:30])
+              for z,pi in enumerate(qp):
+                  if props[pi]['verseId']==ids[q]:
+                      union.update(idx[props[t]['verseId']] for t in ranks(S[z],pi)[:20] if props[t]['verseId']!=ids[q])
+              union.discard(q)
+              baseline.append((orders,sorted(union,key=lambda i:(-f[i],i))))
+          assert sum(len(x[1]) for x in baseline)==654
+          assert sum(recall(x[1],q) for x,q in zip(baseline,qs))==11
+          print('Verified baseline: 654 candidates, 11/17 known directed links recovered',flush=True)
+          api=HfApi()
+          embed_id='BAAI/bge-m3'; rerank_id='BAAI/bge-reranker-v2-m3'
+          embed_rev=api.model_info(embed_id).sha; rerank_rev=api.model_info(rerank_id).sha
+          model=SentenceTransformer(embed_id,revision=embed_rev,device='cpu',trust_remote_code=False)
+          model.max_seq_length=512
+          emb=model.encode(texts,batch_size=8,normalize_embeddings=True,show_progress_bar=True,convert_to_numpy=True)
+          assert emb.shape[0]==6236 and np.isfinite(emb).all()
+          scores=emb[qs]@emb.T
+          del model,emb
+          reranker=CrossEncoder(rerank_id,revision=rerank_rev,device='cpu',max_length=512,trust_remote_code=False)
+          report={'reference_snapshot':graph['metadata'].get('snapshotId'),'corpus_sha256':hashlib.sha256(raw).hexdigest(),'verse_count':len(vs),'directed_nonself_comparisons':7*(len(vs)-1),'known_directed_total':17,'models':{'embedding':embed_id,'embedding_revision':embed_rev,'cross_encoder':rerank_id,'cross_encoder_revision':rerank_rev},'max_tokens':512,'queries':[],'limitations':['Known V9 edges are an incomplete reference, not expert ground truth. Unlabelled candidates are not negatives.','No independent precision or religious interpretation accuracy is claimed.','The same corpus and existing proposition text are used; the cross-encoder reranks a bounded pool, not every possible pair.','No production graph or source data changes.']}
+          for j,q in enumerate(qs):
+              old_orders,old=baseline[j]
+              neural=ranks(scores[j],q)
+              hybrid_score=rrf(old_orders+[neural]); hybrid=ranks(hybrid_score,q)
+              k=len(old)
+              # Compare equal per-query budgets. Also compare ranking before/after reranking on exactly the same candidate pool.
+              pool=sorted(set(old)|set(neural[:100])|set(hybrid[:100]),key=lambda i:(-hybrid_score[i],i))
+              vals=np.asarray(reranker.predict([(texts[q],texts[i]) for i in pool],batch_size=8,show_progress_bar=True)).reshape(-1)
+              assert len(vals)==len(pool) and np.isfinite(vals).all()
+              rank=sorted(range(len(pool)),key=lambda j:(-float(vals[j]),pool[j]))
+              reranked=[pool[t] for t in rank]
+              row={'verse':ids[q],'known_targets':sorted(known[ids[q]]),'matched_budget':k,'candidate_pool_size':len(pool),'baseline_hits_matched_budget':recall(old,q,k),'embedding_hits_matched_budget':recall(neural,q,k),'hybrid_hits_matched_budget':recall(hybrid,q,k),'rerank_hits_matched_budget':recall(reranked,q,k),'pool_hits':recall(pool,q),'before_rerank_hits_at20':recall(pool,q,20),'after_rerank_hits_at20':recall(reranked,q,20),'embedding_hits_at20':recall(neural,q,20),'baseline_hits_at20':recall(old,q,20),'reranked_candidates':[{'verse':ids[pool[t]],'reranker_score':float(vals[t]),'embedding_cosine':float(scores[j,pool[t]]),'known_v9_edge':ids[pool[t]] in known[ids[q]]} for t in rank]}
+              report['queries'].append(row)
+              print({k:v for k,v in row.items() if k!='reranked_candidates'},flush=True)
+              Path('pilot-results/fatiha-neural.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          metrics=[k for k in report['queries'][0] if '_hits' in k]
+          report['totals']={k:sum(x[k] for x in report['queries']) for k in metrics}
+          Path('pilot-results/fatiha-neural.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('# Fatiha neural pilot\n\nKnown V9 edges: 17 (not independent ground truth)\n\n')
+              for k,v in report['totals'].items():f.write(f'- {k}: {v}/17\n')
+          print('FINAL',report['totals'],flush=True)
+          PY
+      - name: Upload evaluation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fatiha-neural-pilot-results
+          path: pilot-results/
+          if-no-files-found: warn
+          retention-days: 14
