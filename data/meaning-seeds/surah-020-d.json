@@ -1,0 +1,2805 @@
+{
+  "metadata": {
+    "id": "surah-020-d",
+    "surahId": 20,
+    "range": [
+      99,
+      135
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s020-d-guidance-account",
+      "titleTr": "Tâhâ: hatırlatma, hesap ve rehberlik",
+      "questionTr": "Vahiy, hesap, Âdem kıssası ve hidayete uyma hangi koşul ve kapsamlarla ilişkilendirilir?",
+      "summaryTr": "Kıyamet tasviri, vahyin amacı, Âdem'in hatası ve tövbesi, hidayet ve kapanış emirleri ayrı bağlam ve söyleyenlerle okunur.",
+      "searchTermsTr": [
+        "hesap",
+        "zikir",
+        "hidayet",
+        "Âdem",
+        "sabır",
+        "namaz"
+      ],
+      "mainVerseIds": [
+        "20:99",
+        "20:100",
+        "20:101",
+        "20:102",
+        "20:103",
+        "20:104",
+        "20:105",
+        "20:106",
+        "20:107",
+        "20:108",
+        "20:109",
+        "20:110",
+        "20:111",
+        "20:112",
+        "20:113",
+        "20:114",
+        "20:115",
+        "20:116",
+        "20:117",
+        "20:118",
+        "20:119",
+        "20:120",
+        "20:121",
+        "20:122",
+        "20:123",
+        "20:124",
+        "20:125",
+        "20:126",
+        "20:127",
+        "20:128",
+        "20:129",
+        "20:130",
+        "20:131",
+        "20:132",
+        "20:133",
+        "20:134",
+        "20:135"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s020-99-stories",
+      "verseId": "20:99",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Allah geçmiş olayların haberlerinden peygambere anlattığını bildirir.",
+      "patternAr": "كَذَٰلِكَ نَقُصُّ عَلَيْكَ مِنْ أَنۢبَآءِ مَا قَدْ سَبَقَ",
+      "predicate": {
+        "id": "s020_99_stories",
+        "labelTr": "Allah geçmiş olayların haberlerinden peygambere anlattığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:98"
+      ],
+      "scopeTr": "Anlatılan kıssalar geçmişin tamamı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-99-reminder",
+      "verseId": "20:99",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere Allah katından bir zikir verildiği bildirilir.",
+      "patternAr": "وَقَدْ ءَاتَيْنَٰكَ مِن لَّدُنَّا ذِكْرًا",
+      "predicate": {
+        "id": "s020_99_reminder",
+        "labelTr": "Peygambere Allah katından bir zikir verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:98"
+      ],
+      "scopeTr": "Zikir bu vahiy bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-100-burden",
+      "verseId": "20:100",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Zikirden yüz çeviren kişinin kıyamet günü yük taşıyacağı bildirilir.",
+      "patternAr": "مَّنْ أَعْرَضَ عَنْهُ فَإِنَّهُۥ يَحْمِلُ يَوْمَ ٱلْقِيَٰمَةِ وِزْرًا",
+      "predicate": {
+        "id": "s020_100_burden",
+        "labelTr": "Zikirden yüz çeviren kişinin kıyamet günü yük taşıyacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "20:99"
+      ],
+      "scopeTr": "Yüz çevirme şartı ve âhiret bağlamı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:100",
+          "patternAr": "مَّنْ أَعْرَضَ عَنْهُ",
+          "labelTr": "Zikirden yüz çevirme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-101-remain",
+      "verseId": "20:101",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Önceki grubun bu yükün bağlamında kalıcı oluşu bildirilir.",
+      "patternAr": "خَٰلِدِينَ فِيهِ",
+      "predicate": {
+        "id": "s020_101_remain",
+        "labelTr": "Önceki grubun bu yükün bağlamında kalıcı oluşu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:100"
+      ],
+      "scopeTr": "Zamirin yük veya onun karşılığına gönderimi yorum gerektirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-101-bad-load",
+      "verseId": "20:101",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Kıyamet günü taşıdıkları yük kötü olarak nitelenir.",
+      "patternAr": "وَسَآءَ لَهُمْ يَوْمَ ٱلْقِيَٰمَةِ حِمْلًا",
+      "predicate": {
+        "id": "s020_101_bad_load",
+        "labelTr": "Kıyamet günü taşıdıkları yük kötü olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "contextVerseIds": [
+        "20:100"
+      ],
+      "scopeTr": "100. ayetteki yüz çevirenler hakkındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-102-trumpet",
+      "verseId": "20:102",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Sûra üfleneceği gün anlatılır.",
+      "patternAr": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ",
+      "predicate": {
+        "id": "s020_102_trumpet",
+        "labelTr": "Sûra üfleneceği gün anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:101"
+      ],
+      "scopeTr": "Sûrun maddi mahiyeti veya zaman tayini yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-102-gather",
+      "verseId": "20:102",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Suçluların o gün zurkan niteliğiyle toplanacağı bildirilir.",
+      "patternAr": "وَنَحْشُرُ ٱلْمُجْرِمِينَ يَوْمَئِذٍ زُرْقًا",
+      "predicate": {
+        "id": "s020_102_gather",
+        "labelTr": "Suçluların o gün zurkan niteliğiyle toplanacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:101"
+      ],
+      "scopeTr": "Zurkanın renk/görme ve korku tasvirine ilişkin yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-103-whisper",
+      "verseId": "20:103",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Toplananların aralarında ancak on kaldıklarını fısıldayacakları aktarılır.",
+      "patternAr": "يَتَخَٰفَتُونَ بَيْنَهُمْ إِن لَّبِثْتُمْ إِلَّا عَشْرًا",
+      "predicate": {
+        "id": "s020_103_whisper",
+        "labelTr": "Toplananların aralarında ancak on kaldıklarını fısıldayacakları aktarılır."
+      },
+      "speaker": {
+        "id": "s020-gathered",
+        "labelTr": "Toplanan suçlular",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "20:102"
+      ],
+      "scopeTr": "Sayı onların sözü; ayette süre birimi açık değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-104-know",
+      "verseId": "20:104",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Allah onların söylediklerini daha iyi bildiğini bildirir.",
+      "patternAr": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ",
+      "predicate": {
+        "id": "s020_104_know",
+        "labelTr": "Allah onların söylediklerini daha iyi bildiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:103"
+      ],
+      "scopeTr": "Sözlerin ilâhî bilgi dışında kalmadığı bildirilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-104-one-day",
+      "verseId": "20:104",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Aralarında yolca en uygun olanın ancak bir gün kaldıklarını söyleyeceği aktarılır.",
+      "patternAr": "إِن لَّبِثْتُمْ إِلَّا يَوْمًا",
+      "predicate": {
+        "id": "s020_104_one_day",
+        "labelTr": "Aralarında yolca en uygun olanın ancak bir gün kaldıklarını söyleyeceği aktarılır."
+      },
+      "speaker": {
+        "id": "s020-gathered-best",
+        "labelTr": "Toplananlar arasında yolca en uygun olan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "contextVerseIds": [
+        "20:103"
+      ],
+      "scopeTr": "Aktarılan değerlendirme kesin kronoloji değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-105-question",
+      "verseId": "20:105",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere dağlar hakkında soru sorulduğu bildirilir.",
+      "patternAr": "وَيَسْـَٔلُونَكَ عَنِ ٱلْجِبَالِ",
+      "predicate": {
+        "id": "s020_105_question",
+        "labelTr": "Peygambere dağlar hakkında soru sorulduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:104"
+      ],
+      "scopeTr": "Soru kıyamet tasviri bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-105-mountains",
+      "verseId": "20:105",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere Rabbin dağları savuracağını söylemesi emredilir.",
+      "patternAr": "فَقُلْ يَنسِفُهَا رَبِّى نَسْفًا",
+      "predicate": {
+        "id": "s020_105_mountains",
+        "labelTr": "Peygambere Rabbin dağları savuracağını söylemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "20:104"
+      ],
+      "scopeTr": "Fiziksel mekanizma ve tarih belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-106-plain",
+      "verseId": "20:106",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Yerin düz bir alan olarak bırakılması anlatılır.",
+      "patternAr": "فَيَذَرُهَا قَاعًا صَفْصَفًا",
+      "predicate": {
+        "id": "s020_106_plain",
+        "labelTr": "Yerin düz bir alan olarak bırakılması anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:105"
+      ],
+      "scopeTr": "105'teki dağların savrulması bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-107-even",
+      "verseId": "20:107",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Orada eğrilik ve yükselti görülmeyeceği bildirilir.",
+      "patternAr": "لَّا تَرَىٰ فِيهَا عِوَجًا وَلَآ أَمْتًا",
+      "predicate": {
+        "id": "s020_107_even",
+        "labelTr": "Orada eğrilik ve yükselti görülmeyeceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "description",
+      "contextVerseIds": [
+        "20:106"
+      ],
+      "scopeTr": "Kıyamet sahnesindeki alan; bugünkü topografya değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-108-caller",
+      "verseId": "20:108",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "O gün çağırana sapma olmaksızın uyulacağı bildirilir.",
+      "patternAr": "يَوْمَئِذٍ يَتَّبِعُونَ ٱلدَّاعِىَ لَا عِوَجَ لَهُۥ",
+      "predicate": {
+        "id": "s020_108_caller",
+        "labelTr": "O gün çağırana sapma olmaksızın uyulacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:107"
+      ],
+      "scopeTr": "Çağıranın kimliği ve la ivece zamiri açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-108-voices",
+      "verseId": "20:108",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Seslerin Rahmân karşısında kısılacağı bildirilir.",
+      "patternAr": "وَخَشَعَتِ ٱلْأَصْوَاتُ لِلرَّحْمَٰنِ",
+      "predicate": {
+        "id": "s020_108_voices",
+        "labelTr": "Seslerin Rahmân karşısında kısılacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:107"
+      ],
+      "scopeTr": "Âhiret sahnesine özgü tasvir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-108-whisper",
+      "verseId": "20:108",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Ancak çok hafif ses duyulacağı bildirilir.",
+      "patternAr": "فَلَا تَسْمَعُ إِلَّا هَمْسًا",
+      "predicate": {
+        "id": "s020_108_whisper",
+        "labelTr": "Ancak çok hafif ses duyulacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion_with_exception",
+      "contextVerseIds": [
+        "20:107"
+      ],
+      "scopeTr": "Hems için fısıltı, hışırtı ve hafif ayak sesi yorumları vardır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "20:108",
+          "patternAr": "إِلَّا هَمْسًا",
+          "labelTr": "Ancak hafif ses"
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-110-knows",
+      "verseId": "20:110",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s020-c-deliverance-calf"
+      ],
+      "statementTr": "Allah onların önlerindekini ve arkalarındakini bildiğini bildirir.",
+      "patternAr": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+      "predicate": {
+        "id": "s020_110_knows",
+        "labelTr": "Allah onların önlerindekini ve arkalarındakini bildiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:109"
+      ],
+      "scopeTr": "Zaman ve mekân kapsamı hakkında yorumlar açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-111-submit",
+      "verseId": "20:111",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Yüzlerin Hayy ve Kayyûm karşısında boyun eğdiği bildirilir.",
+      "patternAr": "وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ",
+      "predicate": {
+        "id": "s020_111_submit",
+        "labelTr": "Yüzlerin Hayy ve Kayyûm karşısında boyun eğdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_assertion",
+      "contextVerseIds": [
+        "20:110"
+      ],
+      "scopeTr": "Önceki kıyamet sahnesi bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-111-loss",
+      "verseId": "20:111",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Zulüm yükü taşıyanın kayba uğrayacağı bildirilir.",
+      "patternAr": "وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+      "predicate": {
+        "id": "s020_111_loss",
+        "labelTr": "Zulüm yükü taşıyanın kayba uğrayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:110"
+      ],
+      "scopeTr": "Zulmün türü ve karşılığın ayrıntısı ayrıca incelenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-112-justice",
+      "verseId": "20:112",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s020-a-revelation-call"
+      ],
+      "statementTr": "İmanla iyi işler yapan kişinin zulüm veya hakkının eksiltilmesinden korkmayacağı bildirilir.",
+      "patternAr": "وَمَن يَعْمَلْ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤْمِنٌ فَلَا يَخَافُ ظُلْمًا وَلَا هَضْمًا",
+      "predicate": {
+        "id": "s020_112_justice",
+        "labelTr": "İmanla iyi işler yapan kişinin zulüm veya hakkının eksiltilmesinden korkmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "conditional_promise",
+      "contextVerseIds": [
+        "20:111"
+      ],
+      "scopeTr": "İman ve iyi amel birlikte; dünya hayatında her haksızlıktan korunma garantisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:112",
+          "patternAr": "وَمَن يَعْمَلْ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤْمِنٌ",
+          "labelTr": "İmanla iyi amel işleme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-113-arabic",
+      "verseId": "20:113",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Kur’an'ın Arapça olarak indirildiği bildirilir.",
+      "patternAr": "وَكَذَٰلِكَ أَنزَلْنَٰهُ قُرْءَانًا عَرَبِيًّا",
+      "predicate": {
+        "id": "s020_113_arabic",
+        "labelTr": "Kur’an'ın Arapça olarak indirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:112"
+      ],
+      "scopeTr": "İlk hitap dili; diğer dillerde anlam araştırması yasağı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-114/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-113-warnings",
+      "verseId": "20:113",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Uyarıların farklı biçimlerde aktarılması sakınma veya hatırlama amacıyla ilişkilendirilir.",
+      "patternAr": "وَصَرَّفْنَا فِيهِ مِنَ ٱلْوَعِيدِ لَعَلَّهُمْ يَتَّقُونَ أَوْ يُحْدِثُ لَهُمْ ذِكْرًا",
+      "predicate": {
+        "id": "s020_113_warnings",
+        "labelTr": "Uyarıların farklı biçimlerde aktarılması sakınma veya hatırlama amacıyla ilişkilendirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose_statement",
+      "contextVerseIds": [
+        "20:112"
+      ],
+      "scopeTr": "Amaç bildirimi her muhatabın mutlaka sakınacağını söylemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-114/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "20:113",
+          "patternAr": "لَعَلَّهُمْ يَتَّقُونَ أَوْ يُحْدِثُ لَهُمْ ذِكْرًا",
+          "labelTr": "Sakınma veya hatırlamanın gerçekleşmesi"
+        }
+      ],
+      "consequences": []
+    },
+    {
+      "id": "s020-114-king",
+      "verseId": "20:114",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Allah'ın gerçek hükümdar ve yüce olduğu bildirilir.",
+      "patternAr": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ",
+      "predicate": {
+        "id": "s020_114_king",
+        "labelTr": "Allah'ın gerçek hükümdar ve yüce olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:113"
+      ],
+      "scopeTr": "İlâhî hükümranlık beşerî yetkiyle özdeş değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-114/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-114-wait",
+      "verseId": "20:114",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere vahiy tamamlanmadan Kur’an konusunda acele etmemesi emredilir.",
+      "patternAr": "وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ",
+      "predicate": {
+        "id": "s020_114_wait",
+        "labelTr": "Peygambere vahiy tamamlanmadan Kur’an konusunda acele etmemesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition_until_condition",
+      "contextVerseIds": [
+        "20:113"
+      ],
+      "scopeTr": "Vahyin alınışı bağlamında; genel okuma hızı hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-114/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:114",
+          "patternAr": "مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ",
+          "labelTr": "Vahyin kendisine tamamlanmasından önce"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-114-prayer",
+      "verseId": "20:114",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere Rabbinden ilmini artırmasını istemesi emredilir.",
+      "patternAr": "وَقُل رَّبِّ زِدْنِى عِلْمًا",
+      "predicate": {
+        "id": "s020_114_prayer",
+        "labelTr": "Peygambere Rabbinden ilmini artırmasını istemesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "20:113"
+      ],
+      "scopeTr": "Dua içeriği ilim talebidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-114/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-115-covenant",
+      "verseId": "20:115",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Allah daha önce Âdem'e ahit veya buyruk verdiğini bildirir.",
+      "patternAr": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ",
+      "predicate": {
+        "id": "s020_115_covenant",
+        "labelTr": "Allah daha önce Âdem'e ahit veya buyruk verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:114"
+      ],
+      "scopeTr": "Ahit/buyruk yorumları kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-115-forget",
+      "verseId": "20:115",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem'in unuttuğu bildirilir.",
+      "patternAr": "فَنَسِىَ",
+      "predicate": {
+        "id": "s020_115_forget",
+        "labelTr": "Âdem'in unuttuğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:114"
+      ],
+      "scopeTr": "Unutma veya buyruğu terk yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "adam",
+        "labelTr": "Âdem",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-115-resolve",
+      "verseId": "20:115",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem'de azim bulunmadığı bildirilir.",
+      "patternAr": "وَلَمْ نَجِدْ لَهُۥ عَزْمًا",
+      "predicate": {
+        "id": "s020_115_resolve",
+        "labelTr": "Âdem'de azim bulunmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "evaluation",
+      "contextVerseIds": [
+        "20:114"
+      ],
+      "scopeTr": "Azmin günaha direnme veya günahta ısrar etmemeyle ilgili yorumu açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "adam",
+        "labelTr": "Âdem",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-116-command",
+      "verseId": "20:116",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Meleklere Âdem'e secde etmelerinin söylendiği aktarılır.",
+      "patternAr": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ",
+      "predicate": {
+        "id": "s020_116_command",
+        "labelTr": "Meleklere Âdem'e secde etmelerinin söylendiği aktarılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "recounted_command",
+      "contextVerseIds": [
+        "20:115"
+      ],
+      "scopeTr": "Belirli kıssa emri; insanlara genel secde emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-116-exception",
+      "verseId": "20:116",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Secde gerçekleşir, İblîs ise reddeder.",
+      "patternAr": "فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ",
+      "predicate": {
+        "id": "s020_116_exception",
+        "labelTr": "Secde gerçekleşir, İblîs ise reddeder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:115"
+      ],
+      "scopeTr": "İstisnanın tür/mahiyet tartışması kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "20:116",
+          "patternAr": "إِلَّآ إِبْلِيسَ أَبَىٰ",
+          "labelTr": "İblîs reddetti"
+        }
+      ],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-117-enemy",
+      "verseId": "20:117",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem'e İblîs'in kendisi ve eşi için düşman olduğu bildirilir.",
+      "patternAr": "إِنَّ هَٰذَا عَدُوٌّ لَّكَ وَلِزَوْجِكَ",
+      "predicate": {
+        "id": "s020_117_enemy",
+        "labelTr": "Âdem'e İblîs'in kendisi ve eşi için düşman olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:116"
+      ],
+      "scopeTr": "İki muhatap birlikte korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-117-warning",
+      "verseId": "20:117",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem iki kişinin cennetten çıkarılmasına karşı uyarılır; sıkıntıya düşme sonucu belirtilir.",
+      "patternAr": "فَلَا يُخْرِجَنَّكُمَا مِنَ ٱلْجَنَّةِ فَتَشْقَىٰٓ",
+      "predicate": {
+        "id": "s020_117_warning",
+        "labelTr": "Âdem iki kişinin cennetten çıkarılmasına karşı uyarılır; sıkıntıya düşme sonucu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "contextVerseIds": [
+        "20:116"
+      ],
+      "scopeTr": "Kıssadaki belirli uyarı; fail eşe yüklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "20:117",
+          "patternAr": "فَتَشْقَىٰٓ",
+          "labelTr": "Sıkıntıya düşme"
+        }
+      ]
+    },
+    {
+      "id": "s020-118-needs",
+      "verseId": "20:118",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem'e orada aç kalmayacağı ve çıplak kalmayacağı bildirilir.",
+      "patternAr": "إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعْرَىٰ",
+      "predicate": {
+        "id": "s020_118_needs",
+        "labelTr": "Âdem'e orada aç kalmayacağı ve çıplak kalmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:117"
+      ],
+      "scopeTr": "Cennetteki durum; dünyaya genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "adam",
+        "labelTr": "Âdem",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-119-needs",
+      "verseId": "20:119",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem'e orada susamayacağı ve güneş altında kalmayacağı bildirilir.",
+      "patternAr": "وَأَنَّكَ لَا تَظْمَؤُا۟ فِيهَا وَلَا تَضْحَىٰ",
+      "predicate": {
+        "id": "s020_119_needs",
+        "labelTr": "Âdem'e orada susamayacağı ve güneş altında kalmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:118"
+      ],
+      "scopeTr": "Cennet bağlamındaki nimet tasviri.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "adam",
+        "labelTr": "Âdem",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-120-whisper",
+      "verseId": "20:120",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-adam"
+      ],
+      "statementTr": "Şeytanın Âdem'e vesvese verdiği anlatılır.",
+      "patternAr": "فَوَسْوَسَ إِلَيْهِ ٱلشَّيْطَٰنُ",
+      "predicate": {
+        "id": "s020_120_whisper",
+        "labelTr": "Şeytanın Âdem'e vesvese verdiği anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:119"
+      ],
+      "scopeTr": "Eylem şeytana nispet edilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-120-offer",
+      "verseId": "20:120",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-adam"
+      ],
+      "statementTr": "Şeytan Âdem'e kalıcılık ağacı ve tükenmez hükümranlık teklif eder.",
+      "patternAr": "قَالَ يَٰٓـَٔادَمُ هَلْ أَدُلُّكَ عَلَىٰ شَجَرَةِ ٱلْخُلْدِ وَمُلْكٍ لَّا يَبْلَىٰ",
+      "predicate": {
+        "id": "s020_120_offer",
+        "labelTr": "Şeytan Âdem'e kalıcılık ağacı ve tükenmez hükümranlık teklif eder."
+      },
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "20:119"
+      ],
+      "scopeTr": "Şeytanın iddiası gerçek ilâhî vaat değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "satan",
+        "labelTr": "Şeytan",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-121-exposure",
+      "verseId": "20:121",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "İkisinin mahrem yerlerinin kendilerine görünür olduğu anlatılır.",
+      "patternAr": "فَبَدَتْ لَهُمَا سَوْءَٰتُهُمَا",
+      "predicate": {
+        "id": "s020_121_exposure",
+        "labelTr": "İkisinin mahrem yerlerinin kendilerine görünür olduğu anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:120"
+      ],
+      "scopeTr": "Birlikte yeme olayının ardından gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-121-cover",
+      "verseId": "20:121",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "İki kişinin cennet yapraklarıyla örtünmeye çalıştığı anlatılır.",
+      "patternAr": "وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ ٱلْجَنَّةِ",
+      "predicate": {
+        "id": "s020_121_cover",
+        "labelTr": "İki kişinin cennet yapraklarıyla örtünmeye çalıştığı anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:120"
+      ],
+      "scopeTr": "Her ikisinin eylemi; tek kişiye sorumluluk yüklemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-121-disobey",
+      "verseId": "20:121",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âdem'in Rabbine karşı geldiği ve yolunu şaşırdığı bildirilir.",
+      "patternAr": "وَعَصَىٰٓ ءَادَمُ رَبَّهُۥ فَغَوَىٰ",
+      "predicate": {
+        "id": "s020_121_disobey",
+        "labelTr": "Âdem'in Rabbine karşı geldiği ve yolunu şaşırdığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:120"
+      ],
+      "scopeTr": "122'deki kabul ve hidayetten koparılarak kalıcı mahkûmiyet çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-122-choose",
+      "verseId": "20:122",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-adam"
+      ],
+      "statementTr": "Rabbinin ardından Âdem'i seçtiği bildirilir.",
+      "patternAr": "ثُمَّ ٱجْتَبَٰهُ رَبُّهُۥ",
+      "predicate": {
+        "id": "s020_122_choose",
+        "labelTr": "Rabbinin ardından Âdem'i seçtiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:121"
+      ],
+      "scopeTr": "Önceki hatanın ardından gelen ilâhî yöneliş.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-122-repent",
+      "verseId": "20:122",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-adam"
+      ],
+      "statementTr": "Allah'ın Âdem'in tövbesini kabul edip ona yol gösterdiği bildirilir.",
+      "patternAr": "فَتَابَ عَلَيْهِ وَهَدَىٰ",
+      "predicate": {
+        "id": "s020_122_repent",
+        "labelTr": "Allah'ın Âdem'in tövbesini kabul edip ona yol gösterdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "narrative",
+      "contextVerseIds": [
+        "20:121"
+      ],
+      "scopeTr": "Âdem'in durumu; bütün insanların günahının aktarılması iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1"
+      ],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-123-descent",
+      "verseId": "20:123",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-guidance"
+      ],
+      "statementTr": "Birlikte inmeleri emredilir.",
+      "patternAr": "قَالَ ٱهْبِطَا مِنْهَا جَمِيعًۢا",
+      "predicate": {
+        "id": "s020_123_descent",
+        "labelTr": "Birlikte inmeleri emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:122"
+      ],
+      "scopeTr": "İkil zamirin gönderimi hakkında farklı yorumlar açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-123-enemy",
+      "verseId": "20:123",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-guidance"
+      ],
+      "statementTr": "Muhatapların birbirine düşman olduğu bildirilir.",
+      "patternAr": "بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ",
+      "predicate": {
+        "id": "s020_123_enemy",
+        "labelTr": "Muhatapların birbirine düşman olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:122"
+      ],
+      "scopeTr": "Muhatap kapsamı bağlamdan ayrılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-123-guide",
+      "verseId": "20:123",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "s002a-guidance"
+      ],
+      "statementTr": "Allah'tan rehberlik geldiğinde ona uyanın sapmayacağı ve bedbaht olmayacağı bildirilir.",
+      "patternAr": "فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًى فَمَنِ ٱتَّبَعَ هُدَاىَ فَلَا يَضِلُّ وَلَا يَشْقَىٰ",
+      "predicate": {
+        "id": "s020_123_guide",
+        "labelTr": "Allah'tan rehberlik geldiğinde ona uyanın sapmayacağı ve bedbaht olmayacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "conditional_promise",
+      "contextVerseIds": [
+        "20:122"
+      ],
+      "scopeTr": "Rehberliğin gelişi ve ona uyma şartları birlikte; dünyevî sıkıntısızlık garantisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:123",
+          "patternAr": "فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًى",
+          "labelTr": "Allah'tan rehberlik gelmesi"
+        },
+        {
+          "verseId": "20:123",
+          "patternAr": "فَمَنِ ٱتَّبَعَ هُدَاىَ",
+          "labelTr": "Rehberliğe uyma"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-124-hardship",
+      "verseId": "20:124",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Allah'ın zikrinden yüz çeviren için sıkıntılı yaşayış bildirimi yapılır.",
+      "patternAr": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةً ضَنكًا",
+      "predicate": {
+        "id": "s020_124_hardship",
+        "labelTr": "Allah'ın zikrinden yüz çeviren için sıkıntılı yaşayış bildirimi yapılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "contextVerseIds": [
+        "20:123"
+      ],
+      "scopeTr": "Maişetin kapsamı ihtilaflı; yoksulluk, hastalık veya sıkıntıdan inkâr sonucu çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:124",
+          "patternAr": "وَمَنْ أَعْرَضَ عَن ذِكْرِى",
+          "labelTr": "Allah'ın zikrinden yüz çevirme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-124-blind",
+      "verseId": "20:124",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Zikirden yüz çevirenin kıyamet günü kör olarak toplanacağı bildirilir.",
+      "patternAr": "وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَٰمَةِ أَعْمَىٰ",
+      "predicate": {
+        "id": "s020_124_blind",
+        "labelTr": "Zikirden yüz çevirenin kıyamet günü kör olarak toplanacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_eschatological",
+      "contextVerseIds": [
+        "20:123"
+      ],
+      "scopeTr": "125–126 bağlamında; dünyadaki görme engeli kınanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:124",
+          "patternAr": "وَمَنْ أَعْرَضَ عَن ذِكْرِى",
+          "labelTr": "Allah'ın zikrinden yüz çevirme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-125-question",
+      "verseId": "20:125",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "O kişinin daha önce gören olduğu halde niçin kör toplandığını soracağı aktarılır.",
+      "patternAr": "قَالَ رَبِّ لِمَ حَشَرْتَنِىٓ أَعْمَىٰ وَقَدْ كُنتُ بَصِيرًا",
+      "predicate": {
+        "id": "s020_125_question",
+        "labelTr": "O kişinin daha önce gören olduğu halde niçin kör toplandığını soracağı aktarılır."
+      },
+      "speaker": {
+        "id": "s020-questioner-125",
+        "labelTr": "125. ayette soru soran kişi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "contextVerseIds": [
+        "20:124"
+      ],
+      "scopeTr": "Âhiretteki kişinin sözü.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-126-answer",
+      "verseId": "20:126",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Kişiye ayetler gelip onları unutması karşısında bugün unutulacağı cevabı verilir.",
+      "patternAr": "قَالَ كَذَٰلِكَ أَتَتْكَ ءَايَٰتُنَا فَنَسِيتَهَا وَكَذَٰلِكَ ٱلْيَوْمَ تُنسَىٰ",
+      "predicate": {
+        "id": "s020_126_answer",
+        "labelTr": "Kişiye ayetler gelip onları unutması karşısında bugün unutulacağı cevabı verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:125"
+      ],
+      "scopeTr": "İlâhî bilginin unutkanlığı değil karşılık söylemi; tıbbi unutkanlığa genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-127-recompense",
+      "verseId": "20:127",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Aşırı giden ve Rabbinin ayetlerine inanmayan kişiye böyle karşılık verildiği bildirilir.",
+      "patternAr": "وَكَذَٰلِكَ نَجْزِى مَنْ أَسْرَفَ وَلَمْ يُؤْمِنۢ بِـَٔايَٰتِ رَبِّهِۦ",
+      "predicate": {
+        "id": "s020_127_recompense",
+        "labelTr": "Aşırı giden ve Rabbinin ayetlerine inanmayan kişiye böyle karşılık verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:126"
+      ],
+      "scopeTr": "İki nitelik birlikte; sırf harcama davranışına indirgenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-127-greater",
+      "verseId": "20:127",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Âhiret azabının daha şiddetli ve kalıcı olduğu bildirilir.",
+      "patternAr": "وَلَعَذَابُ ٱلْـَٔاخِرَةِ أَشَدُّ وَأَبْقَىٰٓ",
+      "predicate": {
+        "id": "s020_127_greater",
+        "labelTr": "Âhiret azabının daha şiddetli ve kalıcı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "comparison",
+      "contextVerseIds": [
+        "20:126"
+      ],
+      "scopeTr": "Önceki karşılık bağlamında; süre ve miktar hesaplanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-128-past",
+      "verseId": "20:128",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Geçmişte helâk edilen nesillerin yerleşimlerinde dolaşan muhataplara bunun yol gösterip göstermediği sorulur.",
+      "patternAr": "أَفَلَمْ يَهْدِ لَهُمْ كَمْ أَهْلَكْنَا قَبْلَهُم مِّنَ ٱلْقُرُونِ يَمْشُونَ فِى مَسَٰكِنِهِمْ",
+      "predicate": {
+        "id": "s020_128_past",
+        "labelTr": "Geçmişte helâk edilen nesillerin yerleşimlerinde dolaşan muhataplara bunun yol gösterip göstermediği sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "contextVerseIds": [
+        "20:127"
+      ],
+      "scopeTr": "Her yıkılmış yerleşimin belirli bir ilâhî cezaya uğradığı ileri sürülmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-128-signs",
+      "verseId": "20:128",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Bu anlatıda akıl sahipleri için işaretler bulunduğu bildirilir.",
+      "patternAr": "إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+      "predicate": {
+        "id": "s020_128_signs",
+        "labelTr": "Bu anlatıda akıl sahipleri için işaretler bulunduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:127"
+      ],
+      "scopeTr": "İbret çağrısı; tarihî yerin kimliği kesinleşmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-129-term",
+      "verseId": "20:129",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Önceden verilmiş söz ve belirli süre olmasa karşılığın kaçınılmaz olacağı bildirilir.",
+      "patternAr": "وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَكَانَ لِزَامًا وَأَجَلٌ مُّسَمًّى",
+      "predicate": {
+        "id": "s020_129_term",
+        "labelTr": "Önceden verilmiş söz ve belirli süre olmasa karşılığın kaçınılmaz olacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_assertion",
+      "contextVerseIds": [
+        "20:128"
+      ],
+      "scopeTr": "Söz ve belirli sürenin cümledeki ilişkisinin ayrıntısı açık; zaman hesaplanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:129",
+          "patternAr": "وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ",
+          "labelTr": "Rabden önce verilmiş söz olmasaydı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-130-patience",
+      "verseId": "20:130",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere onların söylediklerine sabretmesi emredilir.",
+      "patternAr": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ",
+      "predicate": {
+        "id": "s020_130_patience",
+        "labelTr": "Peygambere onların söylediklerine sabretmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:129"
+      ],
+      "scopeTr": "Belirli muhalefet söylemi; her tür zarara sessiz kalma buyruğu değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-130-praise",
+      "verseId": "20:130",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere günün belirtilen vakitlerinde Rabbini hamd ile tesbih etmesi, hoşnutluk amacıyla bildirilir.",
+      "patternAr": "وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ غُرُوبِهَا وَمِنْ ءَانَآئِ ٱلَّيْلِ فَسَبِّحْ وَأَطْرَافَ ٱلنَّهَارِ لَعَلَّكَ تَرْضَىٰ",
+      "predicate": {
+        "id": "s020_130_praise",
+        "labelTr": "Peygambere günün belirtilen vakitlerinde Rabbini hamd ile tesbih etmesi, hoşnutluk amacıyla bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:129"
+      ],
+      "scopeTr": "Vakitlerin namazlarla ayrıntılı eşleştirilmesi ayrıca incelenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "20:130",
+          "patternAr": "لَعَلَّكَ تَرْضَىٰ",
+          "labelTr": "Hoşnutluk"
+        }
+      ],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-131-look",
+      "verseId": "20:131",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere kimi gruplara sınama için verilen dünya süsüne göz dikmemesi emredilir.",
+      "patternAr": "وَلَا تَمُدَّنَّ عَيْنَيْكَ إِلَىٰ مَا مَتَّعْنَا بِهِۦٓ أَزْوَٰجًا مِّنْهُمْ زَهْرَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا لِنَفْتِنَهُمْ فِيهِ",
+      "predicate": {
+        "id": "s020_131_look",
+        "labelTr": "Peygambere kimi gruplara sınama için verilen dünya süsüne göz dikmemesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "contextVerseIds": [
+        "20:130"
+      ],
+      "scopeTr": "Helâl geçim veya mal edinmeyi genel olarak yasaklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "20:131",
+          "patternAr": "لِنَفْتِنَهُمْ فِيهِ",
+          "labelTr": "Verilen nimetle sınama"
+        }
+      ],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-131-provision",
+      "verseId": "20:131",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Rabbin rızkının daha iyi ve kalıcı olduğu bildirilir.",
+      "patternAr": "وَرِزْقُ رَبِّكَ خَيْرٌ وَأَبْقَىٰ",
+      "predicate": {
+        "id": "s020_131_provision",
+        "labelTr": "Rabbin rızkının daha iyi ve kalıcı olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "comparison",
+      "contextVerseIds": [
+        "20:130"
+      ],
+      "scopeTr": "Dünya süsüyle karşılaştırma; rızkın tüm türleri burada sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-132-family",
+      "verseId": "20:132",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "pr-prayer"
+      ],
+      "statementTr": "Peygambere ailesine namazı emretmesi istenir.",
+      "patternAr": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ",
+      "predicate": {
+        "id": "s020_132_family",
+        "labelTr": "Peygambere ailesine namazı emretmesi istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:131"
+      ],
+      "scopeTr": "Aileye hitap; uygulama usulü veya zorlama yetkisi belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-132-steadfast",
+      "verseId": "20:132",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "pr-prayer"
+      ],
+      "statementTr": "Peygambere namazda sebat etmesi emredilir.",
+      "patternAr": "وَٱصْطَبِرْ عَلَيْهَا",
+      "predicate": {
+        "id": "s020_132_steadfast",
+        "labelTr": "Peygambere namazda sebat etmesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "contextVerseIds": [
+        "20:131"
+      ],
+      "scopeTr": "Kendi devamlılığı ayrıca vurgulanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-132-no-provision",
+      "verseId": "20:132",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "pr-prayer"
+      ],
+      "statementTr": "Allah peygamberden rızık istemediğini bildirir.",
+      "patternAr": "لَا نَسْـَٔلُكَ رِزْقًا",
+      "predicate": {
+        "id": "s020_132_no_provision",
+        "labelTr": "Allah peygamberden rızık istemediğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:131"
+      ],
+      "scopeTr": "İlâhî hitap; insanın geçim sorumluluklarının kaldırılması değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s020-132-provide",
+      "verseId": "20:132",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "pr-prayer"
+      ],
+      "statementTr": "Allah peygambere rızık verdiğini bildirir.",
+      "patternAr": "نَّحْنُ نَرْزُقُكَ",
+      "predicate": {
+        "id": "s020_132_provide",
+        "labelTr": "Allah peygambere rızık verdiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:131"
+      ],
+      "scopeTr": "Çalışma veya geçim için tedbir almayı dışlamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-132-outcome",
+      "verseId": "20:132",
+      "familyIds": [
+        "s020-d-guidance-account",
+        "pr-prayer"
+      ],
+      "statementTr": "Güzel sonucun takva ile ilişkili olduğu bildirilir.",
+      "patternAr": "وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ",
+      "predicate": {
+        "id": "s020_132_outcome",
+        "labelTr": "Güzel sonucun takva ile ilişkili olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "contextVerseIds": [
+        "20:131"
+      ],
+      "scopeTr": "Sonucun bütün dünyevî aşamalarda başarı olacağı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-133-demand",
+      "verseId": "20:133",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Muhaliflerin peygamberin Rabbinden bir işaret getirmesini talep ettikleri aktarılır.",
+      "patternAr": "وَقَالُوا۟ لَوْلَا يَأْتِينَا بِـَٔايَةٍ مِّن رَّبِّهِۦٓ",
+      "predicate": {
+        "id": "s020_133_demand",
+        "labelTr": "Muhaliflerin peygamberin Rabbinden bir işaret getirmesini talep ettikleri aktarılır."
+      },
+      "speaker": {
+        "id": "s020-opponents",
+        "labelTr": "133. ayetteki muhalifler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "contextVerseIds": [
+        "20:132"
+      ],
+      "scopeTr": "Aktarılan talep; peygamberin yeni bir işaret üretme yetkisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-133-reply",
+      "verseId": "20:133",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Önceki sahifelerde olanların açık delilinin kendilerine gelip gelmediği sorulur.",
+      "patternAr": "أَوَلَمْ تَأْتِهِم بَيِّنَةُ مَا فِى ٱلصُّحُفِ ٱلْأُولَىٰ",
+      "predicate": {
+        "id": "s020_133_reply",
+        "labelTr": "Önceki sahifelerde olanların açık delilinin kendilerine gelip gelmediği sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "contextVerseIds": [
+        "20:132"
+      ],
+      "scopeTr": "Delil ve sahifelerin kapsamı tefsir denetimi gerektirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-134-hypothetical",
+      "verseId": "20:134",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Daha önce azapla yok edilmiş olsalardı elçi gönderilmemesini gerekçe göstererek ayetlere uyabileceklerini söyleyecekleri varsayılır.",
+      "patternAr": "وَلَوْ أَنَّآ أَهْلَكْنَٰهُم بِعَذَابٍ مِّن قَبْلِهِۦ لَقَالُوا۟ رَبَّنَا لَوْلَآ أَرْسَلْتَ إِلَيْنَا رَسُولًا فَنَتَّبِعَ ءَايَٰتِكَ مِن قَبْلِ أَن نَّذِلَّ وَنَخْزَىٰ",
+      "predicate": {
+        "id": "s020_134_hypothetical",
+        "labelTr": "Daha önce azapla yok edilmiş olsalardı elçi gönderilmemesini gerekçe göstererek ayetlere uyabileceklerini söyleyecekleri varsayılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_assertion",
+      "contextVerseIds": [
+        "20:133"
+      ],
+      "scopeTr": "Gerçekleşmiş söz veya fiil değildir; elçi gönderilmesinin gerekçesi bağlamı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [
+        {
+          "verseId": "20:134",
+          "patternAr": "وَلَوْ أَنَّآ أَهْلَكْنَٰهُم بِعَذَابٍ مِّن قَبْلِهِۦ",
+          "labelTr": "Daha önce azapla helâk edilmiş olsalardı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-135-wait",
+      "verseId": "20:135",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Peygambere herkesin beklemekte olduğunu söylemesi ve muhataplara beklemelerini bildirmesi emredilir.",
+      "patternAr": "قُلْ كُلٌّ مُّتَرَبِّصٌ فَتَرَبَّصُوا۟",
+      "predicate": {
+        "id": "s020_135_wait",
+        "labelTr": "Peygambere herkesin beklemekte olduğunu söylemesi ve muhataplara beklemelerini bildirmesi emredilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_declaration",
+      "contextVerseIds": [
+        "20:134"
+      ],
+      "scopeTr": "Polemik ve sonuç beklentisi; tüm eylemlerin ertelenmesi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    },
+    {
+      "id": "s020-135-know",
+      "verseId": "20:135",
+      "familyIds": [
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Doğru yolun sahiplerinin ve hidayete erenin kim olduğunun öğrenileceği bildirilir.",
+      "patternAr": "فَسَتَعْلَمُونَ مَنْ أَصْحَٰبُ ٱلصِّرَٰطِ ٱلسَّوِىِّ وَمَنِ ٱهْتَدَىٰ",
+      "predicate": {
+        "id": "s020_135_know",
+        "labelTr": "Doğru yolun sahiplerinin ve hidayete erenin kim olduğunun öğrenileceği bildirilir."
+      },
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Hz. Muhammed",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "future_assertion",
+      "contextVerseIds": [
+        "20:134"
+      ],
+      "scopeTr": "Kimin nihai olarak hidayette olduğuna dair bireysel hüküm üretilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s020-d-r-1",
+      "from": "s020-99-reminder",
+      "to": "s020-100-burden",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Verilen zikir, ondan yüz çevirenin karşılığıyla birlikte okunur.",
+      "contributionTr": "Vahyin verilmesi ile muhatabın tutumu ayrılır.",
+      "differenceTr": "99 ilâhî bağış, 100 şartlı sonuç.",
+      "scopeTr": "Yüz çevirme kaydı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-2",
+      "from": "s020-100-burden",
+      "to": "s020-101-bad-load",
+      "type": "specified_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Kıyamette taşınacak yük sonraki ayette kötü diye nitelenir.",
+      "contributionTr": "Şartlı sonuç ile onun değerlendirmesi görünür.",
+      "differenceTr": "100 yük bildirimi, 101 nitelik.",
+      "scopeTr": "Dünyevî yük veya hastalıkla özdeş değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-3",
+      "from": "s020-103-whisper",
+      "to": "s020-104-one-day",
+      "type": "contrasted_with",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Toplananların süreye ilişkin iki farklı sözü aktarılır.",
+      "contributionTr": "Süre algısındaki farklılık görünür.",
+      "differenceTr": "103 on, 104 bir gün beyanı.",
+      "scopeTr": "Kesin tarih hesabı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-4",
+      "from": "s020-105-mountains",
+      "to": "s020-106-plain",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Dağların savrulması bildirimi düz alan tasviriyle tamamlanır.",
+      "contributionTr": "Değişim ve ortaya çıkan durum ayrılır.",
+      "differenceTr": "105 dağlar, 106 yerin durumu.",
+      "scopeTr": "Fiziksel süreç modellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-5",
+      "from": "s020-106-plain",
+      "to": "s020-107-even",
+      "type": "specified_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Düz alan tasviri eğrilik ve yükselti görülmemesiyle ayrıntılanır.",
+      "contributionTr": "Yer tasvirinin kapsamı belirginleşir.",
+      "differenceTr": "106 olumlu tasvir, 107 olumsuz niteleme.",
+      "scopeTr": "Bugünkü coğrafyaya genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-6",
+      "from": "s020-110-knows",
+      "to": "s020-98-knowledge",
+      "type": "complemented_by",
+      "familyId": "s020-c-deliverance-calf",
+      "bridgeTr": "Allah'ın her şeyi ilimle kuşatması, kıyamet muhataplarının ön ve arkalarını bilmesiyle birlikte okunur.",
+      "contributionTr": "Genel bilgi bildirimi ve belirli bağlam ayrılır.",
+      "differenceTr": "20:110 muhataplara ilişkin bilgi; 20:98 kuşatıcı ilim.",
+      "scopeTr": "İnsan bilgisine aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-7",
+      "from": "s020-111-loss",
+      "to": "s020-112-justice",
+      "type": "contrasted_with",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Zulüm yükü taşıyanın kaybı imanla iyi amel işleyenin güveniyle karşılaştırılır.",
+      "contributionTr": "İki grup ve karşılık ayrı tutulur.",
+      "differenceTr": "111 zulüm, 112 iman ve amel.",
+      "scopeTr": "Tek eylemle bireysel nihai hüküm verilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-8",
+      "from": "s020-15-recompense",
+      "to": "s020-112-justice",
+      "type": "specified_by",
+      "familyId": "s020-a-revelation-call",
+      "bridgeTr": "Çabaya göre karşılık ilkesi imanla iyi amel yapanın haksızlık korkusundan korunmasıyla okunur.",
+      "contributionTr": "Genel hesap ve olumlu karşılık ayrılır.",
+      "differenceTr": "15 kıyametin amacı, 112 belirli şartlı güven.",
+      "scopeTr": "İman şartı genel ilkeye taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-9",
+      "from": "s020-113-warnings",
+      "to": "s020-114-wait",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Kur’an'ın uyarı amacı vahyin alınışına ilişkin acele etmeme buyruğuyla birlikte okunur.",
+      "contributionTr": "Vahyin muhataba amacı ile elçinin alışı ayrılır.",
+      "differenceTr": "113 amaç, 114 zaman sınırı.",
+      "scopeTr": "Genel okuma hızı hükmü kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-10",
+      "from": "s020-115-covenant",
+      "to": "s020-117-warning",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Âdem'e verilen ahit, şeytana dair sonraki uyarıyla birlikte okunur.",
+      "contributionTr": "Buyruğun muhtemel bağlamı görünür.",
+      "differenceTr": "115 ahit, 117 belirli uyarı.",
+      "scopeTr": "Ahit ile uyarının tam özdeşliği kesinleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-11",
+      "from": "s020-117-warning",
+      "to": "s020-120-whisper",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Cennetten çıkarılma uyarısı şeytanın vesvesesiyle birlikte okunur.",
+      "contributionTr": "Uyarı ve tehdidin anlatıda ortaya çıkışı ayrılır.",
+      "differenceTr": "117 önceden bildirim, 120 vesvese.",
+      "scopeTr": "Fail ve sorumluluk tek kişiye aktarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-12",
+      "from": "s020-120-offer",
+      "to": "s002a-035-tree-boundary",
+      "type": "contrasted_with",
+      "familyId": "s002a-adam",
+      "bridgeTr": "Şeytanın kalıcılık teklifi ilâhî ağaç sınırıyla karşılaştırılır.",
+      "contributionTr": "Aktarılan teklif ve ilâhî buyruk ayrılır.",
+      "differenceTr": "20:120 şeytanın iddiası, 2:35 yasak.",
+      "scopeTr": "Teklif doğru vaat sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-13",
+      "from": "s020-121-disobey",
+      "to": "s020-122-repent",
+      "type": "narrative_resolved_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Âdem'in hatası ardından tövbenin kabulü ve hidayet anlatılır.",
+      "contributionTr": "Hata ile sonraki ilâhî kabul ayrılır.",
+      "differenceTr": "121 karşı gelme, 122 kabul.",
+      "scopeTr": "Kalıcı mahkûmiyet sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-14",
+      "from": "s020-122-repent",
+      "to": "s002a-037-repentance",
+      "type": "complemented_by",
+      "familyId": "s002a-adam",
+      "bridgeTr": "Âdem'in tövbesinin kabulü Bakara'daki kabul ve merhamet bildirimiyle okunur.",
+      "contributionTr": "Ortak kabul olayı ve farklı vurgu görünür.",
+      "differenceTr": "20:122 hidayet, 2:37 tövbeyi kabul eden niteliği.",
+      "scopeTr": "İki pasajın ek ayrıntıları korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-15",
+      "from": "s020-123-guide",
+      "to": "s002a-038-follow-guidance",
+      "type": "complemented_by",
+      "familyId": "s002a-guidance",
+      "bridgeTr": "Hidayete uyma şartı iki iniş pasajındaki olumlu sonuçla okunur.",
+      "contributionTr": "Sapmama ve korku-üzüntü olmaması farklı vurgulardır.",
+      "differenceTr": "20:123 sapma ve bedbahtlık, 2:38 korku ve üzüntü.",
+      "scopeTr": "Dünyevî her sıkıntının kaldırılması değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-16",
+      "from": "s020-123-guide",
+      "to": "s020-124-hardship",
+      "type": "contrasted_with",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Hidayete uyan ve zikirden yüz çeviren için farklı sonuçlar bildirilir.",
+      "contributionTr": "İki tutumun şartları ayrılır.",
+      "differenceTr": "123 uyma, 124 yüz çevirme.",
+      "scopeTr": "Yoksulluktan inkâr sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-17",
+      "from": "s020-124-blind",
+      "to": "s020-125-question",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Kör toplanma bildirimi kişinin nedenini sormasıyla okunur.",
+      "contributionTr": "Haber ve aktarılan tepki ayrılır.",
+      "differenceTr": "124 ilâhî haber, 125 kişinin sorusu.",
+      "scopeTr": "Dünyevî görme engeline genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-18",
+      "from": "s020-125-question",
+      "to": "s020-126-answer",
+      "type": "narrative_resolved_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Kişinin sorusu ayetleri unutması karşısındaki cevapla açıklanır.",
+      "contributionTr": "Soru ve karşılığın gerekçesi ayrılır.",
+      "differenceTr": "125 soru, 126 cevap.",
+      "scopeTr": "İlâhî bilgiye unutkanlık nispet edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-19",
+      "from": "s020-126-answer",
+      "to": "s020-127-recompense",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Ayetleri unutma karşılığı aşırı gitme ve inanmama bağlamıyla birlikte okunur.",
+      "contributionTr": "Belirli cevap ve sonraki genel nitelikler ayrılır.",
+      "differenceTr": "126 kişiye cevap, 127 grup niteliği.",
+      "scopeTr": "Tıbbi unutkanlıkla özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-20",
+      "from": "s020-128-past",
+      "to": "s020-129-term",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Geçmiş helâklerin ibreti, karşılığın belirli süreyle ertelenmesi bildirimiyle okunur.",
+      "contributionTr": "Geçmiş sonuç ile henüz gelmemiş karşılık ayrılır.",
+      "differenceTr": "128 geçmiş nesiller, 129 ilâhî söz ve süre.",
+      "scopeTr": "Her felaket ceza olarak tanımlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-21",
+      "from": "s020-129-term",
+      "to": "s020-130-patience",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Karşılığın hemen gelmemesi bağlamında peygambere sabır buyrulur.",
+      "contributionTr": "Mühlet bildirimi ve elçinin görevi ayrılır.",
+      "differenceTr": "129 süre, 130 sabır.",
+      "scopeTr": "Her türlü haksızlığa sessizlik değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-22",
+      "from": "s020-130-praise",
+      "to": "s020-132-steadfast",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Vakitlerle tesbih emri namazda sebat emriyle birlikte okunur.",
+      "contributionTr": "İbadetin sürekliliği ve farklı buyruklar görünür.",
+      "differenceTr": "130 tesbih vakitleri, 132 namazda sebat.",
+      "scopeTr": "Namaz vakitlerinin teknik eşlemesi ayrıca incelenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-23",
+      "from": "s020-131-provision",
+      "to": "s020-132-provide",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Rabbin daha kalıcı rızkı, peygambere rızık verilmesi bildirimiyle okunur.",
+      "contributionTr": "Rızkın değeri ve vereni ayrılır.",
+      "differenceTr": "131 karşılaştırma, 132 veriş bildirimi.",
+      "scopeTr": "Geçim tedbirleri yasaklanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s020-d-r-24",
+      "from": "s020-133-reply",
+      "to": "s020-134-hypothetical",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Mevcut delile ilişkin soru, önceden helâk olsaydı elçi talep edecekleri varsayımıyla okunur.",
+      "contributionTr": "Mevcut uyarı ve gerçekleşmemiş itiraz ayrılır.",
+      "differenceTr": "133 soru, 134 farazî söz.",
+      "scopeTr": "Varsayım gerçekleşmiş itiraz sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "20:124",
+      "toVerse": "20:125",
+      "reasonTr": "Âhiretteki belirli tasvirden dünyadaki fiziksel görme engeli veya maddi sıkıntının inkâr göstergesi olduğu çıkarılamaz."
+    },
+    {
+      "fromVerse": "20:120",
+      "toVerse": "20:122",
+      "reasonTr": "Şeytanın kalıcılık teklifi ilâhî kabul ve hidayet vaadi olarak okunamaz."
+    }
+  ]
+}

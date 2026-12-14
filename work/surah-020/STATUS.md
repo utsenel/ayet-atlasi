@@ -1,3 +1,19 @@
+# Tâhâ 20:99–135 · ilk editoryal inceleme
+
+14 Aralık 2026. Başlangıç HEAD d04b8d30bf0d466fced9f75c25fa35be248bd990. CI 49180270002 ve mobil 49180270011 başarısız: npm test, s020-88-forgot konuşmacı kaydı eksik. 88 ve 98'deki üç eksik konuşmacı alanı, kimliği kesinleştirmeyen ayrı ihtilaflı konuşmacı etiketleriyle düzeltildi; testler değişmedi. 68 yeni önerme, 3 kanonik önerme yeniden kullanımı; 24 anlam bağı, 8 analitik bağ; 99 özgün Arapça tekil ibare ön kontrolü. 37 ayet; önceki checkpoint 2446 üzerinden 2483/6236 ilk inceleme, Tâhâ 135/135. Tümü partial. Derlenmiş 020, Bakara A, Tâhâ A/C, narratives, practice ve ethics denetlendi; geniş kanonik tarama açık. Türetilmiş manifest elle değiştirilmedi. Yeni CI/Pages sonucu bekleniyor; yerel npm/tarayıcı testi yapılmadı. Yetkili özel Site yayın aracı kullanılmadı; özel Site güncellenmedi.
+
+## Erişilen Kur’an Yolu kaynakları
+- 20:105, 20:108, 20:109, 20:110, 20:112 — https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2453/105-112-ayet-tefsiri — Kur’an Yolu III, 652–654: kıyamet tasvirinden insanın hesabına geçilir. Hems için farklı ses yorumları, hadm için haksız eksiltme nüansı; şefaat izne ve rızaya bağlıdır. Bakara 2:48,255 anılır.
+- 20:113, 20:114 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-114/diyanet-isleri-baskanligi-meali-1 — İndeksli tefsir vahyin Arapça oluşunu ilk hitap ortamıyla, acele etmeme emrini vahyi muhafaza kaygısıyla açıklar. Yûsuf 12:2, Ra‘d 13:37, Nahl 16:103 anılır.
+- 20:115, 20:117, 20:121, 20:122 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/T%C3%A2h%C3%A2-S%C3%BBresi-20/ayet-126/diyanet-isleri-baskanligi-meali-1 — İndeksli tefsir Âdem kıssası ve aslî günah anlayışını tartışır; 115'te ahit veya buyruk yorumu, 117'de şeytana uymama açıklaması, Bakara 2:30 ve A‘râf 7:11 vd. atıfları görülür. Tam pasaj okunmadı.
+
+Canlı portal kabuk döndürdü. 129–135 için DİB indeksli Arapça metni görüldü ancak tefsir açıklaması görünmedi; kaynak kontrolü sayılmadı. 99–104 özel tefsiri doğrulanamadı. 115–128 sayfasının indeksli meali görüldü; yalnız yukarıda belirtilen yorumlar birincil indeksli açıklama olarak kaydedildi. Açık atıflar sicile eklenmedi; yeni anlam ilişkileri editorial_reasoned. 109,110,121 kanonik önermeleri yeniden kullanıldı. 124'te sıkıntı/görme engelinden iman hükmü çıkarılmadı, 134'te gerçekleşmemiş söz korundu. Bağımsız uzman onayı yok.
+
+## Sıradaki iş
+CI ve Pages sonuçlarını kontrol et; hata varsa gider. Enbiyâ 1. ayetten itibaren ilerle. Açık kapsam kuyruğu korunur.
+
+---
+
 # Tâhâ 20:77–98 · ilk editoryal inceleme
 
 14 Aralık 2026. Başlangıç HEAD bd5d65d47612101dfe430ca53ad64bcb761eaa69; CI 49173876469 ve Pages 49173876419 başarılı. 50 yeni önerme, 24 anlam bağı (5 sûreler arası), 8 analitik bağ; 72 özgün Arapça ibare tekil eşleşme ön kontrolü. 22 ayet, önceki checkpoint 2424 üzerinden 2446/6236 ilk inceleme, Tâhâ 98/135. Tümü partial. Derlenmiş 020, Bakara A, Tâhâ B, narratives, practice, ethics kontrol edildi; geniş kanonik tarama açık. Yerel npm/tarayıcı testleri yapılmadı. Yeni CI bekleniyor. Özel Site yayın aracı kullanılmadı; özel Site güncellenmedi. Türetilmiş veriler elle değiştirilmedi.
