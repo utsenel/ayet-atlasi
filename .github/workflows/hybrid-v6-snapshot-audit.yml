@@ -1,0 +1,36 @@
+name: V6-H snapshot reconciliation
+on:
+  push:
+    branches: [research/hybrid-v6]
+    paths: ['.github/workflows/hybrid-v6-snapshot-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hybrid-v6-discovery
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Rebuild and validate without publishing
+        run: |
+          cp data/meaning-graph.json "$RUNNER_TEMP/tracked-meaning-graph.json"
+          npm test
+          npm run build
+          npm run validate:worker
+          npm run progress:surahs
+      - name: Compare rebuilt graph with discovery baseline
+        run: |
+          python research/hybrid-v6/audit_snapshot.py --tracked "$RUNNER_TEMP/tracked-meaning-graph.json"

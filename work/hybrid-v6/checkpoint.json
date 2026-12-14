@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "e285f41464e89ee9e5b1077a0adf48e11f9b8c9e",
+  "previous_research_head": "0e9938e26de575a442fd9378445d5dc02fa4a629",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -27,7 +27,7 @@
     "rejected": 0,
     "pending": 869
   },
-  "status": "source_overlay_expanded; second_provisional_review_progress; non_active_v5_draft",
+  "status": "snapshot_reconciliation_pending; priority_editorial_progress",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -155,6 +155,27 @@
       "status": "indexed_surah_introduction_only",
       "date": "2026-12-14",
       "note": "Sûre girişinde Bakara'nın Fâtiha'daki doğru yol/sapma ayrımını örneklediği belirtilir; bunu 2:2 ile 1:6 arasındaki açık ayet atfı sayma."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C3%82l-i%20%C4%B0mr%C3%A2n-suresi/343/50-51-ayet-tefsiri",
+      "verses": [
+        "3:50",
+        "3:51"
+      ],
+      "status": "indexed_tafsir_excerpt_read_live_shell_only",
+      "date": "2026-12-14",
+      "note": "Îsâ'nın önceki vahyi doğrulaması, uygulamadaki farklılık ve kendi itaat talebinin Allah'a kulluk çerçevesi. Fâtiha'ya açık atıf görülmedi. Tam canlı metin okunamadı."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/S%C3%A2ff%C3%A2t-S%C3%BBresi-37/ayet-154/diyanet-isleri-baskanligi-meali-1",
+      "verses": [
+        "37:180",
+        "37:181",
+        "37:182"
+      ],
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14",
+      "note": "Sûrenin sonunda tenzih, peygamberlere selam ve hamd; dua/okuma sonunda bu pasajın okunma geleneği açıklanır. Fâtiha'ya açık atıf görülmedi."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -165,7 +186,8 @@
     "Cross-run cache not enabled; quota not verified. Live Sites unchanged.",
     "13:35 turn: all required Fatiha pair notes covered provisionally; no independent second review or graph delta; Bakara prefetch now verified and candidate IDs preserved, full scores remain expiring artifact. Existing V5 tests passed on Bakara job; not evidence of a new seed test.",
     "15:35: two verified indexed source cross-references registered and source-channel/resume preflight code added. Old candidate IDs already contain these two; editorial overlay changes priority only. Four canonical relationships received a second provisional editorial check, not independent review. Tests pending actual CI; H01–H06 not closed. No graph delta.",
-    "16:35: 3/3 source/resume tests verified in job logs. Direct Fatiha 1:3→1:1 source read and added; 23 effective required directions, no new discovery candidates. Nine additional second-pass provisional notes, two first-pass notes. Draft 1:2→6:45 not active; prior artifact and current graph require reconciliation. No independent labels/review, no final decisions, no V5 graph delta. New draft checks await CI."
+    "16:35: 3/3 source/resume tests verified in job logs. Direct Fatiha 1:3→1:1 source read and added; 23 effective required directions, no new discovery candidates. Nine additional second-pass provisional notes, two first-pass notes. Draft 1:2→6:45 not active; prior artifact and current graph require reconciliation. No independent labels/review, no final decisions, no V5 graph delta. New draft checks await CI.",
+    "17:35: compared full checked-in graph with discovery historical required directions (17 vs 19); 1:2→6:45 and 1:2→6:3 missing from checked-in snapshot. Build-time graph reconciliation pending. 8 priority candidates and 3 second provisional checks added; no final decisions. New source evidence indexed only; H01–H06 open."
   ],
   "discovery": {
     "run": 49245632427,
@@ -532,9 +554,266 @@
         "scope": "55:2'yi ayrı açık atıf veya Rahîm isminin 55:1'deki metinsel delili sayma.",
         "source": "https://kuran.diyanet.gov.tr/kuran?ayet=4&mode=tefsir&sure=55",
         "pending": "55:1 dar dış çapa gerekir; kaynak yönü 55:1→1:1."
+      },
+      {
+        "from": "1:2",
+        "to": "37:182",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Ortak hamd ve âlemlerin Rabbi ibaresi; Sâffât 180–182 kapanışında tenzih ve selamı izler.",
+        "contribution": "Açılış hamdinin başka bir pasajın kapanışında nasıl kullanıldığını gösterir.",
+        "difference": "Fâtiha öğretilen hamd/dua, Sâffât ilâhî hitabın sonundaki hamd; iki pasajın tamamı eşdeğer değildir.",
+        "scope": "Şart veya istisna yok; kapanışta tenzih ve peygamberlere selam korunur. Aynı hüküm/ritüel zorunluluğu çıkarılmaz.",
+        "contextVerseIds": [
+          "37:180",
+          "37:181"
+        ],
+        "contextArabic": [
+          {
+            "id": "37:180",
+            "ar": "سُبْحَٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ"
+          },
+          {
+            "id": "37:181",
+            "ar": "وَسَلَٰمٌ عَلَى ٱلْمُرْسَلِينَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/S%C3%A2ff%C3%A2t-S%C3%BBresi-37/ayet-154/diyanet-isleri-baskanligi-meali-1",
+        "pending": "Kanonik uç, ikinci editoryal kontrol; doğrudan kaynak atfı değildir."
+      },
+      {
+        "from": "1:2",
+        "to": "40:65",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "هُوَ ٱلْحَىُّ لَآ إِلَٰهَ إِلَّا هُوَ فَٱدْعُوهُ مُخْلِصِينَ لَهُ ٱلدِّينَ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Aynı hamd ifadesi tevhid ve ihlâsla dua çağrısından sonra gelir.",
+        "contribution": "Hamd ile Allah'a yönelen dua arasındaki yakın bağlamı gösterir.",
+        "difference": "Fâtiha genel hamd, Mümin 65 Allah'ın diri ve tek oluşu ile hitap/emir içerir.",
+        "scope": "İhlâs kaydı korunur; hamd ifadesinin bütün diğer önermeleri eşitlemesi söz konusu değil. Kur’an Yolu hedef tefsiri bekliyor.",
+        "contextVerseIds": [
+          "40:64",
+          "40:66"
+        ],
+        "contextArabic": [
+          {
+            "id": "40:64",
+            "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ"
+          },
+          {
+            "id": "40:66",
+            "ar": "قُلْ إِنِّى نُهِيتُ أَنْ أَعْبُدَ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ لَمَّا جَآءَنِىَ ٱلْبَيِّنَٰتُ مِن رَّبِّى وَأُمِرْتُ أَنْ أُسْلِمَ لِرَبِّ ٱلْعَٰلَمِينَ"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:4",
+        "to": "22:56",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "ٱلْمُلْكُ يَوْمَئِذٍ لِّلَّهِ يَحْكُمُ بَيْنَهُمْ فَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فِى جَنَّٰتِ ٱلنَّعِيمِ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Hesap günü ilahî egemenlik ile o gün Allah'ın hüküm vermesi arasındaki açık bağ.",
+        "contribution": "Hükümranlığın yargılama yönünü somutlaştırır.",
+        "difference": "Fâtiha ilahî sıfat, Hac 55–57 kıyamet bağlamında iki farklı karşılık bildirir.",
+        "scope": "İman ve salih amel ile inkâr/yalanlama ayrımı korunur; dünya hukukuna genelleme yok.",
+        "contextVerseIds": [
+          "22:55",
+          "22:57"
+        ],
+        "contextArabic": [
+          {
+            "id": "22:55",
+            "ar": "وَلَا يَزَالُ ٱلَّذِينَ كَفَرُوا۟ فِى مِرْيَةٍ مِّنْهُ حَتَّىٰ تَأْتِيَهُمُ ٱلسَّاعَةُ بَغْتَةً أَوْ يَأْتِيَهُمْ عَذَابُ يَوْمٍ عَقِيمٍ"
+          },
+          {
+            "id": "22:57",
+            "ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَا فَأُو۟لَٰٓئِكَ لَهُمْ عَذَابٌ مُّهِينٌ"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:4",
+        "to": "51:12",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "يَسْـَٔلُونَ أَيَّانَ يَوْمُ ٱلدِّينِ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Aynı yevmü'd-din göndergesi; Zâriyât'ta inkârcıların sorusu.",
+        "contribution": "Soru ile bildirimin söylem farkını görünür kılar.",
+        "difference": "Fâtiha hükümranlık bildirir, Zâriyât 12 günün zamanını sorar; 13–14 azabı anlatır.",
+        "scope": "Soru, Allah'ın mâlik oluşunu açıklamaz; konuşanlar ve sonraki hitap birbirine karıştırılmaz.",
+        "contextVerseIds": [
+          "51:10",
+          "51:11",
+          "51:13",
+          "51:14"
+        ],
+        "contextArabic": [
+          {
+            "id": "51:10",
+            "ar": "قُتِلَ ٱلْخَرَّٰصُونَ"
+          },
+          {
+            "id": "51:11",
+            "ar": "ٱلَّذِينَ هُمْ فِى غَمْرَةٍ سَاهُونَ"
+          },
+          {
+            "id": "51:13",
+            "ar": "يَوْمَ هُمْ عَلَى ٱلنَّارِ يُفْتَنُونَ"
+          },
+          {
+            "id": "51:14",
+            "ar": "ذُوقُوا۟ فِتْنَتَكُمْ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تَسْتَعْجِلُونَ"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:5",
+        "to": "37:169",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "لَكُنَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Kulluk sözcüğü ortak; Sâffât 168–170 koşullu iddia ve bunu izleyen inkâr.",
+        "contribution": "Kulluk beyanı ile gerçekleşmemiş koşullu iddia karşılaştırılır.",
+        "difference": "Fâtiha'nın birinci çoğul ibadet/yardım duası, Sâffât'ta putperestlerden aktarılan iddia.",
+        "scope": "37:168 şartı ve 37:170 inkârı atlanmaz; söyleyenler özdeş veya gerçekten ihlâslı kabul edilmez.",
+        "contextVerseIds": [
+          "37:167",
+          "37:168",
+          "37:170"
+        ],
+        "contextArabic": [
+          {
+            "id": "37:167",
+            "ar": "وَإِن كَانُوا۟ لَيَقُولُونَ"
+          },
+          {
+            "id": "37:168",
+            "ar": "لَوْ أَنَّ عِندَنَا ذِكْرًا مِّنَ ٱلْأَوَّلِينَ"
+          },
+          {
+            "id": "37:170",
+            "ar": "فَكَفَرُوا۟ بِهِۦ فَسَوْفَ يَعْلَمُونَ"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:6",
+        "to": "4:68",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "وَلَهَدَيْنَٰهُمْ صِرَٰطًا مُّسْتَقِيمًا"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Doğru yola iletme fiili ve hedefi ortak; Nisâ'da önceki ayetteki yerine getirme şartına bağlı sonuç.",
+        "contribution": "Dua ile davranış şartı içeren bir ilahî bildirim ayrı okunur.",
+        "difference": "Fâtiha genel çoğul dua, Nisâ 66–68 belirli hitap ve varsayımsal koşul.",
+        "scope": "4:66'daki öğüdü yerine getirme kaydı ve 4:67 sonucu birlikte okunur; genel yeter şart iddia edilmez.",
+        "contextVerseIds": [
+          "4:66",
+          "4:67",
+          "4:69"
+        ],
+        "contextArabic": [
+          {
+            "id": "4:66",
+            "ar": "وَلَوْ أَنَّا كَتَبْنَا عَلَيْهِمْ أَنِ ٱقْتُلُوٓا۟ أَنفُسَكُمْ أَوِ ٱخْرُجُوا۟ مِن دِيَٰرِكُم مَّا فَعَلُوهُ إِلَّا قَلِيلٌ مِّنْهُمْ وَلَوْ أَنَّهُمْ فَعَلُوا۟ مَا يُوعَظُونَ بِهِۦ لَكَانَ خَيْرًا لَّهُمْ وَأَشَدَّ تَثْبِيتًا"
+          },
+          {
+            "id": "4:67",
+            "ar": "وَإِذًا لَّـَٔاتَيْنَٰهُم مِّن لَّدُنَّآ أَجْرًا عَظِيمًا"
+          },
+          {
+            "id": "4:69",
+            "ar": "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ وَحَسُنَ أُو۟لَٰٓئِكَ رَفِيقًا"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:6",
+        "to": "36:61",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "وَأَنِ ٱعْبُدُونِى هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Doğru yol ifadesi Allah'a kulluk emriyle açıkça bağlanır.",
+        "contribution": "Hidayet duasının hedefini kulluk yönünden açıklar.",
+        "difference": "Fâtiha dua, Yâsîn 60–62 Âdemoğullarına hitap ve önceki ahdin hatırlatılması.",
+        "scope": "Şeytana kulluk yasağı ve muhatap kaydı korunur; bütün doğru yol kapsamı yalnız bu ibareye indirgenmez.",
+        "contextVerseIds": [
+          "36:60",
+          "36:62"
+        ],
+        "contextArabic": [
+          {
+            "id": "36:60",
+            "ar": "أَلَمْ أَعْهَدْ إِلَيْكُمْ يَٰبَنِىٓ ءَادَمَ أَن لَّا تَعْبُدُوا۟ ٱلشَّيْطَٰنَ إِنَّهُۥ لَكُمْ عَدُوٌّ مُّبِينٌ"
+          },
+          {
+            "id": "36:62",
+            "ar": "وَلَقَدْ أَضَلَّ مِنكُمْ جِبِلًّا كَثِيرًا أَفَلَمْ تَكُونُوا۟ تَعْقِلُونَ"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
+      },
+      {
+        "from": "1:6",
+        "to": "16:121",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "شَاكِرًا لِّأَنْعُمِهِ ٱجْتَبَىٰهُ وَهَدَىٰهُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "İbrahim'in doğru yola iletilmesi, hidayet talebinin anlatı içindeki örneğidir.",
+        "contribution": "Duanın hedefinin bir peygamber anlatısındaki gerçekleşmesini gösterir.",
+        "difference": "Fâtiha çoğul istek, Nahl İbrahim'e dair seçilme, şükür ve hidayet bildirimi.",
+        "scope": "16:120–123 tevhid ve örnek bağlamı korunur; seçilmişlik her dua eden için otomatik sonuç değildir.",
+        "contextVerseIds": [
+          "16:120",
+          "16:122",
+          "16:123"
+        ],
+        "contextArabic": [
+          {
+            "id": "16:120",
+            "ar": "إِنَّ إِبْرَٰهِيمَ كَانَ أُمَّةً قَانِتًا لِّلَّهِ حَنِيفًا وَلَمْ يَكُ مِنَ ٱلْمُشْرِكِينَ"
+          },
+          {
+            "id": "16:122",
+            "ar": "وَءَاتَيْنَٰهُ فِى ٱلدُّنْيَا حَسَنَةً وَإِنَّهُۥ فِى ٱلْـَٔاخِرَةِ لَمِنَ ٱلصَّٰلِحِينَ"
+          },
+          {
+            "id": "16:123",
+            "ar": "ثُمَّ أَوْحَيْنَآ إِلَيْكَ أَنِ ٱتَّبِعْ مِلَّةَ إِبْرَٰهِيمَ حَنِيفًا وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ"
+          }
+        ],
+        "source": null,
+        "pending": "Kur’an Yolu hedef tefsiri, kanonik uç ve ikinci editoryal kontrol."
       }
     ],
-    "next": "Complete independent second review; reconcile graph artifact known-vs-current discrepancy and then priority candidates.",
+    "next": "Second review and reconciliation remain prior to publication; continue priority candidates in Fatiha, no additional prefetch until progress.",
     "coverage": {
       "unique_pair_notes": 19,
       "required_unique_pairs": 18,
@@ -649,7 +928,7 @@
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "13_unique_pair_second_provisional_notes_not_independent",
+    "status": "16_unique_pair_second_provisional_notes_not_independent",
     "notes": [
       {
         "pair": [
@@ -780,6 +1059,37 @@
         "direction": "source reference 1:3 → 1:1",
         "decision": "source_reference_confirmed_semantic_edge_pending",
         "review": "Tekil Kur'an Yolu 1:3 sayfasında isimlerin izahı için 1:1 tefsirine açık yönlendirme. s001-mercy ve s001-name aynı ailede; fakat 1:1 ayet metni isimlerin tanımını vermiyor. Tefsir yönlendirmesini tek başına explained_by anlam bağına yükseltme; kaynak sicili/analitik aday ayrı."
+      },
+      {
+        "pair": [
+          "1:6",
+          "3:51"
+        ],
+        "canonicalRelation": "s001-r-guidance-worship",
+        "direction": "1:6 → 3:51 explained_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik uçlar mevcut; Îsâ'nın 3:50–51'de kavmine hitabı ve Allah'a kulluk emri doğru yol olarak bildirilir. Fâtiha'daki dua ile emir/hitap eşitlenmez. İndeksli Kur’an Yolu tefsirinde vahiy sürekliliği ve uygulamadaki farklılık görüldü; özel Fâtiha atfı yok.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/%C3%82l-i%20%C4%B0mr%C3%A2n-suresi/343/50-51-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:2",
+          "6:1"
+        ],
+        "canonicalRelation": "s001-r-praise-creation",
+        "direction": "1:2 → 6:1 explained_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik hamd ve yaratma önermeleri mevcut. Hamd ile yaratma yüklemi metinde birlikte gelir; 6:1'de ardından gelen inkârcıların denk tutması ayrı yargıdır. 6:1'deki dışsal besmele kanıt değildir. Diyanet hedef tefsir sayfası canlı kabuk döndürdü; kaynak doğrulaması bekliyor."
+      },
+      {
+        "pair": [
+          "1:2",
+          "1:3"
+        ],
+        "canonicalRelation": "s001-r-lord-mercy",
+        "direction": "1:2 → 1:3 complemented_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik kaynak hamd değil Rab oluş önermesidir; rahmet sıfatlarıyla aynı ilahî göndergede tamamlanır. İki ayrı yüklem, sebep-sonuç veya eş anlam olarak sunulmaz. Önceki Fâtiha kaynak notları bağlamı destekler."
       }
     ],
     "independentExpertApproved": false
@@ -798,5 +1108,25 @@
       "6:45"
     ],
     "reason": "Previous artifact required pair vs current compiled graph discrepancy; draft preflight must fail closed if current pair exists. Independent second review and full V5 CI needed before staging."
+  },
+  "testsLatestVerified": {
+    "run": 49299452933,
+    "job": 151687566927,
+    "conclusion": "success",
+    "tests": "3 source/resume + 1 non-active draft static preflight tests logged OK. No V5 full rebuild in this run."
+  },
+  "snapshotReconciliation": {
+    "status": "checked_in_graph_compared_rebuilt_graph_pending",
+    "main": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
+    "checkedInContentHash": "c4422152ae5944b90c7bd1cbbbdb4c18cb814321165bfae964812eeffa026343",
+    "checkedInDirectional": 17,
+    "historicalDirectional": 19,
+    "missingInCheckedIn": [
+      "1:2>6:3",
+      "1:2>6:45"
+    ],
+    "addedInCheckedIn": [],
+    "reason": "Discovery workflow ran npm test/build before reading graph, whereas static draft check read checked-in graph; test whether rebuild accounts for discrepancy. Do not stage draft or treat missing as deleted canonical edges.",
+    "auditWorkflow": ".github/workflows/hybrid-v6-snapshot-audit.yml"
   }
 }
