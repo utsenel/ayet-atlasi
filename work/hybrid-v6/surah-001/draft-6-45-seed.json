@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "id": "surah-001-hybrid-hamd-6-45",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s001h-6-45-praise-after-narrative",
+      "verseId": "6:45",
+      "familyIds": [
+        "s001-foundation"
+      ],
+      "statementTr": "Zulmeden topluluğun ortadan kaldırılmasının anlatıldığı pasajın sonunda hamd Allah'a, âlemlerin Rabbine yöneltilir.",
+      "patternAr": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "actor": {
+        "id": "praising_voice",
+        "labelTr": "Hamdi bildiren sözün söyleyeni",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "praise_after_narrative_outcome",
+        "labelTr": "Anlatının sonunda Allah'a hamd"
+      },
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:42",
+        "6:43",
+        "6:44"
+      ],
+      "scopeTr": "6:42–45 anlatısındaki belirli sonuç ve hamd birlikte okunur. Hamdin yalnız bu olaylara özgü olduğu veya her musibetin zulüm cezası olduğu çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BBresi-6/ayet-45/diyanet-isleri-baskanligi-meali-1"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "s001h-r-praise-narrative-6-45",
+      "from": "s001-praise",
+      "to": "s001h-6-45-praise-after-narrative",
+      "type": "illustrated_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Fâtiha'nın Allah'a yönelttiği hamd, En‘âm'da bir anlatının sonunda aynı hamd ibaresiyle dile getirilir.",
+      "contributionTr": "Genel hamd formülünün belirli bir anlatı bağlamındaki kullanımını gösterir.",
+      "differenceTr": "1:2 öğretilen dua ve genel hamd; 6:45 zulmeden topluluğun akıbetini anlatan ilâhî hitabın sonundaki hamd.",
+      "scopeTr": "Ortak ifade, olayların bütün sebeplerini veya her felaketin yorumunu eşitlemez; sonuçla hamd arasında metinde bulunmayan genel bir nedensellik kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "Arapça metin karşılaştırması; En‘âm 45 tefsirinin indekslenmiş bağlamı okunmuştur, açık ayet çifti atfı iddia edilmez."
+    }
+  ],
+  "negativePairs": []
+}

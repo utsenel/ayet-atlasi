@@ -5,11 +5,13 @@ from source_refs import load_source_references, pending_queries
 class SourceTests(unittest.TestCase):
     def setUp(self):
         self.raw=Path("research/hybrid-v6/source-references.json").read_bytes()
-        self.ids={"1:1","2:163","55:1","55:2"}
+        self.ids={"1:1","1:3","2:163","55:1","55:2"}
     def test_real_registry_is_bidirectional_for_discovery_only(self):
         a,e=load_source_references(self.raw,self.ids)
-        self.assertEqual(a["1:1"],{"2:163","55:1"})
+        self.assertEqual(a["1:1"],{"1:3","2:163","55:1"})
         self.assertEqual(a["55:1"],{"1:1"})
+        self.assertEqual(a["1:3"],{"1:1"})
+        self.assertEqual(e["1:1","1:3"][0]["sourceVerse"],"1:3")
         self.assertEqual(e["1:1","55:1"][0]["sourceVerse"],"55:1")
         self.assertNotIn("55:2",a["1:1"])
     def test_reject_unknown_or_unread_reference(self):

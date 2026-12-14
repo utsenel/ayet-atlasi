@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "f2d7a2ae6162bfb55d9c6f8b5bf0c11a6a1061f8",
+  "previous_research_head": "e285f41464e89ee9e5b1077a0adf48e11f9b8c9e",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -27,7 +27,7 @@
     "rejected": 0,
     "pending": 869
   },
-  "status": "required_first_pass_complete_provisional; source_registry_added; second_review_in_progress",
+  "status": "source_overlay_expanded; second_provisional_review_progress; non_active_v5_draft",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -117,6 +117,44 @@
       "status": "indexed_tafsir_read_explicit_cross_reference",
       "date": "2026-12-14",
       "note": "Rahmân isminin anlamı için Fâtiha 1:1'e açık yönlendirme; 55:2 öğretme eylemi pasaj bağlamıdır, ayrı atıf ucu olarak varsayılmaz."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/3/3-ayet-tefsiri",
+      "verses": [
+        "1:3"
+      ],
+      "status": "indexed_tafsir_read_explicit_cross_reference",
+      "date": "2026-12-14",
+      "note": "Tekil ayet sayfası açıkça 1:1 açıklamasına yönlendirir. İsimlerin açıklaması ile ayet metninin ilişkisi ayrıdır."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/7/7-ayet-tefsiri",
+      "verses": [
+        "1:7"
+      ],
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14",
+      "note": "Örnek ve ibret olarak tarihî yollar; âmin ayet değildir. Nisâ 69'a bu metinde doğrudan atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/neml-suresi-27/ayet-29/diyanet-isleri-baskanligi-meali-1",
+      "verses": [
+        "27:29",
+        "27:30",
+        "27:31"
+      ],
+      "status": "indexed_tafsir_read_no_direct_pair_attribution",
+      "date": "2026-12-14",
+      "note": "Mektubun besmeleyle başlaması ve davet bağlamı; Fâtiha 1:1'e doğrudan atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=2&mode=tefsir&sure=2",
+      "verses": [
+        "2:2"
+      ],
+      "status": "indexed_surah_introduction_only",
+      "date": "2026-12-14",
+      "note": "Sûre girişinde Bakara'nın Fâtiha'daki doğru yol/sapma ayrımını örneklediği belirtilir; bunu 2:2 ile 1:6 arasındaki açık ayet atfı sayma."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -126,7 +164,8 @@
     "Artifact raw rank/score data expires 2026-12-17; compact all target IDs preserved here, not full scores.",
     "Cross-run cache not enabled; quota not verified. Live Sites unchanged.",
     "13:35 turn: all required Fatiha pair notes covered provisionally; no independent second review or graph delta; Bakara prefetch now verified and candidate IDs preserved, full scores remain expiring artifact. Existing V5 tests passed on Bakara job; not evidence of a new seed test.",
-    "15:35: two verified indexed source cross-references registered and source-channel/resume preflight code added. Old candidate IDs already contain these two; editorial overlay changes priority only. Four canonical relationships received a second provisional editorial check, not independent review. Tests pending actual CI; H01–H06 not closed. No graph delta."
+    "15:35: two verified indexed source cross-references registered and source-channel/resume preflight code added. Old candidate IDs already contain these two; editorial overlay changes priority only. Four canonical relationships received a second provisional editorial check, not independent review. Tests pending actual CI; H01–H06 not closed. No graph delta.",
+    "16:35: 3/3 source/resume tests verified in job logs. Direct Fatiha 1:3→1:1 source read and added; 23 effective required directions, no new discovery candidates. Nine additional second-pass provisional notes, two first-pass notes. Draft 1:2→6:45 not active; prior artifact and current graph require reconciliation. No independent labels/review, no final decisions, no V5 graph delta. New draft checks await CI."
   ],
   "discovery": {
     "run": 49245632427,
@@ -223,7 +262,7 @@
     ]
   },
   "first_pass": {
-    "status": "17_unique_pair_notes_all_15_required_pairs_covered_provisionally",
+    "status": "19_unique_pair_notes_all_18_effective_required_pairs_covered_provisionally",
     "notes": [
       {
         "from": "1:1",
@@ -463,14 +502,44 @@
         "difference": "Dua ile emir ve hedefte sonuç; Enam 151–152 bu yolu ahlaki buyruklarla açar.",
         "scope": "Gazap/sapma grupları ile bütün diğer yollar bire bir özdeş değildir.",
         "pending": "Kur'an Yolu 6:151–153 tefsir metni okundu; kanonik yön ve aile kontrolü."
+      },
+      {
+        "from": "1:1",
+        "to": "2:163",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "ٱلرَّحْمَٰنُ ٱلرَّحِيمُ"
+        ],
+        "proposal": "explicit_source_reference_pending_v5_semantic_decision",
+        "bridge": "İki isim aynı ilahî göndergeyle anılır; Bakara tefsiri açıklama için Fâtiha 1:1'e yönlendirir.",
+        "contribution": "İsimlerin dua formülü ve tevhid bildirimi içindeki işlevleri ayrılır.",
+        "difference": "Başlama formülü ve tevhid bildirimindeki sıfatlar; iki bağlamın söz edimi farklı.",
+        "scope": "Tevhid cümlesinin tamamı besmeleye eşitlenmez. Tefsir yönü 2:163→1:1; keşif yönü tek başına anlam yönü değildir.",
+        "source": "https://kuran.diyanet.gov.tr/kuran?ayet=154&mode=tefsir&sure=2",
+        "pending": "s002b-163-mercy mevcut ancak ayrı ailede; ortak aile ve gerçekten anlam kazancı kontrolü."
+      },
+      {
+        "from": "1:1",
+        "to": "55:1",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "ٱلرَّحْمَٰنُ"
+        ],
+        "proposal": "explicit_source_reference_pending_v5_semantic_decision",
+        "bridge": "Rahmân ismi her iki yerde kullanılır; Rahmân 1–2 tefsiri ismin açıklamasına yönlendirir.",
+        "contribution": "İsim ve 55:2'de Kur'an'ın öğretilmesi bağlamı ayrı okunur.",
+        "difference": "Fâtiha dua formülü; Rahmân 1: ilahî isim, 55:2 sonraki yüklem. Dışsal sûre başı besmelesi hedef kanıtı değildir.",
+        "scope": "55:2'yi ayrı açık atıf veya Rahîm isminin 55:1'deki metinsel delili sayma.",
+        "source": "https://kuran.diyanet.gov.tr/kuran?ayet=4&mode=tefsir&sure=55",
+        "pending": "55:1 dar dış çapa gerekir; kaynak yönü 55:1→1:1."
       }
     ],
-    "next": "Second editorial review and explicit canonical proposition/edge direction checks for 15 unique required pairs (19 directed candidates); then priority queue. No final acceptance or rejection yet.",
+    "next": "Complete independent second review; reconcile graph artifact known-vs-current discrepancy and then priority candidates.",
     "coverage": {
-      "unique_pair_notes": 17,
-      "required_unique_pairs": 15,
-      "required_directional_candidates": 19,
-      "provisional_nonrequired_pairs": 2,
+      "unique_pair_notes": 19,
+      "required_unique_pairs": 18,
+      "required_directional_candidates": 23,
+      "provisional_nonrequired_pairs": 1,
       "final_decisions": 0
     }
   },
@@ -555,7 +624,7 @@
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
     "baselineFingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
-    "policy": "Two existing priority candidate IDs promoted in editorial overlay only, no historical artifact rewrite; rerun with new fingerprint required for new engine results.",
+    "policy": "Four existing priority candidate IDs promoted in editorial overlay only; three source registry pairs, one internal pair promotes both directions. Historical artifact unchanged; new engine fingerprint required.",
     "requiredAdditions": [
       {
         "query": "1:1",
@@ -564,15 +633,23 @@
       {
         "query": "1:1",
         "target": "55:1"
+      },
+      {
+        "query": "1:1",
+        "target": "1:3"
+      },
+      {
+        "query": "1:3",
+        "target": "1:1"
       }
     ],
-    "effectiveFatihaRequired": 21,
-    "effectiveFatihaPriority": 259,
+    "effectiveFatihaRequired": 23,
+    "effectiveFatihaPriority": 257,
     "remainingDeferred": 589,
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "partial_same_session_editorial_not_independent",
+    "status": "13_unique_pair_second_provisional_notes_not_independent",
     "notes": [
       {
         "pair": [
@@ -613,8 +690,113 @@
         "direction": "1:7 → 4:69 explained_by",
         "decision": "retain_existing_provisional",
         "review": "Canonical target includes obedience to Allah and messenger condition; Fatiha request not unconditional promise; no identification of excluded groups. Target full tafsir still pending."
+      },
+      {
+        "pair": [
+          "1:1",
+          "27:30"
+        ],
+        "canonicalRelation": "s001-r-name-letter",
+        "direction": "1:1 → 27:30 illustrated_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik s001-name ve s001-letter mevcut; kraliçe mektubu aktarır, dua söyleyeni ile özdeş değil. Kur’an Yolu Neml 29–31 metninde mektubun davet bağlamı görüldü; doğrudan Fâtiha atfı yok."
+      },
+      {
+        "pair": [
+          "1:5",
+          "1:6"
+        ],
+        "canonicalRelation": "nar-help-to-guidance",
+        "direction": "1:5 → 1:6 specified_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik kaynak kulluk değil yalnız yardım isteme önermesi. Yol talebi duadaki somut yardım istemidir; otomatik yeter şart veya tüm yardım biçimlerinin tanımı değildir."
+      },
+      {
+        "pair": [
+          "1:6",
+          "2:2"
+        ],
+        "canonicalRelation": "nar-guidance-scripture",
+        "direction": "1:6 → 2:2 complemented_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik nar-1-6-guidance-request ve nar-2-2-guidance-text; müttakiler kaydı korunur. Bakara sûre girişinde genel Fâtiha bağlantısı, özel ayet atfı değildir."
+      },
+      {
+        "pair": [
+          "1:6",
+          "1:7"
+        ],
+        "canonicalRelation": "s001-r-guidance-detail; s001-r-guidance-limit",
+        "direction": "1:6 → 1:7 specified_by / conditioned_by",
+        "decision": "retain_existing_provisional",
+        "review": "Ayrı olumlu yol göndergesi ve olumsuz sınır önermeleri. İstem 1:6'dan taşınır; ayetin olumsuz tarafı bütün tarihsel gruplara genellenmez. Mevcut iki kenar tek bir eşitlik gibi birleştirilmez."
+      },
+      {
+        "pair": [
+          "1:7",
+          "6:153"
+        ],
+        "canonicalRelation": "s001-r-exclusion-paths",
+        "direction": "1:7 → 6:153 complemented_by",
+        "decision": "retain_existing_provisional",
+        "review": "Kanonik olumsuz yol önermesi ile başka yollara uymama buyruğu; 6:153'te yoldan ayırma sonucu ve 6:151–152 bağlamı korunur, gruplar özdeşleştirilmez."
+      },
+      {
+        "pair": [
+          "1:7",
+          "84:25"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_candidate_provisional",
+        "review": "84:22–25 yalanlayanlarla iman ve salih amel sahipleri arasındaki istisna/ödül karşıtlığıdır. Fâtiha'daki nimet verilenlerin yolu ile aynı göndergeyi kuran ibare yok; sadece olumlu nitelikten anlam köprüsü çıkmaz. İkinci kontrol aynı editoryal süreçte, bağımsız değil."
+      },
+      {
+        "pair": [
+          "1:2",
+          "6:45"
+        ],
+        "canonicalRelation": null,
+        "direction": "proposed 1:2 → 6:45 illustrated_by",
+        "decision": "draft_non_active_pending_canonical_reconciliation_and_independent_review",
+        "review": "Mevcut derlenmiş graf sorgusunda bu çiftin kanonik kenarı/6:45 önermesi görünmedi, önceki keşif artifact'i required olarak işaretliyor. Kaynak ve eski kenar karşılaştırması yapılmadan mevcut bağ silinemez veya yeni bağ yayımlanamaz. Aynı hamd ibaresi gerçek; 6:42–45 anlatı bağlamıyla sınırlı. Taslak V5 paket yalnız work/ altında."
+      },
+      {
+        "pair": [
+          "1:2",
+          "6:3"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "pending_canonical_reconciliation",
+        "review": "Aynı ilahî gönderge, farklı yüklem (Rab oluş / bilme). Önceki keşif required, güncel derlenmiş graf sorgusunda eşleşen kenar görünmedi; kesin yeni ilişki veya mevcut kenar kararı verilmez."
+      },
+      {
+        "pair": [
+          "1:3",
+          "1:1"
+        ],
+        "canonicalRelation": null,
+        "direction": "source reference 1:3 → 1:1",
+        "decision": "source_reference_confirmed_semantic_edge_pending",
+        "review": "Tekil Kur'an Yolu 1:3 sayfasında isimlerin izahı için 1:1 tefsirine açık yönlendirme. s001-mercy ve s001-name aynı ailede; fakat 1:1 ayet metni isimlerin tanımını vermiyor. Tefsir yönlendirmesini tek başına explained_by anlam bağına yükseltme; kaynak sicili/analitik aday ayrı."
       }
     ],
     "independentExpertApproved": false
+  },
+  "testsPreviousRun": {
+    "run": 49287803765,
+    "job": 151647012558,
+    "conclusion": "success",
+    "tests": "3/3 source registry and resume preflight unit tests passed; no model inference or full V5 delta test in this run"
+  },
+  "pendingDraft": {
+    "path": "work/hybrid-v6/surah-001/draft-6-45-seed.json",
+    "status": "non_active_research_only",
+    "pair": [
+      "1:2",
+      "6:45"
+    ],
+    "reason": "Previous artifact required pair vs current compiled graph discrepancy; draft preflight must fail closed if current pair exists. Independent second review and full V5 CI needed before staging."
   }
 }
