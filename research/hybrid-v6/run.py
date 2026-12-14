@@ -7,6 +7,7 @@ import torch
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sentence_transformers import SentenceTransformer, CrossEncoder
 from huggingface_hub import HfApi
+from source_refs import load_source_references, pending_queries
 
 def sha(b): return hashlib.sha256(b).hexdigest()
 def norm(s):
@@ -91,28 +92,33 @@ def main():
     for x in g["propositions"]:
         key=role_key(x)
         if all(key): roles[key].add(x["verseId"]); verse_roles[x["verseId"]].add(key)
-    A=TfidfVectorizer(analyzer="char_wb",ngram_range=(2,5),min_df=2,sublinear_tf=True).fit_transform(ar)
-    T=TfidfVectorizer(analyzer="char_wb",ngram_range=(3,5),min_df=2,sublinear_tf=True).fit_transform(tr)
+    source_raw=Path(__file__).with_name("source-references.json").read_bytes()
+    source_links,source_evidence=load_source_references(source_raw,ids)
+    def known_ids(qid): return {v for v in known[qid] if v in lookup and v!=qid}
+    def required_ids(qid): return known_ids(qid)|source_links[qid]
     api=HfApi(); eid="BAAI/bge-m3"; rid="BAAI/bge-reranker-v2-m3"
     er=a.embedding_revision or api.model_info(eid).sha; rr=a.reranker_revision or api.model_info(rid).sha
-    config={"corpus":sha(raw),"graph":sha(graphraw),"embedding":eid,"embedding_revision":er,"reranker":rid,"reranker_revision":rr,"normalization":"v6h-ar-tr-v1","script":sha(Path(__file__).read_bytes())}
+    config={"corpus":sha(raw),"graph":sha(graphraw),"embedding":eid,"embedding_revision":er,"reranker":rid,"reranker_revision":rr,"normalization":"v6h-ar-tr-v1","script":sha(Path(__file__).read_bytes()),"source_registry":sha(source_raw),"source_helper":sha(Path(__file__).with_name("source_refs.py").read_bytes())}
     fp=sha(json.dumps(config,sort_keys=True).encode())
+    folder=a.out/f"surah-{a.surah:03d}"/fp[:16]
+    path_for=lambda q:folder/(ids[q].replace(":","-")+".json")
+    todo=pending_queries(qs,path_for,lambda q,d:validate_checkpoint(d,fp,ids[q],n,ids,required_ids(ids[q])))
+    if not todo:
+        print("All checkpoints verified; no model initialization",flush=True); return
+    A=TfidfVectorizer(analyzer="char_wb",ngram_range=(2,5),min_df=2,sublinear_tf=True).fit_transform(ar)
+    T=TfidfVectorizer(analyzer="char_wb",ngram_range=(3,5),min_df=2,sublinear_tf=True).fit_transform(tr)
     model=SentenceTransformer(eid,revision=er,device="cpu",trust_remote_code=False); model.max_seq_length=512
     key=sha(json.dumps([config["corpus"],er,config["normalization"],config["script"]]).encode())
     ai=index(model,ar,key+"-ar",a.cache,a.batch); ti=index(model,tr,key+"-tr",a.cache,a.batch)
     del model
     rerank=CrossEncoder(rid,revision=rr,device="cpu",max_length=512,trust_remote_code=False)
-    folder=a.out/f"surah-{a.surah:03d}"/fp[:16]
-    for q in qs:
-        qid=ids[q]; path=folder/(qid.replace(":","-")+".json")
-        if path.exists():
-            d=json.loads(path.read_text())
-            validate_checkpoint(d,fp,qid,n,ids,{v for v in known[qid] if v in lookup and v!=qid})
-            print("resume",qid,flush=True); continue
+    for q in todo:
+        qid=ids[q]; path=path_for(q)
         scores=[(A[q]@A.T).toarray().ravel(),(T[q]@T.T).toarray().ravel(),dense(ai,q,n),dense(ti,q,n)]
         orders=[order(s,q) for s in scores]; f=rrf(orders,n); hybrid=order(f,q)
         pure=set(hybrid[:100]); pure.update(i for o in orders for i in o[:30])
-        required={lookup[v] for v in known[qid] if v in lookup and v!=qid}
+        known_positive={lookup[v] for v in known_ids(qid)}
+        required={lookup[v] for v in required_ids(qid)}
         role={lookup[v] for k in verse_roles[qid] for v in roles[k] if v in lookup and v!=qid}
         pool=sorted(pure|required|role,key=lambda i:(-f[i],i)); cross={}
         qw=windows(rerank.tokenizer,ar[q],220)
@@ -127,11 +133,11 @@ def main():
         ranked=sorted(pool,key=lambda i:(-cross[i],-f[i],i))
         priority=set(ranked[:30])|set(hybrid[:20])
         maps=[{i:k for k,i in enumerate(o,1)} for o in orders]
-        rows=[{"target":ids[i],"status":"candidate_only","queue":"required" if i in required else "priority" if i in priority else "deferred","known_graph":i in required,"known_source_attributed":ids[i] in sources[qid],"role_candidate":i in role,"pure_retrieval":i in pure,"rrf":float(f[i]),"ranks":dict(zip(["ar_lex","tr_lex","ar_dense","tr_dense"],[m[i] for m in maps])),"cross_encoder_score":cross[i],"target_ar":vs[i]["arabic"],"target_tr":vs[i]["translation"]} for i in ranked]
+        rows=[{"target":ids[i],"status":"candidate_only","queue":"required" if i in required else "priority" if i in priority else "deferred","known_graph":i in known_positive,"known_source_attributed":ids[i] in sources[qid],"explicit_source_candidate":ids[i] in source_links[qid],"source_references":source_evidence[qid,ids[i]],"role_candidate":i in role,"pure_retrieval":i in pure,"rrf":float(f[i]),"ranks":dict(zip(["ar_lex","tr_lex","ar_dense","tr_dense"],[m[i] for m in maps])),"cross_encoder_score":cross[i],"target_ar":vs[i]["arabic"],"target_tr":vs[i]["translation"]} for i in ranked]
         metrics={}
         for k in (20,50,100,200):
-            metrics[str(k)]={"lexical_hits":len(set(order(rrf(orders[:2],n),q)[:k])&required),"dense_hits":len(set(order(rrf(orders[2:],n),q)[:k])&required),"hybrid_hits":len(set(hybrid[:k])&required)}
-        save(path,{"query":qid,"query_ar":vs[q]["arabic"],"query_tr":vs[q]["translation"],"fingerprint":fp,"config":config,"targets_compared":n-1,"known_positive_count":len(required),"known_recall_counts":metrics,"candidates":rows,"limitations":["Discovery only; no LLM or tafsir validation.","Known graph is incomplete and not independent ground truth.","Proposition embedding and new tafsir cross-reference extraction pending.","Cross-encoder only prioritizes; no accepted edges."]})
+            metrics[str(k)]={"lexical_hits":len(set(order(rrf(orders[:2],n),q)[:k])&known_positive),"dense_hits":len(set(order(rrf(orders[2:],n),q)[:k])&known_positive),"hybrid_hits":len(set(hybrid[:k])&known_positive)}
+        save(path,{"query":qid,"query_ar":vs[q]["arabic"],"query_tr":vs[q]["translation"],"fingerprint":fp,"config":config,"targets_compared":n-1,"known_positive_count":len(known_positive),"required_count":len(required),"known_recall_counts":metrics,"candidates":rows,"limitations":["Discovery only; no LLM or tafsir validation.","Known graph is incomplete and not independent ground truth.","Proposition embedding and systematic tafsir cross-reference extraction pending; curated registry is candidate-only.","Cross-encoder only prioritizes; no accepted edges."]})
         print(qid,"targets",n-1,"candidates",len(rows),flush=True)
     print("Completed discovery:",len(qs),"queries,",len(qs)*(n-1),"comparisons",flush=True)
 if __name__=="__main__": main()

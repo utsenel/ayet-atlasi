@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "4bbbce9630691671050d627d48e5f42822fb930e",
+  "previous_research_head": "f2d7a2ae6162bfb55d9c6f8b5bf0c11a6a1061f8",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -27,7 +27,7 @@
     "rejected": 0,
     "pending": 869
   },
-  "status": "required_first_pass_complete_provisional; final_review_pending",
+  "status": "required_first_pass_complete_provisional; source_registry_added; second_review_in_progress",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -98,6 +98,25 @@
       "note": "Indexed meal read; tafsir snippet truncated, not a full tafsir source.",
       "status": "indexed_meal_only",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=154&mode=tefsir&sure=2",
+      "verses": [
+        "2:163"
+      ],
+      "status": "indexed_tafsir_read_explicit_cross_reference",
+      "date": "2026-12-14",
+      "note": "Rahmân ve rahîm isimlerinin anlamı için Fâtiha 1:1'e açık yönlendirme. Tevhid önermesinin tamamı besmeleye eşitlenmez."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Rahm%C3%A2n-suresi/4902/1-2-ayet-tefsiri",
+      "verses": [
+        "55:1",
+        "55:2"
+      ],
+      "status": "indexed_tafsir_read_explicit_cross_reference",
+      "date": "2026-12-14",
+      "note": "Rahmân isminin anlamı için Fâtiha 1:1'e açık yönlendirme; 55:2 öğretme eylemi pasaj bağlamıdır, ayrı atıf ucu olarak varsayılmaz."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -106,7 +125,8 @@
     "All 869 directed candidates remain pending final decisions; 8 provisional pair notes, no graph delta.",
     "Artifact raw rank/score data expires 2026-12-17; compact all target IDs preserved here, not full scores.",
     "Cross-run cache not enabled; quota not verified. Live Sites unchanged.",
-    "13:35 turn: all required Fatiha pair notes covered provisionally; no independent second review or graph delta; Bakara prefetch now verified and candidate IDs preserved, full scores remain expiring artifact. Existing V5 tests passed on Bakara job; not evidence of a new seed test."
+    "13:35 turn: all required Fatiha pair notes covered provisionally; no independent second review or graph delta; Bakara prefetch now verified and candidate IDs preserved, full scores remain expiring artifact. Existing V5 tests passed on Bakara job; not evidence of a new seed test.",
+    "15:35: two verified indexed source cross-references registered and source-channel/resume preflight code added. Old candidate IDs already contain these two; editorial overlay changes priority only. Four canonical relationships received a second provisional editorial check, not independent review. Tests pending actual CI; H01–H06 not closed. No graph delta."
   ],
   "discovery": {
     "run": 49245632427,
@@ -531,5 +551,70 @@
     "pending": 1490,
     "pages_complete": 0,
     "surahs_complete": 0
+  },
+  "sourceOverlay": {
+    "registry": "research/hybrid-v6/source-references.json",
+    "baselineFingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
+    "policy": "Two existing priority candidate IDs promoted in editorial overlay only, no historical artifact rewrite; rerun with new fingerprint required for new engine results.",
+    "requiredAdditions": [
+      {
+        "query": "1:1",
+        "target": "2:163"
+      },
+      {
+        "query": "1:1",
+        "target": "55:1"
+      }
+    ],
+    "effectiveFatihaRequired": 21,
+    "effectiveFatihaPriority": 259,
+    "remainingDeferred": 589,
+    "candidatesUnchanged": 869
+  },
+  "second_pass": {
+    "status": "partial_same_session_editorial_not_independent",
+    "notes": [
+      {
+        "pair": [
+          "1:4",
+          "82:19"
+        ],
+        "canonicalRelation": "s001-r-judgment-day",
+        "direction": "1:4 → 82:19 explained_by",
+        "decision": "retain_existing_provisional",
+        "review": "Canonical endpoints and direction checked. Same judgment-day time restriction; 82:19 denies autonomous power between persons and affirms Allah's command, does not equate every sense of malik and amr. Prior indexed tafsir notes support context; no direct source attribution."
+      },
+      {
+        "pair": [
+          "1:3",
+          "1:4"
+        ],
+        "canonicalRelation": "s001-r-mercy-judgment",
+        "direction": "1:3 → 1:4 complemented_by",
+        "decision": "retain_existing_provisional",
+        "review": "Same divine referent, adjacent distinct predicates; no causal inference, no contradiction or abolition of accountability, no direct source attribution."
+      },
+      {
+        "pair": [
+          "1:5",
+          "11:123"
+        ],
+        "canonicalRelation": "s001-r-worship-trust",
+        "direction": "1:5 → 11:123 complemented_by",
+        "decision": "retain_existing_provisional",
+        "review": "Canonical source is exclusive worship declaration, target is singular worship-and-trust command addressed to messenger. Separate help proposition relation exists; do not merge help with trust or prohibit ordinary human help. Indexed commentary context only."
+      },
+      {
+        "pair": [
+          "1:7",
+          "4:69"
+        ],
+        "canonicalRelation": "s001-r-favor-company",
+        "direction": "1:7 → 4:69 explained_by",
+        "decision": "retain_existing_provisional",
+        "review": "Canonical target includes obedience to Allah and messenger condition; Fatiha request not unconditional promise; no identification of excluded groups. Target full tafsir still pending."
+      }
+    ],
+    "independentExpertApproved": false
   }
 }
