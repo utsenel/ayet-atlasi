@@ -1,18 +1,25 @@
-# Enbiyâ 21:36–70 · ilk editoryal inceleme
+# Enbiyâ 21:71–112 · ilk editoryal tur
 
-14 Aralık 2026. Başlangıç HEAD 3436cfe9fa80d407e5cf8fbecd898e7ab72cfc94. Önceki CI 49193277574 ve PWA 49193277597 başarılı. Kaynak paketleri esas alındı; depodaki derlenmiş manifest eski (789 ayet), elle değiştirilmedi. 35 ayet, 52 yeni önerme, 6 kanonik önerme yeniden kullanımı, 31 anlam bağı (2 sûreler arası), 8 analitik bağ, 79 birebir Arapça ibare/facet ön kontrolü. Önceki checkpoint 2518 üzerinden 2553/6236 ilk inceleme; Enbiyâ 70/112. Tümü partial. Mevcut narratives ve derlenmiş kanonik graf, 021-a paketi ve önceki checkpoint incelendi; daha yeni tüm kaynak paketlerinin kanonik taraması tamamlanmadı. Yerel npm/tarayıcı testleri yapılmadı, özel Site güncellenmedi; yeni CI/Pages sonucu bekleniyor.
+14 Aralık 2026. Başlangıç HEAD e00a4ca75caa912854b716b0f54246c23d0dc4e3. Önceki CI 49200330490 ve Pages 49200330499 başarısız: aynı ayet önermeleri arasında V5 anlam kenarı (s021-b-r-6). 021-b'deki 8 aynı-ayet kenarı etkin anlam listesinden çıkarıldı; önermeler korunmuştur, çıkarılan kayıtlar aşağıda denetim için listelendi. Testler değiştirilmedi.
 
-## Gerçekten erişilen Kur’an Yolu kaynakları (indeksli birincil metin)
-- 21:36, 21:37, 21:38, 21:39, 21:40, 21:41 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2519/36-41-ayet-tefsiri — III, 679–680: alay ile âhiret inkârı birlikte ele alınır; 39 için Bedir ve âhiret bağlamlı yorumlar aktarılır.
-- 21:42, 21:43 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2525/42-43-ayet-tefsiri — III, 681: min edatına bağlı iki tercüme imkânı ve sözde ilâhların koruma gücünden yoksunluğu açıklanır.
-- 21:47 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2530/47-ayet-tefsiri — III, 682: âhirette adaletin eksiksiz işlemesi vurgulanır, A‘râf 7:8–9 anılır.
-- 21:48 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2531/48-50-ayet-tefsiri — Erişilen tefsir kısmında furkanın doğru ile yanlış arasında ölçü sağlama anlamı açıklanır; ayrıntının tamamı kontrol edilmedi.
-- 21:51 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2534/51-ayet-tefsiri — III, 686: rüşdün nübüvvet veya öncesindeki düşünsel olgunluk anlamları aktarılır.
-- 21:52, 21:53, 21:54 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2535/52-54-ayet-tefsiri — III, 686: kavmin atalarına dayanması düşünce yerine taklit olarak değerlendirilir.
-- 21:55, 21:56, 21:57 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2538/55-57-ayet-tefsiri — III, 686: kavmin sorusuna İbrâhim'in tevhidi ve kendi ikrarını açıklayan cevabı ele alınır.
-- 21:58, 21:59, 21:60, 21:61 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2541/58-61-ayet-tefsiri — III, 687: büyük putun bırakılması, kavmin faili araştırması ve halka açık sorgulama açıklanır; bayram ve balta ayrıntıları rivayet olarak aktarılır.
-- 21:66, 21:67, 21:68, 21:69, 21:70 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2549/66-70-ayet-tefsiri — III, 687: konuşamama itirafı, ilâhların korunmaya muhtaç oluşu ve İbrâhim’in kurtuluşu açıklanır; ateşin hazırlanma ayrıntıları rivayettir.
-44 sayfası yalnız kabuk; 45–46 için meal tekrarı, 49–50 için özel açıklama, 62–65 için özel tefsir yeterince erişilmedi. Kaynak kontrolü sayılmadı. 48 için kısmi erişim. Yeni bağlar editorial_reasoned; atıf sicili genişletilmedi. 21:47→99:7 ve 21:56→6:79 editoryal bağlardır. 21:63’teki mevcut kanonik önerme korunur; retorik sözün gerçek fail bildirimi olarak okunması önlenir. 21:58 büyük put istisnası ve dönüş ümidi, 21:68 kavmin şartlı düşmanca emri korunur. Bağımsız uzman onayı yok.
+42 ayet, 55 yeni sınırlı önerme, 22 anlamsal ve 7 analitik bağ. Önceki 2553 üzerinden 2595/6236 ilk inceleme; 21:112 son ayet. Tümü partial; alt yargı ayrımı, rol ve kapsam denetimi, tam kanonik tarama açık. Derlenmiş eski manifest, narratives, ethics, practice, Nisâ, Meryem, Tâhâ ve Enbiyâ önceki paketleri tarandı, 71–112 için eşleşen kanonik önerme bulunmadı; tüm erken sûre paketlerinin taraması yapılmadı. Bu turda çapraz sûre bağı eklenmedi; yeni bağlar editorial_reasoned. Yerel npm/tarayıcı ve özel Site yayını yapılmadı; yeni CI ve Pages sonucunu denetle.
 
-## Sıradaki iş
-CI/Pages sonucunu kontrol et; hata varsa testleri gevşetmeden gider. Enbiyâ 71–112 (pasaj sınırlarına göre). Açık kapsam kuyruğu korunur.
+## Erişilen Kur’an Yolu metinleri
+- 21:76, 21:77 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2559/76-77-ayet-tefsiri — III, 692: büyük sıkıntı tufan, yakınlar inananlar olarak açıklanır; Hûd 36–49 ve Sâffât 75–82'ye gönderme yapılır.
+- 21:91 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2574/91-ayet-tefsiri — Erişilen bölümde kadın Meryem, oğlu Îsâ olarak açıklanır; önceki Yahyâ doğumu ile karşılaştırılır.
+- 21:94, 21:95 — https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Enbiy%C3%A2-S%C3%BCresi-21/ayet-91/diyanet-isleri-baskanligi-meali-1 — İndeksli 94–96 tefsirinin görülen kısmı, imanlı salih amelin kaydı ile helâk edilenlerin telâfi fırsatının son bulmasını açıklar; 96 özel açıklaması görülmedi.
+- 21:104 — https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2587/104-ayet-tefsiri — III, 703: göğün dürülmesi ilâhî kudret bağlamında açıklanır; yok etme ve yeniden diriltme yorumları aktarılır; Zümer 67 ve İbrâhim 48 anılır.
+87–88 için yalnız indeksli meal görüldü, tefsir kontrolü sayılmadı. Diğer sayfalar için özel tefsir kontrolü tamamlanmadı. Kaynak atıf sicili büyütülmedi.
+
+## Sıradaki
+Yeni CI hatası varsa önce gider. Hac 1–24 ile devam; Enbiyâ'nın açık kapsamları son tur kuyruğunda korunur. Bağımsız uzman onayı yok.
+
+## Önceki paket aynı-ayet kenarları (etkin olmayan denetim kaydı)
+- s021-b-r-6 s021-40-sudden → s021-40-unable: Ansızın gelip şaşırtan olayın ardından geri çevirememe ve mühlet verilmemesi anlatılır.
+- s021-b-r-7 s021-41-mocked → s021-41-enclosed: Geçmişte elçilere alay edenlerle alay konusunun onları kuşatması beraber anlatılır.
+- s021-b-r-9 s021-43-gods → s021-43-helpless: Kendilerini bile savunamama, sözde ilâhların koruyuculuğu sorusunu açıklar.
+- s021-b-r-10 s021-44-enjoy → s021-44-victory: Uzun süre yararlandırılma üstünlük sorusuyla karşılaştırılır.
+- s021-b-r-11 s021-45-warn → s021-45-unheard: Vahye dayalı uyarı ile çağrının işitilmemesi yan yana gelir.
+- s021-b-r-13 s021-47-mustard → nar-21-47-just-account: En küçük miktarın hesaba getirilmesi adalet ve haksızlık yapılmamasıyla birlikte okunur.
+- s021-b-r-16 s021-49-fear → s021-49-hour: Gaybda Rabbe saygı, kıyamet kaygısıyla birlikte aynı grubu niteler.
+- s021-b-r-31 s021-70-plot → s021-70-loss: İbrâhim’e yönelik tuzak isteği kavmin kaybeden taraf olmasıyla karşıtlık kazanır.
