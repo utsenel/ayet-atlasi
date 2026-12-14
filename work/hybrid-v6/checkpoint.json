@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "9fbceb5616bf6c99701d70d894bf97d11b04cf17",
+  "previous_research_head": "5e1643e291bd4a8e52bb83d3b0b284840d6cb619",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -255,6 +255,58 @@
       ],
       "date": "2026-12-14",
       "note": "60–67 pasajının indeksli tefsiri: şeytanın telkinine uyma ve yalnız Allah'a kulluk uyarısı. 61 canlı sayfası kabuk döndürdü; Fâtiha atfı görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/M%C3%A2ide-suresi/684/15-16-ayet-tefsiri",
+      "verses": [
+        "5:15",
+        "5:16"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 2/236–238: Allah'ın rızasını arayanların doğru yola iletilmesi; bihî göndergesi kitap veya peygamber olarak yorumlanabilir. Nimet verilenlerin yolu açıklamada peygamberler, sıddıklar, şehitler ve salihlerle ilişkilendirilir; görülen metinde açık ayet numarası yok.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/2021/120-121-ayet-tefsiri",
+      "verses": [
+        "16:120",
+        "16:121"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 3/451: İbrahim'in önderliği, tevhidi ve şükrü; Bakara 124 ve 135 açık atıfları var, Fâtiha atfı görülmedi.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/140/133-ayet-tefsiri",
+      "verses": [
+        "2:133"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 1/216: Ya‘kub'un ölüm döşeğindeki sorusu, oğullarının tevhid taahhüdü; em soru veya bağlaç yorumu. Fâtiha'ya açık atıf yok.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri",
+      "verses": [
+        "20:5",
+        "20:6",
+        "20:7",
+        "20:8"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 3/625–626: rahmet, hükümranlık, ilahî bilgi ve güzel isimler. 8 için A‘râf 180'e açık yönlendirme var; Fâtiha'ya açık yönlendirme yok.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ha%C5%9Fr-S%C3%BCresi-59/ayet-17/kuran-yolu-meali-5",
+      "verses": [
+        "59:22",
+        "59:23",
+        "59:24"
+      ],
+      "status": "indexed_meal_only_live_shell",
+      "note": "22–24 meal ve Arapça metin görüldü; tefsir metni doğrulanmadı, canlı sayfa kabuk döndürdü.",
+      "date": "2026-12-14"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -269,7 +321,8 @@
     "17:35: compared full checked-in graph with discovery historical required directions (17 vs 19); 1:2→6:45 and 1:2→6:3 missing from checked-in snapshot. Build-time graph reconciliation pending. 8 priority candidates and 3 second provisional checks added; no final decisions. New source evidence indexed only; H01–H06 open.",
     "18:30: deterministic rebuild confirms both disputed V5 edges; duplicate draft blocked. Three new priority pair notes with exact original corpus evidence and indexed tafsir context. Corrected coverage counter. No final decisions, independent labels/reviewer or page completion. No active seeds or publication changed.",
     "19:33: scope clarified to verse-to-verse only. Three source-backed preliminary pairs and one second preliminary note; no independent review, final decisions or page completion. No active graph/publication change. No new workflow for work-only checkpoint.",
-    "20:35: three new provisional negative candidates with corpus spans; five additional second provisional notes; no independent review or final decision. No further discovery because Bakara prefetch ready. Indexed sources only; no new seed/publication."
+    "20:35: three new provisional negative candidates with corpus spans; five additional second provisional notes; no independent review or final decision. No further discovery because Bakara prefetch ready. Indexed sources only; no new seed/publication.",
+    "21:35: five new Fatiha provisional pair notes and seven second provisional notes; four indexed tafsir sources and one indexed meal-only source. Corpus/queue integrity verified directly. No new discovery, final graph decision, independent label/review, or active seed/publication. Fatiha first editorial page incomplete; H01–H06 open."
   ],
   "discovery": {
     "run": 49245632427,
@@ -1107,14 +1160,159 @@
         "scope": "Dünya hukukuna veya hesap günü hakkında yeni hükme genelleme yapılmaz. İki metinde açık şart/istisna yok.",
         "source": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0hl%C3%A2s-suresi/6223/2-ayet-tefsiri",
         "pending": "Bağımsız ikinci kontrol; nihai ret değil."
+      },
+      {
+        "from": "1:1",
+        "to": "20:8",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Allah'ın adıyla başlama ile isimlerin Allah'a ait oluşu farklı söz edimleridir.",
+        "contribution": "İsim kullanımını isimlere ilişkin bildirimden ayırır.",
+        "difference": "Besmele örtük başlangıç fiili; 20:8 tevhid ve güzel isimler bildirimi.",
+        "scope": "20:5–7 rahmet, hükümranlık ve bilgi bağlamı; özel bir başlama buyruğu veya Rahmân/Rahîm tanımı çıkarılmaz.",
+        "contextVerseIds": [
+          "20:5",
+          "20:6",
+          "20:7"
+        ],
+        "contextArabic": [
+          {
+            "id": "20:5",
+            "ar": "ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ"
+          },
+          {
+            "id": "20:6",
+            "ar": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ ٱلثَّرَىٰ"
+          },
+          {
+            "id": "20:7",
+            "ar": "وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُۥ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri",
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; kaynak atfı iddiası yok. Haşr adaylarında tefsir erişimi de bekliyor."
+      },
+      {
+        "from": "1:1",
+        "to": "59:22",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Besmele içindeki rahmet isimleri Haşr 22'de açık yüklem olarak bildirilir.",
+        "contribution": "İsimle başlama ile ilahî sıfat bildirimini karşılaştırır.",
+        "difference": "Fâtiha başlangıç ifadesi, Haşr tevhid ve bilgi önermeleri ile birlikte rahmet bildirir.",
+        "scope": "Aynı sıfat ibaresi tüm besmele önermesini açıklamaz; 59:23–24 diğer sıfatları ekler. Tefsir metni görülmedi.",
+        "contextVerseIds": [
+          "59:23",
+          "59:24"
+        ],
+        "contextArabic": [
+          {
+            "id": "59:23",
+            "ar": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ ٱلْعَزِيزُ ٱلْجَبَّارُ ٱلْمُتَكَبِّرُ سُبْحَٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ"
+          },
+          {
+            "id": "59:24",
+            "ar": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ha%C5%9Fr-S%C3%BCresi-59/ayet-17/kuran-yolu-meali-5",
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; kaynak atfı iddiası yok. Haşr adaylarında tefsir erişimi de bekliyor."
+      },
+      {
+        "from": "1:3",
+        "to": "59:22",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Rahmân ve Rahîm sıfatları aynı ilahî göndergeye yüklenir.",
+        "contribution": "Fâtiha'nın rahmet sıfatlarının tevhid ve ilahî bilgi bağlamında açık tekrarını gösterir.",
+        "difference": "Fâtiha'da önceki Rab göndergesine bağlı sıfatlar; Haşr'da hüve zamiriyle açık bildirim.",
+        "scope": "Diğer ilahî sıfatlar eşanlam veya sebep değildir; şart/istisna yok. Haşr tefsiri doğrulanmayı bekliyor.",
+        "contextVerseIds": [
+          "59:23",
+          "59:24"
+        ],
+        "contextArabic": [
+          {
+            "id": "59:23",
+            "ar": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ ٱلْعَزِيزُ ٱلْجَبَّارُ ٱلْمُتَكَبِّرُ سُبْحَٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ"
+          },
+          {
+            "id": "59:24",
+            "ar": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ha%C5%9Fr-S%C3%BCresi-59/ayet-17/kuran-yolu-meali-5",
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; kaynak atfı iddiası yok. Haşr adaylarında tefsir erişimi de bekliyor."
+      },
+      {
+        "from": "1:5",
+        "to": "2:133",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "أَمْ كُنتُمْ شُهَدَآءَ إِذْ حَضَرَ يَعْقُوبَ ٱلْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِنۢ بَعْدِى قَالُوا۟ نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ ءَابَآئِكَ إِبْرَٰهِـۧمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ إِلَٰهًا وَٰحِدًا وَنَحْنُ لَهُۥ مُسْلِمُونَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Allah'a kulluk beyanı Ya‘kub'un oğullarının tek ilaha bağlılık cevabında anlatısal örnek bulur.",
+        "contribution": "Kulluğun yalnız Allah'a yönelişini bir vasiyet ve taahhüt bağlamında gösterir.",
+        "difference": "Fâtiha dua edenlerin beyanı; Bakara oğulların babalarına aktarılan cevabı.",
+        "scope": "Ölüm döşeği sorusu ve tek ilah kaydı korunur; taahhüt fiilî süreklilik kanıtı değildir; yardım isteme önermesi hedefte yok.",
+        "contextVerseIds": [
+          "2:132",
+          "2:134"
+        ],
+        "contextArabic": [
+          {
+            "id": "2:132",
+            "ar": "وَوَصَّىٰ بِهَآ إِبْرَٰهِـۧمُ بَنِيهِ وَيَعْقُوبُ يَٰبَنِىَّ إِنَّ ٱللَّهَ ٱصْطَفَىٰ لَكُمُ ٱلدِّينَ فَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ"
+          },
+          {
+            "id": "2:134",
+            "ar": "تِلْكَ أُمَّةٌ قَدْ خَلَتْ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ وَلَا تُسْـَٔلُونَ عَمَّا كَانُوا۟ يَعْمَلُونَ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/140/133-ayet-tefsiri",
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; kaynak atfı iddiası yok. Haşr adaylarında tefsir erişimi de bekliyor."
+      },
+      {
+        "from": "1:6",
+        "to": "5:16",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "يَهْدِى بِهِ ٱللَّهُ مَنِ ٱتَّبَعَ رِضْوَٰنَهُۥ سُبُلَ ٱلسَّلَٰمِ وَيُخْرِجُهُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ بِإِذْنِهِۦ وَيَهْدِيهِمْ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Doğru yola iletilme duasına karşılık Allah'ın rızasını arayanlara hidayet bildirimi.",
+        "contribution": "Hidayetin araç ve muhatap şartını gösterir.",
+        "difference": "Fâtiha çoğul dua; Mâide Ehl-i kitap hitabı sonrasında şartlı hidayet bildirimi.",
+        "scope": "Rıza arama ve Allah'ın izni korunur; bihî kitap veya peygamber olabilir. Şart tek başına yeterli genel formül yapılmaz.",
+        "contextVerseIds": [
+          "5:15"
+        ],
+        "contextArabic": [
+          {
+            "id": "5:15",
+            "ar": "يَٰٓأَهْلَ ٱلْكِتَٰبِ قَدْ جَآءَكُمْ رَسُولُنَا يُبَيِّنُ لَكُمْ كَثِيرًا مِّمَّا كُنتُمْ تُخْفُونَ مِنَ ٱلْكِتَٰبِ وَيَعْفُوا۟ عَن كَثِيرٍ قَدْ جَآءَكُم مِّنَ ٱللَّهِ نُورٌ وَكِتَٰبٌ مُّبِينٌ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/tefsir/M%C3%A2ide-suresi/684/15-16-ayet-tefsiri",
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; kaynak atfı iddiası yok. Haşr adaylarında tefsir erişimi de bekliyor."
       }
     ],
-    "next": "Continue Fatiha priority pairs; secure blind independent second review; preserve all pending and rejected hypotheses. Verse graph only.",
+    "next": "Continue Fatiha priority queue and independent second review; do not start a second prefetch. Reuse 5:16 and 2:133 existing canonical propositions only after family and direction check.",
     "coverage": {
-      "unique_pair_notes": 36,
+      "unique_pair_notes": 41,
       "required_unique_pairs": 18,
       "required_directional_candidates": 23,
-      "provisional_nonrequired_pairs": 18,
+      "provisional_nonrequired_pairs": 23,
       "final_decisions": 0
     }
   },
@@ -1224,7 +1422,7 @@
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "22_unique_pair_second_provisional_notes_not_independent",
+    "status": "29_unique_pair_second_provisional_notes_not_independent",
     "notes": [
       {
         "pair": [
@@ -1452,6 +1650,77 @@
         "decision": "retain_existing_provisional",
         "review": "Doğru yol ibaresi iki uçta var. 6:153 işaret zamiri önceki 151–152 emirlerine bağlanır. Fâtiha çoğul dua, Enam takip emri ve başka yolların ayırma sonucu. Mükerrer kenar oluşturulmaz. Kanonik ID bu tur tekrar doğrulanmadı.",
         "source": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:6",
+          "16:121"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "İbrahim'e seçilme ve hidayet bildirimi 16:120–121 tevhid/şükür bağlamındadır. Dua ile tarihî örnek ayrı; seçilmenin bütün dua edenlere zorunlu sonuç olması çıkarılmaz. Kaynak Nahl 120–121, Fâtiha atfı yok.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/2021/120-121-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:2",
+          "37:182"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Aynı hamd yüklemi var; 37:180–181 tenzih ve peygamberlere selam kapanış bağlamı olarak kalır. Reformulation adayı; ritüel hüküm veya tüm pasaj eşitliği yok."
+      },
+      {
+        "pair": [
+          "1:2",
+          "10:10"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Cennetteki dua sonu hamd ibaresini tekrarlar; 10:9 iman ve salih amel sahipleri kaydı korunur. Hamdi söylemenin tek başına cenneti garanti ettiği sonucu çıkmaz."
+      },
+      {
+        "pair": [
+          "1:2",
+          "39:75"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Hamd ifadesi ve adaletle hükmedilmesi ayrı önermeler; edilgen qila konuşmacısını kesinleştirme. Hükümranlık veya yargılama ilişkisi hamd eşleşmesiyle otomatik kurulmaz."
+      },
+      {
+        "pair": [
+          "1:1",
+          "112:2"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_candidate_provisional",
+        "review": "Samed hükmü besmelenin örtük başlangıç eylemini açıklamaz. Ortak ilahî gönderge bağımsız özgül katkı değildir; İhlâs 1’deki kul de ki bağlamı korunur."
+      },
+      {
+        "pair": [
+          "1:3",
+          "112:2"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_candidate_provisional",
+        "review": "Rahmet yüklemi ve samed oluş ayrı. İki sıfat arasında metinsel nedensellik veya tanımsal bağ yok; bu gerekçe yalnız önerilen anlam kenarını reddeder."
+      },
+      {
+        "pair": [
+          "1:4",
+          "112:2"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_candidate_provisional",
+        "review": "Yevmü’d-din zaman kaydı samed hükmünde yok; hesabın egemenliği ile ihtiyaçsızlık aynı yargı değildir. Aynı ilahî gönderge yeterli değil."
       }
     ],
     "independentExpertApproved": false
@@ -1538,5 +1807,21 @@
       "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri",
       "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage"
     }
-  ]
+  ],
+  "queueIntegrityLatest": {
+    "date": "2026-12-14",
+    "checkedAgainst": "5e1643e291bd4a8e52bb83d3b0b284840d6cb619",
+    "corpusVerses": 6236,
+    "discoveryDirectionalCandidates": [
+      869,
+      621
+    ],
+    "allCandidateIdsExist": true,
+    "noSelfOrDuplicateTargetsPerQuery": true,
+    "firstPassArabicSpansVerified": 82,
+    "contextArabicExact": true,
+    "secondPassUniquePairs": 29,
+    "finalDecisionCount": 0,
+    "method": "Direct corpus/queue checks in current connector session; not a CI run or independent semantic validation."
+  }
 }
