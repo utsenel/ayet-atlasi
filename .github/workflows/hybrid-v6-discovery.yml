@@ -57,11 +57,11 @@ jobs:
           import os,json,subprocess
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
           inputs=event.get('inputs') or {}
-          s=int(inputs.get('surah','1'))
+          s=int(inputs.get('surah','2'))
           a=int(inputs.get('start','1'))
-          b=int(inputs.get('end','7'))
+          b=int(inputs.get('end','5'))
           assert 1<=s<=114 and 1<=a<=b and b-a<30
-          subprocess.run(['python','-u','research/hybrid-v6/run.py','--surah',str(s),'--start',str(a),'--end',str(b)],check=True)
+          subprocess.run(['python','-u','research/hybrid-v6/run.py','--surah',str(s),'--start',str(a),'--end',str(b),'--embedding-revision','5617a9f61b028005a4858fdac845db406aefb181','--reranker-revision','953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e'],check=True)
           PY
       - name: Preserve small review queue
         if: always()
