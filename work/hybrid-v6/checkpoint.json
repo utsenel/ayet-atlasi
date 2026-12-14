@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-14",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "5e1643e291bd4a8e52bb83d3b0b284840d6cb619",
+  "previous_research_head": "19932c5fd270a587f989c65e0140269ea50eec69",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -307,6 +307,48 @@
       "status": "indexed_meal_only_live_shell",
       "note": "22–24 meal ve Arapça metin görüldü; tefsir metni doğrulanmadı, canlı sayfa kabuk döndürdü.",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ha%C5%9Fr-S%C3%BCresi-59/ayet-17/kuran-yolu-meali-5",
+      "verses": [
+        "59:22",
+        "59:23",
+        "59:24"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Önceki meal-only erişiminden sonra indeksli tefsirin tamamı görüldü. Rahmân ve rahîm isimlerinin açıklaması için Fâtiha 1:1'e açık atıf; A‘râf 180 ve Bakara 255 başka isimler için. Atıf ucu 59:22; 23–24 ayrı zorunlu uçlar değil.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/C%C3%A2siye-suresi/4509/36-37-ayet-tefsiri",
+      "verses": [
+        "45:36",
+        "45:37"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 5/23: kapanışta nimetler ve ilahî büyüklük sebebiyle hamdin öğretilmesi; Fâtiha'ya açık ayet atfı yok.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3955/167-170-ayet-tefsiri",
+      "verses": [
+        "37:167",
+        "37:168",
+        "37:169",
+        "37:170"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 4/559–560: müşriklerin önceki kitap yokluğu mazereti ve vahiy gelince inkâr etmeleri; Fussılet 26'ya atıf, Fâtiha'ya değil.",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/559/66-ayet-tefsiri",
+      "verses": [
+        "4:66"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "4:66 indeksli tefsirinin başlangıcı okundu: ağır ödevlerin imtihan/itaatsizlik bağlamı. 4:67–70 tam tefsiri bu kaynakla doğrulanmadı.",
+      "date": "2026-12-14"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -322,7 +364,8 @@
     "18:30: deterministic rebuild confirms both disputed V5 edges; duplicate draft blocked. Three new priority pair notes with exact original corpus evidence and indexed tafsir context. Corrected coverage counter. No final decisions, independent labels/reviewer or page completion. No active seeds or publication changed.",
     "19:33: scope clarified to verse-to-verse only. Three source-backed preliminary pairs and one second preliminary note; no independent review, final decisions or page completion. No active graph/publication change. No new workflow for work-only checkpoint.",
     "20:35: three new provisional negative candidates with corpus spans; five additional second provisional notes; no independent review or final decision. No further discovery because Bakara prefetch ready. Indexed sources only; no new seed/publication.",
-    "21:35: five new Fatiha provisional pair notes and seven second provisional notes; four indexed tafsir sources and one indexed meal-only source. Corpus/queue integrity verified directly. No new discovery, final graph decision, independent label/review, or active seed/publication. Fatiha first editorial page incomplete; H01–H06 open."
+    "21:35: five new Fatiha provisional pair notes and seven second provisional notes; four indexed tafsir sources and one indexed meal-only source. Corpus/queue integrity verified directly. No new discovery, final graph decision, independent label/review, or active seed/publication. Fatiha first editorial page incomplete; H01–H06 open.",
+    "22:35: five new provisional Fatiha pairs and twelve second provisional notes. Haşr 22–24 indexed tafsir now available; 59:22→1:1 explicit source reference added, not a semantic edge. Previous seven lightweight tests verified from logs; no new scan, active seed, final decision, independent review, or publication. Page incomplete; H01–H06 open."
   ],
   "discovery": {
     "run": 49245632427,
@@ -419,7 +462,7 @@
     ]
   },
   "first_pass": {
-    "status": "19_unique_pair_notes_all_18_effective_required_pairs_covered_provisionally",
+    "status": "46_unique_pair_notes_all_19_effective_required_pairs_covered_provisionally",
     "notes": [
       {
         "from": "1:1",
@@ -1305,14 +1348,155 @@
         ],
         "source": "https://kuran.diyanet.gov.tr/tefsir/M%C3%A2ide-suresi/684/15-16-ayet-tefsiri",
         "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; kaynak atfı iddiası yok. Haşr adaylarında tefsir erişimi de bekliyor."
+      },
+      {
+        "from": "1:2",
+        "to": "45:36",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "meaning_candidate_provisional",
+        "bridge": "Hamd Allah'a ve âlemlerin Rabbine nispet edilir.",
+        "contribution": "Göklerin ve yerin Rabbi ifadesiyle aynı hamd önermesinin genişletilmiş tekrarını gösterir.",
+        "difference": "Fâtiha dua başlangıcı; Câsiye hesap anlatısı sonrasında hamd telkini.",
+        "scope": "Gök ve yerin âlemlerin tamamını tükettiği veya hamdin sadece nimet karşılığı olduğu sonucu çıkmaz.",
+        "contextVerseIds": [
+          "45:37"
+        ],
+        "contextArabic": [
+          {
+            "id": "45:37",
+            "ar": "وَلَهُ ٱلْكِبْرِيَآءُ فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+          }
+        ],
+        "source": "https://kuran.diyanet.gov.tr/tefsir/C%C3%A2siye-suresi/4509/36-37-ayet-tefsiri",
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; tefsirde özel çift atfı yok."
+      },
+      {
+        "from": "1:1",
+        "to": "87:1",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "İsimle başlama ve Rabbin adını tesbih etme ayrı fiillerdir.",
+        "contribution": "İsim kullanımındaki söz edimi farkını görünür kılar.",
+        "difference": "Besmele örtük başlangıç; A‘lâ emir, tekil muhatap ve yücelik sıfatı.",
+        "scope": "87:1 dışsal besmele öneki delil değildir; tesbih emrini her işe besmele şartına dönüştürme.",
+        "contextVerseIds": [
+          "87:2"
+        ],
+        "contextArabic": [
+          {
+            "id": "87:2",
+            "ar": "ٱلَّذِى خَلَقَ فَسَوَّىٰ"
+          }
+        ],
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; Kur’an Yolu birincil tefsiri henüz doğrulanmadı."
+      },
+      {
+        "from": "1:3",
+        "to": "85:14",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "İlahî rahmet ile bağışlayıcılık ve sevgi sıfatları farklı nitelemelerdir.",
+        "contribution": "Benzer merhamet alanında ayrı yüklemleri koruyan karşılaştırma.",
+        "difference": "Rahmân/Rahîm ile Gafûr/Vedûd aynı isimler değil; Burûc bağlamında azap ve bağışlama anılır.",
+        "scope": "Bir sıfattan diğerinin tam tanımı veya koşulsuz bağışlanma çıkarılmaz.",
+        "contextVerseIds": [
+          "85:15",
+          "85:16"
+        ],
+        "contextArabic": [
+          {
+            "id": "85:15",
+            "ar": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ"
+          },
+          {
+            "id": "85:16",
+            "ar": "فَعَّالٌ لِّمَا يُرِيدُ"
+          }
+        ],
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; Kur’an Yolu birincil tefsiri henüz doğrulanmadı."
+      },
+      {
+        "from": "1:4",
+        "to": "82:17",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ"
+        ],
+        "proposal": "analytical_candidate_provisional",
+        "bridge": "Aynı hesap günü hakkında sahiplik bildirimi ve soru farklı yapılardır.",
+        "contribution": "Sorunun 82:19'da cevaplandığını gösteren pasaj bağlantısı için aday.",
+        "difference": "Fâtiha sıfat bildirimi; İnfitâr muhataba yöneltilen retorik soru, kendi başına hüküm bildirmez.",
+        "scope": "Açıklayıcı hüküm 82:19'dadır; 82:17 sorusunu yeni anlam açıklaması olarak ekleme.",
+        "contextVerseIds": [
+          "82:18",
+          "82:19"
+        ],
+        "contextArabic": [
+          {
+            "id": "82:18",
+            "ar": "ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ"
+          },
+          {
+            "id": "82:19",
+            "ar": "يَوْمَ لَا تَمْلِكُ نَفْسٌ لِّنَفْسٍ شَيْـًٔا وَٱلْأَمْرُ يَوْمَئِذٍ لِّلَّهِ"
+          }
+        ],
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; Kur’an Yolu birincil tefsiri henüz doğrulanmadı."
+      },
+      {
+        "from": "1:1",
+        "to": "19:93",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "إِن كُلُّ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ إِلَّآ ءَاتِى ٱلرَّحْمَٰنِ عَبْدًا"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Rahmân ortak adı tek başına besmele ile kullar olarak geliş bildirimi arasında özgül yargı köprüsü kurmaz.",
+        "contribution": "Mevcut önerilen anlam bağı reddedilmeye aday; yalnız ortak gönderge tespit edilir.",
+        "difference": "Başlangıç ifadesi ve istisna yapısıyla evrensel kulluk bildirimi.",
+        "scope": "Meryem 88–95 çocuk isnadı reddi ve kıyamette tek başına geliş bağlamı; Rahmân ortaklığı bu iki söz edimini eşitlemez.",
+        "contextVerseIds": [
+          "19:91",
+          "19:92",
+          "19:94",
+          "19:95"
+        ],
+        "contextArabic": [
+          {
+            "id": "19:91",
+            "ar": "أَن دَعَوْا۟ لِلرَّحْمَٰنِ وَلَدًا"
+          },
+          {
+            "id": "19:92",
+            "ar": "وَمَا يَنۢبَغِى لِلرَّحْمَٰنِ أَن يَتَّخِذَ وَلَدًا"
+          },
+          {
+            "id": "19:94",
+            "ar": "لَّقَدْ أَحْصَىٰهُمْ وَعَدَّهُمْ عَدًّا"
+          },
+          {
+            "id": "19:95",
+            "ar": "وَكُلُّهُمْ ءَاتِيهِ يَوْمَ ٱلْقِيَٰمَةِ فَرْدًا"
+          }
+        ],
+        "pending": "Kanonik uç ve bağımsız ikinci editoryal kontrol; Kur’an Yolu birincil tefsiri henüz doğrulanmadı."
       }
     ],
     "next": "Continue Fatiha priority queue and independent second review; do not start a second prefetch. Reuse 5:16 and 2:133 existing canonical propositions only after family and direction check.",
     "coverage": {
-      "unique_pair_notes": 41,
-      "required_unique_pairs": 18,
-      "required_directional_candidates": 23,
-      "provisional_nonrequired_pairs": 23,
+      "unique_pair_notes": 46,
+      "required_unique_pairs": 19,
+      "required_directional_candidates": 24,
+      "provisional_nonrequired_pairs": 27,
       "final_decisions": 0
     }
   },
@@ -1397,7 +1581,7 @@
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
     "baselineFingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
-    "policy": "Four existing priority candidate IDs promoted in editorial overlay only; three source registry pairs, one internal pair promotes both directions. Historical artifact unchanged; new engine fingerprint required.",
+    "policy": "Five existing priority candidate directions promoted in editorial overlay only; four source registry pairs, one internal pair promotes both directions. Historical artifact unchanged; new engine fingerprint required.",
     "requiredAdditions": [
       {
         "query": "1:1",
@@ -1414,15 +1598,19 @@
       {
         "query": "1:3",
         "target": "1:1"
+      },
+      {
+        "query": "1:1",
+        "target": "59:22"
       }
     ],
-    "effectiveFatihaRequired": 23,
-    "effectiveFatihaPriority": 257,
+    "effectiveFatihaRequired": 24,
+    "effectiveFatihaPriority": 256,
     "remainingDeferred": 589,
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "29_unique_pair_second_provisional_notes_not_independent",
+    "status": "41_unique_pair_second_provisional_notes_not_independent",
     "notes": [
       {
         "pair": [
@@ -1721,15 +1909,139 @@
         "direction": null,
         "decision": "reject_candidate_provisional",
         "review": "Yevmü’d-din zaman kaydı samed hükmünde yok; hesabın egemenliği ile ihtiyaçsızlık aynı yargı değildir. Aynı ilahî gönderge yeterli değil."
+      },
+      {
+        "pair": [
+          "1:4",
+          "22:56"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Yevmeizin göndergesi 22:55'in saat/azap günü bağlamı; Allah'ın insanlar arasında hükmü ve iman/salih amel ile inkâr/yalanlama akıbetleri ayrıdır. Fâtiha 1:4 ile hesap gününün hükümranlığı desteklenebilir; hedefteki ödül/azap, kaynakta tek başına tanımlanmamıştır. Tefsir tam metni bekliyor."
+      },
+      {
+        "pair": [
+          "1:4",
+          "51:12"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "Yevmü’d-din ortak; 51:12 inkârcıların zaman sorusu (51:10–11), 51:13–14 cevap/azap anlatısı. Fâtiha sahiplik bildirimi. Sorunun kendisi günün egemenliğini açıklamaz; ayrı soru-bildirim analizi."
+      },
+      {
+        "pair": [
+          "1:5",
+          "37:169"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "37:168 şartına bağlı, müşriklerin kendileri hakkında aktarılan karşıolgusal iddiası; 37:170 fiilî inkâr. Fâtiha kulluk beyanı ile iddia arasında söz edimi ve tutum farkı, iki grubun kulluk niteliği eşitlenmez.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3955/167-170-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:6",
+          "4:68"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "4:68 tek başına bağımsız vaat değil, 4:66’daki öğüdü yerine getirme varsayımının 67–68 sonuç dizisinin parçasıdır. Fâtiha çoğul talep; hedef koşullu ilahî bildirim. Koşul ve muhatap korunmalı; 66 tefsir başlangıcı okundu, 68 tam metni bekliyor.",
+        "source": "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/559/66-ayet-tefsiri"
+      },
+      {
+        "pair": [
+          "1:5",
+          "53:62"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Fâtiha 1:5'in yalnız kulluk beyanı, 53:62 Allah'a secde ve kulluk emri ile okunabilir. 53:60–61 gaflet eleştirisi. Secde özel fiil, tüm kulluk tanımı değil; yardım isteme ikinci önermesi ile bağ kurulmamalı."
+      },
+      {
+        "pair": [
+          "1:5",
+          "2:21"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "2:21 bütün insanlara yaratıcı Rabbe ibadet buyruğu; takva umudu sonuç/maksat, 2:22 ortak koşmama sınırı. 1:5 dua edenlerin kulluk beyanı. Beyan fiilî itaat kanıtı, takva garantisi veya yardım isteme eşitliği değildir."
+      },
+      {
+        "pair": [
+          "1:5",
+          "2:153"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "1:5'te istiâne Allah'a yönelir; 2:153 iman edenlere sabır ve namazla yardım isteme buyruğu ve sabredenlerle beraberlik bildirimi. Araç ve muhatap sınırlı; tüm yardım türlerini dışlama yok. Önceki tefsir 2:45'e açık atıf yapar, Fâtiha'ya değil."
+      },
+      {
+        "pair": [
+          "1:1",
+          "20:8"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "analytical_candidate_pending_independent_review",
+        "review": "Besmele örtük başlangıç eylemi; 20:8 güzel isimlerin Allah'a ait oluşu ve tevhid bildirimi. 20:5–7 pasajında rahmet, mülk, ilim. İsimlerin tüm tanımlarını 20:8 vermez; yalnız yapı/işlev karşılaştırması."
+      },
+      {
+        "pair": [
+          "1:1",
+          "59:22"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "source_reference_confirmed_semantic_edge_pending",
+        "review": "Bu tur erişilen Haşr 22–24 tefsiri Rahmân/Rahîm açıklaması için Fâtiha 1:1'e açıkça yönlendiriyor. Sicile kaynak yönü 59:22→1:1 kaydedildi; besmele başlangıç ile sıfat bildirimi ayrıdır. Açık atıf, tek başına explained_by anlam kenarı değildir.",
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ha%C5%9Fr-S%C3%BCresi-59/ayet-17/kuran-yolu-meali-5"
+      },
+      {
+        "pair": [
+          "1:3",
+          "59:22"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "Aynı iki sıfat aynı ilahî referent hakkında; reformulation adayı. 59:22'nin diğer tevhid/ilim önermeleri ayrı tutulur. Tefsirin açık referansı 1:1'edir, 1:3 için source_attributed kullanılamaz.",
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ha%C5%9Fr-S%C3%BCresi-59/ayet-17/kuran-yolu-meali-5"
+      },
+      {
+        "pair": [
+          "1:5",
+          "2:133"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "2:133'te Ya‘kub'un sorusu ve oğulların tek ilâha kulluk cevabı, Fâtiha'da dua edenlerin kulluk beyanı. Anlatı taahhüdü örnek olabilir; fiilen yerine getirilmiş hükmü veya yardım isteme özdeşliği yok; 2:134 kişisel sorumluluk sınırı."
+      },
+      {
+        "pair": [
+          "1:6",
+          "5:16"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
+        "review": "5:16 Allah'ın rızasını izleyenler, O'nun izni ve 5:15'teki nur/kitap göndergesiyle hidayet. Bihî yorum farkı korunmalı. Fâtiha talebi ile şartlı bildirim; tek formülle her hidayet durumuna hüküm verilmez."
       }
     ],
     "independentExpertApproved": false
   },
   "testsPreviousRun": {
-    "run": 49287803765,
-    "job": 151647012558,
+    "run": 49363149590,
+    "job": 151915477877,
     "conclusion": "success",
-    "tests": "3/3 source registry and resume preflight unit tests passed; no model inference or full V5 delta test in this run"
+    "tests": "7/7 actual Python tests passed (3 source/resume, 4 draft/ledger) from job logs; no new model inference or V5 build."
   },
   "pendingDraft": {
     "path": "work/hybrid-v6/surah-001/draft-6-45-seed.json",
@@ -1810,7 +2122,7 @@
   ],
   "queueIntegrityLatest": {
     "date": "2026-12-14",
-    "checkedAgainst": "5e1643e291bd4a8e52bb83d3b0b284840d6cb619",
+    "checkedAgainst": "19932c5fd270a587f989c65e0140269ea50eec69",
     "corpusVerses": 6236,
     "discoveryDirectionalCandidates": [
       869,
@@ -1818,10 +2130,10 @@
     ],
     "allCandidateIdsExist": true,
     "noSelfOrDuplicateTargetsPerQuery": true,
-    "firstPassArabicSpansVerified": 82,
+    "firstPassArabicSpansVerified": 92,
     "contextArabicExact": true,
-    "secondPassUniquePairs": 29,
+    "secondPassUniquePairs": 41,
     "finalDecisionCount": 0,
-    "method": "Direct corpus/queue checks in current connector session; not a CI run or independent semantic validation."
+    "method": "Current connector corpus and checkpoint direct checks; not independent semantic validation or CI."
   }
 }
