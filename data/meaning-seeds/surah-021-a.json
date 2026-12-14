@@ -1,0 +1,2965 @@
+{
+  "metadata": {
+    "id": "surah-021-a",
+    "surahId": 21,
+    "range": [
+      1,
+      35
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s021-a-account-revelation-tawhid",
+      "titleTr": "Enbiyâ: hesap, vahiy ve tevhid",
+      "questionTr": "Hesap uyarısı, önceki elçiler, tevhid ve yaratılış işaretleri hangi sınırlarla okunur?",
+      "summaryTr": "Gaflet ve itiraz sözleri, geçmiş topluluklar, yaratılış gayesi ve ilâhî egemenlik; şefaat, ölüm ve imtihan kapsamları ayrı tutulur.",
+      "searchTermsTr": [
+        "hesap",
+        "vahiy",
+        "tevhid",
+        "şefaat",
+        "ölüm",
+        "yaratılış"
+      ],
+      "mainVerseIds": [
+        "21:1",
+        "21:2",
+        "21:3",
+        "21:4",
+        "21:5",
+        "21:6",
+        "21:7",
+        "21:8",
+        "21:9",
+        "21:10",
+        "21:11",
+        "21:12",
+        "21:13",
+        "21:14",
+        "21:15",
+        "21:16",
+        "21:17",
+        "21:18",
+        "21:19",
+        "21:20",
+        "21:21",
+        "21:22",
+        "21:23",
+        "21:24",
+        "21:25",
+        "21:26",
+        "21:27",
+        "21:28",
+        "21:29",
+        "21:30",
+        "21:31",
+        "21:32",
+        "21:33",
+        "21:34",
+        "21:35"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s021-1-account",
+      "verseId": "21:1",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İnsanların hesabının yaklaştığı bildirilir.",
+      "patternAr": "ٱقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ",
+      "predicate": {
+        "id": "s021_1_account",
+        "labelTr": "İnsanların hesabının yaklaştığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hesabın tarihi verilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-1-heedless",
+      "verseId": "21:1",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhatapların gaflet içinde yüz çevirdiği belirtilir.",
+      "patternAr": "وَهُمْ فِى غَفْلَةٍ مُّعْرِضُونَ",
+      "predicate": {
+        "id": "s021_1_heedless",
+        "labelTr": "Muhatapların gaflet içinde yüz çevirdiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnsanların hepsine değişmez bir kişilik niteliği yüklenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-2-play",
+      "verseId": "21:2",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Rablerinden yeni bir hatırlatma geldikçe oyun içinde dinledikleri belirtilir.",
+      "patternAr": "مَا يَأْتِيهِم مِّن ذِكْرٍ مِّن رَّبِّهِم مُّحْدَثٍ إِلَّا ٱسْتَمَعُوهُ وَهُمْ يَلْعَبُونَ",
+      "predicate": {
+        "id": "s021_2_play",
+        "labelTr": "Rablerinden yeni bir hatırlatma geldikçe oyun içinde dinledikleri belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "recurrent_assertion",
+      "conditions": [
+        {
+          "verseId": "21:2",
+          "patternAr": "مَا يَأْتِيهِم مِّن ذِكْرٍ مِّن رَّبِّهِم مُّحْدَثٍ",
+          "labelTr": "Rablerinden yeni bir hatırlatma gelmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:1",
+        "21:3"
+      ],
+      "scopeTr": "Sınırlama bu muhatapların vahye karşı tutumudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-3-distracted",
+      "verseId": "21:3",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Kalplerinin oyalanmakta olduğu belirtilir.",
+      "patternAr": "لَاهِيَةً قُلُوبُهُمْ",
+      "predicate": {
+        "id": "s021_3_distracted",
+        "labelTr": "Kalplerinin oyalanmakta olduğu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:2"
+      ],
+      "scopeTr": "Önceki ayetteki dinleyicilerin hâlidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-3-human-objection",
+      "verseId": "21:3",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Zulmedenlerin gizli konuşmasında peygamberin kendileri gibi insan oluşu itiraz konusu edilir.",
+      "patternAr": "هَلْ هَٰذَآ إِلَّا بَشَرٌ مِّثْلُكُمْ",
+      "predicate": {
+        "id": "s021_3_human_objection",
+        "labelTr": "Zulmedenlerin gizli konuşmasında peygamberin kendileri gibi insan oluşu itiraz konusu edilir."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_objection",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Aktarılan itiraz, insan olmanın peygamberliği dışladığını doğrulamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-3-magic-objection",
+      "verseId": "21:3",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İtiraz edenler muhataplarına görerek büyüye mi gideceklerini sorar.",
+      "patternAr": "أَفَتَأْتُونَ ٱلسِّحْرَ وَأَنتُمْ تُبْصِرُونَ",
+      "predicate": {
+        "id": "s021_3_magic_objection",
+        "labelTr": "İtiraz edenler muhataplarına görerek büyüye mi gideceklerini sorar."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sihir nitelemesi alıntıdır, vahyin niteliği olarak onaylanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-4-knows-speech",
+      "verseId": "21:4",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Peygamber Rabbini gökteki ve yerdeki sözü bilen olarak bildirir.",
+      "patternAr": "رَبِّى يَعْلَمُ ٱلْقَوْلَ فِى ٱلسَّمَآءِ وَٱلْأَرْضِ",
+      "predicate": {
+        "id": "s021_4_knows_speech",
+        "labelTr": "Peygamber Rabbini gökteki ve yerdeki sözü bilen olarak bildirir."
+      },
+      "speaker": {
+        "id": "s021_prophet",
+        "labelTr": "Muhatap peygamber",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:3"
+      ],
+      "scopeTr": "Gizli konuşma bağlamında ilâhî bilgi vurgulanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-4-hearing-knowledge",
+      "verseId": "21:4",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Peygamber Rabbini işiten ve bilen olarak niteler.",
+      "patternAr": "وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "predicate": {
+        "id": "s021_4_hearing_knowledge",
+        "labelTr": "Peygamber Rabbini işiten ve bilen olarak niteler."
+      },
+      "speaker": {
+        "id": "s021_prophet",
+        "labelTr": "Muhatap peygamber",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sıfatların mahiyeti hakkında mekanizma kurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-5-dream-claim",
+      "verseId": "21:5",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İtiraz edenler vahiy hakkında karmakarışık düşler iddiasında bulunur.",
+      "patternAr": "أَضْغَٰثُ أَحْلَٰمٍۭ",
+      "predicate": {
+        "id": "s021_5_dream_claim",
+        "labelTr": "İtiraz edenler vahiy hakkında karmakarışık düşler iddiasında bulunur."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu niteleme onların sözüdür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-5-fabrication-claim",
+      "verseId": "21:5",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İtiraz edenler peygamberin onu uydurduğunu öne sürer.",
+      "patternAr": "بَلِ ٱفْتَرَىٰهُ",
+      "predicate": {
+        "id": "s021_5_fabrication_claim",
+        "labelTr": "İtiraz edenler peygamberin onu uydurduğunu öne sürer."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_accusation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî doğrulama değil aktarılan suçlamadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-5-poet-claim",
+      "verseId": "21:5",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İtiraz edenler peygamberi şair diye niteler.",
+      "patternAr": "بَلْ هُوَ شَاعِرٌ",
+      "predicate": {
+        "id": "s021_5_poet_claim",
+        "labelTr": "İtiraz edenler peygamberi şair diye niteler."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İddianın doğruluğu kabul edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-5-sign-request",
+      "verseId": "21:5",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İtiraz edenler öncekilere gönderilenler gibi bir işaret getirilmesini ister.",
+      "patternAr": "فَلْيَأْتِنَا بِـَٔايَةٍ كَمَآ أُرْسِلَ ٱلْأَوَّلُونَ",
+      "predicate": {
+        "id": "s021_5_sign_request",
+        "labelTr": "İtiraz edenler öncekilere gönderilenler gibi bir işaret getirilmesini ister."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_request",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu talep iman edecekleri garantisini vermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-6-prior-disbelief",
+      "verseId": "21:6",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Daha önce helâk edilen beldelerden hiçbirinin iman etmediği belirtilir.",
+      "patternAr": "مَآ ءَامَنَتْ قَبْلَهُم مِّن قَرْيَةٍ أَهْلَكْنَٰهَآ",
+      "predicate": {
+        "id": "s021_6_prior_disbelief",
+        "labelTr": "Daha önce helâk edilen beldelerden hiçbirinin iman etmediği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kapsam helâk edilen beldelerle sınırlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-6-will-believe",
+      "verseId": "21:6",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Şimdiki muhatapların iman edip etmeyeceği sorgulanır.",
+      "patternAr": "أَفَهُمْ يُؤْمِنُونَ",
+      "predicate": {
+        "id": "s021_6_will_believe",
+        "labelTr": "Şimdiki muhatapların iman edip etmeyeceği sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:5"
+      ],
+      "scopeTr": "Soru önceki örnek bağlamında uyarıdır; her bireyin geleceği kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-7-human-messengers",
+      "verseId": "21:7",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Önceki gönderilenlerin kendilerine vahyedilen kişiler olduğu hasrla bildirilir.",
+      "patternAr": "وَمَآ أَرْسَلْنَا قَبْلَكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ",
+      "predicate": {
+        "id": "s021_7_human_messengers",
+        "labelTr": "Önceki gönderilenlerin kendilerine vahyedilen kişiler olduğu hasrla bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "21:7",
+          "patternAr": "إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ",
+          "labelTr": "Kendilerine vahyedilen kişiler"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki elçiler bağlamı; bütün vahiy biçimleri hakkında sınırsız çıkarım yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-7-ask-knowers",
+      "verseId": "21:7",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Bilmiyorlarsa zikir ehline sormaları istenir.",
+      "patternAr": "فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+      "predicate": {
+        "id": "s021_7_ask_knowers",
+        "labelTr": "Bilmiyorlarsa zikir ehline sormaları istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "conditions": [
+        {
+          "verseId": "21:7",
+          "patternAr": "إِن كُنتُمْ لَا تَعْلَمُونَ",
+          "labelTr": "Muhatapların bilmemesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlk bağlam önceki elçiler hakkındaki bilgidir; her otoriteye koşulsuz itaat değildir.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu ilk muhatap bakımından önceki kitapları bilenleri öne çıkarır; uzmanına sormayı dolaylı ders olarak belirtir."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-8-food",
+      "verseId": "21:8",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Elçilerin yemek yemeyen bedenler olarak yaratılmadıkları belirtilir.",
+      "patternAr": "وَمَا جَعَلْنَٰهُمْ جَسَدًا لَّا يَأْكُلُونَ ٱلطَّعَامَ",
+      "predicate": {
+        "id": "s021_8_food",
+        "labelTr": "Elçilerin yemek yemeyen bedenler olarak yaratılmadıkları belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:7"
+      ],
+      "scopeTr": "Olumsuzlama elçilerin beşerî özelliklerini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-8-not-immortal",
+      "verseId": "21:8",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Önceki elçilerin dünyada kalıcı olmadığı belirtilir.",
+      "patternAr": "وَمَا كَانُوا۟ خَٰلِدِينَ",
+      "predicate": {
+        "id": "s021_8_not_immortal",
+        "labelTr": "Önceki elçilerin dünyada kalıcı olmadığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:7"
+      ],
+      "scopeTr": "Dünya hayatındaki ölümlülük bağlamıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_prior_messengers",
+        "labelTr": "Önceki vahiy alan elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-9-promise",
+      "verseId": "21:9",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah elçilere verilen sözün gerçekleştiğini bildirir.",
+      "patternAr": "ثُمَّ صَدَقْنَٰهُمُ ٱلْوَعْدَ",
+      "predicate": {
+        "id": "s021_9_promise",
+        "labelTr": "Allah elçilere verilen sözün gerçekleştiğini bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:7"
+      ],
+      "scopeTr": "Sözün burada anlatılan kurtuluşla ilişkisi korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-9-rescue",
+      "verseId": "21:9",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah elçileri ve dilediği kimseleri kurtardığını bildirir.",
+      "patternAr": "فَأَنجَيْنَٰهُمْ وَمَن نَّشَآءُ",
+      "predicate": {
+        "id": "s021_9_rescue",
+        "labelTr": "Allah elçileri ve dilediği kimseleri kurtardığını bildirir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:7"
+      ],
+      "scopeTr": "Elçiler dışındaki kurtuluş ilâhî dileme kaydıyla sınırlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-9-destruction",
+      "verseId": "21:9",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Aşırı gidenlerin helâk edildiği belirtilir.",
+      "patternAr": "وَأَهْلَكْنَا ٱلْمُسْرِفِينَ",
+      "predicate": {
+        "id": "s021_9_destruction",
+        "labelTr": "Aşırı gidenlerin helâk edildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Geçmiş elçiler anlatımı; güncel afetlere teşhis kuralı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-10-book",
+      "verseId": "21:10",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhataplara kendi zikirlerini içeren bir kitap indirildiği bildirilir.",
+      "patternAr": "لَقَدْ أَنزَلْنَآ إِلَيْكُمْ كِتَٰبًا فِيهِ ذِكْرُكُمْ",
+      "predicate": {
+        "id": "s021_10_book",
+        "labelTr": "Muhataplara kendi zikirlerini içeren bir kitap indirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zikir öğüt, hatırlatma ve şeref yorumlarını taşıyabilir.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu zikir için uyarı, şeref ve hatırlatma anlamlarını aktarır."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-10-reason",
+      "verseId": "21:10",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhataplara akıllarını kullanıp kullanmayacakları sorulur.",
+      "patternAr": "أَفَلَا تَعْقِلُونَ",
+      "predicate": {
+        "id": "s021_10_reason",
+        "labelTr": "Muhataplara akıllarını kullanıp kullanmayacakları sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kitabın indirilmesi bağlamında sorgulama ve uyarıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-11-destroy-town",
+      "verseId": "21:11",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Zulmeden nice beldenin yıkıldığı bildirilir.",
+      "patternAr": "وَكَمْ قَصَمْنَا مِن قَرْيَةٍ كَانَتْ ظَالِمَةً",
+      "predicate": {
+        "id": "s021_11_destroy_town",
+        "labelTr": "Zulmeden nice beldenin yıkıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Niteleme bu tarihî örneklere aittir; her afetin nedeni belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-11-new-people",
+      "verseId": "21:11",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Onlardan sonra başka topluluklar meydana getirildiği bildirilir.",
+      "patternAr": "وَأَنشَأْنَا بَعْدَهَا قَوْمًا ءَاخَرِينَ",
+      "predicate": {
+        "id": "s021_11_new_people",
+        "labelTr": "Onlardan sonra başka topluluklar meydana getirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zaman sırası sonraki insanların her bakımdan üstün olduğunu göstermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-12-flight",
+      "verseId": "21:12",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Azabı hissedince beldeden kaçmaya başladıkları anlatılır.",
+      "patternAr": "فَلَمَّآ أَحَسُّوا۟ بَأْسَنَآ إِذَا هُم مِّنْهَا يَرْكُضُونَ",
+      "predicate": {
+        "id": "s021_12_flight",
+        "labelTr": "Azabı hissedince beldeden kaçmaya başladıkları anlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_narrative_assertion",
+      "conditions": [
+        {
+          "verseId": "21:12",
+          "patternAr": "فَلَمَّآ أَحَسُّوا۟ بَأْسَنَآ",
+          "labelTr": "Azabı hissetmeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:11"
+      ],
+      "scopeTr": "Tarihî sahne; afet anındaki kaçışın genel ahlâkî hükmü değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_wrongdoing_people",
+        "labelTr": "Geçmişteki zulmeden topluluk",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-13-dont-flee",
+      "verseId": "21:13",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Kaçmamaları söylenir.",
+      "patternAr": "لَا تَرْكُضُوا۟",
+      "predicate": {
+        "id": "s021_13_dont_flee",
+        "labelTr": "Kaçmamaları söylenir."
+      },
+      "speaker": {
+        "id": "s021_13_unresolved_speaker",
+        "labelTr": "Söyleyen ayette adlandırılmamış",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "reported_prohibition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:12"
+      ],
+      "scopeTr": "Sahneye ait aktarılmış hitap; söyleyen açıkça adlandırılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-13-return-luxury",
+      "verseId": "21:13",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Refahlarına ve evlerine dönmeleri, sorgulanma ihtarıyla birlikte söylenir.",
+      "patternAr": "وَٱرْجِعُوٓا۟ إِلَىٰ مَآ أُتْرِفْتُمْ فِيهِ وَمَسَٰكِنِكُمْ لَعَلَّكُمْ تُسْـَٔلُونَ",
+      "predicate": {
+        "id": "s021_13_return_luxury",
+        "labelTr": "Refahlarına ve evlerine dönmeleri, sorgulanma ihtarıyla birlikte söylenir."
+      },
+      "speaker": {
+        "id": "s021_13_unresolved_speaker",
+        "labelTr": "Söyleyen ayette adlandırılmamış",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "21:13",
+          "patternAr": "لَعَلَّكُمْ تُسْـَٔلُونَ",
+          "labelTr": "Sorgulanmaya ilişkin ihtar"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:12"
+      ],
+      "scopeTr": "Uyarıcı sahne, zenginliği korumak için genel emir değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-14-admission",
+      "verseId": "21:14",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Kaçanlar kendilerine yazık olduğunu ve zulmettiklerini itiraf eder.",
+      "patternAr": "قَالُوا۟ يَٰوَيْلَنَآ إِنَّا كُنَّا ظَٰلِمِينَ",
+      "predicate": {
+        "id": "s021_14_admission",
+        "labelTr": "Kaçanlar kendilerine yazık olduğunu ve zulmettiklerini itiraf eder."
+      },
+      "speaker": {
+        "id": "s021_wrongdoing_people",
+        "labelTr": "Geçmişteki zulmeden topluluk",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_admission",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:11",
+        "21:12"
+      ],
+      "scopeTr": "İtiraf kurtuluşun gerçekleştiği anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-15-lament-end",
+      "verseId": "21:15",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Feryatlarının biçilmiş ekin ve sönmüş ateş benzetmesiyle anlatılan sona dek sürdüğü bildirilir.",
+      "patternAr": "فَمَا زَالَت تِّلْكَ دَعْوَىٰهُمْ حَتَّىٰ جَعَلْنَٰهُمْ حَصِيدًا خَٰمِدِينَ",
+      "predicate": {
+        "id": "s021_15_lament_end",
+        "labelTr": "Feryatlarının biçilmiş ekin ve sönmüş ateş benzetmesiyle anlatılan sona dek sürdüğü bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "restriction_until_condition",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:14"
+      ],
+      "scopeTr": "Benzetme tarihî yıkım sahnesine aittir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-16-not-play",
+      "verseId": "21:16",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Gök, yer ve aralarındakilerin oyun için yaratılmadığı bildirilir.",
+      "patternAr": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَٰعِبِينَ",
+      "predicate": {
+        "id": "s021_16_not_play",
+        "labelTr": "Gök, yer ve aralarındakilerin oyun için yaratılmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yaratılışın gayesizliği reddedilir; tüm hikmetler sayılmış değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-17-hypothetical-play",
+      "verseId": "21:17",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Eğlence edinme faraziyesi kendi katından edinme karşılığıyla dile getirilir.",
+      "patternAr": "لَوْ أَرَدْنَآ أَن نَّتَّخِذَ لَهْوًا لَّٱتَّخَذْنَٰهُ مِن لَّدُنَّآ إِن كُنَّا فَٰعِلِينَ",
+      "predicate": {
+        "id": "s021_17_hypothetical_play",
+        "labelTr": "Eğlence edinme faraziyesi kendi katından edinme karşılığıyla dile getirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "counterfactual_argument",
+      "conditions": [
+        {
+          "verseId": "21:17",
+          "patternAr": "لَوْ أَرَدْنَآ أَن نَّتَّخِذَ لَهْوًا",
+          "labelTr": "Eğlence edinme varsayımı"
+        },
+        {
+          "verseId": "21:17",
+          "patternAr": "إِن كُنَّا فَٰعِلِينَ",
+          "labelTr": "Son ifadenin olumsuzluk veya varsayım bağlamı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "21:17",
+          "patternAr": "لَّٱتَّخَذْنَٰهُ مِن لَّدُنَّآ",
+          "labelTr": "Kendi katından edinme farazî karşılığı"
+        }
+      ],
+      "contextVerseIds": [],
+      "scopeTr": "Farazî anlatım gerçekleşmiş ilâhî eylem değildir; son ifadenin dilsel yorumları açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-18-truth-over-false",
+      "verseId": "21:18",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Hakkın bâtıla üstün gelmesi, onu ortadan kaldıran güçlü bir tasvirle bildirilir.",
+      "patternAr": "بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَٰطِلِ فَيَدْمَغُهُۥ فَإِذَا هُوَ زَاهِقٌ",
+      "predicate": {
+        "id": "s021_18_truth_over_false",
+        "labelTr": "Hakkın bâtıla üstün gelmesi, onu ortadan kaldıran güçlü bir tasvirle bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "metaphorical_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "21:18",
+          "patternAr": "فَيَدْمَغُهُۥ فَإِذَا هُوَ زَاهِقٌ",
+          "labelTr": "Bâtılın ortadan kalkması"
+        }
+      ],
+      "contextVerseIds": [],
+      "scopeTr": "Bu mecaz insanlara fiziksel şiddet emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-18-woe-description",
+      "verseId": "21:18",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhataplara yakıştırdıkları nitelikler nedeniyle uyarı yöneltilir.",
+      "patternAr": "وَلَكُمُ ٱلْوَيْلُ مِمَّا تَصِفُونَ",
+      "predicate": {
+        "id": "s021_18_woe_description",
+        "labelTr": "Muhataplara yakıştırdıkları nitelikler nedeniyle uyarı yöneltilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Nitelemelerin bağlamı ilâhî sıfatlar hakkındaki iddialardır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-19-ownership",
+      "verseId": "21:19",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Göklerde ve yerde bulunanların Allah'a ait olduğu bildirilir.",
+      "patternAr": "وَلَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+      "predicate": {
+        "id": "s021_19_ownership",
+        "labelTr": "Göklerde ve yerde bulunanların Allah'a ait olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî egemenlik insan mülkiyetiyle özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-19-no-arrogance",
+      "verseId": "21:19",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah katındakilerin O'na kulluk etmekten büyüklenmediği bildirilir.",
+      "patternAr": "وَمَنْ عِندَهُۥ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ",
+      "predicate": {
+        "id": "s021_19_no_arrogance",
+        "labelTr": "Allah katındakilerin O'na kulluk etmekten büyüklenmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Katındakiler ifadesinin gönderimi bağlamla çözülür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-19-no-weariness",
+      "verseId": "21:19",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah katındakilerin yorulup usanmadıkları bildirilir.",
+      "patternAr": "وَلَا يَسْتَحْسِرُونَ",
+      "predicate": {
+        "id": "s021_19_no_weariness",
+        "labelTr": "Allah katındakilerin yorulup usanmadıkları bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:20"
+      ],
+      "scopeTr": "Bu özellik bütün insanlara zorunlu ibadet ölçütü yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-20-unceasing-praise",
+      "verseId": "21:20",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah katındakilerin gece gündüz gevşemeden tesbih ettiği bildirilir.",
+      "patternAr": "يُسَبِّحُونَ ٱلَّيْلَ وَٱلنَّهَارَ لَا يَفْتُرُونَ",
+      "predicate": {
+        "id": "s021_20_unceasing_praise",
+        "labelTr": "Allah katındakilerin gece gündüz gevşemeden tesbih ettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:19"
+      ],
+      "scopeTr": "Önceki ayetin öznesi korunur; insanlar için kesintisiz ibadet emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-21-resurrection-question",
+      "verseId": "21:21",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Yerden edindikleri ilâhların diriltip diriltemeyeceği sorgulanır.",
+      "patternAr": "أَمِ ٱتَّخَذُوٓا۟ ءَالِهَةً مِّنَ ٱلْأَرْضِ هُمْ يُنشِرُونَ",
+      "predicate": {
+        "id": "s021_21_resurrection_question",
+        "labelTr": "Yerden edindikleri ilâhların diriltip diriltemeyeceği sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_argument",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru bu ilâhların diriltme gücünü doğrulamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-22-exaltation",
+      "verseId": "21:22",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Arşın Rabbi Allah, yakıştırılan niteliklerden tenzih edilir.",
+      "patternAr": "فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ",
+      "predicate": {
+        "id": "s021_22_exaltation",
+        "labelTr": "Arşın Rabbi Allah, yakıştırılan niteliklerden tenzih edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tenzih, önceki farazî çok ilâhlılık delilinden sonra gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-23-not-questioned",
+      "verseId": "21:23",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah'ın yaptıklarından sorgulanmadığı bildirilir.",
+      "patternAr": "لَا يُسْـَٔلُ عَمَّا يَفْعَلُ",
+      "predicate": {
+        "id": "s021_23_not_questioned",
+        "labelTr": "Allah'ın yaptıklarından sorgulanmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İlâhî egemenlik bağlamı insan yöneticisine dokunulmazlık vermez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-23-questioned",
+      "verseId": "21:23",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Diğerlerinin sorgulanacağı bildirilir.",
+      "patternAr": "وَهُمْ يُسْـَٔلُونَ",
+      "predicate": {
+        "id": "s021_23_questioned",
+        "labelTr": "Diğerlerinin sorgulanacağı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:19",
+        "21:22"
+      ],
+      "scopeTr": "Zamir yaratılmış muhataplar bağlamında okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-24-other-gods",
+      "verseId": "21:24",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah dışında ilâh edinmeleri sorgulanır.",
+      "patternAr": "أَمِ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ ءَالِهَةً",
+      "predicate": {
+        "id": "s021_24_other_gods",
+        "labelTr": "Allah dışında ilâh edinmeleri sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Soru bu edinilenlerin gerçek ilâh olduğunu onaylamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-24-proof",
+      "verseId": "21:24",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Peygambere ilâh edinenlerden kesin kanıt istemesi emredilir.",
+      "patternAr": "قُلْ هَاتُوا۟ بُرْهَٰنَكُمْ",
+      "predicate": {
+        "id": "s021_24_proof",
+        "labelTr": "Peygambere ilâh edinenlerden kesin kanıt istemesi emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "mediated_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:25"
+      ],
+      "scopeTr": "İstenen kanıt şirk iddiası bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-24-reminder-both",
+      "verseId": "21:24",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Peygamberin söylemesi istenen sözde kendisiyle olanların ve öncekilerin zikri gösterilir.",
+      "patternAr": "هَٰذَا ذِكْرُ مَن مَّعِىَ وَذِكْرُ مَن قَبْلِى",
+      "predicate": {
+        "id": "s021_24_reminder_both",
+        "labelTr": "Peygamberin söylemesi istenen sözde kendisiyle olanların ve öncekilerin zikri gösterilir."
+      },
+      "speaker": {
+        "id": "s021_prophet",
+        "labelTr": "Muhatap peygamber",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "commanded_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zikrin kitaplar veya ortak mesaj bakımından yorumu açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-24-not-knowing",
+      "verseId": "21:24",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhatapların çoğunun hakkı bilmeyip yüz çevirdiği bildirilir.",
+      "patternAr": "بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ ٱلْحَقَّ فَهُم مُّعْرِضُونَ",
+      "predicate": {
+        "id": "s021_24_not_knowing",
+        "labelTr": "Muhatapların çoğunun hakkı bilmeyip yüz çevirdiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "21:24",
+          "patternAr": "فَهُم مُّعْرِضُونَ",
+          "labelTr": "Yüz çevirme tutumu"
+        }
+      ],
+      "contextVerseIds": [],
+      "scopeTr": "Çoğunluk kaydı korunur; bütün muhataplara veya her bilgisize genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-25-one-god",
+      "verseId": "21:25",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid",
+        "nar-tawhid"
+      ],
+      "statementTr": "Önceki her elçiye Allah'tan başka ilâh olmadığı vahyedildiği bildirilir.",
+      "patternAr": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِىٓ إِلَيْهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠",
+      "predicate": {
+        "id": "s021_25_one_god",
+        "labelTr": "Önceki her elçiye Allah'tan başka ilâh olmadığı vahyedildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "21:25",
+          "patternAr": "إِلَّا نُوحِىٓ إِلَيْهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠",
+          "labelTr": "Tek ilâh bildiriminin vahyedilmesi"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ortak tevhid mesajı, bütün tarihî dinî uygulamaların aynı olduğu anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-25-worship-me",
+      "verseId": "21:25",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Vahyin içeriğinde yalnız Allah'a kulluk emredilir.",
+      "patternAr": "فَٱعْبُدُونِ",
+      "predicate": {
+        "id": "s021_25_worship_me",
+        "labelTr": "Vahyin içeriğinde yalnız Allah'a kulluk emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:24"
+      ],
+      "scopeTr": "Önceki elçilere vahyedilen tevhid cümlesinin devamıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_prior_messengers",
+        "labelTr": "Önceki vahiy alan elçiler",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-26-child-claim",
+      "verseId": "21:26",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Bir grubun Rahmân'ın çocuk edindiği iddiası aktarılır.",
+      "patternAr": "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَٰنُ وَلَدًا",
+      "predicate": {
+        "id": "s021_26_child_claim",
+        "labelTr": "Bir grubun Rahmân'ın çocuk edindiği iddiası aktarılır."
+      },
+      "speaker": {
+        "id": "s021_objectors",
+        "labelTr": "İtiraz edenler",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu iddia sonraki ibarede reddedilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-26-transcendence",
+      "verseId": "21:26",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah bu yakıştırmadan tenzih edilir.",
+      "patternAr": "سُبْحَٰنَهُۥ",
+      "predicate": {
+        "id": "s021_26_transcendence",
+        "labelTr": "Allah bu yakıştırmadan tenzih edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Tenzih önceki alıntıya cevaptır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-26-honored-servants",
+      "verseId": "21:26",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Çocuk diye nitelenenler ikram edilmiş kullar olarak tanımlanır.",
+      "patternAr": "بَلْ عِبَادٌ مُّكْرَمُونَ",
+      "predicate": {
+        "id": "s021_26_honored_servants",
+        "labelTr": "Çocuk diye nitelenenler ikram edilmiş kullar olarak tanımlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kulluk statüsü ilâhlık değildir; gönderge yorumu açık tutulur.",
+      "interpretationNotesTr": [
+        "Kur’an Yolu melekler ve Îsâ hakkındaki yakıştırmaları birlikte anar."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-27-no-precedence",
+      "verseId": "21:27",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İkram edilmiş kulların sözde Allah'ın önüne geçmediği bildirilir.",
+      "patternAr": "لَا يَسْبِقُونَهُۥ بِٱلْقَوْلِ",
+      "predicate": {
+        "id": "s021_27_no_precedence",
+        "labelTr": "İkram edilmiş kulların sözde Allah'ın önüne geçmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:26"
+      ],
+      "scopeTr": "Gönderge önceki ayette tanımlanan kullardır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-27-obey",
+      "verseId": "21:27",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İkram edilmiş kulların Allah'ın emriyle hareket ettikleri bildirilir.",
+      "patternAr": "وَهُم بِأَمْرِهِۦ يَعْمَلُونَ",
+      "predicate": {
+        "id": "s021_27_obey",
+        "labelTr": "İkram edilmiş kulların Allah'ın emriyle hareket ettikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:26"
+      ],
+      "scopeTr": "Bu niteleme onların bağımsız ilâh olmadığını gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-28-knows-servants",
+      "verseId": "21:28",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Allah'ın onların önlerindekini ve arkalarındakini bildiği belirtilir.",
+      "patternAr": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+      "predicate": {
+        "id": "s021_28_knows_servants",
+        "labelTr": "Allah'ın onların önlerindekini ve arkalarındakini bildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:26"
+      ],
+      "scopeTr": "İlâhî bilginin kapsamı belirtilir; zamansal ayrıntı kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-28-intercession",
+      "verseId": "21:28",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid",
+        "s002a-covenant"
+      ],
+      "statementTr": "İkram edilmiş kulların ancak Allah'ın razı olduğu kimseye şefaat edebileceği bildirilir.",
+      "patternAr": "وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ",
+      "predicate": {
+        "id": "s021_28_intercession",
+        "labelTr": "İkram edilmiş kulların ancak Allah'ın razı olduğu kimseye şefaat edebileceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion_with_exception",
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "21:28",
+          "patternAr": "إِلَّا لِمَنِ ٱرْتَضَىٰ",
+          "labelTr": "Allah'ın razı olduğu kimse"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:26",
+        "21:27"
+      ],
+      "scopeTr": "İstisna bağımsız şefaat gücü veya belirli kişinin kurtuluş garantisi değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-28-awe",
+      "verseId": "21:28",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İkram edilmiş kulların Allah'a karşı korku ve sakınma içinde olduğu bildirilir.",
+      "patternAr": "وَهُم مِّنْ خَشْيَتِهِۦ مُشْفِقُونَ",
+      "predicate": {
+        "id": "s021_28_awe",
+        "labelTr": "İkram edilmiş kulların Allah'a karşı korku ve sakınma içinde olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:26"
+      ],
+      "scopeTr": "Bu hâl 26'daki kulluk statüsü bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s021_honored_servants",
+        "labelTr": "İkram edilmiş kullar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-29-hypothetical-divinity",
+      "verseId": "21:29",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Onlardan birinin Allah dışında ilâh olduğunu ileri sürmesi farazî söz olarak aktarılır.",
+      "patternAr": "إِنِّىٓ إِلَٰهٌ مِّن دُونِهِۦ",
+      "predicate": {
+        "id": "s021_29_hypothetical_divinity",
+        "labelTr": "Onlardan birinin Allah dışında ilâh olduğunu ileri sürmesi farazî söz olarak aktarılır."
+      },
+      "speaker": {
+        "id": "s021_29_hypothetical_claimant",
+        "labelTr": "Varsayımsal iddia sahibi",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:26",
+        "21:28"
+      ],
+      "scopeTr": "Gerçekleşmiş bir ilâhlık iddiası veya belirli varlığın suçu değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-29-conditional-hell",
+      "verseId": "21:29",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Onlardan böyle bir iddiada bulunana cehennem karşılığı bildirileceği belirtilir.",
+      "patternAr": "وَمَن يَقُلْ مِنْهُمْ إِنِّىٓ إِلَٰهٌ مِّن دُونِهِۦ فَذَٰلِكَ نَجْزِيهِ جَهَنَّمَ",
+      "predicate": {
+        "id": "s021_29_conditional_hell",
+        "labelTr": "Onlardan böyle bir iddiada bulunana cehennem karşılığı bildirileceği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_consequence",
+      "conditions": [
+        {
+          "verseId": "21:29",
+          "patternAr": "وَمَن يَقُلْ مِنْهُمْ إِنِّىٓ إِلَٰهٌ مِّن دُونِهِۦ",
+          "labelTr": "Onlardan birinin ilâhlık iddia etmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "verseId": "21:29",
+          "patternAr": "فَذَٰلِكَ نَجْزِيهِ جَهَنَّمَ",
+          "labelTr": "Cehennemle karşılık verilmesi"
+        }
+      ],
+      "contextVerseIds": [
+        "21:26"
+      ],
+      "scopeTr": "Yargı varsayımsal iddia şartına bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-29-wrongdoers",
+      "verseId": "21:29",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Zalimlere böyle karşılık verildiği bildirilir.",
+      "patternAr": "كَذَٰلِكَ نَجْزِى ٱلظَّٰلِمِينَ",
+      "predicate": {
+        "id": "s021_29_wrongdoers",
+        "labelTr": "Zalimlere böyle karşılık verildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu bağlam ilâhlık iddiası örneğidir; her zulüm türü için ayrıntılı hüküm çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-30-separation",
+      "verseId": "21:30",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Göklerin ve yerin bitişiklikten ayrılmaya geçişi ilâhî eylem olarak hatırlatılır.",
+      "patternAr": "أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَٰهُمَا",
+      "predicate": {
+        "id": "s021_30_separation",
+        "labelTr": "Göklerin ve yerin bitişiklikten ayrılmaya geçişi ilâhî eylem olarak hatırlatılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:31",
+        "21:32"
+      ],
+      "scopeTr": "Ratk ve fatk ifadeleri tek bir modern kozmoloji modeline kesin eşitlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-30-life-water",
+      "verseId": "21:30",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Her canlı şeyin sudan meydana getirildiği bildirilir.",
+      "patternAr": "وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ",
+      "predicate": {
+        "id": "s021_30_life_water",
+        "labelTr": "Her canlı şeyin sudan meydana getirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Su ile canlılık bağı, bilimsel mekanizmanın tümünü tarif etmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-30-faith-question",
+      "verseId": "21:30",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhataplara hâlâ iman edip etmeyecekleri sorulur.",
+      "patternAr": "أَفَلَا يُؤْمِنُونَ",
+      "predicate": {
+        "id": "s021_30_faith_question",
+        "labelTr": "Muhataplara hâlâ iman edip etmeyecekleri sorulur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yaratılış işaretleri bağlamında uyarıcı sorudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-31-mountains",
+      "verseId": "21:31",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Yeryüzünde insanları sarsmaması için sabit dağların yerleştirildiği bildirilir.",
+      "patternAr": "وَجَعَلْنَا فِى ٱلْأَرْضِ رَوَٰسِىَ أَن تَمِيدَ بِهِمْ",
+      "predicate": {
+        "id": "s021_31_mountains",
+        "labelTr": "Yeryüzünde insanları sarsmaması için sabit dağların yerleştirildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "21:31",
+          "patternAr": "أَن تَمِيدَ بِهِمْ",
+          "labelTr": "Yerin onları sarsmaması bağlamı"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İfade tüm depremlerin engellendiği şeklinde bilimsel iddia yapılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-31-paths",
+      "verseId": "21:31",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "İnsanların yollarını bulabilmeleri için geniş geçitler ve yollar oluşturulduğu bildirilir.",
+      "patternAr": "وَجَعَلْنَا فِيهَا فِجَاجًا سُبُلًا لَّعَلَّهُمْ يَهْتَدُونَ",
+      "predicate": {
+        "id": "s021_31_paths",
+        "labelTr": "İnsanların yollarını bulabilmeleri için geniş geçitler ve yollar oluşturulduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "21:31",
+          "patternAr": "لَّعَلَّهُمْ يَهْتَدُونَ",
+          "labelTr": "Yollarını bulabilmeleri"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yön bulma bağlamı her yorumda soyut hidayetle özdeş değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-32-protected-sky",
+      "verseId": "21:32",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Göğün korunmuş bir tavan olarak yapıldığı bildirilir.",
+      "patternAr": "وَجَعَلْنَا ٱلسَّمَآءَ سَقْفًا مَّحْفُوظًا",
+      "predicate": {
+        "id": "s021_32_protected_sky",
+        "labelTr": "Göğün korunmuş bir tavan olarak yapıldığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Korunmanın fiziksel açıklaması kesinleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-32-ignore-signs",
+      "verseId": "21:32",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhatapların göğün işaretlerinden yüz çevirdiği belirtilir.",
+      "patternAr": "وَهُمْ عَنْ ءَايَٰتِهَا مُعْرِضُونَ",
+      "predicate": {
+        "id": "s021_32_ignore_signs",
+        "labelTr": "Muhatapların göğün işaretlerinden yüz çevirdiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:30"
+      ],
+      "scopeTr": "Göğe ilişkin işaretler önceki yaratılış bağlamında okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-33-create-cycle",
+      "verseId": "21:33",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Geceyi, gündüzü, güneşi ve ayı Allah'ın yarattığı belirtilir.",
+      "patternAr": "وَهُوَ ٱلَّذِى خَلَقَ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ",
+      "predicate": {
+        "id": "s021_33_create_cycle",
+        "labelTr": "Geceyi, gündüzü, güneşi ve ayı Allah'ın yarattığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Yaratma bildirimi gök cisimlerinin tek tek fiziksel tanımı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-33-orbit",
+      "verseId": "21:33",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Her birinin bir felekte yüzdüğü tasvir edilir.",
+      "patternAr": "كُلٌّ فِى فَلَكٍ يَسْبَحُونَ",
+      "predicate": {
+        "id": "s021_33_orbit",
+        "labelTr": "Her birinin bir felekte yüzdüğü tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Gönderge ve yörünge yorumları astronomik modele sabitlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-34-no-human-immortal",
+      "verseId": "21:34",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Peygamberden önce hiçbir insana dünyada ebedîlik verilmediği bildirilir.",
+      "patternAr": "وَمَا جَعَلْنَا لِبَشَرٍ مِّن قَبْلِكَ ٱلْخُلْدَ",
+      "predicate": {
+        "id": "s021_34_no_human_immortal",
+        "labelTr": "Peygamberden önce hiçbir insana dünyada ebedîlik verilmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnsanların dünyadaki hayatı bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s021-34-death-question",
+      "verseId": "21:34",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Peygamber ölürse diğerlerinin ebedî kalıp kalmayacağı sorgulanır.",
+      "patternAr": "أَفَإِي۟ن مِّتَّ فَهُمُ ٱلْخَٰلِدُونَ",
+      "predicate": {
+        "id": "s021_34_death_question",
+        "labelTr": "Peygamber ölürse diğerlerinin ebedî kalıp kalmayacağı sorgulanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_argument",
+      "conditions": [
+        {
+          "verseId": "21:34",
+          "patternAr": "أَفَإِي۟ن مِّتَّ",
+          "labelTr": "Peygamberin ölmesi varsayımı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şartlı soru, onların ebedîliğini reddetme işlevindedir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-35-death",
+      "verseId": "21:35",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid",
+        "s003-judgment"
+      ],
+      "statementTr": "Her nefsin ölümü tadacağı belirtilir.",
+      "patternAr": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ",
+      "predicate": {
+        "id": "s021_35_death",
+        "labelTr": "Her nefsin ölümü tadacağı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ölüm bildirimi ölüm zamanının bilindiği anlamına gelmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s021-35-return",
+      "verseId": "21:35",
+      "familyIds": [
+        "s021-a-account-revelation-tawhid"
+      ],
+      "statementTr": "Muhatapların Allah'a döndürüleceği bildirilir.",
+      "patternAr": "وَإِلَيْنَا تُرْجَعُونَ",
+      "predicate": {
+        "id": "s021_35_return",
+        "labelTr": "Muhatapların Allah'a döndürüleceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "21:34"
+      ],
+      "scopeTr": "Dönüş, hesap ve ölüm bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s021-a-r-1",
+      "from": "s021-1-heedless",
+      "to": "s021-2-play",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Gaflet tasviri yeni hatırlatmanın oyun içinde dinlenmesiyle somutlaşır.",
+      "contributionTr": "Yüz çevirmenin dinleme sırasında da gerçekleşebildiğini gösterir.",
+      "differenceTr": "1 genel tutum, 2 tekrarlanan vahiy karşılaşmasıdır.",
+      "scopeTr": "Her dinleyici bu tutumla nitelenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-2",
+      "from": "s021-2-play",
+      "to": "s021-3-distracted",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Oyun içinde dinleme kalbin oyalanmasıyla birlikte anlatılır.",
+      "contributionTr": "Dış dinleme ile iç yöneliş arasındaki fark görünür.",
+      "differenceTr": "2 eylem, 3 kalbin hâlidir.",
+      "scopeTr": "Kalp hâli hakkında metin dışı teşhis yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-3",
+      "from": "s021-3-human-objection",
+      "to": "s021-7-human-messengers",
+      "type": "contrasted_with",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "İnsan olmayı itiraz yapan söz, önceki elçilerin vahiy alan insanlar olmasıyla karşılanır.",
+      "contributionTr": "Beşerî oluşun vahiy görevini dışlamadığı metinsel cevapla görünür.",
+      "differenceTr": "3 muhalif söz, 7 ilâhî bildirimdir.",
+      "scopeTr": "Bu bağ her insanın elçi olduğu anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-4",
+      "from": "s021-7-human-messengers",
+      "to": "s021-8-food",
+      "type": "specified_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Önceki elçilerin beşerî niteliği yemek yemeyen beden olmadıkları açıklamasıyla ayrıntılanır.",
+      "contributionTr": "Vahiy görevi ve bedensel ihtiyaç ayrımı görünür.",
+      "differenceTr": "7 gönderilme, 8 beden niteliğidir.",
+      "scopeTr": "Vahyin nasıl alındığı hakkında biyolojik mekanizma kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-5",
+      "from": "s021-5-sign-request",
+      "to": "s021-6-prior-disbelief",
+      "type": "contrasted_with",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Öncekiler gibi işaret isteyenlerin talebine karşı helâk edilen önceki beldelerin imansızlığı hatırlatılır.",
+      "contributionTr": "İşaret isteme ile imanın gerçekleşmesi birbirinden ayrılır.",
+      "differenceTr": "5 muhalif talep, 6 tarihî bildirim.",
+      "scopeTr": "Her işaret isteyenin inkâr edeceği sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-6",
+      "from": "s021-5-sign-request",
+      "to": "s021-10-book",
+      "type": "contrasted_with",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "İşaret talebi karşısında kendilerine verilmiş kitap hatırlatılır.",
+      "contributionTr": "Muhatapların talebi ile mevcut vahyin değeri birlikte değerlendirilir.",
+      "differenceTr": "5 talep, 10 ilâhî bağış bildirimi.",
+      "scopeTr": "Her mucize talebi aynı bağlam değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-7",
+      "from": "s021-3-magic-objection",
+      "to": "s021-4-knows-speech",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Gizli sihir ithamının ardından peygamber Rabbin her sözü bildiğini söyler.",
+      "contributionTr": "İtiraz edenlerin konuşması ile peygamberin bilgiye dayalı cevabı ayrılır.",
+      "differenceTr": "3 itham içeren soru, 4 peygamberin bildirimi.",
+      "scopeTr": "İthamın gerçekliği onaylanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-8",
+      "from": "s021-11-destroy-town",
+      "to": "s021-12-flight",
+      "type": "specified_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Zulmeden beldelerin yıkımı, azabı hissedenlerin kaçışıyla anlatısal ayrıntı kazanır.",
+      "contributionTr": "Yıkımın topluluk açısından tecrübesi görünür.",
+      "differenceTr": "11 tarihî özet, 12 sahne.",
+      "scopeTr": "Çağdaş felâketlere aynı neden otomatik atanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-9",
+      "from": "s021-12-flight",
+      "to": "s021-13-dont-flee",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Kaçan topluluğa kaçmaması söylenir.",
+      "contributionTr": "Eylem ile sahne içindeki hitap ayrılır.",
+      "differenceTr": "12 anlatı, 13 nakledilen yasak.",
+      "scopeTr": "Afetten kaçma yasağı olarak genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-10",
+      "from": "s021-14-admission",
+      "to": "s021-15-lament-end",
+      "type": "specified_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Zulüm itirafının ne kadar sürdüğü sonraki tasvirde anlatılır.",
+      "contributionTr": "İtirafın kendiliğinden kurtuluş getirmediği bu sahnede anlaşılır.",
+      "differenceTr": "14 alıntı, 15 anlatıcı bildirimi.",
+      "scopeTr": "Her tövbenin reddedildiği sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-11",
+      "from": "s021-16-not-play",
+      "to": "s021-17-hypothetical-play",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Yaratılışın oyun olmadığı yargısına eğlence edinme faraziyesi eklenir.",
+      "contributionTr": "Gerçek yaratma ile reddedilen beşerî benzetme ayrılır.",
+      "differenceTr": "16 olumsuz gerçek bildirim, 17 varsayım.",
+      "scopeTr": "Varsayım gerçekleşmiş eylem değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-12",
+      "from": "s021-17-hypothetical-play",
+      "to": "s021-18-truth-over-false",
+      "type": "contrasted_with",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Eğlence faraziyesinin yerine hakkın bâtıla üstün gelmesi bildirilir.",
+      "contributionTr": "Olumsuzlanan amaç ile bildirilen hak-bâtıl karşıtlığı ayırt edilir.",
+      "differenceTr": "17 faraziye, 18 tasvirli ilâhî eylem.",
+      "scopeTr": "Tasvir insanlara saldırı emri değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-13",
+      "from": "s021-19-no-weariness",
+      "to": "s021-20-unceasing-praise",
+      "type": "specified_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Allah katındakilerin yorulmaması gece gündüz tesbih etmeleriyle ayrıntılanır.",
+      "contributionTr": "Kullukta sürekliliğin somut tasviri görünür.",
+      "differenceTr": "19 yorgunluk reddi, 20 sürekli eylem.",
+      "scopeTr": "İnsanların biyolojik sınırları inkâr edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-14",
+      "from": "s021-19-ownership",
+      "to": "s021-26-honored-servants",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Göklerde ve yerdekilerin Allah'a ait oluşu, çocuk diye nitelenenlerin kul oluşuyla birlikte okunur.",
+      "contributionTr": "Mülkiyet ve kulluk bildirimleri ilâhlık iddiasından ayrılır.",
+      "differenceTr": "19 genel egemenlik, 26 belirli yakıştırmanın cevabı.",
+      "scopeTr": "Her varlığın aynı ikram derecesi olduğu sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-15",
+      "from": "s021-25-one-god",
+      "to": "nar-21-22-disorder",
+      "type": "supported_by",
+      "familyId": "nar-tawhid",
+      "bridgeTr": "Önceki elçilere vahyedilen tevhid bildirimi, çok ilâhlılık faraziyesinin düzenin bozulmasıyla karşılanmasıyla birlikte okunur.",
+      "contributionTr": "Ortak vahiy içeriği ile ona eşlik eden farklı delillendirme biçimi ayrılır.",
+      "differenceTr": "25 vahiy kapsamı, 22 karşı olgusal delildir.",
+      "scopeTr": "Ayetler biçimsel mantık teoremi veya kozmoloji modeli değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-16",
+      "from": "s021-25-one-god",
+      "to": "nar-20-14-no-other-god",
+      "type": "illustrated_by",
+      "familyId": "nar-tawhid",
+      "bridgeTr": "Önceki elçilere ortak olarak vahyedilen tek ilâh bildirimi Mûsâ'ya yöneltilen hitapta örneklenir.",
+      "contributionTr": "Genel gönderilme bildirimi belirli bir elçiye yönelen vahiy sözüyle okunur.",
+      "differenceTr": "21:25 genel elçi kapsamı, 20:14 Mûsâ bağlamı.",
+      "scopeTr": "İki pasajın bütün emirleri aynılaştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-17",
+      "from": "s021-24-proof",
+      "to": "s021-25-one-god",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Başka ilâh iddiasına delil isteme emri, önceki elçilerin tevhid mesajıyla yan yana okunur.",
+      "contributionTr": "Muhataplardan istenen delil ile bildirilen vahiy içeriği ayrılır.",
+      "differenceTr": "24 delil talebi, 25 vahiy bildirimi.",
+      "scopeTr": "Her bilimsel delillendirme usulü burada tanımlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-18",
+      "from": "s021-26-honored-servants",
+      "to": "s021-27-obey",
+      "type": "specified_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "İkram edilmiş kul statüsü sonraki ayette ilâhî emirle hareket etmeleriyle açıklık kazanır.",
+      "contributionTr": "İkramın bağımsız ilâhlık yetkisi anlamına gelmediği görülür.",
+      "differenceTr": "26 statü, 27 davranış.",
+      "scopeTr": "Her kulun aynı statüde olduğu sonucu çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-19",
+      "from": "s021-27-obey",
+      "to": "s021-28-intercession",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Emirle hareket eden kulların şefaati de Allah'ın rızasıyla sınırlanır.",
+      "contributionTr": "Genel itaat ile belirli şefaat sınırı birlikte görünür.",
+      "differenceTr": "27 eylem ilkesi, 28 istisnalı şefaat bildirimi.",
+      "scopeTr": "Şefaatin bütün şartları tek ayetten çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-20",
+      "from": "s021-28-intercession",
+      "to": "s002a-x20-109-permission",
+      "type": "complemented_by",
+      "familyId": "s002a-covenant",
+      "bridgeTr": "Şefaatin razı olunanla sınırlanması, Tâhâ'daki izin ve sözden razı olma kaydıyla birlikte okunur.",
+      "contributionTr": "Şefaatin bağımsız yetki olmadığı iki farklı ifadede görülür.",
+      "differenceTr": "21:28 şefaat eden kullar ve rıza, 20:109 o günün yararı ve izin.",
+      "scopeTr": "İki ayetin zamir ve rıza göndergeleri kesin özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-21",
+      "from": "s021-26-honored-servants",
+      "to": "s021-29-conditional-hell",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Kul statüsü, onlardan birinin ilâhlık iddia etmesi faraziyesine bildirilen karşılıkla birlikte okunur.",
+      "contributionTr": "İkram ile varsayımsal sapmanın karşılığı birbirine karışmaz.",
+      "differenceTr": "26 mevcut statü, 29 şartlı yaptırım.",
+      "scopeTr": "Belirli bir meleğin böyle bir iddiada bulunduğu söylenemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-22",
+      "from": "s021-30-faith-question",
+      "to": "s021-32-ignore-signs",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Yaratılış işaretleri ardından gelen iman sorusu, göğün işaretlerinden yüz çevirme bildirimiyle birlikte okunur.",
+      "contributionTr": "Delillere karşı muhatap tavrı iki farklı ifade biçiminde belirginleşir.",
+      "differenceTr": "30 uyarıcı soru, 32 tutum bildirimi.",
+      "scopeTr": "Kişilerin iman durumunu bilimsel bilgiyle ölçme kuralı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-23",
+      "from": "s021-8-not-immortal",
+      "to": "s021-34-no-human-immortal",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Önceki elçilerin ölümlülüğü, peygamberden önceki insanlara ebedîlik verilmemesi bildirimiyle birlikte okunur.",
+      "contributionTr": "Elçilerin insan oluşu ve genel beşerî ölümlülük bağlantısı görünür.",
+      "differenceTr": "8 önceki elçiler, 34 daha geniş insan kapsamı.",
+      "scopeTr": "Dünya ötesi hayatın inkârı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-24",
+      "from": "s021-34-no-human-immortal",
+      "to": "s021-35-death",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "İnsana dünya ebedîliği verilmemesi, her nefsin ölümü tadacağı bildirimiyle tamamlanır.",
+      "contributionTr": "Peygamberin ölümü genel ölüm gerçeği içinde okunur.",
+      "differenceTr": "34 geçmiş insan bağlamı, 35 genel nefis bildirimi.",
+      "scopeTr": "Ölümün zamanı veya şekli belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-25",
+      "from": "s021-35-death",
+      "to": "s003-185-death",
+      "type": "reformulated_by",
+      "familyId": "s003-judgment",
+      "bridgeTr": "Her nefsin ölümü tadacağı aynı genel yargıyla Âl-i İmrân'da da ifade edilir.",
+      "contributionTr": "Ölümlülüğün iki farklı hesap ve imtihan bağlamı karşılaştırılabilir.",
+      "differenceTr": "21:35 imtihan ve dönüş, 3:185 tam karşılık ve kurtuluş bağlamı.",
+      "scopeTr": "Pasajların tamamı eş anlamlı sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s021-a-r-26",
+      "from": "s021-1-account",
+      "to": "s021-35-return",
+      "type": "complemented_by",
+      "familyId": "s021-a-account-revelation-tawhid",
+      "bridgeTr": "Hesabın yaklaşması Allah'a döndürülme bildirimiyle birlikte okunur.",
+      "contributionTr": "Sûrenin başındaki uyarı, imtihan ve dönüş çerçevesine yerleşir.",
+      "differenceTr": "1 hesabın yaklaşması, 35 dönüş bildirimi.",
+      "scopeTr": "Hesabın tarihini hesaplatmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "21:3",
+      "toVerse": "21:7",
+      "reasonTr": "Muhalifin insan oluşunu itiraz konusu etmesi, peygamberlerin beşer oluşunun vahyi geçersiz kıldığına kanıt değildir."
+    },
+    {
+      "fromVerse": "21:17",
+      "toVerse": "21:22",
+      "reasonTr": "İki varsayımsal şart gerçekleşmiş ilâhî olay veya çok ilâh bulunduğu iddiasına dönüştürülemez."
+    },
+    {
+      "fromVerse": "21:19",
+      "toVerse": "21:35",
+      "reasonTr": "İkram edilmiş kulların yorulmaması insanın ölümlülüğünü veya fiziksel sınırlarını ortadan kaldırmaz."
+    },
+    {
+      "fromVerse": "21:30",
+      "toVerse": "21:33",
+      "reasonTr": "Yaratılış tasvirlerinin ortaklığı tek bir çağdaş bilimsel modelin kesin olarak öğretildiğini göstermez."
+    }
+  ]
+}
