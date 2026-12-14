@@ -19,21 +19,255 @@
   "completed": {
     "surahs": 0,
     "pages": 0,
-    "verses_scanned": 0,
-    "comparisons": 0,
-    "candidates": 0,
+    "verses_scanned": 7,
+    "comparisons": 43645,
+    "candidates": 869,
     "reviewed": 0,
     "accepted": 0,
     "rejected": 0,
-    "pending": 0
+    "pending": 869
   },
-  "status": "retry_after_null_role_fix",
-  "source_access": [],
-  "tests": "new regression tests and existing graph checks scheduled by this workflow change, not yet verified",
+  "status": "review_in_progress",
+  "source_access": [
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "status": "indexed_text_read",
+      "verses": [
+        "1:1"
+      ],
+      "note": "Örtük eylem ve besmele sayımına ilişkin farklı görüşler."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/F%C3%A2tiha-S%C3%BBresi-1/ayet-1/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_text_read_live_shell_only",
+      "verses": [
+        "1:3",
+        "1:4",
+        "1:5",
+        "1:6",
+        "1:7"
+      ],
+      "note": "İsimler, mâlik/melik, kulluk ve yardım, hidayet duası bağlamı. İndekslenmiş metin; canlı portal metni doğrulanamadı."
+    }
+  ],
+  "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested.",
   "limitations": [
-    "No candidate artifact from initial run.",
-    "No accepted or rejected editorial decisions yet.",
-    "Cross-run GitHub embedding cache not enabled until quota can be verified; local cache capped at 128 MiB.",
-    "Independent labels, proposition retrieval and fresh tafsir references still pending."
-  ]
+    "No independent labels, H04–H06 open; H01–H03 partial (no full resume replay, fresh source/proposition channels).",
+    "All 869 directed candidates remain pending final decisions; 8 provisional pair notes, no graph delta.",
+    "Artifact raw rank/score data expires 2026-12-17; compact all target IDs preserved here, not full scores.",
+    "Cross-run cache not enabled; quota not verified. Live Sites unchanged."
+  ],
+  "discovery": {
+    "run": 49245632427,
+    "job": 151502700503,
+    "head": "7adf44d0dbf1b6af257d92aa2ea89c1d1c6e5ad2",
+    "artifact": 16734461395,
+    "artifactSha256": "21e39218997a741467df066a99012ef483cc64482af2126ee1c0c2c8fd3e3230",
+    "fingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
+    "artifactVerified": "downloaded, sha256 matched, seven JSON files parsed",
+    "expiry": "2026-12-17T09:11:56Z",
+    "queueCounts": {
+      "required": 19,
+      "priority": 261,
+      "deferred": 589
+    },
+    "uniquePairs": 863,
+    "knownGraphDirectional": 19,
+    "knownHitsByEqualK": {
+      "20": [
+        2,
+        4,
+        5
+      ],
+      "50": [
+        5,
+        7,
+        6
+      ],
+      "100": [
+        9,
+        10,
+        8
+      ],
+      "200": [
+        9,
+        12,
+        12
+      ]
+    },
+    "metricColumns": [
+      "lexical",
+      "dense",
+      "hybrid"
+    ],
+    "metricsCaveat": "current graph has 19 directional positives; not same frozen 17 baseline and not independent accuracy",
+    "embeddingRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "rerankerRevision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  },
+  "candidateQueue": {
+    "format": "space-separated target IDs in artifact cross-encoder rank order within each queue; all are candidates; not raw score matrix",
+    "queries": [
+      {
+        "query": "1:1",
+        "required": "27:30",
+        "priority": "1:3 55:1 37:182 87:1 1:2 2:163 45:36 59:22 20:8 56:74 69:52 56:96 36:58 96:1 112:2 26:217 55:78 19:91 26:9 26:68 26:104 26:122 26:140 26:159 26:175 26:191 44:42 41:2 21:112 19:93 36:5 20:5 41:32 44:6 19:88 43:36",
+        "deferred": "49:8 30:5 76:25 23:118 3:74 48:3 32:6 11:41 14:39 37:110 15:49 52:28 37:104 2:192 17:110 78:37 21:86 31:3 4:96 93:11 114:3 56:77 36:44 3:31 37:4 3:34 67:29 20:109 19:2 12:98 25:59 19:78 7:1 10:86 19:87 21:26 19:96 39:53 26:5 19:85 21:36 74:1 56:12 38:9 43:81 37:109 36:15 36:11 78:38 43:45 19:44 43:20 50:1 67:19 25:60 19:18 110:1 43:17 19:45 25:63 37:166 36:23 67:20 19:26 69:47 2:226 19:69 36:52 20:90 13:30 19:92 52:4 20:33 107:7 67:3 43:19"
+      },
+      {
+        "query": "1:2",
+        "required": "6:45 1:3 6:1 6:3",
+        "priority": "37:182 40:65 45:36 10:10 40:64 38:87 81:27 81:29 7:121 26:47 7:54 87:1 1:1 6:162 26:109 26:127 26:145 26:164 26:180 39:75 10:37 39:66 3:33 112:2 15:86 56:80 69:43 34:1 83:6 30:18 32:2 26:77 27:93 26:98 26:192",
+        "deferred": "27:8 20:8 2:131 57:1 68:52 49:8 31:26 55:17 61:1 59:1 15:98 28:30 18:44 29:6 22:64 37:5 37:87 27:26 35:1 23:28 3:108 26:23 43:85 26:9 26:68 26:104 26:122 26:140 26:159 26:175 26:191 28:70 67:26 110:3 27:59 26:16 38:66 55:78 64:1 7:140 43:82 14:39 44:32 7:104 36:58 40:66 43:46 53:49 7:61 7:67 21:107 44:6 31:25 35:34 41:9 23:86 18:1 15:70 6:102 35:15 11:123 19:65 23:118 37:79 5:28 52:48 29:63 2:157 39:29 42:10 16:75 19:2 43:35 17:20 50:33 18:4"
+      },
+      {
+        "query": "1:3",
+        "required": "1:2 1:4",
+        "priority": "1:1 55:1 2:163 85:14 59:22 112:2 41:32 45:36 37:182 36:58 42:19 85:20 44:42 30:5 23:118 19:93 26:220 38:66 3:74 41:2 31:3 2:192 19:91 27:77 45:37 26:68 26:104 26:122 26:140 26:159 26:175 26:191 26:9 27:30 36:5 20:5 78:37",
+        "deferred": "62:4 21:112 57:1 26:217 34:2 92:21 3:129 81:21 36:44 32:6 21:75 4:96 48:14 49:8 44:6 52:28 25:6 89:14 4:158 12:98 15:49 17:87 3:6 3:34 56:77 64:18 19:96 19:2 19:88 46:2 20:109 3:132 67:29 42:28 3:31 19:87 38:9 21:26 25:59 67:19 56:80 19:78 2:157 19:18 2:209 19:44 19:92 26:5 43:81 43:17 76:31 19:85 36:11 2:37 43:20 36:15 43:36 25:60 2:226 25:63 78:38 19:45 20:90 67:20 5:38 19:69 43:45 36:52 19:26 56:89 67:3"
+      },
+      {
+        "query": "1:4",
+        "required": "1:3 82:19",
+        "priority": "22:56 51:12 75:12 70:26 56:56 114:2 75:30 82:17 112:2 82:18 24:42 82:15 22:69 85:2 57:5 83:5 45:27 1:2 3:189 51:6 57:2 5:120 100:11 25:26 26:48 7:122 55:17 83:6 37:20 15:35 26:82 38:78 77:13 83:11 74:46 90:14 78:17",
+        "deferred": "6:18 99:4 32:25 75:6 69:17 1:1 6:73 40:16 43:85 40:65 75:13 38:81 67:1 109:6 107:1 6:16 74:9 19:15 102:8 3:114 23:16 89:14 14:41 25:47 16:52 3:26 56:50 52:9 44:40 9:33 40:15 24:24 77:14 26:135 2:212 48:28 76:11 64:9 25:62 38:53 26:189 2:202 74:55 40:17 69:18 20:100 78:39 40:32 7:8 26:192 10:31 95:7 27:87 42:13 30:43 22:17 11:26 26:87 40:14 24:44 82:9 19:33 27:89 11:104 6:131 5:36 39:13 6:15 38:16 43:77 30:30 9:36 40:27 39:11 6:96 57:6 6:134 75:1 29:65 26:88 20:101 27:83 76:10 39:2 84:8 11:66 47:18 50:42 23:113 50:20 78:27 69:15 43:66"
+      },
+      {
+        "query": "1:5",
+        "required": "1:6 11:123",
+        "priority": "53:62 37:169 2:21 71:3 2:153 92:13 54:35 92:12 36:22 37:95 15:99 15:40 3:58 43:41 47:7 7:128 7:70 46:31 22:77 88:25 19:64 14:12 11:2 2:133 2:139 37:166 39:3 21:92 78:13 26:71 39:66 2:128 39:14 36:44 48:3 43:64 60:5 43:59 2:45 72:20 39:2 25:56 21:107",
+        "deferred": "44:5 2:172 29:60 35:15 80:32 79:33 78:15 16:114 68:32 6:102 10:104 51:12 34:24 15:23 50:43 3:64 3:51 2:5 20:14 2:252 2:138 16:53 25:74 20:132 75:17 37:16 27:31 3:147 3:150 60:1 18:44 14:35 8:62 22:67 76:23 2:286 43:45 19:48 40:51 11:62 11:61 6:41 7:89 109:3 109:5 52:48 19:40 21:88 37:75 7:126 3:8 4:131 13:40 26:113 15:95 3:160 17:87 21:112 51:56 21:73 34:40 3:126 26:186 88:21 9:52 21:83 17:31 11:50 11:104 29:56 38:30 109:2 15:8 6:42 9:45 2:120 34:18 52:28 56:22 69:12 75:6 7:197 16:127 76:9 17:85 2:32 45:29 39:9 12:5 4:62 2:193 71:24 69:37"
+      },
+      {
+        "query": "1:6",
+        "required": "3:51 6:153 1:7 1:5 2:2",
+        "priority": "37:118 4:68 36:61 16:121 10:25 36:4 19:36 15:41 43:64 26:84 5:16 48:2 6:161 78:13 80:20 24:46 3:101 40:38 4:175 42:52 23:73 2:142 26:182 43:43 38:22 81:28 6:87 74:47 6:126 92:12 7:16 36:66",
+        "deferred": "2:213 67:22 6:39 16:9 29:35 19:43 22:24 26:83 20:28 11:56 46:30 90:10 22:67 48:1 69:45 43:61 44:5 15:76 20:26 56:91 28:22 3:8 17:80 26:97 17:35 15:24 43:10 47:17 10:89 56:63 75:12 2:53 38:40 76:3 37:72 6:55 7:199 20:35 40:29 71:20 3:4 69:12 87:8 74:36 17:84 70:7 6:71 20:135 38:47 77:39 79:20 43:42 21:73 43:49 26:17 23:74 2:185 20:50 31:5 37:23 93:7 72:16 87:3 26:78 37:28 44:36 37:99 23:95 72:14 20:34 12:12 41:17 26:91 46:22 26:154 27:24 6:77 96:11 15:64 15:7 30:34 43:48 107:6 7:106 68:23"
+      },
+      {
+        "query": "1:7",
+        "required": "1:6 4:69 6:153",
+        "priority": "84:25 41:8 95:6 23:74 27:70 30:57 39:61 10:96 2:277 3:57 40:58 42:6 23:6 70:30 10:62 30:45 2:86 25:73 25:67 88:22 3:128 56:19 46:19 13:20 3:90 2:16 51:59 18:30 4:168 43:76 36:21 6:82 37:23 58:14 5:69 2:262 3:170 17:15 16:127 2:273 59:19",
+        "deferred": "3:196 15:56 23:101 42:53 63:6 16:121 9:91 37:47 46:13 15:41 7:162 2:134 2:141 8:53 28:17 25:72 60:13 3:112 11:11 36:4 2:62 42:40 56:33 16:26 78:35 16:108 37:69 16:37 6:140 34:6 56:92 5:79 17:26 2:142 8:3 51:54 16:109 46:18 8:33 6:107 2:112 89:13 59:6 15:84 52:23 22:10 9:118 26:138 19:60 2:274 56:51 33:37 6:52 10:95 2:122 2:47 43:59 3:188 83:24 2:90 6:90 20:81 7:149 5:23 2:198 13:22 2:40 22:35 74:10 39:41 47:25 16:33 3:169 26:86 3:198 6:77 25:9 57:23 4:167 6:5 3:162 26:20 2:272 7:190 4:39 7:199 3:180 6:89 7:95 5:60 2:121 2:190 52:29 3:99 70:40"
+      }
+    ]
+  },
+  "first_pass": {
+    "status": "provisional_only_second_review_pending",
+    "notes": [
+      {
+        "from": "1:1",
+        "to": "27:30",
+        "ar": [
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "وَإِنَّهُۥ بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        ],
+        "proposal": "retain_existing",
+        "bridge": "Besmele mektupta açıkça aktarılır.",
+        "contribution": "Genel başlangıç ifadesinin anlatı içindeki örneği.",
+        "difference": "Fâtiha okuma ifadesi; Neml'de kraliçenin aktardığı Süleyman mektubu.",
+        "scope": "Mektup bağlamı bütün kullanım hükümlerini belirlemez.",
+        "pending": "Neml 29–31 kaynak ve kanonik önerme kontrolü"
+      },
+      {
+        "from": "1:2",
+        "to": "6:45",
+        "ar": [
+          "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+        ],
+        "proposal": "retain_existing",
+        "bridge": "Hamd aynı Rabbe yönelir.",
+        "contribution": "Hamd ifadesinin zulmeden topluluğun akıbeti anlatımında kullanımı.",
+        "difference": "Genel hamd ile belirli anlatı sonucu.",
+        "scope": "Her musibet için aynı hüküm çıkarılmaz.",
+        "pending": "Enam pasaj ve mevcut önerme kontrolü"
+      },
+      {
+        "from": "1:3",
+        "to": "1:1",
+        "ar": [
+          "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+        ],
+        "proposal": "source_candidate",
+        "bridge": "Aynı ilahî isimler; indekslenmiş tefsir 1:3'ten 1:1'e açıkça yönlendiriyor.",
+        "contribution": "İsimlerin anlam açıklaması için bağ.",
+        "difference": "Besmele içinde kullanım ve müstakil sıfat dizisi.",
+        "scope": "Tek başına yeni kanonik önerme veya mükerrer kenar oluşturmaz.",
+        "source": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/F%C3%A2tiha-S%C3%BBresi-1/ayet-1/diyanet-isleri-baskanligi-meali-1",
+        "pending": "kaynak sicili, kanonik aile ve ikinci kontrol"
+      },
+      {
+        "from": "1:4",
+        "to": "82:19",
+        "ar": [
+          "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "وَٱلْأَمْرُ يَوْمَئِذٍ لِّلَّهِ"
+        ],
+        "proposal": "retain_existing",
+        "bridge": "Hesap gününde hüküm Allah'a aittir.",
+        "contribution": "İnfitar aynı günü başkasına güç yetirememe üzerinden somutlaştırır.",
+        "difference": "Sıfat bildirimi ve eskatolojik açıklama.",
+        "scope": "Dünya ilişkilerine hukukî genelleme yapılmaz.",
+        "pending": "82:17–19 tefsir"
+      },
+      {
+        "from": "1:5",
+        "to": "11:123",
+        "ar": [
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "فَٱعْبُدْهُ وَتَوَكَّلْ عَلَيْهِ"
+        ],
+        "proposal": "retain_existing",
+        "bridge": "Kulluk ve Allah'a yönelen dayanma birlikte anılır.",
+        "contribution": "Dua dili ile emir dilini ilişkilendirir.",
+        "difference": "Yardım istemek ve tevekkül aynı yüklem değildir; Hûd'da tekil hitap.",
+        "scope": "Meşru insani yardımlaşmanın reddi sonucu çıkarılmaz.",
+        "pending": "Hûd tefsiri ve iki önerme"
+      },
+      {
+        "from": "1:6",
+        "to": "6:153",
+        "ar": [
+          "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "وَأَنَّ هَٰذَا صِرَٰطِى مُسْتَقِيمًا فَٱتَّبِعُوهُ"
+        ],
+        "proposal": "retain_existing",
+        "bridge": "Doğru yol talebi ve onu takip etme buyruğu.",
+        "contribution": "Duanın eylem boyutu.",
+        "difference": "Fâtiha çoğul dua; Enam emir ve başka yolların ayrıştırması.",
+        "scope": "Enam 151–153 bağlamı korunmalı.",
+        "pending": "Enam kaynak ve ikinci kontrol"
+      },
+      {
+        "from": "1:7",
+        "to": "4:69",
+        "ar": [
+          "ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+          "ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم"
+        ],
+        "proposal": "retain_existing",
+        "bridge": "Nimet verilenler Nisâ'da peygamberler, sıddıklar, şehitler ve salihler olarak örneklenir.",
+        "contribution": "Duanın olumlu gönderge grubunu açar.",
+        "difference": "Fâtiha dua; Nisâ itaat koşuluyla beraberliği bildirir.",
+        "scope": "Gazap ve sapma gruplarına otomatik kimlik atamaz; koşul korunur.",
+        "pending": "Nisâ 66–70 tefsir açık atıf kontrolü"
+      },
+      {
+        "from": "1:7",
+        "to": "84:25",
+        "ar": [
+          "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+          "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ"
+        ],
+        "proposal": "reject_candidate_provisional",
+        "bridge": "Doğrudan köprü kanıtlanmadı.",
+        "contribution": "İstisna ve ödül ifadesi ayrı bağlamdır.",
+        "difference": "Yol duası ile önceki inkâr anlatısından istisna.",
+        "scope": "İki grubu yalnız genel olumlu nitelik üzerinden özdeşleştirme.",
+        "pending": "İkinci değerlendirme; henüz nihai ret değil"
+      }
+    ],
+    "next": "Review remaining required directed pairs first, then declared priority; do not duplicate reverse pairs as independent editorial judgments."
+  }
 }
