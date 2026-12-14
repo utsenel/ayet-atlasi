@@ -1,0 +1,39 @@
+{
+  "method": "V6-H",
+  "date": "2026-12-14",
+  "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
+  "previous_research_head": "df510bc634e0a544fa4bf3e06d66ff3551b3d67a",
+  "previous_run": {
+    "id": 49240711208,
+    "job": 151486283267,
+    "conclusion": "failure",
+    "failed_step": 7,
+    "reason": "nullable actor in compiled V5 proposition; AttributeError on .get",
+    "artifacts": 0
+  },
+  "next": {
+    "surah": 1,
+    "start": 1,
+    "end": 7
+  },
+  "completed": {
+    "surahs": 0,
+    "pages": 0,
+    "verses_scanned": 0,
+    "comparisons": 0,
+    "candidates": 0,
+    "reviewed": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "pending": 0
+  },
+  "status": "retry_after_null_role_fix",
+  "source_access": [],
+  "tests": "new regression tests and existing graph checks scheduled by this workflow change, not yet verified",
+  "limitations": [
+    "No candidate artifact from initial run.",
+    "No accepted or rejected editorial decisions yet.",
+    "Cross-run GitHub embedding cache not enabled until quota can be verified; local cache capped at 128 MiB.",
+    "Independent labels, proposition retrieval and fresh tafsir references still pending."
+  ]
+}

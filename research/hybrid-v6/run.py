@@ -13,6 +13,12 @@ def norm(s):
     s=unicodedata.normalize("NFKD",s)
     s="".join(c for c in s if unicodedata.category(c)[0]!="M" and c!="ـ")
     return re.sub(r"\s+"," ",s.translate(str.maketrans("ٱأإآى","ااااي"))).strip()
+def role_key(p):
+    # Missing roles are valid in the V5 schema, and must not create shared null-role candidates.
+    predicate=p.get("predicate") or {}
+    actor=p.get("actor") or {}
+    return (predicate.get("id"),actor.get("id"))
+
 def order(v,q): return [int(i) for i in np.argsort(-v,kind="stable") if int(i)!=q]
 def rrf(orders,n):
     v=np.zeros(n)
@@ -35,7 +41,13 @@ def index(model,texts,key,cache,batch):
     o=np.asarray(owners)
     assert np.isfinite(v).all()
     cache.mkdir(parents=True,exist_ok=True)
-    t=p.with_suffix(".tmp.npz"); np.savez_compressed(t,vectors=v,owners=o); t.replace(p)
+    t=p.with_suffix(".tmp.npz"); np.savez_compressed(t,vectors=v,owners=o)
+    # Keep this cache bounded; never store model weights in it.
+    if sum(x.stat().st_size for x in cache.glob("*.npz") if x!=t and x!=p)+t.stat().st_size <= 128*1024*1024:
+        t.replace(p)
+    else:
+        t.unlink()
+        print("Embedding cache limit reached; continuing without saving this index",flush=True)
     return v,o
 def dense(ix,q,n):
     v,o=ix; s=(v[o==q]@v.T).max(axis=0)
@@ -45,6 +57,14 @@ def dense(ix,q,n):
 def save(p,d):
     p.parent.mkdir(parents=True,exist_ok=True)
     t=p.with_suffix(".tmp"); t.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding="utf-8"); t.replace(p)
+
+def validate_checkpoint(d,fp,qid,n,ids,required):
+    assert d["fingerprint"]==fp and d["query"]==qid and d["targets_compared"]==n-1
+    rows=d["candidates"]; targets=[r["target"] for r in rows]
+    assert len(targets)==len(set(targets)) and qid not in targets and set(targets)<=set(ids)
+    assert all(r["status"]=="candidate_only" and r["queue"] in {"required","priority","deferred"} for r in rows)
+    assert {r["target"] for r in rows if r["queue"]=="required"}==required
+    assert all(np.isfinite(r["rrf"]) and np.isfinite(r["cross_encoder_score"]) for r in rows)
 
 def main():
     p=argparse.ArgumentParser()
@@ -69,7 +89,7 @@ def main():
         x,y=r["fromVerseId"],r["toVerseId"]; known[x].add(y); known[y].add(x)
         if r.get("evidenceStatus")=="source_attributed": sources[x].add(y); sources[y].add(x)
     for x in g["propositions"]:
-        key=(x.get("predicate",{}).get("id"),x.get("actor",{}).get("id"))
+        key=role_key(x)
         if all(key): roles[key].add(x["verseId"]); verse_roles[x["verseId"]].add(key)
     A=TfidfVectorizer(analyzer="char_wb",ngram_range=(2,5),min_df=2,sublinear_tf=True).fit_transform(ar)
     T=TfidfVectorizer(analyzer="char_wb",ngram_range=(3,5),min_df=2,sublinear_tf=True).fit_transform(tr)
@@ -87,7 +107,7 @@ def main():
         qid=ids[q]; path=folder/(qid.replace(":","-")+".json")
         if path.exists():
             d=json.loads(path.read_text())
-            assert d["fingerprint"]==fp and d["query"]==qid and d["targets_compared"]==n-1
+            validate_checkpoint(d,fp,qid,n,ids,{v for v in known[qid] if v in lookup and v!=qid})
             print("resume",qid,flush=True); continue
         scores=[(A[q]@A.T).toarray().ravel(),(T[q]@T.T).toarray().ravel(),dense(ai,q,n),dense(ti,q,n)]
         orders=[order(s,q) for s in scores]; f=rrf(orders,n); hybrid=order(f,q)
