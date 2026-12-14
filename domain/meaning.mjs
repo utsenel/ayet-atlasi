@@ -14,6 +14,7 @@ export const MEANING_TYPE_LABELS = Object.freeze({
 });
 const FACET_LABELS = { conditions: 'Şart', exceptions: 'İstisna', purposes: 'Amaç', consequences: 'Sonuç' };
 const MODALITY_LABELS = {
+  hypothetical: 'Varsayımsal bildirim',
   counterfactual: "Karşı-olgusal değerlendirme",
   explanation: "Açıklama",
   reported_warning: "Aktarılan uyarı",

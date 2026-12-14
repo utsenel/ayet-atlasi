@@ -1,0 +1,2096 @@
+{
+  "metadata": {
+    "id": "surah-022-a",
+    "surahId": 22,
+    "range": [
+      1,
+      24
+    ],
+    "method": "arabic_proposition_reading",
+    "expertReviewed": false,
+    "automaticLogicalInference": false,
+    "presentationLanguage": "tr",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s022-a-resurrection-worship",
+      "titleTr": "Hac: diriliş, kulluk ve karşılık",
+      "questionTr": "Dirilişin gerekçeleri, kulluk tutumları ve karşılıklar nasıl ayrılır?",
+      "summaryTr": "İnsanın gelişimi ve toprağın canlanması, bilgisiz tartışma, şartlı kulluk ve kıyametteki ayrımlar birlikte incelenir.",
+      "searchTermsTr": [
+        "diriliş",
+        "kıyamet",
+        "kulluk",
+        "hesap",
+        "kudret"
+      ],
+      "mainVerseIds": [
+        "22:1",
+        "22:2",
+        "22:3",
+        "22:4",
+        "22:5",
+        "22:6",
+        "22:7",
+        "22:8",
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:12",
+        "22:13",
+        "22:14",
+        "22:15",
+        "22:16",
+        "22:17",
+        "22:18",
+        "22:19",
+        "22:20",
+        "22:21",
+        "22:22",
+        "22:23",
+        "22:24"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s022-1-fear",
+      "verseId": "22:1",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bütün insanlara Rablerine karşı gelmekten sakınmaları emredilir.",
+      "patternAr": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُوا۟ رَبَّكُمْ",
+      "predicate": {
+        "id": "s022_1_fear",
+        "labelTr": "Bütün insanlara Rablerine karşı gelmekten sakınmaları emredilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Hitap bütün insanlara yöneliktir; burada ayrıntılı fiil listesi yoktur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-1-quake",
+      "verseId": "22:1",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Kıyametin sarsıntısı büyük bir olay olarak bildirilir.",
+      "patternAr": "إِنَّ زَلْزَلَةَ ٱلسَّاعَةِ شَىْءٌ عَظِيمٌ",
+      "predicate": {
+        "id": "s022_1_quake",
+        "labelTr": "Kıyametin sarsıntısı büyük bir olay olarak bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sarsıntının fiziksel mekanizması belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-2-nursing",
+      "verseId": "22:2",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Sarsıntının görüldüğü gün emziren kadın emzirdiğini unutur.",
+      "patternAr": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ",
+      "predicate": {
+        "id": "s022_2_nursing",
+        "labelTr": "Sarsıntının görüldüğü gün emziren kadın emzirdiğini unutur."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:1"
+      ],
+      "scopeTr": "Gün tasviri 1. ayetteki sarsıntıya bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-2-pregnancy",
+      "verseId": "22:2",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Her gebe taşıdığını bırakır.",
+      "patternAr": "وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا",
+      "predicate": {
+        "id": "s022_2_pregnancy",
+        "labelTr": "Her gebe taşıdığını bırakır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "prediction",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kıyamet tasviri, günlük gebelik olaylarına hüküm değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-2-appearance",
+      "verseId": "22:2",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "İnsanların sarhoş görünmesi gerçek sarhoşluk olarak değil, Allah’ın şiddetli azabıyla açıklanır.",
+      "patternAr": "وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ وَمَا هُم بِسُكَٰرَىٰ وَلَٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
+      "predicate": {
+        "id": "s022_2_appearance",
+        "labelTr": "İnsanların sarhoş görünmesi gerçek sarhoşluk olarak değil, Allah’ın şiddetli azabıyla açıklanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "unmarked",
+      "modality": "causal_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Görünüş ile gerçek durum ayrıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-3-dispute",
+      "verseId": "22:3",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bazı insanlar Allah hakkında bilgi olmadan tartışır.",
+      "patternAr": "وَمِنَ ٱلنَّاسِ مَن يُجَٰدِلُ فِى ٱللَّهِ بِغَيْرِ عِلْمٍ",
+      "predicate": {
+        "id": "s022_3_dispute",
+        "labelTr": "Bazı insanlar Allah hakkında bilgi olmadan tartışır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "condemnatory_description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bütün tartışmalar veya bütün insanlar değil, bilgisiz tartışma nitelenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-3-follow",
+      "verseId": "22:3",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Aynı pasajda inatçı şeytanlara uyma nitelenir.",
+      "patternAr": "وَيَتَّبِعُ كُلَّ شَيْطَٰنٍ مَّرِيدٍ",
+      "predicate": {
+        "id": "s022_3_follow",
+        "labelTr": "Aynı pasajda inatçı şeytanlara uyma nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Örtük özne 3. ayetin başındaki gruptur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s022_3_disputers",
+        "labelTr": "Bilgisizce tartışanlardan söz edilen grup",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "s022-4-mislead",
+      "verseId": "22:4",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Şeytanı veli edinenin saptırılması ve ateş azabına yöneltilmesi bildirilir.",
+      "patternAr": "كُتِبَ عَلَيْهِ أَنَّهُۥ مَن تَوَلَّاهُ فَأَنَّهُۥ يُضِلُّهُۥ وَيَهْدِيهِ إِلَىٰ عَذَابِ ٱلسَّعِيرِ",
+      "predicate": {
+        "id": "s022_4_mislead",
+        "labelTr": "Şeytanı veli edinenin saptırılması ve ateş azabına yöneltilmesi bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_consequence",
+      "conditions": [
+        {
+          "verseId": "22:4",
+          "patternAr": "مَن تَوَلَّاهُ",
+          "labelTr": "Şeytanı veli edinme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:3"
+      ],
+      "scopeTr": "Zamirlerin şeytana işaret ettiği yakın bağlamdan okunur; koşul onu veli edinmedir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-5-purpose",
+      "verseId": "22:5",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Yaratılış anlatısının muhataplara açıklama amacı belirtilir.",
+      "patternAr": "لِّنُبَيِّنَ لَكُمْ",
+      "predicate": {
+        "id": "s022_5_purpose",
+        "labelTr": "Yaratılış anlatısının muhataplara açıklama amacı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:6",
+        "22:7"
+      ],
+      "scopeTr": "Açıklamanın içeriği 5–7 diriliş bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-5-womb",
+      "verseId": "22:5",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah dilediğini rahimde belirlenmiş vakte kadar tutar ve bebek olarak çıkarır.",
+      "patternAr": "وَنُقِرُّ فِى ٱلْأَرْحَامِ مَا نَشَآءُ إِلَىٰٓ أَجَلٍ مُّسَمًّى ثُمَّ نُخْرِجُكُمْ طِفْلًا",
+      "predicate": {
+        "id": "s022_5_womb",
+        "labelTr": "Allah dilediğini rahimde belirlenmiş vakte kadar tutar ve bebek olarak çıkarır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Her gebeliğin aynı biçimde sonuçlandığı iddia edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-5-maturity",
+      "verseId": "22:5",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bebeklikten sonra güçlü yetişkinlik çağına ulaşma amacı anılır.",
+      "patternAr": "ثُمَّ لِتَبْلُغُوٓا۟ أَشُدَّكُمْ",
+      "predicate": {
+        "id": "s022_5_maturity",
+        "labelTr": "Bebeklikten sonra güçlü yetişkinlik çağına ulaşma amacı anılır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "purpose",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Sonraki ölüm ayrımı nedeniyle herkesin bu çağa eriştiği sonucu çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-5-death",
+      "verseId": "22:5",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "İnsanlardan bazısının vefat ettirildiği belirtilir.",
+      "patternAr": "وَمِنكُم مَّن يُتَوَفَّىٰ",
+      "predicate": {
+        "id": "s022_5_death",
+        "labelTr": "İnsanlardan bazısının vefat ettirildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bütün insanların aynı yaşta ölümü söylenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-5-aging",
+      "verseId": "22:5",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bazılarının bilgiden sonra bilmez duruma gelecek kadar düşkün ömre döndürülmesi bildirilir.",
+      "patternAr": "وَمِنكُم مَّن يُرَدُّ إِلَىٰٓ أَرْذَلِ ٱلْعُمُرِ لِكَيْلَا يَعْلَمَ مِنۢ بَعْدِ عِلْمٍ شَيْـًٔا",
+      "predicate": {
+        "id": "s022_5_aging",
+        "labelTr": "Bazılarının bilgiden sonra bilmez duruma gelecek kadar düşkün ömre döndürülmesi bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "22:5",
+          "patternAr": "لِكَيْلَا يَعْلَمَ مِنۢ بَعْدِ عِلْمٍ شَيْـًٔا",
+          "labelTr": "Önceki bilginin ardından bilmez duruma gelme"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bütün yaşlı insanlar hakkında tıbbi bir genelleme değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-5-earth",
+      "verseId": "22:5",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Durgun toprağın su indirilince hareketlenip kabardığı ve güzel bitkiler çıkardığı belirtilir.",
+      "patternAr": "وَتَرَى ٱلْأَرْضَ هَامِدَةً فَإِذَآ أَنزَلْنَا عَلَيْهَا ٱلْمَآءَ ٱهْتَزَّتْ وَرَبَتْ وَأَنۢبَتَتْ مِن كُلِّ زَوْجٍۭ بَهِيجٍ",
+      "predicate": {
+        "id": "s022_5_earth",
+        "labelTr": "Durgun toprağın su indirilince hareketlenip kabardığı ve güzel bitkiler çıkardığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "22:5",
+          "patternAr": "فَإِذَآ أَنزَلْنَا عَلَيْهَا ٱلْمَآءَ",
+          "labelTr": "Üzerine su indirilmesi"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:6",
+        "22:7"
+      ],
+      "scopeTr": "Dirilişe ilişkin gözlenebilir örnek; toprağın canlanması insan dirilişinin fiziksel mekanizması sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-6-truth",
+      "verseId": "22:6",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Önceki göstergeler Allah’ın hak oluşuna bağlanır.",
+      "patternAr": "ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلْحَقُّ",
+      "predicate": {
+        "id": "s022_6_truth",
+        "labelTr": "Önceki göstergeler Allah’ın hak oluşuna bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:5"
+      ],
+      "scopeTr": "İşaret edilen husus önceki ayet bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-6-power",
+      "verseId": "22:6",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın her şeye gücünün yettiği bildirilir.",
+      "patternAr": "وَأَنَّهُۥ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "predicate": {
+        "id": "s022_6_power",
+        "labelTr": "Allah’ın her şeye gücünün yettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:5"
+      ],
+      "scopeTr": "Kudret bildirimi, belirli tabiat mekanizması iddiası değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-7-hour",
+      "verseId": "22:7",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Kıyametin geleceği ve bunda kuşku olmadığı bildirilir.",
+      "patternAr": "وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٌ لَّا رَيْبَ فِيهَا",
+      "predicate": {
+        "id": "s022_7_hour",
+        "labelTr": "Kıyametin geleceği ve bunda kuşku olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Vakit tayin edilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-7-raise",
+      "verseId": "22:7",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın kabirlerde bulunanları dirilteceği bildirilir.",
+      "patternAr": "وَأَنَّ ٱللَّهَ يَبْعَثُ مَن فِى ٱلْقُبُورِ",
+      "predicate": {
+        "id": "s022_7_raise",
+        "labelTr": "Allah’ın kabirlerde bulunanları dirilteceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Dirilişin gerçekleşeceği bildirilir, tarzı ayrıntılandırılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-8-unfounded",
+      "verseId": "22:8",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bazı insanların bilgi, rehberlik ve aydınlatıcı kitap olmadan Allah hakkında tartıştığı belirtilir.",
+      "patternAr": "وَمِنَ ٱلنَّاسِ مَن يُجَٰدِلُ فِى ٱللَّهِ بِغَيْرِ عِلْمٍ وَلَا هُدًى وَلَا كِتَٰبٍ مُّنِيرٍ",
+      "predicate": {
+        "id": "s022_8_unfounded",
+        "labelTr": "Bazı insanların bilgi, rehberlik ve aydınlatıcı kitap olmadan Allah hakkında tartıştığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "condemnatory_description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Üç dayanak yokluğu bu tartışmanın niteliğidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-9-turn",
+      "verseId": "22:9",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Önceki tartışmacı, Allah yolundan saptırma amacı taşıyan yüz çevirişle nitelenir.",
+      "patternAr": "ثَانِىَ عِطْفِهِۦ لِيُضِلَّ عَن سَبِيلِ ٱللَّهِ",
+      "predicate": {
+        "id": "s022_9_turn",
+        "labelTr": "Önceki tartışmacı, Allah yolundan saptırma amacı taşıyan yüz çevirişle nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "verseId": "22:9",
+          "patternAr": "لِيُضِلَّ عَن سَبِيلِ ٱللَّهِ",
+          "labelTr": "Allah yolundan saptırma"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:8"
+      ],
+      "scopeTr": "Amaç yakın pasajdaki gruba aittir; ibarenin kıraat ve gönderge ayrıntısı açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-9-outcome",
+      "verseId": "22:9",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bu kişi için dünyada rezillik ve kıyamette yakıcı azap bildirilir.",
+      "patternAr": "لَهُۥ فِى ٱلدُّنْيَا خِزْىٌ وَنُذِيقُهُۥ يَوْمَ ٱلْقِيَٰمَةِ عَذَابَ ٱلْحَرِيقِ",
+      "predicate": {
+        "id": "s022_9_outcome",
+        "labelTr": "Bu kişi için dünyada rezillik ve kıyamette yakıcı azap bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:8",
+        "22:10"
+      ],
+      "scopeTr": "8–10'daki davranış bağlamıyla sınırlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-10-deeds",
+      "verseId": "22:10",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Önceki karşılık kişinin önceden yaptıklarına bağlanır.",
+      "patternAr": "ذَٰلِكَ بِمَا قَدَّمَتْ يَدَاكَ",
+      "predicate": {
+        "id": "s022_10_deeds",
+        "labelTr": "Önceki karşılık kişinin önceden yaptıklarına bağlanır."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "causal_explanation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:9"
+      ],
+      "scopeTr": "Hitap 9. ayetteki karşılık bağlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-10-justice",
+      "verseId": "22:10",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın kullarına zulmetmediği bildirilir.",
+      "patternAr": "وَأَنَّ ٱللَّهَ لَيْسَ بِظَلَّٰمٍ لِّلْعَبِيدِ",
+      "predicate": {
+        "id": "s022_10_justice",
+        "labelTr": "Allah’ın kullarına zulmetmediği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnsan davranışının sorumluluğuyla birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-11-edge",
+      "verseId": "22:11",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bazı insanların Allah’a sınırda, kararsız bir tutumla kulluk ettiği nitelenir.",
+      "patternAr": "وَمِنَ ٱلنَّاسِ مَن يَعْبُدُ ٱللَّهَ عَلَىٰ حَرْفٍ",
+      "predicate": {
+        "id": "s022_11_edge",
+        "labelTr": "Bazı insanların Allah’a sınırda, kararsız bir tutumla kulluk ettiği nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Alâ harf ifadesinin yorum ayrıntısı açık; herkes hakkında değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-11-good",
+      "verseId": "22:11",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Kendisine iyilik dokunursa bu kişinin bununla yatıştığı bildirilir.",
+      "patternAr": "فَإِنْ أَصَابَهُۥ خَيْرٌ ٱطْمَأَنَّ بِهِۦ",
+      "predicate": {
+        "id": "s022_11_good",
+        "labelTr": "Kendisine iyilik dokunursa bu kişinin bununla yatıştığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_description",
+      "conditions": [
+        {
+          "verseId": "22:11",
+          "patternAr": "فَإِنْ أَصَابَهُۥ خَيْرٌ",
+          "labelTr": "İyilik dokunması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şart ve özne ayetin ilk cümlesine bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-11-trial",
+      "verseId": "22:11",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Kendisine fitne dokunursa yüzüstü dönmesi bildirilir.",
+      "patternAr": "وَإِنْ أَصَابَتْهُ فِتْنَةٌ ٱنقَلَبَ عَلَىٰ وَجْهِهِۦ",
+      "predicate": {
+        "id": "s022_11_trial",
+        "labelTr": "Kendisine fitne dokunursa yüzüstü dönmesi bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_description",
+      "conditions": [
+        {
+          "verseId": "22:11",
+          "patternAr": "وَإِنْ أَصَابَتْهُ فِتْنَةٌ",
+          "labelTr": "Fitne dokunması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Her sıkıntı yaşayan kişi kastedilmez; baştaki kararsız kulluk niteliği korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-11-loss",
+      "verseId": "22:11",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bu tutumun dünya ve âhiret kaybı olarak nitelenmesi.",
+      "patternAr": "خَسِرَ ٱلدُّنْيَا وَٱلْـَٔاخِرَةَ ذَٰلِكَ هُوَ ٱلْخُسْرَانُ ٱلْمُبِينُ",
+      "predicate": {
+        "id": "s022_11_loss",
+        "labelTr": "Bu tutumun dünya ve âhiret kaybı olarak nitelenmesi."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Ayet bütün dünyevî zararları aynı inanç hükmüne bağlamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-12-call",
+      "verseId": "22:12",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah dışında kendisine zarar ve yarar veremeyene yönelmesi nitelenir.",
+      "patternAr": "يَدْعُوا۟ مِن دُونِ ٱللَّهِ مَا لَا يَضُرُّهُۥ وَمَا لَا يَنفَعُهُۥ",
+      "predicate": {
+        "id": "s022_12_call",
+        "labelTr": "Allah dışında kendisine zarar ve yarar veremeyene yönelmesi nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "condemnatory_description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:11"
+      ],
+      "scopeTr": "Yönelen kişi önceki ayetin bağlamından okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-12-stray",
+      "verseId": "22:12",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bu yönelme uzak bir sapma olarak nitelenir.",
+      "patternAr": "ذَٰلِكَ هُوَ ٱلضَّلَٰلُ ٱلْبَعِيدُ",
+      "predicate": {
+        "id": "s022_12_stray",
+        "labelTr": "Bu yönelme uzak bir sapma olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İşaret zamiri önceki yönelme fiiline bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-13-harm",
+      "verseId": "22:13",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Yöneldiğinin zararının yararından daha yakın olduğu bildirilir.",
+      "patternAr": "يَدْعُوا۟ لَمَن ضَرُّهُۥٓ أَقْرَبُ مِن نَّفْعِهِۦ",
+      "predicate": {
+        "id": "s022_13_harm",
+        "labelTr": "Yöneldiğinin zararının yararından daha yakın olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "evaluation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:12"
+      ],
+      "scopeTr": "12. ayetle görünür farklılığın gönderge ve zarar türü ayrıntısı açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-13-companion",
+      "verseId": "22:13",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Yönelinen kötü bir dost ve yardımcı olarak nitelenir.",
+      "patternAr": "لَبِئْسَ ٱلْمَوْلَىٰ وَلَبِئْسَ ٱلْعَشِيرُ",
+      "predicate": {
+        "id": "s022_13_companion",
+        "labelTr": "Yönelinen kötü bir dost ve yardımcı olarak nitelenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "condemnation",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Belirli tarihsel kişi olduğu varsayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-14-garden",
+      "verseId": "22:14",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah iman edip salih işler yapanları içinden ırmaklar akan cennetlere koyar.",
+      "patternAr": "إِنَّ ٱللَّهَ يُدْخِلُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+      "predicate": {
+        "id": "s022_14_garden",
+        "labelTr": "Allah iman edip salih işler yapanları içinden ırmaklar akan cennetlere koyar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "conditions": [
+        {
+          "verseId": "22:14",
+          "patternAr": "ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ",
+          "labelTr": "İman ve salih amel"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İman ve salih amel birlikte belirtilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-14-will",
+      "verseId": "22:14",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın dilediğini yaptığı bildirilir.",
+      "patternAr": "إِنَّ ٱللَّهَ يَفْعَلُ مَا يُرِيدُ",
+      "predicate": {
+        "id": "s022_14_will",
+        "labelTr": "Allah’ın dilediğini yaptığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Cennet vaadinin gruba ilişkin niteliği kaldırılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-15-challenge",
+      "verseId": "22:15",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın yardım etmeyeceğini düşünen kişiye yönelik aczi gösteren şartlı meydan okuma, öfke konusunun giderilip giderilemeyeceğini sorgular.",
+      "patternAr": "مَن كَانَ يَظُنُّ أَن لَّن يَنصُرَهُ ٱللَّهُ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ فَلْيَمْدُدْ بِسَبَبٍ إِلَى ٱلسَّمَآءِ ثُمَّ لْيَقْطَعْ فَلْيَنظُرْ هَلْ يُذْهِبَنَّ كَيْدُهُۥ مَا يَغِيظُ",
+      "predicate": {
+        "id": "s022_15_challenge",
+        "labelTr": "Allah’ın yardım etmeyeceğini düşünen kişiye yönelik aczi gösteren şartlı meydan okuma, öfke konusunun giderilip giderilemeyeceğini sorgular."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "unmarked",
+      "modality": "conditional_challenge",
+      "conditions": [
+        {
+          "verseId": "22:15",
+          "patternAr": "مَن كَانَ يَظُنُّ أَن لَّن يَنصُرَهُ ٱللَّهُ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+          "labelTr": "Allah’ın dünya ve âhirette yardım etmeyeceğini düşünme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:11"
+      ],
+      "scopeTr": "Kur’an Yolu zamirin Peygamber'e veya 11. ayetteki kişiye işareti konusunda yorum farkı kaydeder. İfade normatif bir eylem talimatı olarak modellenmez; gönderge ve mecaz çözümü açık.",
+      "interpretationNotesTr": [
+        "Emir biçimi aczi gösterme bağlamındadır; eylem önerisi değildir."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-16-revelation",
+      "verseId": "22:16",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Vahyin açık ayetler halinde indirildiği belirtilir.",
+      "patternAr": "وَكَذَٰلِكَ أَنزَلْنَٰهُ ءَايَٰتٍۭ بَيِّنَٰتٍ",
+      "predicate": {
+        "id": "s022_16_revelation",
+        "labelTr": "Vahyin açık ayetler halinde indirildiği belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Zamir vahiy/Kur’an bağlamında okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-16-guide",
+      "verseId": "22:16",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın dilediğini doğru yola ilettiği bildirilir.",
+      "patternAr": "وَأَنَّ ٱللَّهَ يَهْدِى مَن يُرِيدُ",
+      "predicate": {
+        "id": "s022_16_guide",
+        "labelTr": "Allah’ın dilediğini doğru yola ilettiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Kişilerin tek tek nihaî hükmü buradan belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-17-judge",
+      "verseId": "22:17",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Sayılan inanç grupları arasındaki hükmü kıyamet günü Allah’ın vereceği bildirilir.",
+      "patternAr": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّٰبِـِٔينَ وَٱلنَّصَٰرَىٰ وَٱلْمَجُوسَ وَٱلَّذِينَ أَشْرَكُوٓا۟ إِنَّ ٱللَّهَ يَفْصِلُ بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ",
+      "predicate": {
+        "id": "s022_17_judge",
+        "labelTr": "Sayılan inanç grupları arasındaki hükmü kıyamet günü Allah’ın vereceği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Altı grup metinde sayılır; bireylerin nihaî durumunu insanların belirlemesi yönünde yetki çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-17-witness",
+      "verseId": "22:17",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın her şeye şahit olduğu bildirilir.",
+      "patternAr": "إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+      "predicate": {
+        "id": "s022_17_witness",
+        "labelTr": "Allah’ın her şeye şahit olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki hüküm bildiriminin ardından gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-18-submit",
+      "verseId": "22:18",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Gök ve yerdekiler, sayılan tabiat varlıkları ve insanların çoğu Allah’a secde eder.",
+      "patternAr": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌ مِّنَ ٱلنَّاسِ",
+      "predicate": {
+        "id": "s022_18_submit",
+        "labelTr": "Gök ve yerdekiler, sayılan tabiat varlıkları ve insanların çoğu Allah’a secde eder."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İnsanların tamamı olarak okunmaz; tabiatın teslimiyetiyle insanın iradî itaatinin tarzı ayrıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-18-punish",
+      "verseId": "22:18",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "İnsanlardan niceleri için azabın hak olduğu belirtilir.",
+      "patternAr": "وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ",
+      "predicate": {
+        "id": "s022_18_punish",
+        "labelTr": "İnsanlardan niceleri için azabın hak olduğu belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki secde eden insanlar ile aynı kapsam varsayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-18-honor",
+      "verseId": "22:18",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın hor kıldığına ikram edecek kimse olmadığı bildirilir.",
+      "patternAr": "وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ",
+      "predicate": {
+        "id": "s022_18_honor",
+        "labelTr": "Allah’ın hor kıldığına ikram edecek kimse olmadığı bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "negative",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "22:18",
+          "patternAr": "وَمَن يُهِنِ ٱللَّهُ",
+          "labelTr": "Allah’ın hor kılması"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Şart Allah’ın hor kılmasıdır; sosyal dışlama emri değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-18-will",
+      "verseId": "22:18",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah’ın dilediğini yaptığı belirtilir.",
+      "patternAr": "إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ",
+      "predicate": {
+        "id": "s022_18_will",
+        "labelTr": "Allah’ın dilediğini yaptığı belirtilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Önceki secde ve karşılık ayrımlarını silmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-19-groups",
+      "verseId": "22:19",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Rableri konusunda çekişen iki hasımdan söz edilir.",
+      "patternAr": "هَٰذَانِ خَصْمَانِ ٱخْتَصَمُوا۟ فِى رَبِّهِمْ",
+      "predicate": {
+        "id": "s022_19_groups",
+        "labelTr": "Rableri konusunda çekişen iki hasımdan söz edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Bu iki grubun tarihsel teşhisi açık; 17. ayetteki altı grup ile bire bir özdeşleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-19-fire",
+      "verseId": "22:19",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "İnkâr edenlerin âhirette ateş ve kaynar su ile azap tasviri verilir.",
+      "patternAr": "فَٱلَّذِينَ كَفَرُوا۟ قُطِّعَتْ لَهُمْ ثِيَابٌ مِّن نَّارٍ يُصَبُّ مِن فَوْقِ رُءُوسِهِمُ ٱلْحَمِيمُ",
+      "predicate": {
+        "id": "s022_19_fire",
+        "labelTr": "İnkâr edenlerin âhirette ateş ve kaynar su ile azap tasviri verilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "19–22 pasajında inkâr edenlere ilişkin tasvirdir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-20-effect",
+      "verseId": "22:20",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Önceki ayetteki kaynar suyun etkisi iç kısımlar ve deriler açısından tasvir edilir.",
+      "patternAr": "يُصْهَرُ بِهِۦ مَا فِى بُطُونِهِمْ وَٱلْجُلُودُ",
+      "predicate": {
+        "id": "s022_20_effect",
+        "labelTr": "Önceki ayetteki kaynar suyun etkisi iç kısımlar ve deriler açısından tasvir edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:19"
+      ],
+      "scopeTr": "Zamir 19'daki suya döner.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-21-iron",
+      "verseId": "22:21",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Aynı azap tasvirinde demirden araçlardan söz edilir.",
+      "patternAr": "وَلَهُم مَّقَٰمِعُ مِنْ حَدِيدٍ",
+      "predicate": {
+        "id": "s022_21_iron",
+        "labelTr": "Aynı azap tasvirinde demirden araçlardan söz edilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:19"
+      ],
+      "scopeTr": "19–22 bağlamı; insanlar için uygulama talimatı değildir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-22-return",
+      "verseId": "22:22",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Sıkıntıdan çıkmak istediklerinde tekrar oraya döndürülürler.",
+      "patternAr": "كُلَّمَآ أَرَادُوٓا۟ أَن يَخْرُجُوا۟ مِنْهَا مِنْ غَمٍّ أُعِيدُوا۟ فِيهَا",
+      "predicate": {
+        "id": "s022_22_return",
+        "labelTr": "Sıkıntıdan çıkmak istediklerinde tekrar oraya döndürülürler."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "conditional_consequence",
+      "conditions": [
+        {
+          "verseId": "22:22",
+          "patternAr": "كُلَّمَآ أَرَادُوٓا۟ أَن يَخْرُجُوا۟ مِنْهَا مِنْ غَمٍّ",
+          "labelTr": "Sıkıntıdan oradan çıkmak istemeleri"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:19"
+      ],
+      "scopeTr": "19'daki inkâr edenler bağlamı ve her çıkma isteği şartı korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-22-address",
+      "verseId": "22:22",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Yakıcı azabı tatmaları yönündeki hitap aktarılır.",
+      "patternAr": "وَذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ",
+      "predicate": {
+        "id": "s022_22_address",
+        "labelTr": "Yakıcı azabı tatmaları yönündeki hitap aktarılır."
+      },
+      "speaker": {
+        "id": "s022_22_eschatological_address",
+        "labelTr": "Azap sahnesinde aktarılan hitap (söyleyen açık değil)",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "reported_command",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:19"
+      ],
+      "scopeTr": "Azap sahnesindeki hitaptır; hitabı iletenin kimliği metinde belirtilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-23-garden",
+      "verseId": "22:23",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Allah iman edip salih işler yapanları içinden ırmaklar akan cennetlere koyar.",
+      "patternAr": "إِنَّ ٱللَّهَ يُدْخِلُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+      "predicate": {
+        "id": "s022_23_garden",
+        "labelTr": "Allah iman edip salih işler yapanları içinden ırmaklar akan cennetlere koyar."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "conditions": [
+        {
+          "verseId": "22:23",
+          "patternAr": "ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ",
+          "labelTr": "İman ve salih amel"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "İman ve salih amel beraber belirtilir; 14 ile ayrı ayet kaydıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_address"
+      }
+    },
+    {
+      "id": "s022-23-adorn",
+      "verseId": "22:23",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Cennet ehlinin altın ve inciyle süslenmesi, giysilerinin ipek olması bildirilir.",
+      "patternAr": "يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِن ذَهَبٍ وَلُؤْلُؤًا وَلِبَاسُهُمْ فِيهَا حَرِيرٌ",
+      "predicate": {
+        "id": "s022_23_adorn",
+        "labelTr": "Cennet ehlinin altın ve inciyle süslenmesi, giysilerinin ipek olması bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "description",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:23"
+      ],
+      "scopeTr": "Âhiret tasviri dünyadaki giyim hükmü olarak aktarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-24-speech",
+      "verseId": "22:24",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Cennet ehlinin güzel söze yöneltildiği bildirilir.",
+      "patternAr": "وَهُدُوٓا۟ إِلَى ٱلطَّيِّبِ مِنَ ٱلْقَوْلِ",
+      "predicate": {
+        "id": "s022_24_speech",
+        "labelTr": "Cennet ehlinin güzel söze yöneltildiği bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:23"
+      ],
+      "scopeTr": "23. ayetteki gruba bağlanır; sözün ayrıntılı tefsiri açık.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s022-24-path",
+      "verseId": "22:24",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Övülmeye lâyık olanın yoluna iletildikleri bildirilir.",
+      "patternAr": "وَهُدُوٓا۟ إِلَىٰ صِرَٰطِ ٱلْحَمِيدِ",
+      "predicate": {
+        "id": "s022_24_path",
+        "labelTr": "Övülmeye lâyık olanın yoluna iletildikleri bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:23"
+      ],
+      "scopeTr": "23. ayetteki bağlam korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "s022-a-r-1",
+      "from": "s022-1-quake",
+      "to": "s022-2-nursing",
+      "type": "specified_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Sarsıntının büyüklüğü emzirenin emzirdiğini unutması tasviriyle açılır.",
+      "contributionTr": "Büyük olayın insan deneyimindeki bir görünümü görülür.",
+      "differenceTr": "1 genel niteleme; 2 belirli insan sahnesi.",
+      "scopeTr": "Kıyamet bağlamında.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-2",
+      "from": "s022-1-quake",
+      "to": "s022-2-appearance",
+      "type": "specified_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Büyük olay insanın gerçek sarhoşluk olmayan şaşkın haliyle tasvir edilir.",
+      "contributionTr": "Görünen hal ile sebebi ayrılır.",
+      "differenceTr": "1 büyüklük, 2 insanın görünüşü ve azap.",
+      "scopeTr": "Zaman ve fiziksel mekanizma çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-3",
+      "from": "s022-3-dispute",
+      "to": "s022-8-unfounded",
+      "type": "reformulated_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Bilgisiz tartışma, 8'de bilgi yanında rehberlik ve kitap yokluğuyla yeniden nitelenir.",
+      "contributionTr": "Tartışmanın epistemik dayanak ayrımı görünür.",
+      "differenceTr": "3'ün devamı şeytana uyma, 8'in devamı saptırma amacıdır.",
+      "scopeTr": "Grupların tarihsel olarak aynı olduğu iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-4",
+      "from": "s022-3-follow",
+      "to": "s022-4-mislead",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Şeytana uyma tutumu, onu veli edinenin karşılığıyla birlikte okunur.",
+      "contributionTr": "Uyma ve sonuç arasındaki metinsel bağ görülür.",
+      "differenceTr": "3 uyma tasviri, 4 veli edinme şartı.",
+      "scopeTr": "Uyma ve veli edinme her durumda eş anlamlı sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-5",
+      "from": "s022-7-raise",
+      "to": "s022-5-earth",
+      "type": "supported_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Kabirlerden dirilme bildirimi, önceki toprağın suyla canlanması örneğiyle gerekçelendirilir.",
+      "contributionTr": "Dirilişin kabul edilebilirliği için gözlenebilir örnek anlaşılır.",
+      "differenceTr": "7 insan dirilişi; 5 bitki/toprak.",
+      "scopeTr": "Biyolojik mekanizma eşitliği değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-6",
+      "from": "s022-7-raise",
+      "to": "s022-6-power",
+      "type": "supported_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Diriliş bildirimi, Allah’ın her şeye kadir olduğu bildirimine dayanır.",
+      "contributionTr": "Diriliş ile kudret arasındaki pasaj gerekçesi belirginleşir.",
+      "differenceTr": "7 belirli gelecek olay, 6 genel kudret.",
+      "scopeTr": "Metnin kendi gerekçesi; bağımsız bilimsel kanıt iddiası değil.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-7",
+      "from": "s022-7-hour",
+      "to": "s022-1-quake",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Geleceği kesin bildirilen saat, başlangıçtaki büyük sarsıntı tasviriyle birlikte okunur.",
+      "contributionTr": "Geliş kesinliği ve büyüklük ayrılır.",
+      "differenceTr": "7 kesinlik; 1 sarsıntı niteliği.",
+      "scopeTr": "Vakit belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-8",
+      "from": "s022-8-unfounded",
+      "to": "s022-9-turn",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Bilgisiz tartışmanın ardından yüz çevirme ve saptırma amacı gelir.",
+      "contributionTr": "Bilgi dayanağı ile amaç ayrı nitelikler olarak görülür.",
+      "differenceTr": "8 eksik dayanaklar; 9 amaç.",
+      "scopeTr": "Her tartışmacıya bu amaç yüklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-9",
+      "from": "s022-9-outcome",
+      "to": "s022-10-deeds",
+      "type": "explained_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Dünya ve âhiret karşılığı önceden yapılanlarla açıklanır.",
+      "contributionTr": "Karşılık ve sorumluluk bağlamı anlaşılır.",
+      "differenceTr": "9 karşılık, 10 gerekçe.",
+      "scopeTr": "8–10 bağlamıyla sınırlı.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-10",
+      "from": "s022-9-outcome",
+      "to": "s022-10-justice",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Karşılık, Allah’ın zulmetmediği bildirimiyle beraber okunur.",
+      "contributionTr": "Azap bildiriminin zulüm reddiyle birlikte sunulduğu görülür.",
+      "differenceTr": "9 belirli karşılık, 10 genel zulüm reddi.",
+      "scopeTr": "Bireyler hakkında nihaî hüküm üretilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-11",
+      "from": "s022-11-edge",
+      "to": "s022-12-call",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Sınırda kulluk tutumu, Allah dışına yönelme ile devam eden pasajda görülür.",
+      "contributionTr": "Tutum ve yönelme ayrı değerlendirilir.",
+      "differenceTr": "11 kararsız kulluk; 12 yönelinenin yetersizliği.",
+      "scopeTr": "Her tereddüt veya sıkıntıya aynı hüküm yüklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-12",
+      "from": "s022-12-call",
+      "to": "s022-13-harm",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Zarar ve yarar verememe bildirimi, zararın daha yakın olması ifadesiyle birlikte okunur.",
+      "contributionTr": "Yönelinenin aczi ile bu yönelmenin zarar yönü arasındaki yorum sorusu görünür.",
+      "differenceTr": "12 doğrudan zarar/yarar yokluğu, 13 karşılaştırmalı zarar.",
+      "scopeTr": "Gönderge ve zarar türü çözülmeden mantıksal eşitlik kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-13",
+      "from": "s022-11-loss",
+      "to": "s022-14-garden",
+      "type": "contrasted_with",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Sınırda kulluğun kaybı, iman ve salih amelle cennet vaadiyle karşılaştırılır.",
+      "contributionTr": "Karşıt gruplar ve karşılıklar görülür.",
+      "differenceTr": "11 şartla değişen tutum; 14 iman ve salih amel.",
+      "scopeTr": "Grup farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-14",
+      "from": "s022-17-judge",
+      "to": "s022-19-groups",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "İnanç grupları arasındaki ilâhî hüküm, sonraki iki hasmın çekişmesiyle birlikte okunur.",
+      "contributionTr": "Hüküm mercii ile çekişme sahnesi ayrılır.",
+      "differenceTr": "17 altı grup; 19 iki hasım.",
+      "scopeTr": "Altı grup iki tarihsel gruba indirgenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-15",
+      "from": "s022-17-judge",
+      "to": "s022-7-hour",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Kıyamette hüküm bildirimi, kıyametin geleceğine ilişkin bildirimle okunur.",
+      "contributionTr": "Olayın geleceği ve o güne bağlanan hüküm ayrılır.",
+      "differenceTr": "17 hüküm; 7 geliş kesinliği.",
+      "scopeTr": "Tarih belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-16",
+      "from": "s022-19-fire",
+      "to": "s022-20-effect",
+      "type": "specified_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Kaynar su tasviri sonraki etkisiyle açılır.",
+      "contributionTr": "Zamirin önceki tasvire bağlandığı görülür.",
+      "differenceTr": "19 azap unsuru; 20 etkisi.",
+      "scopeTr": "Âhiret tasviriyle sınırlı.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-17",
+      "from": "s022-19-fire",
+      "to": "s022-21-iron",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Aynı azap sahnesinde demirden araçlar da anılır.",
+      "contributionTr": "Sahnenin farklı unsurları ayrılır.",
+      "differenceTr": "19 ateş ve su; 21 demir araç.",
+      "scopeTr": "Bir uygulama tarifi değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-18",
+      "from": "s022-19-fire",
+      "to": "s022-22-return",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Azap tasviri, çıkmak isteyene geri döndürülme bildirimine bağlanır.",
+      "contributionTr": "Azabın sahnesi ve süreklilik yönü anlaşılır.",
+      "differenceTr": "19 azap unsuru; 22 çıkma isteğinin karşılığı.",
+      "scopeTr": "İnkâr edenler bağlamı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-19",
+      "from": "s022-19-fire",
+      "to": "s022-23-garden",
+      "type": "contrasted_with",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "İnkâr edenlere azap tasviri, iman ve salih amel sahiplerinin cennet vaadiyle karşılaştırılır.",
+      "contributionTr": "İki farklı karşılık ve muhatap ayrılır.",
+      "differenceTr": "19 inkâr; 23 iman ve salih amel.",
+      "scopeTr": "İnsanlar hakkında bireysel hüküm çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-20",
+      "from": "s022-14-garden",
+      "to": "s022-23-garden",
+      "type": "reformulated_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "İman ve salih amel sahiplerine cennet bildirimi 23'te aynı sınırlı yargıyla yinelenir.",
+      "contributionTr": "Tekrarın iki ayrı pasajda bulunduğu görülür.",
+      "differenceTr": "14 ardından ilâhî irade; 23 ardından nimet tasviri.",
+      "scopeTr": "İki ayrı ayet, aynı sınırlı vaat.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-21",
+      "from": "s022-23-garden",
+      "to": "s022-24-path",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Cennet vaadi, sonraki ayette övülmeye lâyık olanın yoluna iletilmeyle birlikte sunulur.",
+      "contributionTr": "Nimet ile yönelişin ayrı boyutları görülür.",
+      "differenceTr": "23 cennet; 24 yol.",
+      "scopeTr": "Yönelişin zaman ayrıntısı açık.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "s022-a-r-22",
+      "from": "s022-23-adorn",
+      "to": "s022-24-speech",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "Maddi nimet tasviri güzel söze yöneltilmeyle tamamlanır.",
+      "contributionTr": "Cennet tasvirinin yalnız maddi nimetlere indirgenmemesi sağlanır.",
+      "differenceTr": "23 süs ve giysi; 24 güzel söz.",
+      "scopeTr": "Aynı grup; ayrı yargılar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "22:17",
+      "toVerse": "22:19",
+      "reasonTr": "Altı inanç grubu ile iki hasım aynı sınıflandırma değildir; sırf çekişme bağlamı tarihsel özdeşlik oluşturmaz."
+    },
+    {
+      "fromVerse": "22:5",
+      "toVerse": "22:7",
+      "reasonTr": "Toprağın canlanması ile kabirlerden dirilişin mekanizması eşitlenmez; metinsel gerekçelendirme bağı ayrı tutulur."
+    }
+  ]
+}
