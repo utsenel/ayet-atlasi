@@ -50,7 +50,7 @@
       "note": "İsimler, mâlik/melik, kulluk ve yardım, hidayet duası bağlamı. İndekslenmiş metin; canlı portal metni doğrulanamadı."
     }
   ],
-  "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested.",
+  "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
   "limitations": [
     "No independent labels, H04–H06 open; H01–H03 partial (no full resume replay, fresh source/proposition channels).",
     "All 869 directed candidates remain pending final decisions; 8 provisional pair notes, no graph delta.",
@@ -269,5 +269,22 @@
       }
     ],
     "next": "Review remaining required directed pairs first, then declared priority; do not duplicate reverse pairs as independent editorial judgments."
+  },
+  "prefetch": {
+    "surah": 2,
+    "start": 1,
+    "end": 5,
+    "page": 2,
+    "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/Bakara-S%C3%BBresi-2/ayet-1/diyanet-vakfi-meali-4",
+    "workflowCommit": "ed247fcb10cffb631327c28f5ae09e1d9d332c51",
+    "run": [
+      {
+        "id": 49255884948,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "status": "run_observed",
+    "note": "Only discovery, not editorial progress; check this commit for run before any retry. Fatiha remains first editorial cursor."
   }
 }
