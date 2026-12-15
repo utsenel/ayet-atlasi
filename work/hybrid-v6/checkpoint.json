@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 26,
+    "reviewed": 29,
     "accepted": 21,
-    "rejected": 5,
-    "pending": 843,
+    "rejected": 8,
+    "pending": 840,
     "retained": 19
   },
-  "status": "page9_archive_verified; page10_discovery_queued; pilot_editorial_partial",
+  "status": "page9_archive_verified; page10_discovery_running; nine_pairs_reviewed_five_final",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -4119,10 +4119,10 @@
       "priority": 181,
       "deferred": 433
     },
-    "reviewed": 1,
-    "accepted": 1,
+    "reviewed": 4,
+    "accepted": 4,
     "rejected": 0,
-    "pending": 620,
+    "pending": 617,
     "queries": [
       {
         "query": "2:1",
@@ -4155,19 +4155,19 @@
         "deferred": "58:20 51:16 3:10 11:23 47:17 11:18 100:11 4:69 13:5 6:88 11:21 27:2 39:33 29:23 3:116 9:21 4:63 78:36 91:9 2:46 36:58 19:76 20:84 87:14 16:105 70:35 6:4 36:46 7:178 28:67 75:23 36:51 6:82 15:25 34:6 22:77 68:19 9:10 18:13 26:113 18:55 52:37 15:40 75:30 42:9 7:154 2:121 46:18 42:38 8:74 25:16 37:126 16:50 70:27 16:100 83:15 109:6 76:29 73:19 21:92 42:46 52:18 47:3 6:117 45:30 23:52 68:7 10:8 19:71 53:30 15:98 23:72 7:206 22:54 6:51 98:8 10:69 10:32 69:17 27:5 80:42 7:203 47:23 16:125 4:121 34:27 11:58 41:35 85:11"
       }
     ],
-    "retained": 1
+    "retained": 4
   },
   "totalsIncludingPrefetch": {
     "verses_scanned": 68,
     "comparisons": 423980,
     "candidates": 8505,
-    "final_reviewed": 27,
-    "accepted": 22,
-    "rejected": 5,
-    "pending": 8478,
+    "final_reviewed": 33,
+    "accepted": 25,
+    "rejected": 8,
+    "pending": 8472,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 20
+    "retained": 23
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5365,8 +5365,8 @@
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/bakara-suresi-2/ayet-62/kuran-yolu-meali-5",
     "workflowCommit": "021f62c3b6c5eb9aec8979bcca806ebcbfe7be6b",
     "run": 49509621074,
-    "job": null,
-    "status": "queued_after_verified_page_9_archive",
+    "job": 152421250173,
+    "status": "in_progress",
     "policy": "Check current push run and discover job; do not repeat while active."
   },
   "lightweightCheck": {
@@ -5649,6 +5649,29 @@
       "verification": {
         "method": "exact UTF16 corpus and canonical direction; both indexed Kur’an Yolu passages read",
         "ci": "rebuilt canonical edge, direction, type and exact UTF16 evidence checked in archive job"
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-j.json",
+      "uniquePairsChecked": 9,
+      "resolvedPairs": 5,
+      "retainedPairs": 2,
+      "retainedRelations": 4,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 3,
+      "heldPairs": 4,
+      "resolvedDirections": 6,
+      "retainedDirections": 3,
+      "newDirections": 0,
+      "rejectedDirections": 3,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "f94d02c2f3a43351f0ff339086a43dfbad7587ed",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Read pinned corpus and canonical graph; verify UTF16 slices and explicit source scope; inspect actual indexed Kur’an Yolu passages; prior pilot PR evidence rechecked",
+        "ci": "New editorial checkpoint CI pending"
       }
     }
   ],
@@ -6435,5 +6458,21 @@
       "failedStep": 7,
       "reason": "Frozen workflow H01 overlap assertion failed; no artifact. Archive job succeeded; do not repeat it."
     }
-  ]
+  ],
+  "queueIntegrityCurrent": {
+    "date": "2026-12-15",
+    "archivedQueries": 68,
+    "directionalCandidates": 8505,
+    "uniqueCandidatePairs": 8403,
+    "resolvedPairs": 27,
+    "resolvedDirections": 33,
+    "openDirections": 8472,
+    "heldPairs": 5,
+    "sourceReferenceChecks": {
+      "verifiedThisRun": 3,
+      "historicalNotReconfirmed": 1
+    },
+    "activeGraphDelta": 0,
+    "notes": "Direction counts re-derived from original archived queues and every decision batch. No new graph edge."
+  }
 }
