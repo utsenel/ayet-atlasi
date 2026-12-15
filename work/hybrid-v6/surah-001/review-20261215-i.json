@@ -1,0 +1,98 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "4cf89c51707f21229399d08ccf2a5d582fb2797b",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Kanonik yön ve önceki karar görüldü; kör etiket değildir. Kaynaklar indeksli Kur’an Yolu metinleri; açık çift atfı veya yeni kenar yok."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/6/6-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:6"
+      ],
+      "summaryTr": "Kur’an Yolu 1/63: doğru yol İslâm olarak açıklanır; ilahî irşad, vahiy, vicdan ve aklın birlikte işletilmesi vurgulanır. Âl-i İmrân 51'e özel atıf görülmedi."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C3%82l-i%20%C4%B0mr%C3%A2n-suresi/343/50-51-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "3:50",
+        "3:51"
+      ],
+      "summaryTr": "Kur’an Yolu 1/578–579: Îsâ önceki vahyi tasdik eder, dinî uygulamalarda farklılık bulunabilir; kendisine itaat Allah'ın iradesine bağlıdır, tevhid ve kul oluşu vurgulanır. Fâtiha 6'ya açık atıf görülmedi. Doğrudan URL açılışında kabuk, tam metin indeksli sonuçta okundu."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:6",
+        "3:51"
+      ],
+      "reviewTr": "1:6'da kulların çoğul duası Allah'tan doğru yola iletilmeyi ister; 1:5 kulluk ve yardım isteme, 1:7 olumlu gönderge ve dışlanan yollarla bağlamı sınırlar. 3:49–51'de Îsâ İsrâiloğullarına hitap eder: Allah hem kendi hem muhataplarının Rabbidir, O'na kulluk etmelerini emreder ve bunu doğru yol olarak niteler. 3:50 önceki vahyin tasdiki, bazı yasakların kaldırılması ve itaat çağrısı; 3:52 inkâr karşısında havârilerin cevabıdır. İki uçta aynı ilahî gönderge ve doğru yol vardır, ancak dua ile emir/bildirim farklı söz edimleridir. Bu açıklayıcı katkı kulluk yönünü somutlaştırır; ne tüm hidayet şartlarını tek önermeye indirger ne de 3:50'nin tarihsel hükümlerini tüm dönemlere taşır. 1:7'nin olumsuz sınırlaması ve 3:50'nin bağlamı korunur. Okunan tefsirler genel anlam desteğidir, açık çift atfı değildir. Mevcut explained_by yönü korunur; ters semantik bağ veya analitik kenar çıkarılmaz.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "1:5",
+        "1:7",
+        "3:49",
+        "3:50",
+        "3:52"
+      ],
+      "discoveryDirections": [
+        [
+          "1:6",
+          "3:51"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ"
+      ],
+      "evidence": [
+        {
+          "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "start": 0,
+          "end": 34,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:6"
+        },
+        {
+          "text": "إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+          "start": 0,
+          "end": 73,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "3:51"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-guidance-worship",
+          "from": "nar-1-6-guidance-request",
+          "to": "s001-straight-worship",
+          "type": "explained_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}

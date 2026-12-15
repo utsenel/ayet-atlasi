@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 25,
-    "accepted": 20,
+    "reviewed": 26,
+    "accepted": 21,
     "rejected": 5,
-    "pending": 844,
-    "retained": 18
+    "pending": 843,
+    "retained": 19
   },
-  "status": "page7_archive_verified; page8_discovery_queued; pilot_editorial_partial",
+  "status": "page8_discovery_finished_archive_pending; page9_next; pilot_editorial_partial",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -777,6 +777,25 @@
       "date": "2026-12-15",
       "note": "Kur’an Yolu olarak aktarılan 69–70 kesitinde sahabinin cennette peygamberle beraber olma endişesi ve Allah'a/resulüne itaat edenlere verilen beraberlik müjdesi anlatılır. Özgün portal kabuk döndürdü; tam metin ve Fâtiha'ya açık atıf doğrulanmadı.",
       "originalUrl": "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/562/69-70-ayet-tefsiri"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/6/6-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:6"
+      ],
+      "note": "Kur’an Yolu 1/63: doğru yol İslâm olarak açıklanır; ilahî irşad, vahiy, vicdan ve aklın birlikte işletilmesi vurgulanır. Âl-i İmrân 51'e özel atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C3%82l-i%20%C4%B0mr%C3%A2n-suresi/343/50-51-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "3:50",
+        "3:51"
+      ],
+      "note": "Kur’an Yolu 1/578–579: Îsâ önceki vahyi tasdik eder, dinî uygulamalarda farklılık bulunabilir; kendisine itaat Allah'ın iradesine bağlıdır, tevhid ve kul oluşu vurgulanır. Fâtiha 6'ya açık atıf görülmedi. Doğrudan URL açılışında kabuk, tam metin indeksli sonuçta okundu."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4142,13 +4161,13 @@
     "verses_scanned": 55,
     "comparisons": 342925,
     "candidates": 6858,
-    "final_reviewed": 26,
-    "accepted": 21,
+    "final_reviewed": 27,
+    "accepted": 22,
     "rejected": 5,
-    "pending": 6832,
+    "pending": 6831,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 19
+    "retained": 20
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5235,8 +5254,8 @@
     "reason": "CI rebuild proves s006-c-r-1-45 exists; preserve work-only draft history, never stage it."
   },
   "testsLatestVerified": {
-    "run": 49480379725,
-    "job": 152322563183,
+    "run": 49489526749,
+    "job": 152352937598,
     "conclusion": "success",
     "tests": "npm test/build/validate:worker/progress:surahs and 19 research tests passed; no publication"
   },
@@ -5346,9 +5365,14 @@
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-49/diyanet-isleri-baskanligi-meali-1",
     "workflowCommit": "67b681455356778ef4c67fdc8681a6cb03b1bcbc",
     "run": 49489526749,
-    "job": null,
-    "status": "queued_after_verified_page_7_archive",
-    "policy": "Check current push run and discover job; do not repeat while active."
+    "job": 152352937598,
+    "status": "completed_artifact_pending_full_archive",
+    "policy": "Check current push run and discover job; do not repeat while active.",
+    "artifact": 16857985472,
+    "artifactSha256": "c710458287139114800b506f18f9c67321ccab8e596db95a838147d1670133da",
+    "expiry": "2026-12-18T08:08:46Z",
+    "observedQueries": 9,
+    "observedCandidates": 1117
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5607,6 +5631,29 @@
       "verification": {
         "method": "exact UTF16 spans and canonical edge; indexed Fatiha tafsir and mirror Nisa excerpt, original unavailable",
         "ci": "rebuilt canonical edge, direction, type and exact UTF16 evidence checked in archive job"
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-i.json",
+      "uniquePairsChecked": 1,
+      "resolvedPairs": 1,
+      "retainedPairs": 1,
+      "retainedRelations": 1,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 1,
+      "retainedDirections": 1,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "4cf89c51707f21229399d08ccf2a5d582fb2797b",
+      "reviewBlind": false,
+      "verification": {
+        "method": "exact UTF16 corpus and canonical direction; both indexed Kur’an Yolu passages read",
+        "ci": "pending archive verification"
       }
     }
   ],
