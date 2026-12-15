@@ -27,7 +27,7 @@ jobs:
       - name: Validate candidate decisions against canonical endpoints
         run: |
           npm run build:meaning
-          node research/hybrid-v6/check_pilot.mjs
+          node research/hybrid-v6/check_pilot.mjs --stage-in-ci
           cp data/meaning-graph.json "$RUNNER_TEMP/meaning-before.json"
       - name: Test pilot in this disposable checkout only
         run: |

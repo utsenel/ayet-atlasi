@@ -1,7 +1,7 @@
 // Validate the two-edge V6-H pilot against the original queues and a rebuilt V5 graph.
 // Usage: node research/hybrid-v6/check_pilot.mjs [path-to-pre-pilot-graph.json]
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readFileSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const load = path => JSON.parse(readFileSync(path));
@@ -14,7 +14,20 @@ assert.equal(hash(readFileSync('data/corpus.json')), review.corpusSha256);
 const corpus = new Map(load('data/corpus.json').verses.map(v => [v.id, v.arabic]));
 assert.equal(corpus.size,6236);
 const after = load('data/meaning-graph.json');
-const before = process.argv[2] ? load(process.argv[2]) : after;
+const stage = process.argv[2] === '--stage-in-ci';
+const compare = !stage && Boolean(process.argv[2]);
+const before = compare ? load(process.argv[2]) : after;
+const ext = review.familyExtension;
+assert.equal(ext.path,'data/meaning-seeds/surah-010-a.json');
+assert.equal(ext.propositionId,'s010-10-praise');
+assert.equal(ext.addFamilyId,'s001-foundation');
+const priorYunus = before.propositions.find(p=>p.id===ext.propositionId);
+assert.equal(priorYunus.verseId,'10:10');
+assert.equal(priorYunus.speaker.id,ext.primarySpeakerId);
+assert.deepEqual(priorYunus.contextVerseIds,ext.contextVerseIds);
+assert.equal(priorYunus.evidence.text,review.pairs.find(p=>p.pair[1]==='10:10').evidenceAr[1]);
+assert.ok(!priorYunus.familyIds.includes(ext.addFamilyId));
+const expectedYunus = {...priorYunus, familyIds:[...priorYunus.familyIds,ext.addFamilyId]};
 const rels = new Map(before.relations.map(r => [r.id,r]));
 const props = new Map(before.propositions.map(p => [p.id,p]));
 const sources = new Map(review.sources.map(s => [s.id,s]));
@@ -78,7 +91,7 @@ for(const entry of review.pairs){
     for(const k of ['from','to','type','familyId']) assert.equal(r[k],recorded[k]);
     const endpoints = [props.get(r.from),props.get(r.to) || pilot.propositions.find(p=>p.id===r.to)];
     assert.deepEqual(endpoints.map(p=>p.verseId),entry.pair);
-    assert.ok(endpoints.every(p=>p.familyIds.includes(r.familyId)));
+    assert.ok(endpoints.every(p=>(p.id===ext.propositionId ? expectedYunus : p).familyIds.includes(r.familyId)));
     assert.equal(r.evidenceStatus,'editorial_reasoned');
     for(const p of endpoints){
       const span=p.evidence?.text ?? p.patternAr;
@@ -90,18 +103,36 @@ assert.deepEqual(tally,{retain_canonical:5,reject_semantic:4,hold_analytical:1,a
 assert.equal(resolvedDirections,14);
 assert.equal(pilot.negativePairs.length,4);
 assert.equal(pilot.relations.length,2);
-assert.equal(pilot.propositions.length,2);
+assert.equal(pilot.propositions.length,1);
 for(const p of pilot.propositions){
   assert.ok(!props.has(p.id) && !before.propositions.some(old=>old.verseId===p.verseId),
             'A target verse has a canonical anchor. Reconcile before staging '+p.verseId);
 }
-if(process.argv[2]){
+if(stage){
+  assert.equal(process.env.GITHUB_ACTIONS,'true');
+  assert.equal(process.env.GITHUB_REF,'refs/heads/research/hybrid-v6');
+  const pack=load(ext.path);
+  const target=pack.propositions.filter(p=>p.id===ext.propositionId);
+  assert.equal(target.length,1);
+  assert.equal(target[0].patternAr,priorYunus.evidence.text);
+  assert.deepEqual(target[0].familyIds,priorYunus.familyIds);
+  target[0].familyIds=expectedYunus.familyIds;
+  writeFileSync(ext.path,JSON.stringify(pack,null,2)+'\\n');
+}
+if(compare){
   for(const [rows,base,add] of [[after.propositions,props,pilot.propositions],
                                [after.relations,rels,pilot.relations]]){
     const current = new Map(rows.map(r=>[r.id,r]));
     assert.equal(current.size,base.size+add.length);
     assert.equal(rows.length,current.size);
-    for(const [id,prior] of base) assert.equal(current.get(id).contentHash,prior.contentHash,id);
+    for(const [id,prior] of base){
+      if(id===ext.propositionId){
+        const {contentHash,...actual}=current.get(id);
+        const {contentHash:oldHash,...expected}=expectedYunus;
+        assert.deepEqual(actual,expected);
+        assert.notEqual(contentHash,oldHash);
+      } else assert.equal(current.get(id).contentHash,prior.contentHash,id);
+    }
     for(const r of add) assert.ok(current.has(r.id));
   }
   for(const p of pilot.relations){
@@ -111,7 +142,7 @@ if(process.argv[2]){
     assert.equal(r.sourceAttribution,null);
     assert.equal(r.evidenceStatus,'editorial_reasoned');
     assert.equal(r.fromVerseId,'1:2');
-    assert.equal(r.toVerseId,pilot.propositions.find(t=>t.id===p.to).verseId);
+    assert.equal(r.toVerseId,after.propositions.find(t=>t.id===p.to).verseId);
     assert.equal(r.evidence.length,2);
     for(const e of r.evidence){
       assert.equal(e.offsetUnit,'utf16');
@@ -121,6 +152,6 @@ if(process.argv[2]){
   assert.equal(after.negativePairs.length,before.negativePairs.length+4);
   assert.equal(after.metadata.counts.meaningPairs,before.metadata.counts.meaningPairs+2);
 }
-console.log(JSON.stringify({tally,resolvedDirections,checkedCompiledDelta:Boolean(process.argv[2]),
+console.log(JSON.stringify({tally,resolvedDirections,checkedCompiledDelta:compare,
   before:before.metadata.contentHash,after:after.metadata.contentHash,
   beforeEdges:before.relations.length,afterEdges:after.relations.length}));

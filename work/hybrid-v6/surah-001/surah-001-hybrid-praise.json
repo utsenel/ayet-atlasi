@@ -42,51 +42,6 @@
       "sourceUrls": [
         "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3968/180-182-ayet-tefsiri"
       ]
-    },
-    {
-      "id": "s001h-praise-10-10",
-      "verseId": "10:10",
-      "familyIds": [
-        "s001-foundation"
-      ],
-      "statementTr": "Cennettekilerin duası âlemlerin Rabbi Allah’a hamd ile biter.",
-      "patternAr": "وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-      "actor": {
-        "id": "garden_dwellers_10_9",
-        "labelTr": "Cennetteki iman ve sâlih amel sahipleri",
-        "resolution": "editorial_context",
-        "resolutionContextVerseIds": [
-          "10:9"
-        ],
-        "resolutionNoteTr": "Duayı onlara nispet eden çoğul zamirin göndergesi bir önceki ayette açıklanır."
-      },
-      "predicate": {
-        "id": "direct_praise_to_god",
-        "labelTr": "Hamdi Allah’a yöneltme"
-      },
-      "patient": {
-        "id": "allah",
-        "labelTr": "Allah"
-      },
-      "polarity": "positive",
-      "modality": "assertion",
-      "speaker": {
-        "id": "divine_address",
-        "labelTr": "Cennet ehlinin duasını aktaran ilâhî hitap"
-      },
-      "conditions": [],
-      "exceptions": [],
-      "purposes": [],
-      "consequences": [],
-      "contextVerseIds": [
-        "10:9"
-      ],
-      "scopeTr": "Aktarılan hamd cennetteki duanın sonuna aittir. Tesbih ve karşılıklı selâm aynı ayette ayrı sözlerdir. Bu ibare tek başına cennete giriş şartlarını bildirmez.",
-      "interpretationNotesTr": [],
-      "sourceUrls": [
-        "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-2/yunus-suresi-10/ayet-7/kuran-yolu-meali-5",
-        "https://kuran.diyanet.gov.tr/kuran?ayet=9&mode=tefsir&sure=10"
-      ]
     }
   ],
   "relations": [
@@ -110,7 +65,7 @@
     {
       "id": "s001h-r-praise-10-10",
       "from": "s001-praise",
-      "to": "s001h-praise-10-10",
+      "to": "s010-10-praise",
       "type": "illustrated_by",
       "familyId": "s001-foundation",
       "bridgeTr": "Fâtiha’da Allah’a yönelen hamd, Yûnus’ta cennet ehlinin duasını bitiren söz olarak örneklenir.",
