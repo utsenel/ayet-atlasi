@@ -28,7 +28,7 @@
     "pending": 833,
     "retained": 19
   },
-  "status": "page15_archive_verified; page16_discovery_queued; pilot_editorial_partial",
+  "status": "page16_archive_verified; page17_discovery_queued; pilot_editorial_partial",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -4278,13 +4278,13 @@
     "retained": 7
   },
   "totalsIncludingPrefetch": {
-    "verses_scanned": 108,
-    "comparisons": 673380,
-    "candidates": 13552,
+    "verses_scanned": 112,
+    "comparisons": 698320,
+    "candidates": 14051,
     "final_reviewed": 85,
     "accepted": 70,
     "rejected": 15,
-    "pending": 13467,
+    "pending": 13966,
     "pages_complete": 0,
     "surahs_complete": 0,
     "retained": 68
@@ -5508,14 +5508,14 @@
   },
   "nextDiscovery": {
     "surah": 2,
-    "start": 102,
-    "end": 105,
-    "page": 16,
-    "pageSource": "https://kuran.diyanet.gov.tr/kuran?ayet=102&sure=2",
-    "workflowCommit": "e7c8688120ccdc1dabfc49dc0a65778e003d401f",
-    "run": 49592312440,
+    "start": 106,
+    "end": 112,
+    "page": 17,
+    "pageSource": "https://quran.com/tr/bakara/106-112",
+    "workflowCommit": "4d5f0ba784d25653c34d2121494e8a66a15a292b",
+    "run": 49604051946,
     "job": null,
-    "status": "queued_after_verified_page_15_archive",
+    "status": "queued_after_verified_page_16_archive",
     "policy": "Check current push run and discover job; do not repeat while active."
   },
   "lightweightCheck": {
@@ -7260,6 +7260,79 @@
       "lastVerse": "2:101",
       "nextVerse": "2:102",
       "recordPath": "work/hybrid-v6/surah-002/batch-094-101.json"
+    },
+    {
+      "status": "verified_candidates_only",
+      "artifactSha256": "50b2c7eab5c29f8626f07975603a2a5bf3b48328455edcacd1b379fa7b6010b6",
+      "fingerprint": "234841ee103460ed3c3fdbf0366a5c3ad678296970961b63109ef5a29f81401b",
+      "config": {
+        "corpus": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+        "graph": "562799e58b4865a0b9b1bcbdd03a2111c2eb7557a44e5979818d948bbf0a9cb7",
+        "embedding": "BAAI/bge-m3",
+        "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "reranker": "BAAI/bge-reranker-v2-m3",
+        "reranker_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "normalization": "v6h-ar-tr-v1",
+        "script": "6c1d52af805c704ef6844eb77745ebfa94167c8cca2c92ff983cb3f8d8f78c5b",
+        "source_registry": "890f1232048c185836b51be9414b9a37bd57f1e32e8138b67cded0363fed5314",
+        "source_helper": "0b72f26d93e06795ac97cefe1c7d8422156b0253ce21932c4f1f199af82b6018"
+      },
+      "verses_scanned": 4,
+      "comparisons": 24940,
+      "candidates": 499,
+      "queueCounts": {
+        "required": 6,
+        "priority": 154,
+        "deferred": 339
+      },
+      "queries": [
+        {
+          "query": "2:102",
+          "required": "2:103 2:101",
+          "priority": "24:21 4:83 4:60 16:41 2:90 16:33 25:55 2:89 68:33 10:39 46:28 9:74 2:77 10:18 9:37 26:210 22:71 4:155 7:157 6:53 26:221 3:164 2:91 3:7 22:72 19:83 4:76 4:113 4:119 58:10 16:39 3:167 6:71 6:91 2:26 74:31 60:10 5:41 2:213 5:44 4:51",
+          "deferred": "5:4 30:8 3:78 29:12 28:48 30:9 34:21 9:97 8:48 12:68 6:25 6:8 14:22 23:97 4:108 2:118 7:131 13:42 14:44 6:124 3:176 2:136 5:42 4:120 13:27 17:27 57:14 7:169 22:52 34:43 20:89 7:27 3:177 6:148 84:23 44:39 4:64 7:30 49:16 6:37 3:154 9:9 6:93 41:14 3:84 10:2 29:10 47:32 6:109 39:3 6:111 6:136 5:68 37:170 13:33 9:120 48:26 14:11 12:21 6:26 39:71 2:13 38:37 2:107 2:251 5:110 10:55 58:8 10:44 36:36 11:16 39:49 9:127 2:105 2:253 63:8 42:35 3:75 2:86 35:8 43:19 40:57 3:111 2:275 3:199 18:50 2:232"
+        },
+        {
+          "query": "2:103",
+          "required": "2:102",
+          "priority": "12:57 16:95 68:33 62:9 41:18 49:5 10:63 61:11 47:21 16:41 29:16 2:13 2:137 2:280 3:156 27:53 7:96 2:278 4:39 39:26 24:49 21:39 29:11 8:23 3:110 65:10 59:18 41:8 4:66 29:7 98:7 3:198 22:54 26:227 5:65 47:2 19:76",
+          "deferred": "3:57 5:93 13:29 29:64 16:128 26:132 4:173 42:36 8:29 9:59 2:227 5:81 9:119 33:70 9:78 7:87 19:96 4:175 5:8 3:200 4:59 9:57 84:25 24:12 6:124 58:12 32:19 45:30 28:80 15:96 22:50 9:81 4:46 87:17 4:152 3:102 3:130 57:18 23:75 5:66 49:1 6:28 9:113 42:26 25:70 3:164 10:9 5:71 15:69 2:25 8:71 2:218 57:7 44:37 5:11 2:277 30:15 15:3 9:71 31:8 27:89 27:6 3:172 58:22 8:2 5:61 43:69 51:16 3:120 3:148 9:62 4:147 7:153 22:41 23:57 4:146 5:56 9:20 5:60 28:84 22:58 21:99 39:33 7:165 2:271 28:54 17:9 2:252 3:114 3:38 26:196 18:2 46:2 69:25"
+        },
+        {
+          "query": "2:104",
+          "required": "4:46",
+          "priority": "61:2 3:156 5:41 8:15 10:63 3:141 60:13 42:26 49:2 45:11 60:1 33:8 5:94 2:264 44:11 4:94 4:144 8:20 9:34 8:27 63:9 64:5 33:69 60:10 5:87 5:101 49:1 47:11 61:10 5:57 2:278 9:61 9:23 9:119 47:33 3:102 33:70 3:130 9:123",
+          "deferred": "5:2 57:28 2:178 30:45 3:118 59:18 35:7 8:14 65:10 5:8 66:8 15:50 58:11 4:151 29:12 5:54 49:11 109:1 9:49 14:2 33:53 58:9 24:19 4:140 9:90 8:21 15:77 2:41 9:28 2:183 5:73 4:71 3:32 58:5 49:12 16:117 16:104 5:35 5:51 11:26 24:27 5:11 2:6 3:200 9:79 2:153 73:13 34:5 47:10 4:29 2:267 8:32 3:149 3:100 61:3 13:29 46:31 41:26 8:45 76:31 9:66 33:41 2:93 8:74 2:254 2:208 3:188 9:73 66:9 22:77 45:14 2:154 6:150 66:7 2:172"
+        },
+        {
+          "query": "2:105",
+          "required": "2:90 2:109",
+          "priority": "62:4 3:74 28:86 15:2 57:29 28:68 5:68 74:31 76:30 42:8 21:36 2:26 13:27 4:113 4:26 60:7 27:73 10:60 48:25 13:7 24:20 57:21 36:47 59:2 6:157 24:10 42:22 3:199 6:114 3:73 9:15 5:54 9:3 3:179 8:29 98:1 13:6",
+          "deferred": "9:1 4:70 2:272 9:74 3:110 44:57 3:98 6:54 4:136 5:59 6:133 3:28 24:38 10:58 4:144 49:8 27:26 4:141 39:7 8:30 10:107 24:22 2:221 2:89 3:7 98:6 30:45 2:212 3:99 9:27 4:170 48:29 9:40 76:31 3:152 57:28 25:70 3:160 2:284 84:23 9:28 9:97 5:40 3:164 3:78 28:87 6:106 60:1 3:129 34:31 5:41 33:17 35:8 5:57 9:71 33:73 9:64 4:173 9:4 2:148 64:17 3:72 2:218 24:62 8:19 3:83 33:43 5:101 42:26 8:70 13:36 10:50 96:3 69:33 78:2 6:23 16:120 9:23 9:2 83:33 9:19 17:40 55:72"
+        }
+      ],
+      "rankSha256": "8e516bcf54644d423964cc580e631d2f422538a036ba19275efc0715387fa047",
+      "surah": 2,
+      "start": 102,
+      "end": 105,
+      "page": 16,
+      "pageSource": "https://kuran.diyanet.gov.tr/kuran?ayet=102&sure=2",
+      "workflowCommit": "e7c8688120ccdc1dabfc49dc0a65778e003d401f",
+      "run": 49592312440,
+      "job": 152713831397,
+      "artifact": 16909550762,
+      "expiry": "2026-12-18T17:19:40Z",
+      "rankPath": "work/hybrid-v6/surah-002/ranks-102-105.tsv",
+      "sourceEvidence": [],
+      "reverseReconciliationPending": [],
+      "reviewed": 0,
+      "accepted": 0,
+      "retained": 0,
+      "rejected": 0,
+      "pending": 499,
+      "lastVerse": "2:105",
+      "nextVerse": "2:106",
+      "recordPath": "work/hybrid-v6/surah-002/batch-102-105.json"
     }
   ],
   "h01": {
@@ -7323,12 +7396,12 @@
   ],
   "queueIntegrityCurrent": {
     "date": "2026-12-15",
-    "archivedQueries": 108,
-    "directionalCandidates": 13552,
-    "uniqueCandidatePairs": 13284,
+    "archivedQueries": 112,
+    "directionalCandidates": 14051,
+    "uniqueCandidatePairs": 13771,
     "resolvedPairs": 61,
     "resolvedDirections": 85,
-    "openDirections": 13467,
+    "openDirections": 13966,
     "heldPairs": 10,
     "activeGraphDelta": 0
   }
