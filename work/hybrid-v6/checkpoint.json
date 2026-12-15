@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 19,
-    "accepted": 15,
+    "reviewed": 20,
+    "accepted": 16,
     "rejected": 4,
-    "pending": 850,
-    "retained": 13
+    "pending": 849,
+    "retained": 14
   },
-  "status": "lexical_prepass_complete; hybrid_discovery_23_queries_archived; pilot_editorial_partial; page4_retry_in_progress",
+  "status": "page4_zip_digest_and_query_counts_verified_full_archive_pending; pilot_editorial_partial",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -689,6 +689,24 @@
       ],
       "date": "2026-12-15",
       "note": "Görülen giriş ve 8–10. buyrukların açıklamasında doğru yol önceki emir ve yasakların bütünüyle ilişkilendirilir; diğer yolların bundan uzaklaştırması açıklanır. Fâtiha'ya açık çift atfı görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:2"
+      ],
+      "note": "Hamdın övgü ve şükürden farkı, mutlak hamdin Allah'a ait oluşu."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-45/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "6:45"
+      ],
+      "note": "Uyarılara rağmen bolluğa aldanan zulmeden topluluğun akıbetinden sonra hamd; açık Fâtiha atfı yok."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4054,13 +4072,13 @@
     "verses_scanned": 23,
     "comparisons": 143405,
     "candidates": 2873,
-    "final_reviewed": 20,
-    "accepted": 16,
+    "final_reviewed": 21,
+    "accepted": 17,
     "rejected": 4,
-    "pending": 2853,
+    "pending": 2852,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 14
+    "retained": 15
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5259,9 +5277,16 @@
     "workflowCommit": "f850f970916af02847da262e43dfa6d56777e10e",
     "run": 49447943485,
     "job": 152213879569,
-    "status": "in_progress_verified_job_started",
+    "status": "completed_zip_digest_and_query_counts_verified_archive_pending",
     "policy": "Check push run and job; do not repeat while active. Archive page 3 already verified.",
-    "retryOf": 49439989172
+    "retryOf": 49439989172,
+    "artifact": 16839655044,
+    "artifactSha256": "a44ad5196ecf4fd7ac75f464c2a395ab1a63da4c9a1dbbd4735bfdbbfff07528",
+    "expiry": "2026-12-18T03:02:03Z",
+    "conclusion": "success",
+    "observedQueries": 8,
+    "observedComparisons": 49880,
+    "observedCandidates": 1030
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5407,6 +5432,29 @@
         "method": "connector read of 6236-verse corpus and compiled graph; exact UTF-16 spans, direction and no prior decision duplicate checked",
         "ci": "not yet run on this commit"
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-d.json",
+      "uniquePairsChecked": 1,
+      "resolvedPairs": 1,
+      "retainedPairs": 1,
+      "retainedRelations": 1,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 1,
+      "retainedDirections": 1,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "952fecae11567526474e868ee33d647663d9710d",
+      "reviewBlind": false,
+      "verification": {
+        "method": "exact UTF16 evidence and historical deterministic rebuild audit; new CI pending",
+        "priorAuditRun": 49311131989
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -5551,9 +5599,10 @@
     "test": "test_h01_long_text_windows_preserve_tail_and_overlap",
     "fixCommit": "707f0671400e2cca54a55f83794f38e883f9a805",
     "localSyntheticCheck": "1,448,449,768,769,1152,1200,1230,2000 token lengths covered; last overlap min(64,last window length)",
-    "pending": "Corrected synthetic regression test pending in retry. Real tokenizer round-trip, truncation and token-length manifest also pending; H01 remains partial.",
+    "pending": "Real tokenizer round-trip, truncation and token-length manifest pending.",
     "previousFailedJob": 152187063069,
-    "retryRun": 49447943485
+    "retryRun": 49447943485,
+    "syntheticRegression": "passed in job 152213879569 (19 tests passed)"
   },
   "discoveryAttemptHistory": [
     {

@@ -1,0 +1,95 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "952fecae11567526474e868ee33d647663d9710d",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki denetim biliniyordu; kör etiket değildir. Özgün delil ve önceki başarılı derleme denetimi kullanıldı. Yeni CI bekleniyor."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:2"
+      ],
+      "summaryTr": "Hamdın övgü ve şükürden farkı, mutlak hamdin Allah'a ait oluşu."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/En%27%C3%A2m-S%C3%BCresi-6/ayet-45/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "6:45"
+      ],
+      "summaryTr": "Uyarılara rağmen bolluğa aldanan zulmeden topluluğun akıbetinden sonra hamd; açık Fâtiha atfı yok."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:2",
+        "6:45"
+      ],
+      "reviewTr": "1:2 genel hamd yargısıdır. 6:45 aynı yargıyı ilahî anlatıda zulmeden topluluğun akıbetinden sonra yeniden ifade eder. 6:42–44 uyarı, sıkıntı, unutma ve bolluğa aldanma bağlamını kurar. Hamd ibaresinde şart, olumsuzluk veya istisna yoktur; anlatının şartları genel hamd yargısına taşınmaz. Aynı gönderge ve yüklem, farklı bağlamda yeniden ifade kazancı sağlar; her felaket zulüm cezası değildir.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "6:42",
+        "6:43",
+        "6:44"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "6:45"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:2",
+          "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "start": 0,
+          "end": 37,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "6:45",
+          "text": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+          "start": 47,
+          "end": 86,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s006-c-r-1-45",
+          "from": "s001-praise",
+          "to": "s006-045-praise",
+          "type": "reformulated_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
