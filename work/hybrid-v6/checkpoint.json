@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 24,
-    "accepted": 19,
+    "reviewed": 25,
+    "accepted": 20,
     "rejected": 5,
-    "pending": 845,
-    "retained": 17
+    "pending": 844,
+    "retained": 18
   },
-  "status": "page6_archive_verified; page7_discovery_queued; pilot_editorial_partial",
+  "status": "page6_archive_verified; page7_discovery_success_log_verified_archive_pending; pilot_editorial_partial",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -757,6 +757,26 @@
       ],
       "date": "2026-12-15",
       "note": "Kur’an Yolu 2/374: Allah’ın yer ve göklerin yaratıcısı, yöneticisi ve Rabbi oluşu; ilminin gizli ve açık davranışları kuşatması. Fâtiha’ya açık ayet atfı görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/7/7-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "1:7"
+      ],
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu 1/64–65: doğru ve yanlış yolların tarihî örnekleri ve ibretleri; âmin ayet dışıdır. Okunan metinde Nisâ 69'a açık atıf yok."
+    },
+    {
+      "url": "https://islamiyet.gen.tr/kuran/nisa-suresi/69",
+      "status": "mirror_tafsir_excerpt_read_original_shell_only",
+      "verses": [
+        "4:69",
+        "4:70"
+      ],
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu olarak aktarılan 69–70 kesitinde sahabinin cennette peygamberle beraber olma endişesi ve Allah'a/resulüne itaat edenlere verilen beraberlik müjdesi anlatılır. Özgün portal kabuk döndürdü; tam metin ve Fâtiha'ya açık atıf doğrulanmadı.",
+      "originalUrl": "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/562/69-70-ayet-tefsiri"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4122,13 +4142,13 @@
     "verses_scanned": 44,
     "comparisons": 274340,
     "candidates": 5520,
-    "final_reviewed": 25,
-    "accepted": 20,
+    "final_reviewed": 26,
+    "accepted": 21,
     "rejected": 5,
-    "pending": 5495,
+    "pending": 5494,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 18
+    "retained": 19
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5215,8 +5235,8 @@
     "reason": "CI rebuild proves s006-c-r-1-45 exists; preserve work-only draft history, never stage it."
   },
   "testsLatestVerified": {
-    "run": 49464420366,
-    "job": 152269536287,
+    "run": 49480379725,
+    "job": 152322563183,
     "conclusion": "success",
     "tests": "npm test/build/validate:worker/progress:surahs and 19 research tests passed; no publication"
   },
@@ -5326,9 +5346,13 @@
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-38/diyanet-isleri-baskanligi-meali-1",
     "workflowCommit": "b54d1fba77ae6bb7b176d5ccf011d5914596fbf5",
     "run": 49480379725,
-    "job": null,
-    "status": "queued_after_verified_page_6_archive",
-    "policy": "Check current push run and discover job; do not repeat while active."
+    "job": 152322563183,
+    "status": "discovery_success_log_verified_archive_pending",
+    "policy": "Check current push run and discover job; do not repeat while active.",
+    "artifact": 16852341912,
+    "artifactSha256": "2ead751b516638e12ada5eee90837e9f6a47cd3485e273171b39b78e243de073",
+    "expiry": "2026-12-18T06:57:32Z",
+    "logCandidates": 1338
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5564,6 +5588,29 @@
       "verification": {
         "method": "canonical audit and indexed tafsir; exact span and rebuilt edge replay in archive job",
         "ci": "rebuilt canonical edge, direction, type and exact UTF16 evidence checked in archive job"
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-h.json",
+      "uniquePairsChecked": 1,
+      "resolvedPairs": 1,
+      "retainedPairs": 1,
+      "retainedRelations": 1,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 1,
+      "retainedDirections": 1,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "a6c1e3e45045b468308c2f00092f6acd7879c8eb",
+      "reviewBlind": false,
+      "verification": {
+        "method": "exact UTF16 spans and canonical edge; indexed Fatiha tafsir and mirror Nisa excerpt, original unavailable",
+        "ci": "pending archive job"
       }
     }
   ],
