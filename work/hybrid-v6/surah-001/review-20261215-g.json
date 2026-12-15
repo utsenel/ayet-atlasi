@@ -1,0 +1,96 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "443408702a10926c8cdd066407b90291144e5b31",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki inceleme ve kanonik denetim görüldü; bağımsız kör etiket değildir. Yeni kenar yok."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:2"
+      ],
+      "summaryTr": "Kur’an Yolu 1/60–61: Rab sahiplik ve terbiye edicilik; bütün âlemlerin yaratanı, koruyanı ve geliştireni. Hamd, medih ve şükür ayrımı."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/792/3-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "6:3"
+      ],
+      "summaryTr": "Kur’an Yolu 2/374: Allah’ın yer ve göklerin yaratıcısı, yöneticisi ve Rabbi oluşu; ilminin gizli ve açık davranışları kuşatması. Fâtiha’ya açık ayet atfı görülmedi."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:2",
+        "6:3"
+      ],
+      "reviewTr": "Fâtiha 1:2 öğretilen kul beyanında hamdi Allah'a tahsis eder ve O'nu âlemlerin Rabbi olarak niteler. En‘âm 6:1–3 ilahî hitapta yaratma ve rablik bağlamından göklerde ve yerde tek Allah oluşuna, muhatapların gizli/açık davranışlarını bilmesine geçer. İki ayette aynı ilahî gönderge, olumlu niteleme; bu seçili önermelerde şart veya istisna yoktur. Rablik ile kuşatıcı bilgi ayrı yüklemlerdir. Gökler ve yer ifadesi ilahî zat için mekânsal yerleşim anlamında kullanılmaz. Birlikte okuma, genel rablik nitelemesine ilahî bilgi ve hükümranlık boyutunu ekler; iki yüklem eşdeğer değildir, birbirinden biçimsel mantıksal çıkarım yapılmaz. Kur’an Yolu her iki ayette rablik kapsamını açıklar; kaynaklar bu çifti doğrudan atfetmez. Önceki koruma önerisi ve yeniden derlenmiş kanonik graf denetimiyle uyumlu. Yalnız mevcut 1:2→6:3 complemented_by ilişkisi korunur; ters kenar veya ayrı analitik kenar eklenmez.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "1:1",
+        "1:3",
+        "6:1",
+        "6:2"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "6:3"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "رَبِّ ٱلْعَٰلَمِينَ",
+        "وَهُوَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ وَفِى ٱلْأَرْضِ يَعْلَمُ سِرَّكُمْ وَجَهْرَكُمْ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:2",
+          "text": "رَبِّ ٱلْعَٰلَمِينَ",
+          "start": 18,
+          "end": 37,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "6:3",
+          "text": "وَهُوَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ وَفِى ٱلْأَرْضِ يَعْلَمُ سِرَّكُمْ وَجَهْرَكُمْ",
+          "start": 0,
+          "end": 80,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s006-r-lord-universe",
+          "from": "s001-lord",
+          "to": "s006-003-divine",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
