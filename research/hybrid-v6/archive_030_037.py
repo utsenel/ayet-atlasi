@@ -88,7 +88,20 @@ def main(archive):
     for key in ("verses_scanned","comparisons","candidates","pending"):
         totals[key]+=meta[key]
     state["nextDiscovery"]={"surah":2,"start":38,"end":48,"page":7,"pageSource":NEXT_SOURCE,"workflowCommit":os.environ["GITHUB_SHA"],"run":int(os.environ["GITHUB_RUN_ID"]),"job":None,"status":"queued_after_verified_page_6_archive","policy":"Check current push run and discover job; do not repeat while active."}
-    state["decisionBatches"][-1]["verification"]["ci"]="rebuilt canonical graph and exact UTF16 evidence checked in archive job"
+    # Identify records by path; a newer editorial batch may have been appended.
+    for entry in state["decisionBatches"]:
+        if entry["path"] == str(ROOT/"surah-001/review-20261215-f.json"):
+            entry["verification"]["ci"]="rebuilt canonical graph and exact UTF16 evidence checked in archive job"
+        if entry["path"] == str(ROOT/"surah-001/review-20261215-g.json"):
+            pair=json.loads(Path(entry["path"]).read_bytes())["pairs"][0]
+            check(pair["decision"]=="retain_canonical","Invalid retained decision")
+            for rel in pair["relations"]:
+                matches=[r for r in graph["relations"] if r["id"]==rel["id"]]
+                check(len(matches)==1 and all(matches[0][k]==v for k,v in rel.items()) and [matches[0]["fromVerseId"],matches[0]["toVerseId"]]==pair["pair"],"Retained canonical edge mismatch")
+            for e in pair["evidence"]:
+                raw=verse_text[e["verseId"]].encode("utf-16-le")
+                check(raw[e["start"]*2:e["end"]*2].decode("utf-16-le")==e["text"],"Retained editorial evidence mismatch")
+            entry["verification"]["ci"]="rebuilt canonical edge, direction, type and exact UTF16 evidence checked in archive job"
     state["status"]="page6_archive_verified; page7_discovery_queued; pilot_editorial_partial"
     CP.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in meta.items() if k not in ("queries","config","sourceEvidence")}))
