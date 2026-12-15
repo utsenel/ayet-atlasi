@@ -1,0 +1,158 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "c275c7596cfd8204e0b7c42cc624d62f68d7920f",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki kararlar bağlamda görüldüğü için kör bağımsız değerlendirme iddia edilmez; kaynak, kanonik önerme ve yön yeniden kontrol edildi."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/sure/1/ayet/4?kaynak=1",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:4"
+      ],
+      "summaryTr": "Kur’an Yolu 1/61: mâlik ve melik kıraatleri; mutlak hâkimiyet ile geçici beşerî iktidar ayrımı. Hesap gününü açıklamak için İnfitâr 82:17–19 açıkça zikredilir."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Tekv%C3%AEr-S%C3%BCresi-81/ayet-21/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_arabic_and_meal_read_for_target_passage",
+      "date": "2026-12-15",
+      "verses": [
+        "82:17",
+        "82:18",
+        "82:19"
+      ],
+      "summaryTr": "İnfitâr 17–19 özgün metin ve meal görüldü; hedef pasajın tam tefsiri bu erişimde okunmadı."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:3",
+        "1:4"
+      ],
+      "reviewTr": "Rahmân ve Rahîm sıfatlarını bildiren isim ibaresi ile hesap gününün sahipliği aynı ilahî referentin ardışık fakat ayrı nitelemeleridir. Öğretilen kul beyanında rahmet ve hesap birlikte okunur; aralarında şart, istisna, nedensellik veya karşıtlık kurulmaz. 1:4'teki mâlik/melik kıraat ayrımı korunur. Genel tefsir açıklaması bu çift için açık atıf değildir.",
+      "sourceIds": [
+        "s1"
+      ],
+      "contextVerseIds": [
+        "1:2",
+        "1:5"
+      ],
+      "discoveryDirections": [
+        [
+          "1:3",
+          "1:4"
+        ],
+        [
+          "1:4",
+          "1:3"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+      ],
+      "evidence": [
+        {
+          "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 23,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:3"
+        },
+        {
+          "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "start": 0,
+          "end": 23,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:4"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-mercy-judgment",
+          "from": "s001-mercy",
+          "to": "s001-judgment",
+          "type": "complemented_by",
+          "familyId": "s001-foundation"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:4",
+        "82:19"
+      ],
+      "reviewTr": "Fâtiha'da öğretilen beyanın hesap gününe bağlı sahiplik niteliği, İnfitâr'da ilahî hitapta o gün emrin Allah'a ait olduğunun bildirimiyle açıklanır. 82:17–18 zaman göndergesini belirler; 82:19'un ilk cümlesindeki kişiler arası güç yokluğu korunur. Mâlik ve emr eşanlamlı değildir; şefaat hakkında mutlak yeni hüküm çıkarılmaz. Kur'an Yolu 1:4 açıklamasında İnfitâr 82:17–19 açıkça anılır; 19 numaralı uç bu pasajın açıklayıcı hükmünü taşır. Eski editorial_reasoned ilişki olduğu gibi korunur; kaynak sicili yükseltmesi ayrı doğrulama gerektirir.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "1:2",
+        "82:17",
+        "82:18"
+      ],
+      "discoveryDirections": [
+        [
+          "1:4",
+          "82:19"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+        "وَٱلْأَمْرُ يَوْمَئِذٍ لِّلَّهِ"
+      ],
+      "evidence": [
+        {
+          "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+          "start": 0,
+          "end": 23,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:4"
+        },
+        {
+          "text": "وَٱلْأَمْرُ يَوْمَئِذٍ لِّلَّهِ",
+          "start": 46,
+          "end": 77,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "82:19"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-judgment-day",
+          "from": "s001-judgment",
+          "to": "s001-day-authority",
+          "type": "explained_by",
+          "familyId": "s001-foundation"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
