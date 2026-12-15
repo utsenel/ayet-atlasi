@@ -1,0 +1,173 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "ba675bb61e68bf04199bdab7136b12dfc7b5acb2",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Kanonik kayıt ve aday kuyruğu biliniyor. H04 kör etiket değildir. CI bekliyor."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "verses": [
+        "1:1"
+      ],
+      "summaryTr": "Besmelenin mushaf ve ayet sayımına ilişkin farklı görüşler; indeksli kesit.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/T%C3%A2h%C3%A2-suresi/2353/5-8-ayet-tefsiri",
+      "verses": [
+        "20:5",
+        "20:6",
+        "20:7",
+        "20:8"
+      ],
+      "summaryTr": "Kur’an Yolu 3/625–626: Rahmân'ın hükümranlığı rahmetle ilişkilendirilir; arş ve istivâ için A‘râf 54, güzel isimler için A‘râf 180 anılır. Fâtiha'ya açık atıf yok.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Maide-suresi/42/241",
+      "verses": [
+        "2:35"
+      ],
+      "summaryTr": "İndeks başlığı ve içerik Bakara 35, URL yolu tutarsız; Kur’an Yolu 1/107–109: ağacın türünün sağlam delili yok; belirleyici olan yasağın ihlali ve cennetten çıkıştır. A‘râf 19–27 pasaj atfı vardır.",
+      "status": "indexed_tafsir_read_url_mismatch",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s4",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-30/diyanet-isleri-baskanligi-meali-1",
+      "verses": [
+        "2:36",
+        "2:37"
+      ],
+      "summaryTr": "36–39 başlıklı indeksli meal ve 36–37 Arapça metni görüldü; tefsir ayrıntısı bu kesitten doğrulanmadı.",
+      "status": "indexed_meal_only",
+      "date": "2026-12-15"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:1",
+        "20:5"
+      ],
+      "reviewTr": "Besmele, Allah'ın adıyla başlama formülüdür; Rahmân ve Rahîm sıfatlarını birlikte taşır, eylemi örtüktür. Tâhâ 5 ilahî anlatımda Rahmân'ın arşa istivâsını bildirir; 6–8 egemenlik, bilgi ve güzel isimler bağlamını kurar. Rahmân göndergesi aynı olmakla birlikte yüklemler farklıdır; ikisinde de açık şart, olumsuzluk veya istisna yoktur. Tefsir 20:5'i rahmetle yorumlar ancak besmele eylemini açıklamaz. Ortak isim tek başına ayırt edici önerme katkısı veya bağımsız analitik bağ oluşturmaz. Bu adayın doğrudan anlam bağı reddedilir; farklı gerekçeli yeni adaylar dışlanmaz.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "20:6",
+        "20:7",
+        "20:8"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "20:5"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "20:5",
+          "text": "ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:35",
+        "2:36"
+      ],
+      "reviewTr": "35'te ilahî doğrudan hitap Âdem ve eşine cennette oturma ve nimetlerden yararlanma izni ile ağaca yaklaşmama sınırını bildirir; aksi durumda zulmedenlerden olma sonucu vardır. 36'da anlatıcı şeytanın ikisini kaydırıp içinde bulundukları durumdan çıkarmasını aktarır, ardından inme emri gelir. İkil zamirlerin göndergesi 35'teki Âdem ve eşidir. Yasak ile anlatıdaki ihlalin sonucu birbirini tamamlar; ağacın türü ve çıkış mekanizması metinden belirlenmez. 37–39 tövbe ve hidayet bağlamını sürdürür; sonuç kalıcı kurtuluş hükmüne dönüştürülmez. Mevcut 35→36 narrative_resolved_by korunur; 36→35 keşif yönü aynı inceleme ile kapanır, yeni ters anlam kenarı yazılmaz.",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "contextVerseIds": [
+        "2:37",
+        "2:38",
+        "2:39"
+      ],
+      "discoveryDirections": [
+        [
+          "2:35",
+          "2:36"
+        ],
+        [
+          "2:36",
+          "2:35"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَقُلْنَا يَٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّٰلِمِينَ",
+        "فَأَزَلَّهُمَا ٱلشَّيْطَٰنُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ وَقُلْنَا ٱهْبِطُوا۟ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ وَلَكُمْ فِى ٱلْأَرْضِ مُسْتَقَرٌّ وَمَتَٰعٌ إِلَىٰ حِينٍ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:35",
+          "text": "وَقُلْنَا يَٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّٰلِمِينَ",
+          "start": 0,
+          "end": 165,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "2:36",
+          "text": "فَأَزَلَّهُمَا ٱلشَّيْطَٰنُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ وَقُلْنَا ٱهْبِطُوا۟ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ وَلَكُمْ فِى ٱلْأَرْضِ مُسْتَقَرٌّ وَمَتَٰعٌ إِلَىٰ حِينٍ",
+          "start": 0,
+          "end": 178,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-tree-violation",
+          "from": "s002a-035-tree-boundary",
+          "to": "s002a-036-slip",
+          "type": "narrative_resolved_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
