@@ -1,0 +1,94 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "14473e4a4c2c1285777cb66cb359f6a9c4ccd664",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki not görüldü; bağımsız kör etiket değildir. Nihai editoryal ret yalnız bu aday köprüsü içindir."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0n%C5%9Fik%C3%A2k-suresi/5900/16-25-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "84:20",
+        "84:21",
+        "84:22",
+        "84:23",
+        "84:24",
+        "84:25"
+      ],
+      "summaryTr": "Kur’an Yolu 5/586–588: 20–24 inkâr, secde etmeme, yalanlama ve ceza uyarısı bağlamı; 25'in Arapça ve meali görüldü, 25 için ayrı açıklama yok; Fâtiha'ya açık atıf görülmedi."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/F%C3%A2tiha-suresi-1/ayet-1/diyanet-isleri-baskanligi-meali-1",
+      "status": "historical_indexed_tafsir_read",
+      "date": "2026-12-14",
+      "verses": [
+        "1:7"
+      ],
+      "summaryTr": "Önceki kayıt: örnek ve ibret olarak tarihî yollar; bu tur yeni tam tefsir okunmadı."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:7",
+        "84:25"
+      ],
+      "reviewTr": "Fâtiha 6–7 kulun Allah'a yönelen çoğul duasıdır; nimet verilenlerin yolu istenir, gazaba uğrayan ve sapanların yolu dışlanır. İnşikâk 22–25 ilahî hitapta yalanlayanlara azap bildirimi ve iman edip salih amel işleyenlere kesintisiz ödül istisnasıdır. İki pasajda olumlu/olumsuz grup karşıtlığı var ancak 84:25, nimet verilenlerin yolunu adlandırmaz ve iki grubun gönderge eşitliğini kurmaz. Dua ile ödül bildirimi farklı söz edimleridir; 84:25'te iman ve amel nitelikleri ile istisna, 1:7'de olumsuz yol sınırı korunur. Önerilen doğrudan anlam bağı için ayırt edici katkı kanıtlanmadı. Genel tematik yakınlık ilişki kabulü değildir; ayrı analitik bağ da bu genel karşıtlık üzerinden kurulmaz. Önceki ret önerisiyle uyumlu. Kanonik çift mevcut değil; kaynak atfı yok. Yeni kanıt gelirse yeni sürümlü inceleme mümkün.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "1:6",
+        "84:22",
+        "84:23",
+        "84:24"
+      ],
+      "discoveryDirections": [
+        [
+          "1:7",
+          "84:25"
+        ]
+      ],
+      "firstProposal": "reject_candidate_provisional",
+      "evidenceAr": [
+        "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+        "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۭ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:7",
+          "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+          "start": 0,
+          "end": 90,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "84:25",
+          "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۭ",
+          "start": 0,
+          "end": 85,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    }
+  ]
+}
