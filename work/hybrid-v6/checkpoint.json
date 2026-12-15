@@ -28,7 +28,7 @@
     "pending": 839,
     "retained": 19
   },
-  "status": "page11_archive_verified; page12_discovery_running; nine_additional_pairs_final",
+  "status": "page12_discovery_success_unarchived; nine_pairs_reviewed_five_resolved; archive_verification_pending",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -796,6 +796,88 @@
         "3:51"
       ],
       "note": "Kur’an Yolu 1/578–579: Îsâ önceki vahyi tasdik eder, dinî uygulamalarda farklılık bulunabilir; kendisine itaat Allah'ın iradesine bağlıdır, tevhid ve kul oluşu vurgulanır. Fâtiha 6'ya açık atıf görülmedi. Doğrudan URL açılışında kabuk, tam metin indeksli sonuçta okundu."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/30/23-ayet-tefsiri",
+      "verses": [
+        "2:23",
+        "2:24"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Meydan okumanın farklı kapsamları, Yûnus 38 dahil açık ayet atıfları ve yapamama bildirimi açıklanıyor.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1402/38-ayet-tefsiri",
+      "verses": [
+        "10:38"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 3/104: i‘câz; Bakara 23–24'e açık atıf.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Nisa-suresi/31/meali",
+      "verses": [
+        "2:24"
+      ],
+      "status": "indexed_tafsir_excerpt_url_slug_mismatch",
+      "note": "İndeksli sayfa başlığı ve metin Bakara 24; URL Nisa adını taşıyor. Ateş ve taşlara dair görüşler okunmuş, URL uyuşmazlığı nedeniyle kaynak statüsü değiştirilmedi.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/32/25-ayet-tefsiri",
+      "verses": [
+        "2:25"
+      ],
+      "status": "indexed_meal_only_live_shell",
+      "note": "Ayet ve meal okundu; canlı sayfa kabuk döndürdü.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/sure/2/ayet/26?kaynak=1",
+      "verses": [
+        "2:26"
+      ],
+      "status": "indexed_meal_only_live_shell",
+      "note": "Temsil ve fâsıklarla sınırlanan saptırma; tefsir gövdesi canlı sayfada erişilemedi.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/34/27-ayet-tefsiri",
+      "verses": [
+        "2:27"
+      ],
+      "status": "indexed_tafsir_excerpt_read",
+      "note": "Emre karşı gelenlerin ahdi bozmaları ve diğer davranış örneklerinin açıklamasının başlangıcı okundu.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "verses": [
+        "1:1"
+      ],
+      "status": "indexed_tafsir_read",
+      "note": "Kur’an Yolu 1/58–59: besmele sayımı, eylemin örtük yüklemi, isimler ve Allah'tan yardım dileme.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/V%C3%A2k%C4%B1a-suresi/5036/57-74-ayet-tefsiri",
+      "verses": [
+        "56:74"
+      ],
+      "status": "indexed_tafsir_excerpt_read",
+      "note": "Kur’an Yolu 5/225–227: nimetlerden ibret ve diriliş; azîm sıfatının iki gramer yorumu.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Hucur%C3%A2t-suresi/4619/7-ayet-tefsiri",
+      "verses": [
+        "49:7"
+      ],
+      "status": "indexed_meal_only",
+      "note": "İman sevgisi, inkâr ve isyanın çirkin gösterilmesi; 49:8'in ayrı tefsiri okunmadı.",
+      "date": "2026-12-15"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4161,13 +4243,13 @@
     "verses_scanned": 83,
     "comparisons": 517505,
     "candidates": 10452,
-    "final_reviewed": 62,
-    "accepted": 52,
-    "rejected": 10,
-    "pending": 10390,
+    "final_reviewed": 70,
+    "accepted": 59,
+    "rejected": 11,
+    "pending": 10382,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 50
+    "retained": 57
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5387,8 +5469,12 @@
     "workflowCommit": "8d35e247290ba2b461c12bcb48ec3826f1635cf2",
     "run": 49530824828,
     "job": 152494912878,
-    "status": "in_progress",
-    "policy": "Check current push run and discover job; do not repeat while active."
+    "status": "discovery_completed_zip_archive_pending",
+    "policy": "Check current push run and discover job; do not repeat while active.",
+    "artifact": 16876412580,
+    "artifactSha256": "cd13a98e0967c8d159b83721ce22e72dc9e31af324ecac7e485c67129e29a777",
+    "candidates": 846,
+    "comparisons": 43645
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5737,6 +5823,29 @@
       "reviewBlind": false,
       "verification": {
         "method": "Exact UTF16 slices, verified rank directions, canonical IDs, indexed Kur’an Yolu text; new CI pending."
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261215-m.json",
+      "uniquePairsChecked": 9,
+      "resolvedPairs": 5,
+      "retainedPairs": 4,
+      "retainedRelations": 4,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 1,
+      "heldPairs": 4,
+      "resolvedDirections": 8,
+      "retainedDirections": 7,
+      "newDirections": 0,
+      "rejectedDirections": 1,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "de6eebac529c406e6beb2d91a5f47fd650ea7e20",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Pinned corpus exact UTF16 spans and existing canonical relation IDs; source excerpt or explicit access limitation documented; prior decisions excluded.",
+        "ci": "Pending next archive run"
       }
     }
   ],
@@ -6717,10 +6826,10 @@
     "archivedQueries": 83,
     "directionalCandidates": 10452,
     "uniqueCandidatePairs": 10290,
-    "resolvedPairs": 45,
-    "resolvedDirections": 62,
-    "openDirections": 10390,
-    "heldPairs": 5,
+    "resolvedPairs": 50,
+    "resolvedDirections": 70,
+    "openDirections": 10382,
+    "heldPairs": 9,
     "activeGraphDelta": 0
   }
 }
