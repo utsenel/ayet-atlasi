@@ -1,0 +1,357 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "512f26af1f47484dda3ab547ede54b69a3d58846",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Skor kullanılmadı; bağımsız kör etiket değildir. Açık kaynak atıfları ayrı tutuldu; seed doğrulaması bekleyen iki çift nihai sayılmadı."
+  },
+  "sources": [
+    {
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/38/31-33-ayet-tefsiri",
+      "verses": [
+        "2:31",
+        "2:32",
+        "2:33"
+      ],
+      "summaryTr": "İsimlerin öğretilmesi ve meleklere gösterilmesi, ardından Âdem'in bildirmesi; isimlerin mahiyeti için alternatif açıklamalar."
+    },
+    {
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri",
+      "verses": [
+        "19:88",
+        "19:89",
+        "19:90",
+        "19:91",
+        "19:92"
+      ],
+      "summaryTr": "91. ayet çocuk isnadının çirkinliğini vurgulayan pasajın gerekçe parçasıdır; ilahî ihtiyaç ve benzerlik reddedilir."
+    },
+    {
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Zuhruf-suresi/4344/19-ayet-tefsiri",
+      "verses": [
+        "43:19"
+      ],
+      "summaryTr": "Meleklerin dişi sayılması, tanıklık sorusu ve vahiy bilgisi; ibâd ve inde okuyuşları."
+    },
+    {
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "id": "s4",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/bakara-suresi/14/7-ayet-tefsiri",
+      "verses": [
+        "2:7"
+      ],
+      "summaryTr": "83:14 açık atfı; kesb, kalbin kararması ve insanın sorumluluğu hakkında açıklama."
+    },
+    {
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "id": "s5",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Mutaffif%C3%AEn-suresi/5855/7-17-ayet-tefsiri",
+      "verses": [
+        "83:12",
+        "83:13",
+        "83:14"
+      ],
+      "summaryTr": "Süregelen günahların kalbi karartması ve hakikati kavramayı engellemesi."
+    },
+    {
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "id": "s6",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/160/153-ayet-tefsiri",
+      "verses": [
+        "2:153"
+      ],
+      "summaryTr": "2:45 açık atfı; ortak sabır ve namaz buyruğu, farklı muhatap ve ayrı ek hükümler."
+    },
+    {
+      "status": "historical_indexed_tafsir_read",
+      "date": "2026-12-14",
+      "id": "s7",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "verses": [
+        "1:1"
+      ],
+      "summaryTr": "Önceki kayıt: besmele, başlangıç ifadesi ve sayım farklılıkları; bu tur tekrar okunmadı."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "2:31",
+        "2:33"
+      ],
+      "reviewTr": "31'de Allah isimleri Âdem'e öğretir; meleklere doğruluk şartıyla isimleri söyleme talebi yöneltilir. 33'te Âdem, Allah'ın emriyle aynı isimleri meleklere bildirir ve ilahî bilgi yeniden vurgulanır. Öğretme ve bildirme farklı aktörlü, aynı anlatı içindeki araç-sonuç ilişkisidir; isimlerin mahiyeti kesinleştirilmez. Kanonik yön ve tür korunur, ters keşif yeni kenar değildir.",
+      "sourceIds": [
+        "s1"
+      ],
+      "contextVerseIds": [
+        "2:30",
+        "2:32"
+      ],
+      "discoveryDirections": [
+        [
+          "2:31",
+          "2:33"
+        ],
+        [
+          "2:33",
+          "2:31"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+        "قَالَ يَٰٓـَٔادَمُ أَنۢبِئْهُم بِأَسْمَآئِهِمْ فَلَمَّآ أَنۢبَأَهُم بِأَسْمَآئِهِمْ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ غَيْبَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنتُمْ تَكْتُمُونَ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:31",
+          "text": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+          "start": 0,
+          "end": 150,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "2:33",
+          "text": "قَالَ يَٰٓـَٔادَمُ أَنۢبِئْهُم بِأَسْمَآئِهِمْ فَلَمَّآ أَنۢبَأَهُم بِأَسْمَآئِهِمْ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ غَيْبَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنتُمْ تَكْتُمُونَ",
+          "start": 0,
+          "end": 214,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-learning-reporting",
+          "from": "s002a-031-teach",
+          "to": "s002a-033-adam-informs",
+          "type": "means_to_goal"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:1",
+        "19:91"
+      ],
+      "reviewTr": "Besmele Allah'ın adıyla başlangıç, 19:91 ise başkalarının Rahmân'a çocuk isnadını 90'daki tepkinin gerekçesi olarak nakleder. Ortak ilahî ad, isnadı rahmetin açıklamasına dönüştürmez; 92'deki reddi 91'in bağımsız önermesi saymayız. Doğrudan anlam veya ayrı analitik köprü için ayırt edici katkı yok.",
+      "sourceIds": [
+        "s7",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "19:88",
+        "19:89",
+        "19:90",
+        "19:92"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "19:91"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "أَن دَعَوْا۟ لِلرَّحْمَٰنِ وَلَدًا"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "19:91",
+          "text": "أَن دَعَوْا۟ لِلرَّحْمَٰنِ وَلَدًا",
+          "start": 0,
+          "end": 34,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:1",
+        "43:19"
+      ],
+      "reviewTr": "Besmele başlangıç ifadesidir. 43:19'da meleklerin dişi sayılması başkalarının iddiası, tanıklık sorusu ve sorgu ise ilahî eleştiridir. Rahmân'ın kulları tamlaması ilahî adı paylaşır ama besmelenin eylemini veya sıfatlarının içeriğini açıklamaz; kıraat farkı da korunmalıdır. Düşük sıradaki adayın anlam ve analitik köprüsü kanıtlanmadı.",
+      "sourceIds": [
+        "s7",
+        "s3"
+      ],
+      "contextVerseIds": [
+        "43:17",
+        "43:18",
+        "43:20"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "43:19"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "وَجَعَلُوا۟ ٱلْمَلَٰٓئِكَةَ ٱلَّذِينَ هُمْ عِبَٰدُ ٱلرَّحْمَٰنِ إِنَٰثًا أَشَهِدُوا۟ خَلْقَهُمْ سَتُكْتَبُ شَهَٰدَتُهُمْ وَيُسْـَٔلُونَ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "43:19",
+          "text": "وَجَعَلُوا۟ ٱلْمَلَٰٓئِكَةَ ٱلَّذِينَ هُمْ عِبَٰدُ ٱلرَّحْمَٰنِ إِنَٰثًا أَشَهِدُوا۟ خَلْقَهُمْ سَتُكْتَبُ شَهَٰدَتُهُمْ وَيُسْـَٔلُونَ",
+          "start": 0,
+          "end": 135,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:7",
+        "83:14"
+      ],
+      "reviewTr": "2:7 Allah'a nispet edilen mühürleme ve azap bildirimidir; 83:14 insanların kesbettiği davranışların kalbi kaplamasını bildirir. Kur'an Yolu 2:7 tefsiri 83:14'e açıkça yönlendirir. İki fiil ve aktör özdeş değildir; açıklama kanalı sorumluluk ve idrak kapanması ile sınırlıdır. Kaynak yönü 2:7→83:14; semantik yön/tür ancak kanonik önerme hizalaması ve V5 seed denetimiyle sonuçlanabilir. Mevcut snapshot'ta çift bulunmadı; yeni graf kenarı yazılmadı.",
+      "sourceIds": [
+        "s4",
+        "s5"
+      ],
+      "contextVerseIds": [
+        "2:6",
+        "83:11",
+        "83:12",
+        "83:13"
+      ],
+      "discoveryDirections": [
+        [
+          "2:7",
+          "83:14"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ وَعَلَىٰٓ أَبْصَٰرِهِمْ غِشَٰوَةٌ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+        "كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:7",
+          "text": "خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ وَعَلَىٰٓ أَبْصَٰرِهِمْ غِشَٰوَةٌ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+          "start": 0,
+          "end": 112,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "83:14",
+          "text": "كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+          "start": 0,
+          "end": 61,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "hold_seed_integration",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:45",
+        "2:153"
+      ],
+      "reviewTr": "Her iki ayette sabır ve namazla yardım isteme emri ortak; 2:45'te huşû sahibi olanlar için ağırlık istisnası, 2:153'te iman edenlere hitap ve Allah'ın sabredenlerle beraberliği vardır. Kur'an Yolu 153 tefsiri 45'e açık atıf yapar; tarihî muhatap farkını özellikle açıklar. Atıf 2:153→2:45, keşif 2:45→2:153; yeni anlam kenarı önermeye ve seed sözleşmesine göre ayrıştırılmalı. Snapshot'ta mevcut çift görülmedi; kaynak kaydı korunur, sonuç değil.",
+      "sourceIds": [
+        "s6"
+      ],
+      "contextVerseIds": [
+        "2:44",
+        "2:46",
+        "2:152",
+        "2:154"
+      ],
+      "discoveryDirections": [
+        [
+          "2:45",
+          "2:153"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ",
+        "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:45",
+          "text": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ",
+          "start": 0,
+          "end": 91,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "2:153",
+          "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+          "start": 0,
+          "end": 106,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "hold_seed_integration",
+      "relations": [],
+      "sourceAttributionChange": false
+    }
+  ]
+}
