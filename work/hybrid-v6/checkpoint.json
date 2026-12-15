@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 22,
+    "reviewed": 23,
     "accepted": 18,
-    "rejected": 4,
-    "pending": 847,
+    "rejected": 5,
+    "pending": 846,
     "retained": 16
   },
-  "status": "page5_archive_verified; page6_discovery_queued; pilot_editorial_partial",
+  "status": "page5_archive_verified; page6_discovery_success_pending_full_archive; pilot_editorial_partial",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -725,6 +725,20 @@
         "1:3"
       ],
       "note": "İki rahmet isminin açıklaması için 1:1'e yönlendirme vardır; 1:2–1:3 çiftine açık atıf değil."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C4%B0n%C5%9Fik%C3%A2k-suresi/5900/16-25-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "84:20",
+        "84:21",
+        "84:22",
+        "84:23",
+        "84:24",
+        "84:25"
+      ],
+      "note": "Kur’an Yolu 5/586–588: 20–24 inkâr, secde etmeme, yalanlama ve ceza uyarısı bağlamı; 25'in Arapça ve meali görüldü, 25 için ayrı açıklama yok; Fâtiha'ya açık atıf görülmedi."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4015,7 +4029,7 @@
       "required_unique_pairs": 19,
       "required_directional_candidates": 24,
       "provisional_nonrequired_pairs": 96,
-      "final_decisions": 16
+      "final_decisions": 17
     }
   },
   "prefetch": {
@@ -4090,10 +4104,10 @@
     "verses_scanned": 36,
     "comparisons": 224460,
     "candidates": 4504,
-    "final_reviewed": 23,
+    "final_reviewed": 24,
     "accepted": 19,
-    "rejected": 4,
-    "pending": 4481,
+    "rejected": 5,
+    "pending": 4480,
     "pages_complete": 0,
     "surahs_complete": 0,
     "retained": 17
@@ -5183,10 +5197,10 @@
     "reason": "CI rebuild proves s006-c-r-1-45 exists; preserve work-only draft history, never stage it."
   },
   "testsLatestVerified": {
-    "run": 49457091989,
-    "job": 152245094550,
+    "run": 49464420366,
+    "job": 152269536287,
     "conclusion": "success",
-    "tests": "npm test/build/validate:worker/progress:surahs and 19 research tests passed; existing 2374 meaning edges, 0 expert reviewed."
+    "tests": "npm test/build/validate:worker/progress:surahs and 19 research tests passed; no publication"
   },
   "snapshotReconciliation": {
     "status": "resolved_rebuild_matches_historical_required_set",
@@ -5294,9 +5308,16 @@
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BCresi-2/ayet-30/diyanet-isleri-baskanligi-meali-1",
     "workflowCommit": "fc8ba336864ccf390bc4601e12b293f1eb2eb241",
     "run": 49464420366,
-    "job": null,
-    "status": "queued_after_verified_page_5_archive",
-    "policy": "Check current push run and discover job; do not repeat while active."
+    "job": 152269536287,
+    "status": "success_pending_full_archive",
+    "policy": "Check current push run and discover job; do not repeat while active.",
+    "artifact": 16846022733,
+    "artifactSha256": "21cc20c73232e1ed4f3d0a2829b3b670a5634d7ddc56041823d8cfa99e9d09d9",
+    "expiry": "2026-12-18T05:23:10Z",
+    "verses_scanned": 8,
+    "comparisons": 49880,
+    "candidates": 1016,
+    "verification": "Actions logs verified query coverage and artifact digest; full ZIP corpus/rank replay pending"
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5486,6 +5507,29 @@
       "reviewBlind": false,
       "verification": {
         "method": "historical exact Arabic spans and canonical seed; source read; CI pending"
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-f.json",
+      "uniquePairsChecked": 1,
+      "resolvedPairs": 1,
+      "retainedPairs": 0,
+      "retainedRelations": 0,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 1,
+      "heldPairs": 0,
+      "resolvedDirections": 1,
+      "retainedDirections": 0,
+      "newDirections": 0,
+      "rejectedDirections": 1,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "14473e4a4c2c1285777cb66cb359f6a9c4ccd664",
+      "reviewBlind": false,
+      "verification": {
+        "method": "exact UTF16 corpus spans and checked-in graph; Kur’an Yolu indexed passage read; rebuilt graph check pending",
+        "ci": "pending"
       }
     }
   ],
@@ -5811,7 +5855,22 @@
       "pending": 601,
       "lastVerse": "2:29",
       "nextVerse": "2:30",
-      "recordPath": "work/hybrid-v6/surah-002/batch-025-029.json"
+      "recordPath": "work/hybrid-v6/surah-002/batch-025-029.json",
+      "archiveCommit": "14473e4a4c2c1285777cb66cb359f6a9c4ccd664",
+      "archiveVerification": {
+        "run": 49464420366,
+        "job": 152269221553,
+        "conclusion": "success",
+        "checks": [
+          "ZIP digest",
+          "6235 targets per query",
+          "exact corpus and target text",
+          "required set and source evidence",
+          "four channel rank integrity",
+          "npm test/build/validate:worker/progress:surahs",
+          "10 research tests"
+        ]
+      }
     }
   ],
   "h01": {
