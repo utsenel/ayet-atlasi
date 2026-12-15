@@ -28,7 +28,7 @@
     "pending": 839,
     "retained": 19
   },
-  "status": "page11_archive_verified; page12_discovery_queued; pilot_editorial_partial",
+  "status": "page11_archive_verified; page12_discovery_running; nine_additional_pairs_final",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -4161,13 +4161,13 @@
     "verses_scanned": 83,
     "comparisons": 517505,
     "candidates": 10452,
-    "final_reviewed": 48,
-    "accepted": 39,
-    "rejected": 9,
-    "pending": 10404,
+    "final_reviewed": 62,
+    "accepted": 52,
+    "rejected": 10,
+    "pending": 10390,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 37
+    "retained": 50
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5325,6 +5325,27 @@
       "to": "56:74",
       "url": "https://kuran.diyanet.gov.tr/tefsir/V%C3%A2k%C4%B1a-suresi/5075/96-ayet-tefsiri",
       "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage"
+    },
+    {
+      "from": "2:7",
+      "to": "4:155",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/bakara-suresi/14/7-ayet-tefsiri",
+      "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage",
+      "scope": "Mühürleme/karartma ve insan tercihi; mevcut koşuda registry değişmez."
+    },
+    {
+      "from": "2:7",
+      "to": "12:105",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/bakara-suresi/14/7-ayet-tefsiri",
+      "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage",
+      "scope": "Mühürleme/karartma ve insan tercihi; mevcut koşuda registry değişmez."
+    },
+    {
+      "from": "2:7",
+      "to": "83:14",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/bakara-suresi/14/7-ayet-tefsiri",
+      "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage",
+      "scope": "Mühürleme/karartma ve insan tercihi; mevcut koşuda registry değişmez."
     }
   ],
   "queueIntegrityLatest": {
@@ -5365,8 +5386,8 @@
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/bakara-suresi-2/ayet-77/diyanet-isleri-baskanligi-meali-1",
     "workflowCommit": "8d35e247290ba2b461c12bcb48ec3826f1635cf2",
     "run": 49530824828,
-    "job": null,
-    "status": "queued_after_verified_page_11_archive",
+    "job": 152494912878,
+    "status": "in_progress",
     "policy": "Check current push run and discover job; do not repeat while active."
   },
   "lightweightCheck": {
@@ -5694,6 +5715,28 @@
       "reviewBlind": false,
       "verification": {
         "method": "Pinned corpus exact UTF16 slices, existing canonical relation IDs and rank directions, indexed source excerpts; full CI pending."
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261215-l.json",
+      "uniquePairsChecked": 9,
+      "resolvedPairs": 9,
+      "retainedPairs": 8,
+      "retainedRelations": 9,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 1,
+      "heldPairs": 0,
+      "resolvedDirections": 14,
+      "retainedDirections": 13,
+      "newDirections": 0,
+      "rejectedDirections": 1,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "3d1260ac3a9e891f8db2e21c767a00a19750f54d",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Exact UTF16 slices, verified rank directions, canonical IDs, indexed Kur’an Yolu text; new CI pending."
       }
     }
   ],
@@ -6671,14 +6714,13 @@
   ],
   "queueIntegrityCurrent": {
     "date": "2026-12-15",
-    "archivedQueries": 76,
-    "directionalCandidates": 9515,
-    "uniqueCandidatePairs": 9383,
-    "resolvedPairs": 36,
-    "resolvedDirections": 48,
-    "openDirections": 9467,
+    "archivedQueries": 83,
+    "directionalCandidates": 10452,
+    "uniqueCandidatePairs": 10290,
+    "resolvedPairs": 45,
+    "resolvedDirections": 62,
+    "openDirections": 10390,
     "heldPairs": 5,
-    "activeGraphDelta": 0,
-    "notes": "Archive verified by job 152458823070. Fatiha 59:22 source reference reconfirmed with numbering variant, still held for anchor and seed."
+    "activeGraphDelta": 0
   }
 }
