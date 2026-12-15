@@ -4243,13 +4243,13 @@
     "verses_scanned": 83,
     "comparisons": 517505,
     "candidates": 10452,
-    "final_reviewed": 70,
-    "accepted": 59,
+    "final_reviewed": 71,
+    "accepted": 60,
     "rejected": 11,
-    "pending": 10382,
+    "pending": 10381,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 57
+    "retained": 58
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5428,6 +5428,14 @@
       "url": "https://kuran.diyanet.gov.tr/tefsir/bakara-suresi/14/7-ayet-tefsiri",
       "status": "explicit_reference_verified_indexed_pending_registry_on_relevant_passage",
       "scope": "Mühürleme/karartma ve insan tercihi; mevcut koşuda registry değişmez."
+    },
+    {
+      "from": "13:25",
+      "to": "2:27",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ra%27d-S%C3%BBresi-13/ayet-19/kuran-yolu-meali-5",
+      "scope": "Ahit ve onu bozanların açıklaması; kaynak atfı ayrı yön",
+      "status": "indexed_text_read",
+      "date": "2026-12-15"
     }
   ],
   "queueIntegrityLatest": {
@@ -5847,6 +5855,29 @@
         "method": "Pinned corpus exact UTF16 spans and existing canonical relation IDs; source excerpt or explicit access limitation documented; prior decisions excluded.",
         "ci": "Pending next archive run"
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261215-n.json",
+      "uniquePairsChecked": 1,
+      "resolvedPairs": 1,
+      "retainedPairs": 1,
+      "retainedRelations": 1,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 1,
+      "retainedDirections": 1,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "d49c7339f1f8eec0265611043bcb7517cb002f01",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Full original corpus spans, canonical relation ID, indexed Kur’an Yolu explicit citation; prior hold preserved",
+        "ci": "pending"
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -6164,11 +6195,11 @@
       "expiry": "2026-12-18T04:06:18Z",
       "rankPath": "work/hybrid-v6/surah-002/ranks-025-029.tsv",
       "sourceEvidence": [],
-      "reviewed": 3,
-      "accepted": 3,
-      "retained": 3,
+      "reviewed": 4,
+      "accepted": 4,
+      "retained": 4,
       "rejected": 0,
-      "pending": 598,
+      "pending": 597,
       "lastVerse": "2:29",
       "nextVerse": "2:30",
       "recordPath": "work/hybrid-v6/surah-002/batch-025-029.json",
@@ -6826,10 +6857,10 @@
     "archivedQueries": 83,
     "directionalCandidates": 10452,
     "uniqueCandidatePairs": 10290,
-    "resolvedPairs": 50,
-    "resolvedDirections": 70,
-    "openDirections": 10382,
-    "heldPairs": 9,
+    "resolvedPairs": 51,
+    "resolvedDirections": 71,
+    "openDirections": 10381,
+    "heldPairs": 8,
     "activeGraphDelta": 0
   }
 }
