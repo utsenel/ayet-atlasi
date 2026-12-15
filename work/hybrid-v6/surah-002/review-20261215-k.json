@@ -1,0 +1,736 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "source_and_canonical_reconciliation",
+  "firstPassHead": "858fd549dbfc4fb19f808ac7efbcfdb80da85bfb",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": false,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Adaylar ve kanonik ilişkiler görüldü; bağımsız kör etiket değildir. Sekiz mevcut çift korunur, bir düşük sıralı doğrudan anlam adayı reddedilir. V5 veri paketi ve etkin graf değişmez."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/11/4-ayet-tefsiri",
+      "verses": [
+        "2:4"
+      ],
+      "summaryTr": "Vahyin kaynak birliği ve önceki peygamberlere iman; amelî hükümlerin değişebilmesi.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/12/5-ayet-tefsiri",
+      "verses": [
+        "2:5"
+      ],
+      "summaryTr": "Kur’an'ı rehber edinen takvâ sahiplerinin doğru yol ve hedefe erişmesi; 2–4 nitelikleri bir bütün.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/13/6-ayet-tefsiri",
+      "verses": [
+        "2:6"
+      ],
+      "summaryTr": "İndeksli girişte küfrün hakikati reddetme anlamı açıklanır; görülen kesit tam yorum değildir.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s4",
+      "url": "https://islamiyet.gen.tr/kuran/yasin-suresi/10",
+      "verses": [
+        "36:8",
+        "36:9",
+        "36:10"
+      ],
+      "summaryTr": "Kur’an Yolu aktarımında dirençli inkârcıların temsili durumu, dünyevî ve uhrevî yorum ayrımı. Diyanet canlı metni kabuk döndürdü.",
+      "status": "third_party_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s5",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Nahl-suresi/1686/125-ayet-tefsiri",
+      "verses": [
+        "16:125"
+      ],
+      "summaryTr": "Davet ve tartışma yöntemleri; hitabın genişliği, hikmet, öğüt, güzel üslup. Kur’an Yolu 3/453–454.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s6",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/15/8-ayet-tefsiri",
+      "verses": [
+        "2:8"
+      ],
+      "summaryTr": "İman iddiası ile içten inanmama arasındaki ayrım.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s7",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/16/9-ayet-tefsiri",
+      "verses": [
+        "2:9"
+      ],
+      "summaryTr": "Gizli inkârın ve aldatma sanısının sahibine dönen sonucu. Kur’an Yolu 1/80.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s8",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/17/10-ayet-tefsiri",
+      "verses": [
+        "2:10"
+      ],
+      "summaryTr": "Kalbin ahlâk ve vicdan yönü; nifakın artan bozukluğu. Kur’an Yolu 1/80.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s9",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BBresi-2/ayet-6/diyanet-vakfi-meali-4",
+      "verses": [
+        "2:11",
+        "2:12"
+      ],
+      "summaryTr": "11'in tefsiri kendi yolunu doğru sanmanın bilgi ve delil bakımından eleştirisini yapar; 12'nin metni ve meali görüldü. 1/80–81.",
+      "status": "indexed_tafsir_and_meal_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s10",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/21/14-16-ayet-tefsiri",
+      "verses": [
+        "2:14",
+        "2:15",
+        "2:16"
+      ],
+      "summaryTr": "Gizli alay ve ona uygun ilahî karşılık; hidayet yerine sapkınlık seçiminin sonucu. Kur’an Yolu 1/81–82.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s11",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "verses": [
+        "1:1"
+      ],
+      "summaryTr": "Besmelede örtük başlangıç eylemi, Allah adına ve yardımına yönelme, rahmet isimleri. Kur’an Yolu 1/58–59.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s12",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/M%C3%BClk-suresi/5242/1-5-ayet-tefsiri",
+      "verses": [
+        "67:1",
+        "67:2",
+        "67:3",
+        "67:4",
+        "67:5"
+      ],
+      "summaryTr": "Pasajın görülen girişinde ilahî kudret ve eserlerinin örneklenmesi; 3. ayete özel tefsir kısmı tam görülmedi.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s13",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/sure/59/ayet/22?kaynak=1",
+      "verses": [
+        "59:22",
+        "59:23",
+        "59:24"
+      ],
+      "summaryTr": "İki rahmet isminin anlamı için Fâtiha 1:1'e açık atıf görüldü. Kur’an Yolu 5/303–304.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s14",
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=22&mode=tefsir&sure=59",
+      "verses": [
+        "59:22",
+        "59:23",
+        "59:24"
+      ],
+      "summaryTr": "Aynı isim açıklamasının diğer portal görünümünde 1:3 olarak numaralandırıldığı görüldü. İki görünüm ve isim kapsamı ayrı tutulur.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "2:4",
+        "2:5"
+      ],
+      "reviewTr": "2:4'te vahye ve önceki vahye iman, ayrıca ahirete kesin inanma nitelikleri vardır. 2:5'te işaret zamiri 2–4'te nitelenen gruba döner; Rabden gelen rehberlik ve kurtuluş bildirimi ilahî anlatımdır. Tek şart veya tek eylem olarak 2:4'ü yeterli saymadan, sonraki hüküm birlikte okuma kazancı sağlar. Şart/istisna eklenmez. Mevcut tamamlayıcı yön korunur.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "2:2",
+        "2:3"
+      ],
+      "discoveryDirections": [
+        [
+          "2:4",
+          "2:5"
+        ],
+        [
+          "2:5",
+          "2:4"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ",
+        "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ"
+      ],
+      "evidence": [
+        {
+          "text": "يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ",
+          "start": 12,
+          "end": 75,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:4"
+        },
+        {
+          "text": "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+          "start": 42,
+          "end": 76,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:5"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-revelation-success",
+          "from": "s002a-004-revelation",
+          "to": "s002a-005-success",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:5",
+        "2:6"
+      ],
+      "reviewTr": "Önceki grubun hidayet ve kurtuluş bildirimi ile uyarı karşısında iman etmeyen grup farklı göndergelerdir. 2:6'daki uyarma/uyarmama seçenekleri ve iman etmeme olumsuzluğu korunur. Karşıt okuma rehberliğe açık ve kapalı tutumları ayırt eder; herkese ilişkin değişmez kader hükmü veya daveti bırakma emri çıkarılmaz.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "contextVerseIds": [
+        "2:2",
+        "2:3",
+        "2:4",
+        "2:7"
+      ],
+      "discoveryDirections": [
+        [
+          "2:5",
+          "2:6"
+        ],
+        [
+          "2:6",
+          "2:5"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "أُو۟لَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ",
+        "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ"
+      ],
+      "evidence": [
+        {
+          "text": "أُو۟لَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ",
+          "start": 0,
+          "end": 41,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:5"
+        },
+        {
+          "text": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+          "start": 26,
+          "end": 99,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:6"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-guidance-contrast",
+          "from": "s002a-005-guidance",
+          "to": "s002a-006-unresponsive",
+          "type": "contrasted_with"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:6",
+        "36:10"
+      ],
+      "reviewTr": "Uyarı yapılsa da yapılmasa da iman etmeme bildirimi iki ayette aynı yapıyla yeniden ifade edilir. İlahî hitapta uyarının muhatabı peygamber, 'onlar' ise kendi pasajlarında nitelenen ayrı gruplardır. Olumsuz hüküm ve iki alternatif korunur. Benzer ifade bütün inkârcıları tek bir grup yapmaz, 36:11'deki öğüt alanların imkânını dışlamaz. Yâsîn kaynağı üçüncü taraf aktarımı; doğrudan Diyanet metni olarak sınıflandırılmaz.",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "contextVerseIds": [
+        "2:7",
+        "36:8",
+        "36:9",
+        "36:11"
+      ],
+      "discoveryDirections": [
+        [
+          "2:6",
+          "36:10"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+        "وَسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ"
+      ],
+      "evidence": [
+        {
+          "text": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+          "start": 26,
+          "end": 99,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:6"
+        },
+        {
+          "text": "وَسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+          "start": 0,
+          "end": 75,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "36:10"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-warning-repeat",
+          "from": "s002a-006-unresponsive",
+          "to": "s002a-x36-10-unresponsive",
+          "type": "reformulated_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:6",
+        "16:125"
+      ],
+      "reviewTr": "2:6 belirli grubun uyarıya kapanmasını bildirir; 16:125 Rabbin yoluna hikmet ve güzel öğütle çağırma emridir. Bildirim ve emir birbirinin yerine geçmez; davetin yöntemini sonuç garantisinden ayırmak okuma kazancıdır. İlk ayetin olumsuzluğu ikinciye taşınmaz, sonuç bilme yetkisi Allah'a aittir. Mevcut tamamlayıcı ilişki korunur.",
+      "sourceIds": [
+        "s3",
+        "s5"
+      ],
+      "contextVerseIds": [
+        "2:7",
+        "16:126"
+      ],
+      "discoveryDirections": [
+        [
+          "2:6",
+          "16:125"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+        "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ"
+      ],
+      "evidence": [
+        {
+          "text": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+          "start": 26,
+          "end": 99,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:6"
+        },
+        {
+          "text": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ",
+          "start": 0,
+          "end": 70,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "16:125"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-warning-call",
+          "from": "s002a-006-unresponsive",
+          "to": "s002a-x16-125-call",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:8",
+        "2:14"
+      ],
+      "reviewTr": "2:8 genel iman iddiasını ve ilahî anlatıcının inkâr değerlendirmesini içerir. 2:14'te iman edenlerle karşılaşma ve gizli çevreyle baş başa kalma koşulları altında iki farklı söz aktarılır. İlki iddianın örneği, ikincisi içtenlik değerlendirmesinin somut açıklamasıdır. Aktarılan sözler anlatıcı tarafından tasdik edilmiş sayılmaz; iki kanonik yön farklı önerme uçlarıyla korunur. Bugünkü kişilere gizli niyet atfedilmez.",
+      "sourceIds": [
+        "s6",
+        "s10"
+      ],
+      "contextVerseIds": [
+        "2:9",
+        "2:13",
+        "2:15"
+      ],
+      "discoveryDirections": [
+        [
+          "2:8",
+          "2:14"
+        ],
+        [
+          "2:14",
+          "2:8"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ",
+        "وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا",
+        "وَإِذَا خَلَوْا۟ إِلَىٰ شَيَٰطِينِهِمْ قَالُوٓا۟ إِنَّا مَعَكُمْ",
+        "وَمَا هُم بِمُؤْمِنِينَ"
+      ],
+      "evidence": [
+        {
+          "text": "يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ",
+          "start": 20,
+          "end": 73,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:8"
+        },
+        {
+          "text": "وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا",
+          "start": 0,
+          "end": 56,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:14"
+        },
+        {
+          "text": "وَإِذَا خَلَوْا۟ إِلَىٰ شَيَٰطِينِهِمْ قَالُوٓا۟ إِنَّا مَعَكُمْ",
+          "start": 57,
+          "end": 121,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:14"
+        },
+        {
+          "text": "وَمَا هُم بِمُؤْمِنِينَ",
+          "start": 74,
+          "end": 97,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:8"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-claim-case",
+          "from": "s002a-008-claim",
+          "to": "s002a-014-public-claim",
+          "type": "illustrated_by"
+        },
+        {
+          "id": "s002a-rel-private-public",
+          "from": "s002a-014-private-claim",
+          "to": "s002a-008-assessment",
+          "type": "explained_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:9",
+        "2:10"
+      ],
+      "reviewTr": "2:9'da aldatma girişimi ve hasr ile bunun yalnız kendilerine dönmesi; 2:10'da kalp bozukluğu ve yalan sebebiyle azap vardır. Aynı pasaj grubuna ilişkin ilahî anlatımlar birbirini tamamlar. 2:10'daki gerekçe yalanla sınırlıdır, 2:9'dan yeni zorunlu ceza sebebi çıkarılmaz. Ahlâkî kalp tasviri tıbbî teşhise dönüştürülmez.",
+      "sourceIds": [
+        "s7",
+        "s8"
+      ],
+      "contextVerseIds": [
+        "2:8",
+        "2:11"
+      ],
+      "discoveryDirections": [
+        [
+          "2:9",
+          "2:10"
+        ],
+        [
+          "2:10",
+          "2:9"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ",
+        "وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ"
+      ],
+      "evidence": [
+        {
+          "text": "وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ",
+          "start": 44,
+          "end": 81,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:9"
+        },
+        {
+          "text": "وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ",
+          "start": 51,
+          "end": 103,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:10"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-deceit-lies",
+          "from": "s002a-009-self",
+          "to": "s002a-010-lie-consequence",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:11",
+        "2:12"
+      ],
+      "reviewTr": "2:11'de fesat çıkarmama uyarısı yapıldığında grup kendini yalnız ıslah edici diye tanıtır; 2:12'de anlatıcı onların bozguncu olduğunu ve farkında olmadığını bildirir. İki farklı konuşmacının hasr ifadeleri arasındaki karşıtlık, öz değerlendirme ile davranışın değerlendirmesini ayırır. Uyarı koşulu ve olumsuz farkındalık korunur. Sırf ıslah kelimesine dayanılarak olumlu hüküm çıkarılmaz.",
+      "sourceIds": [
+        "s9"
+      ],
+      "contextVerseIds": [
+        "2:8",
+        "2:13"
+      ],
+      "discoveryDirections": [
+        [
+          "2:11",
+          "2:12"
+        ],
+        [
+          "2:12",
+          "2:11"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "قَالُوٓا۟ إِنَّمَا نَحْنُ مُصْلِحُونَ",
+        "أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ"
+      ],
+      "evidence": [
+        {
+          "text": "قَالُوٓا۟ إِنَّمَا نَحْنُ مُصْلِحُونَ",
+          "start": 51,
+          "end": 88,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:11"
+        },
+        {
+          "text": "أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ",
+          "start": 0,
+          "end": 36,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:12"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-false-reform",
+          "from": "s002a-011-reform-claim",
+          "to": "s002a-012-corrupt-assessment",
+          "type": "contrasted_with"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:14",
+        "2:15"
+      ],
+      "reviewTr": "2:14'te grup kendi çevresine alay ettiklerini söyler; 2:15'te ilahî anlatıcı buna karşılığı ve mühleti bildirir. İki alay ibaresi ayrı özneler ve söz edimleri taşır. Tefsir karşılığı fiile uygun ceza olarak açıklar, insanî alay ile Allah'a nisbeti özdeş kılmaz. Mevcut pasaj içi sebep-sonuç yönü bu sınırla korunur; başka bağlamlara genellenmez.",
+      "sourceIds": [
+        "s10"
+      ],
+      "contextVerseIds": [
+        "2:8",
+        "2:16"
+      ],
+      "discoveryDirections": [
+        [
+          "2:14",
+          "2:15"
+        ],
+        [
+          "2:15",
+          "2:14"
+        ]
+      ],
+      "firstProposal": "canonical_review",
+      "evidenceAr": [
+        "إِنَّمَا نَحْنُ مُسْتَهْزِءُونَ",
+        "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ"
+      ],
+      "evidence": [
+        {
+          "text": "إِنَّمَا نَحْنُ مُسْتَهْزِءُونَ",
+          "start": 122,
+          "end": 153,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:14"
+        },
+        {
+          "text": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ",
+          "start": 0,
+          "end": 27,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:15"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-mockery-requital",
+          "from": "s002a-014-mockery-claim",
+          "to": "s002a-015-counter",
+          "type": "cause_to_consequence"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:1",
+        "67:3"
+      ],
+      "reviewTr": "Fâtiha 1:1'de örtük başlangıç eylemiyle Allah'ın adı anılır; Mülk 67:3'te yaratmanın düzeni bildirilir, gözlem çağrısı ve olumsuzlukla düzensizlik görülmediği vurgulanır. Rahmân göndergesi ortak olmakla birlikte iki ayrı yüklem arasında doğrudan açıklama, şart, örnek veya sonuç ilişkisi bu aday için kanıtlanmadı. Mülk 1–5 tefsirinin yalnız giriş kesiti görüldü; açık kaynak atfı iddia edilmez. Ret sadece önerilen doğrudan anlam köprüsü içindir; ileride ayrı analitik delille yeniden açılabilir.",
+      "sourceIds": [
+        "s11",
+        "s12"
+      ],
+      "contextVerseIds": [
+        "67:1",
+        "67:2",
+        "67:4",
+        "67:5"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "67:3"
+        ]
+      ],
+      "firstProposal": "deferred_candidate_control",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "67:3",
+          "text": "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ",
+          "start": 0,
+          "end": 135,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    }
+  ],
+  "sourceFollowup": {
+    "pair": [
+      "1:1",
+      "59:22"
+    ],
+    "sourceIds": [
+      "s13",
+      "s14",
+      "s11"
+    ],
+    "status": "explicit_indexed_reference_reconfirmed_with_numbering_variant",
+    "scope": "Rahmân ve Rahîm isimlerinin açıklaması; bir görünüm 1:1, diğer görünüm 1:3 gösteriyor. Besmele ve isim ayetinin metin kimlikleri değişmez. Önceki hold_seed/anchor gereksinimi çözülmedi; nihai anlam kararı ve kaynak sicili değişikliği yok."
+  }
+}
