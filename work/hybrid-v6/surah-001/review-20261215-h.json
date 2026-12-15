@@ -1,0 +1,99 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "a6c1e3e45045b468308c2f00092f6acd7879c8eb",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Kanonik kayıt ve önceki not görüldü. Kaynak kesiti üçüncü taraf aktarımı; doğrudan Diyanet metni açılmadı. Yeni kaynak atfı veya kenar yok."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/7/7-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:7"
+      ],
+      "summaryTr": "Kur’an Yolu 1/64–65: doğru ve yanlış yolların tarihî örnekleri ve ibretleri; âmin ayet dışıdır. Okunan metinde Nisâ 69'a açık atıf yok."
+    },
+    {
+      "id": "s2",
+      "url": "https://islamiyet.gen.tr/kuran/nisa-suresi/69",
+      "originalUrl": "https://kuran.diyanet.gov.tr/tefsir/Nis%C3%A2-suresi/562/69-70-ayet-tefsiri",
+      "status": "mirror_tafsir_excerpt_read_original_shell_only",
+      "date": "2026-12-15",
+      "verses": [
+        "4:69",
+        "4:70"
+      ],
+      "summaryTr": "Kur’an Yolu olarak aktarılan 69–70 kesitinde sahabinin cennette peygamberle beraber olma endişesi ve Allah'a/resulüne itaat edenlere verilen beraberlik müjdesi anlatılır. Özgün portal kabuk döndürdü; tam metin ve Fâtiha'ya açık atıf doğrulanmadı."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:7",
+        "4:69"
+      ],
+      "reviewTr": "Fâtiha 6–7'de kulun çoğul duası, Allah'ın nimet verdiği kimselerin yoluna yöneltilme talebidir; gazaba uğrayan ve sapanların yolu olumsuz sınırdır. Nisâ 66–68'de şartlı itaat ve hidayet bağlamını 69'da Allah'a ve resulüne itaat edenlerin nimet verilen peygamberler, sıddıklar, şehitler ve salihlerle beraberliği izler; 70 bunu Allah'ın lütfu olarak niteler. Ortak gönderge nimet veren Allah ve nimet verilen olumlu gruptur. 4:69 ilahî bildirim ve açık koşul, 1:7 dua ve olumsuz sınırlamadır; 4:69 beraberliği bildirir, 1:7 yol talebidir. Bu açıklayıcı katkı olumlu grubun örneklenmesiyle sınırlıdır, tüm nimetlerin tanımı veya dışlanan grupların kimliği değildir. Kur’an Yolu Fâtiha metni tarihî örnek/ibret bağlamı; Nisâ kesiti ahirette beraberlik bağlamıdır. Doğrudan çift atfı saptanmadı. Mevcut editoryal explained_by yönü korunur; ters semantik veya ayrı analitik kenar eklenmez.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "1:6",
+        "4:66",
+        "4:67",
+        "4:68",
+        "4:70"
+      ],
+      "discoveryDirections": [
+        [
+          "1:7",
+          "4:69"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+        "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ وَحَسُنَ أُو۟لَٰٓئِكَ رَفِيقًا"
+      ],
+      "evidence": [
+        {
+          "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+          "start": 0,
+          "end": 39,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:7"
+        },
+        {
+          "text": "وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ وَحَسُنَ أُو۟لَٰٓئِكَ رَفِيقًا",
+          "start": 0,
+          "end": 191,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "4:69"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-favor-company",
+          "from": "s001-favored-path",
+          "to": "s001-favored-company",
+          "type": "explained_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
