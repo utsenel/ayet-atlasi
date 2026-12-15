@@ -7,21 +7,63 @@ on:
     inputs:
       surah:
         description: 'Surah number'
-        default: '1'
+        default: '2'
       start:
         description: 'First verse'
-        default: '1'
+        default: '17'
       end:
         description: 'Last verse'
-        default: '7'
+        default: '24'
 permissions:
   contents: read
 concurrency:
   group: hybrid-v6-discovery
   cancel-in-progress: false
 jobs:
+  archive_previous:
+    if: github.event.repository.visibility == 'public' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download original completed artifact without re-zipping
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$GITHUB_REPOSITORY" = utsenel/ayet-atlasi
+          test "$GITHUB_REF" = refs/heads/research/hybrid-v6
+          gh api /repos/"$GITHUB_REPOSITORY"/actions/artifacts/16832033032/zip > "$RUNNER_TEMP/bakara-006-016.zip"
+          echo "58d5dcc4602bd3b31572ad5f323026e683820c9dc9c3bfb19e4a1f72f7f5e058  $RUNNER_TEMP/bakara-006-016.zip" | sha256sum -c -
+      - name: Validate corpus, required evidence and archive candidate ledger
+        run: |
+          npm test
+          npm run build
+          npm run validate:worker
+          npm run progress:surahs
+          python research/hybrid-v6/archive_006_016.py "$RUNNER_TEMP/bakara-006-016.zip"
+          python -m unittest discover -s research/hybrid-v6 -p 'test_batch.py' -v
+          python -m unittest discover -s research/hybrid-v6 -p 'test_review_draft.py' -v
+          python -m unittest discover -s research/hybrid-v6 -p 'test_source_refs.py' -v
+      - name: Persist only verified queue records (fast-forward only)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- work/hybrid-v6/checkpoint.json work/hybrid-v6/surah-002/ranks-006-016.tsv work/hybrid-v6/surah-002/batch-006-016.json
+          git diff --cached --stat
+          git commit -m "Preserve verified Bakara 6-16 candidate ranks and advance discovery checkpoint"
+          git push origin HEAD:refs/heads/research/hybrid-v6
   discover:
-    if: github.event.repository.visibility == 'public'
+    needs: archive_previous
+    if: github.event.repository.visibility == 'public' && needs.archive_previous.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
@@ -58,8 +100,8 @@ jobs:
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
           inputs=event.get('inputs') or {}
           s=int(inputs.get('surah','2'))
-          a=int(inputs.get('start','6'))
-          b=int(inputs.get('end','16'))
+          a=int(inputs.get('start','17'))
+          b=int(inputs.get('end','24'))
           assert 1<=s<=114 and 1<=a<=b and b-a<30
           vs=json.load(open('data/corpus.json',encoding='utf-8'))['verses']
           requested=[f'{s}:{i}' for i in range(a,b+1)]
