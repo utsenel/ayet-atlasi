@@ -1,0 +1,248 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "7aebcda6b61d0ca07fe3dfe7f727fe9c8d233996",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki notlar görüldüğü için kör etiket değildir. Özgün korpus, UTF-16 delil ve kanonik yön kontrol edildi; açık çift atfı iddia edilmez."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:1"
+      ],
+      "summaryTr": "Kur’an Yolu 1/58–59: besmelede açıkça bulunmayan eylemin başlangıç bağlamından anlaşıldığı, besmele sayımı konusunda farklı görüşler ve Allah'a yöneliş açıklanır."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/neml-suresi-27/ayet-29/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "verses": [
+        "27:28",
+        "27:29",
+        "27:30",
+        "27:31"
+      ],
+      "summaryTr": "Mektubun Süleyman tarafından hüdhüd aracılığıyla gönderilmesi, besmeleyle başlaması ve davetin dinî ve siyasî boyutu açıklanır. Okunan kesitte Fâtiha'ya açık atıf yok."
+    },
+    {
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/6/6-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:6"
+      ],
+      "summaryTr": "Doğru yol istemi, insanın kendine yeterli olmayışı ve ilahî rehberlik doğrultusunda yeteneklerini kullanma sorumluluğuyla açıklanır. Alak 96:6–8 açık atıftır; Enâm 153'e açık atıf görülmedi."
+    },
+    {
+      "id": "s4",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/7/7-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:7"
+      ],
+      "summaryTr": "Tarihî tecrübeler doğru ve yanlış yol bakımından örnek ve ibret olarak ele alınır; Enâm 153'e açık atıf görülmedi."
+    },
+    {
+      "id": "s5",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "verses": [
+        "6:151",
+        "6:152",
+        "6:153"
+      ],
+      "summaryTr": "Görülen giriş ve 8–10. buyrukların açıklamasında doğru yol önceki emir ve yasakların bütünüyle ilişkilendirilir; diğer yolların bundan uzaklaştırması açıklanır. Fâtiha'ya açık çift atfı görülmedi."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:1",
+        "27:30"
+      ],
+      "reviewTr": "1:1'de besmele bir başlangıç/yöneliş formülüdür; örtük fiil yapılan işe göre değişir. 27:30'da anlatı içinde Sebe hükümdarının ileri gelenlere aktardığı Süleyman mektubunun başlangıcıdır. Aynı ilahî adlar ve formül ikinci uçta somut kullanım örneği sağlar. Mektubun kaynağı ve 31'deki çağrı ayrı yargılardır. Şart, olumsuzluk ve istisna bu iki delil ibaresinde yoktur; sonraki ayetin olumsuz emri besmeleye taşınmaz. Bu örnek tüm besmele kullanımlarının fıkhî hükmü veya konuşanların özdeşliği değildir.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "27:28",
+        "27:29",
+        "27:31"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "27:30"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "إِنَّهُۥ مِن سُلَيْمَٰنَ وَإِنَّهُۥ بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      ],
+      "evidence": [
+        {
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:1"
+        },
+        {
+          "text": "إِنَّهُۥ مِن سُلَيْمَٰنَ وَإِنَّهُۥ بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 74,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "27:30"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-name-letter",
+          "from": "s001-name",
+          "to": "s001-letter",
+          "type": "illustrated_by",
+          "familyId": "s001-foundation"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:6",
+        "6:153"
+      ],
+      "reviewTr": "Öğretilen çoğul dua Allah'tan dosdoğru yola iletilmeyi ister. İlâhî hitapta 6:153'ün işaret zamiri önceki emir/yasaklara bağlanır ve muhataplara o yola uymaları emredilir. Hidayet istemiyle izleme eylemi farklı önermelerdir. 153'ün diğer yolları izlememe yasağı ve ayrılma sonucu aynı pasajda korunur, olumlu emirden koşulsuz hidayet garantisi çıkarılmaz. Bu ilişki duanın davranış sorumluluğu boyutunu açar; metinlerin veya söz edimlerinin eşitliği değildir.",
+      "sourceIds": [
+        "s3",
+        "s5"
+      ],
+      "contextVerseIds": [
+        "1:5",
+        "1:7",
+        "6:151",
+        "6:152"
+      ],
+      "discoveryDirections": [
+        [
+          "1:6",
+          "6:153"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "وَأَنَّ هَٰذَا صِرَٰطِى مُسْتَقِيمًا فَٱتَّبِعُوهُ"
+      ],
+      "evidence": [
+        {
+          "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+          "start": 0,
+          "end": 34,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:6"
+        },
+        {
+          "text": "وَأَنَّ هَٰذَا صِرَٰطِى مُسْتَقِيمًا فَٱتَّبِعُوهُ",
+          "start": 0,
+          "end": 50,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "6:153"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-guidance-follow",
+          "from": "nar-1-6-guidance-request",
+          "to": "s001-follow-path",
+          "type": "complemented_by",
+          "familyId": "nar-prayer-guidance"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:7",
+        "6:153"
+      ],
+      "reviewTr": "1:7'de 1:6'dan gelen dua istemi iki olumsuz nitelemeyle sınırlanır; konuşan dua eden kul, nimet veren muhatap Allah'tır. 6:153'te muhataplara ayrıştıran yolları izlememe yasağı ve bu yolların Allah'ın yolundan ayıracağı sonucu bildirilir. İkinci metin yol ayrımının davranış düzeyini açar. Gazaba uğrama ve sapma nitelikleri, diğer yolların eksiksiz listesi veya belirli tarihî/güncel kimliklerle otomatik özdeşlik değildir. Dua ile yasak, dışlama ile nedensel sonuç ayrı tutulur.",
+      "sourceIds": [
+        "s4",
+        "s5"
+      ],
+      "contextVerseIds": [
+        "1:6",
+        "6:151",
+        "6:152"
+      ],
+      "discoveryDirections": [
+        [
+          "1:7",
+          "6:153"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+        "وَلَا تَتَّبِعُوا۟ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِۦ"
+      ],
+      "evidence": [
+        {
+          "text": "غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+          "start": 40,
+          "end": 90,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "1:7"
+        },
+        {
+          "text": "وَلَا تَتَّبِعُوا۟ ٱلسُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِۦ",
+          "start": 51,
+          "end": 113,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "6:153"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-exclusion-paths",
+          "from": "s001-excluded-path",
+          "to": "s001-avoid-paths",
+          "type": "complemented_by",
+          "familyId": "s001-foundation"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
