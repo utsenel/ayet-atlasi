@@ -24,8 +24,22 @@ class DraftChecks(unittest.TestCase):
         self.assertIn(rel["familyId"],new["familyIds"])
         self.assertEqual(rel["evidenceStatus"],"editorial_reasoned")
         self.assertNotEqual(old["verseId"],new["verseId"])
-        self.assertFalse(any({r["fromVerseId"],r["toVerseId"]}=={"1:2","6:45"} for r in graph["relations"]),
-                         "Previously integrated pair; reconcile before staging this draft")
+        # The checked-in snapshot predates the canonical edge. After npm test
+        # the rebuilt graph must have exactly the reconciled edge, never our draft.
+        ledger=json.loads(Path("work/hybrid-v6/checkpoint.json").read_text(encoding="utf-8"))
+        audit=ledger["snapshotReconciliation"]
+        self.assertTrue(audit["draftBlockedByCanonicalPair"])
+        self.assertEqual(ledger["pendingDraft"]["status"],
+                         "superseded_blocked_by_existing_canonical_pair_do_not_stage")
+        edges=[r for r in graph["relations"] if {r["fromVerseId"],r["toVerseId"]}=={"1:2","6:45"}]
+        if graph["metadata"]["contentHash"]==audit["checkedInContentHash"]:
+            self.assertEqual(edges,[])
+        else:
+            expected=next(r for r in audit["canonicalRelations"] if r["pair"]==["1:2","6:45"])
+            self.assertEqual(len(edges),1)
+            self.assertEqual([edges[0]["fromVerseId"],edges[0]["toVerseId"]],expected["pair"])
+            for key in ("id","from","to","type"):
+                self.assertEqual(edges[0][key],expected[key])
         self.assertFalse(any(r["id"]==rel["id"] for r in graph["relations"]))
 
 

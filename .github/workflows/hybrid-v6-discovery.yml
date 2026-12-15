@@ -58,10 +58,20 @@ jobs:
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
           inputs=event.get('inputs') or {}
           s=int(inputs.get('surah','2'))
-          a=int(inputs.get('start','1'))
-          b=int(inputs.get('end','5'))
+          a=int(inputs.get('start','6'))
+          b=int(inputs.get('end','16'))
           assert 1<=s<=114 and 1<=a<=b and b-a<30
+          vs=json.load(open('data/corpus.json',encoding='utf-8'))['verses']
+          requested=[f'{s}:{i}' for i in range(a,b+1)]
+          assert set(requested)<={v['id'] for v in vs}
+          print('Discovery only, no graph writes:', *requested,flush=True)
           subprocess.run(['python','-u','research/hybrid-v6/run.py','--surah',str(s),'--start',str(a),'--end',str(b),'--embedding-revision','5617a9f61b028005a4858fdac845db406aefb181','--reranker-revision','953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e'],check=True)
+          from pathlib import Path
+          results=[json.loads(p.read_text(encoding='utf-8')) for p in Path('hybrid-results').glob('surah-*/*/*.json')]
+          assert len(results)==len(requested) and {d['query'] for d in results}==set(requested)
+          assert len({d['fingerprint'] for d in results})==1
+          assert all(d['targets_compared']==6235 and d['candidates'] for d in results)
+          print('Verified',len(results),'queries and',sum(len(d['candidates']) for d in results),'directional candidates')
           PY
       - name: Preserve small review queue
         if: always()
