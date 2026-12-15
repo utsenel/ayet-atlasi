@@ -1,0 +1,103 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "d49c7339f1f8eec0265611043bcb7517cb002f01",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki bekletme kaydı biliniyordu; bağımsız kör etiket değil. İndeksli kaynak metni okundu; canlı portal erişimi ve uzman değerlendirmesi iddia edilmez."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/34/27-ayet-tefsiri",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "verses": [
+        "2:27"
+      ],
+      "summaryTr": "Allah'ın emrine isyan edenlerin ahdi bozma, bağları kesme ve fesat davranışlarının açıklaması; ahdin mahiyeti hakkında yorumlar var, tamamı okunmadı."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ra%27d-S%C3%BBresi-13/ayet-19/kuran-yolu-meali-5",
+      "status": "indexed_tafsir_read_explicit_cross_reference",
+      "date": "2026-12-15",
+      "verses": [
+        "13:25"
+      ],
+      "summaryTr": "Ahit ve anlaşma bozma, toplumsal ilişkileri koparma, fesat ve bunların kötü akıbeti açıklanır. Ahit ve bozanların açıklaması için Bakara 2/27'ye açık atıf var."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "2:27",
+        "13:25"
+      ],
+      "reviewTr": "Bakara 26–27 ilahî anlatıda fâsıkların niteliklerini, Ra‘d 20–25 ise ahde vefa gösterenlerin karşısındaki davranış sınıfını anlatır. İki uçta ahdi pekiştirdikten sonra bozma, Allah'ın bağlanmasını emrettiğini kesme ve yerde fesat çıkarma yüklemleri aynı sırada. Öznesi niteliklerle tanımlı insan grubu; Allah ahdin ve emrin göndergesi. Pekiştirme sonrası kaydı korunur; şart cümlesi, olumsuzluk ve istisna yok. Bakara zarar, Ra‘d lânet ve kötü yurt sonucunu açıklar. Aynı davranış sınıfı farklı sonuç vurgusuyla yeniden ifade edilir; tek tek kişi kimliği veya ahdin ihtilaflı mahiyeti eşitlenmez. Ra‘d 25 Kur’an Yolu açıklamasında Bakara 27'ye açık yönlendirme var; bu kaynak yönü 13:25→2:27 olup mevcut anlam kenarının yönünden ayrıdır. Önceki hold_source_access engeli giderildi. Kanonik ilişki aynen korunur, yeni analitik ilişki veya ikinci anlam kenarı eklenmez.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "2:26",
+        "13:20",
+        "13:24"
+      ],
+      "discoveryDirections": [
+        [
+          "2:27",
+          "13:25"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ أُو۟لَٰٓئِكَ هُمُ ٱلْخَٰسِرُونَ",
+        "وَٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ أُو۟لَٰٓئِكَ لَهُمُ ٱللَّعْنَةُ وَلَهُمْ سُوٓءُ ٱلدَّارِ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:27",
+          "text": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ أُو۟لَٰٓئِكَ هُمُ ٱلْخَٰسِرُونَ",
+          "start": 0,
+          "end": 172,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "13:25",
+          "text": "وَٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ أُو۟لَٰٓئِكَ لَهُمُ ٱللَّعْنَةُ وَلَهُمْ سُوٓءُ ٱلدَّارِ",
+          "start": 0,
+          "end": 199,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-covenant-repeat",
+          "from": "s002a-027-break-covenant",
+          "to": "s002a-x13-25-covenant",
+          "type": "reformulated_by"
+        }
+      ],
+      "sourceAttributionChange": false,
+      "sourceReference": {
+        "from": "13:25",
+        "to": "2:27",
+        "scope": "Ahit ve onu bozanların açıklaması",
+        "status": "indexed_text_read",
+        "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Ra%27d-S%C3%BBresi-13/ayet-19/kuran-yolu-meali-5"
+      },
+      "supersedesHold": "work/hybrid-v6/surah-002/review-20261215-m.json"
+    }
+  ]
+}
