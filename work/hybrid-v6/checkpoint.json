@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-15",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "3effa2fbcc18cf47aac272854c5d4ba019e89d42",
+  "previous_research_head": "d9020a6ddf6984a8ad4b082380acd94735cf851f",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -22,12 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 0,
-    "accepted": 0,
-    "rejected": 0,
-    "pending": 869
+    "reviewed": 13,
+    "accepted": 9,
+    "rejected": 4,
+    "pending": 856,
+    "retained": 7
   },
-  "status": "snapshot_reconciled; editorial_review_in_progress",
+  "status": "lexical_prepass_complete; hybrid_discovery_and_editorial_review_partial; pilot_pr_1_draft",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -638,7 +639,8 @@
     "23:35: seven first provisional notes and five second provisional notes; four indexed Kur’an Yolu sources checked. No final decisions, no independent labels, no new inference or seed. Page goal unmet, H01–H06 not all passed. 12 verses/74820 directional comparisons/1490 candidates unchanged.",
     "00:35: 17 new Fatiha provisional pair notes, 7 second provisional checks; seven indexed tafsir accesses and one indexed meal-only access. Initial failed run confirmed from logs and empty artifact list; latest checkpoint-only commit has no push workflow. No new scan, final decision, seed or publication. Independent review/labels and H01–H06 not closed; page target unmet.",
     "01:39: 17 new Fatiha provisional pairs, 17 second provisional notes; 3 indexed tafsir pages read, Enam meal only; explicit 56:96→56:74 deferred. 174 spans checked. No new scan, final decision, active seed, publication or new CI; local git DNS unavailable; independent review/H01–H06 open; page target unmet.",
-    "03:46: 14 first-pass and 14 second provisional pairs; 3 indexed Quran Yolu texts/excerpts read. 15:41 held for interpretation/source. No additional discovery, final decision, active seed or publication; H01–H06 open, page target unmet."
+    "03:46: 14 first-pass and 14 second provisional pairs; 3 indexed Quran Yolu texts/excerpts read. 15:41 held for interpretation/source. No additional discovery, final decision, active seed or publication; H01–H06 open, page target unmet.",
+    "2026-12-15: Full lexical prepass only. Both pilot rank archives preserved without original model weights or matrices. See decisionBatches and PR #1 for the partial pilot delta. H01–H06 not all met. Do not mark the whole pilot or page complete."
   ],
   "discovery": {
     "run": 49245632427,
@@ -3901,13 +3903,13 @@
         "sourceStatus": "corpus_read_tafsir_pending"
       }
     ],
-    "next": "Continue Fatiha priority queue; first pass 115, second provisional 101. Bakara prefetch ready; no duplicate discovery. H04/H05 independent review and H06 stage remain open.",
+    "next": "Continue unresolved Fatiha required pairs and priority queue (next unseen 1:1 / 26:68). Check decisionBatches before editing. Keep 1:5 / 37:169 open for separate analytical review. Track Bakara 6–16 job independently.",
     "coverage": {
       "unique_pair_notes": 115,
       "required_unique_pairs": 19,
       "required_directional_candidates": 24,
       "provisional_nonrequired_pairs": 96,
-      "final_decisions": 0
+      "final_decisions": 11
     }
   },
   "prefetch": {
@@ -3924,8 +3926,8 @@
         "conclusion": "success"
       }
     ],
-    "status": "discovery_verified_review_not_started",
-    "note": "Single prefetched page complete. Do not launch another until Fatiha review progresses; not editorial completion.",
+    "status": "discovery_verified_one_reverse_lookup_resolved",
+    "note": "2:2 → 1:6 discovery resolved via same pair, canonical direction remains 1:6 → 2:2. Continue editorial work on both queues and follow nextDiscovery.",
     "job": 151537295102,
     "artifact": 16736392892,
     "artifactSha256": "de55197f360f19aae309435463319eeb69e3fc95edb4e17fd78c1a38a166c2df",
@@ -3940,10 +3942,10 @@
       "priority": 181,
       "deferred": 433
     },
-    "reviewed": 0,
-    "accepted": 0,
+    "reviewed": 1,
+    "accepted": 1,
     "rejected": 0,
-    "pending": 621,
+    "pending": 620,
     "queries": [
       {
         "query": "2:1",
@@ -3975,18 +3977,20 @@
         "priority": "31:5 39:18 16:108 56:11 23:1 58:22 3:104 2:157 37:41 24:51 44:57 7:157 23:10 30:38 9:88 6:127 23:102 6:90 59:9 57:19 8:4 23:61 16:42 29:59 7:8 2:202 23:58 24:52 17:57 64:16 3:136 45:11 39:34 9:20",
         "deferred": "58:20 51:16 3:10 11:23 47:17 11:18 100:11 4:69 13:5 6:88 11:21 27:2 39:33 29:23 3:116 9:21 4:63 78:36 91:9 2:46 36:58 19:76 20:84 87:14 16:105 70:35 6:4 36:46 7:178 28:67 75:23 36:51 6:82 15:25 34:6 22:77 68:19 9:10 18:13 26:113 18:55 52:37 15:40 75:30 42:9 7:154 2:121 46:18 42:38 8:74 25:16 37:126 16:50 70:27 16:100 83:15 109:6 76:29 73:19 21:92 42:46 52:18 47:3 6:117 45:30 23:52 68:7 10:8 19:71 53:30 15:98 23:72 7:206 22:54 6:51 98:8 10:69 10:32 69:17 27:5 80:42 7:203 47:23 16:125 4:121 34:27 11:58 41:35 85:11"
       }
-    ]
+    ],
+    "retained": 1
   },
   "totalsIncludingPrefetch": {
     "verses_scanned": 12,
     "comparisons": 74820,
     "candidates": 1490,
-    "final_reviewed": 0,
-    "accepted": 0,
-    "rejected": 0,
-    "pending": 1490,
+    "final_reviewed": 14,
+    "accepted": 10,
+    "rejected": 4,
+    "pending": 1476,
     "pages_complete": 0,
-    "surahs_complete": 0
+    "surahs_complete": 0,
+    "retained": 8
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -4020,7 +4024,7 @@
     "candidatesUnchanged": 869
   },
   "second_pass": {
-    "status": "101_unique_pairs_second_provisional_not_independent",
+    "status": "102_unique_pairs_including_101_prior_provisional_checks_see_decisionBatches",
     "notes": [
       {
         "pair": [
@@ -5043,6 +5047,16 @@
         "direction": null,
         "decision": "meaning_candidate_pending_independent_review_and_canonical_check",
         "review": "Takva sahiplerinin kurtuluşu belirli olumlu örnek; nimet verilen tüm kişilerle özdeşlik veya dünyevî hüzünsüzlük sonucu çıkarılmaz."
+      },
+      {
+        "pair": [
+          "1:6",
+          "78:13"
+        ],
+        "canonicalRelation": null,
+        "direction": null,
+        "decision": "reject_semantic_cross_session",
+        "review": "İstek doğru yola iletilmektir. Nebe’deki ışık kaynağı gökler ve yağmurla birlikte yaratılış delilleri arasındadır. Burada ışığı manevî rehberlikle özdeşleştiren bir söz yoktur."
       }
     ],
     "independentExpertApproved": false
@@ -5138,7 +5152,7 @@
   ],
   "queueIntegrityLatest": {
     "date": "2026-12-15",
-    "checkedAgainst": "2557f5128ee06a81b44c16bca278cc2b8f077fa4",
+    "checkedAgainst": "d9020a6ddf6984a8ad4b082380acd94735cf851f",
     "corpusVerses": 6236,
     "discoveryDirectionalCandidates": [
       869,
@@ -5149,9 +5163,9 @@
     "firstPassArabicSpansVerified": 230,
     "contextArabicExact": true,
     "contextArabicCount": 215,
-    "secondPassUniquePairs": 101,
-    "finalDecisionCount": 0,
-    "method": "Pinned corpus exact spans and context, queue IDs and per-query duplicate checks executed in current session; second pass same assistant, not independent."
+    "secondPassUniquePairs": 102,
+    "finalDecisionCount": 11,
+    "method": "Pinned corpus and original ZIP digests verified. Both persisted candidate queues and scores replayed. 11 resolved editorial pairs in 14 directions, 1 hold. Only the pilot PR has two proposed new edges. No expert review or live change."
   },
   "lexicalPrepass": {
     "asOf": "2026-12-15",
@@ -5183,5 +5197,88 @@
     "job": 152164187614,
     "conclusion": "success",
     "head": "3effa2fbcc18cf47aac272854c5d4ba019e89d42"
-  }
+  },
+  "verifiedPilotRanks": [
+    {
+      "path": "work/hybrid-v6/surah-001/ranks-001-007.tsv",
+      "rankSha256": "cb74dd2d1f81a0fd36ef75985e58664d30e2d76a6d76a954de5dc2fb56f068fc",
+      "artifactSha256": "21e39218997a741467df066a99012ef483cc64482af2126ee1c0c2c8fd3e3230",
+      "fingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
+      "config": {
+        "corpus": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+        "graph": "562799e58b4865a0b9b1bcbdd03a2111c2eb7557a44e5979818d948bbf0a9cb7",
+        "embedding": "BAAI/bge-m3",
+        "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "reranker": "BAAI/bge-reranker-v2-m3",
+        "reranker_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "normalization": "v6h-ar-tr-v1",
+        "script": "8bef41ac4e675c8ddfc31a2a5be7bf2dcc2a4792ae83fd6ebccc568d11a9919f"
+      },
+      "candidates": 869
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/ranks-001-005.tsv",
+      "rankSha256": "23b79152a71b8b5d510d61cf77cc85b9ae960ff01723ddfe544743d7a0f4baaf",
+      "artifactSha256": "de55197f360f19aae309435463319eeb69e3fc95edb4e17fd78c1a38a166c2df",
+      "fingerprint": "990236f1a22d3bf01ca90577420cf33c60af749bc4f003e9ca5b35ffa4cccaea",
+      "config": {
+        "corpus": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+        "graph": "562799e58b4865a0b9b1bcbdd03a2111c2eb7557a44e5979818d948bbf0a9cb7",
+        "embedding": "BAAI/bge-m3",
+        "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "reranker": "BAAI/bge-reranker-v2-m3",
+        "reranker_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "normalization": "v6h-ar-tr-v1",
+        "script": "8bef41ac4e675c8ddfc31a2a5be7bf2dcc2a4792ae83fd6ebccc568d11a9919f"
+      },
+      "candidates": 621
+    }
+  ],
+  "decisionBatches": [
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-a.json",
+      "pilotSeed": "work/hybrid-v6/surah-001/surah-001-hybrid-praise.json",
+      "uniquePairsChecked": 12,
+      "resolvedPairs": 11,
+      "retainedPairs": 5,
+      "retainedRelations": 7,
+      "pilotAcceptedPairs": 2,
+      "rejectedPairs": 4,
+      "heldPairs": 1,
+      "resolvedDirections": 14,
+      "retainedDirections": 8,
+      "newDirections": 2,
+      "rejectedDirections": 4,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "d9020a6ddf6984a8ad4b082380acd94735cf851f",
+      "ci": {
+        "run": 49435113662,
+        "job": 152169908495,
+        "conclusion": "success",
+        "testsPassed": 154,
+        "testsFailed": 0,
+        "before": 2374,
+        "after": 2376,
+        "checks": [
+          "npm test",
+          "npm run build",
+          "npm run validate:worker",
+          "npm run progress:surahs",
+          "canonical content hashes",
+          "UTF16 exact spans"
+        ]
+      },
+      "pullRequest": {
+        "url": "https://github.com/utsenel/ayet-atlasi/pull/1",
+        "sha": "78621ad0222298bfbb137e4792f806c76caf96a0",
+        "run": 49435389801,
+        "job": 152170862400,
+        "conclusion": "success",
+        "status": "completed"
+      }
+    }
+  ],
+  "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses."
 }

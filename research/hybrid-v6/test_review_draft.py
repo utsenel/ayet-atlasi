@@ -55,7 +55,9 @@ class CheckpointLedgerChecks(unittest.TestCase):
         s=self.state
         self.assertEqual(len(self.verses),6236)
         seen=set()
-        for block,summary in ((s["candidateQueue"],s["completed"]),(s["prefetch"],s["prefetch"])):
+        batches = [(s["candidateQueue"],s["completed"]),(s["prefetch"],s["prefetch"])]
+        batches.extend((b,b) for b in s.get("additionalBatches",[]))
+        for block,summary in batches:
             total=0
             for query in block["queries"]:
                 q=query["query"]
@@ -73,7 +75,9 @@ class CheckpointLedgerChecks(unittest.TestCase):
         totals=s["totalsIncludingPrefetch"]
         self.assertEqual(totals["verses_scanned"],len(seen))
         self.assertEqual(totals["comparisons"],len(seen)*(len(self.verses)-1))
-        self.assertEqual(totals["candidates"],s["completed"]["candidates"]+s["prefetch"]["candidates"])
+        self.assertEqual(totals["candidates"],sum(b["candidates"] for _,b in batches))
+        for field in ("accepted","rejected","pending","retained"):
+            self.assertEqual(totals[field],sum(b[field] for _,b in batches))
         self.assertEqual(totals["accepted"]+totals["rejected"]+totals["pending"],totals["candidates"])
         self.assertEqual(totals["final_reviewed"],totals["accepted"]+totals["rejected"])
 

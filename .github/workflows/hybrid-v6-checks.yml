@@ -11,6 +11,10 @@ on:
       - 'research/hybrid-v6/test_review_draft.py'
       - 'work/hybrid-v6/surah-001/draft-6-45-seed.json'
       - 'work/hybrid-v6/checkpoint.json'
+      - 'research/hybrid-v6/test_batch.py'
+      - 'research/hybrid-v6/verify_batch.py'
+      - 'work/hybrid-v6/surah-*/ranks-*.tsv'
+      - 'work/hybrid-v6/surah-*/review-*.json'
 permissions:
   contents: read
 concurrency:
@@ -33,3 +37,4 @@ jobs:
           python -m py_compile research/hybrid-v6/run.py research/hybrid-v6/source_refs.py
           python -m unittest discover -s research/hybrid-v6 -p 'test_source_refs.py' -v
           python -m unittest discover -s research/hybrid-v6 -p 'test_review_draft.py' -v
+          python -m unittest discover -s research/hybrid-v6 -p 'test_batch.py' -v
