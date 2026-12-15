@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 23,
-    "accepted": 18,
+    "reviewed": 24,
+    "accepted": 19,
     "rejected": 5,
-    "pending": 846,
-    "retained": 16
+    "pending": 845,
+    "retained": 17
   },
-  "status": "page5_archive_verified; page6_discovery_success_pending_full_archive; pilot_editorial_partial",
+  "status": "page6_zip_replayed_not_persisted; archive_retry_needed; pilot_editorial_partial",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -739,6 +739,24 @@
         "84:25"
       ],
       "note": "Kur’an Yolu 5/586–588: 20–24 inkâr, secde etmeme, yalanlama ve ceza uyarısı bağlamı; 25'in Arapça ve meali görüldü, 25 için ayrı açıklama yok; Fâtiha'ya açık atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "1:2"
+      ],
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu 1/60–61: Rab sahiplik ve terbiye edicilik; bütün âlemlerin yaratanı, koruyanı ve geliştireni. Hamd, medih ve şükür ayrımı."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/792/3-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "6:3"
+      ],
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu 2/374: Allah’ın yer ve göklerin yaratıcısı, yöneticisi ve Rabbi oluşu; ilminin gizli ve açık davranışları kuşatması. Fâtiha’ya açık ayet atfı görülmedi."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4104,13 +4122,13 @@
     "verses_scanned": 36,
     "comparisons": 224460,
     "candidates": 4504,
-    "final_reviewed": 24,
-    "accepted": 19,
+    "final_reviewed": 25,
+    "accepted": 20,
     "rejected": 5,
-    "pending": 4480,
+    "pending": 4479,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 17
+    "retained": 18
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5317,7 +5335,16 @@
     "verses_scanned": 8,
     "comparisons": 49880,
     "candidates": 1016,
-    "verification": "Actions logs verified query coverage and artifact digest; full ZIP corpus/rank replay pending"
+    "verification": "Actions logs verified query coverage and artifact digest; full ZIP corpus/rank replay pending",
+    "archiveAttempts": [
+      {
+        "run": 49472547143,
+        "job": 152296240621,
+        "head": "443408702a10926c8cdd066407b90291144e5b31",
+        "conclusion": "failure",
+        "reason": "Full ZIP and corpus replay passed but finalized reject_candidate enum was not normalized by test_batch.py; transaction not committed; discover skipped."
+      }
+    ]
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5529,6 +5556,29 @@
       "reviewBlind": false,
       "verification": {
         "method": "exact UTF16 corpus spans and checked-in graph; Kur’an Yolu indexed passage read; rebuilt graph check pending",
+        "ci": "pending"
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-g.json",
+      "uniquePairsChecked": 1,
+      "resolvedPairs": 1,
+      "retainedPairs": 1,
+      "retainedRelations": 1,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 1,
+      "retainedDirections": 1,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "443408702a10926c8cdd066407b90291144e5b31",
+      "reviewBlind": false,
+      "verification": {
+        "method": "canonical audit and indexed tafsir; exact span and rebuilt edge replay in archive job",
         "ci": "pending"
       }
     }
