@@ -22,10 +22,10 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 32,
+    "reviewed": 33,
     "accepted": 21,
-    "rejected": 11,
-    "pending": 837,
+    "rejected": 12,
+    "pending": 836,
     "retained": 19
   },
   "status": "page12_archive_verified; page13_discovery_queued; pilot_editorial_partial",
@@ -4243,13 +4243,13 @@
     "verses_scanned": 90,
     "comparisons": 561150,
     "candidates": 11298,
-    "final_reviewed": 71,
-    "accepted": 60,
-    "rejected": 11,
-    "pending": 11227,
+    "final_reviewed": 76,
+    "accepted": 64,
+    "rejected": 12,
+    "pending": 11222,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 58
+    "retained": 62
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5874,6 +5874,29 @@
         "method": "Full original corpus spans, canonical relation ID, indexed Kur’an Yolu explicit citation; prior hold preserved",
         "ci": "pending"
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261215-o.json",
+      "uniquePairsChecked": 3,
+      "resolvedPairs": 3,
+      "retainedPairs": 2,
+      "retainedRelations": 2,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 1,
+      "heldPairs": 0,
+      "resolvedDirections": 5,
+      "retainedDirections": 4,
+      "newDirections": 0,
+      "rejectedDirections": 1,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "1194f19ea6053b91d820fe2a9fac62ad0f51db73",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Pinned corpus UTF16 evidence, canonical IDs, indexed Kur’an Yolu passages and existing rank directions.",
+        "ci": "pending"
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -6302,11 +6325,11 @@
       "expiry": "2026-12-18T05:23:10Z",
       "rankPath": "work/hybrid-v6/surah-002/ranks-030-037.tsv",
       "sourceEvidence": [],
-      "reviewed": 0,
-      "accepted": 0,
-      "retained": 0,
+      "reviewed": 4,
+      "accepted": 4,
+      "retained": 4,
       "rejected": 0,
-      "pending": 1016,
+      "pending": 1012,
       "lastVerse": "2:37",
       "nextVerse": "2:38",
       "recordPath": "work/hybrid-v6/surah-002/batch-030-037.json"
@@ -6944,9 +6967,9 @@
     "archivedQueries": 90,
     "directionalCandidates": 11298,
     "uniqueCandidatePairs": 11108,
-    "resolvedPairs": 51,
-    "resolvedDirections": 71,
-    "openDirections": 11227,
+    "resolvedPairs": 54,
+    "resolvedDirections": 76,
+    "openDirections": 11222,
     "heldPairs": 8,
     "activeGraphDelta": 0
   }
