@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 16,
-    "accepted": 12,
+    "reviewed": 19,
+    "accepted": 15,
     "rejected": 4,
-    "pending": 853,
-    "retained": 10
+    "pending": 850,
+    "retained": 13
   },
-  "status": "lexical_prepass_complete; hybrid_discovery_23_queries_archived; pilot_editorial_partial; next_page_in_progress",
+  "status": "lexical_prepass_complete; hybrid_discovery_23_queries_archived; pilot_editorial_partial; page4_retry_in_progress",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -639,6 +639,56 @@
       ],
       "note": "İnfitâr 17–19 özgün metin ve meal görüldü; hedef pasajın tam tefsiri bu erişimde okunmadı.",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "1:1"
+      ],
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu 1/58–59: besmelede açıkça bulunmayan eylemin başlangıç bağlamından anlaşıldığı, besmele sayımı konusunda farklı görüşler ve Allah'a yöneliş açıklanır."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/neml-suresi-27/ayet-29/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_tafsir_excerpt_read",
+      "verses": [
+        "27:28",
+        "27:29",
+        "27:30",
+        "27:31"
+      ],
+      "date": "2026-12-15",
+      "note": "Mektubun Süleyman tarafından hüdhüd aracılığıyla gönderilmesi, besmeleyle başlaması ve davetin dinî ve siyasî boyutu açıklanır. Okunan kesitte Fâtiha'ya açık atıf yok."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/6/6-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "1:6"
+      ],
+      "date": "2026-12-15",
+      "note": "Doğru yol istemi, insanın kendine yeterli olmayışı ve ilahî rehberlik doğrultusunda yeteneklerini kullanma sorumluluğuyla açıklanır. Alak 96:6–8 açık atıftır; Enâm 153'e açık atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/7/7-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "1:7"
+      ],
+      "date": "2026-12-15",
+      "note": "Tarihî tecrübeler doğru ve yanlış yol bakımından örnek ve ibret olarak ele alınır; Enâm 153'e açık atıf görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/940/151-153-ayet-tefsiri",
+      "status": "indexed_tafsir_excerpt_read",
+      "verses": [
+        "6:151",
+        "6:152",
+        "6:153"
+      ],
+      "date": "2026-12-15",
+      "note": "Görülen giriş ve 8–10. buyrukların açıklamasında doğru yol önceki emir ve yasakların bütünüyle ilişkilendirilir; diğer yolların bundan uzaklaştırması açıklanır. Fâtiha'ya açık çift atfı görülmedi."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -3929,7 +3979,7 @@
       "required_unique_pairs": 19,
       "required_directional_candidates": 24,
       "provisional_nonrequired_pairs": 96,
-      "final_decisions": 13
+      "final_decisions": 16
     }
   },
   "prefetch": {
@@ -4004,13 +4054,13 @@
     "verses_scanned": 23,
     "comparisons": 143405,
     "candidates": 2873,
-    "final_reviewed": 17,
-    "accepted": 13,
+    "final_reviewed": 20,
+    "accepted": 16,
     "rejected": 4,
-    "pending": 2856,
+    "pending": 2853,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 11
+    "retained": 14
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5206,13 +5256,12 @@
     "end": 24,
     "page": 4,
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/Bakara-S%C3%BBresi-2/ayet-17/diyanet-vakfi-meali-4",
-    "workflowCommit": "78109a61ad70251d298f08e252aef5702bc02b12",
-    "run": 49439989172,
-    "job": 152187063069,
+    "workflowCommit": "f850f970916af02847da262e43dfa6d56777e10e",
+    "run": 49447943485,
+    "job": 152213879569,
     "status": "in_progress_verified_job_started",
-    "policy": "Check current push run and discover job; do not repeat while active.",
-    "archiveJob": 152186653761,
-    "h01TestCaveat": "Frozen workflow commit contains overly strict overlap assertion for final token window; corrected test on research branch at 707f0671400e2cca54a55f83794f38e883f9a805. The running job may fail before model inference. Check actual logs before any retry; if it fails on this test, update workflow to remove completed one-time archive step and start only still-missing 2:17–24. Never rerun page 3."
+    "policy": "Check push run and job; do not repeat while active. Archive page 3 already verified.",
+    "retryOf": 49439989172
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5334,6 +5383,29 @@
         ],
         "separateLightweightRun": 49439888781,
         "activeGraphDelta": 0
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-c.json",
+      "uniquePairsChecked": 3,
+      "resolvedPairs": 3,
+      "retainedPairs": 3,
+      "retainedRelations": 3,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 3,
+      "retainedDirections": 3,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "7aebcda6b61d0ca07fe3dfe7f727fe9c8d233996",
+      "reviewBlind": false,
+      "verification": {
+        "method": "connector read of 6236-verse corpus and compiled graph; exact UTF-16 spans, direction and no prior decision duplicate checked",
+        "ci": "not yet run on this commit"
       }
     }
   ],
@@ -5479,6 +5551,27 @@
     "test": "test_h01_long_text_windows_preserve_tail_and_overlap",
     "fixCommit": "707f0671400e2cca54a55f83794f38e883f9a805",
     "localSyntheticCheck": "1,448,449,768,769,1152,1200,1230,2000 token lengths covered; last overlap min(64,last window length)",
-    "pending": "Run corrected test in CI and verify real tokenizer round-trip, truncation and token-length manifest. Do not close H01 yet."
-  }
+    "pending": "Corrected synthetic regression test pending in retry. Real tokenizer round-trip, truncation and token-length manifest also pending; H01 remains partial.",
+    "previousFailedJob": 152187063069,
+    "retryRun": 49447943485
+  },
+  "discoveryAttemptHistory": [
+    {
+      "surah": 2,
+      "start": 17,
+      "end": 24,
+      "page": 4,
+      "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/Bakara-S%C3%BBresi-2/ayet-17/diyanet-vakfi-meali-4",
+      "workflowCommit": "78109a61ad70251d298f08e252aef5702bc02b12",
+      "run": 49439989172,
+      "job": 152187063069,
+      "status": "failed_before_inference",
+      "policy": "Check current push run and discover job; do not repeat while active.",
+      "archiveJob": 152186653761,
+      "h01TestCaveat": "Frozen workflow commit contains overly strict overlap assertion for final token window; corrected test on research branch at 707f0671400e2cca54a55f83794f38e883f9a805. The running job may fail before model inference. Check actual logs before any retry; if it fails on this test, update workflow to remove completed one-time archive step and start only still-missing 2:17–24. Never rerun page 3.",
+      "conclusion": "failure",
+      "failedStep": 7,
+      "reason": "Frozen workflow H01 overlap assertion failed; no artifact. Archive job succeeded; do not repeat it."
+    }
+  ]
 }
