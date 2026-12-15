@@ -16,7 +16,7 @@ CP=ROOT/"checkpoint.json"
 OLD_RUN=49509621074
 OLD_HEAD="021f62c3b6c5eb9aec8979bcca806ebcbfe7be6b"
 DIGEST="306311c2e2fd10d2006659e4be4d59eee5e59dd2262287fc41cbb6ca92647eb8"
-NEXT_SOURCE="https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/bakara-suresi-2/ayet-62/kuran-yolu-meali-5"
+NEXT_SOURCE="https://kuran.diyanet.gov.tr/kuran?ayet=70&mode=kuran-meal&sure=2"
 
 def main(archive):
     state=json.loads(CP.read_bytes())
