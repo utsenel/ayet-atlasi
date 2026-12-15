@@ -53,10 +53,13 @@ class BatchTests(unittest.TestCase):
             for r in review["pairs"]:
                 if r["decision"].startswith("hold_"):
                     continue
-                self.assertIn(r["decision"],("retain_canonical","accept_for_pilot","reject_semantic"))
+                # Historical reject_candidate is a finalized semantic-candidate rejection.
+                # Preserve the immutable review record; normalize only for ledger counts.
+                decision = {"reject_candidate": "reject_semantic"}.get(r["decision"], r["decision"])
+                self.assertIn(decision,("retain_canonical","accept_for_pilot","reject_semantic"))
                 for a,b in r["discoveryDirections"]:
                     self.assertNotIn((a,b),resolved)
-                    resolved[a,b] = r["decision"]
+                    resolved[a,b] = decision
         batches = [(s["candidateQueue"],s["completed"]),(s["prefetch"],s["prefetch"])]
         batches.extend((b,b) for b in s.get("additionalBatches",[]))
         for block,summary in batches:
