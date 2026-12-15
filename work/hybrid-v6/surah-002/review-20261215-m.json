@@ -1,0 +1,601 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "de6eebac529c406e6beb2d91a5f47fd650ea7e20",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Kanonik ilişkiler ve sıra sınıfları biliniyordu; bağımsız kör etiket değildir. Eksik kaynak kontrolleri ayrı hold; yeni CI bekliyor."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/30/23-ayet-tefsiri",
+      "verses": [
+        "2:23",
+        "2:24"
+      ],
+      "status": "indexed_tafsir_read",
+      "summaryTr": "Meydan okumanın farklı kapsamları, Yûnus 38 dahil açık ayet atıfları ve yapamama bildirimi açıklanıyor.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Y%C3%BBnus-suresi/1402/38-ayet-tefsiri",
+      "verses": [
+        "10:38"
+      ],
+      "status": "indexed_tafsir_read",
+      "summaryTr": "Kur’an Yolu 3/104: i‘câz; Bakara 23–24'e açık atıf.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Nisa-suresi/31/meali",
+      "verses": [
+        "2:24"
+      ],
+      "status": "indexed_tafsir_excerpt_url_slug_mismatch",
+      "summaryTr": "İndeksli sayfa başlığı ve metin Bakara 24; URL Nisa adını taşıyor. Ateş ve taşlara dair görüşler okunmuş, URL uyuşmazlığı nedeniyle kaynak statüsü değiştirilmedi.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s4",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/32/25-ayet-tefsiri",
+      "verses": [
+        "2:25"
+      ],
+      "status": "indexed_meal_only_live_shell",
+      "summaryTr": "Ayet ve meal okundu; canlı sayfa kabuk döndürdü.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s5",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/sure/2/ayet/26?kaynak=1",
+      "verses": [
+        "2:26"
+      ],
+      "status": "indexed_meal_only_live_shell",
+      "summaryTr": "Temsil ve fâsıklarla sınırlanan saptırma; tefsir gövdesi canlı sayfada erişilemedi.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s6",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/34/27-ayet-tefsiri",
+      "verses": [
+        "2:27"
+      ],
+      "status": "indexed_tafsir_excerpt_read",
+      "summaryTr": "Emre karşı gelenlerin ahdi bozmaları ve diğer davranış örneklerinin açıklamasının başlangıcı okundu.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s7",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "verses": [
+        "1:1"
+      ],
+      "status": "indexed_tafsir_read",
+      "summaryTr": "Kur’an Yolu 1/58–59: besmele sayımı, eylemin örtük yüklemi, isimler ve Allah'tan yardım dileme.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s8",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/V%C3%A2k%C4%B1a-suresi/5036/57-74-ayet-tefsiri",
+      "verses": [
+        "56:74"
+      ],
+      "status": "indexed_tafsir_excerpt_read",
+      "summaryTr": "Kur’an Yolu 5/225–227: nimetlerden ibret ve diriliş; azîm sıfatının iki gramer yorumu.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s9",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Hucur%C3%A2t-suresi/4619/7-ayet-tefsiri",
+      "verses": [
+        "49:7"
+      ],
+      "status": "indexed_meal_only",
+      "summaryTr": "İman sevgisi, inkâr ve isyanın çirkin gösterilmesi; 49:8'in ayrı tefsiri okunmadı.",
+      "date": "2026-12-15"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "2:23",
+        "10:38"
+      ],
+      "reviewTr": "İlahî hitapta 2:23 vahyin kaynağına şüphe şartıyla, 10:38 ise uydurma ithamı karşısında peygamberin iletmesi istenen cevapla aynı bir sûre getirme meydan okumasını kurar. Her ikisinde samimiyet şartı ve Allah dışındaki yardımcılar korunur. İkinci ayet ilkini farklı itiraz bağlamında yeniden ifade eder; başka meydan okumaların miktarları birleştirilmez.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "2:22",
+        "2:24",
+        "10:37"
+      ],
+      "discoveryDirections": [
+        [
+          "2:23",
+          "10:38"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ",
+        "قُلْ فَأْتُوا۟ بِسُورَةٍ مِّثْلِهِۦ وَٱدْعُوا۟ مَنِ ٱسْتَطَعْتُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَٰدِقِينَ"
+      ],
+      "evidence": [
+        {
+          "text": "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ",
+          "start": 0,
+          "end": 96,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:23"
+        },
+        {
+          "text": "قُلْ فَأْتُوا۟ بِسُورَةٍ مِّثْلِهِۦ وَٱدْعُوا۟ مَنِ ٱسْتَطَعْتُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَٰدِقِينَ",
+          "start": 28,
+          "end": 134,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "10:38"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-challenge-other",
+          "from": "s002a-023-challenge",
+          "to": "s002a-x10-38-challenge",
+          "type": "reformulated_by"
+        }
+      ],
+      "sourceAttributionChange": false,
+      "explicitSourceReference": {
+        "sourceVerse": "10:38",
+        "targetVerse": "2:23",
+        "sourceId": "s2",
+        "scope": "İ‘câz ve bir sûre getirme meydan okuması; 2:24 de ayrıca anılır."
+      }
+    },
+    {
+      "pair": [
+        "2:23",
+        "2:24"
+      ],
+      "reviewTr": "2:23'te şartlı meydan okuma, 2:24'te aynı eyleme dönen yapmama şartı ve geleceğe yönelik olumsuzluk vardır; ardından inkârcılar için ateş uyarısı gelir. İkinci ayet birincinin sonuç bildirimini tamamlar. Yapamama bütün insan fiillerine genellenmez. İlahî hitap ve muhatap bağlamı aynıdır.",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "contextVerseIds": [
+        "2:22",
+        "2:25"
+      ],
+      "discoveryDirections": [
+        [
+          "2:23",
+          "2:24"
+        ],
+        [
+          "2:24",
+          "2:23"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ",
+        "فَإِن لَّمْ تَفْعَلُوا۟ وَلَن تَفْعَلُوا۟"
+      ],
+      "evidence": [
+        {
+          "text": "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ",
+          "start": 0,
+          "end": 96,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:23"
+        },
+        {
+          "text": "فَإِن لَّمْ تَفْعَلُوا۟ وَلَن تَفْعَلُوا۟",
+          "start": 0,
+          "end": 41,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:24"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-challenge-result",
+          "from": "s002a-023-challenge",
+          "to": "s002a-024-inability",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:24",
+        "2:25"
+      ],
+      "reviewTr": "İlahî hitapta 2:24 inkârcılar için ateşten sakınma emri; 2:25 peygambere iman eden ve salih amel işleyenlere müjde verme emridir. Yakın pasajda iki akıbet açık karşıtlık taşır. Olumlu koşul iman ve amel birlikte korunur; her bireyin nihai hükmü çıkarılmaz. Tefsir 25 için yalnız meal erişildi; metnin açık karşıtlığı mevcut bağı korumaya yeter, yeni kaynak statüsü verilmez.",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "contextVerseIds": [
+        "2:23"
+      ],
+      "discoveryDirections": [
+        [
+          "2:24",
+          "2:25"
+        ],
+        [
+          "2:25",
+          "2:24"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "فَٱتَّقُوا۟ ٱلنَّارَ ٱلَّتِى وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ أُعِدَّتْ لِلْكَٰفِرِينَ",
+        "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ"
+      ],
+      "evidence": [
+        {
+          "text": "فَٱتَّقُوا۟ ٱلنَّارَ ٱلَّتِى وَقُودُهَا ٱلنَّاسُ وَٱلْحِجَارَةُ أُعِدَّتْ لِلْكَٰفِرِينَ",
+          "start": 42,
+          "end": 130,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:24"
+        },
+        {
+          "text": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+          "start": 0,
+          "end": 113,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:25"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-warning-promise",
+          "from": "s002a-024-fire",
+          "to": "s002a-025-promise",
+          "type": "contrasted_with"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:26",
+        "2:27"
+      ],
+      "reviewTr": "2:26 temsili hak bilen müminleri ve itiraz eden inkârcıları ayırır, saptırma hükmünü fâsıklarla sınırlar. 2:27 başındaki ilgi cümlesi aynı gruba dönerek ahdi bozma, birleştirilmesi emredileni kesme ve fesadı açıklar. İlahî anlatımda sonraki ayet önceki hasrı belirginleştirir; her yorum ayrılığı fısk değildir.",
+      "sourceIds": [
+        "s5",
+        "s6"
+      ],
+      "contextVerseIds": [
+        "2:25"
+      ],
+      "discoveryDirections": [
+        [
+          "2:26",
+          "2:27"
+        ],
+        [
+          "2:27",
+          "2:26"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَٰسِقِينَ",
+        "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ"
+      ],
+      "evidence": [
+        {
+          "text": "وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَٰسِقِينَ",
+          "start": 290,
+          "end": 331,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:26"
+        },
+        {
+          "text": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ",
+          "start": 0,
+          "end": 59,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:27"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-fasiq-definition",
+          "from": "s002a-026-fasiq-boundary",
+          "to": "s002a-027-break-covenant",
+          "type": "specified_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:27",
+        "13:25"
+      ],
+      "reviewTr": "Aynı üç davranış yüklemi ve Allah'a verilen sözün bozulması iki ayette açıkça tekrar edilir; 13:25 farklı sonuç (lanet ve kötü yurt) bildirir. Genel davranış sınıfı aynı olabilir, bireysel özdeşlik kurulamaz. Kur’an Yolu 13:25 metni bu tur erişilemedi; mevcut kanonik bağ değiştirilmeden kaynak kontrolü bekliyor.",
+      "sourceIds": [
+        "s6"
+      ],
+      "contextVerseIds": [
+        "2:26",
+        "13:20",
+        "13:24"
+      ],
+      "discoveryDirections": [
+        [
+          "2:27",
+          "13:25"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ",
+        "وَٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ"
+      ],
+      "evidence": [
+        {
+          "text": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ",
+          "start": 0,
+          "end": 59,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:27"
+        },
+        {
+          "text": "وَٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ",
+          "start": 0,
+          "end": 142,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "13:25"
+        }
+      ],
+      "decision": "hold_source_access",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:28",
+        "2:73"
+      ],
+      "reviewTr": "2:28 ilahî hitapta ölüm, hayat ve dönüş dizisini; 2:73 tarihî bir olaydan sonra ölüleri diriltme hükmünü bildirir. İkinci ayet genel ilkeye örnek olabilir ancak olayın yöntemi genel diriliş yöntemi değildir. Her iki tefsir bu tur okunamadı; mevcut bağ korunuyor, karar açık.",
+      "sourceIds": [],
+      "contextVerseIds": [
+        "2:72",
+        "2:74"
+      ],
+      "discoveryDirections": [
+        [
+          "2:28",
+          "2:73"
+        ],
+        [
+          "2:73",
+          "2:28"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "ثُمَّ يُحْيِيكُمْ",
+        "كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ"
+      ],
+      "evidence": [
+        {
+          "text": "ثُمَّ يُحْيِيكُمْ",
+          "start": 82,
+          "end": 99,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:28"
+        },
+        {
+          "text": "كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ",
+          "start": 33,
+          "end": 69,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:73"
+        }
+      ],
+      "decision": "hold_source_access",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:29",
+        "2:30"
+      ],
+      "reviewTr": "2:29 her şeyi bilme hükmü; 2:30 Allah'ın meleklere hitabı ve onların bilmediğini bildiği cevabı. Genel ilahî bilgiye sınırlı olay örneği; meleklerin sorusuyla bilgi eksikliği birbirine karıştırılmaz. Güvenilir tam tefsir ve pasaj kapsamı kontrolü eksik; mevcut bağ değiştirilmez.",
+      "sourceIds": [],
+      "contextVerseIds": [
+        "2:31",
+        "2:32",
+        "2:33"
+      ],
+      "discoveryDirections": [
+        [
+          "2:29",
+          "2:30"
+        ],
+        [
+          "2:30",
+          "2:29"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+        "إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ"
+      ],
+      "evidence": [
+        {
+          "text": "وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+          "start": 122,
+          "end": 151,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:29"
+        },
+        {
+          "text": "إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ",
+          "start": 201,
+          "end": 237,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar",
+          "verseId": "2:30"
+        }
+      ],
+      "decision": "hold_source_access",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:1",
+        "56:74"
+      ],
+      "reviewTr": "Besmele kulun eyleme Allah'ın adıyla başlama formülü ve örtük yüklem içerir; 56:74 nimet ve yeniden diriltme delillerinden sonra ilahî emir olarak tesbih istemektedir. İsim/Rab göndergesi ortak fakat başlama ile tesbih farklı fiillerdir; azîm sıfatının isim veya Rabbe bağlanma ihtimali de korunur. Ayırt edici önerme bağı bu aday için kurulamadı; genel zikretme teması tek başına analitik kenar değildir. Yeni delile açık, kanonik bağ yok.",
+      "sourceIds": [
+        "s7",
+        "s8"
+      ],
+      "contextVerseIds": [
+        "56:68",
+        "56:69",
+        "56:70",
+        "56:71",
+        "56:72",
+        "56:73"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "56:74"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "56:74",
+          "text": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+          "start": 0,
+          "end": 36,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "1:1",
+        "49:8"
+      ],
+      "reviewTr": "Besmele Allah'ın isimleriyle eyleme başlangıç iken 49:8 önceki ayette imanın sevdirilmesi ve inkârın çirkin gösterilmesini Allah'ın lütuf ve nimeti olarak belirtir. 49:7 şartlı hitap bağlamı 1:1'e taşınmaz. Ortak gönderge ve rahmet/lütuf teması tek başına bağ için yeterli değil; 49:8 tefsirinin tam metni okunmadığından düşük sıralı kontrol açık bırakıldı.",
+      "sourceIds": [
+        "s7",
+        "s9"
+      ],
+      "contextVerseIds": [
+        "49:7"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "49:8"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "فَضْلًا مِّنَ ٱللَّهِ وَنِعْمَةً وَٱللَّهُ عَلِيمٌ حَكِيمٌ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "49:8",
+          "text": "فَضْلًا مِّنَ ٱللَّهِ وَنِعْمَةً وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+          "start": 0,
+          "end": 58,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "hold_source_access",
+      "relations": [],
+      "sourceAttributionChange": false
+    }
+  ]
+}
