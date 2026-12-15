@@ -22,13 +22,13 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 29,
+    "reviewed": 30,
     "accepted": 21,
-    "rejected": 8,
-    "pending": 840,
+    "rejected": 9,
+    "pending": 839,
     "retained": 19
   },
-  "status": "page10_archive_verified; page11_discovery_queued; pilot_editorial_partial",
+  "status": "page10_archive_verified; page11_discovery_running; nine_additional_pairs_final",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -4119,10 +4119,10 @@
       "priority": 181,
       "deferred": 433
     },
-    "reviewed": 4,
-    "accepted": 4,
+    "reviewed": 7,
+    "accepted": 7,
     "rejected": 0,
-    "pending": 617,
+    "pending": 614,
     "queries": [
       {
         "query": "2:1",
@@ -4155,19 +4155,19 @@
         "deferred": "58:20 51:16 3:10 11:23 47:17 11:18 100:11 4:69 13:5 6:88 11:21 27:2 39:33 29:23 3:116 9:21 4:63 78:36 91:9 2:46 36:58 19:76 20:84 87:14 16:105 70:35 6:4 36:46 7:178 28:67 75:23 36:51 6:82 15:25 34:6 22:77 68:19 9:10 18:13 26:113 18:55 52:37 15:40 75:30 42:9 7:154 2:121 46:18 42:38 8:74 25:16 37:126 16:50 70:27 16:100 83:15 109:6 76:29 73:19 21:92 42:46 52:18 47:3 6:117 45:30 23:52 68:7 10:8 19:71 53:30 15:98 23:72 7:206 22:54 6:51 98:8 10:69 10:32 69:17 27:5 80:42 7:203 47:23 16:125 4:121 34:27 11:58 41:35 85:11"
       }
     ],
-    "retained": 4
+    "retained": 7
   },
   "totalsIncludingPrefetch": {
     "verses_scanned": 76,
     "comparisons": 473860,
     "candidates": 9515,
-    "final_reviewed": 33,
-    "accepted": 25,
-    "rejected": 8,
-    "pending": 9482,
+    "final_reviewed": 48,
+    "accepted": 39,
+    "rejected": 9,
+    "pending": 9467,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 23
+    "retained": 37
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5365,8 +5365,8 @@
     "pageSource": "https://kuran.diyanet.gov.tr/kuran?ayet=70&mode=kuran-meal&sure=2",
     "workflowCommit": "e6b8ea808cdd8af79ad9c230c19b58d7c73d3c88",
     "run": 49520611107,
-    "job": null,
-    "status": "queued_after_verified_page_10_archive",
+    "job": 152459449133,
+    "status": "in_progress",
     "policy": "Check current push run and discover job; do not repeat while active."
   },
   "lightweightCheck": {
@@ -5673,6 +5673,28 @@
         "method": "Read pinned corpus and canonical graph; verify UTF16 slices and explicit source scope; inspect actual indexed Kur’an Yolu passages; prior pilot PR evidence rechecked",
         "ci": "New editorial checkpoint CI pending"
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261215-k.json",
+      "uniquePairsChecked": 9,
+      "resolvedPairs": 9,
+      "retainedPairs": 8,
+      "retainedRelations": 9,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 1,
+      "heldPairs": 0,
+      "resolvedDirections": 15,
+      "retainedDirections": 14,
+      "newDirections": 0,
+      "rejectedDirections": 1,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "858fd549dbfc4fb19f808ac7efbcfdb80da85bfb",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Pinned corpus exact UTF16 slices, existing canonical relation IDs and rank directions, indexed source excerpts; full CI pending."
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -5782,11 +5804,11 @@
       "expiry": "2026-12-18T01:30:53Z",
       "rankPath": "work/hybrid-v6/surah-002/ranks-006-016.tsv",
       "sourceEvidence": [],
-      "reviewed": 0,
-      "accepted": 0,
-      "retained": 0,
+      "reviewed": 11,
+      "accepted": 11,
+      "retained": 11,
       "rejected": 0,
-      "pending": 1383,
+      "pending": 1372,
       "lastVerse": "2:16",
       "nextVerse": "2:17",
       "recordPath": "work/hybrid-v6/surah-002/batch-006-016.json",
@@ -6558,18 +6580,14 @@
   ],
   "queueIntegrityCurrent": {
     "date": "2026-12-15",
-    "archivedQueries": 68,
-    "directionalCandidates": 8505,
-    "uniqueCandidatePairs": 8403,
-    "resolvedPairs": 27,
-    "resolvedDirections": 33,
-    "openDirections": 8472,
+    "archivedQueries": 76,
+    "directionalCandidates": 9515,
+    "uniqueCandidatePairs": 9383,
+    "resolvedPairs": 36,
+    "resolvedDirections": 48,
+    "openDirections": 9467,
     "heldPairs": 5,
-    "sourceReferenceChecks": {
-      "verifiedThisRun": 3,
-      "historicalNotReconfirmed": 1
-    },
     "activeGraphDelta": 0,
-    "notes": "Direction counts re-derived from original archived queues and every decision batch. No new graph edge."
+    "notes": "Archive verified by job 152458823070. Fatiha 59:22 source reference reconfirmed with numbering variant, still held for anchor and seed."
   }
 }
