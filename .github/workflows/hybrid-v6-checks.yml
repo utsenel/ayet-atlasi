@@ -10,6 +10,7 @@ on:
       - 'research/hybrid-v6/run.py'
       - 'research/hybrid-v6/test_review_draft.py'
       - 'work/hybrid-v6/surah-001/draft-6-45-seed.json'
+      - 'work/hybrid-v6/checkpoint.json'
 permissions:
   contents: read
 concurrency:
