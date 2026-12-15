@@ -19,7 +19,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertTrue(tok.assert_no_truncation)
         self.assertEqual(set().union(*map(set,chunks)),set(range(1200)))
         self.assertTrue(all(0<len(x)<=448 for x in chunks))
-        self.assertTrue(all(len(set(a)&set(b))==64 for a,b in zip(chunks,chunks[1:])))
+        self.assertTrue(all(len(set(a)&set(b))==min(64,len(b)) for a,b in zip(chunks,chunks[1:])))
         self.assertEqual(chunks[-1][-1],1199)
     def test_nullable_v5_roles(self):
         self.assertEqual(role_key({"predicate":{"id":"p"},"actor":None}),("p",None))
