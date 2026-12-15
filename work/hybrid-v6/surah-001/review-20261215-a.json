@@ -1,0 +1,538 @@
+{
+  "schema": 1,
+  "date": "2026-12-15",
+  "method": "V6-H",
+  "firstPassHead": "ec0b152d261b91af88ccb415b4ddcbc516e83b74",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "type": "editorial_cross_session",
+    "session": "Codex, 2026-12-15, TR",
+    "rubric": "V6-H §2D / V5",
+    "expertReviewed": false,
+    "independentBenchmark": false,
+    "limitsTr": "Yeni oturumda önce Arapça metin ve bağlam üzerinden değerlendirme yapıldı. Önceki notlar daha sonra karşılaştırıldı. Aday kimlikleri ve bazı öncelik bilgileri görüldüğü için bu çalışma kör performans ölçümü değildir. Kaynaklar metin ve bağlam kontrolü için kullanıldı. Doğrudan ayet çifti atfı iddia edilmez."
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/6/6-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/7/7-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/5/5-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src4",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/sure/2/ayet/2?kaynak=1",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src5",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/H%C3%BBd-suresi/1596/123-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src6",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src7",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/790/1-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src8",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Nebe-suresi/5684/12-16-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src9",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/%C5%9Euar%C3%A2-suresi/3015/83-89-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src10",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2d-suresi/4056/86-88-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src11",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src12",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2343/93-95-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src13",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3955/167-170-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src14",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3968/180-182-ayet-tefsiri",
+      "access": "indexed_tafsir_excerpt"
+    },
+    {
+      "id": "src15",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-2/yunus-suresi-10/ayet-7/kuran-yolu-meali-5",
+      "access": "indexed_meal"
+    }
+  ],
+  "seed": "work/hybrid-v6/surah-001/surah-001-hybrid-praise.json",
+  "pairs": [
+    {
+      "pair": [
+        "1:6",
+        "1:7"
+      ],
+      "discoveryDirections": [
+        [
+          "1:6",
+          "1:7"
+        ],
+        [
+          "1:7",
+          "1:6"
+        ]
+      ],
+      "firstProposal": "retain_existing_pending_second_review",
+      "evidenceAr": [
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+      ],
+      "contextVerseIds": [
+        "1:5"
+      ],
+      "sourceIds": [
+        "src1",
+        "src2"
+      ],
+      "reviewTr": "Doğru yol talebinin hangi yol olduğunu bir sonraki ibare açar. Lütfa erişenlerle birlikte iki olumsuz kayıt da korunur. Bir topluluğa isim verilmez.",
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-guidance-detail",
+          "from": "nar-1-6-guidance-request",
+          "to": "s001-favored-path",
+          "type": "specified_by",
+          "familyId": "nar-prayer-guidance"
+        },
+        {
+          "id": "s001-r-guidance-limit",
+          "from": "nar-1-6-guidance-request",
+          "to": "s001-excluded-path",
+          "type": "conditioned_by",
+          "familyId": "nar-prayer-guidance"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "1:5",
+        "1:6"
+      ],
+      "discoveryDirections": [
+        [
+          "1:5",
+          "1:6"
+        ],
+        [
+          "1:6",
+          "1:5"
+        ]
+      ],
+      "firstProposal": "retain_existing_pending_second_review",
+      "evidenceAr": [
+        "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+      ],
+      "contextVerseIds": [
+        "1:4",
+        "1:7"
+      ],
+      "sourceIds": [
+        "src3",
+        "src1"
+      ],
+      "reviewTr": "Çoğul duada yardım talebini yol gösterme isteği izler. Hidayet, istenen yardımın somut örneğidir. Yardımın kapsamı bu örnekle sınırlanamaz.",
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "nar-help-to-guidance",
+          "from": "nar-1-5-exclusive-help",
+          "to": "nar-1-6-guidance-request",
+          "type": "specified_by",
+          "familyId": "nar-prayer-guidance"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "1:6",
+        "2:2"
+      ],
+      "discoveryDirections": [
+        [
+          "1:6",
+          "2:2"
+        ],
+        [
+          "2:2",
+          "1:6"
+        ]
+      ],
+      "firstProposal": "retain_existing_pending_second_review",
+      "evidenceAr": [
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "هُدًى لِّلْمُتَّقِينَ"
+      ],
+      "contextVerseIds": [
+        "1:5",
+        "1:7",
+        "2:1",
+        "2:3",
+        "2:4",
+        "2:5"
+      ],
+      "sourceIds": [
+        "src1",
+        "src4"
+      ],
+      "reviewTr": "Dua ile kitabın takvâ sahipleri için rehber oluşunu birlikte okumak rehberliğin bir vasıtasını gösterir. Sözün muhatabı değişir. Bunu tek cevaba ya da her okuyucu için otomatik sonuca dönüştürmemek gerekir.",
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "nar-guidance-scripture",
+          "from": "nar-1-6-guidance-request",
+          "to": "nar-2-2-guidance-text",
+          "type": "complemented_by",
+          "familyId": "nar-prayer-guidance"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "1:5",
+        "11:123"
+      ],
+      "discoveryDirections": [
+        [
+          "1:5",
+          "11:123"
+        ]
+      ],
+      "firstProposal": "retain_existing",
+      "evidenceAr": [
+        "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "فَٱعْبُدْهُ وَتَوَكَّلْ عَلَيْهِ"
+      ],
+      "contextVerseIds": [
+        "1:4",
+        "1:6",
+        "11:121",
+        "11:122"
+      ],
+      "sourceIds": [
+        "src3",
+        "src5"
+      ],
+      "reviewTr": "Duadaki kulluk ve yardım dileme ile tekil hitaptaki kulluk ve tevekkül emri yan yana okunabilir. İstiâne ile tevekkülün birini diğerinin sözlük tanımı veya insan çabasını dışlayan bir emir saymıyorum.",
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-worship-trust",
+          "from": "s001-worship",
+          "to": "s001-trust",
+          "type": "complemented_by",
+          "familyId": "s001-foundation"
+        },
+        {
+          "id": "s001-r-help-trust",
+          "from": "nar-1-5-exclusive-help",
+          "to": "s001-trust",
+          "type": "complemented_by",
+          "familyId": "nar-prayer-guidance"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "1:2",
+        "6:1"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "6:1"
+        ]
+      ],
+      "firstProposal": "retain_existing_pending_second_review",
+      "evidenceAr": [
+        "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ"
+      ],
+      "contextVerseIds": [
+        "1:1",
+        "1:3",
+        "6:2"
+      ],
+      "sourceIds": [
+        "src6",
+        "src7"
+      ],
+      "reviewTr": "Hamd edilen Allah, ikinci ifadede yaratma fiilleriyle tanıtılır. En‘âm’daki O’na denk tutma eleştirisi kendi pasajına aittir. Başlangıçtaki dış besmele kanıt değildir.",
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-praise-creation",
+          "from": "s001-praise",
+          "to": "s001-creation-praise",
+          "type": "explained_by",
+          "familyId": "s001-foundation"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "1:6",
+        "78:13"
+      ],
+      "discoveryDirections": [
+        [
+          "1:6",
+          "78:13"
+        ]
+      ],
+      "firstProposal": "reject_candidate_provisional",
+      "evidenceAr": [
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "وَجَعَلْنَا سِرَاجًا وَهَّاجًا"
+      ],
+      "contextVerseIds": [
+        "1:5",
+        "1:7",
+        "78:12",
+        "78:14",
+        "78:15"
+      ],
+      "sourceIds": [
+        "src1",
+        "src8"
+      ],
+      "reviewTr": "İstek doğru yola iletilmektir. Nebe’deki ışık kaynağı gökler ve yağmurla birlikte yaratılış delilleri arasındadır. Burada ışığı manevî rehberlikle özdeşleştiren bir söz yoktur.",
+      "decision": "reject_semantic",
+      "relations": []
+    },
+    {
+      "pair": [
+        "1:6",
+        "26:84"
+      ],
+      "discoveryDirections": [
+        [
+          "1:6",
+          "26:84"
+        ]
+      ],
+      "firstProposal": "reject_candidate_provisional",
+      "evidenceAr": [
+        "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ"
+      ],
+      "contextVerseIds": [
+        "1:5",
+        "1:7",
+        "26:83",
+        "26:85",
+        "26:86",
+        "26:87"
+      ],
+      "sourceIds": [
+        "src1",
+        "src9"
+      ],
+      "reviewTr": "Ortak dua biçimi yeterli değil. İbrâhim’in sonraki kuşaklar hakkındaki tekil isteği, yorum farklılıkları saklı kalmak üzere, çoğul hidayet talebinin içeriğini açıklamıyor.",
+      "decision": "reject_semantic",
+      "relations": []
+    },
+    {
+      "pair": [
+        "1:2",
+        "38:87"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "38:87"
+        ]
+      ],
+      "firstProposal": "reject_candidate_provisional",
+      "evidenceAr": [
+        "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ"
+      ],
+      "contextVerseIds": [
+        "1:1",
+        "1:3",
+        "38:86",
+        "38:88"
+      ],
+      "sourceIds": [
+        "src6",
+        "src10"
+      ],
+      "reviewTr": "Âlemler bir uçta rabliğin kapsamını, diğer uçta öğüdün muhatabını belirtir. Hitap edilenlerle hamdin yöneldiği varlığın rolleri farklıdır. Öğüt, hamdin nasıl gerçekleştiğine dair delil sunmaz.",
+      "decision": "reject_semantic",
+      "relations": []
+    },
+    {
+      "pair": [
+        "1:1",
+        "19:93"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "19:93"
+        ]
+      ],
+      "firstProposal": "reject_candidate_provisional",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "إِن كُلُّ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ إِلَّآ ءَاتِى ٱلرَّحْمَٰنِ عَبْدًا"
+      ],
+      "contextVerseIds": [
+        "1:2",
+        "1:3",
+        "19:91",
+        "19:92",
+        "19:94",
+        "19:95"
+      ],
+      "sourceIds": [
+        "src11",
+        "src12"
+      ],
+      "reviewTr": "Rahmân adının ortaklığına rağmen başlangıç ibaresi, herkesin Allah’a kul olarak geleceği haberini kurmaz. Çocuk isnadının reddi ve bireysel hesap bağlamını besmeleye taşımıyorum.",
+      "decision": "reject_semantic",
+      "relations": []
+    },
+    {
+      "pair": [
+        "1:5",
+        "37:169"
+      ],
+      "discoveryDirections": [
+        [
+          "1:5",
+          "37:169"
+        ]
+      ],
+      "firstProposal": "analytical_candidate_provisional",
+      "evidenceAr": [
+        "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "لَكُنَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ"
+      ],
+      "contextVerseIds": [
+        "1:4",
+        "1:6",
+        "37:167",
+        "37:168",
+        "37:170"
+      ],
+      "sourceIds": [
+        "src3",
+        "src13"
+      ],
+      "reviewTr": "Şartlı bir iddia, 37:170’teki inkârla birlikte okunur. 1:5 ile aynı söyleyen veya eşdeğer kulluk beyanı yoktur. Aktarılan söz karşılaştırmasının ayrı bir analitik katkısı olup olmadığı incelenebilir.",
+      "decision": "hold_analytical",
+      "relations": []
+    },
+    {
+      "pair": [
+        "1:2",
+        "37:182"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "37:182"
+        ]
+      ],
+      "firstProposal": "meaning_candidate_provisional",
+      "evidenceAr": [
+        "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+      ],
+      "contextVerseIds": [
+        "1:1",
+        "1:3",
+        "37:180",
+        "37:181"
+      ],
+      "sourceIds": [
+        "src6",
+        "src14"
+      ],
+      "reviewTr": "İki metin de hamdi âlemlerin Rabbi Allah’a yöneltir. İlkinde dua açılırken ikincisinde tenzih ve elçilere selâmı izleyen bir kapanış vardır. Ortak hüküm yeniden dile getirilir, bir okuma sırası zorunlu kılınmaz.",
+      "decision": "accept_for_pilot",
+      "relations": [
+        {
+          "id": "s001h-r-praise-37-182",
+          "from": "s001-praise",
+          "to": "s001h-praise-37-182",
+          "type": "reformulated_by",
+          "familyId": "s001-foundation"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "1:2",
+        "10:10"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "10:10"
+        ]
+      ],
+      "firstProposal": "meaning_candidate_provisional",
+      "evidenceAr": [
+        "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+      ],
+      "contextVerseIds": [
+        "1:1",
+        "1:3",
+        "10:9"
+      ],
+      "sourceIds": [
+        "src6",
+        "src15"
+      ],
+      "reviewTr": "Aynı hamdin bir duada kullanımına örnektir. Cennetteki kişilerin son sözü olarak bildirilen hamd ile Fâtiha’daki genel ifade ayrılır. Her dua için bağlayıcı kapanış hükmü çıkarılamaz.",
+      "decision": "accept_for_pilot",
+      "relations": [
+        {
+          "id": "s001h-r-praise-10-10",
+          "from": "s001-praise",
+          "to": "s001h-praise-10-10",
+          "type": "illustrated_by",
+          "familyId": "s001-foundation"
+        }
+      ]
+    }
+  ]
+}

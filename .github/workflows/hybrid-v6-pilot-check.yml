@@ -1,0 +1,41 @@
+name: V6-H pilot regression
+on:
+  push:
+    branches: [research/hybrid-v6]
+    paths:
+      - '.github/workflows/hybrid-v6-pilot-check.yml'
+      - 'research/hybrid-v6/check_pilot.mjs'
+      - 'work/hybrid-v6/surah-001/review-20261215-a.json'
+      - 'work/hybrid-v6/surah-001/surah-001-hybrid-praise.json'
+permissions:
+  contents: read
+concurrency:
+  group: hybrid-v6-pilot-check
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate candidate decisions against canonical endpoints
+        run: |
+          npm run build:meaning
+          node research/hybrid-v6/check_pilot.mjs
+          cp data/meaning-graph.json "$RUNNER_TEMP/meaning-before.json"
+      - name: Test pilot in this disposable checkout only
+        run: |
+          seed=surah-001-hybrid-praise.json
+          test ! -e "data/meaning-seeds/$seed"
+          cp "work/hybrid-v6/surah-001/$seed" "data/meaning-seeds/$seed"
+          npm test
+          npm run build
+          npm run validate:worker
+          npm run progress:surahs
+          node research/hybrid-v6/check_pilot.mjs "$RUNNER_TEMP/meaning-before.json"
