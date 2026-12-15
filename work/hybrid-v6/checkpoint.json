@@ -22,11 +22,11 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 13,
-    "accepted": 9,
+    "reviewed": 16,
+    "accepted": 12,
     "rejected": 4,
-    "pending": 856,
-    "retained": 7
+    "pending": 853,
+    "retained": 10
   },
   "status": "lexical_prepass_complete; hybrid_discovery_and_editorial_review_partial; pilot_pr_1_draft",
   "source_access": [
@@ -619,6 +619,26 @@
       "status": "indexed_tafsir_read_no_direct_pair_attribution",
       "date": "2026-12-15",
       "note": "Kur’an Yolu 1/442: iman, iyi amel, namaz, zekât ve dayanışma insan/toplum modelinde birlikte ele alınır; bütün müminlere dünyada hiç hüzün olmayacağı garantisi çıkarılmaz."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/sure/1/ayet/4?kaynak=1",
+      "status": "indexed_tafsir_read",
+      "verses": [
+        "1:4"
+      ],
+      "note": "Kur’an Yolu 1/61: mâlik ve melik kıraatleri; mutlak hâkimiyet ile geçici beşerî iktidar ayrımı. Hesap gününü açıklamak için İnfitâr 82:17–19 açıkça zikredilir.",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Tekv%C3%AEr-S%C3%BCresi-81/ayet-21/diyanet-isleri-baskanligi-meali-1",
+      "status": "indexed_arabic_and_meal_read_for_target_passage",
+      "verses": [
+        "82:17",
+        "82:18",
+        "82:19"
+      ],
+      "note": "İnfitâr 17–19 özgün metin ve meal görüldü; hedef pasajın tam tefsiri bu erişimde okunmadı.",
+      "date": "2026-12-15"
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -3909,7 +3929,7 @@
       "required_unique_pairs": 19,
       "required_directional_candidates": 24,
       "provisional_nonrequired_pairs": 96,
-      "final_decisions": 11
+      "final_decisions": 13
     }
   },
   "prefetch": {
@@ -3984,13 +4004,13 @@
     "verses_scanned": 12,
     "comparisons": 74820,
     "candidates": 1490,
-    "final_reviewed": 14,
-    "accepted": 10,
+    "final_reviewed": 17,
+    "accepted": 13,
     "rejected": 4,
-    "pending": 1476,
+    "pending": 1473,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 8
+    "retained": 11
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5189,8 +5209,23 @@
     "workflowCommit": "3effa2fbcc18cf47aac272854c5d4ba019e89d42",
     "run": 49433451960,
     "job": 152164187335,
-    "status": "in_progress_when_recorded",
-    "policy": "Verify actual result, artifact SHA, fingerprint, scope, IDs and per-query counts before adding to hybrid totals. Do not resubmit while active. Next unseen query after success 2:17."
+    "status": "success_log_and_local_zip_checks_passed_full_corpus_replay_pending",
+    "policy": "Verify actual result, artifact SHA, fingerprint, scope, IDs and per-query counts before adding to hybrid totals. Do not resubmit while active. Next unseen query after success 2:17.",
+    "localVerification": {
+      "artifact": 16832033032,
+      "digest": "58d5dcc4602bd3b31572ad5f323026e683820c9dc9c3bfb19e4a1f72f7f5e058",
+      "queries": 11,
+      "comparisons": 68585,
+      "candidates": 1383,
+      "queueCounts": {
+        "required": 16,
+        "priority": 438,
+        "deferred": 929
+      },
+      "fingerprint": "234841ee103460ed3c3fdbf0366a5c3ad678296970961b63109ef5a29f81401b",
+      "status": "downloaded_original_zip_digest_verified_11_query_ids_and_1383_target_ids_ranks_verified; exact_repository_text_replay_and_persistence_pending",
+      "expiry": "2026-12-18T01:30:53Z"
+    }
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5277,6 +5312,28 @@
         "job": 152170862400,
         "conclusion": "success",
         "status": "completed"
+      }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261215-b.json",
+      "uniquePairsChecked": 2,
+      "resolvedPairs": 2,
+      "retainedPairs": 2,
+      "retainedRelations": 2,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 3,
+      "retainedDirections": 3,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "c275c7596cfd8204e0b7c42cc624d62f68d7920f",
+      "reviewBlind": false,
+      "ci": {
+        "status": "pending"
       }
     }
   ],
