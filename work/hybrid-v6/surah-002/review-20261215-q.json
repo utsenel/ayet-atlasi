@@ -1,0 +1,177 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "5af54c0df0e21c13f4c1a565667a939e96afd13a",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Kanonik kayıt biliniyor; bağımsız kör etiket değildir. İki çift metin ve kaynakla kontrol edildi. CI bekliyor."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/38/31-33-ayet-tefsiri",
+      "verses": [
+        "2:31",
+        "2:32",
+        "2:33"
+      ],
+      "summaryTr": "Kur’an Yolu 1/104–105: isimler sınaması meleklerin bilgi sınırını ve ilahî ilim-hikmeti tasdikini gösterir.",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=255&mode=tefsir&sure=2",
+      "verses": [
+        "2:255"
+      ],
+      "summaryTr": "İndeksli meal ve tefsir başlangıcı okundu; Ayetü’l-kürsî Allah’ı tanıtan kapsamlı açıklama, önceki pasajın iman ve delil bağlamı. Bilgiye dair istisnanın ayrıntılı tefsiri bu kesitte yok; 2:32 açık atfı görülmedi.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/maide-suresi/41/41-ayeti-tefsiri",
+      "verses": [
+        "2:34"
+      ],
+      "summaryTr": "Dönen indeksli metnin başlığı ve içeriği Bakara 34, URL yolu tutarsız. Kur’an Yolu 1/105–106: Âdem'e secde Allah’ın emrine itaat ve saygı; İblîs’in türü hakkında görüş ayrılığı ve Kehf 50 açık atfı.",
+      "status": "indexed_tafsir_read_url_mismatch",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s4",
+      "url": "https://islamiyet.gen.tr/kuran/kehf-suresi/50",
+      "verses": [
+        "18:50"
+      ],
+      "summaryTr": "Kur’an Yolu aktarımı, özgün portal değil: Bakara 34’e açık atıf; cin ve melek ayrımı yorumları, İblîs’in dost edinilmemesi uyarısı.",
+      "status": "mirror_tafsir_read",
+      "date": "2026-12-15"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "2:32",
+        "2:255"
+      ],
+      "reviewTr": "2:32 meleklerin aktarılan sözü: öğretilenden başka bilgileri olmadığını itiraf ederler; 2:255 ilahî bildirimde yaratılmışların ilahî bilgiden ancak Allah’ın dilediğini kuşatabildiği ifade edilir. İki uçta olumsuzluk ve istisna aynı bilgi bağımlılığı ilkesine katkı verir; ilahî bilgi ile yaratılmış bilgisi eşitlenmez. İlk uç özel sınama bağlamı, ikincisi genel ilahî sıfatlar bağlamıdır; öğretim yöntemlerine veya bütün bilgi edinme süreçlerine tek açıklama yüklenmez. Mevcut complemented_by yönü korunur; açık tefsir atfı iddiası yok.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "2:30",
+        "2:31",
+        "2:33",
+        "2:253",
+        "2:254"
+      ],
+      "discoveryDirections": [
+        [
+          "2:32",
+          "2:255"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "قَالُوا۟ سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+        "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:32",
+          "text": "قَالُوا۟ سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+          "start": 0,
+          "end": 99,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "2:255",
+          "text": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "start": 0,
+          "end": 408,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-angel-human-limit",
+          "from": "s002a-032-limited-knowledge",
+          "to": "nar-2-255-permitted-knowledge",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:34",
+        "18:50"
+      ],
+      "reviewTr": "İki ilahî anlatı aynı emri, meleklerin secdesini ve İblîs istisnasını taşır. 2:34 onun reddini ve kibirlenmesini, 18:50 cinlerden oluşunu ve Rabbin emrinden çıkmasını bildirir. İkinci uç birinci uçtaki istisnanın göndergesini açıklar, ayrıca dost edinme uyarısı verir; türü bütün cinlerin isyan sebebi sayılmaz. 2:34'teki istisna tek başına meleklik kanıtı değildir; tefsirde yorum farkı saklıdır. Mevcut explained_by yönü korunur, yeni kenar üretilmez. Bakara tefsirindeki açık Kehf atfı indeksli metinden, ters atıf ise üçüncü taraf aktarımından görülmüştür; URL tutarsızlığı nedeniyle sicile doğrudan kaynak yükseltmesi yapılmaz.",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "contextVerseIds": [
+        "2:30",
+        "2:33",
+        "18:49",
+        "18:51"
+      ],
+      "discoveryDirections": [
+        [
+          "2:34",
+          "18:50"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ",
+        "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوْلِيَآءَ مِن دُونِى وَهُمْ لَكُمْ عَدُوٌّۢ بِئْسَ لِلظَّٰلِمِينَ بَدَلًا"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:34",
+          "text": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ",
+          "start": 0,
+          "end": 132,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "18:50",
+          "text": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوْلِيَآءَ مِن دُونِى وَهُمْ لَكُمْ عَدُوٌّۢ بِئْسَ لِلظَّٰلِمِينَ بَدَلًا",
+          "start": 0,
+          "end": 249,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-iblis-identity",
+          "from": "s002a-034-refusal",
+          "to": "s002a-x18-50-iblis",
+          "type": "explained_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
