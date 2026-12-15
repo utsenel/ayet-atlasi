@@ -117,7 +117,8 @@ if(stage){
   assert.equal(target[0].patternAr,priorYunus.evidence.text);
   assert.deepEqual(target[0].familyIds,priorYunus.familyIds);
   target[0].familyIds=expectedYunus.familyIds;
-  writeFileSync(ext.path,JSON.stringify(pack,null,2)+'\\n');
+  writeFileSync(ext.path,JSON.stringify(pack,null,2)+'\n');
+  assert.deepEqual(load(ext.path),pack);
 }
 if(compare){
   for(const [rows,base,add] of [[after.propositions,props,pilot.propositions],
