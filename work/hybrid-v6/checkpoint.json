@@ -28,7 +28,7 @@
     "pending": 853,
     "retained": 10
   },
-  "status": "lexical_prepass_complete; hybrid_discovery_and_editorial_review_partial; pilot_pr_1_draft",
+  "status": "lexical_prepass_complete; hybrid_discovery_23_queries_archived; pilot_editorial_partial; next_page_in_progress",
   "source_access": [
     {
       "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
@@ -5097,10 +5097,10 @@
     "reason": "CI rebuild proves s006-c-r-1-45 exists; preserve work-only draft history, never stage it."
   },
   "testsLatestVerified": {
-    "run": 49311131989,
-    "job": 151728668533,
+    "run": 49439989172,
+    "job": 152186653761,
     "conclusion": "success",
-    "tests": "154 npm tests passed, 0 failed; npm run build, validate:worker, progress:surahs and read-only snapshot audit successful. No active seed delta."
+    "tests": "npm test, build, validate:worker, progress:surahs and 10 lightweight research tests passed; compiled meaning relations 2374, expert-reviewed verses 0."
   },
   "snapshotReconciliation": {
     "status": "resolved_rebuild_matches_historical_required_set",
@@ -5208,9 +5208,11 @@
     "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/Bakara-S%C3%BBresi-2/ayet-17/diyanet-vakfi-meali-4",
     "workflowCommit": "78109a61ad70251d298f08e252aef5702bc02b12",
     "run": 49439989172,
-    "job": null,
-    "status": "queued_after_verified_page_3_archive",
-    "policy": "Check current push run and discover job; do not repeat while active."
+    "job": 152187063069,
+    "status": "in_progress_verified_job_started",
+    "policy": "Check current push run and discover job; do not repeat while active.",
+    "archiveJob": 152186653761,
+    "h01TestCaveat": "Frozen workflow commit contains overly strict overlap assertion for final token window; corrected test on research branch at 707f0671400e2cca54a55f83794f38e883f9a805. The running job may fail before model inference. Check actual logs before any retry; if it fails on this test, update workflow to remove completed one-time archive step and start only still-missing 2:17–24. Never rerun page 3."
   },
   "lightweightCheck": {
     "run": 49433451879,
@@ -5318,7 +5320,20 @@
       "reviewedBranchHead": "c275c7596cfd8204e0b7c42cc624d62f68d7920f",
       "reviewBlind": false,
       "ci": {
-        "status": "pending"
+        "run": 49439989172,
+        "job": 152186653761,
+        "conclusion": "success",
+        "checks": [
+          "npm test",
+          "npm run build",
+          "npm run validate:worker",
+          "npm run progress:surahs",
+          "test_batch",
+          "test_review_draft",
+          "test_source_refs"
+        ],
+        "separateLightweightRun": 49439888781,
+        "activeGraphDelta": 0
       }
     }
   ],
@@ -5436,7 +5451,34 @@
       "pending": 1383,
       "lastVerse": "2:16",
       "nextVerse": "2:17",
-      "recordPath": "work/hybrid-v6/surah-002/batch-006-016.json"
+      "recordPath": "work/hybrid-v6/surah-002/batch-006-016.json",
+      "archiveCommit": "b18d54239aa480178991a04d7c09e10fbcbcd9e0",
+      "archiveVerification": {
+        "run": 49439989172,
+        "job": 152186653761,
+        "conclusion": "success",
+        "checks": [
+          "original ZIP digest",
+          "exact corpus and target text",
+          "per-query 6235",
+          "four channel ranks and RRF",
+          "source registry and compiled graph fingerprint",
+          "required target set",
+          "non-overlap",
+          "npm test",
+          "npm run build",
+          "npm run validate:worker",
+          "npm run progress:surahs",
+          "10 lightweight research tests"
+        ]
+      }
     }
-  ]
+  ],
+  "h01": {
+    "status": "partial",
+    "test": "test_h01_long_text_windows_preserve_tail_and_overlap",
+    "fixCommit": "707f0671400e2cca54a55f83794f38e883f9a805",
+    "localSyntheticCheck": "1,448,449,768,769,1152,1200,1230,2000 token lengths covered; last overlap min(64,last window length)",
+    "pending": "Run corrected test in CI and verify real tokenizer round-trip, truncation and token-length manifest. Do not close H01 yet."
+  }
 }
