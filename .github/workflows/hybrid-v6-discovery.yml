@@ -1,5 +1,5 @@
 name: V6-H research discovery
-# Archive verified page 21 artifact before discovering page 22; no repeat inference.
+# Archive verified page 22 artifact before discovering page 23; no repeat inference.
 on:
   push:
     branches: [research/hybrid-v6]
@@ -11,10 +11,10 @@ on:
         default: '2'
       start:
         description: 'First verse'
-        default: '142'
+        default: '146'
       end:
         description: 'Last verse'
-        default: '145'
+        default: '153'
 permissions:
   contents: read
 concurrency:
@@ -42,13 +42,13 @@ jobs:
         run: |
           test "$GITHUB_REPOSITORY" = utsenel/ayet-atlasi
           test "$GITHUB_REF" = refs/heads/research/hybrid-v6
-          gh api /repos/"$GITHUB_REPOSITORY"/actions/artifacts/16937152116/zip > "$RUNNER_TEMP/bakara-135-141.zip"
-          echo "0e42005e7699bcdc1b7f3e63695a5d6e4cb179e1f7825878d70658464c9e03c5  $RUNNER_TEMP/bakara-135-141.zip" | sha256sum -c -
+          gh api /repos/"$GITHUB_REPOSITORY"/actions/artifacts/16942635944/zip > "$RUNNER_TEMP/bakara-142-145.zip"
+          echo "4651bf3f4e137e9b34d52d38ed2bad577e25fd3617383c4718e934c73cee3708  $RUNNER_TEMP/bakara-142-145.zip" | sha256sum -c -
           npm test
           npm run build
           npm run validate:worker
           npm run progress:surahs
-          python research/hybrid-v6/archive_135_141.py "$RUNNER_TEMP/bakara-135-141.zip"
+          python research/hybrid-v6/archive_142_145.py "$RUNNER_TEMP/bakara-142-145.zip"
           python -m unittest discover -s research/hybrid-v6 -p 'test_batch.py' -v
           python -m unittest discover -s research/hybrid-v6 -p 'test_review_draft.py' -v
           python -m unittest discover -s research/hybrid-v6 -p 'test_source_refs.py' -v
@@ -57,8 +57,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- work/hybrid-v6/checkpoint.json work/hybrid-v6/surah-002/ranks-135-141.tsv work/hybrid-v6/surah-002/batch-135-141.json
-          git commit -m "Preserve verified Bakara 135-141 candidate ranks and advance discovery checkpoint"
+          git add -- work/hybrid-v6/checkpoint.json work/hybrid-v6/surah-002/ranks-142-145.tsv work/hybrid-v6/surah-002/batch-142-145.json
+          git commit -m "Preserve verified Bakara 142-145 candidate ranks and advance discovery checkpoint"
           git push origin HEAD:refs/heads/research/hybrid-v6
   discover:
     needs: archive_previous
@@ -99,8 +99,8 @@ jobs:
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
           inputs=event.get('inputs') or {}
           s=int(inputs.get('surah','2'))
-          a=int(inputs.get('start','142'))
-          b=int(inputs.get('end','145'))
+          a=int(inputs.get('start','146'))
+          b=int(inputs.get('end','153'))
           assert 1<=s<=114 and 1<=a<=b and b-a<30
           vs=json.load(open('data/corpus.json',encoding='utf-8'))['verses']
           requested=[f'{s}:{i}' for i in range(a,b+1)]
