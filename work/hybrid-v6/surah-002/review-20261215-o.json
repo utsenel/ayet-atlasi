@@ -1,0 +1,224 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "1194f19ea6053b91d820fe2a9fac62ad0f51db73",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Skor kullanılmadı; gerçek kör değerlendirme değildir. İndeksli Kur’an Yolu metni okundu. Yeni CI bekliyor."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/1/1-ayet-tefsiri",
+      "verses": [
+        "1:1"
+      ],
+      "summaryTr": "Besmelenin mushaf ve ayet sayımındaki yeri, farklı fıkhî görüşler.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Meryem-suresi/2338/88-92-ayet-tefsiri",
+      "verses": [
+        "19:88",
+        "19:89",
+        "19:90",
+        "19:91",
+        "19:92"
+      ],
+      "summaryTr": "Çocuk isnadının reddi, Allah'ın ihtiyaç ve benzerden münezzeh oluşu.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s3",
+      "url": "https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/Bakara-S%C3%BBresi-2/ayet-30/diyanet-isleri-baskanligi-meali-1",
+      "verses": [
+        "2:30",
+        "2:31",
+        "2:32",
+        "2:33"
+      ],
+      "summaryTr": "Allah'ın bildiği hikmet ile meleklerin bilmedikleri arasındaki ayrım, isimlerin öğretilmesi, sınama ve itiraf; isim verme kabiliyeti dahil yorum alternatifleri.",
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:1",
+        "19:88"
+      ],
+      "reviewTr": "Besmele Allah'ın adıyla başlama ifadesidir; Rahmân ve Rahîm sıfatları ilahî göndergedir. 19:88'de çocuk isnadı başkalarının aktarılan sözüdür; 89–92 ilahî reddi verir. Ortak Rahmân lafzı isnadı besmelenin açıklamasına dönüştürmez. 19:88 tek başına Allah'ın çocuk edinmediği önermesi de değildir. Önerilen anlam ve analitik köprü için ayırt edici katkı yok; yalnız bu aday reddedilir.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "19:89",
+        "19:90",
+        "19:91",
+        "19:92"
+      ],
+      "discoveryDirections": [
+        [
+          "1:1",
+          "19:88"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَٰنُ وَلَدًا"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:1",
+          "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 38,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "19:88",
+          "text": "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَٰنُ وَلَدًا",
+          "start": 0,
+          "end": 40,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "reject_candidate",
+      "relations": [],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:30",
+        "2:31"
+      ],
+      "reviewTr": "30'da Allah'ın halife yaratma bildirimi, meleklerin sorusu ve Allah'ın onların bilmediklerini bildiği cevabı var. 31'de Allah Âdem'e isimleri öğretir ve doğruluk şartıyla meleklerden adları bildirmelerini ister. 32–33 cevap ve gösterimi tamamlar. 31, 30'daki bilgi farkının anlatısal açılımıdır; tek başına bütün gerekçeyi tüketmez. İsimlerin mahiyeti hakkındaki yorumları kesinleştirmez. Mevcut anlatısal ilişki korunur, ters keşif yönü yeni semantik kenar değildir.",
+      "sourceIds": [
+        "s3"
+      ],
+      "contextVerseIds": [
+        "2:32",
+        "2:33"
+      ],
+      "discoveryDirections": [
+        [
+          "2:30",
+          "2:31"
+        ],
+        [
+          "2:31",
+          "2:30"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌ فِى ٱلْأَرْضِ خَلِيفَةً قَالُوٓا۟ أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ ٱلدِّمَآءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ قَالَ إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ",
+        "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:30",
+          "text": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌ فِى ٱلْأَرْضِ خَلِيفَةً قَالُوٓا۟ أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ ٱلدِّمَآءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ قَالَ إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ",
+          "start": 0,
+          "end": 237,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "2:31",
+          "text": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+          "start": 0,
+          "end": 150,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-knowledge-teaching",
+          "from": "s002a-030-divine-knowledge",
+          "to": "s002a-031-teach",
+          "type": "narrative_resolved_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    },
+    {
+      "pair": [
+        "2:31",
+        "2:32"
+      ],
+      "reviewTr": "31'de Allah'ın isimleri öğretmesi ve meleklere şartlı soru yöneltmesi; 32'de meleklerin yalnız Allah'ın öğrettiği bilgiye sahip olduklarını bildirmesi ve ilahî ilim-hikmeti tasdik etmesi var. Olumsuzluk ve illa istisnası meleklerin kendi bilgisine ilişkindir; Allah'ın bilgisine taşınmaz. 32 önceki soruya doğrudan anlatısal cevap verir; 33 Âdem'in bildirmesini ekler. Mevcut yön korunur, ters aday ayrı anlam bağı değildir.",
+      "sourceIds": [
+        "s3"
+      ],
+      "contextVerseIds": [
+        "2:30",
+        "2:33"
+      ],
+      "discoveryDirections": [
+        [
+          "2:31",
+          "2:32"
+        ],
+        [
+          "2:32",
+          "2:31"
+        ]
+      ],
+      "firstProposal": "canonical_or_candidate_review",
+      "evidenceAr": [
+        "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+        "قَالُوا۟ سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ"
+      ],
+      "evidence": [
+        {
+          "verseId": "2:31",
+          "text": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+          "start": 0,
+          "end": 150,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "2:32",
+          "text": "قَالُوا۟ سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+          "start": 0,
+          "end": 99,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s002a-rel-challenge-admission",
+          "from": "s002a-031-demonstration",
+          "to": "s002a-032-limited-knowledge",
+          "type": "narrative_resolved_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
