@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "id": "surah-001-hybrid-praise",
+    "method": "arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s001h-praise-37-182",
+      "verseId": "37:182",
+      "familyIds": [
+        "s001-foundation"
+      ],
+      "statementTr": "Elçilere selâmın ardından hamd âlemlerin Rabbi Allah’a yöneltilir.",
+      "patternAr": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "actor": null,
+      "predicate": {
+        "id": "direct_praise_to_god",
+        "labelTr": "Hamdi Allah’a yöneltme"
+      },
+      "patient": {
+        "id": "allah",
+        "labelTr": "Allah"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "37:180",
+        "37:181"
+      ],
+      "scopeTr": "Kapanışta hamdin kime ait olduğu belirtilir. İbarede ayrıca bir insan konuşmacı adlandırılmaz. Önceki selâmın muhatabı elçilerdir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3968/180-182-ayet-tefsiri"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "s001h-r-praise-37-182",
+      "from": "s001-praise",
+      "to": "s001h-praise-37-182",
+      "type": "reformulated_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Fâtiha’da hamdin Allah’a ait olduğu bildirilir. Sâffât’ın sonunda aynı yargı, yine Allah’ın âlemlerin Rabbi oluşuyla birlikte dile getirilir.",
+      "contributionTr": "Sâffât’ta Allah’ın yanlış nitelemelerden uzak tutulması ve elçilere selâmın ardından gelen övgü, hamdin bir kapanışta nasıl yer aldığını gösterir.",
+      "differenceTr": "Fâtiha’da dua edenlere öğretilen açılış sözleri, Sâffât’ta ise ilâhî hitabın kapanışı okunur.",
+      "scopeTr": "Ortak yargı, iki pasajın tamamını eşitlemez. Her duanın belirli bir sırayla bitirilmesi gerektiği sonucuna varılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/tefsir/S%C3%A2ff%C3%A2t-suresi/3968/180-182-ayet-tefsiri"
+      ],
+      "sourceSummaryTr": "Kur’an Yolu’nun Fâtiha 2 ve Sâffât 180–182 açıklamalarında hamdin anlamı ve kapanışın bağlamı ayrı ayrı incelendi. Bağ, iki metnin editoryal karşılaştırmasına dayanır."
+    },
+    {
+      "id": "s001h-r-praise-10-10",
+      "from": "s001-praise",
+      "to": "s010-10-praise",
+      "type": "illustrated_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Fâtiha’da Allah’a yönelen hamd, Yûnus’ta cennet ehlinin duasını bitiren söz olarak örneklenir.",
+      "contributionTr": "Yûnus’ta tesbih, selâm ve son dua ayrı ayrı aktarılır. Hamdin bu konuşma içindeki yerini ve kimlere nispet edildiğini görmek mümkündür.",
+      "differenceTr": "Fâtiha’daki hamd, dua edenlerin dilindedir. Yûnus’ta ise bir önceki ayette tanıtılan insanların cennetteki sözleri aktarılır.",
+      "scopeTr": "Cennetteki bu örnekten dünyadaki her dua için zorunlu bir kapanış biçimi ya da hamd eden herkes için cennet garantisi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [
+        "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+        "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-2/yunus-suresi-10/ayet-7/kuran-yolu-meali-5",
+        "https://kuran.diyanet.gov.tr/kuran?ayet=9&mode=tefsir&sure=10"
+      ],
+      "sourceSummaryTr": "Yûnus 9–10’un Kur’an Yolu meali ve daha önce kaydedilmiş tefsir bağlamı kontrol edildi. İki ayet arasındaki örneklendirme editoryal bir değerlendirmedir."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "1:6",
+      "toVerse": "78:13",
+      "reasonTr": "İstek doğru yola iletilmektir. Nebe’deki ışık kaynağı gökler ve yağmurla birlikte yaratılış delilleri arasındadır. Burada ışığı manevî rehberlikle özdeşleştiren bir söz yoktur."
+    },
+    {
+      "fromVerse": "1:6",
+      "toVerse": "26:84",
+      "reasonTr": "Ortak dua biçimi yeterli değil. İbrâhim’in sonraki kuşaklar hakkındaki tekil isteği, yorum farklılıkları saklı kalmak üzere, çoğul hidayet talebinin içeriğini açıklamıyor."
+    },
+    {
+      "fromVerse": "1:2",
+      "toVerse": "38:87",
+      "reasonTr": "Âlemler bir uçta rabliğin kapsamını, diğer uçta öğüdün muhatabını belirtir. Hitap edilenlerle hamdin yöneldiği varlığın rolleri farklıdır. Öğüt, hamdin nasıl gerçekleştiğine dair delil sunmaz."
+    },
+    {
+      "fromVerse": "1:1",
+      "toVerse": "19:93",
+      "reasonTr": "Rahmân adının ortaklığına rağmen başlangıç ibaresi, herkesin Allah’a kul olarak geleceği haberini kurmaz. Çocuk isnadının reddi ve bireysel hesap bağlamını besmeleye taşımıyorum."
+    }
+  ]
+}
