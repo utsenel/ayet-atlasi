@@ -1,9 +1,26 @@
 """Regression tests; no model download or network required."""
 import unittest
 import numpy as np
-from run import role_key, order, rrf, dense, validate_checkpoint
+from run import role_key, order, rrf, dense, validate_checkpoint, windows
 
 class DiscoveryTests(unittest.TestCase):
+    def test_h01_long_text_windows_preserve_tail_and_overlap(self):
+        class Tokenizer:
+            def encode(self, text, **kw):
+                self.assert_no_truncation = kw["truncation"] is False
+                return [int(x) for x in text.split()]
+            def decode(self, ids, **kw):
+                return " ".join(map(str, ids))
+        tok=Tokenizer()
+        short="1 2 3"
+        self.assertEqual(windows(tok,short,448),[short])
+        text=" ".join(map(str,range(1200)))
+        chunks=[list(map(int,x.split())) for x in windows(tok,text,448)]
+        self.assertTrue(tok.assert_no_truncation)
+        self.assertEqual(set().union(*map(set,chunks)),set(range(1200)))
+        self.assertTrue(all(0<len(x)<=448 for x in chunks))
+        self.assertTrue(all(len(set(a)&set(b))==64 for a,b in zip(chunks,chunks[1:])))
+        self.assertEqual(chunks[-1][-1],1199)
     def test_nullable_v5_roles(self):
         self.assertEqual(role_key({"predicate":{"id":"p"},"actor":None}),("p",None))
         self.assertEqual(role_key({"predicate":None}), (None,None))
