@@ -1,0 +1,98 @@
+{
+  "schema": "V6-H-editorial-review",
+  "date": "2026-12-15",
+  "method": "cross_session_source_and_canonical_reconciliation",
+  "firstPassHead": "db6d137f5c9a96d3e4b9a54d7b64f1907cad655d",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "review": {
+    "scoresHidden": true,
+    "priorDecisionBlind": false,
+    "expertReviewed": false,
+    "activeGraphDelta": 0,
+    "note": "Önceki karar görüldü, bağımsız kör etiket değil. İki keşif yönü tek çift kararı; ters anlam kenarı üretilmez. CI doğrulaması bekleniyor."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/2/2-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:2"
+      ],
+      "summaryTr": "Hamd, medih ve şükür ayrımı; hamd iradeli iyilik ve güzellik karşısında yapılır."
+    },
+    {
+      "id": "s2",
+      "url": "https://kuran.diyanet.gov.tr/tefsir/F%C3%A2tiha-suresi/3/3-ayet-tefsiri",
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "verses": [
+        "1:3"
+      ],
+      "summaryTr": "İki rahmet isminin açıklaması için 1:1'e yönlendirme vardır; 1:2–1:3 çiftine açık atıf değil."
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "1:2",
+        "1:3"
+      ],
+      "reviewTr": "Öğretilen dua dilinde aynı ilahî gönderge: 1:2 Rab oluş, 1:3 rahmet isimleri. İkisi olumlu niteleme, emir/şart/istisna/olumsuzluk yoktur. Aynı pasajdaki ayrı yüklemler birbirini tamamlar; rahmetin hamdin tek nedeni veya rabliğin mantıksal sonucu olduğu çıkarılmaz. 1:4 hesap gününün sahipliğini ayrı bildirir. 3. ayet tefsirindeki 1:1 atfı bu çiftin kaynak atfı değildir. Önceki retain önerisi ile uyumlu; mevcut kanonik yön korunur.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "contextVerseIds": [
+        "1:1",
+        "1:4"
+      ],
+      "discoveryDirections": [
+        [
+          "1:2",
+          "1:3"
+        ],
+        [
+          "1:3",
+          "1:2"
+        ]
+      ],
+      "firstProposal": "retain_existing_provisional",
+      "evidenceAr": [
+        "رَبِّ ٱلْعَٰلَمِينَ",
+        "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      ],
+      "evidence": [
+        {
+          "verseId": "1:2",
+          "text": "رَبِّ ٱلْعَٰلَمِينَ",
+          "start": 18,
+          "end": 37,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        },
+        {
+          "verseId": "1:3",
+          "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "start": 0,
+          "end": 23,
+          "sourceId": "tanzil",
+          "offsetUnit": "utf16",
+          "language": "ar"
+        }
+      ],
+      "decision": "retain_canonical",
+      "relations": [
+        {
+          "id": "s001-r-lord-mercy",
+          "from": "s001-lord",
+          "to": "s001-mercy",
+          "type": "complemented_by"
+        }
+      ],
+      "sourceAttributionChange": false
+    }
+  ]
+}
