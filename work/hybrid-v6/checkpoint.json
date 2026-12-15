@@ -2,7 +2,7 @@
   "method": "V6-H",
   "date": "2026-12-15",
   "main_observed": "1dfd68c898f941896dcb9b9955400f8dd8b2e4bf",
-  "previous_research_head": "2557f5128ee06a81b44c16bca278cc2b8f077fa4",
+  "previous_research_head": "3effa2fbcc18cf47aac272854c5d4ba019e89d42",
   "previous_run": {
     "id": 49240711208,
     "job": 151486283267,
@@ -5152,5 +5152,36 @@
     "secondPassUniquePairs": 101,
     "finalDecisionCount": 0,
     "method": "Pinned corpus exact spans and context, queue IDs and per-query duplicate checks executed in current session; second pass same assistant, not independent."
+  },
+  "lexicalPrepass": {
+    "asOf": "2026-12-15",
+    "manifest": "work/hybrid-v6/lexical/manifest.json",
+    "preview": "work/hybrid-v6/lexical/preview.txt",
+    "queries": 6236,
+    "targetsPerQuery": 6235,
+    "directions": 38881460,
+    "uniquePairs": 19440730,
+    "perChannelK": 30,
+    "unionDirections": 328569,
+    "verified": "Block sizes 96 and 51 matched both rank digests, top-30 union and preview. 4/4 tests passed.",
+    "policy": "Lexical only, each direction counted once across languages. Neither add to hybrid totals nor promote to reviewed or active links."
+  },
+  "nextDiscovery": {
+    "surah": 2,
+    "start": 6,
+    "end": 16,
+    "page": 3,
+    "pageSource": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/Bakara-S%C3%BBresi-2/ayet-6/diyanet-vakfi-meali-4",
+    "workflowCommit": "3effa2fbcc18cf47aac272854c5d4ba019e89d42",
+    "run": 49433451960,
+    "job": 152164187335,
+    "status": "in_progress_when_recorded",
+    "policy": "Verify actual result, artifact SHA, fingerprint, scope, IDs and per-query counts before adding to hybrid totals. Do not resubmit while active. Next unseen query after success 2:17."
+  },
+  "lightweightCheck": {
+    "run": 49433451879,
+    "job": 152164187614,
+    "conclusion": "success",
+    "head": "3effa2fbcc18cf47aac272854c5d4ba019e89d42"
   }
 }

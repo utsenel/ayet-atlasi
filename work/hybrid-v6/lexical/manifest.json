@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "kind": "lexical_prepass_only",
+  "corpusSha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "unicode": "15.0.0"
+  },
+  "queries": 6236,
+  "targetsPerQuery": 6235,
+  "directions": 38881460,
+  "unorderedPairs": 19440730,
+  "perChannelK": 30,
+  "channels": [
+    "ar_char_wb_2_5",
+    "tr_char_wb_3_5"
+  ],
+  "rankingHashes": [
+    "b422a7011d726220e412e32ffa9bad2dcfe19eecce36a15a1bfbc880f2f689e5",
+    "293e19db7eb327cf023b9cd227926a55939778871fde40dd9f1332eb178dc02b"
+  ],
+  "topKUnionDirections": 328569,
+  "topKUnionSha256": "13d5fbda065dacd4d239e77b6c77ac98e7dc11181ecef65e9b4cd1cf62a34286",
+  "queriesWithZeroAtKInEitherChannel": 0,
+  "previewRows": 6236,
+  "previewSha256": "160733f26de52d73341efb33d40f4dad3340551ccd42f213f8f977bf4362e09f",
+  "hybridCompletionsClaimed": 0,
+  "editorialDecisionsClaimed": 0,
+  "activeEdgesWritten": 0
+}
