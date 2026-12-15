@@ -878,6 +878,44 @@
       "status": "indexed_meal_only",
       "note": "İman sevgisi, inkâr ve isyanın çirkin gösterilmesi; 49:8'in ayrı tefsiri okunmadı.",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/38/31-33-ayet-tefsiri",
+      "verses": [
+        "2:31",
+        "2:32",
+        "2:33"
+      ],
+      "status": "indexed_tafsir_read",
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu 1/104–105: isimler sınaması meleklerin bilgi sınırını ve ilahî ilim-hikmeti tasdikini gösterir."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/kuran?ayet=255&mode=tefsir&sure=2",
+      "verses": [
+        "2:255"
+      ],
+      "status": "indexed_tafsir_excerpt_read",
+      "date": "2026-12-15",
+      "note": "İndeksli meal ve tefsir başlangıcı okundu; Ayetü’l-kürsî Allah’ı tanıtan kapsamlı açıklama, önceki pasajın iman ve delil bağlamı. Bilgiye dair istisnanın ayrıntılı tefsiri bu kesitte yok; 2:32 açık atfı görülmedi."
+    },
+    {
+      "url": "https://kuran.diyanet.gov.tr/tefsir/maide-suresi/41/41-ayeti-tefsiri",
+      "verses": [
+        "2:34"
+      ],
+      "status": "indexed_tafsir_read_url_mismatch",
+      "date": "2026-12-15",
+      "note": "Dönen indeksli metnin başlığı ve içeriği Bakara 34, URL yolu tutarsız. Kur’an Yolu 1/105–106: Âdem'e secde Allah’ın emrine itaat ve saygı; İblîs’in türü hakkında görüş ayrılığı ve Kehf 50 açık atfı."
+    },
+    {
+      "url": "https://islamiyet.gen.tr/kuran/kehf-suresi/50",
+      "verses": [
+        "18:50"
+      ],
+      "status": "mirror_tafsir_read",
+      "date": "2026-12-15",
+      "note": "Kur’an Yolu aktarımı, özgün portal değil: Bakara 34’e açık atıf; cin ve melek ayrımı yorumları, İblîs’in dost edinilmemesi uyarısı."
     }
   ],
   "tests": "GitHub job 151502700503 successful, steps 5 and 7 include npm test/build/validate:worker/progress:surahs and Python unittest; no new seed delta tested. Four Python regression tests individually logged OK.",
@@ -4243,13 +4281,13 @@
     "verses_scanned": 100,
     "comparisons": 623500,
     "candidates": 12546,
-    "final_reviewed": 80,
-    "accepted": 66,
+    "final_reviewed": 82,
+    "accepted": 68,
     "rejected": 14,
-    "pending": 12466,
+    "pending": 12464,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 64
+    "retained": 66
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -5919,6 +5957,28 @@
       "verification": {
         "method": "Pinned corpus UTF16 evidence, canonical IDs, indexed Kur’an Yolu and archived directions; CI pending."
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261215-q.json",
+      "uniquePairsChecked": 2,
+      "resolvedPairs": 2,
+      "retainedPairs": 2,
+      "retainedRelations": 2,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 0,
+      "heldPairs": 0,
+      "resolvedDirections": 2,
+      "retainedDirections": 2,
+      "newDirections": 0,
+      "rejectedDirections": 0,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "5af54c0df0e21c13f4c1a565667a939e96afd13a",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Pinned corpus exact UTF16 spans, checked-in canonical IDs, archived query directions and indexed/mirror sources; new CI pending."
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -6347,11 +6407,11 @@
       "expiry": "2026-12-18T05:23:10Z",
       "rankPath": "work/hybrid-v6/surah-002/ranks-030-037.tsv",
       "sourceEvidence": [],
-      "reviewed": 6,
-      "accepted": 6,
-      "retained": 6,
+      "reviewed": 8,
+      "accepted": 8,
+      "retained": 8,
       "rejected": 0,
-      "pending": 1010,
+      "pending": 1008,
       "lastVerse": "2:37",
       "nextVerse": "2:38",
       "recordPath": "work/hybrid-v6/surah-002/batch-030-037.json"
@@ -7147,9 +7207,9 @@
     "archivedQueries": 100,
     "directionalCandidates": 12546,
     "uniqueCandidatePairs": 12297,
-    "resolvedPairs": 57,
-    "resolvedDirections": 80,
-    "openDirections": 12466,
+    "resolvedPairs": 59,
+    "resolvedDirections": 82,
+    "openDirections": 12464,
     "heldPairs": 10,
     "activeGraphDelta": 0
   }
