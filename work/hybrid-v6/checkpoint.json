@@ -6067,6 +6067,29 @@
       "verification": {
         "method": "Current archived query directions; exact corpus UTF-16; canonical relation IDs; indexed Kur’an Yolu; full queue CI pending."
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-002/review-20261216-d.json",
+      "uniquePairsChecked": 7,
+      "resolvedPairs": 3,
+      "retainedPairs": 2,
+      "retainedRelations": 2,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 1,
+      "heldPairs": 4,
+      "resolvedDirections": 3,
+      "retainedDirections": 2,
+      "newDirections": 0,
+      "rejectedDirections": 1,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "0de2a5539ad3a137cccf4c1581dc27b36a6215f5",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Current verified queue directions, pinned corpus UTF16 and canonical evidence, indexed Kur’an Yolu; replay pending.",
+        "ci": "pending"
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -8979,10 +9002,10 @@
     "archivedQueries": 222,
     "directionalCandidates": 27723,
     "uniqueCandidatePairs": 26891,
-    "resolvedPairs": 83,
-    "resolvedDirections": 114,
-    "openDirections": 27609,
-    "heldPairs": 11,
+    "resolvedPairs": 86,
+    "resolvedDirections": 117,
+    "openDirections": 27606,
+    "heldPairs": 15,
     "activeGraphDelta": 0
   }
 }
