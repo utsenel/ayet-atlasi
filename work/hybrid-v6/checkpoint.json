@@ -22,10 +22,10 @@
     "verses_scanned": 7,
     "comparisons": 43645,
     "candidates": 869,
-    "reviewed": 36,
+    "reviewed": 39,
     "accepted": 21,
-    "rejected": 15,
-    "pending": 833,
+    "rejected": 18,
+    "pending": 830,
     "retained": 19
   },
   "status": "page28_archive_verified; page29_discovery_queued; pilot_editorial_partial",
@@ -4281,13 +4281,13 @@
     "verses_scanned": 193,
     "comparisons": 1203355,
     "candidates": 24157,
-    "final_reviewed": 106,
-    "accepted": 89,
-    "rejected": 17,
-    "pending": 24051,
+    "final_reviewed": 114,
+    "accepted": 93,
+    "rejected": 21,
+    "pending": 24043,
     "pages_complete": 0,
     "surahs_complete": 0,
-    "retained": 87
+    "retained": 91
   },
   "sourceOverlay": {
     "registry": "research/hybrid-v6/source-references.json",
@@ -6045,6 +6045,28 @@
       "verification": {
         "method": "Pinned corpus exact UTF16, canonical relation spans, archived TSV directions and indexed Kur’an Yolu; new CI pending."
       }
+    },
+    {
+      "path": "work/hybrid-v6/surah-001/review-20261216-c.json",
+      "uniquePairsChecked": 9,
+      "resolvedPairs": 6,
+      "retainedPairs": 2,
+      "retainedRelations": 2,
+      "pilotAcceptedPairs": 0,
+      "rejectedPairs": 4,
+      "heldPairs": 3,
+      "resolvedDirections": 8,
+      "retainedDirections": 4,
+      "newDirections": 0,
+      "rejectedDirections": 4,
+      "expertReviewed": false,
+      "merged": false,
+      "activeGraphDelta": 0,
+      "reviewedBranchHead": "9d44c6f1b8009a1001fadf8e3ca57539b390f4e1",
+      "reviewBlind": false,
+      "verification": {
+        "method": "Current archived query directions; exact corpus UTF-16; canonical relation IDs; indexed Kur’an Yolu; full queue CI pending."
+      }
     }
   ],
   "decisionPolicy": "Directional counts track adjudicated discovery records, including reverse lookups. Accepted includes retained directions and editorial pilot accepts. Use decisionBatches for unique pairs and PRs for publication state. No reverse semantic edges inferred. Holds remain pending. Historical notes remain immutable, later decisions supersede provisional statuses.",
@@ -6270,11 +6292,11 @@
       "expiry": "2026-12-18T03:02:03Z",
       "rankPath": "work/hybrid-v6/surah-002/ranks-017-024.tsv",
       "sourceEvidence": [],
-      "reviewed": 14,
+      "reviewed": 15,
       "accepted": 14,
       "retained": 14,
-      "rejected": 0,
-      "pending": 1016,
+      "rejected": 1,
+      "pending": 1015,
       "lastVerse": "2:24",
       "nextVerse": "2:25",
       "recordPath": "work/hybrid-v6/surah-002/batch-017-024.json",
@@ -6587,11 +6609,11 @@
       "expiry": "2026-12-18T06:57:32Z",
       "rankPath": "work/hybrid-v6/surah-002/ranks-038-048.tsv",
       "sourceEvidence": [],
-      "reviewed": 6,
-      "accepted": 6,
-      "retained": 6,
+      "reviewed": 9,
+      "accepted": 9,
+      "retained": 9,
       "rejected": 0,
-      "pending": 1332,
+      "pending": 1329,
       "lastVerse": "2:48",
       "nextVerse": "2:49",
       "recordPath": "work/hybrid-v6/surah-002/batch-038-048.json"
@@ -6859,11 +6881,11 @@
       "rankPath": "work/hybrid-v6/surah-002/ranks-062-069.tsv",
       "sourceEvidence": [],
       "reverseReconciliationPending": [],
-      "reviewed": 1,
-      "accepted": 1,
-      "retained": 1,
+      "reviewed": 2,
+      "accepted": 2,
+      "retained": 2,
       "rejected": 0,
-      "pending": 1009,
+      "pending": 1008,
       "lastVerse": "2:69",
       "nextVerse": "2:70",
       "recordPath": "work/hybrid-v6/surah-002/batch-062-069.json"
@@ -8538,10 +8560,11 @@
     "archivedQueries": 193,
     "directionalCandidates": 24157,
     "uniqueCandidatePairs": 23512,
-    "resolvedPairs": 77,
-    "resolvedDirections": 106,
-    "openDirections": 24051,
-    "heldPairs": 12,
-    "activeGraphDelta": 0
+    "resolvedPairs": 83,
+    "resolvedDirections": 114,
+    "openDirections": 24043,
+    "heldPairs": 11,
+    "activeGraphDelta": 0,
+    "verification": "incremental delta from independently verified page28 archive; full post-review queue execution pending"
   }
 }
