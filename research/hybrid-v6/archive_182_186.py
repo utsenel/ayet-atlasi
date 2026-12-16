@@ -77,7 +77,7 @@ def main(archive):
     totals=state["totalsIncludingPrefetch"]
     for key in ("verses_scanned","comparisons","candidates","pending"):
         totals[key]+=meta[key]
-    state["nextDiscovery"]={"surah":2,"start":187,"end":190,"page":29,"pageSource":NEXT_SOURCE,"workflowCommit":os.environ["GITHUB_SHA"],"run":int(os.environ["GITHUB_RUN_ID"]),"job":None,"status":"queued_after_verified_page_27_archive","policy":"Check current push run and discover job; do not repeat while active."}
+    state["nextDiscovery"]={"surah":2,"start":187,"end":190,"page":29,"pageSource":NEXT_SOURCE,"workflowCommit":os.environ["GITHUB_SHA"],"run":int(os.environ["GITHUB_RUN_ID"]),"job":None,"status":"queued_after_verified_page_28_archive","policy":"Check current push run and discover job; do not repeat while active."}
     state["status"]="page28_archive_verified; page29_discovery_queued; pilot_editorial_partial"
     from review_queue import plan
     q=plan(state,9)
