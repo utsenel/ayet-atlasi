@@ -116,6 +116,14 @@ class RetrievalChannels:
         self.concept_idf: Dict[str, float] = {
             cid: math.log((self.n + 1) / (df + 1)) + 1.0 for cid, df in concept_df.items()
         }
+        self.concept_to_verses: Dict[str, List[int]] = defaultdict(list)
+        self.verse_concept_weight: np.ndarray = np.zeros(self.n, dtype=np.float32)
+        for idx, s in enumerate(self.verse_concepts):
+            w_sum = 0.0
+            for cid in s:
+                self.concept_to_verses[cid].append(idx)
+                w_sum += self.concept_idf.get(cid, 1.0)
+            self.verse_concept_weight[idx] = w_sum
 
         self.ling_neighbors: Dict[int, Dict[int, float]] = defaultdict(dict)
         ll_path = self.repo_root / "data" / "linguistic-links.json"
@@ -211,15 +219,17 @@ class RetrievalChannels:
         s_ont = np.zeros(self.n, dtype=np.float32)
         q_concepts = self.verse_concepts[query_idx]
         if q_concepts:
-            q_norm = sum(self.concept_idf.get(c, 1.0) for c in q_concepts)
-            for j in range(self.n):
-                if j == query_idx:
-                    continue
-                inter = q_concepts.intersection(self.verse_concepts[j])
-                if inter:
-                    num = sum(self.concept_idf.get(c, 1.0) for c in inter)
-                    denom = q_norm + sum(self.concept_idf.get(c, 1.0) for c in self.verse_concepts[j]) - num
-                    s_ont[j] += float(num / denom) if denom > 0 else 0.0
+            q_norm = float(self.verse_concept_weight[query_idx])
+            inter_weights: Dict[int, float] = defaultdict(float)
+            for cid in q_concepts:
+                w = self.concept_idf.get(cid, 1.0)
+                for j in self.concept_to_verses.get(cid, ()):
+                    if j != query_idx:
+                        inter_weights[j] += w
+            for j, num in inter_weights.items():
+                denom = q_norm + float(self.verse_concept_weight[j]) - num
+                if denom > 0:
+                    s_ont[j] += float(num / denom)
 
         for nb_idx, w in self.ling_neighbors.get(query_idx, {}).items():
             s_ont[nb_idx] += float(w)
