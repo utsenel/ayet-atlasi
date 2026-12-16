@@ -1,0 +1,351 @@
+{
+  "metadata": {
+    "id": "surah-001-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s001h-45-36-praise-lord",
+      "verseId": "45:36",
+      "familyIds": ["s001-foundation"],
+      "statementTr": "Hamd, göklerin, yerin ve bütün âlemlerin Rabbi olan Allah’a yöneltilir.",
+      "patternAr": "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَٰلَمِينَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_lord_of_heavens_earth_worlds",
+        "labelTr": "Göklerin, yerin ve âlemlerin Rabbi olarak hamde lâyık olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Dış çapa önermesidir; Câsiye 45:36’nın tam sûre incelemesi yerine geçmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s001h-41-2-revelation-mercy",
+      "verseId": "41:2",
+      "familyIds": ["s001-foundation"],
+      "statementTr": "Vahyin Rahmân ve Rahîm olan Allah katından indirildiği bildirilir.",
+      "patternAr": "تَنزِيلٌ مِّنَ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "send_revelation_as_rahman_rahim",
+        "labelTr": "Rahmân ve Rahîm olarak vahiy indirme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": ["41:3"],
+      "scopeTr": "Dış çapa önermesidir; Fussilet sûresi girişinin tamamı yerine geçmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s001h-59-22-tawhid-mercy",
+      "verseId": "59:22",
+      "familyIds": ["s001-foundation"],
+      "statementTr": "Kendisinden başka ilâh olmayan, gaybı ve şehadeti bilen Allah’ın Rahmân ve Rahîm olduğu bildirilir.",
+      "patternAr": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_one_knower_rahman_rahim",
+        "labelTr": "Tek ilâh, gayb ve şehadeti bilen, Rahmân ve Rahîm olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": ["59:23"],
+      "scopeTr": "Dış çapa önermesidir; Haşr 59:22–24 esmâ dizisinin tamamı yerine geçmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s001h-25-26-sovereignty-day",
+      "verseId": "25:26",
+      "familyIds": ["s001-foundation"],
+      "statementTr": "O gün gerçek hükümranlığın Rahmân’a ait olduğu bildirilir.",
+      "patternAr": "ٱلْمُلْكُ يَوْمَئِذٍ ٱلْحَقُّ لِلرَّحْمَٰنِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah (Rahmân)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "hold_true_sovereignty_judgment_day",
+        "labelTr": "Hesap gününde gerçek hükümranlığa sahip olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": ["25:25"],
+      "scopeTr": "Dış çapa önermesidir; ayetin kâfirler için çetinlik kaydı ayrı cümledir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s001h-70-26-affirm-judgment",
+      "verseId": "70:26",
+      "familyIds": ["s001-foundation"],
+      "statementTr": "Din (hesap) gününü tasdik edenler övülen nitelikler arasında anılır.",
+      "patternAr": "وَٱلَّذِينَ يُصَدِّقُونَ بِيَوْمِ ٱلدِّينِ",
+      "actor": {
+        "id": "believers",
+        "labelTr": "Hesap gününü tasdik edenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "affirm_judgment_day",
+        "labelTr": "Hesap gününü tasdik etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": ["70:22", "70:27"],
+      "scopeTr": "Dış çapa önermesidir; Meâric pasajındaki diğer namaz ve sorumluluk nitelikleriyle birlikte okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s001h-43-64-isa-straight-path",
+      "verseId": "43:64",
+      "familyIds": ["s001-foundation", "nar-prayer-guidance"],
+      "statementTr": "Îsâ, Allah’ın kendisinin ve muhataplarının Rabbi olduğunu bildirip O’na kulluğu dosdoğru yol olarak tanımlar.",
+      "patternAr": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+      "actor": {
+        "id": "isa",
+        "labelTr": "Îsâ",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "identify_worship_as_straight_path",
+        "labelTr": "Allah’a kulluğu dosdoğru yol olarak bildirme"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "speaker": {
+        "id": "isa",
+        "labelTr": "Kıssada aktarılan Îsâ sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": ["43:63"],
+      "scopeTr": "Dış çapa önermesidir; kıssada aktarılan söz ile Fâtiha’daki dua söyleyeni ayrılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s001h-42-53-path-of-god",
+      "verseId": "42:53",
+      "familyIds": ["s001-foundation", "nar-prayer-guidance"],
+      "statementTr": "Dosdoğru yol, göklerde ve yerdekilerin sahibi olan Allah’ın yolu olarak açıklanır.",
+      "patternAr": "صِرَٰطِ ٱللَّهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "own_heavens_earth_as_straight_path",
+        "labelTr": "Dosdoğru yolun göklerin ve yerin sahibi Allah’a ait olması"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": ["42:52"],
+      "scopeTr": "Dış çapa önermesidir; 42:52’deki hidayet cümlesinin açıklayıcı devamıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s001h-r-lord-45-36",
+      "from": "s001-lord",
+      "to": "s001h-45-36-praise-lord",
+      "type": "explained_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Âlemlerin Rabbi nitelemesi, göklerin ve yerin Rabbi ifadeleriyle birlikte açıklanır.",
+      "contributionTr": "Âlemlerin Rabbi kapsamının gökler ve yer üzerindeki rubûbiyetle bağlantısı görülür.",
+      "differenceTr": "1:2 kısa dua açılışı; 45:36 gökler ve yer vurgusuyla sûre sonu hamd özetidir.",
+      "scopeTr": "Âlemler kavramı yalnız maddî gök ve yerle sınırlandırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-mercy-41-2",
+      "from": "s001-mercy",
+      "to": "s001h-41-2-revelation-mercy",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Rahmân ve Rahîm nitelemesi, vahyin bu iki rahmet ismiyle indirilmesiyle tamamlanır.",
+      "contributionTr": "Fâtiha’daki rahmet sıfatlarının Kur’an vahyiyle ilişkisi görünür olur.",
+      "differenceTr": "1:3 duada sıfat anışı; 41:2 kitabın indiriliş kaynağı bildirimidir.",
+      "scopeTr": "Rahmetin tezahürü yalnız vahiy indirmeyle sınırlandırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-mercy-59-22",
+      "from": "s001-mercy",
+      "to": "s001h-59-22-tawhid-mercy",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Rahmân ve Rahîm sıfatları, tevhid ve gayb/şehadet ilmiyle birlikte okunur.",
+      "contributionTr": "Rahmet isimlerinin esmâ-i hüsnâ bütünlüğü içinde ilim ve birlikle bağı görülür.",
+      "differenceTr": "1:3 iki rahmet ismi; 59:22 tevhid ve kuşatıcı ilim bağlamıdır.",
+      "scopeTr": "İsimler tek bir kavrama indirgenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-judgment-25-26",
+      "from": "s001-judgment",
+      "to": "s001h-25-26-sovereignty-day",
+      "type": "explained_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Hesap gününün sahipliği, o gün gerçek mülkün Rahmân’a ait olmasıyla açıklanır.",
+      "contributionTr": "Fâtiha 1:3’teki Rahmân ismi ile 1:4’teki din günü mülkiyeti tek ayette birleşir.",
+      "differenceTr": "1:4 kısa tamlama; 25:26 o günün gerçek mülkünü ve kâfirler için zorluğunu bildirir.",
+      "scopeTr": "Rahmân nitelemesi hesap gününün çetinliğini ortadan kaldırmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-judgment-70-26",
+      "from": "s001-judgment",
+      "to": "s001h-70-26-affirm-judgment",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Hesap gününün sahipliği, o günü tasdik eden müminlerin tutumuyla birlikte okunur.",
+      "contributionTr": "İlâhî sahiplik tasavvurunun kuldaki inanç ve tasdik karşılığı görülür.",
+      "differenceTr": "1:4 Allah’ın sıfatı; 70:26 insanların hesap gününü tasdik etmesidir.",
+      "scopeTr": "Tasdik tek başına pasajdaki diğer ahlakî sorumlulukların yerine geçmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-guidance-42-52",
+      "from": "nar-1-6-guidance-request",
+      "to": "nar-42-52-show-path",
+      "type": "complemented_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Doğru yola iletilme duası, vahiy ve elçinin dosdoğru yola rehberlik etmesiyle tamamlanır.",
+      "contributionTr": "Kulun hidayet talebi ile vahyin rehberlik işlevi birlikte okunur.",
+      "differenceTr": "1:6 kulun Allah’a duası; 42:52 elçiye verilen rehberlik görevidir.",
+      "scopeTr": "Elçinin yol göstermesi ile Allah’ın hidayet yaratması aynı fiil olarak eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-guidance-43-64",
+      "from": "nar-1-6-guidance-request",
+      "to": "s001h-43-64-isa-straight-path",
+      "type": "explained_by",
+      "familyId": "nar-prayer-guidance",
+      "bridgeTr": "Doğru yol talebi, Allah’a kulluğun dosdoğru yol olarak tanımlandığı paralel peygamberî beyanla açıklanır.",
+      "contributionTr": "3:51’deki kulluk-doğru yol bağının Zuhruf sûresindeki paralel anlatımı da grafa eklenir.",
+      "differenceTr": "1:6 dua edenlerin talebi; 43:64 kıssada Îsâ’nın muhataplarına tebliğidir.",
+      "scopeTr": "Farklı söyleyenler ve kıssa bağlamları tek düğümde eritilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s001h-r-favored-42-53",
+      "from": "s001-favored-path",
+      "to": "s001h-42-53-path-of-god",
+      "type": "complemented_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Nimet verilenlerin yolu, göklerin ve yerin sahibi Allah’ın yolu ifadesiyle birlikte okunur.",
+      "contributionTr": "1:6–1:7’deki apozisyon (صراط... صراط) yapısının Şûrâ 42:52–53’teki paralel açılımı görünür olur.",
+      "differenceTr": "1:7 yolun nimet verilenler üzerinden nitelenmesi; 42:53 yolun doğrudan Allah’a nispetidir.",
+      "scopeTr": "İki ayetin söyleyenleri ve bağlamları ayrılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H 43.645 karşılaştırmalı tarama sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "1:7",
+      "toVerse": "74:10",
+      "reasonTr": "Yalnız «غَيْر» (gyr) işlev kökü ve olumsuz yapı benzerliği anlam bağı oluşturmaz; cross-encoder yüzey tuzağı olarak reddedildi."
+    },
+    {
+      "fromVerse": "1:5",
+      "toVerse": "88:25",
+      "reasonTr": "Sıfır ortak içerik kökü; öne alınmış zamir vurgusu benzerliği anlam bağı sayılmaz."
+    },
+    {
+      "fromVerse": "1:4",
+      "toVerse": "30:43",
+      "reasonTr": "Dîn kelimesinin 1:4’teki hesap günü anlamı ile 30:43’teki dosdoğru din anlamı çok anlamlılık yüzünden eşitlenmez."
+    }
+  ]
+}
