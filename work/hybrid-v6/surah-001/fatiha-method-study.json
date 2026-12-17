@@ -1,0 +1,2598 @@
+{
+  "surah": 1,
+  "corpus_verses": 6236,
+  "corpus_sha256": "a8e06e961a8d5034f31e921eb664a46dd6b9dd96f46cce35af43af4e1674d7e3",
+  "total_directed_comparisons": 43645,
+  "dense_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "reranker_model": "BAAI/bge-reranker-v2-m3-int8",
+  "timings_seconds": {
+    "index_ar_char_tfidf_s": 0.977,
+    "index_ar_morph_bm25_s": 0.143,
+    "index_tr_bm25_s": 0.4,
+    "index_ontology_struct_s": 0.782,
+    "index_dense_encode_s": 220.297,
+    "scan_and_rrf_s": 0.505,
+    "rerank_s": 249.631
+  },
+  "benchmarks_independent": {
+    "ar_char_tfidf": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 3,
+          "directed_recall": 0.1579,
+          "undirected_hits": 3,
+          "undirected_recall": 0.2
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 7,
+          "directed_recall": 0.3684,
+          "undirected_hits": 7,
+          "undirected_recall": 0.4667
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 8,
+          "directed_recall": 0.4211,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 8,
+          "directed_recall": 0.4211,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        }
+      },
+      "mrr": 0.0512
+    },
+    "ar_morph_bm25": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 4,
+          "directed_recall": 0.2105,
+          "undirected_hits": 4,
+          "undirected_recall": 0.2667
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 9,
+          "directed_recall": 0.4737,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 11,
+          "directed_recall": 0.5789,
+          "undirected_hits": 10,
+          "undirected_recall": 0.6667
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 11,
+          "undirected_recall": 0.7333
+        }
+      },
+      "mrr": 0.0859
+    },
+    "tr_bm25": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 2,
+          "directed_recall": 0.1053,
+          "undirected_hits": 2,
+          "undirected_recall": 0.1333
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 2,
+          "directed_recall": 0.1053,
+          "undirected_hits": 2,
+          "undirected_recall": 0.1333
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 3,
+          "directed_recall": 0.1579,
+          "undirected_hits": 3,
+          "undirected_recall": 0.2
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 3,
+          "directed_recall": 0.1579,
+          "undirected_hits": 3,
+          "undirected_recall": 0.2
+        }
+      },
+      "mrr": 0.021
+    },
+    "dense_ar": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 0,
+          "directed_recall": 0.0,
+          "undirected_hits": 0,
+          "undirected_recall": 0.0
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 1,
+          "directed_recall": 0.0526,
+          "undirected_hits": 1,
+          "undirected_recall": 0.0667
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 1,
+          "directed_recall": 0.0526,
+          "undirected_hits": 1,
+          "undirected_recall": 0.0667
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 4,
+          "directed_recall": 0.2105,
+          "undirected_hits": 4,
+          "undirected_recall": 0.2667
+        }
+      },
+      "mrr": 0.0026
+    },
+    "dense_tr": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 2,
+          "directed_recall": 0.1053,
+          "undirected_hits": 2,
+          "undirected_recall": 0.1333
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 2,
+          "directed_recall": 0.1053,
+          "undirected_hits": 2,
+          "undirected_recall": 0.1333
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 4,
+          "directed_recall": 0.2105,
+          "undirected_hits": 4,
+          "undirected_recall": 0.2667
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 6,
+          "directed_recall": 0.3158,
+          "undirected_hits": 6,
+          "undirected_recall": 0.4
+        }
+      },
+      "mrr": 0.0314
+    },
+    "ontology_struct": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 11,
+          "directed_recall": 0.5789,
+          "undirected_hits": 7,
+          "undirected_recall": 0.4667
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        }
+      },
+      "mrr": 0.2948
+    },
+    "rrf_lexical_dense_only": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 3,
+          "directed_recall": 0.1579,
+          "undirected_hits": 3,
+          "undirected_recall": 0.2
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 8,
+          "directed_recall": 0.4211,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 9,
+          "directed_recall": 0.4737,
+          "undirected_hits": 8,
+          "undirected_recall": 0.5333
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 10,
+          "directed_recall": 0.5263,
+          "undirected_hits": 9,
+          "undirected_recall": 0.6
+        }
+      },
+      "mrr": 0.0506
+    },
+    "rrf_all_independent": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 4,
+          "directed_recall": 0.2105,
+          "undirected_hits": 4,
+          "undirected_recall": 0.2667
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 10,
+          "directed_recall": 0.5263,
+          "undirected_hits": 9,
+          "undirected_recall": 0.6
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 10,
+          "undirected_recall": 0.6667
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 15,
+          "directed_recall": 0.7895,
+          "undirected_hits": 11,
+          "undirected_recall": 0.7333
+        }
+      },
+      "mrr": 0.0625
+    },
+    "rrf_plus_bge_reranker_int8": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 6,
+          "directed_recall": 0.3158,
+          "undirected_hits": 6,
+          "undirected_recall": 0.4
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 10,
+          "directed_recall": 0.5263,
+          "undirected_hits": 10,
+          "undirected_recall": 0.6667
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 10,
+          "undirected_recall": 0.6667
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 15,
+          "directed_recall": 0.7895,
+          "undirected_hits": 11,
+          "undirected_recall": 0.7333
+        }
+      },
+      "mrr": 0.0539
+    },
+    "rrf_ce_rank_blend": {
+      "reference_directed_count": 19,
+      "reference_undirected_count": 15,
+      "by_k": {
+        "20": {
+          "budget": 140,
+          "directed_hits": 6,
+          "directed_recall": 0.3158,
+          "undirected_hits": 6,
+          "undirected_recall": 0.4
+        },
+        "50": {
+          "budget": 350,
+          "directed_hits": 10,
+          "directed_recall": 0.5263,
+          "undirected_hits": 9,
+          "undirected_recall": 0.6
+        },
+        "100": {
+          "budget": 700,
+          "directed_hits": 12,
+          "directed_recall": 0.6316,
+          "undirected_hits": 10,
+          "undirected_recall": 0.6667
+        },
+        "200": {
+          "budget": 1400,
+          "directed_hits": 15,
+          "directed_recall": 0.7895,
+          "undirected_hits": 11,
+          "undirected_recall": 0.7333
+        }
+      },
+      "mrr": 0.0567
+    }
+  },
+  "protected_anchors_count": 19,
+  "reference_edge_diagnostics": [
+    {
+      "from": "1:1",
+      "to": "27:30",
+      "rrf_rank": 5,
+      "rerank_rank": 3,
+      "channel_ranks": {
+        "ar_char_tfidf": 2,
+        "ar_morph_bm25": 1,
+        "tr_bm25": 3188,
+        "dense_ar": 284,
+        "dense_tr": 185,
+        "ontology_struct": 6
+      },
+      "shared_roots": [
+        "Alh",
+        "rHm",
+        "smw"
+      ]
+    },
+    {
+      "from": "1:2",
+      "to": "1:3",
+      "rrf_rank": 128,
+      "rerank_rank": 128,
+      "channel_ranks": {
+        "ar_char_tfidf": 3640,
+        "ar_morph_bm25": 2794,
+        "tr_bm25": 1817,
+        "dense_ar": 1094,
+        "dense_tr": 3239,
+        "ontology_struct": 4
+      },
+      "shared_roots": []
+    },
+    {
+      "from": "1:2",
+      "to": "6:1",
+      "rrf_rank": 23,
+      "rerank_rank": 4,
+      "channel_ranks": {
+        "ar_char_tfidf": 45,
+        "ar_morph_bm25": 25,
+        "tr_bm25": 20,
+        "dense_ar": 4546,
+        "dense_tr": 16,
+        "ontology_struct": 2138
+      },
+      "shared_roots": [
+        "Alh",
+        "Hmd",
+        "rbb"
+      ]
+    },
+    {
+      "from": "1:2",
+      "to": "6:3",
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "channel_ranks": {
+        "ar_char_tfidf": 985,
+        "ar_morph_bm25": 408,
+        "tr_bm25": 323,
+        "dense_ar": 3417,
+        "dense_tr": 2891,
+        "ontology_struct": 1092
+      },
+      "shared_roots": [
+        "Alh",
+        "Elm"
+      ]
+    },
+    {
+      "from": "1:2",
+      "to": "6:45",
+      "rrf_rank": 2,
+      "rerank_rank": 15,
+      "channel_ranks": {
+        "ar_char_tfidf": 4,
+        "ar_morph_bm25": 3,
+        "tr_bm25": 3,
+        "dense_ar": 140,
+        "dense_tr": 2,
+        "ontology_struct": 11
+      },
+      "shared_roots": [
+        "Alh",
+        "Elm",
+        "Hmd",
+        "rbb"
+      ]
+    },
+    {
+      "from": "1:3",
+      "to": "1:2",
+      "rrf_rank": 79,
+      "rerank_rank": 45,
+      "channel_ranks": {
+        "ar_char_tfidf": 1573,
+        "ar_morph_bm25": 313,
+        "tr_bm25": 443,
+        "dense_ar": 150,
+        "dense_tr": 173,
+        "ontology_struct": 1
+      },
+      "shared_roots": []
+    },
+    {
+      "from": "1:3",
+      "to": "1:4",
+      "rrf_rank": 160,
+      "rerank_rank": 160,
+      "channel_ranks": {
+        "ar_char_tfidf": 2358,
+        "ar_morph_bm25": 314,
+        "tr_bm25": 2486,
+        "dense_ar": 567,
+        "dense_tr": 3838,
+        "ontology_struct": 2
+      },
+      "shared_roots": []
+    },
+    {
+      "from": "1:4",
+      "to": "1:3",
+      "rrf_rank": 133,
+      "rerank_rank": 133,
+      "channel_ranks": {
+        "ar_char_tfidf": 2819,
+        "ar_morph_bm25": 617,
+        "tr_bm25": 63,
+        "dense_ar": 932,
+        "dense_tr": 4940,
+        "ontology_struct": 1
+      },
+      "shared_roots": []
+    },
+    {
+      "from": "1:4",
+      "to": "82:19",
+      "rrf_rank": 49,
+      "rerank_rank": 12,
+      "channel_ranks": {
+        "ar_char_tfidf": 36,
+        "ar_morph_bm25": 35,
+        "tr_bm25": 5849,
+        "dense_ar": 2535,
+        "dense_tr": 242,
+        "ontology_struct": 226
+      },
+      "shared_roots": [
+        "mlk",
+        "ywm"
+      ]
+    },
+    {
+      "from": "1:5",
+      "to": "11:123",
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "channel_ranks": {
+        "ar_char_tfidf": 471,
+        "ar_morph_bm25": 96,
+        "tr_bm25": 419,
+        "dense_ar": 5122,
+        "dense_tr": 2688,
+        "ontology_struct": 1644
+      },
+      "shared_roots": [
+        "Ebd"
+      ]
+    },
+    {
+      "from": "1:5",
+      "to": "1:6",
+      "rrf_rank": 31,
+      "rerank_rank": 37,
+      "channel_ranks": {
+        "ar_char_tfidf": 3925,
+        "ar_morph_bm25": 276,
+        "tr_bm25": 2929,
+        "dense_ar": 34,
+        "dense_tr": 911,
+        "ontology_struct": 2
+      },
+      "shared_roots": []
+    },
+    {
+      "from": "1:6",
+      "to": "1:5",
+      "rrf_rank": 53,
+      "rerank_rank": 78,
+      "channel_ranks": {
+        "ar_char_tfidf": 5091,
+        "ar_morph_bm25": 809,
+        "tr_bm25": 429,
+        "dense_ar": 280,
+        "dense_tr": 95,
+        "ontology_struct": 1
+      },
+      "shared_roots": []
+    },
+    {
+      "from": "1:6",
+      "to": "1:7",
+      "rrf_rank": 28,
+      "rerank_rank": 69,
+      "channel_ranks": {
+        "ar_char_tfidf": 86,
+        "ar_morph_bm25": 41,
+        "tr_bm25": 430,
+        "dense_ar": 544,
+        "dense_tr": 440,
+        "ontology_struct": 2
+      },
+      "shared_roots": [
+        "SrT"
+      ]
+    },
+    {
+      "from": "1:6",
+      "to": "2:2",
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "channel_ranks": {
+        "ar_char_tfidf": 428,
+        "ar_morph_bm25": 178,
+        "tr_bm25": 432,
+        "dense_ar": 1389,
+        "dense_tr": 1200,
+        "ontology_struct": 44
+      },
+      "shared_roots": [
+        "hdy"
+      ]
+    },
+    {
+      "from": "1:6",
+      "to": "3:51",
+      "rrf_rank": 14,
+      "rerank_rank": 15,
+      "channel_ranks": {
+        "ar_char_tfidf": 9,
+        "ar_morph_bm25": 20,
+        "tr_bm25": 720,
+        "dense_ar": 732,
+        "dense_tr": 407,
+        "ontology_struct": 14
+      },
+      "shared_roots": [
+        "SrT",
+        "qwm"
+      ]
+    },
+    {
+      "from": "1:6",
+      "to": "6:153",
+      "rrf_rank": 39,
+      "rerank_rank": 44,
+      "channel_ranks": {
+        "ar_char_tfidf": 44,
+        "ar_morph_bm25": 31,
+        "tr_bm25": 1254,
+        "dense_ar": 5399,
+        "dense_tr": 77,
+        "ontology_struct": 968
+      },
+      "shared_roots": [
+        "SrT",
+        "qwm"
+      ]
+    },
+    {
+      "from": "1:7",
+      "to": "1:6",
+      "rrf_rank": 6,
+      "rerank_rank": 27,
+      "channel_ranks": {
+        "ar_char_tfidf": 387,
+        "ar_morph_bm25": 14,
+        "tr_bm25": 2662,
+        "dense_ar": 168,
+        "dense_tr": 4355,
+        "ontology_struct": 2
+      },
+      "shared_roots": [
+        "SrT"
+      ]
+    },
+    {
+      "from": "1:7",
+      "to": "4:69",
+      "rrf_rank": 26,
+      "rerank_rank": 15,
+      "channel_ranks": {
+        "ar_char_tfidf": 37,
+        "ar_morph_bm25": 43,
+        "tr_bm25": 214,
+        "dense_ar": 4766,
+        "dense_tr": 3398,
+        "ontology_struct": 561
+      },
+      "shared_roots": [
+        "nEm"
+      ]
+    },
+    {
+      "from": "1:7",
+      "to": "6:153",
+      "rrf_rank": null,
+      "rerank_rank": null,
+      "channel_ranks": {
+        "ar_char_tfidf": 921,
+        "ar_morph_bm25": 82,
+        "tr_bm25": 3020,
+        "dense_ar": 5313,
+        "dense_tr": 421,
+        "ontology_struct": 941
+      },
+      "shared_roots": [
+        "SrT"
+      ]
+    }
+  ],
+  "top_new_candidates_by_verse": {
+    "1:1": [
+      {
+        "from": "1:1",
+        "to": "55:1",
+        "rrf_rank": 4,
+        "rrf_score": 0.05775,
+        "rerank_rank": 1,
+        "rerank_score": 5.6454,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 3,
+          "ar_morph_bm25": 7,
+          "tr_bm25": 4901,
+          "dense_ar": 575,
+          "dense_tr": 13,
+          "ontology_struct": 41
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلرَّحْمَٰنُ",
+        "target_tr": "Rahman"
+      },
+      {
+        "from": "1:1",
+        "to": "1:3",
+        "rrf_rank": 1,
+        "rrf_score": 0.0812,
+        "rerank_rank": 2,
+        "rerank_score": 4.7098,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 1,
+          "ar_morph_bm25": 2,
+          "tr_bm25": 2,
+          "dense_ar": 3,
+          "dense_tr": 44,
+          "ontology_struct": 2
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "target_tr": "O, Rahmân'dır ve Rahîm'dir."
+      },
+      {
+        "from": "1:1",
+        "to": "36:58",
+        "rrf_rank": 43,
+        "rrf_score": 0.03026,
+        "rerank_rank": 4,
+        "rerank_score": 3.265,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 81,
+          "ar_morph_bm25": 41,
+          "tr_bm25": 3762,
+          "dense_ar": 108,
+          "dense_tr": 509,
+          "ontology_struct": 219
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "سَلَٰمٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ",
+        "target_tr": "Onlara merhametli Rabb'in söylediği selam vardır."
+      },
+      {
+        "from": "1:1",
+        "to": "59:22",
+        "rrf_rank": 10,
+        "rrf_score": 0.04318,
+        "rerank_rank": 5,
+        "rerank_score": 3.2028,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 6,
+          "ar_morph_bm25": 5,
+          "tr_bm25": 5147,
+          "dense_ar": 1232,
+          "dense_tr": 1610,
+          "ontology_struct": 65
+        },
+        "shared_roots": [
+          "Alh",
+          "rHm"
+        ],
+        "target_arabic": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+        "target_tr": "O, öyle Allah'tır ki, O'ndan başka (hakkıyla ibadete layık hiçbir) ilah yoktur. Görülmeyeni ve görüleni bilendir. O, esirgeyendir, bağışlayandır."
+      },
+      {
+        "from": "1:1",
+        "to": "2:163",
+        "rrf_rank": 8,
+        "rrf_score": 0.04474,
+        "rerank_rank": 6,
+        "rerank_score": 3.0434,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 5,
+          "ar_morph_bm25": 4,
+          "tr_bm25": 169,
+          "dense_ar": 1459,
+          "dense_tr": 696,
+          "ontology_struct": 52
+        },
+        "shared_roots": [
+          "Alh",
+          "rHm"
+        ],
+        "target_arabic": "وَإِلَٰهُكُمْ إِلَٰهٌ وَٰحِدٌ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+        "target_tr": "İlâhınız bir tek Allah'tır. O'ndan başka ilâh yoktur. O, Rahmân'dır, Rahîm'dir."
+      },
+      {
+        "from": "1:1",
+        "to": "41:2",
+        "rrf_rank": 2,
+        "rrf_score": 0.07504,
+        "rerank_rank": 7,
+        "rerank_score": 2.9725,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 4,
+          "ar_morph_bm25": 3,
+          "tr_bm25": 4219,
+          "dense_ar": 1,
+          "dense_tr": 177,
+          "ontology_struct": 5
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "تَنزِيلٌ مِّنَ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "target_tr": "(Kur'an) Rahmân ve Rahîm olan Allah katından indirilmiştir."
+      },
+      {
+        "from": "1:1",
+        "to": "4:96",
+        "rrf_rank": 25,
+        "rrf_score": 0.03481,
+        "rerank_rank": 8,
+        "rerank_score": 2.5781,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 130,
+          "ar_morph_bm25": 10,
+          "tr_bm25": 588,
+          "dense_ar": 169,
+          "dense_tr": 4331,
+          "ontology_struct": 105
+        },
+        "shared_roots": [
+          "Alh",
+          "rHm"
+        ],
+        "target_arabic": "دَرَجَٰتٍ مِّنْهُ وَمَغْفِرَةً وَرَحْمَةً وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا",
+        "target_tr": "Kendinden dereceler, bağışlama ve rahmet vermiştir. Allah çok bağışlayıcı ve esirgeyicidir."
+      },
+      {
+        "from": "1:1",
+        "to": "41:32",
+        "rrf_rank": 30,
+        "rrf_score": 0.03398,
+        "rerank_rank": 9,
+        "rerank_score": 1.9835,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 93,
+          "ar_morph_bm25": 31,
+          "tr_bm25": 4249,
+          "dense_ar": 1533,
+          "dense_tr": 52,
+          "ontology_struct": 134
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "نُزُلًا مِّنْ غَفُورٍ رَّحِيمٍ",
+        "target_tr": "Gafur ve Rahîm olan Allah'ın ikramı olarak."
+      },
+      {
+        "from": "1:1",
+        "to": "20:5",
+        "rrf_rank": 3,
+        "rrf_score": 0.06417,
+        "rerank_rank": 10,
+        "rerank_score": 1.881,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 19,
+          "ar_morph_bm25": 13,
+          "tr_bm25": 2352,
+          "dense_ar": 6,
+          "dense_tr": 100,
+          "ontology_struct": 37
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ",
+        "target_tr": "Rahmân, Arş'a istivâ etmiştir."
+      },
+      {
+        "from": "1:1",
+        "to": "78:37",
+        "rrf_rank": 41,
+        "rrf_score": 0.03068,
+        "rerank_rank": 11,
+        "rerank_score": 1.6506,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 34,
+          "ar_morph_bm25": 20,
+          "tr_bm25": 5708,
+          "dense_ar": 910,
+          "dense_tr": 2622,
+          "ontology_struct": 189
+        },
+        "shared_roots": [
+          "rHm",
+          "smw"
+        ],
+        "target_arabic": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَٰنِ لَا يَمْلِكُونَ مِنْهُ خِطَابًا",
+        "target_tr": "O, göklerin, yerin ve ikisi arasında bulunanların Rabbidir. O, rahmândır. O gün insanlar O'na karşı konuşmaya yetkili değillerdir."
+      },
+      {
+        "from": "1:1",
+        "to": "4:106",
+        "rrf_rank": 14,
+        "rrf_score": 0.03951,
+        "rerank_rank": 12,
+        "rerank_score": 1.6243,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 106,
+          "ar_morph_bm25": 18,
+          "tr_bm25": 598,
+          "dense_ar": 3428,
+          "dense_tr": 4559,
+          "ontology_struct": 3
+        },
+        "shared_roots": [
+          "Alh",
+          "rHm"
+        ],
+        "target_arabic": "وَٱسْتَغْفِرِ ٱللَّهَ إِنَّ ٱللَّهَ كَانَ غَفُورًا رَّحِيمًا",
+        "target_tr": "Ve Allah’tan mağfiret iste, şüphe yoktur ki Allah, çok bağışlayıcıdır, çok merhametlidir."
+      },
+      {
+        "from": "1:1",
+        "to": "2:192",
+        "rrf_rank": 13,
+        "rrf_score": 0.04002,
+        "rerank_rank": 13,
+        "rerank_score": 1.515,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 89,
+          "ar_morph_bm25": 14,
+          "tr_bm25": 198,
+          "dense_ar": 381,
+          "dense_tr": 1107,
+          "ontology_struct": 7
+        },
+        "shared_roots": [
+          "Alh",
+          "rHm"
+        ],
+        "target_arabic": "فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+        "target_tr": "Eğer onlar (savaştan) vazgeçerlerse, (siz de vazgeçin, şunu iyi bilin ki) Allah; Gafûr (çok bağışlayıcı) ve Rahîm' (çok esirgeyici) dir."
+      }
+    ],
+    "1:2": [
+      {
+        "from": "1:2",
+        "to": "37:182",
+        "rrf_rank": 1,
+        "rrf_score": 0.09967,
+        "rerank_rank": 1,
+        "rerank_score": 6.8614,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 1,
+          "ar_morph_bm25": 1,
+          "tr_bm25": 2,
+          "dense_ar": 1,
+          "dense_tr": 8,
+          "ontology_struct": 8
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "Hmd",
+          "rbb"
+        ],
+        "target_arabic": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "target_tr": "Âlemlerin Rabbi olan Allah'a da hamd olsun!"
+      },
+      {
+        "from": "1:2",
+        "to": "45:36",
+        "rrf_rank": 4,
+        "rrf_score": 0.07972,
+        "rerank_rank": 2,
+        "rerank_score": 6.2819,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 2,
+          "ar_morph_bm25": 2,
+          "tr_bm25": 1,
+          "dense_ar": 531,
+          "dense_tr": 1,
+          "ontology_struct": 19
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "Hmd",
+          "rbb"
+        ],
+        "target_arabic": "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَٰلَمِينَ",
+        "target_tr": "Hamd, göklerin Rabbi, yerin Rabbi bütün âlemlerin Rabbi olan Allah'a mahsustur."
+      },
+      {
+        "from": "1:2",
+        "to": "40:65",
+        "rrf_rank": 5,
+        "rrf_score": 0.07412,
+        "rerank_rank": 3,
+        "rerank_score": 5.8306,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 3,
+          "ar_morph_bm25": 5,
+          "tr_bm25": 5,
+          "dense_ar": 2847,
+          "dense_tr": 4,
+          "ontology_struct": 39
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "Hmd",
+          "rbb"
+        ],
+        "target_arabic": "هُوَ ٱلْحَىُّ لَآ إِلَٰهَ إِلَّا هُوَ فَٱدْعُوهُ مُخْلِصِينَ لَهُ ٱلدِّينَ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "target_tr": "O diridir; O'ndan başka hakkıyla ibadete layık hiçbir ilâh yoktur. Dini O'na hâlis kılarak (O'nu birleyerek) yalnız O'na ibadet edin (O'na hiçbir şeyi ortak koşmayın). Hamd, Âlemlerin Rabbi olan Allah'a mahsustur."
+      },
+      {
+        "from": "1:2",
+        "to": "34:1",
+        "rrf_rank": 12,
+        "rrf_score": 0.05796,
+        "rerank_rank": 5,
+        "rerank_score": 5.4159,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 10,
+          "ar_morph_bm25": 12,
+          "tr_bm25": 6,
+          "dense_ar": 4611,
+          "dense_tr": 11,
+          "ontology_struct": 1477
+        },
+        "shared_roots": [
+          "Alh",
+          "Hmd"
+        ],
+        "target_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلْحَمْدُ لِلَّهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَلَهُ ٱلْحَمْدُ فِى ٱلْـَٔاخِرَةِ وَهُوَ ٱلْحَكِيمُ ٱلْخَبِيرُ",
+        "target_tr": "Hamd, göklerde ve yerde bulunanların hepsinin sahibi olan Allah’a mahsustur. Ahirette de hamd O’na mahsustur. O, hikmet sahibidir, (her şeyden) haberi olandır."
+      },
+      {
+        "from": "1:2",
+        "to": "10:10",
+        "rrf_rank": 7,
+        "rrf_score": 0.07147,
+        "rerank_rank": 6,
+        "rerank_score": 5.0185,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 14,
+          "ar_morph_bm25": 6,
+          "tr_bm25": 4,
+          "dense_ar": 4457,
+          "dense_tr": 33,
+          "ontology_struct": 12
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "Hmd",
+          "rbb"
+        ],
+        "target_arabic": "دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَٰمٌ وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "target_tr": "Onların oradaki duası: «Allah'ım! Seni noksan sıfatlardan tenzih ederiz!» (sözleridir). Orada birbirleriyle karşılaştıkça söyledikleri ise «selâm» dır. Onların dualarının sonu da şudur: Hamd, Âlemlerin Rabbi Allah'a mahsustur."
+      },
+      {
+        "from": "1:2",
+        "to": "27:93",
+        "rrf_rank": 18,
+        "rrf_score": 0.05114,
+        "rerank_rank": 7,
+        "rerank_score": 4.5489,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 49,
+          "ar_morph_bm25": 13,
+          "tr_bm25": 19,
+          "dense_ar": 3428,
+          "dense_tr": 118,
+          "ontology_struct": 71
+        },
+        "shared_roots": [
+          "Alh",
+          "Hmd",
+          "rbb"
+        ],
+        "target_arabic": "وَقُلِ ٱلْحَمْدُ لِلَّهِ سَيُرِيكُمْ ءَايَٰتِهِۦ فَتَعْرِفُونَهَا وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا تَعْمَلُونَ",
+        "target_tr": "Ve şöyle de: Hamd Allah'a mahsustur. O, âyetlerini size gösterecek, siz de onları görüp tanıyacaksınız (ama artık faydası olmayacaktır). Rabbin, yaptıklarınızdan habersiz değildir."
+      },
+      {
+        "from": "1:2",
+        "to": "7:54",
+        "rrf_rank": 55,
+        "rrf_score": 0.0327,
+        "rerank_rank": 8,
+        "rerank_score": 3.9193,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 87,
+          "ar_morph_bm25": 89,
+          "tr_bm25": 21,
+          "dense_ar": 5378,
+          "dense_tr": 2141,
+          "ontology_struct": 112
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "rbb"
+        ],
+        "target_arabic": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ يُغْشِى ٱلَّيْلَ ٱلنَّهَارَ يَطْلُبُهُۥ حَثِيثًا وَٱلشَّمْسَ وَٱلْقَمَرَ وَٱلنُّجُومَ مُسَخَّرَٰتٍۭ بِأَمْرِهِۦٓ أَلَا لَهُ ٱلْخَلْقُ وَٱلْأَمْرُ تَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+        "target_tr": "Şüphesiz ki Rabbiniz, gökleri ve yeri altı günde yaratan, sonra Arş’a istivâ eden, geceyi, durmadan kendisini kovalayan gündüze bürüyüp örten; güneşi, ayı ve yıldızları emrine boyun eğmiş durumda yaratan Allah'tır. Bilesiniz ki, yaratmak da emretmek de O’na mahsustur. Âlemlerin Rabbi Allah ne yücedir!"
+      },
+      {
+        "from": "1:2",
+        "to": "16:75",
+        "rrf_rank": 73,
+        "rrf_score": 0.027,
+        "rerank_rank": 9,
+        "rerank_score": 3.8687,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 68,
+          "ar_morph_bm25": 70,
+          "tr_bm25": 34,
+          "dense_ar": 5210,
+          "dense_tr": 1729,
+          "ontology_struct": 1388
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "Hmd"
+        ],
+        "target_arabic": "ضَرَبَ ٱللَّهُ مَثَلًا عَبْدًا مَّمْلُوكًا لَّا يَقْدِرُ عَلَىٰ شَىْءٍ وَمَن رَّزَقْنَٰهُ مِنَّا رِزْقًا حَسَنًا فَهُوَ يُنفِقُ مِنْهُ سِرًّا وَجَهْرًا هَلْ يَسْتَوُۥنَ ٱلْحَمْدُ لِلَّهِ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ",
+        "target_tr": "Allah, hiçbir şeye gücü yetmeyen, başkasının malı olmuş bir köle ile katımızdan kendisine verdiğimiz güzel rızıktan gizli ve açık olarak harcayan (hür) bir kimseyi misal verir. Bunlar hiç eşit olurlar mı? Doğrusu hamd Allah'a mahsustur. Fakat onların çoğu (bunu) bilmezler."
+      },
+      {
+        "from": "1:2",
+        "to": "28:70",
+        "rrf_rank": 43,
+        "rrf_score": 0.03748,
+        "rerank_rank": 10,
+        "rerank_score": 3.705,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 43,
+          "ar_morph_bm25": 35,
+          "tr_bm25": 18,
+          "dense_ar": 4336,
+          "dense_tr": 233,
+          "ontology_struct": 1727
+        },
+        "shared_roots": [
+          "Alh",
+          "Hmd"
+        ],
+        "target_arabic": "وَهُوَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ لَهُ ٱلْحَمْدُ فِى ٱلْأُولَىٰ وَٱلْـَٔاخِرَةِ وَلَهُ ٱلْحُكْمُ وَإِلَيْهِ تُرْجَعُونَ",
+        "target_tr": "O, kendisinden başka hakkıyla ibadete layık bir ilâh bulunmayan Allah'tır. Dünyada ve âhirette hamd, O'na mahsustur; hüküm O'nundur; yine O'na döndürüleceksiniz."
+      },
+      {
+        "from": "1:2",
+        "to": "40:64",
+        "rrf_rank": 36,
+        "rrf_score": 0.04165,
+        "rerank_rank": 11,
+        "rerank_score": 3.6417,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 77,
+          "ar_morph_bm25": 41,
+          "tr_bm25": 31,
+          "dense_ar": 5495,
+          "dense_tr": 1283,
+          "ontology_struct": 31
+        },
+        "shared_roots": [
+          "Alh",
+          "Elm",
+          "rbb"
+        ],
+        "target_arabic": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+        "target_tr": "Yeri sizin için yerleşim alanı, göğü de bir bina kılan, size şekil verip de şeklinizi güzel yapan ve sizi temiz besinlerle rızıklandıran Allah'tır. İşte Allah, sizin Rabbinizdir. Âlemlerin Rabbi Allah, yücelerden yücedir."
+      },
+      {
+        "from": "1:2",
+        "to": "30:18",
+        "rrf_rank": 48,
+        "rrf_score": 0.0347,
+        "rerank_rank": 12,
+        "rerank_score": 3.5152,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 47,
+          "ar_morph_bm25": 40,
+          "tr_bm25": 10,
+          "dense_ar": 874,
+          "dense_tr": 2204,
+          "ontology_struct": 4128
+        },
+        "shared_roots": [
+          "Hmd"
+        ],
+        "target_arabic": "وَلَهُ ٱلْحَمْدُ فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَعَشِيًّا وَحِينَ تُظْهِرُونَ",
+        "target_tr": "Göklerde ve yerde gündüzün sonunda ve öğle vaktine eriştiğinizde hamd O’na mahsustur."
+      },
+      {
+        "from": "1:2",
+        "to": "29:63",
+        "rrf_rank": 69,
+        "rrf_score": 0.02828,
+        "rerank_rank": 13,
+        "rerank_score": 3.4355,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 56,
+          "ar_morph_bm25": 76,
+          "tr_bm25": 26,
+          "dense_ar": 5370,
+          "dense_tr": 1345,
+          "ontology_struct": 1802
+        },
+        "shared_roots": [
+          "Alh",
+          "Hmd"
+        ],
+        "target_arabic": "وَلَئِن سَأَلْتَهُم مَّن نَّزَّلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَحْيَا بِهِ ٱلْأَرْضَ مِنۢ بَعْدِ مَوْتِهَا لَيَقُولُنَّ ٱللَّهُ قُلِ ٱلْحَمْدُ لِلَّهِ بَلْ أَكْثَرُهُمْ لَا يَعْقِلُونَ",
+        "target_tr": "Andolsun ki onlara: «Gökten su indirip onunla ölümünün ardından yeryüzünü canlandıran kimdir?» diye sorsan, mutlaka. «Allah» derler. De ki: (Öyleyse) hamd da Allah'a mahsustur. Fakat onların çoğu (söyledikleri üzerinde) düşünmezler."
+      }
+    ],
+    "1:3": [
+      {
+        "from": "1:3",
+        "to": "2:163",
+        "rrf_rank": 4,
+        "rrf_score": 0.07333,
+        "rerank_rank": 1,
+        "rerank_score": 7.229,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 5,
+          "ar_morph_bm25": 4,
+          "tr_bm25": 1,
+          "dense_ar": 1195,
+          "dense_tr": 24,
+          "ontology_struct": 25
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "وَإِلَٰهُكُمْ إِلَٰهٌ وَٰحِدٌ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+        "target_tr": "İlâhınız bir tek Allah'tır. O'ndan başka ilâh yoktur. O, Rahmân'dır, Rahîm'dir."
+      },
+      {
+        "from": "1:3",
+        "to": "55:1",
+        "rrf_rank": 5,
+        "rrf_score": 0.07199,
+        "rerank_rank": 2,
+        "rerank_score": 7.1258,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 2,
+          "ar_morph_bm25": 6,
+          "tr_bm25": 5222,
+          "dense_ar": 34,
+          "dense_tr": 21,
+          "ontology_struct": 21
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلرَّحْمَٰنُ",
+        "target_tr": "Rahman"
+      },
+      {
+        "from": "1:3",
+        "to": "41:2",
+        "rrf_rank": 1,
+        "rrf_score": 0.09177,
+        "rerank_rank": 3,
+        "rerank_score": 6.3871,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 3,
+          "ar_morph_bm25": 1,
+          "tr_bm25": 3,
+          "dense_ar": 7,
+          "dense_tr": 73,
+          "ontology_struct": 4
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "تَنزِيلٌ مِّنَ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "target_tr": "(Kur'an) Rahmân ve Rahîm olan Allah katından indirilmiştir."
+      },
+      {
+        "from": "1:3",
+        "to": "1:1",
+        "rrf_rank": 3,
+        "rrf_score": 0.08487,
+        "rerank_rank": 4,
+        "rerank_score": 4.5082,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 1,
+          "ar_morph_bm25": 2,
+          "tr_bm25": 2485,
+          "dense_ar": 1,
+          "dense_tr": 15,
+          "ontology_struct": 3
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "target_tr": "Bismillâhirrahmânirrahîm"
+      },
+      {
+        "from": "1:3",
+        "to": "27:30",
+        "rrf_rank": 6,
+        "rrf_score": 0.06962,
+        "rerank_rank": 5,
+        "rerank_score": 4.4493,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 4,
+          "ar_morph_bm25": 3,
+          "tr_bm25": 2,
+          "dense_ar": 369,
+          "dense_tr": 200,
+          "ontology_struct": 8
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "إِنَّهُۥ مِن سُلَيْمَٰنَ وَإِنَّهُۥ بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "target_tr": "«Mektup Süleyman'dandır, Rahmân ve Rahîm olan Allah’ın adıyla (başlamakta) dır.»"
+      },
+      {
+        "from": "1:3",
+        "to": "59:22",
+        "rrf_rank": 25,
+        "rrf_score": 0.04253,
+        "rerank_rank": 6,
+        "rerank_score": 4.3427,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 6,
+          "ar_morph_bm25": 5,
+          "tr_bm25": 1491,
+          "dense_ar": 1034,
+          "dense_tr": 557,
+          "ontology_struct": 75
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+        "target_tr": "O, öyle Allah'tır ki, O'ndan başka (hakkıyla ibadete layık hiçbir) ilah yoktur. Görülmeyeni ve görüleni bilendir. O, esirgeyendir, bağışlayandır."
+      },
+      {
+        "from": "1:3",
+        "to": "2:192",
+        "rrf_rank": 12,
+        "rrf_score": 0.05343,
+        "rerank_rank": 7,
+        "rerank_score": 3.9252,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 95,
+          "ar_morph_bm25": 29,
+          "tr_bm25": 5,
+          "dense_ar": 633,
+          "dense_tr": 226,
+          "ontology_struct": 9
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+        "target_tr": "Eğer onlar (savaştan) vazgeçerlerse, (siz de vazgeçin, şunu iyi bilin ki) Allah; Gafûr (çok bağışlayıcı) ve Rahîm' (çok esirgeyici) dir."
+      },
+      {
+        "from": "1:3",
+        "to": "78:37",
+        "rrf_rank": 75,
+        "rrf_score": 0.02771,
+        "rerank_rank": 8,
+        "rerank_score": 3.844,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 34,
+          "ar_morph_bm25": 52,
+          "tr_bm25": 1208,
+          "dense_ar": 905,
+          "dense_tr": 891,
+          "ontology_struct": 126
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَٰنِ لَا يَمْلِكُونَ مِنْهُ خِطَابًا",
+        "target_tr": "O, göklerin, yerin ve ikisi arasında bulunanların Rabbidir. O, rahmândır. O gün insanlar O'na karşı konuşmaya yetkili değillerdir."
+      },
+      {
+        "from": "1:3",
+        "to": "4:96",
+        "rrf_rank": 64,
+        "rrf_score": 0.03093,
+        "rerank_rank": 9,
+        "rerank_score": 3.6015,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 140,
+          "ar_morph_bm25": 24,
+          "tr_bm25": 93,
+          "dense_ar": 261,
+          "dense_tr": 2246,
+          "ontology_struct": 153
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "دَرَجَٰتٍ مِّنْهُ وَمَغْفِرَةً وَرَحْمَةً وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا",
+        "target_tr": "Kendinden dereceler, bağışlama ve rahmet vermiştir. Allah çok bağışlayıcı ve esirgeyicidir."
+      },
+      {
+        "from": "1:3",
+        "to": "32:6",
+        "rrf_rank": 28,
+        "rrf_score": 0.04131,
+        "rerank_rank": 10,
+        "rerank_score": 3.1843,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 23,
+          "ar_morph_bm25": 34,
+          "tr_bm25": 893,
+          "dense_ar": 43,
+          "dense_tr": 479,
+          "ontology_struct": 169
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "ذَٰلِكَ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+        "target_tr": "İşte, görülmeyeni de görüleni de bilen, mutlak galip ve merhamet sahibi O'dur."
+      },
+      {
+        "from": "1:3",
+        "to": "26:68",
+        "rrf_rank": 31,
+        "rrf_score": 0.04011,
+        "rerank_rank": 11,
+        "rerank_score": 3.0433,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 9,
+          "ar_morph_bm25": 14,
+          "tr_bm25": 561,
+          "dense_ar": 1751,
+          "dense_tr": 847,
+          "ontology_struct": 66
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+        "target_tr": "Şüphesiz Rabbin, işte O, mutlak galip ve engin merhamet sahibidir."
+      },
+      {
+        "from": "1:3",
+        "to": "26:104",
+        "rrf_rank": 32,
+        "rrf_score": 0.03961,
+        "rerank_rank": 12,
+        "rerank_score": 3.0433,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 10,
+          "ar_morph_bm25": 15,
+          "tr_bm25": 563,
+          "dense_ar": 1752,
+          "dense_tr": 848,
+          "ontology_struct": 67
+        },
+        "shared_roots": [
+          "rHm"
+        ],
+        "target_arabic": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+        "target_tr": "Şüphesiz Rabbin, işte O, mutlak galip ve engin merhamet sahibidir."
+      }
+    ],
+    "1:4": [
+      {
+        "from": "1:4",
+        "to": "25:26",
+        "rrf_rank": 24,
+        "rrf_score": 0.03752,
+        "rerank_rank": 1,
+        "rerank_score": -0.5966,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 82,
+          "ar_morph_bm25": 34,
+          "tr_bm25": 2912,
+          "dense_ar": 1057,
+          "dense_tr": 6,
+          "ontology_struct": 250
+        },
+        "shared_roots": [
+          "mlk",
+          "ywm"
+        ],
+        "target_arabic": "ٱلْمُلْكُ يَوْمَئِذٍ ٱلْحَقُّ لِلرَّحْمَٰنِ وَكَانَ يَوْمًا عَلَى ٱلْكَٰفِرِينَ عَسِيرًا",
+        "target_tr": "İşte o gün, gerçek mülk (hükümranlık) çok merhametli olan Allah’ındır. Kâfirler için de pek çetin bir gündür o."
+      },
+      {
+        "from": "1:4",
+        "to": "30:43",
+        "rrf_rank": 14,
+        "rrf_score": 0.04637,
+        "rerank_rank": 2,
+        "rerank_score": -1.1242,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 37,
+          "ar_morph_bm25": 17,
+          "tr_bm25": 3478,
+          "dense_ar": 4002,
+          "dense_tr": 1,
+          "ontology_struct": 157
+        },
+        "shared_roots": [
+          "dyn",
+          "ywm"
+        ],
+        "target_arabic": "فَأَقِمْ وَجْهَكَ لِلدِّينِ ٱلْقَيِّمِ مِن قَبْلِ أَن يَأْتِىَ يَوْمٌ لَّا مَرَدَّ لَهُۥ مِنَ ٱللَّهِ يَوْمَئِذٍ يَصَّدَّعُونَ",
+        "target_tr": "Allah katından, dönüşü olmayan bir gün (kıyamet günü) gelmeden önce yönünü o gerçek dine çevir! O gün (insanlar) bölük bölük ayrılacaklardır."
+      },
+      {
+        "from": "1:4",
+        "to": "70:26",
+        "rrf_rank": 1,
+        "rrf_score": 0.08754,
+        "rerank_rank": 3,
+        "rerank_score": -1.2925,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 13,
+          "ar_morph_bm25": 4,
+          "tr_bm25": 1,
+          "dense_ar": 4,
+          "dense_tr": 10,
+          "ontology_struct": 66
+        },
+        "shared_roots": [
+          "dyn",
+          "ywm"
+        ],
+        "target_arabic": "وَٱلَّذِينَ يُصَدِّقُونَ بِيَوْمِ ٱلدِّينِ",
+        "target_tr": "ceza (ve hesap) gününün doğruluğuna inananlar;"
+      },
+      {
+        "from": "1:4",
+        "to": "45:27",
+        "rrf_rank": 28,
+        "rrf_score": 0.03423,
+        "rerank_rank": 4,
+        "rerank_score": -1.5763,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 33,
+          "ar_morph_bm25": 46,
+          "tr_bm25": 4510,
+          "dense_ar": 2245,
+          "dense_tr": 17,
+          "ontology_struct": 309
+        },
+        "shared_roots": [
+          "mlk",
+          "ywm"
+        ],
+        "target_arabic": "وَلِلَّهِ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَيَوْمَ تَقُومُ ٱلسَّاعَةُ يَوْمَئِذٍ يَخْسَرُ ٱلْمُبْطِلُونَ",
+        "target_tr": "Göklerin ve yerin mülkü Allah'ındır. Kıyametin kopacağı gün var ya, işte o gün bâtıla sapanlar hüsrana uğrayacaklardır."
+      },
+      {
+        "from": "1:4",
+        "to": "83:5",
+        "rrf_rank": 20,
+        "rrf_score": 0.03995,
+        "rerank_rank": 5,
+        "rerank_score": -1.7648,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 191,
+          "ar_morph_bm25": 54,
+          "tr_bm25": 11,
+          "dense_ar": 2979,
+          "dense_tr": 13,
+          "ontology_struct": 5863
+        },
+        "shared_roots": [
+          "ywm"
+        ],
+        "target_arabic": "لِيَوْمٍ عَظِيمٍ",
+        "target_tr": "Büyük bir günde (hesap vermek için) öyle bir gün ki,"
+      },
+      {
+        "from": "1:4",
+        "to": "114:2",
+        "rrf_rank": 43,
+        "rrf_score": 0.03261,
+        "rerank_rank": 6,
+        "rerank_score": -2.0687,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 11,
+          "ar_morph_bm25": 248,
+          "tr_bm25": 6231,
+          "dense_ar": 236,
+          "dense_tr": 994,
+          "ontology_struct": 44
+        },
+        "shared_roots": [
+          "mlk"
+        ],
+        "target_arabic": "مَلِكِ ٱلنَّاسِ",
+        "target_tr": "İnsanların Melikine (mutlak sahip ve hakimine),"
+      },
+      {
+        "from": "1:4",
+        "to": "85:2",
+        "rrf_rank": 62,
+        "rrf_score": 0.0266,
+        "rerank_rank": 7,
+        "rerank_score": -2.1597,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 374,
+          "ar_morph_bm25": 55,
+          "tr_bm25": 5911,
+          "dense_ar": 41,
+          "dense_tr": 147,
+          "ontology_struct": 5919
+        },
+        "shared_roots": [
+          "ywm"
+        ],
+        "target_arabic": "وَٱلْيَوْمِ ٱلْمَوْعُودِ",
+        "target_tr": "geleceği bildirilmiş olan güne, andolsun ki,"
+      },
+      {
+        "from": "1:4",
+        "to": "83:6",
+        "rrf_rank": 53,
+        "rrf_score": 0.02902,
+        "rerank_rank": 8,
+        "rerank_score": -2.188,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 62,
+          "ar_morph_bm25": 125,
+          "tr_bm25": 5854,
+          "dense_ar": 303,
+          "dense_tr": 4,
+          "ontology_struct": 264
+        },
+        "shared_roots": [
+          "ywm"
+        ],
+        "target_arabic": "يَوْمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلْعَٰلَمِينَ",
+        "target_tr": "insanlar o günde âlemlerin Rabbinin huzurunda divan duracaklardır."
+      },
+      {
+        "from": "1:4",
+        "to": "15:35",
+        "rrf_rank": 8,
+        "rrf_score": 0.06175,
+        "rerank_rank": 9,
+        "rerank_score": -2.2501,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 6,
+          "ar_morph_bm25": 9,
+          "tr_bm25": 1874,
+          "dense_ar": 100,
+          "dense_tr": 159,
+          "ontology_struct": 4
+        },
+        "shared_roots": [
+          "dyn",
+          "ywm"
+        ],
+        "target_arabic": "وَإِنَّ عَلَيْكَ ٱللَّعْنَةَ إِلَىٰ يَوْمِ ٱلدِّينِ",
+        "target_tr": "Muhakkak ki kıyamet gününe kadar lânet senin üzerine olacaktır!"
+      },
+      {
+        "from": "1:4",
+        "to": "82:15",
+        "rrf_rank": 2,
+        "rrf_score": 0.07038,
+        "rerank_rank": 10,
+        "rerank_score": -2.3019,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 4,
+          "ar_morph_bm25": 1,
+          "tr_bm25": 5845,
+          "dense_ar": 2,
+          "dense_tr": 5082,
+          "ontology_struct": 10
+        },
+        "shared_roots": [
+          "dyn",
+          "ywm"
+        ],
+        "target_arabic": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+        "target_tr": "Ceza gününde oraya girerler."
+      },
+      {
+        "from": "1:4",
+        "to": "40:16",
+        "rrf_rank": 31,
+        "rrf_score": 0.03366,
+        "rerank_rank": 11,
+        "rerank_score": -2.3043,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 60,
+          "ar_morph_bm25": 28,
+          "tr_bm25": 4168,
+          "dense_ar": 3708,
+          "dense_tr": 88,
+          "ontology_struct": 158
+        },
+        "shared_roots": [
+          "mlk",
+          "ywm"
+        ],
+        "target_arabic": "يَوْمَ هُم بَٰرِزُونَ لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ",
+        "target_tr": "O gün onlar (kabirlerinden) meydana çıkarlar. Onların hiçbir şeyi Allah'a gizli kalmaz. Bugün hükümranlık kimindir? Kahhâr olan tek Allah'ındır."
+      },
+      {
+        "from": "1:4",
+        "to": "26:82",
+        "rrf_rank": 7,
+        "rrf_score": 0.06186,
+        "rerank_rank": 13,
+        "rerank_score": -2.3823,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 14,
+          "ar_morph_bm25": 12,
+          "tr_bm25": 4,
+          "dense_ar": 646,
+          "dense_tr": 5301,
+          "ontology_struct": 5
+        },
+        "shared_roots": [
+          "dyn",
+          "ywm"
+        ],
+        "target_arabic": "وَٱلَّذِىٓ أَطْمَعُ أَن يَغْفِرَ لِى خَطِيٓـَٔتِى يَوْمَ ٱلدِّينِ",
+        "target_tr": "Ve hesap günü hatalarımı bağışlayacağını umduğum O'dur."
+      }
+    ],
+    "1:5": [
+      {
+        "from": "1:5",
+        "to": "88:25",
+        "rrf_rank": 36,
+        "rrf_score": 0.02847,
+        "rerank_rank": 1,
+        "rerank_score": 0.86,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 20,
+          "ar_morph_bm25": 5999,
+          "tr_bm25": 6048,
+          "dense_ar": 12,
+          "dense_tr": 3837,
+          "ontology_struct": 5998
+        },
+        "shared_roots": [],
+        "target_arabic": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+        "target_tr": "Şüphesiz onların dönüşü sadece bizedir."
+      },
+      {
+        "from": "1:5",
+        "to": "53:62",
+        "rrf_rank": 34,
+        "rrf_score": 0.02889,
+        "rerank_rank": 2,
+        "rerank_score": 0.6302,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 269,
+          "ar_morph_bm25": 23,
+          "tr_bm25": 175,
+          "dense_ar": 590,
+          "dense_tr": 909,
+          "ontology_struct": 50
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟",
+        "target_tr": "Haydi Allah'a secde edip O’na kulluk edin!"
+      },
+      {
+        "from": "1:5",
+        "to": "2:21",
+        "rrf_rank": 59,
+        "rrf_score": 0.02287,
+        "rerank_rank": 3,
+        "rerank_score": 0.5935,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 337,
+          "ar_morph_bm25": 64,
+          "tr_bm25": 385,
+          "dense_ar": 3698,
+          "dense_tr": 896,
+          "ontology_struct": 26
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ وَٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+        "target_tr": "Ey insanlar! Sizi ve sizden öncekileri yaratan Rabbinize kulluk (ibâdet) edin. Umulur ki, böylece korunmuş (Allah'ın azabından kendinizi kurtarmış) olursunuz."
+      },
+      {
+        "from": "1:5",
+        "to": "2:45",
+        "rrf_rank": 10,
+        "rrf_score": 0.04478,
+        "rerank_rank": 4,
+        "rerank_score": 0.094,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 8,
+          "ar_morph_bm25": 5,
+          "tr_bm25": 488,
+          "dense_ar": 1927,
+          "dense_tr": 23,
+          "ontology_struct": 123
+        },
+        "shared_roots": [
+          "Ewn"
+        ],
+        "target_arabic": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَٰشِعِينَ",
+        "target_tr": "Sabır ve namaz ile Allah'tan yardım isteyin. Şüphesiz bu, huşu duyan (Allah’a saygıdan kalbi ürperen) ların dışındakilere zor (bir görev) dur."
+      },
+      {
+        "from": "1:5",
+        "to": "2:128",
+        "rrf_rank": 78,
+        "rrf_score": 0.02011,
+        "rerank_rank": 5,
+        "rerank_score": -0.0372,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 1208,
+          "ar_morph_bm25": 397,
+          "tr_bm25": 2,
+          "dense_ar": 4996,
+          "dense_tr": 101,
+          "ontology_struct": 205
+        },
+        "shared_roots": [],
+        "target_arabic": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+        "target_tr": "Ey Rabbimiz! Bizi sana teslim olan iki kul, neslimizden de sana teslim olan bir ümmet eyle, bize ibadet usullerimizi göster, tevbemizi kabul et; zira, tevbeleri çokça kabul eden, çok merhametli olan ancak sensin."
+      },
+      {
+        "from": "1:5",
+        "to": "2:133",
+        "rrf_rank": 11,
+        "rrf_score": 0.04361,
+        "rerank_rank": 6,
+        "rerank_score": -0.0613,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 11,
+          "ar_morph_bm25": 66,
+          "tr_bm25": 46,
+          "dense_ar": 5261,
+          "dense_tr": 1967,
+          "ontology_struct": 39
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "أَمْ كُنتُمْ شُهَدَآءَ إِذْ حَضَرَ يَعْقُوبَ ٱلْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِنۢ بَعْدِى قَالُوا۟ نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ ءَابَآئِكَ إِبْرَٰهِـۧمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ إِلَٰهًا وَٰحِدًا وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+        "target_tr": "Yoksa Ya'kûb'a ölüm geldiği zaman siz orada mı idiniz? O zaman (Ya'kûb) oğullarına: Benden sonra kime ibâdet (kulluk) edeceksiniz? demişti. Onlar: Senin ve ataların İbrâhim, İsmâil ve İshâk'ın bir tek ilâhına (Allah'a) kulluk edeceğiz; biz ancak O’na teslim olmuşuzdur, dediler."
+      },
+      {
+        "from": "1:5",
+        "to": "39:14",
+        "rrf_rank": 3,
+        "rrf_score": 0.04755,
+        "rerank_rank": 7,
+        "rerank_score": -0.3932,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 30,
+          "ar_morph_bm25": 40,
+          "tr_bm25": 5,
+          "dense_ar": 1370,
+          "dense_tr": 1134,
+          "ontology_struct": 49
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "قُلِ ٱللَّهَ أَعْبُدُ مُخْلِصًا لَّهُۥ دِينِى",
+        "target_tr": "De ki: Ben dinimde ihlâs ile ancak Allah'a ibadet ederim."
+      },
+      {
+        "from": "1:5",
+        "to": "29:56",
+        "rrf_rank": 73,
+        "rrf_score": 0.02049,
+        "rerank_rank": 8,
+        "rerank_score": -0.3959,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 406,
+          "ar_morph_bm25": 1,
+          "tr_bm25": 408,
+          "dense_ar": 2785,
+          "dense_tr": 871,
+          "ontology_struct": 3421
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "يَٰعِبَادِىَ ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ أَرْضِى وَٰسِعَةٌ فَإِيَّٰىَ فَٱعْبُدُونِ",
+        "target_tr": "Ey iman eden kullarım! Şüphesiz, benim arzım geniştir. O halde (nerede güven içinde olacaksanız orada) yalnız bana kulluk edin."
+      },
+      {
+        "from": "1:5",
+        "to": "48:3",
+        "rrf_rank": 80,
+        "rrf_score": 0.01984,
+        "rerank_rank": 9,
+        "rerank_score": -0.4489,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 5306,
+          "ar_morph_bm25": 4609,
+          "tr_bm25": 1,
+          "dense_ar": 166,
+          "dense_tr": 1171,
+          "ontology_struct": 4598
+        },
+        "shared_roots": [],
+        "target_arabic": "وَيَنصُرَكَ ٱللَّهُ نَصْرًا عَزِيزًا",
+        "target_tr": "Ve sana şanlı bir zaferle yardım eder."
+      },
+      {
+        "from": "1:5",
+        "to": "2:153",
+        "rrf_rank": 12,
+        "rrf_score": 0.04232,
+        "rerank_rank": 10,
+        "rerank_score": -0.6619,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 10,
+          "ar_morph_bm25": 7,
+          "tr_bm25": 353,
+          "dense_ar": 2096,
+          "dense_tr": 36,
+          "ontology_struct": 229
+        },
+        "shared_roots": [
+          "Ewn"
+        ],
+        "target_arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+        "target_tr": "Ey iman edenler! Sabır ve namaz ile Allah'tan yardım isteyin. Çünkü Allah muhakkak sabredenlerle beraberdir."
+      },
+      {
+        "from": "1:5",
+        "to": "22:77",
+        "rrf_rank": 45,
+        "rrf_score": 0.02563,
+        "rerank_rank": 11,
+        "rerank_score": -0.8338,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 397,
+          "ar_morph_bm25": 69,
+          "tr_bm25": 313,
+          "dense_ar": 4385,
+          "dense_tr": 166,
+          "ontology_struct": 32
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱرْكَعُوا۟ وَٱسْجُدُوا۟ وَٱعْبُدُوا۟ رَبَّكُمْ وَٱفْعَلُوا۟ ٱلْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ",
+        "target_tr": "Ey iman edenler! Rükû edin; secdeye kapanın; Rabbinize ibadet edin; hayır işleyin ki kurtuluşa eresiniz."
+      },
+      {
+        "from": "1:5",
+        "to": "15:99",
+        "rrf_rank": 1,
+        "rrf_score": 0.05499,
+        "rerank_rank": 12,
+        "rerank_score": -0.8898,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 28,
+          "ar_morph_bm25": 30,
+          "tr_bm25": 10,
+          "dense_ar": 924,
+          "dense_tr": 99,
+          "ontology_struct": 38
+        },
+        "shared_roots": [
+          "Ebd"
+        ],
+        "target_arabic": "وَٱعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ ٱلْيَقِينُ",
+        "target_tr": "Ve sana yakîn (ölüm) gelinceye kadar Rabbine ibadet et!"
+      }
+    ],
+    "1:6": [
+      {
+        "from": "1:6",
+        "to": "92:12",
+        "rrf_rank": 33,
+        "rrf_score": 0.03558,
+        "rerank_rank": 1,
+        "rerank_score": 5.5937,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 2089,
+          "ar_morph_bm25": 146,
+          "tr_bm25": 1,
+          "dense_ar": 635,
+          "dense_tr": 1,
+          "ontology_struct": 6070
+        },
+        "shared_roots": [
+          "hdy"
+        ],
+        "target_arabic": "إِنَّ عَلَيْنَا لَلْهُدَىٰ",
+        "target_tr": "Doğru yolu göstermek bize aittir."
+      },
+      {
+        "from": "1:6",
+        "to": "19:36",
+        "rrf_rank": 17,
+        "rrf_score": 0.04399,
+        "rerank_rank": 2,
+        "rerank_score": 4.0034,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 12,
+          "ar_morph_bm25": 21,
+          "tr_bm25": 265,
+          "dense_ar": 1359,
+          "dense_tr": 469,
+          "ontology_struct": 15
+        },
+        "shared_roots": [
+          "SrT",
+          "qwm"
+        ],
+        "target_arabic": "وَإِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+        "target_tr": "(İsa şunu da söyledi:) Muhakkak ki Allah, benim de Rabbim, sizin de Rabbinizdir. Öyle ise O'na kulluk ediniz. İşte doğru yol budur."
+      },
+      {
+        "from": "1:6",
+        "to": "43:64",
+        "rrf_rank": 7,
+        "rrf_score": 0.05435,
+        "rerank_rank": 3,
+        "rerank_score": 3.9931,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 11,
+          "ar_morph_bm25": 22,
+          "tr_bm25": 181,
+          "dense_ar": 940,
+          "dense_tr": 72,
+          "ontology_struct": 16
+        },
+        "shared_roots": [
+          "SrT",
+          "qwm"
+        ],
+        "target_arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+        "target_tr": "Çünkü Allah, benim de Rabbim, sizin de Rabbinizdir. O'na ibadet edin. İşte bu, doğru yoldur."
+      },
+      {
+        "from": "1:6",
+        "to": "20:50",
+        "rrf_rank": 65,
+        "rrf_score": 0.01967,
+        "rerank_rank": 4,
+        "rerank_score": 3.5351,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 2138,
+          "ar_morph_bm25": 86,
+          "tr_bm25": 21,
+          "dense_ar": 3827,
+          "dense_tr": 304,
+          "ontology_struct": 2413
+        },
+        "shared_roots": [
+          "hdy"
+        ],
+        "target_arabic": "قَالَ رَبُّنَا ٱلَّذِىٓ أَعْطَىٰ كُلَّ شَىْءٍ خَلْقَهُۥ ثُمَّ هَدَىٰ",
+        "target_tr": "O da: Bizim Rabbimiz, her şeye hilkatini (varlık ve özelliğini) veren, sonra da doğru yolu gösterendir, dedi."
+      },
+      {
+        "from": "1:6",
+        "to": "36:4",
+        "rrf_rank": 2,
+        "rrf_score": 0.06961,
+        "rerank_rank": 5,
+        "rerank_score": 3.2907,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 2,
+          "ar_morph_bm25": 5,
+          "tr_bm25": 3810,
+          "dense_ar": 231,
+          "dense_tr": 6,
+          "ontology_struct": 6
+        },
+        "shared_roots": [
+          "SrT",
+          "qwm"
+        ],
+        "target_arabic": "عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+        "target_tr": "Dosdoğru bir yol üzeresin."
+      },
+      {
+        "from": "1:6",
+        "to": "42:52",
+        "rrf_rank": 5,
+        "rrf_score": 0.05556,
+        "rerank_rank": 6,
+        "rerank_score": 3.2053,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 35,
+          "ar_morph_bm25": 26,
+          "tr_bm25": 30,
+          "dense_ar": 4768,
+          "dense_tr": 70,
+          "ontology_struct": 21
+        },
+        "shared_roots": [
+          "SrT",
+          "hdy",
+          "qwm"
+        ],
+        "target_arabic": "وَكَذَٰلِكَ أَوْحَيْنَآ إِلَيْكَ رُوحًا مِّنْ أَمْرِنَا مَا كُنتَ تَدْرِى مَا ٱلْكِتَٰبُ وَلَا ٱلْإِيمَٰنُ وَلَٰكِن جَعَلْنَٰهُ نُورًا نَّهْدِى بِهِۦ مَن نَّشَآءُ مِنْ عِبَادِنَا وَإِنَّكَ لَتَهْدِىٓ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+        "target_tr": "İşte böylece sana da emrimizle Kur'an'ı vahyettik. Sen, kitap nedir, iman nedir bilmezdin. Fakat biz onu kullarımızdan dilediğimizi kendisiyle doğru yola eriştirdiğimiz bir nur kıldık. Şüphesiz ki sen doğru bir yolu göstermektesin."
+      },
+      {
+        "from": "1:6",
+        "to": "16:9",
+        "rrf_rank": 36,
+        "rrf_score": 0.03352,
+        "rerank_rank": 7,
+        "rerank_score": 3.1834,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 3833,
+          "ar_morph_bm25": 88,
+          "tr_bm25": 8,
+          "dense_ar": 798,
+          "dense_tr": 16,
+          "ontology_struct": 1930
+        },
+        "shared_roots": [
+          "hdy"
+        ],
+        "target_arabic": "وَعَلَى ٱللَّهِ قَصْدُ ٱلسَّبِيلِ وَمِنْهَا جَآئِرٌ وَلَوْ شَآءَ لَهَدَىٰكُمْ أَجْمَعِينَ",
+        "target_tr": "Doğru yolu göstermek Allah'a aittir. Onun eğrisi de vardır. Allah dileseydi hepinizi birden doğru yola iletirdi."
+      },
+      {
+        "from": "1:6",
+        "to": "26:78",
+        "rrf_rank": 41,
+        "rrf_score": 0.02926,
+        "rerank_rank": 8,
+        "rerank_score": 3.0718,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 3875,
+          "ar_morph_bm25": 49,
+          "tr_bm25": 3,
+          "dense_ar": 3768,
+          "dense_tr": 197,
+          "ontology_struct": 3021
+        },
+        "shared_roots": [
+          "hdy"
+        ],
+        "target_arabic": "ٱلَّذِى خَلَقَنِى فَهُوَ يَهْدِينِ",
+        "target_tr": "Beni yaratan ve bana doğru yolu gösteren O'dur."
+      },
+      {
+        "from": "1:6",
+        "to": "10:25",
+        "rrf_rank": 10,
+        "rrf_score": 0.05097,
+        "rerank_rank": 9,
+        "rerank_score": 2.8903,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 16,
+          "ar_morph_bm25": 6,
+          "tr_bm25": 122,
+          "dense_ar": 3676,
+          "dense_tr": 981,
+          "ontology_struct": 19
+        },
+        "shared_roots": [
+          "SrT",
+          "hdy",
+          "qwm"
+        ],
+        "target_arabic": "وَٱللَّهُ يَدْعُوٓا۟ إِلَىٰ دَارِ ٱلسَّلَٰمِ وَيَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+        "target_tr": "Allah, (kullarını, cennete,) selâm evine çağırır ve dilediğini doğru yola iletir."
+      },
+      {
+        "from": "1:6",
+        "to": "6:161",
+        "rrf_rank": 16,
+        "rrf_score": 0.04438,
+        "rerank_rank": 10,
+        "rerank_score": 2.8178,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 24,
+          "ar_morph_bm25": 15,
+          "tr_bm25": 212,
+          "dense_ar": 4327,
+          "dense_tr": 4037,
+          "ontology_struct": 28
+        },
+        "shared_roots": [
+          "SrT",
+          "hdy",
+          "qwm"
+        ],
+        "target_arabic": "قُلْ إِنَّنِى هَدَىٰنِى رَبِّىٓ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ دِينًا قِيَمًا مِّلَّةَ إِبْرَٰهِيمَ حَنِيفًا وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ",
+        "target_tr": "De ki: Şüphesiz Rabbim beni doğru yola, dosdoğru dine, Allah’ı birleyen İbrahim'in dinine iletti. O, ortak koşanlardan değildi."
+      },
+      {
+        "from": "1:6",
+        "to": "38:22",
+        "rrf_rank": 21,
+        "rrf_score": 0.04185,
+        "rerank_rank": 11,
+        "rerank_score": 2.6486,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 8,
+          "ar_morph_bm25": 39,
+          "tr_bm25": 2,
+          "dense_ar": 6068,
+          "dense_tr": 2679,
+          "ontology_struct": 4000
+        },
+        "shared_roots": [
+          "SrT",
+          "hdy"
+        ],
+        "target_arabic": "إِذْ دَخَلُوا۟ عَلَىٰ دَاوُۥدَ فَفَزِعَ مِنْهُمْ قَالُوا۟ لَا تَخَفْ خَصْمَانِ بَغَىٰ بَعْضُنَا عَلَىٰ بَعْضٍ فَٱحْكُم بَيْنَنَا بِٱلْحَقِّ وَلَا تُشْطِطْ وَٱهْدِنَآ إِلَىٰ سَوَآءِ ٱلصِّرَٰطِ",
+        "target_tr": "Davud'un yanına girmişlerdi de Dâvud onlardan korkmuştu. «Korkma! Biz birbirine hasım iki davacıyız, aramızda adaletle hükmet, haksızlık etme; bize doğru yolu göster» dediler."
+      },
+      {
+        "from": "1:6",
+        "to": "76:3",
+        "rrf_rank": 35,
+        "rrf_score": 0.03425,
+        "rerank_rank": 12,
+        "rerank_score": 2.5742,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 2450,
+          "ar_morph_bm25": 65,
+          "tr_bm25": 10,
+          "dense_ar": 527,
+          "dense_tr": 19,
+          "ontology_struct": 5595
+        },
+        "shared_roots": [
+          "hdy"
+        ],
+        "target_arabic": "إِنَّا هَدَيْنَٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا",
+        "target_tr": "Şüphesiz biz ona (doğru) yolu gösterdik. İster şükredici olsun ister nankör."
+      }
+    ],
+    "1:7": [
+      {
+        "from": "1:7",
+        "to": "74:10",
+        "rrf_rank": 20,
+        "rrf_score": 0.02707,
+        "rerank_rank": 1,
+        "rerank_score": 0.6297,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 43,
+          "ar_morph_bm25": 12,
+          "tr_bm25": 5634,
+          "dense_ar": 795,
+          "dense_tr": 5166,
+          "ontology_struct": 5504
+        },
+        "shared_roots": [
+          "gyr"
+        ],
+        "target_arabic": "عَلَى ٱلْكَٰفِرِينَ غَيْرُ يَسِيرٍ",
+        "target_tr": "Kâfirler için (hiç de) kolay değildir."
+      },
+      {
+        "from": "1:7",
+        "to": "19:58",
+        "rrf_rank": 47,
+        "rrf_score": 0.0201,
+        "rerank_rank": 2,
+        "rerank_score": 0.5823,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 28,
+          "ar_morph_bm25": 83,
+          "tr_bm25": 347,
+          "dense_ar": 5072,
+          "dense_tr": 2190,
+          "ontology_struct": 2307
+        },
+        "shared_roots": [
+          "nEm"
+        ],
+        "target_arabic": "أُو۟لَٰٓئِكَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ مِن ذُرِّيَّةِ ءَادَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوحٍ وَمِن ذُرِّيَّةِ إِبْرَٰهِيمَ وَإِسْرَٰٓءِيلَ وَمِمَّنْ هَدَيْنَا وَٱجْتَبَيْنَآ إِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُ ٱلرَّحْمَٰنِ خَرُّوا۟ سُجَّدًا وَبُكِيًّا",
+        "target_tr": "İşte bunlar, Allah'ın kendilerine nimetler verdiği peygamberlerden, Âdem'in soyundan, Nuh ile birlikte (gemide) taşıdıklarımızdan, İbrahim ve İsrail (Ya'kub) 'in soyundan, doğruya ulaştırdığımız ve seçkin kıldığımız kimselendendir. Onlara, çok merhametli olan Allah'ın âyetleri okunduğunda ağlayarak secdeye kapanırlardı."
+      },
+      {
+        "from": "1:7",
+        "to": "42:53",
+        "rrf_rank": 52,
+        "rrf_score": 0.01935,
+        "rerank_rank": 3,
+        "rerank_score": 0.3156,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 46,
+          "ar_morph_bm25": 66,
+          "tr_bm25": 1581,
+          "dense_ar": 4017,
+          "dense_tr": 1573,
+          "ontology_struct": 4324
+        },
+        "shared_roots": [
+          "SrT"
+        ],
+        "target_arabic": "صِرَٰطِ ٱللَّهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ أَلَآ إِلَى ٱللَّهِ تَصِيرُ ٱلْأُمُورُ",
+        "target_tr": "(O yol) göklerin ve yerin sahibi olan Allah'ın yoludur. Dikkat edin, bütün işler sonunda Allah’a döner."
+      },
+      {
+        "from": "1:7",
+        "to": "8:53",
+        "rrf_rank": 30,
+        "rrf_score": 0.02344,
+        "rerank_rank": 4,
+        "rerank_score": 0.0868,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 162,
+          "ar_morph_bm25": 6,
+          "tr_bm25": 2167,
+          "dense_ar": 4357,
+          "dense_tr": 1559,
+          "ontology_struct": 1212
+        },
+        "shared_roots": [
+          "gyr",
+          "nEm"
+        ],
+        "target_arabic": "ذَٰلِكَ بِأَنَّ ٱللَّهَ لَمْ يَكُ مُغَيِّرًا نِّعْمَةً أَنْعَمَهَا عَلَىٰ قَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ وَأَنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌ",
+        "target_tr": "Bu da, bir millet kendilerinde bulunanı (güzel ahlâk ve meziyetleri) değiştirinceye kadar Allah'ın onlara verdiği nimeti değiştirmeyeceğinden dolayıdır. Gerçekten Allah hakkıyla işitendir, hakkıyla bilendir."
+      },
+      {
+        "from": "1:7",
+        "to": "43:59",
+        "rrf_rank": 7,
+        "rrf_score": 0.03616,
+        "rerank_rank": 5,
+        "rerank_score": -0.0958,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 76,
+          "ar_morph_bm25": 13,
+          "tr_bm25": 17,
+          "dense_ar": 3169,
+          "dense_tr": 3023,
+          "ontology_struct": 4383
+        },
+        "shared_roots": [
+          "nEm"
+        ],
+        "target_arabic": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ وَجَعَلْنَٰهُ مَثَلًا لِّبَنِىٓ إِسْرَٰٓءِيلَ",
+        "target_tr": "O, sadece kendisine nimet verdiğimiz ve İsrailoğullarına örnek kıldığımız bir kuldur."
+      },
+      {
+        "from": "1:7",
+        "to": "95:8",
+        "rrf_rank": 75,
+        "rrf_score": 0.0168,
+        "rerank_rank": 6,
+        "rerank_score": -0.1074,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 3296,
+          "ar_morph_bm25": 6135,
+          "tr_bm25": 29,
+          "dense_ar": 112,
+          "dense_tr": 3636,
+          "ontology_struct": 6105
+        },
+        "shared_roots": [],
+        "target_arabic": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+        "target_tr": "Allah, hüküm verenlerin en üstünü değil midir?"
+      },
+      {
+        "from": "1:7",
+        "to": "37:23",
+        "rrf_rank": 9,
+        "rrf_score": 0.0332,
+        "rerank_rank": 7,
+        "rerank_score": -0.2983,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 88,
+          "ar_morph_bm25": 41,
+          "tr_bm25": 4,
+          "dense_ar": 2257,
+          "dense_tr": 1014,
+          "ontology_struct": 3810
+        },
+        "shared_roots": [
+          "SrT"
+        ],
+        "target_arabic": "مِن دُونِ ٱللَّهِ فَٱهْدُوهُمْ إِلَىٰ صِرَٰطِ ٱلْجَحِيمِ",
+        "target_tr": "Ve Allah'tan başka tapmış oldukları putlarını onlara cehennemin yolunu gösterin."
+      },
+      {
+        "from": "1:7",
+        "to": "34:6",
+        "rrf_rank": 44,
+        "rrf_score": 0.02084,
+        "rerank_rank": 8,
+        "rerank_score": -0.3261,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 58,
+          "ar_morph_bm25": 73,
+          "tr_bm25": 243,
+          "dense_ar": 4341,
+          "dense_tr": 1316,
+          "ontology_struct": 3611
+        },
+        "shared_roots": [
+          "SrT"
+        ],
+        "target_arabic": "وَيَرَى ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ ٱلَّذِىٓ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ هُوَ ٱلْحَقَّ وَيَهْدِىٓ إِلَىٰ صِرَٰطِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+        "target_tr": "Kendilerine bilgi verilenler, Rabbinden sana indirilenin (Kur'an'ın) gerçek olduğunu bilir; onun, mutlak galip ve övgüye lâyık olan (Allah'ın) yoluna ilettiğini görürler."
+      },
+      {
+        "from": "1:7",
+        "to": "33:37",
+        "rrf_rank": 51,
+        "rrf_score": 0.01977,
+        "rerank_rank": 9,
+        "rerank_score": -0.7001,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 59,
+          "ar_morph_bm25": 50,
+          "tr_bm25": 305,
+          "dense_ar": 5357,
+          "dense_tr": 2315,
+          "ontology_struct": 3569
+        },
+        "shared_roots": [
+          "nEm"
+        ],
+        "target_arabic": "وَإِذْ تَقُولُ لِلَّذِىٓ أَنْعَمَ ٱللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَٱتَّقِ ٱللَّهَ وَتُخْفِى فِى نَفْسِكَ مَا ٱللَّهُ مُبْدِيهِ وَتَخْشَى ٱلنَّاسَ وَٱللَّهُ أَحَقُّ أَن تَخْشَىٰهُ فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَٰكَهَا لِكَىْ لَا يَكُونَ عَلَى ٱلْمُؤْمِنِينَ حَرَجٌ فِىٓ أَزْوَٰجِ أَدْعِيَآئِهِمْ إِذَا قَضَوْا۟ مِنْهُنَّ وَطَرًا وَكَانَ أَمْرُ ٱللَّهِ مَفْعُولًا",
+        "target_tr": "(Rasûlüm!) Hani Allah'ın nimet verdiği, senin de kendisine iyilik ettiğin kimseye: Eşini yanında tut, Allah'tan kork! diyordun. Allah'ın açığa vuracağı şeyi, insanlardan çekinerek içinde gizliyordun. Oysa asıl korkmana lâyık olan Allah'tır. Zeyd, o kadından ilişiğini kesince biz onu sana nikahladık ki evlâtlıkları, karılarıyla ilişkilerini kestiklerinde (o kadınlarla evlenmek isterlerse) müminlere bir güçlük olmasın. Allah'ın emri yerine getirilmiştir."
+      },
+      {
+        "from": "1:7",
+        "to": "58:14",
+        "rrf_rank": 31,
+        "rrf_score": 0.02337,
+        "rerank_rank": 10,
+        "rerank_score": -0.9647,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 20,
+          "ar_morph_bm25": 55,
+          "tr_bm25": 297,
+          "dense_ar": 5406,
+          "dense_tr": 1652,
+          "ontology_struct": 5117
+        },
+        "shared_roots": [
+          "gDb"
+        ],
+        "target_arabic": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ تَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِم مَّا هُم مِّنكُمْ وَلَا مِنْهُمْ وَيَحْلِفُونَ عَلَى ٱلْكَذِبِ وَهُمْ يَعْلَمُونَ",
+        "target_tr": "Allah'ın kendilerine gazap ettiği bir topluluğu dost edinenleri görmedin mi? Onlar ne sizdendirler ne de onlardan. Bilerek yalan yere yemin ediyorlar."
+      },
+      {
+        "from": "1:7",
+        "to": "17:15",
+        "rrf_rank": 60,
+        "rrf_score": 0.01794,
+        "rerank_rank": 11,
+        "rerank_score": -1.1332,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 843,
+          "ar_morph_bm25": 186,
+          "tr_bm25": 10,
+          "dense_ar": 5957,
+          "dense_tr": 574,
+          "ontology_struct": 2043
+        },
+        "shared_roots": [
+          "Dll"
+        ],
+        "target_arabic": "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
+        "target_tr": "Kim hidayet yolunu seçerse, bunu ancak kendi iyiliği için seçmiş olur; kim de doğruluktan saparsa, kendi zararına sapmış olur. Hiçbir günahkâr, başkasının günah yükünü üstlenmez. Biz, bir peygamber göndermedikçe (kimseye) azap edecek değiliz."
+      },
+      {
+        "from": "1:7",
+        "to": "3:90",
+        "rrf_rank": 39,
+        "rrf_score": 0.02152,
+        "rerank_rank": 12,
+        "rerank_score": -1.4214,
+        "tier": "tier2_priority",
+        "channel_ranks": {
+          "ar_char_tfidf": 23,
+          "ar_morph_bm25": 72,
+          "tr_bm25": 1875,
+          "dense_ar": 4121,
+          "dense_tr": 3174,
+          "ontology_struct": 382
+        },
+        "shared_roots": [
+          "Dll"
+        ],
+        "target_arabic": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ بَعْدَ إِيمَٰنِهِمْ ثُمَّ ٱزْدَادُوا۟ كُفْرًا لَّن تُقْبَلَ تَوْبَتُهُمْ وَأُو۟لَٰٓئِكَ هُمُ ٱلضَّآلُّونَ",
+        "target_tr": "İnandıktan sonra kâfirliğe sapıp sonra inkârcılıkta daha da ileri gidenlerin tevbeleri asla kabul edilmeyecektir. Ve işte onlar, sapıkların ta kendisidirler."
+      }
+    ]
+  }
+}
