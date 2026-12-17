@@ -1,0 +1,4184 @@
+{
+  "metadata": {
+    "id": "surah-082-084-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s082-infitar-rupture-reckoning",
+      "titleTr": "İnfitâr: Kozmik yarılma, kayıt melekleri ve din günü",
+      "questionTr": "Kıyamette gök ve yer düzeninin bozulması, insanın Rabbine karşı aldanışı ve yazıcı meleklerin tanıklığı din günüyle nasıl birleşir?",
+      "summaryTr": "İnfitâr sûresindeki kozmik çözülme sahneleri, insanın yaratılış nimetine rağmen aldanışı, kirâmen kâtibîn meleklerinin kayıt görevi, ebrâr ile füccârın akıbeti ve din gününde hükmün yalnız Allah’a ait oluşu gerekçeli önerme bağlarıyla incelenir.",
+      "searchTermsTr": [
+        "infitar",
+        "kıyamet",
+        "aldanış",
+        "kiramen katibin",
+        "ebrar",
+        "füccar",
+        "din günü"
+      ],
+      "mainVerseIds": [
+        "82:1",
+        "82:5",
+        "82:6",
+        "82:10",
+        "82:13",
+        "82:14",
+        "82:19"
+      ]
+    },
+    {
+      "id": "s083-mutaffifin-measure-records-mockery",
+      "titleTr": "Mutaffifîn: Ölçüde hile, Siccîn-İlliyyûn kayıtları ve alayın tersine dönmesi",
+      "questionTr": "Ölçü-tartı hilesi, kalplerin paslanması, iyilerle kötüler için tutulan kayıtlar ve dünyadaki alayın ahirette tersine dönmesi nasıl bağlanır?",
+      "summaryTr": "Mutaffifîn sûresinde ölçüde hile yapanların büyük diriliş günüyle uyarılması, füccârın Siccîn ve ebrârın İlliyyûn kayıtları, kalplerin kazandıkları yüzünden paslanması ve müminlerle alay edenlerin ahirette karşılaşacağı karşılık önerme ilişkileriyle kurulur.",
+      "searchTermsTr": [
+        "mutaffifin",
+        "ölçü",
+        "tartı",
+        "siccin",
+        "illiyyun",
+        "pas",
+        "alay",
+        "ebrar"
+      ],
+      "mainVerseIds": [
+        "83:1",
+        "83:6",
+        "83:7",
+        "83:14",
+        "83:18",
+        "83:22",
+        "83:29",
+        "83:34"
+      ]
+    },
+    {
+      "id": "s084-inshiqaq-obedience-toil-books",
+      "titleTr": "İnşikāk: Kozmik itaat, insanın Rabbine doğru çabası ve amel defterleri",
+      "questionTr": "Gök ve yerin Rabbine boyun eğişi, insanın Rabbine doğru çabası (kedh) ve amel defterinin sağdan ya da arkadan verilişi nasıl anlam kazanır?",
+      "summaryTr": "İnşikāk sûresinde göğün yarılıp yerin düzlenerek Rabbine itaat etmesi, insanın Rabbine doğru süren çabası, amel defterini sağdan ve arkadan alanların karşıt akıbetleri, hâlden hâle geçiş yemini ve inkârcıların secde etmemesi gerekçeli bağlarla örülür.",
+      "searchTermsTr": [
+        "inşikak",
+        "itaat",
+        "kedh",
+        "çaba",
+        "amel defteri",
+        "kolay hesap",
+        "secde"
+      ],
+      "mainVerseIds": [
+        "84:1",
+        "84:6",
+        "84:7",
+        "84:10",
+        "84:19",
+        "84:25"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s082-1-sky-split-asunder",
+      "verseId": "82:1",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Kıyamet anında gökyüzünün yarılıp parçalanacağı zaman şartı olarak bildirilir.",
+      "patternAr": "إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ",
+      "actor": {
+        "id": "sky",
+        "labelTr": "Gökyüzü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "split_asunder_sky",
+        "labelTr": "Gökyüzünün yarılması"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "82:1",
+          "patternAr": "إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ",
+          "labelTr": "Gökyüzünün yarılması şartı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:2",
+        "82:5"
+      ],
+      "scopeTr": "82:1–4’teki dört kozmik şart cümlesinin ilkidir; cevabı 82:5’te her nefsin amellerini bilmesiyle gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-2-stars-scattered",
+      "verseId": "82:2",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Kıyamet sahnesinde yıldızların düzeninin bozulup saçılıp döküleceği bildirilir.",
+      "patternAr": "وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ",
+      "actor": {
+        "id": "stars",
+        "labelTr": "Yıldızlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "scatter_stars",
+        "labelTr": "Yıldızların saçılıp dökülmesi"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "82:2",
+          "patternAr": "وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ",
+          "labelTr": "Yıldızların saçılıp dökülmesi şartı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:1",
+        "82:5"
+      ],
+      "scopeTr": "Kozmik düzenin çözülüşünü 82:1’e atıfla sürdüren ikinci kıyamet şartıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-3-seas-burst",
+      "verseId": "82:3",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "Denizlerin sınırlarının yarılıp birbirine katılarak fışkırtılacağı kıyamet şartı bildirilir.",
+      "patternAr": "وَإِذَا ٱلْبِحَارُ فُجِّرَتْ",
+      "patient": {
+        "id": "seas",
+        "labelTr": "Denizler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "burst_forth_seas",
+        "labelTr": "Denizlerin yarılıp fışkırtılması"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "82:3",
+          "patternAr": "وَإِذَا ٱلْبِحَارُ فُجِّرَتْ",
+          "labelTr": "Denizlerin yarılıp birbirine katılması şartı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:4",
+        "82:5"
+      ],
+      "scopeTr": "Yeryüzündeki büyük su kütlelerinin kıyametteki bozuluşunu anlatır; fiziki ayrıntı tefsir geleneğine açık bırakılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-5-soul-knows-deeds",
+      "verseId": "82:5",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s099-102-reckoning-scales",
+        "s089-090-trial-steep-path"
+      ],
+      "statementTr": "Kıyamet şartları gerçekleştiğinde her nefsin önceden gönderdiğini de geride bıraktığını da kesin olarak bileceği bildirilir.",
+      "patternAr": "عَلِمَتْ نَفْسٌ مَّا قَدَّمَتْ وَأَخَّرَتْ",
+      "actor": {
+        "id": "every_soul",
+        "labelTr": "Her nefis",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "know_deeds_sent_and_left",
+        "labelTr": "Önden gönderilen ve geride bırakılanı bilme"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_consequence",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:1",
+        "82:4"
+      ],
+      "scopeTr": "82:1–4’teki dört şartın cevabıdır; «önden gönderilen ve geride bırakılan» hem yapılan-ihmal edilen amelleri hem de bırakılan izleri kapsayabilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-7-created-proportioned",
+      "verseId": "82:7",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s099-102-reckoning-scales",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "İnsanın Kerîm Rabbinin onu yarattığı, düzgün bir biçim verdiği ve dengeli/ölçülü kıldığı hatırlatılır.",
+      "patternAr": "ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah (Kerîm Rab)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "82:6"
+        ],
+        "resolutionNoteTr": "«Ellezî» ismi mevsulü 82:6’daki Kerîm Rabbe döner."
+      },
+      "patient": {
+        "id": "human_being",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "create_proportion_balance",
+        "labelTr": "Yaratma, düzgün biçim ve denge verme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:6",
+        "82:8"
+      ],
+      "scopeTr": "82:6’daki kınayıcı sorunun nimet ve yaratılış gerekçesini ortaya koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-8-assembled-in-form",
+      "verseId": "82:8",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Allah’ın insanı dilediği herhangi bir sûrette terkip edip biçimlendirdiği bildirilir.",
+      "patternAr": "فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ رَكَّبَكَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "82:6",
+          "82:7"
+        ],
+        "resolutionNoteTr": "Fiilin gizli öznesi 82:6–7’deki Rabbe döner."
+      },
+      "patient": {
+        "id": "human_being",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "compose_in_willed_form",
+        "labelTr": "Dilediği sûrette terkip etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:7"
+      ],
+      "scopeTr": "İnsan sûretinin ilâhî irade ve hikmetle kurulduğunu vurgular; biyolojik süreçlerin ayrıntısını belirlemez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-10-guardian-angels",
+      "verseId": "82:10",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "eth-solidarity"
+      ],
+      "statementTr": "İnsanların üzerinde onları ve amellerini gözetleyen koruyucu/denetleyici meleklerin bulunduğu kesinlikle bildirilir.",
+      "patternAr": "وَإِنَّ عَلَيْكُمْ لَحَٰفِظِينَ",
+      "actor": {
+        "id": "guardian_angels",
+        "labelTr": "Gözetleyici melekler (Hâfızîn)",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "human_beings",
+        "labelTr": "Muhatap insanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "watch_over_humans",
+        "labelTr": "İnsanların üzerinde gözetleyici olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:9",
+        "82:11",
+        "82:12"
+      ],
+      "scopeTr": "Hesap gününü yalanlayanlara karşı amellerin başıboş bırakılmadığını bildirir; görev niteliği 82:11–12’de açılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-11-noble-recorders",
+      "verseId": "82:11",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Gözetleyici meleklerin Allah katında şerefli ve amelleri kaydeden yazıcılar (kirâmen kâtibîn) olduğu belirtilir.",
+      "patternAr": "كِرَامًا كَٰتِبِينَ",
+      "actor": {
+        "id": "guardian_angels",
+        "labelTr": "Şerefli yazıcı melekler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "record_deeds_nobly",
+        "labelTr": "Şerefli yazıcılar olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:10",
+        "82:12"
+      ],
+      "scopeTr": "82:10’daki gözetleyicilerin sıfatını ve kayıt güvenilirliğini tanımlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-12-know-what-you-do",
+      "verseId": "82:12",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Yazıcı meleklerin insanların yapmakta oldukları her şeyi bildikleri bildirilir.",
+      "patternAr": "يَعْلَمُونَ مَا تَفْعَلُونَ",
+      "actor": {
+        "id": "guardian_angels",
+        "labelTr": "Şerefli yazıcı melekler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "82:10",
+          "82:11"
+        ],
+        "resolutionNoteTr": "«Ya‘lemûne» fiilinin öznesi 82:10–11’deki yazıcı meleklerdir."
+      },
+      "patient": {
+        "id": "human_deeds",
+        "labelTr": "İnsanların yaptıkları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "know_human_actions",
+        "labelTr": "Yapılanları bilme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:10",
+        "82:11"
+      ],
+      "scopeTr": "Meleklerin bilgi kapsamı kendilerine bildirilen kayıt göreviyle sınırlıdır; gaybın mutlak bilgisi Allah’a mahsustur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-13-righteous-in-bliss",
+      "verseId": "82:13",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İyilik ve doğruluk üzere yaşayanların (ebrâr) kesinlikle nimet içinde olacakları bildirilir.",
+      "patternAr": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "actor": {
+        "id": "righteous",
+        "labelTr": "İyiler (Ebrâr)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "abide_in_bliss",
+        "labelTr": "Nimet içinde bulunma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:14"
+      ],
+      "scopeTr": "Kayıt ve hesap düzeninin olumlu sonucunu özetler; ayrıntılı tasvirler başka pasajlarda (ör. 83:22–28) açılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-14-wicked-in-hellfire",
+      "verseId": "82:14",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Günaha ve taşkınlığa sapanların (füccâr) ise kesinlikle yakıcı cehennem ateşinde (cahîm) olacakları bildirilir.",
+      "patternAr": "وَإِنَّ ٱلْفُجَّارَ لَفِى جَحِيمٍ",
+      "actor": {
+        "id": "wicked",
+        "labelTr": "Günahkâr taşkınlar (Füccâr)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "abide_in_hellfire",
+        "labelTr": "Cehennem ateşinde bulunma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:13",
+        "82:15",
+        "82:16"
+      ],
+      "scopeTr": "82:13’teki ebrâr akıbetinin tam karşıtını koyar; zamanı ve sürekliliği 82:15–16’da açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-15-burn-on-judgment-day",
+      "verseId": "82:15",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Füccârın din (hesap ve ceza) gününde o yakıcı ateşe girecekleri bildirilir.",
+      "patternAr": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+      "actor": {
+        "id": "wicked",
+        "labelTr": "Füccâr",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "82:14"
+        ],
+        "resolutionNoteTr": "«Yaslevnehâ» zamiri 82:14’teki füccâra ve cahîme döner."
+      },
+      "predicate": {
+        "id": "enter_hellfire_on_judgment_day",
+        "labelTr": "Din gününde ateşe girme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:14",
+        "82:16"
+      ],
+      "scopeTr": "Azabın vuku bulacağı zamanı 82:9’da yalanlanan «din günü»ne bağlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-16-never-absent-from-fire",
+      "verseId": "82:16",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Füccârın o ateşten hiçbir biçimde uzaklaşıp kaçamayacakları bildirilir.",
+      "patternAr": "وَمَا هُمْ عَنْهَا بِغَآئِبِينَ",
+      "actor": {
+        "id": "wicked",
+        "labelTr": "Füccâr",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "82:14",
+          "82:15"
+        ],
+        "resolutionNoteTr": "«Hum» ve «anhâ» zamirleri 82:14’teki füccâr ve cahîme döner."
+      },
+      "predicate": {
+        "id": "be_absent_from_hellfire",
+        "labelTr": "Cehennemden uzaklaşıp kurtulma"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:14",
+        "82:15"
+      ],
+      "scopeTr": "Azaptan kaçış veya geçici uzaklaşma ihtimalini reddeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-17-what-is-judgment-day",
+      "verseId": "82:17",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Din gününün mahiyetini ve azametini insan idrakinin tek başına kavrayamayacağı tazim sorusuyla vurgulanır.",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi (ve genel muhatap)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "magnify_day_of_judgment",
+        "labelTr": "Din gününün azametini soruyla vurgulama"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:18",
+        "82:19"
+      ],
+      "scopeTr": "«Ve mâ edrâke» kalıbı, cevabı 82:19’da verilecek olan büyük hakikate zihni hazırlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-18-what-is-judgment-day-repeat",
+      "verseId": "82:18",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s001-foundation"
+      ],
+      "statementTr": "Din gününün dehşet ve büyüklüğü ikinci bir tazim sorusuyla pekiştirilir.",
+      "patternAr": "ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi (ve genel muhatap)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "reiterate_day_of_judgment_gravity",
+        "labelTr": "Din gününün azametini tekrarla pekiştirme"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:17",
+        "82:19"
+      ],
+      "scopeTr": "82:17’nin «sümme» ile tekrarı, 82:19’daki açıklamadan önce dikkat ve ciddiyeti artırır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s082-19-no-soul-avails-another",
+      "verseId": "82:19",
+      "familyIds": [
+        "s082-infitar-rupture-reckoning",
+        "s001-foundation",
+        "s016-d-covenant-guidance-restraint"
+      ],
+      "statementTr": "Din gününde hiçbir nefsin bir başka nefse herhangi bir şeyle güç yetirip fayda sağlayamayacağı bildirilir.",
+      "patternAr": "يَوْمَ لَا تَمْلِكُ نَفْسٌ لِّنَفْسٍ شَيْـًٔا",
+      "actor": {
+        "id": "every_soul",
+        "labelTr": "Herhangi bir nefis",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "another_soul",
+        "labelTr": "Başka bir nefis",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "possess_power_for_another_soul",
+        "labelTr": "Başka bir nefis için güç ve fayda sahibi olma"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "82:17",
+        "82:18"
+      ],
+      "scopeTr": "82:19’un ilk yargısıdır; şahsi sorumluluğu ve bağımsız şefaat/himaye iddialarının geçersizliğini ortaya koyar. İkinci yargı mevcut s001-day-authority önermesinde kayıtlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-4-do-they-not-think-resurrected",
+      "verseId": "83:4",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "eth-justice"
+      ],
+      "statementTr": "Ölçü ve tartıda hile yapanların, öldükten sonra diriltileceklerini hiç hesaba katmadıkları kınayıcı soruyla vurgulanır.",
+      "patternAr": "أَلَا يَظُنُّ أُو۟لَٰٓئِكَ أَنَّهُم مَّبْعُوثُونَ",
+      "actor": {
+        "id": "defrauders",
+        "labelTr": "Ölçüde hile yapanlar (Mutaffifîn)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:1",
+          "83:2",
+          "83:3"
+        ],
+        "resolutionNoteTr": "«Ulâike» işaret zamiri 83:1–3’teki ölçü-tartı hilekârlarına döner."
+      },
+      "predicate": {
+        "id": "reckon_with_resurrection",
+        "labelTr": "Diriltileceğini hesaba katma"
+      },
+      "polarity": "negative",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:1",
+        "83:3",
+        "83:5",
+        "83:6"
+      ],
+      "scopeTr": "Ticarî hilenin arkasındaki âhiret ve hesap bilinci eksikliğini teşhir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-5-mighty-day",
+      "verseId": "83:5",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "s006-witness-account"
+      ],
+      "statementTr": "Dirilişin son derece büyük ve çetin bir gün için gerçekleşeceği bildirilir.",
+      "patternAr": "لِيَوْمٍ عَظِيمٍ",
+      "actor": {
+        "id": "defrauders",
+        "labelTr": "Diriltilecek insanlar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:4"
+        ],
+        "resolutionNoteTr": "83:4’teki «meb‘ûsûn» yüklemine bağlı zaman zarfıdır."
+      },
+      "predicate": {
+        "id": "be_raised_for_mighty_day",
+        "labelTr": "Büyük bir gün için diriltilme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:4",
+        "83:6"
+      ],
+      "scopeTr": "Dirilişin sıradan bir olay değil, 83:6’da açıklanan büyük hesap günü için olduğunu vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-6-stand-before-lord-of-worlds",
+      "verseId": "83:6",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "O büyük günde bütün insanların âlemlerin Rabbinin huzurunda hesap vermek üzere ayağa kalkacakları bildirilir.",
+      "patternAr": "يَوْمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "actor": {
+        "id": "human_beings",
+        "labelTr": "Bütün insanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "stand_before_lord_of_worlds",
+        "labelTr": "Âlemlerin Rabbi huzurunda kıyam etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:4",
+        "83:5"
+      ],
+      "scopeTr": "83:5’teki «büyük gün»ün temel sahnesini — herkesin eşit biçimde Rabbin huzurunda duruşunu — tanımlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-7-record-of-wicked-in-sijjin",
+      "verseId": "83:7",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Günahkâr taşkınların (füccâr) amel kayıtlarının kesinlikle Siccîn’de bulunduğu bildirilir.",
+      "patternAr": "كَلَّآ إِنَّ كِتَٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ",
+      "patient": {
+        "id": "record_of_wicked",
+        "labelTr": "Füccârın amel kitabı",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_placed_in_sijjin",
+        "labelTr": "Siccîn’de kayıtlı bulunma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:8",
+        "83:9"
+      ],
+      "scopeTr": "Başındaki «kellâ» hile ve gaflet tavrını reddeder; Siccîn’in mahiyeti 83:8–9’da açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-8-what-is-sijjin",
+      "verseId": "83:8",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Siccîn’in mahiyetini insanın kendi başına bilemeyeceği soru kalıbıyla vurgulanır.",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا سِجِّينٌ",
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi (ve muhatap)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "highlight_gravity_of_sijjin",
+        "labelTr": "Siccîn’in ağırlığını soruyla vurgulama"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:7",
+        "83:9"
+      ],
+      "scopeTr": "83:9’daki açıklamaya zemin hazırlayan tazim ve tehyic sorusudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-9-inscribed-record-sijjin",
+      "verseId": "83:9",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Füccârın kaydının silinmez biçimde yazılmış, damgalanmış bir kitap (kitâbun merkûm) olduğu açıklanır.",
+      "patternAr": "كِتَٰبٌ مَّرْقُومٌ",
+      "patient": {
+        "id": "record_of_wicked",
+        "labelTr": "Yazılmış amel kaydı",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_inscribed_record",
+        "labelTr": "Silinmez biçimde yazılmış kitap olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:7",
+        "83:8"
+      ],
+      "scopeTr": "Siccîn’deki kaydın kesin, eksiksiz ve değiştirilemez oluşunu belirtir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-10-woe-to-deniers",
+      "verseId": "83:10",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "O hesap gününde hakikati yalanlayanların vay hâline olacağı uyarısı yapılır.",
+      "patternAr": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "patient": {
+        "id": "deniers",
+        "labelTr": "Yalanlayanlar (Mükezzibîn)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "suffer_woe_on_that_day",
+        "labelTr": "O gün azap ve helâkle karşılaşma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:11",
+        "83:12"
+      ],
+      "scopeTr": "Yalanlayanların kimliği ve niteliği 83:11–13’te somutlaştırılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-11-deny-day-of-judgment",
+      "verseId": "83:11",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "eth-solidarity",
+        "s001-foundation"
+      ],
+      "statementTr": "Azapla uyarılan yalanlayıcıların, özellikle din (hesap ve ceza) gününü yalanlayan kimseler olduğu belirtilir.",
+      "patternAr": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوْمِ ٱلدِّينِ",
+      "actor": {
+        "id": "deniers",
+        "labelTr": "Din gününü yalanlayanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "deny_day_of_judgment",
+        "labelTr": "Din gününü yalanlama"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:10",
+        "83:12"
+      ],
+      "scopeTr": "83:10’daki genel yalanlama nitelemesini hesap gününün inkârı ekseninde belirginleştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-12-only-sinful-transgressor-denies",
+      "verseId": "83:12",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Din gününü ancak haddi aşan, günaha batmış kimselerin yalanladığı hasr (sınırlama) üslubuyla bildirilir.",
+      "patternAr": "وَمَا يُكَذِّبُ بِهِۦٓ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ",
+      "actor": {
+        "id": "sinful_transgressor",
+        "labelTr": "Haddi aşan günahkâr (Mu‘tedin esîm)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "deny_judgment_from_transgression",
+        "labelTr": "Taşkınlık ve günahkârlık sebebiyle din gününü yalanlama"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "verseId": "83:12",
+          "patternAr": "إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ",
+          "labelTr": "Yalnız haddi aşan günahkârların yalanlaması"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:11",
+        "83:13",
+        "83:14"
+      ],
+      "scopeTr": "Hesap gününü inkârın salt zihnî şüphe değil, ahlâkî taşkınlık ve günah alışkanlığıyla bağlantılı olduğunu gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-13-tales-of-ancients",
+      "verseId": "83:13",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "s008-b-accountability"
+      ],
+      "statementTr": "Kendisine Allah’ın ayetleri okunduğunda o taşkın günahkârın bunları «öncekilerin masalları» diye nitelediği aktarılır.",
+      "patternAr": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ",
+      "actor": {
+        "id": "sinful_transgressor",
+        "labelTr": "Haddi aşan günahkâr",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:12"
+        ],
+        "resolutionNoteTr": "«Aleyhi» ve «kâle» zamirleri 83:12’deki mu‘tedin esîme döner."
+      },
+      "predicate": {
+        "id": "dismiss_verses_as_ancient_tales",
+        "labelTr": "Ayetleri öncekilerin masalları sayma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "83:13",
+          "patternAr": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا",
+          "labelTr": "Kendisine ayetlerin okunması durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:12",
+        "83:14"
+      ],
+      "scopeTr": "Vahyi dinlemek yerine küçümseyici bir etiketle geçiştirme tavrını betimler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-14-rust-on-hearts",
+      "verseId": "83:14",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "s002a-sincerity"
+      ],
+      "statementTr": "Ayetlerin masal olmadığı, aksine kendi kazanıp durdukları günahların onların kalplerini paslandırıp kapladığı bildirilir.",
+      "patternAr": "كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+      "actor": {
+        "id": "earned_sins",
+        "labelTr": "Kazanılan günahlar",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "deniers_hearts",
+        "labelTr": "Yalanlayanların kalpleri",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "cover_hearts_with_rust",
+        "labelTr": "Kalpleri paslandırıp örtme (reyn)"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:13",
+        "83:15"
+      ],
+      "scopeTr": "83:13’teki iddiayı «kellâ bel» ile reddeder; inkârın vahyin eksikliğinden değil, günahların kalbi örtmesinden kaynaklandığını açıklar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-15-veiled-from-lord",
+      "verseId": "83:15",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "O gün yalanlayıcıların Rablerinin rahmet ve cemalinden kesinlikle perdelenip mahrum kalacakları bildirilir.",
+      "patternAr": "كَلَّآ إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍ لَّمَحْجُوبُونَ",
+      "patient": {
+        "id": "deniers",
+        "labelTr": "Kalpleri paslanan yalanlayıcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:14"
+        ],
+        "resolutionNoteTr": "«İnnehum» zamiri 83:14’teki kimselere döner."
+      },
+      "predicate": {
+        "id": "be_veiled_from_lord",
+        "labelTr": "Rabbinden perdelenip mahrum kalma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:14",
+        "83:16"
+      ],
+      "scopeTr": "Kalbin dünyada günahla örtülmesinin ahirette Rabbin huzurundan perdelenmeyle karşılık bulduğunu gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-16-burn-in-hellfire",
+      "verseId": "83:16",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Rablerinden perdelenmelerinin ardından kesinlikle yakıcı cehennem ateşine girecekleri bildirilir.",
+      "patternAr": "ثُمَّ إِنَّهُمْ لَصَالُوا۟ ٱلْجَحِيمِ",
+      "actor": {
+        "id": "deniers",
+        "labelTr": "Yalanlayıcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:15"
+        ],
+        "resolutionNoteTr": "«İnnehum» zamiri 83:15’teki kimselere döner."
+      },
+      "predicate": {
+        "id": "enter_blazing_hellfire",
+        "labelTr": "Cahîme (cehenneme) girme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:15",
+        "83:17"
+      ],
+      "scopeTr": "83:15’teki manevî mahrumiyeti izleyen fiilî cehennem azabını bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-17-told-this-you-denied",
+      "verseId": "83:17",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Azap anında onlara «İşte yalanlayıp durduğunuz şey budur!» denilerek kınanacakları aktarılır.",
+      "patternAr": "ثُمَّ يُقَالُ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "addressee": {
+        "id": "deniers",
+        "labelTr": "Yalanlayıcılar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_reproached_for_past_denial",
+        "labelTr": "Yalanlanan gerçeğin yüzüne vurulması"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:16"
+      ],
+      "scopeTr": "Dünyadaki inkâr ile ahiretteki gerçekliğin yüzleştirilmesini tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-18-record-of-righteous-in-illiyyin",
+      "verseId": "83:18",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İyilerin (ebrâr) amel kayıtlarının ise kesinlikle yüce makam olan İlliyyîn’de bulunduğu bildirilir.",
+      "patternAr": "كَلَّآ إِنَّ كِتَٰبَ ٱلْأَبْرَارِ لَفِى عِلِّيِّينَ",
+      "patient": {
+        "id": "record_of_righteous",
+        "labelTr": "Ebrârın amel kitabı",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_placed_in_illiyyin",
+        "labelTr": "İlliyyîn’de kayıtlı bulunma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:19",
+        "83:20",
+        "83:21"
+      ],
+      "scopeTr": "83:7’deki Siccîn kaydının tam karşısında iyilerin yüce kaydını konumlandırır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-19-what-is-illiyyun",
+      "verseId": "83:19",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İlliyyûn’un yüceliğini insanın tek başına kavrayamayacağı tazim sorusuyla vurgulanır.",
+      "patternAr": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ",
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi (ve muhatap)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "highlight_elevation_of_illiyyun",
+        "labelTr": "İlliyyûn’un yüceliğini soruyla vurgulama"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:18",
+        "83:20"
+      ],
+      "scopeTr": "83:8’deki Siccîn sorusuna paralel biçimde İlliyyûn’un değerini yükseltir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-20-inscribed-record-illiyyun",
+      "verseId": "83:20",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İlliyyûn’daki kaydın da silinmez ve kesin biçimde yazılmış bir kitap olduğu açıklanır.",
+      "patternAr": "كِتَٰبٌ مَّرْقُومٌ",
+      "patient": {
+        "id": "record_of_righteous",
+        "labelTr": "Yazılmış amel kaydı",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_inscribed_righteous_record",
+        "labelTr": "Kesin biçimde yazılmış kitap olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:18",
+        "83:19",
+        "83:21"
+      ],
+      "scopeTr": "İyilerin amellerinin zayi olmayacak kesin bir kayıtta korunduğunu bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-21-witnessed-by-brought-near",
+      "verseId": "83:21",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İlliyyûn’daki bu kayda Allah’a yakınlaştırılmış olanların (mukarrebûn) tanıklık ettiği bildirilir.",
+      "patternAr": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ",
+      "actor": {
+        "id": "brought_near_ones",
+        "labelTr": "Allah’a yakınlaştırılmış olanlar (Mukarrebûn)",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "record_of_righteous",
+        "labelTr": "Ebrârın yazılı kitabı",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:20"
+        ],
+        "resolutionNoteTr": "«Yeşheduhu» zamiri 83:20’deki kitaba döner."
+      },
+      "predicate": {
+        "id": "witness_righteous_record",
+        "labelTr": "Ebrârın kitabına tanıklık etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:18",
+        "83:20"
+      ],
+      "scopeTr": "Mukarrebûn ifadesi tefsirde öncelikle seçkin melekler olarak yorumlanır; kaydın şerefine vurgu yapar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-22-righteous-in-bliss",
+      "verseId": "83:22",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İyilerin (ebrâr) kesinlikle cennet nimetleri içinde olacakları müjdelenir.",
+      "patternAr": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "actor": {
+        "id": "righteous",
+        "labelTr": "İyiler (Ebrâr)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "dwell_in_paradise_bliss",
+        "labelTr": "Nimet içinde bulunma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:23",
+        "83:24"
+      ],
+      "scopeTr": "82:13’teki hükümle aynı lafzı paylaşır ve 83:23–28’de somut cennet tasvirleriyle açılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-23-on-couches-gazing",
+      "verseId": "83:23",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İyilerin tahtlar/koltuklar üzerinde huzurla etrafı ve nimetleri seyredecekleri tasvir edilir.",
+      "patternAr": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "actor": {
+        "id": "righteous",
+        "labelTr": "İyiler (Ebrâr)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:22"
+        ],
+        "resolutionNoteTr": "«Yenzurûn» fiilinin öznesi 83:22’deki ebrârdır."
+      },
+      "predicate": {
+        "id": "gaze_from_couches",
+        "labelTr": "Koltuklar üzerinden huzurla seyretme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:22",
+        "83:24"
+      ],
+      "scopeTr": "83:22’deki nimet hâlinin ilk somut görünümünü sunar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-24-radiance-of-bliss",
+      "verseId": "83:24",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "s088-ghashiya-reckoning-signs-reminder"
+      ],
+      "statementTr": "İyilerin yüzlerinde nimetin parıltısı ve sevincinin hemen tanınacağı bildirilir.",
+      "patternAr": "تَعْرِفُ فِى وُجُوهِهِمْ نَضْرَةَ ٱلنَّعِيمِ",
+      "patient": {
+        "id": "faces_of_righteous",
+        "labelTr": "İyilerin yüzleri",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "display_radiance_of_bliss",
+        "labelTr": "Yüzlerde nimet parlaklığının görünmesi"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:22",
+        "83:23"
+      ],
+      "scopeTr": "İç huzur ve ilâhî rızanın yüzlere yansıyan belirtisini tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-25-sealed-pure-nectar",
+      "verseId": "83:25",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İyilere mühürlü, halis ve katışıksız bir cennet içeceğinden (rahîk) ikram edileceği bildirilir.",
+      "patternAr": "يُسْقَوْنَ مِن رَّحِيقٍ مَّخْتُومٍ",
+      "patient": {
+        "id": "righteous",
+        "labelTr": "İyiler (Ebrâr)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:22"
+        ],
+        "resolutionNoteTr": "Meçhul fiilin öznesi 83:22’deki ebrârdır."
+      },
+      "predicate": {
+        "id": "be_given_sealed_nectar",
+        "labelTr": "Mühürlü halis içecekle ikram edilme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:22",
+        "83:26",
+        "83:27"
+      ],
+      "scopeTr": "Cennet ikramının safiyet ve özgünlüğünü vurgular; mahiyeti 83:26–28’de tamamlanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-26-seal-of-musk-compete",
+      "verseId": "83:26",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "O içeceğin sonunun/mührünün misk olduğu belirtilir ve yarışanların asıl bu kalıcı nimet için yarışmaları teşvik edilir.",
+      "patternAr": "خِتَٰمُهُۥ مِسْكٌ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَٰفِسُونَ",
+      "actor": {
+        "id": "competitors_in_good",
+        "labelTr": "Yarışanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "compete_for_paradise_bliss",
+        "labelTr": "Kalıcı cennet nimeti için yarışma"
+      },
+      "polarity": "positive",
+      "modality": "exhortation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:25",
+        "83:27"
+      ],
+      "scopeTr": "Dünyevî çıkar hırsı (83:1–3) karşısında meşru ve yüce rekabet alanını gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-27-mixture-of-tasnim",
+      "verseId": "83:27",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "O mühürlü içeceğin karışımının yüce Tesnîm kaynağından olduğu bildirilir.",
+      "patternAr": "وَمِزَاجُهُۥ مِن تَسْنِيمٍ",
+      "patient": {
+        "id": "sealed_nectar",
+        "labelTr": "Mühürlü halis içecek",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:25"
+        ],
+        "resolutionNoteTr": "«Mizâcuhu» zamiri 83:25’teki rahîke döner."
+      },
+      "predicate": {
+        "id": "be_mixed_with_tasnim",
+        "labelTr": "Tesnîm kaynağından karışım taşıma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:25",
+        "83:28"
+      ],
+      "scopeTr": "Tesnîm’in mahiyeti hemen ardından gelen 83:28’de açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-28-spring-for-brought-near",
+      "verseId": "83:28",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Tesnîm’in, Allah’a yakınlaştırılmış olanların (mukarrebûn) doğrudan içtiği bir pınar olduğu açıklanır.",
+      "patternAr": "عَيْنًا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+      "actor": {
+        "id": "brought_near_ones",
+        "labelTr": "Mukarrebûn",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "drink_from_tasnim_spring",
+        "labelTr": "Tesnîm pınarından doğrudan içme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:27"
+      ],
+      "scopeTr": "Cennet ehli içindeki derece farklılığını (ebrâr için karışım, mukarrebûn için doğrudan kaynak) gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-29-criminals-laughed-at-believers",
+      "verseId": "83:29",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Dünyada suç ve inkâr üzere olanların (mücrimler) iman edenlere gülüp alay ettikleri bildirilir.",
+      "patternAr": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ",
+      "actor": {
+        "id": "criminals",
+        "labelTr": "Suçlu inkârcılar (Mücrimler)",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "laugh_at_believers",
+        "labelTr": "Müminlere gülüp alay etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:30",
+        "83:34"
+      ],
+      "scopeTr": "83:29–32’de tasvir edilen dünyevî alay tutumunun başlangıç yargısıdır; 83:34’teki ahiret karşılığına zemin kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-30-winked-when-passing",
+      "verseId": "83:30",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Mücrimlerin müminlerin yanından geçtiklerinde birbirlerine kaş-göz işareti yaparak küçümsemede bulundukları bildirilir.",
+      "patternAr": "وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+      "actor": {
+        "id": "criminals",
+        "labelTr": "Suçlu inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29"
+        ],
+        "resolutionNoteTr": "Fiillerin öznesi 83:29’daki mücrimlerdir."
+      },
+      "patient": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29"
+        ],
+        "resolutionNoteTr": "«Bihim» zamiri 83:29’daki müminlere döner."
+      },
+      "predicate": {
+        "id": "wink_mockingly_at_believers",
+        "labelTr": "Kaş-göz işaretiyle alay etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "83:30",
+          "patternAr": "وَإِذَا مَرُّوا۟ بِهِمْ",
+          "labelTr": "Müminlerin yanından geçme durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:29",
+        "83:31"
+      ],
+      "scopeTr": "83:29’daki alay tutumunun kamusal alandaki somut davranış biçimini belirtir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-31-returned-to-kin-jesting",
+      "verseId": "83:31",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Mücrimlerin kendi aile ve çevrelerine döndüklerinde yaptıkları alaydan keyiflenerek döndükleri bildirilir.",
+      "patternAr": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ ٱنقَلَبُوا۟ فَكِهِينَ",
+      "actor": {
+        "id": "criminals",
+        "labelTr": "Suçlu inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 83:29’daki mücrimlerdir."
+      },
+      "predicate": {
+        "id": "return_to_kin_exulting",
+        "labelTr": "Çevresine alayla böbürlenerek dönme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "83:31",
+          "patternAr": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ",
+          "labelTr": "Aile ve çevrelerine dönme durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:29",
+        "83:30"
+      ],
+      "scopeTr": "Alaycılığın yalnız anlık tepki değil, kendi çevrelerinde keyif konusu edilen yerleşik bir kibir olduğunu gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-32-called-believers-astray",
+      "verseId": "83:32",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Mücrimlerin müminleri gördüklerinde «Şüphesiz bunlar sapıtmış kimselerdir» diyerek onları damgaladıkları aktarılır.",
+      "patternAr": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَٰٓؤُلَآءِ لَضَآلُّونَ",
+      "actor": {
+        "id": "criminals",
+        "labelTr": "Suçlu inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29"
+        ],
+        "resolutionNoteTr": "«Reevhum» ve «kâlû» zamirleri 83:29’daki mücrimlere döner."
+      },
+      "patient": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29"
+        ],
+        "resolutionNoteTr": "«Hâulâi» işareti 83:29’daki müminlere yönelir."
+      },
+      "predicate": {
+        "id": "label_believers_astray",
+        "labelTr": "Müminleri sapkınlıkla damgalama"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "83:32",
+          "patternAr": "وَإِذَا رَأَوْهُمْ",
+          "labelTr": "Müminleri görme durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:29",
+        "83:33"
+      ],
+      "scopeTr": "İnkârcıların hakikati ters yüz ederek iman edenleri sapkın ilan etmelerini kaydeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-33-not-sent-as-guardians",
+      "verseId": "83:33",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery",
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Müminleri sapkınlıkla suçlayan o kimselerin, müminler üzerine gözetleyici ve bekçi olarak gönderilmedikleri bildirilir.",
+      "patternAr": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ",
+      "actor": {
+        "id": "criminals",
+        "labelTr": "Suçlu inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29",
+          "83:32"
+        ],
+        "resolutionNoteTr": "«Ursilû» öznesi 83:29–32’deki mücrimlerdir."
+      },
+      "patient": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:29"
+        ],
+        "resolutionNoteTr": "«Aleyhim» zamiri müminlere döner."
+      },
+      "predicate": {
+        "id": "be_sent_as_guardians",
+        "labelTr": "Müminler üzerine gözetleyici gönderilme"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:32"
+      ],
+      "scopeTr": "Mücrimlerin yetkisiz yargılayıcılığını reddeder; gerçek gözetleyicilerin melekler olduğu 82:10 ile karşıtlık kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-34-believers-laugh-at-disbelievers",
+      "verseId": "83:34",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Hesap gününde ise rollerin tersine dönüp iman edenlerin inkârcılara güleceği bildirilir.",
+      "patternAr": "فَٱلْيَوْمَ ٱلَّذِينَ ءَامَنُوا۟ مِنَ ٱلْكُفَّارِ يَضْحَكُونَ",
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "disbelievers",
+        "labelTr": "Kâfirler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "laugh_at_disbelievers_hereafter",
+        "labelTr": "Ahirette kâfirlere gülme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:29",
+        "83:35",
+        "83:36"
+      ],
+      "scopeTr": "83:29’daki dünyevî alayın ahirette tam adaletle tersine çevrilmesini bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-35-on-couches-observing",
+      "verseId": "83:35",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Müminlerin koltuklar/tahtlar üzerinde oturarak hak yerini bulmuş hâli seyredecekleri bildirilir.",
+      "patternAr": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman edenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "83:34"
+        ],
+        "resolutionNoteTr": "«Yenzurûn» öznesi 83:34’teki müminlerdir."
+      },
+      "predicate": {
+        "id": "observe_from_couches_justice",
+        "labelTr": "Koltuklar üzerinden karşılığın gerçekleşişini seyretme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:34",
+        "83:36"
+      ],
+      "scopeTr": "83:23’teki taht tasvirini bu kez 83:34–36’daki ilâhî adalete tanıklık bağlamında yeniden kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s083-36-disbelievers-repaid-deeds",
+      "verseId": "83:36",
+      "familyIds": [
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Kâfirlerin yapmakta olduklarının karşılığını tam olarak alıp almadıkları onaylatıcı soruyla vurgulanır.",
+      "patternAr": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+      "patient": {
+        "id": "disbelievers",
+        "labelTr": "Kâfirler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_repaid_for_deeds",
+        "labelTr": "Yaptıklarının karşılığını tam alma"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "83:34",
+        "83:35"
+      ],
+      "scopeTr": "Sûreyi açan ölçü-tartı hilesi (83:1–3) ve alay (83:29–32) bahislerini tam ilâhî karşılık (sevâb/ceza) vurgusuyla kapatır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-1-sky-rent-asunder",
+      "verseId": "84:1",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Kıyamet anında gökyüzünün yarılacağı zaman şartı olarak bildirilir.",
+      "patternAr": "إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ",
+      "actor": {
+        "id": "sky",
+        "labelTr": "Gökyüzü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_rent_asunder_sky",
+        "labelTr": "Gökyüzünün yarılması (inşikâk)"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "84:1",
+          "patternAr": "إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ",
+          "labelTr": "Gökyüzünün yarılması şartı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:2",
+        "84:6"
+      ],
+      "scopeTr": "84:1–5’teki kozmik itaat sahnesini başlatır; insanın Rabbine kavuşacağı 84:6’ya zemin hazırlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-2-sky-listens-obeys",
+      "verseId": "84:2",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Gökyüzünün Rabbine kulak verip boyun eğdiği ve buna zaten lâyık/yükümlü olduğu bildirilir.",
+      "patternAr": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+      "actor": {
+        "id": "sky",
+        "labelTr": "Gökyüzü",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:1"
+        ],
+        "resolutionNoteTr": "Müennes fiillerin öznesi 84:1’deki semâdır."
+      },
+      "predicate": {
+        "id": "obey_lord_rightfully_sky",
+        "labelTr": "Rabbine kulak verip hak üzere boyun eğme"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:1",
+        "84:5"
+      ],
+      "scopeTr": "Kozmik yarılmayı kaotik bir yıkım değil, Rabbine mutlak itaat olarak çerçeveler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-3-earth-stretched",
+      "verseId": "84:3",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "Kıyamet anında yeryüzünün uzatılıp dümdüz edileceği bildirilir.",
+      "patternAr": "وَإِذَا ٱلْأَرْضُ مُدَّتْ",
+      "patient": {
+        "id": "earth",
+        "labelTr": "Yeryüzü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_stretched_flat_earth",
+        "labelTr": "Yeryüzünün uzatılıp düzlenmesi"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "84:3",
+          "patternAr": "وَإِذَا ٱلْأَرْضُ مُدَّتْ",
+          "labelTr": "Yeryüzünün uzatılıp düzlenmesi şartı"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:4",
+        "84:5"
+      ],
+      "scopeTr": "Yeryüzünün mahşer için açılıp düzlenmesini ifade eder; 84:4–5 ile bütünleşir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-5-earth-listens-obeys",
+      "verseId": "84:5",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "Yeryüzünün de içindekileri boşaltırken Rabbine kulak verip hak üzere boyun eğdiği bildirilir.",
+      "patternAr": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+      "actor": {
+        "id": "earth",
+        "labelTr": "Yeryüzü",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:3",
+          "84:4"
+        ],
+        "resolutionNoteTr": "Müennes fiillerin öznesi 84:3–4’teki arzdır."
+      },
+      "predicate": {
+        "id": "obey_lord_rightfully_earth",
+        "labelTr": "Rabbine kulak verip hak üzere boyun eğme"
+      },
+      "polarity": "positive",
+      "modality": "eschatological_condition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:2",
+        "84:3",
+        "84:4"
+      ],
+      "scopeTr": "84:2’deki göğün itaatini yeryüzü için tekrarlayarak tüm evrenin Rabbe itaatini pekiştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-6-man-toiling-to-lord",
+      "verseId": "84:6",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "İnsanın Rabbine doğru sürekli ve zahmetli bir çaba (kedh) içinde yürüdüğü ve sonunda O’na kavuşacağı bildirilir.",
+      "patternAr": "يَٰٓأَيُّهَا ٱلْإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَٰقِيهِ",
+      "actor": {
+        "id": "human_being",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "human_being",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "toil_toward_meeting_lord",
+        "labelTr": "Rabbine doğru çabalayıp O’na kavuşma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:7",
+        "84:10"
+      ],
+      "scopeTr": "Bütün insanların hayat yürüyüşünü Rabbe kavuşma ufkuyla tanımlar; bu kavuşmanın iki sonucu 84:7–12’de ayrışır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-7-book-in-right-hand",
+      "verseId": "84:7",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s017-c-human-revelation-worship"
+      ],
+      "statementTr": "Hesap gününde amel defteri sağ eline verilen kimsenin durumu ilk bölük olarak ortaya konur.",
+      "patternAr": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ",
+      "patient": {
+        "id": "right_hand_recipient",
+        "labelTr": "Kitabı sağından verilen kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "receive_book_in_right_hand",
+        "labelTr": "Amel defterini sağından alma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "84:7",
+          "patternAr": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ",
+          "labelTr": "Amel defterinin sağ elden verilmesi durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:8",
+        "84:9"
+      ],
+      "scopeTr": "Şart cümlesidir; sonuçları 84:8–9’daki kolay hesap ve sevinçli dönüştür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-8-easy-reckoning",
+      "verseId": "84:8",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Kitabı sağından verilen kimsenin kolay bir hesapla hesaba çekileceği müjdelenir.",
+      "patternAr": "فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا",
+      "patient": {
+        "id": "right_hand_recipient",
+        "labelTr": "Kitabı sağından verilen kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:7"
+        ],
+        "resolutionNoteTr": "Meçhul fiilin öznesi 84:7’deki kimsedir."
+      },
+      "predicate": {
+        "id": "undergo_easy_reckoning",
+        "labelTr": "Kolay bir hesapla hesaba çekilme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:7",
+        "84:9"
+      ],
+      "scopeTr": "84:7’nin doğrudan ilk sonucudur; hesaptan büsbütün muafiyeti değil, merhametle kolaylaştırılmış muhasebeyi ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-9-return-to-family-joyful",
+      "verseId": "84:9",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Kolay hesaptan geçen kimsenin cennetteki ailesine ve yakınlarına sevinç içinde döneceği müjdelenir.",
+      "patternAr": "وَيَنقَلِبُ إِلَىٰٓ أَهْلِهِۦ مَسْرُورًا",
+      "actor": {
+        "id": "right_hand_recipient",
+        "labelTr": "Kitabı sağından verilen kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:7",
+          "84:8"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 84:7–8’deki kimsedir."
+      },
+      "predicate": {
+        "id": "return_to_family_joyfully",
+        "labelTr": "Ailesine sevinçle dönme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:7",
+        "84:8",
+        "84:13"
+      ],
+      "scopeTr": "Ahiretteki kalıcı sevinç hâlini, 84:13’teki geçici dünyevî gaflet sevinciyle karşıt biçimde ortaya koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-10-book-behind-back",
+      "verseId": "84:10",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Amel defteri sırtının arkasından verilen kimsenin durumu karşıt bölük olarak ortaya konur.",
+      "patternAr": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ وَرَآءَ ظَهْرِهِۦ",
+      "patient": {
+        "id": "behind_back_recipient",
+        "labelTr": "Kitabı arkasından verilen kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "receive_book_behind_back",
+        "labelTr": "Amel defterini sırtının arkasından alma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "84:10",
+          "patternAr": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ وَرَآءَ ظَهْرِهِۦ",
+          "labelTr": "Amel defterinin arkadan verilmesi durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:7",
+        "84:11",
+        "84:12"
+      ],
+      "scopeTr": "84:7’nin tam karşıt şartıdır; sonuçları 84:11–12’de gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-11-call-for-destruction",
+      "verseId": "84:11",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Kitabı arkasından verilen kimsenin çaresizlik içinde yok olmayı (sübûr) çağıracağı bildirilir.",
+      "patternAr": "فَسَوْفَ يَدْعُوا۟ ثُبُورًا",
+      "actor": {
+        "id": "behind_back_recipient",
+        "labelTr": "Kitabı arkasından verilen kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:10"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 84:10’daki kimsedir."
+      },
+      "predicate": {
+        "id": "call_out_for_destruction",
+        "labelTr": "Helâk ve yok oluş çağırma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:10",
+        "84:12"
+      ],
+      "scopeTr": "84:10’un ilk sonucu olarak şiddetli pişmanlık ve çaresizliği tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-12-burn-in-blaze",
+      "verseId": "84:12",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "Kitabı arkasından verilen kimsenin alevli cehennem ateşine (sa‘îr) gireceği bildirilir.",
+      "patternAr": "وَيَصْلَىٰ سَعِيرًا",
+      "actor": {
+        "id": "behind_back_recipient",
+        "labelTr": "Kitabı arkasından verilen kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:10",
+          "84:11"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 84:10–11’deki kimsedir."
+      },
+      "predicate": {
+        "id": "enter_blazing_fire_sair",
+        "labelTr": "Alevli ateşe (sa‘îr) girme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:10",
+        "84:11"
+      ],
+      "scopeTr": "84:10’un azap sonucunu bildirir; dünyadaki gerekçeleri 84:13–14’te açıklanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-13-was-joyful-among-family",
+      "verseId": "84:13",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Azaba uğrayan o kimsenin dünyada ailesi içinde âhiret kaygısından uzak, şımarık bir sevinç içinde yaşadığı belirtilir.",
+      "patternAr": "إِنَّهُۥ كَانَ فِىٓ أَهْلِهِۦ مَسْرُورًا",
+      "actor": {
+        "id": "behind_back_recipient",
+        "labelTr": "Kitabı arkasından verilen kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:10",
+          "84:12"
+        ],
+        "resolutionNoteTr": "«İnnehu» zamiri 84:10–12’deki kimseye döner."
+      },
+      "predicate": {
+        "id": "live_heedlessly_joyful_in_world",
+        "labelTr": "Dünyada ailesi içinde gafletle sevinme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:9",
+        "84:12",
+        "84:14"
+      ],
+      "scopeTr": "Meşru aile sevincini değil, 84:14’teki âhireti inkârla birleşen sorumsuz gafleti gerekçe olarak anar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-14-thought-never-return",
+      "verseId": "84:14",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "O kimsenin hiçbir zaman Rabbine dönüp hesap vermeyeceğini sandığı bildirilir.",
+      "patternAr": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+      "actor": {
+        "id": "behind_back_recipient",
+        "labelTr": "Kitabı arkasından verilen kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:10",
+          "84:13"
+        ],
+        "resolutionNoteTr": "«İnnehu» zamiri 84:10–13’teki kimseye döner."
+      },
+      "predicate": {
+        "id": "assume_never_returning_to_lord",
+        "labelTr": "Rabbine asla dönmeyeceğini sanma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:13",
+        "84:15"
+      ],
+      "scopeTr": "84:13’teki gafletin zihnî kökenini — dönüşü ve dirilişi inkâr zannını — açıklar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-15-lord-ever-seeing",
+      "verseId": "84:15",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Dönüşü inkâr eden o zannın aksine, kişinin elbette döneceği ve Rabbinin onu her hâliyle hakkıyla görmekte olduğu bildirilir.",
+      "patternAr": "بَلَىٰٓ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah (Rab)",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "behind_back_recipient",
+        "labelTr": "Dönüşü inkâr eden kimse",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:14"
+        ],
+        "resolutionNoteTr": "«Bihi» zamiri 84:14’teki kimseye döner."
+      },
+      "predicate": {
+        "id": "see_human_thoroughly",
+        "labelTr": "Kulu her hâliyle hakkıyla görme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:14"
+      ],
+      "scopeTr": "«Belâ» ile 84:14’teki inkârı kesinlikle çürütür ve ilâhî gözetimi delil olarak koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-16-oath-twilight",
+      "verseId": "84:16",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Akşam kızıllığı (şafak) üzerine yemin edilerek kevnî dönüşüm silsilesi başlatılır.",
+      "patternAr": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "swear_by_twilight",
+        "labelTr": "Şafağa (akşam kızıllığına) yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:17",
+        "84:18",
+        "84:19"
+      ],
+      "scopeTr": "84:16–18’deki üç aşamalı kevnî yeminin ilkidir; cevabı 84:19’daki hâlden hâle geçiş yargısıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-17-oath-night-envelops",
+      "verseId": "84:17",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Geceye ve gecenin toplayıp bürüdüğü bütün varlıklara yemin edilir.",
+      "patternAr": "وَٱلَّيْلِ وَمَا وَسَقَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:16"
+        ],
+        "resolutionNoteTr": "84:16’daki yemin fiiline atfedilir."
+      },
+      "predicate": {
+        "id": "swear_by_night_and_gathered",
+        "labelTr": "Geceye ve bürüdüklerine yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:16",
+        "84:18",
+        "84:19"
+      ],
+      "scopeTr": "Gündüzden geceye geçişin düzenli aşamasını yemin dizisinin ikinci halkası yapar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-18-oath-full-moon",
+      "verseId": "84:18",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Dolunay hâline gelip bütünlendiği zaman aya yemin edilir.",
+      "patternAr": "وَٱلْقَمَرِ إِذَا ٱتَّسَقَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:16"
+        ],
+        "resolutionNoteTr": "84:16’daki yemin fiiline atfedilir."
+      },
+      "predicate": {
+        "id": "swear_by_full_moon",
+        "labelTr": "Dolunay hâlindeki aya yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:16",
+        "84:17",
+        "84:19"
+      ],
+      "scopeTr": "Ayın hilâlden dolunaya kademeli geçişini 84:19’daki insanî merhalelerle paralel kılar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-19-ride-stage-after-stage",
+      "verseId": "84:19",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "İnsanların kesinlikle bir hâlden başka bir hâle (merhaleden merhaleye) geçecekleri yeminle bildirilir.",
+      "patternAr": "لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ",
+      "actor": {
+        "id": "human_beings",
+        "labelTr": "İnsanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "pass_stage_after_stage",
+        "labelTr": "Hâlden hâle / merhaleden merhaleye geçme"
+      },
+      "polarity": "positive",
+      "modality": "sworn_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:16",
+        "84:17",
+        "84:18"
+      ],
+      "scopeTr": "84:16–18’deki yeminlerin cevabıdır; hayat, ölüm, diriliş ve hesap merhalelerini kapsayan genel bir hâl değişimi bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-20-why-do-they-not-believe",
+      "verseId": "84:20",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Bunca açık kevnî delil ve ahiret uyarısına rağmen muhatapların neden iman etmedikleri kınayıcı soruyla sorgulanır.",
+      "patternAr": "فَمَا لَهُمْ لَا يُؤْمِنُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İman etmeyen muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "refuse_to_believe",
+        "labelTr": "İman etmeme"
+      },
+      "polarity": "negative",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:21",
+        "84:22"
+      ],
+      "scopeTr": "İnkârın makul bir dayanağı olmadığını gösterir; 84:21–22’de bu tavrın somut tezahürleri gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-21-do-not-prostrate-at-quran",
+      "verseId": "84:21",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Kendilerine Kur’an okunduğu zaman inkârcıların Allah’a boyun eğip secde etmedikleri kınanır.",
+      "patternAr": "وَإِذَا قُرِئَ عَلَيْهِمُ ٱلْقُرْءَانُ لَا يَسْجُدُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İman etmeyen muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:20"
+        ],
+        "resolutionNoteTr": "«Aleyhim» ve «lâ yescudûn» zamirleri 84:20’deki inkârcılara döner."
+      },
+      "predicate": {
+        "id": "refuse_prostration_at_quran",
+        "labelTr": "Kur’an okunduğunda secde etmeme"
+      },
+      "polarity": "negative",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "verseId": "84:21",
+          "patternAr": "وَإِذَا قُرِئَ عَلَيْهِمُ ٱلْقُرْءَانُ",
+          "labelTr": "Kendilerine Kur’an okunması durumu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:2",
+        "84:5",
+        "84:20"
+      ],
+      "scopeTr": "Gök ve yerin Rabbine boyun eğişiyle (84:2, 84:5) keskin bir karşıtlık içinde insanın Kur’an karşısındaki kibrini kınar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-22-disbelievers-deny",
+      "verseId": "84:22",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s085-buruj-persecution-sovereignty"
+      ],
+      "statementTr": "İman edip boyun eğmek bir yana, inkâr edenlerin vahyi ve ahireti ısrarla yalanladıkları tespit edilir.",
+      "patternAr": "بَلِ ٱلَّذِينَ كَفَرُوا۟ يُكَذِّبُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkâr edenler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "persist_in_denial",
+        "labelTr": "Hakikati yalanlama"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:20",
+        "84:21",
+        "84:23"
+      ],
+      "scopeTr": "84:20–21’deki soruyu «bel» ile cevaplayarak inkârın bilinçli bir yalanlama olduğunu ortaya koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-23-allah-knows-what-they-hide",
+      "verseId": "84:23",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Allah’ın, inkârcıların içlerinde gizleyip biriktirdikleri niyet ve tutumları en iyi bilen olduğu bildirilir.",
+      "patternAr": "وَٱللَّهُ أَعْلَمُ بِمَا يُوعُونَ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "hidden_intentions",
+        "labelTr": "İnkârcıların içlerinde sakladıkları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "know_best_hidden_thoughts",
+        "labelTr": "İçte saklananları en iyi bilme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:22",
+        "84:24"
+      ],
+      "scopeTr": "İnkârın dış görünüşünün ötesinde iç dünyadaki kin ve kibrin de ilâhî ilimle kuşatıldığını bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s084-24-announce-painful-punishment",
+      "verseId": "84:24",
+      "familyIds": [
+        "s084-inshiqaq-obedience-toil-books",
+        "s095-097-creation-revelation-kadr",
+        "s004-faith-sincerity"
+      ],
+      "statementTr": "Elçiden, yalanlamada direnen inkârcılara acı bir azabı (tahkir ve uyarı üslubuyla) haber vermesi emredilir.",
+      "patternAr": "فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "disbelievers",
+        "labelTr": "Yalanlayan inkârcılar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "84:22",
+          "84:23"
+        ],
+        "resolutionNoteTr": "«Hum» zamiri 84:22–23’teki inkârcılara döner."
+      },
+      "predicate": {
+        "id": "announce_painful_punishment",
+        "labelTr": "Acı azabı haber verme"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "84:22",
+        "84:23",
+        "84:25"
+      ],
+      "scopeTr": "Hüküm 84:25’teki iman edip salih amel işleyenler istisnasıyla sınırlandırılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s082h-r-sky-stars",
+      "from": "s082-1-sky-split-asunder",
+      "to": "s082-2-stars-scattered",
+      "type": "complemented_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Gökyüzünün yarılması kıyamet şartı, yıldızların düzeninden kopup saçılıp dökülmesiyle tamamlanır.",
+      "contributionTr": "Kıyamet başlangıcının tekil bir gök olayı değil, tüm semavî düzeni saran bir çözülme olduğu görülür.",
+      "differenceTr": "82:1 gök kubbenin yarılması; 82:2 gök cisimlerinin yörüngelerinden saçılmasıdır.",
+      "scopeTr": "İki ayet 82:5’teki hesap bilgisine açılan şart dizisinin ilk halkalarıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-stars-seas",
+      "from": "s082-2-stars-scattered",
+      "to": "s082-3-seas-burst",
+      "type": "complemented_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Yıldızların saçılmasına yerdeki denizlerin yarılıp birbirine katılması şartı eklenir.",
+      "contributionTr": "Kozmik çözülmenin göklerden yeryüzündeki büyük dengelere uzanan bütüncül tablosu belirginleşir.",
+      "differenceTr": "82:2 semavî cisimlerin dağılması; 82:3 yeryüzündeki deniz sınırlarının bozulmasıdır.",
+      "scopeTr": "Her iki şart birlikte 82:5’teki nefis muhasebesinin zaman çerçevesini kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-seas-graves",
+      "from": "s082-3-seas-burst",
+      "to": "s100h-82-4-graves-overturned",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Denizlerin yarılıp fışkırtılması sahnesini kabirlerin altüst edilip içindekilerin çıkarılması tamamlar.",
+      "contributionTr": "Tabiat düzenindeki kırılmanın doğrudan diriliş ve insanın kabirden çıkarılması aşamasına bağlandığı görülür.",
+      "differenceTr": "82:3 tabiat unsuru olarak denizlerin bozulması; 82:4 ölülerin bulunduğu kabirlerin açılmasıdır.",
+      "scopeTr": "Mevcut s100h-82-4-graves-overturned kanonik önermesi paylaşılan aile üzerinden bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-soul-knows-conditioned-sky",
+      "from": "s082-5-soul-knows-deeds",
+      "to": "s082-1-sky-split-asunder",
+      "type": "conditioned_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Her nefsin önden gönderdiğini ve geride bıraktığını bilmesi, gökyüzünün yarılmasıyla başlayan kıyamet zaman şartına bağlanır.",
+      "contributionTr": "İnsanın amel hakikatiyle eksiksiz yüzleşmesinin kıyamet saatiyle birlikte kaçınılmaz biçimde gerçekleşeceği anlaşılır.",
+      "differenceTr": "82:5 her nefsin amel bilgisine ulaşması sonucu; 82:1 bu sonucun bağlı olduğu kıyamet başlangıç şartıdır.",
+      "scopeTr": "Şart dizisi 82:1–4’ün tamamını kapsar; 82:1 bu dizinin başını temsil eder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-graves-to-soul-knows",
+      "from": "s100h-82-4-graves-overturned",
+      "to": "s082-5-soul-knows-deeds",
+      "type": "cause_to_consequence",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Kabirlerin altüst edilip içindekilerin dışarı çıkarılması, her nefsin bütün yapıp ettiklerini bilmesiyle sonuçlanır.",
+      "contributionTr": "Dirilişin sırf fizikî bir uyanış değil, eksiksiz bir ahlâkî farkındalık ve hesap yüzleşmesi olduğu görülür.",
+      "differenceTr": "82:4 kabirlerin açılışı şartı; 82:5 her nefsin geçmiş ve ardıl amellerini bilmesi cevabıdır.",
+      "scopeTr": "82:5 cevabı 82:1–4’ün tamamına dayanır; 82:4 insanla doğrudan ilişkili son şarttır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-deceived-supported-creation",
+      "from": "s100h-82-6-man-deceived",
+      "to": "s082-7-created-proportioned",
+      "type": "supported_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "İnsanın Kerîm Rabbine karşı aldanışını kınayan soru, Allah’ın onu yaratıp düzgün ve dengeli kılması nimetleriyle gerekçelendirilir.",
+      "contributionTr": "Aldanışın haksızlığı, insanın bizzat kendi varlık ve beden dengesindeki ilâhî ihsan hatırlatılarak somutlaşır.",
+      "differenceTr": "82:6 aldanışı sorgulayan kınayıcı hitap; 82:7 bu hitabı temellendiren yaratılış ve denge nimetidir.",
+      "scopeTr": "Yaratılış nimeti şükür ve sorumluluk gerekçesi olarak sunulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-created-specified-form",
+      "from": "s082-7-created-proportioned",
+      "to": "s082-8-assembled-in-form",
+      "type": "specified_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "İnsanın yaratılıp dengeli biçimlendirilmesi, Allah’ın onu dilediği sûrette terkip etmesi ayrıntısıyla somutlaştırılır.",
+      "contributionTr": "Yaratılışın rastlantısal değil, ilâhî iradenin dilediği sûrette özel bir terkip olduğu belirginleşir.",
+      "differenceTr": "82:7 genel yaratma, düzenleme ve dengeleme; 82:8 dilediği sûrette özgül terkip fiilidir.",
+      "scopeTr": "İki ayet birlikte 82:6’daki Kerîm Rab vasfını açıklar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-deny-din-guardians",
+      "from": "s107h-82-9-deny-din",
+      "to": "s082-10-guardian-angels",
+      "type": "contrasted_with",
+      "familyId": "eth-solidarity",
+      "bridgeTr": "İnsanların din (hesap) gününü yalanlamasına karşılık, üzerlerinde amellerini gözetleyen meleklerin bulunduğu gerçeği konur.",
+      "contributionTr": "Hesabı inkâr etmenin sorumluluğu ortadan kaldırmadığı, fiillerin kesintisiz gözetim altında olduğu anlaşılır.",
+      "differenceTr": "82:9 insanın hesap gününü yalanlaması; 82:10 insanın üzerinde fiilen görevli gözetleyici meleklerin varlığıdır.",
+      "scopeTr": "Mevcut s107h-82-9-deny-din kanonik önermesi ortak eth-solidarity ailesiyle bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-guardians-specified-recorders",
+      "from": "s082-10-guardian-angels",
+      "to": "s082-11-noble-recorders",
+      "type": "specified_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "İnsanların üzerindeki gözetleyici meleklerin kimliği, onların şerefli yazıcılar (kirâmen kâtibîn) olmasıyla ayrıntılandırılır.",
+      "contributionTr": "Gözetimin sıradan bir takip değil, şerefli ve güvenilir bir amel kayıt görevi olduğu ortaya çıkar.",
+      "differenceTr": "82:10 gözetleyici meleklerin varlığı; 82:11 onların şeref ve yazıcılık sıfatlarıdır.",
+      "scopeTr": "Meleklerin bilgi kapsamı 82:12 ile tamamlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-recorders-know-deeds",
+      "from": "s082-11-noble-recorders",
+      "to": "s082-12-know-what-you-do",
+      "type": "explained_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Şerefli yazıcıların kayıt görevi, insanların yaptıklarını bilmeleriyle açıklığa kavuşur.",
+      "contributionTr": "Kayıtların eksiksizliğinin, yazıcı meleklerin yapılan eylemlere vakıf olmasına dayandığı görülür.",
+      "differenceTr": "82:11 meleklerin yazıcı sıfatı; 82:12 kayıt konusu olan eylemleri bilme vasfıdır.",
+      "scopeTr": "Bu bilgi meleklerin görev alanıyla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-righteous-contrasted-wicked",
+      "from": "s082-13-righteous-in-bliss",
+      "to": "s082-14-wicked-in-hellfire",
+      "type": "contrasted_with",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "İyilerin (ebrâr) nimet içinde bulunması ile günahkâr taşkınların (füccâr) cehennem ateşinde bulunması keskin bir karşıtlıkla yan yana konur.",
+      "contributionTr": "Yazıcı meleklerin kaydı sonucunda ortaya çıkacak iki nihai ahlâkî akıbetin ayrışması netleşir.",
+      "differenceTr": "82:13 ebrâr ve nimet; 82:14 füccâr ve yakıcı cehennem ateşidir.",
+      "scopeTr": "Sınıflandırma genel ilkedir; fertlerin nihai hükmü Allah’a aittir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-wicked-specified-burn",
+      "from": "s082-14-wicked-in-hellfire",
+      "to": "s082-15-burn-on-judgment-day",
+      "type": "specified_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Füccârın cehennemde bulunacağı genel hükmü, din gününde o ateşe fiilen girecekleri ayrıntısıyla belirginleşir.",
+      "contributionTr": "Azabın zamanının, 82:9’da yalanlanan din günü olduğu açıkça bağlanır.",
+      "differenceTr": "82:14 füccârın cehennemdeki konumu; 82:15 ateşe girişin din gününde gerçekleşmesidir.",
+      "scopeTr": "Süreklilik boyutu 82:16 ile tamamlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-burn-complemented-never-absent",
+      "from": "s082-15-burn-on-judgment-day",
+      "to": "s082-16-never-absent-from-fire",
+      "type": "complemented_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Füccârın din gününde ateşe girmesi, oradan asla uzaklaşıp kaçamayacakları bildirimiyle tamamlanır.",
+      "contributionTr": "Azabın geçici veya kaçınılabilir bir karşılaşma olmadığı vurgulanır.",
+      "differenceTr": "82:15 ateşe giriş anı; 82:16 ateşten uzaklaşıp kurtulmanın imkânsızlığıdır.",
+      "scopeTr": "İki ayet füccârın azap tablosunu bütünler.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-judgment-day-repeat",
+      "from": "s082-17-what-is-judgment-day",
+      "to": "s082-18-what-is-judgment-day-repeat",
+      "type": "reformulated_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Din gününün mahiyetini soran tazim ifadesi, «sümme» ile yinelenerek meselenin ağırlığını pekiştirir.",
+      "contributionTr": "Tekrarın süs değil, 82:19’daki mutlak hâkimiyet ve fert sorumluluğu açıklamasına dikkat toplama işlevi taşıdığı görülür.",
+      "differenceTr": "82:17 ilk tazim sorusu; 82:18 vurguyu derinleştiren ikinci sorudur.",
+      "scopeTr": "Her iki soru 82:19’daki açıklamayla cevap bulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-judgment-day-explained-no-avail",
+      "from": "s082-18-what-is-judgment-day-repeat",
+      "to": "s082-19-no-soul-avails-another",
+      "type": "explained_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "Din gününün ne olduğu sorusu, o gün hiçbir nefsin bir başka nefse hiçbir şeyle güç yetiremeyeceği beyanıyla açıklanır.",
+      "contributionTr": "Din gününün asıl dehşetinin, dünyadaki tüm beşerî destek ve himaye bağlarının düşmesi olduğu anlaşılır.",
+      "differenceTr": "82:18 din gününün büyüklüğünü soran ifade; 82:19 nefislerin birbirine fayda veremeyeceği açıklamasıdır.",
+      "scopeTr": "82:19’un ikinci yarısı olan ilâhî hâkimiyet ayrıca s001-day-authority ile bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-judgment-day-explained-authority",
+      "from": "s082-18-what-is-judgment-day-repeat",
+      "to": "s001-day-authority",
+      "type": "explained_by",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Din gününün mahiyeti, o gün emir ve hükmün bütünüyle Allah’a ait olduğu gerçeğiyle açıklanır.",
+      "contributionTr": "Beşerî güçlerin sona ermesiyle birlikte mutlak otoritenin yalnızca Allah’a ait oluşu netleşir.",
+      "differenceTr": "82:18 tazim sorusu; 82:19 (s001-day-authority) emrin yalnız Allah’a ait oluşu hükmüdür.",
+      "scopeTr": "Mevcut s001-day-authority önermesi paylaşılan s001-foundation ailesiyle bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-shortmeasure-resurrection",
+      "from": "eth-83-3-give-short",
+      "to": "s083-4-do-they-not-think-resurrected",
+      "type": "supported_by",
+      "familyId": "eth-justice",
+      "bridgeTr": "Ölçüp tartarken eksiltme hilesine yönelik kınama, bu kimselerin diriltileceklerini hesaba katmamaları uyarısıyla temellendirilir.",
+      "contributionTr": "Ticaretteki çifte standardın sıradan bir kusur değil, diriliş ve hesap bilincinden kopuşun göstergesi olduğu görülür.",
+      "differenceTr": "83:3 başkasına verirken eksiltme fiili; 83:4 bunun gerisindeki diriliş gafletini sorgulayan uyarıdır.",
+      "scopeTr": "Mevcut eth-83-3-give-short önermesi paylaşılan eth-justice ailesiyle bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-resurrection-mighty-day",
+      "from": "s083-4-do-they-not-think-resurrected",
+      "to": "s083-5-mighty-day",
+      "type": "specified_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Hilekârların diriltileceği gerçeği, bu dirilişin büyük bir gün için olduğu ayrıntısıyla belirginleşir.",
+      "contributionTr": "Dirilişin sıradan bir yeniden varoluş değil, ağır bir hesap günü ufku taşıdığı vurgulanır.",
+      "differenceTr": "83:4 diriltilme vakıası; 83:5 dirilişin hedefi olan büyük gündür.",
+      "scopeTr": "Büyük günün içeriği 83:6’da açıklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-mighty-day-explained-stand",
+      "from": "s083-5-mighty-day",
+      "to": "s083-6-stand-before-lord-of-worlds",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "«Büyük gün» nitelemesi, bütün insanların âlemlerin Rabbinin huzurunda ayağa kalkacağı sahneyle açıklanır.",
+      "contributionTr": "İnsanlardan hak eksiltenlerin sonunda tüm âlemlerin Rabbi önünde eşit biçimde hesap vereceği görünür olur.",
+      "differenceTr": "83:5 günün büyüklük vasfı; 83:6 o gün insanların Rab huzurunda duruşudur.",
+      "scopeTr": "Hesabın dayanağı olan kayıt sistemi 83:7’de açılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-sijjin-question",
+      "from": "s083-7-record-of-wicked-in-sijjin",
+      "to": "s083-8-what-is-sijjin",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Füccârın kitabının Siccîn’de bulunduğu haberi, Siccîn’in mahiyetini öne çıkaran soruyla tamamlanır.",
+      "contributionTr": "Siccîn kavramının alelade bir yer değil, ağırlığı tefekkür edilmesi gereken bir kayıt makamı olduğu sezdirilir.",
+      "differenceTr": "83:7 hükmün bildirilmesi; 83:8 kavramın azametini vurgulayan sorudur.",
+      "scopeTr": "Sorunun açıklaması 83:9’da gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-sijjin-explained-inscribed",
+      "from": "s083-8-what-is-sijjin",
+      "to": "s083-9-inscribed-record-sijjin",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Siccîn’in ne olduğu sorusu, onun silinmez biçimde yazılmış bir kitap olduğu beyanıyla açıklanır.",
+      "contributionTr": "Füccârın amellerinin değiştirilemez, kesin bir kayıt altında tutulduğu anlaşılır.",
+      "differenceTr": "83:8 tazim sorusu; 83:9 yazılmış kesin kayıt açıklamasıdır.",
+      "scopeTr": "Siccîn’in mekân/kayıt yorumları tefsir geleneğine açık tutulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-woe-specified-deny-judgment",
+      "from": "s083-10-woe-to-deniers",
+      "to": "s083-11-deny-day-of-judgment",
+      "type": "specified_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "O gün yalanlayanlara yöneltilen azap uyarısı, onların özellikle din gününü yalanlayanlar olduğu belirtilerek somutlaştırılır.",
+      "contributionTr": "Kınamanın odak noktasının hesap ve karşılık gününü inkâr etmek olduğu netleşir.",
+      "differenceTr": "83:10 genel yalanlayıcılar için azap uyarısı; 83:11 yalanlamanın konusunun din günü olmasıdır.",
+      "scopeTr": "Yalanlamanın ahlâkî kökeni 83:12–14’te açılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-deny-explained-transgressor",
+      "from": "s083-11-deny-day-of-judgment",
+      "to": "s083-12-only-sinful-transgressor-denies",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Din gününü yalanlama tutumu, bunu ancak haddi aşan günahkârların yaptığı tespitiyle açıklanır.",
+      "contributionTr": "Hesap gününü inkârın ahlâkî sınır tanımazlıkla iç içe olduğu görülür.",
+      "differenceTr": "83:11 din gününü yalanlama eylemi; 83:12 bu eylemi işleyenlerin taşkın ve günahkâr niteliğidir.",
+      "scopeTr": "Bu niteliğin vahiy karşısındaki tezahürü 83:13’tedir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-transgressor-illustrated-tales",
+      "from": "s083-12-only-sinful-transgressor-denies",
+      "to": "s083-13-tales-of-ancients",
+      "type": "illustrated_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Haddi aşan günahkârın yalanlayıcı tutumu, ayetler okunduğunda bunları «öncekilerin masalları» diye geçiştirmesiyle somutlaşır.",
+      "contributionTr": "İnkârın delille tartışma değil, vahyi küçümseyici bir klişeyle reddetme biçiminde işlediği görülür.",
+      "differenceTr": "83:12 taşkın günahkâr nitelemesi; 83:13 ayetler karşısındaki somut sözlü tepkisidir.",
+      "scopeTr": "Bu tepkinin kalbî sebebi 83:14’te teşhis edilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-tales-explained-rust",
+      "from": "s083-13-tales-of-ancients",
+      "to": "s083-14-rust-on-hearts",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Ayetleri masal sayma tavrı, işledikleri günahların kalplerini paslandırıp kaplamasıyla açıklanır.",
+      "contributionTr": "Vahyi reddetmenin kaynağının metindeki belirsizlik değil, sürekli günahın kalpte oluşturduğu örtü olduğu anlaşılır.",
+      "differenceTr": "83:13 inkârcının dışa vurduğu iddia; 83:14 bu iddianın içsel ve ahlâkî sebebidir.",
+      "scopeTr": "Kalp paslanmasının ahiretteki karşılığı 83:15–17’de gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-rust-to-veiled",
+      "from": "s083-14-rust-on-hearts",
+      "to": "s083-15-veiled-from-lord",
+      "type": "cause_to_consequence",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Kazandıkları günahların kalplerini örtmesi, hesap gününde Rablerinden perdelenip mahrum kalmalarıyla sonuçlanır.",
+      "contributionTr": "Dünyada kalbi hakikate kapatmanın, ahirette ilâhî yakınlıktan perdelenme şeklinde karşılık bulduğu görülür.",
+      "differenceTr": "83:14 dünyada günahla kalbin paslanması; 83:15 ahirette Rabden perdelenme cezasıdır.",
+      "scopeTr": "Bu manevî mahrumiyeti 83:16’daki ateş azabı izler.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-veiled-complemented-hell",
+      "from": "s083-15-veiled-from-lord",
+      "to": "s083-16-burn-in-hellfire",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Rablerinden perdelenme cezası, ardından yakıcı cehennem ateşine girecekleri bildirimiyle tamamlanır.",
+      "contributionTr": "Azabın hem ilâhî rahmetten uzak kalma hem de fiilî ateş boyutu birlikte ortaya konur.",
+      "differenceTr": "83:15 Rabden perdelenme mahrumiyeti; 83:16 cahîm ateşine giriştir.",
+      "scopeTr": "Kınayıcı yüzleştirme 83:17’de eklenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-hell-complemented-reproach",
+      "from": "s083-16-burn-in-hellfire",
+      "to": "s083-17-told-this-you-denied",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Cehenneme giriş, «İşte yalanlayıp durduğunuz budur!» hitabıyla tamamlanır.",
+      "contributionTr": "Azabın, dünyadaki inkârla doğrudan yüzleştirilen bir hakikat tecrübesi olduğu görülür.",
+      "differenceTr": "83:16 ateşe giriş; 83:17 geçmiş inkârı hatırlatan kınama sözüdür.",
+      "scopeTr": "Böylece füccâr bölümü kapanır ve 83:18’de ebrâr karşıtlığı başlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-sijjin-contrasted-illiyyin",
+      "from": "s083-7-record-of-wicked-in-sijjin",
+      "to": "s083-18-record-of-righteous-in-illiyyin",
+      "type": "contrasted_with",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Füccârın amel kitabının Siccîn’de bulunması ile ebrârın kitabının yüce İlliyyîn’de bulunması simetrik karşıtlık kurar.",
+      "contributionTr": "İki zümrenin amel kayıtlarının konum ve değer bakımından taban tabana zıt olduğu belirginleşir.",
+      "differenceTr": "83:7 füccâr ve aşağılık/dar kayıt Siccîn; 83:18 ebrâr ve yüce kayıt İlliyyîn’dir.",
+      "scopeTr": "İlliyyîn’in ayrıntısı 83:19–21’de verilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-illiyyin-question",
+      "from": "s083-18-record-of-righteous-in-illiyyin",
+      "to": "s083-19-what-is-illiyyun",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Ebrârın kitabının İlliyyîn’de olduğu haberi, onun yüceliğini öne çıkaran tazim sorusuyla tamamlanır.",
+      "contributionTr": "83:8’deki Siccîn sorusuna paralel üslupla İlliyyûn’un şerefi vurgulanır.",
+      "differenceTr": "83:18 kayıt konumunun bildirilmesi; 83:19 bu makamın yüceliğini soran ifadedir.",
+      "scopeTr": "Açıklama 83:20–21’de gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-illiyyun-explained-inscribed",
+      "from": "s083-19-what-is-illiyyun",
+      "to": "s083-20-inscribed-record-illiyyun",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "İlliyyûn sorusu, onun silinmez biçimde yazılmış bir kitap olduğu beyanıyla açıklanır.",
+      "contributionTr": "İyilerin amellerinin de eksiksiz ve kalıcı bir kayıtta muhafaza edildiği görülür.",
+      "differenceTr": "83:19 tazim sorusu; 83:20 yazılı kesin kayıt açıklamasıdır.",
+      "scopeTr": "Kaydın şerefli tanıkları 83:21’de zikredilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-inscribed-complemented-witnessed",
+      "from": "s083-20-inscribed-record-illiyyun",
+      "to": "s083-21-witnessed-by-brought-near",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Ebrârın yazılı kitabına Allah’a yakınlaştırılmış olanların (mukarrebûn) tanıklık ettiği bilgisi eklenir.",
+      "contributionTr": "Siccîn kaydından farklı olarak İlliyyûn kaydının yüce bir tanıklık ve şerefle anıldığı görülür.",
+      "differenceTr": "83:20 kitabın yazılı kesinliği; 83:21 ona mukarrebûnun şahitlik etmesidir.",
+      "scopeTr": "Ardından 83:22’de ebrârın nimet hâli başlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-bliss-specified-couches",
+      "from": "s083-22-righteous-in-bliss",
+      "to": "s083-23-on-couches-gazing",
+      "type": "specified_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Ebrârın nimet içinde oluşu, koltuklar/tahtlar üzerinden huzurla seyretmeleri sahnesiyle somutlaştırılır.",
+      "contributionTr": "Cennet nimetinin huzur, güven ve temaşa boyutu görünür hâle gelir.",
+      "differenceTr": "83:22 genel nimet müjdesi; 83:23 tahtlar üzerindeki seyir hâlidir.",
+      "scopeTr": "Tasvir 83:24–28’de yüz parlaklığı ve ikramla sürer.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-couches-complemented-radiance",
+      "from": "s083-23-on-couches-gazing",
+      "to": "s083-24-radiance-of-bliss",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Tahtlar üzerindeki huzurlu seyir, yüzlerde hemen seçilen nimet parıltısı tasviriyle tamamlanır.",
+      "contributionTr": "İyilerin mutluluğunun dışarıdan açıkça okunan bir aydınlığa dönüştüğü görülür.",
+      "differenceTr": "83:23 oturma ve temaşa hâli; 83:24 yüzlerdeki nimet parıltısıdır.",
+      "scopeTr": "İkram ayrıntısı 83:25’te gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-bliss-specified-nectar",
+      "from": "s083-22-righteous-in-bliss",
+      "to": "s083-25-sealed-pure-nectar",
+      "type": "specified_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Ebrârın nimet hâli, kendilerine mühürlü halis içecek (rahîk) ikram edilmesiyle somutlaştırılır.",
+      "contributionTr": "Cennet ikramının katışıksız, korunmuş ve özel bir ikram olduğu vurgulanır.",
+      "differenceTr": "83:22 genel nimet durumu; 83:25 mühürlü halis içecek ikramıdır.",
+      "scopeTr": "İçeceğin niteliği 83:26–28’de tamamlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-nectar-specified-musk-compete",
+      "from": "s083-25-sealed-pure-nectar",
+      "to": "s083-26-seal-of-musk-compete",
+      "type": "specified_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Mühürlü içeceğin niteliği, sonunun/mührünün misk olmasıyla açılır ve yarışanlar asıl buna yönlendirilir.",
+      "contributionTr": "Cennet tasvirinin salt betimleme değil, dünyada hayırda yarışmaya çağıran ahlâkî bir teşvik olduğu anlaşılır.",
+      "differenceTr": "83:25 içeceğin ikramı; 83:26 misk mührü ve hayırda yarışma çağrısıdır.",
+      "scopeTr": "İçeceğin kaynağı 83:27–28’de belirtilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-nectar-complemented-tasnim",
+      "from": "s083-25-sealed-pure-nectar",
+      "to": "s083-27-mixture-of-tasnim",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Mühürlü halis içecek ikramı, karışımının yüce Tesnîm kaynağından olduğu bilgisiyle tamamlanır.",
+      "contributionTr": "İkramın kaynağının sıradan değil, cennetin en yüce pınarıyla bağlantılı olduğu görülür.",
+      "differenceTr": "83:25 mühürlü içeceğin kendisi; 83:27 onun Tesnîm karışımıdır.",
+      "scopeTr": "Tesnîm’in tanımı 83:28’de verilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-tasnim-explained-spring",
+      "from": "s083-27-mixture-of-tasnim",
+      "to": "s083-28-spring-for-brought-near",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Tesnîm kavramı, Allah’a yakınlaştırılmış olanların (mukarrebûn) doğrudan içtiği bir pınar olarak açıklanır.",
+      "contributionTr": "Cennette ebrâr ile mukarrebûn arasındaki yüksek derece farkı somut bir ikram örneğiyle görünür olur.",
+      "differenceTr": "83:27 Tesnîm’den karışım; 83:28 mukarrebûnun doğrudan içtiği pınar açıklamasıdır.",
+      "scopeTr": "Ardından 83:29’da dünyadaki alay sahnesine geçilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-laugh-specified-wink",
+      "from": "s083-29-criminals-laughed-at-believers",
+      "to": "s083-30-winked-when-passing",
+      "type": "specified_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Mücrimlerin müminlere gülüp alay etmesi, yanlarından geçerken kaş-göz işareti yapmalarıyla somutlaştırılır.",
+      "contributionTr": "İnananlara yönelen sosyal baskı ve küçümsemenin gündelik jestlere kadar indiği görülür.",
+      "differenceTr": "83:29 genel alay ve gülme; 83:30 yanlarından geçerken kaş-göz işareti yapmaktır.",
+      "scopeTr": "Alay tablosu 83:31–32’de devam eder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-wink-complemented-return-jest",
+      "from": "s083-30-winked-when-passing",
+      "to": "s083-31-returned-to-kin-jesting",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Sokaktaki kaş-göz alayı, kendi çevrelerine keyiflenerek dönmeleri sahnesiyle tamamlanır.",
+      "contributionTr": "Alaycılığın kendi iç çevrelerinde övünç ve eğlenceye dönüştürüldüğü görülür.",
+      "differenceTr": "83:30 müminlerle karşılaşma anındaki işaret; 83:31 kendi ailelerine böbürlenerek dönüştür.",
+      "scopeTr": "Sözlü damgalama 83:32’de eklenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-return-complemented-astray",
+      "from": "s083-31-returned-to-kin-jesting",
+      "to": "s083-32-called-believers-astray",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Mücrimlerin alaycı böbürlenmesi, müminleri gördüklerinde onları «sapkınlar» diye damgalamalarıyla tamamlanır.",
+      "contributionTr": "Alayın yalnız duygusal küçümseme değil, hakikati ters çeviren bir yaftalama içerdiği ortaya çıkar.",
+      "differenceTr": "83:31 kendi çevrelerinde keyiflenme; 83:32 müminleri açıkça sapkın ilan etmedir.",
+      "scopeTr": "Bu damgalamanın yetkisizliği 83:33’te reddedilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-astray-contrasted-not-guardians",
+      "from": "s083-32-called-believers-astray",
+      "to": "s083-33-not-sent-as-guardians",
+      "type": "contrasted_with",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Mücrimlerin müminleri sapkınlıkla yargılamasına karşılık, onların müminler üzerine gözetleyici gönderilmedikleri bildirilir.",
+      "contributionTr": "İnkârcıların hidayet ölçütü belirleme ve müminleri denetleme yetkisinin bulunmadığı kesinleşir.",
+      "differenceTr": "83:32 inkârcıların sapkınlık yaftası; 83:33 onların gözetleyici yetkilerinin bulunmamasıdır.",
+      "scopeTr": "Rollerin ahirette tersine dönüşü 83:34’te gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-worldly-laugh-contrasted-hereafter",
+      "from": "s083-29-criminals-laughed-at-believers",
+      "to": "s083-34-believers-laugh-at-disbelievers",
+      "type": "contrasted_with",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Dünyada mücrimlerin müminlere gülmesi ile ahirette müminlerin kâfirlere gülmesi tam bir karşılık zıtlığı oluşturur.",
+      "contributionTr": "Dünyadaki geçici sosyal üstünlük ve alayın ahiret adaletinde tersine döneceği netleşir.",
+      "differenceTr": "83:29 dünyada mücrimlerin alayı; 83:34 ahirette müminlerin hak yerini bulmuş hâldeki gülüşüdür.",
+      "scopeTr": "Ahiret sahnesi 83:35–36 ile kapanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-laugh-hereafter-couches",
+      "from": "s083-34-believers-laugh-at-disbelievers",
+      "to": "s083-35-on-couches-observing",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Müminlerin ahirette kâfirlere gülmesi, koltuklar üzerinden huzurla seyretmeleri tasviriyle tamamlanır.",
+      "contributionTr": "Müminlerin üstünlüğünün izzet, emniyet ve yüksek makam içinde gerçekleştiği görülür.",
+      "differenceTr": "83:34 gülme mukabelesi; 83:35 tahtlar üzerindeki seyir konumudur.",
+      "scopeTr": "Sûrenin nihai muhasebesi 83:36’da verilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-observing-explained-repaid",
+      "from": "s083-35-on-couches-observing",
+      "to": "s083-36-disbelievers-repaid-deeds",
+      "type": "explained_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Müminlerin tahtlardan seyrettikleri tablo, kâfirlerin yaptıklarının karşılığını tam alıp almadıklarını soran kapanışla anlam kazanır.",
+      "contributionTr": "Ahiretteki karşılığın keyfî değil, dünyadaki hile ve alayların adil karşılığı olduğu pekişir.",
+      "differenceTr": "83:35 müminlerin seyir hâli; 83:36 kâfirlerin amellerinin karşılığını tam bulması hükmüdür.",
+      "scopeTr": "Sûre başındaki ölçü-tartı adaletsizliği (83:1–3) tam karşılık fikriyle dengelenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-sky-obeys",
+      "from": "s084-1-sky-rent-asunder",
+      "to": "s084-2-sky-listens-obeys",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Gökyüzünün yarılması sahnesi, onun Rabbine kulak verip hak üzere boyun eğmesiyle tamamlanır.",
+      "contributionTr": "Kıyametteki gök yarılmasının başıboş bir dağılma değil, Rabbin emrine mutlak itaat olduğu görülür.",
+      "differenceTr": "84:1 göğün yarılması olgusu; 84:2 bu olayın Rabbe itaat ve hak oluşu yönüdür.",
+      "scopeTr": "Aynı itaat kalıbı 84:3–5’te yeryüzü için yinelenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-earth-stretched-casts",
+      "from": "s084-3-earth-stretched",
+      "to": "s099h-84-4-earth-casts-out",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Yeryüzünün uzatılıp düzlenmesi, içindekileri dışarı atıp boşalmasıyla tamamlanır.",
+      "contributionTr": "Yeryüzünün hem yüzeyinin düzlenmesi hem de bağrındaki ölüleri dışarı çıkarması birlikte mahşer hazırlığını kurar.",
+      "differenceTr": "84:3 yeryüzünün düzlenip genişlemesi; 84:4 içindekileri dışarı atıp boşalmasıdır.",
+      "scopeTr": "Mevcut s099h-84-4-earth-casts-out kanonik önermesi paylaşılan aile üzerinden bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-earth-casts-obeys",
+      "from": "s099h-84-4-earth-casts-out",
+      "to": "s084-5-earth-listens-obeys",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Yeryüzünün içindekileri dışarı atıp boşalması, onun da Rabbine kulak verip hak üzere boyun eğmesiyle tamamlanır.",
+      "contributionTr": "Gök gibi yerin de emre amade olduğu gösterilerek insanın 84:21’deki itaatsizliğine zemin hazırlanır.",
+      "differenceTr": "84:4 yerin içindekileri boşaltması; 84:5 bunun Rabbe itaat bilinciyle gerçekleşmesidir.",
+      "scopeTr": "84:2 ile 84:5 kozmik itaat simetrisi kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-toil-specified-right",
+      "from": "s084-6-man-toiling-to-lord",
+      "to": "s084-7-book-in-right-hand",
+      "type": "specified_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "İnsanın Rabbine doğru çabalayıp O’na kavuşacağı genel ilkesi, amel defterini sağından alanların durumu ile ilk yönde ayrıntılandırılır.",
+      "contributionTr": "Rabbe kavuşmanın herkeste aynı sonucu doğurmadığı, salih çabanın sağdan verilen kitapla taçlandığı görülür.",
+      "differenceTr": "84:6 bütün insanlar için genel çaba ve kavuşma; 84:7 kurtuluşa eren ilk bölüğün defter alışıdır.",
+      "scopeTr": "Karşıt bölük 84:10’da gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-right-book-easy-reckoning",
+      "from": "s084-7-book-in-right-hand",
+      "to": "s084-8-easy-reckoning",
+      "type": "cause_to_consequence",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Amel defterinin sağ elden verilmesi, kişinin kolay bir hesapla hesaba çekilmesiyle sonuçlanır.",
+      "contributionTr": "Sağdan kitap almanın pratik karşılığının çetin sorgu değil, merhametli ve kolay bir muhasebe olduğu anlaşılır.",
+      "differenceTr": "84:7 kitabın sağdan verilişi şartı; 84:8 kolay hesap sonucudur.",
+      "scopeTr": "İkinci sonuç 84:9’daki sevinçli dönüştür.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-easy-reckoning-joyful-return",
+      "from": "s084-8-easy-reckoning",
+      "to": "s084-9-return-to-family-joyful",
+      "type": "cause_to_consequence",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Kolay bir hesaptan geçmek, kişinin cennetteki ailesine sevinç içinde dönmesiyle sonuçlanır.",
+      "contributionTr": "Hesabın kolaylığı ile ebedî sevinç ve kavuşma arasındaki doğrudan bağ kurulur.",
+      "differenceTr": "84:8 kolay hesap süreci; 84:9 ailesine sevinçle dönüş hâlidir.",
+      "scopeTr": "84:13’teki geçici dünyevî sevinçle karşıtlık taşır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-right-contrasted-back",
+      "from": "s084-7-book-in-right-hand",
+      "to": "s084-10-book-behind-back",
+      "type": "contrasted_with",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Amel defterini sağından alanlar ile sırtının arkasından alanlar iki zıt akıbet bölüğü olarak karşılaştırılır.",
+      "contributionTr": "İnsan çabasının (84:6) ahirette iki keskin uçta sonuçlandığı belirginleşir.",
+      "differenceTr": "84:7 onur ve kurtuluş işareti olarak sağdan kitap alma; 84:10 zillet ve utanç işareti olarak arkadan kitap almadır.",
+      "scopeTr": "Arkadan kitap almanın sonuçları 84:11–12’dedir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-back-book-destruction",
+      "from": "s084-10-book-behind-back",
+      "to": "s084-11-call-for-destruction",
+      "type": "cause_to_consequence",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Amel defterinin sırtının arkasından verilmesi, kişinin çaresizlikle yok olmayı çağırmasıyla sonuçlanır.",
+      "contributionTr": "Kötü akıbetin daha hesap anında derin bir yıkım ve pişmanlık doğurduğu görülür.",
+      "differenceTr": "84:10 kitabın arkadan verilişi; 84:11 yok oluş (sübûr) feryadıdır.",
+      "scopeTr": "Fiilî ateş cezası 84:12’de eklenir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-destruction-complemented-blaze",
+      "from": "s084-11-call-for-destruction",
+      "to": "s084-12-burn-in-blaze",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Yok oluş feryadı, kişinin alevli cehennem ateşine (sa‘îr) girmesiyle tamamlanır.",
+      "contributionTr": "Ölüm veya yok oluş temennisinin azaptan kurtuluş sağlamayacağı görünür olur.",
+      "differenceTr": "84:11 çaresiz feryat; 84:12 alevli ateşe fiilî giriştir.",
+      "scopeTr": "Bu akıbetin dünyadaki sebepleri 84:13–14’tedir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-blaze-supported-heedless-joy",
+      "from": "s084-12-burn-in-blaze",
+      "to": "s084-13-was-joyful-among-family",
+      "type": "supported_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Kişinin alevli ateşe girmesi, dünyada ailesi içinde âhiret kaygısından uzak şımarık bir sevinçle yaşamasıyla gerekçelendirilir.",
+      "contributionTr": "Dünyadaki sorumsuz gaflet sevincinin ahiretteki 84:9 sevincinden kökten farklı olduğu görülür.",
+      "differenceTr": "84:12 ahiret azabı; 84:13 bu azaba götüren dünyevî gaflet hâlidir.",
+      "scopeTr": "Bu gafletin temel inanç sebebi 84:14’te açıklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-heedless-joy-explained-no-return",
+      "from": "s084-13-was-joyful-among-family",
+      "to": "s084-14-thought-never-return",
+      "type": "explained_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Dünyadaki gaflet dolu şımarıklık, kişinin Rabbine asla dönmeyeceğini sanmasıyla açıklanır.",
+      "contributionTr": "Hesap ve dönüş inancının yokluğunun, insanı sorumsuz bir dünya konforuna sürüklediği anlaşılır.",
+      "differenceTr": "84:13 dış davranış olarak gaflet sevinci; 84:14 bunun zihnî kökeni olan dönüşü inkâr zannıdır.",
+      "scopeTr": "Bu zan 84:15’te kesinlikle reddedilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-no-return-contrasted-seeing",
+      "from": "s084-14-thought-never-return",
+      "to": "s084-15-lord-ever-seeing",
+      "type": "contrasted_with",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Kişinin Rabbine dönmeyeceği zannına karşılık, Rabbinin onu her hâliyle hakkıyla görmekte olduğu ve elbette döneceği bildirilir.",
+      "contributionTr": "İnkârcının kendi kuruntusunun ilâhî ilim ve gözetim gerçeğini değiştiremeyeceği vurgulanır.",
+      "differenceTr": "84:14 kulun bâtıl zannı; 84:15 Rabbin kesintisiz gözetimi ve kesin dönüş gerçeğidir.",
+      "scopeTr": "Ardından 84:16–19’da kevnî dönüşüm yemini başlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-twilight-night",
+      "from": "s084-16-oath-twilight",
+      "to": "s084-17-oath-night-envelops",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Akşam kızıllığı (şafak) üzerine edilen yemin, geceye ve gecenin bürüdüklerine edilen yeminle tamamlanır.",
+      "contributionTr": "Günün kademeli kararması üzerinden zamanın durmayan akışı öne çıkarılır.",
+      "differenceTr": "84:16 güneş sonrası akşam kızıllığı; 84:17 gecenin çöküp varlıkları bürümesidir.",
+      "scopeTr": "Üçüncü halka 84:18’deki dolunaydır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-night-moon",
+      "from": "s084-17-oath-night-envelops",
+      "to": "s084-18-oath-full-moon",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Geceye edilen yemine, bütünlenip dolunay hâline gelen aya edilen yemin eklenir.",
+      "contributionTr": "Ayın evreler hâlinde dolunaya ulaşması, 84:19’daki merhaleden merhaleye geçişin göksel işareti olur.",
+      "differenceTr": "84:17 gecenin bürümesi; 84:18 ayın dolunay evresine ulaşmasıdır.",
+      "scopeTr": "Yeminlerin cevabı 84:19’dadır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-stages-supported-moon",
+      "from": "s084-19-ride-stage-after-stage",
+      "to": "s084-18-oath-full-moon",
+      "type": "supported_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "İnsanların mutlaka hâlden hâle geçeceği yeminli hükmü, ayın evreler hâlinde dolunaya ulaşması (ve 84:16–17’deki zaman dönüşümleri) ile desteklenir.",
+      "contributionTr": "Kevnî düzendeki kademeli dönüşüm ile insanın dünya-ölüm-ahiret merhaleleri arasında anlamlı bir işaret ilişkisi kurulur.",
+      "differenceTr": "84:19 insanın geçeceği hâller; 84:18 bu gerçeğe tanık kılınan kevnî evre dönüşümüdür.",
+      "scopeTr": "Yemin dizisinin tamamı (84:16–18) 84:19’u pekiştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-no-believe-no-prostrate",
+      "from": "s084-20-why-do-they-not-believe",
+      "to": "s084-21-do-not-prostrate-at-quran",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "İnkârcıların neden iman etmedikleri sorusu, Kur’an okunduğunda secde etmemeleri kınamasıyla tamamlanır.",
+      "contributionTr": "İmansızlığın kalbî reddin yanında vahye fiilî boyun eğişten kaçınma şeklinde de tezahür ettiği görülür.",
+      "differenceTr": "84:20 iman etmeme sorusu; 84:21 Kur’an tilaveti karşısında secde etmeme tutumudur.",
+      "scopeTr": "84:2 ve 84:5’teki gök-yer itaatiyle keskin bir karşıtlık doğurur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-sky-obeys-contrasted-no-prostrate",
+      "from": "s084-2-sky-listens-obeys",
+      "to": "s084-21-do-not-prostrate-at-quran",
+      "type": "contrasted_with",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Gökyüzünün Rabbine kulak verip hak üzere boyun eğmesi ile inkârcıların Kur’an okunduğunda secde etmemesi keskin karşıtlık oluşturur.",
+      "contributionTr": "Büyük kozmik varlıkların itaati karşısında insanın vahye kibirle sırt çevirişinin çelişkisi görünür olur.",
+      "differenceTr": "84:2 göğün Rabbine itaati; 84:21 inkârcının Kur’an karşısında secdeden kaçınmasıdır.",
+      "scopeTr": "Aynı karşıtlık 84:5’teki yerin itaati için de geçerlidir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-no-believe-explained-deny",
+      "from": "s084-20-why-do-they-not-believe",
+      "to": "s084-22-disbelievers-deny",
+      "type": "explained_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "Neden iman etmedikleri sorusu, inkâr edenlerin bilinçli biçimde yalanlamayı sürdürdükleri tespitiyle açıklanır.",
+      "contributionTr": "İman etmemenin delil eksikliğinden değil, yalanlamada ısrardan kaynaklandığı belirginleşir.",
+      "differenceTr": "84:20 iman etmeme sorusu; 84:22 inkârcıların yalanlama fiilidir.",
+      "scopeTr": "İçteki gizli tutumlar 84:23’te anılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-deny-complemented-allah-knows",
+      "from": "s084-22-disbelievers-deny",
+      "to": "s084-23-allah-knows-what-they-hide",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "İnkârcıların açık yalanlaması, Allah’ın onların içlerinde gizleyip biriktirdiklerini en iyi bildiği uyarısıyla tamamlanır.",
+      "contributionTr": "Sadece dışa vurulan inkârın değil, kalpte saklanan kibir ve niyetlerin de hesap kapsamında olduğu görülür.",
+      "differenceTr": "84:22 zahirî yalanlama; 84:23 kalpte saklananların ilâhî ilimle bilinmesidir.",
+      "scopeTr": "Azap uyarısı 84:24’te gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-deny-to-punishment",
+      "from": "s084-22-disbelievers-deny",
+      "to": "s084-24-announce-painful-punishment",
+      "type": "cause_to_consequence",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "İnkârcıların hakikati yalanlamada direnmesi, elçiye onlara acı bir azabı haber verme emriyle sonuçlanır.",
+      "contributionTr": "Bilinçli yalanlamanın nihai karşılığının kaçınılmaz acı azap olduğu netleşir.",
+      "differenceTr": "84:22 yalanlama fiili; 84:24 acı azap uyarısı emridir.",
+      "scopeTr": "Hüküm 84:25’teki iman ve salih amel istisnasıyla kayıtlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-punishment-conditioned-exception",
+      "from": "s084-24-announce-painful-punishment",
+      "to": "s095h-84-25-unending-reward",
+      "type": "conditioned_by",
+      "familyId": "s095-097-creation-revelation-kadr",
+      "bridgeTr": "Acı azap uyarısı, iman edip salih amel işleyenlerin bundan istisna edilip kesintisiz mükâfata kavuşacakları kaydıyla sınırlandırılır.",
+      "contributionTr": "Sûrenin sonundaki azap tehdidinin kapıyı bütünüyle kapatmadığı, iman ve salih amelle kesintisiz ecir yolunun açık olduğu görülür.",
+      "differenceTr": "84:24 inkârcılar için acı azap uyarısı; 84:25 iman edip salih amel işleyenler için istisna ve kesintisiz ecirdir.",
+      "scopeTr": "Mevcut s095h-84-25-unending-reward kanonik önermesi paylaşılan aile üzerinden bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-1-84-1-sky",
+      "from": "s082-1-sky-split-asunder",
+      "to": "s084-1-sky-rent-asunder",
+      "type": "complemented_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "İnfitâr 82:1’deki gökyüzünün yarılması (infitâr) şartı, İnşikāk 84:1’deki göğün yarılıp Rabbine boyun eğmesi (inşikâk) açılışıyla birlikte okunur.",
+      "contributionTr": "İki sûrenin kıyamet açılışındaki ortak gök yarılması imgesinin, 82’de amel bilgisine ve 84’te Rabbe itaat ile defter taksimine açıldığı görülür.",
+      "differenceTr": "82:1 infitâr kökünden yarılma ve ardından 82:5’te nefis bilgisi; 84:1 inşikâk kökünden yarılma ve 84:2’de Rabbe itaat vurgusudur.",
+      "scopeTr": "İki sûrenin kendi iç şart-cevap yapıları korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-6-84-6-man",
+      "from": "s100h-82-6-man-deceived",
+      "to": "s084-6-man-toiling-to-lord",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "İnfitâr 82:6’da insana yöneltilen «Kerîm Rabbine karşı seni ne aldattı?» hitabı, İnşikāk 84:6’daki «Sen Rabbine doğru çabalayıp O’na kavuşacaksın» hitabıyla tamamlanır.",
+      "contributionTr": "Kur’an’ın insana doğrudan hitap eden bu iki ayeti, aldanış uyarısı ile Rabbine doğru yürüyen sorumluluk bilincini birleştirir.",
+      "differenceTr": "82:6 geçmiş yaratılış nimetine karşı aldanışı sorgular; 84:6 hayatın tamamını Rabbe kavuşmaya doğru bir çaba olarak tanımlar.",
+      "scopeTr": "Mevcut s100h-82-6-man-deceived önermesi paylaşılan s099-102-reckoning-scales ailesiyle bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-9-83-11-deny-din",
+      "from": "s107h-82-9-deny-din",
+      "to": "s083-11-deny-day-of-judgment",
+      "type": "complemented_by",
+      "familyId": "eth-solidarity",
+      "bridgeTr": "İnfitâr 82:9’daki dini (hesabı) yalanlama tespiti, Mutaffifîn 83:11’deki din gününü yalanlayanların kınanmasıyla birlikte okunur.",
+      "contributionTr": "İki sûrede de ahlâkî savrulmanın ve aldanışın ortak kökünün hesap gününü yalanlamak olduğu görülür.",
+      "differenceTr": "82:9 muhataplara doğrudan «siz dini yalanlıyorsunuz» hitabı; 83:11 din gününü yalanlayanların taşkın günahkâr niteliğinin tasviridir.",
+      "scopeTr": "Mevcut s107h-82-9-deny-din önermesi ortak eth-solidarity ailesiyle bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-10-83-33-guardians",
+      "from": "s082-10-guardian-angels",
+      "to": "s083-33-not-sent-as-guardians",
+      "type": "contrasted_with",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "İnfitâr 82:10’da insanların üzerinde görevli gerçek gözetleyicilerin (kirâmen kâtibîn) bulunması ile Mutaffifîn 83:33’te inkârcıların müminler üzerine gözetleyici gönderilmemiş olması karşıtlık kurar.",
+      "contributionTr": "Meşru ilâhî gözetim ile inkârcıların yetkisiz yargılayıcılığı arasındaki kesin sınır ortaya çıkar.",
+      "differenceTr": "82:10 Allah’ın görevlendirdiği şerefli yazıcı gözetleyiciler; 83:33 müminleri sapkın diye damgalayan yetkisiz inkârcılardır.",
+      "scopeTr": "Aynı «hâfızîn» lafzı iki zıt yetki bağlamında okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-13-83-22-righteous",
+      "from": "s082-13-righteous-in-bliss",
+      "to": "s083-22-righteous-in-bliss",
+      "type": "reformulated_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "İnfitâr 82:13’te özetle bildirilen «ebrârın nimet içinde oluşu» hükmü, Mutaffifîn 83:22’de aynı kesin beyanla yeniden ele alınır.",
+      "contributionTr": "82:13’te kısa bırakılan ebrâr müjdesinin 83:22–28’de koltuklar, yüz parlaklığı ve Tesnîm ikramıyla ayrıntılandığı görülür.",
+      "differenceTr": "82:13 füccârla kısa ikili karşıtlık içinde yer alır; 83:22 İlliyyûn kaydının hemen ardından geniş cennet tasvirini açar.",
+      "scopeTr": "İki sûrenin kendi bağlam bütünlükleri korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-14-83-7-wicked",
+      "from": "s082-14-wicked-in-hellfire",
+      "to": "s083-7-record-of-wicked-in-sijjin",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "İnfitâr 82:14’teki füccârın cehennem akıbeti, Mutaffifîn 83:7’deki füccârın amel kitabının Siccîn’de kayıtlı olmasıyla tamamlanır.",
+      "contributionTr": "Füccârın cehennem cezasının, silinmez biçimde kayıt altına alınmış Siccîn defterine dayandığı görülür.",
+      "differenceTr": "82:14 füccârın nihai azap mekânı (cahîm); 83:7 onların amel kaydının bulunduğu Siccîn’dir.",
+      "scopeTr": "İki ayet füccârın kayıt ve ceza aşamalarını birleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-5-89-24-sent-ahead",
+      "from": "s082-5-soul-knows-deeds",
+      "to": "s089-24-wish-sent-ahead",
+      "type": "illustrated_by",
+      "familyId": "s089-090-trial-steep-path",
+      "bridgeTr": "İnfitâr 82:5’te her nefsin önden gönderdiğini ve geride bıraktığını bileceği genel tespiti, Fecr 89:24’te «Keşke hayatım için önceden bir şeyler gönderseydim!» pişmanlığıyla somutlaşır.",
+      "contributionTr": "Kıyametteki amel bilgisinin, gaflet içinde yaşayan kişi için nasıl derin bir pişmanlık feryadına dönüştüğü görülür.",
+      "differenceTr": "82:5 bütün nefisler için genel bilgi tespiti; 89:24 ihmal eden insanın bizzat dile getirdiği pişmanlık sözüdür.",
+      "scopeTr": "82:5 hem iyiyi hem kötüyü kapsar; 89:24 pişmanlık örneğini sunar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-7-87-2-created-proportioned",
+      "from": "s082-7-created-proportioned",
+      "to": "s087-2-created-proportioned",
+      "type": "complemented_by",
+      "familyId": "s087-ala-glorification-reminder",
+      "bridgeTr": "İnfitâr 82:7’de insanın yaratılıp düzgün ve dengeli kılınması, A‘lâ 87:2’deki Rabbin her şeyi yaratıp düzgün biçim vermesi genel ilkesiyle tamamlanır.",
+      "contributionTr": "İnsan bedenindeki ölçü ve dengenin, tüm kâinattaki yaratma ve düzenleme yasasının özel bir tecellisi olduğu görülür.",
+      "differenceTr": "82:7 insanı aldanışa karşı uyarmak üzere insana özel yaratılış ve denge; 87:2 tesbih bağlamında tüm varlıklar için genel yaratma ve düzenlemedir.",
+      "scopeTr": "İki sûrenin hitap ve amaç farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s082h-r-82-19-16-111-self-account",
+      "from": "s082-19-no-soul-avails-another",
+      "to": "s016-111-defend",
+      "type": "complemented_by",
+      "familyId": "s016-d-covenant-guidance-restraint",
+      "bridgeTr": "İnfitâr 82:19’da hiçbir nefsin başkasına fayda sağlayamaması, Nahl 16:111’de her nefsin yalnız kendi adına savunma yaparak geleceği sahneyle tamamlanır.",
+      "contributionTr": "Hesap gününde şahsî sorumluluğun mutlaklığı ve herkesin kendi amelinin derdine düşeceği tablosu bütünleşir.",
+      "differenceTr": "82:19 başkasının yerine güç yetirememe (olumsuz); 16:111 herkesin yalnız kendi nefsini savunma çabasıdır.",
+      "scopeTr": "Kur’an’daki şefaat sınırları ayrı ayetlerle değerlendirilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-83-5-6-15-mighty-day",
+      "from": "s083-5-mighty-day",
+      "to": "s006-015-fear",
+      "type": "complemented_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Mutaffifîn 83:5’te ölçü hilekârlarına hatırlatılan «büyük gün», En‘âm 6:15’te peygamberin bile Rabbine isyan etmesi hâlinde korktuğunu bildirdiği «büyük günün azabı» ile birlikte okunur.",
+      "contributionTr": "«Büyük gün» uyarısının yalnızca ticarî hilekârları değil, Rabbe itaatsizlik ihtimaline karşı her kulun takvasını şekillendirdiği görülür.",
+      "differenceTr": "83:5 hilekârları dirilişle uyaran kısa hatırlatma; 6:15 elçinin kendi ağzından tevhid ve itaat korkusu beyanıdır.",
+      "scopeTr": "İki ayetin farklı muhatap ve sûre bağlamları korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-83-11-70-26-judgment-contrast",
+      "from": "s083-11-deny-day-of-judgment",
+      "to": "s001h-70-26-affirm-judgment",
+      "type": "contrasted_with",
+      "familyId": "s001-foundation",
+      "bridgeTr": "Mutaffifîn 83:11’deki din gününü yalanlayanlar ile Meâric 70:26’daki din gününü tasdik edenler doğrudan inanç karşıtlığı oluşturur.",
+      "contributionTr": "Din gününe karşı tutumun (yalanlama vs tasdik), insanın ahlâkî kişiliğini belirleyen temel ayrım çizgisi olduğu görülür.",
+      "differenceTr": "83:11 din gününü yalanlayıp azapla uyarılanlar; 70:26 din gününü tasdik edip övülen müminlerdir.",
+      "scopeTr": "Mevcut s001h-70-26-affirm-judgment önermesi paylaşılan s001-foundation ailesiyle bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-83-13-8-31-tales",
+      "from": "s083-13-tales-of-ancients",
+      "to": "s008-31-tales",
+      "type": "reformulated_by",
+      "familyId": "s008-b-accountability",
+      "bridgeTr": "Mutaffifîn 83:13’te ayetler okunduğunda bunları «öncekilerin masalları» sayan tepki, Enfâl 8:31’deki aynı nitelemeyle yeniden karşımıza çıkar.",
+      "contributionTr": "Vahyi eski masallar diye küçümsemenin tekil bir olay değil, inkârcıların tekrarlayan bir savunma kalıbı olduğu görülür.",
+      "differenceTr": "83:13 bunu taşkın günahkârın kalp paslanmasına bağlar; 8:31 inkârcıların «istesek benzerini söyleriz» iddiasıyla birlikte aktarır.",
+      "scopeTr": "İki sûrenin bağlam farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-83-14-2-10-hearts",
+      "from": "s083-14-rust-on-hearts",
+      "to": "s002a-010-disease",
+      "type": "complemented_by",
+      "familyId": "s002a-sincerity",
+      "bridgeTr": "Mutaffifîn 83:14’te kazanılan günahların kalpleri paslandırıp örtmesi, Bakara 2:10’daki kalplerde hastalık bulunması ve bunun artması olgusuyla birlikte okunur.",
+      "contributionTr": "Manevî körleşmenin dıştan bir zorlama değil, insanın kendi günah ve samimiyetsizliğiyle kalpte büyüyen bir süreç olduğu görülür.",
+      "differenceTr": "83:14 günahların kalbi örtmesi (reyn); 2:10 münafıkların kalplerindeki hastalığın artmasıdır.",
+      "scopeTr": "İki pasajın farklı grupları (mükezzibîn ve münafıklar) birbirine karıştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s083h-r-83-24-88-8-faces",
+      "from": "s083-24-radiance-of-bliss",
+      "to": "s088-8-faces-joyful",
+      "type": "complemented_by",
+      "familyId": "s088-ghashiya-reckoning-signs-reminder",
+      "bridgeTr": "Mutaffifîn 83:24’te iyilerin yüzlerinde tanınan nimet parıltısı, Gāşiye 88:8’deki nimet ve sevinç içindeki yüzler tasviriyle tamamlanır.",
+      "contributionTr": "Ahirette kurtuluşa erenlerin nimet hâlinin, Kur’an’da ortak biçimde yüzlerdeki parlaklık ve sevinçle betimlendiği görülür.",
+      "differenceTr": "83:24 nimetin yüzlerdeki parıltısının (nadretü’n-na‘îm) tanınması; 88:8 yüzlerin genel nimet ve sevinç hâlidir.",
+      "scopeTr": "İki pasajın kendi cennet tasviri dizileri korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-84-3-56-4-earth",
+      "from": "s084-3-earth-stretched",
+      "to": "s099h-56-4-earth-shaken",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "İnşikāk 84:3’te yeryüzünün uzatılıp düzlenmesi, Vâkıa 56:4’teki yerin şiddetle sarsılması kıyamet sahnesiyle birlikte okunur.",
+      "contributionTr": "Kıyamette yeryüzünün geçireceği dönüşümün hem şiddetli sarsıntı hem de düzlenip boşalma aşamalarıyla anlatıldığı görülür.",
+      "differenceTr": "84:3 yerin düzlenip genişletilmesi; 56:4 yerin şiddetli sarsıntıyla sarsılmasıdır.",
+      "scopeTr": "Mevcut s099h-56-4-earth-shaken önermesi paylaşılan aile üzerinden bağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-84-6-100-6-man",
+      "from": "s084-6-man-toiling-to-lord",
+      "to": "s100-6-man-ungrateful",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "İnşikāk 84:6’da insanın Rabbine doğru sürekli çabalayıp O’na kavuşacağı tespiti, Âdiyât 100:6’daki insanın Rabbine karşı nankörlüğü uyarısıyla birlikte okunur.",
+      "contributionTr": "Rabbe doğru yürüyen bu kaçınılmaz yolculukta insanın en büyük tehlikesinin nankörlük ve gaflet olduğu belirginleşir.",
+      "differenceTr": "84:6 insanın çaba ve kavuşma gerçeğine doğrudan hitap; 100:6 insanın nankörlük zaafını üçüncü şahısla tespit eder.",
+      "scopeTr": "İki sûrenin genel insan hitabı bütün bireyleri tek bir hükme indirgemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-84-7-17-71-right-book",
+      "from": "s084-7-book-in-right-hand",
+      "to": "s017-71-right-book",
+      "type": "complemented_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "İnşikāk 84:7’de amel defterini sağından alma durumu, İsrâ 17:71’de kitabı sağından verilenlerin kitaplarını okuyup hiç haksızlığa uğramamalarıyla tamamlanır.",
+      "contributionTr": "Sağdan kitap almanın hem kolay hesap (84:8) hem de eksiksiz adalet ve sevinçle okuma (17:71) anlamı taşıdığı görülür.",
+      "differenceTr": "84:7 kolay hesap ve aileye sevinçli dönüşe açılır; 17:71 kitabını okuma ve zerre kadar haksızlığa uğramama vurgusunu öne çıkarır.",
+      "scopeTr": "İki ayetin kendi hesap tasvirleri korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-84-12-87-12-fire",
+      "from": "s084-12-burn-in-blaze",
+      "to": "s087-12-great-fire",
+      "type": "complemented_by",
+      "familyId": "s087-ala-glorification-reminder",
+      "bridgeTr": "İnşikāk 84:12’de kitabı arkasından verilenin alevli ateşe (sa‘îr) girmesi, A‘lâ 87:12’de öğütten kaçınan bedbahtın en büyük ateşe girmesiyle birlikte okunur.",
+      "contributionTr": "Dönüşü inkâr ederek gafletle yaşamanın ve öğütten kaçınmanın aynı yakıcı ateş akıbetinde birleştiği görülür.",
+      "differenceTr": "84:12 kitabı arkadan alanın sa‘îr ateşine girmesi; 87:12 öğütten kaçınan eşkânın en büyük ateşe girmesidir.",
+      "scopeTr": "İki sûrenin tasvir ettiği gerekçeler kendi bağlamlarında tutulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-84-22-85-19-denial",
+      "from": "s084-22-disbelievers-deny",
+      "to": "s085-19-disbelievers-in-denial",
+      "type": "reformulated_by",
+      "familyId": "s085-buruj-persecution-sovereignty",
+      "bridgeTr": "İnşikāk 84:22’deki «Aksine inkâr edenler yalanlıyorlar» tespiti, hemen sonraki Bürûc 85:19’da «Aksine inkâr edenler bir yalanlama içindedirler» ifadesiyle yeniden vurgulanır.",
+      "contributionTr": "İki komşu sûrede de inkârın fiilî ve yerleşik bir yalanlama hâli olarak teşhis edildiği görülür.",
+      "differenceTr": "84:22 Kur’an okunduğunda secde etmeme bağlamında muzari fiille yalanlama; 85:19 geçmiş kavimlerin ibretleri ardından isim cümlesiyle yalanlama içinde bulunma hâlidir.",
+      "scopeTr": "İki sûrenin kendi uyarı bağlamları korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s084h-r-84-24-4-138-warning",
+      "from": "s084-24-announce-painful-punishment",
+      "to": "s004-138-warning",
+      "type": "complemented_by",
+      "familyId": "s004-faith-sincerity",
+      "bridgeTr": "İnşikāk 84:24’te açıkça yalanlayan inkârcılara acı azabı haber verme emri, Nisâ 4:138’de münafıklara aynı üslupla acı azabı bildirme emriyle birlikte okunur.",
+      "contributionTr": "«Acı azabı müjdele/haber ver» tahkir ve uyarı üslubunun hem açık inkârcılara hem de ikiyüzlü münafıklara yöneltildiği görülür.",
+      "differenceTr": "84:24 Kur’an’ı yalanlayan inkârcılara yöneliktir; 4:138 iman görüntüsü altında münafıklık yapanlara yöneliktir.",
+      "scopeTr": "İki grubun farklı ahkâm ve bağlamları birbirine karıştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "82:1",
+      "toVerse": "86:1",
+      "reasonTr": "«السَّمَاء» (smw) kelimesi 82:1’de kıyamette gökyüzünün yarılması şartında, 86:1’de ise gökyüzüne ve târıka edilen yemin bağlamında geçer; ortak gök lafzı tek başına anlam bağı oluşturmaz."
+    },
+    {
+      "fromVerse": "82:8",
+      "toVerse": "2:239",
+      "reasonTr": "«rkb» kökü 82:8’de insanın dilediği sûrette terkip edilip yaratılması (rakkebeke), 2:239’da ise korku hâlinde binek üzerinde (rukbânen) namaz kılma anlamındadır; kök ortaklığı anlam köprüsü kurmaz."
+    },
+    {
+      "fromVerse": "83:26",
+      "toVerse": "81:18",
+      "reasonTr": "«nfs» kökü 83:26’da cennet nimeti için hayırda yarışma (felyetenâfesi’l-mütenâfisûn), 81:18’de ise sabahın nefes alıp aydınlanması (izâ teneffese) anlamında kullanılır; yüzeysel kök benzerliği elenmiştir."
+    },
+    {
+      "fromVerse": "84:19",
+      "toVerse": "16:8",
+      "reasonTr": "«rkb» fiili 84:19’da insanın hâlden hâle ve merhaleden merhaleye geçmesi (leterkebunne tabakan an tabak) deyiminde, 16:8’de ise at, katır ve merkeplere binme (literkebûhâ) hakiki anlamında kullanılır; sözlük ortaklığı anlam bağı oluşturmaz."
+    }
+  ]
+}

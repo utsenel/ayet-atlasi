@@ -1,0 +1,4080 @@
+{
+  "metadata": {
+    "id": "surah-078-079-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s078-naba-creation-judgment",
+      "titleTr": "Nebe’: Büyük haber, yaratılış delilleri ve fasl günü karşılığı",
+      "questionTr": "Nebe’ sûresinde inkârcıların tartıştığı büyük haber, kevnî yaratılış delilleri ve âhiretteki iki zıt akıbet nasıl birbirine bağlanır?",
+      "summaryTr": "Nebe’ sûresindeki büyük haber tartışması, yer-gök ve hayat düzenine dair yaratılış delilleri, sûra üflenmesi, azgınların cezası, muttakîlerin kurtuluşu ve hesap uyarısı gerekçeli önerme bağlarıyla incelenir.",
+      "searchTermsTr": [
+        "nebe",
+        "büyük haber",
+        "yaratılış",
+        "fasl günü",
+        "cehennem",
+        "muttakiler",
+        "hesap"
+      ],
+      "mainVerseIds": [
+        "78:1",
+        "78:2",
+        "78:6",
+        "78:17",
+        "78:21",
+        "78:31",
+        "78:39",
+        "78:40"
+      ]
+    },
+    {
+      "id": "s079-naziat-resurrection-pharaoh-choice",
+      "titleTr": "Nâziât: Yeminler, Mûsâ-Firavun ibreti, yaratılış ve iki akıbet",
+      "questionTr": "Nâziât sûresinde diriliş itirazı, Firavun kıssası, gök-yer yaratılışı ve azgınlık-haşyet ayrımı nasıl bir bütün oluşturur?",
+      "summaryTr": "Nâziât sûresindeki kozmik-melekî yeminler, diriliş inkârına tek sayha cevabı, Mûsâ’nın Firavun’a daveti, gök ve yerin inşası, azgınlık ile nefsi hevâdan alıkoymanın zıt akıbetleri ve kıyamet saati bilgisi gerekçeli bağlarla incelenir.",
+      "searchTermsTr": [
+        "naziat",
+        "diriliş",
+        "firavun",
+        "musa",
+        "yaratılış",
+        "heva",
+        "kıyamet saati"
+      ],
+      "mainVerseIds": [
+        "79:1",
+        "79:6",
+        "79:13",
+        "79:17",
+        "79:27",
+        "79:34",
+        "79:40",
+        "79:44"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s078-1-what-they-ask",
+      "verseId": "78:1",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Müşriklerin birbirlerine hangi büyük meseleyi sorup tartıştıkları hayret ve kınama üslubuyla gündeme getirilir.",
+      "patternAr": "عَمَّ يَتَسَآءَلُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Birbirlerine soru yönelten inkârcılar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "question_each_other",
+        "labelTr": "Birbirlerine soru sorma"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:2",
+        "78:3"
+      ],
+      "scopeTr": "Soru edatı bilgi istemek için değil, inkârcıların tartışma konusunun büyüklüğünü vurgulamak içindir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-2-great-news",
+      "verseId": "78:2",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Sordukları konunun «büyük haber» (diriliş ve âhiret haberi) olduğu bildirilir.",
+      "patternAr": "عَنِ ٱلنَّبَإِ ٱلْعَظِيمِ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Tartışan muhataplar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "inquire_about_great_news",
+        "labelTr": "Büyük haber hakkında soru sorma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:1",
+        "78:3"
+      ],
+      "scopeTr": "«en-Nebe’i’l-azîm» tefsirde diriliş, Kur’an veya peygamberlik haberi bağlamında okunur; bağlam âhiret eksenini öne çıkarır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-3-they-differ",
+      "verseId": "78:3",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "Muhatapların bu büyük haber konusunda görüş ayrılığı ve inkâr çekişmesi içinde oldukları belirtilir.",
+      "patternAr": "ٱلَّذِى هُمْ فِيهِ مُخْتَلِفُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İhtilafa düşen muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "differ_over_great_news",
+        "labelTr": "Büyük haberde ihtilafa düşme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:2",
+        "78:4"
+      ],
+      "scopeTr": "Ayrılık, tasdik edenlerle inkâr edenler veya inkârcıların kendi aralarındaki tutarsız tutumları kapsar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-5-again-soon-know",
+      "verseId": "78:5",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "«Sonra yine hayır! Yakında bilecekler» tekrarıyla âhiret gerçeğiyle karşılaşma uyarısı pekiştirilir.",
+      "patternAr": "ثُمَّ كَلَّا سَيَعْلَمُونَ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcılar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "certainly_know_reaffirmed",
+        "labelTr": "Yakında bilme uyarısının pekiştirilmesi"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:4"
+      ],
+      "scopeTr": "«Sümme» ile gelen tekrar, uyarının şiddetini ve ölüm-diriliş aşamalarındaki kesin bilgiyi vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-6-earth-cradle",
+      "verseId": "78:6",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s020-b-moses-pharaoh-response"
+      ],
+      "statementTr": "Allah’ın yeryüzünü insan yaşamına elverişli bir döşek ve beşik kıldığı istifham-ı takrîrî ile hatırlatılır.",
+      "patternAr": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "earth",
+        "labelTr": "Yeryüzü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "make_earth_cradle",
+        "labelTr": "Yeryüzünü döşek kılma"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:7"
+      ],
+      "scopeTr": "Yaratılış delilleri dizisinin başlangıcıdır; kudret ispatı diriliş imkânına zemin hazırlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-7-mountains-pegs",
+      "verseId": "78:7",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s088-ghashiya-reckoning-signs-reminder"
+      ],
+      "statementTr": "Dağların yeryüzünü sabitleyen kazıklar olarak var edildiği bildirilir.",
+      "patternAr": "وَٱلْجِبَالَ أَوْتَادًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "mountains",
+        "labelTr": "Dağlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "make_mountains_pegs",
+        "labelTr": "Dağları kazıklar kılma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:6"
+      ],
+      "scopeTr": "78:6’daki «elem nec’al» fiiline atfedilir; dağların yerkabuğundaki dengeleyici konumunu tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-8-created-pairs",
+      "verseId": "78:8",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Allah’ın insanları çiftler (eşler) hâlinde yarattığı bildirilir.",
+      "patternAr": "وَخَلَقْنَٰكُمْ أَزْوَٰجًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "create_humans_in_pairs",
+        "labelTr": "İnsanları çiftler hâlinde yaratma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:6",
+        "78:9"
+      ],
+      "scopeTr": "Çift yaratılış hem cinsiyet eşliğini hem de insan neslinin sürmesindeki ilâhî düzeni ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-9-sleep-rest",
+      "verseId": "78:9",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Uykunun insanlar için bedeni dinlendiren bir kesinti ve sükûnet vesilesi kılındığı belirtilir.",
+      "patternAr": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "humanity",
+        "labelTr": "İnsanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "make_sleep_rest",
+        "labelTr": "Uykuyu dinlenme kılma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:10",
+        "78:11"
+      ],
+      "scopeTr": "Sübât, gündüz hareketliliğini kesip bedeni yenileyen dinlenme nimetini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-10-night-garment",
+      "verseId": "78:10",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s010-c-account-revelation-noah"
+      ],
+      "statementTr": "Gecenin karanlığıyla insanları bürüyen bir örtü kılındığı bildirilir.",
+      "patternAr": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "night",
+        "labelTr": "Gece",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "make_night_garment",
+        "labelTr": "Geceyi örtü kılma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:9",
+        "78:11"
+      ],
+      "scopeTr": "Örtü benzetmesi gecenin sükûnet, gizlilik ve dinlenme ortamı sağladığını ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-11-day-livelihood",
+      "verseId": "78:11",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Gündüzün ise geçim ve çalışma vakti kılındığı belirtilir.",
+      "patternAr": "وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "daytime",
+        "labelTr": "Gündüz",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "make_day_livelihood",
+        "labelTr": "Gündüzü geçim vakti kılma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:10"
+      ],
+      "scopeTr": "Gece-gündüz işlev ayrımı, insan hayatının ilâhî bir ölçüyle düzenlendiğini gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-12-seven-strong-heavens",
+      "verseId": "78:12",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Allah’ın insanların üstünde yedi sağlam gök bina ettiği bildirilir.",
+      "patternAr": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "seven_heavens",
+        "labelTr": "Yedi sağlam gök",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "build_seven_strong_heavens",
+        "labelTr": "Yedi sağlam gök bina etme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:13"
+      ],
+      "scopeTr": "Göklerin sağlam inşası, yaratılış kudretinin büyüklüğüne işaret eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-13-blazing-lamp",
+      "verseId": "78:13",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Gök düzeninde ışık ve ısı yayan parlak bir kandilin (güneşin) var edildiği belirtilir.",
+      "patternAr": "وَجَعَلْنَا سِرَاجًا وَهَّاجًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "sun_lamp",
+        "labelTr": "Parlak kandil (güneş)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "place_blazing_lamp",
+        "labelTr": "Parlak bir kandil kılma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:12",
+        "78:14"
+      ],
+      "scopeTr": "«Sirâcen vehhâcâ» hem aydınlatıcı hem ısıtıcı kaynak olarak güneşi niteler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-14-rain-from-clouds",
+      "verseId": "78:14",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "nar-life-signs"
+      ],
+      "statementTr": "Yoğun yağmur bulutlarından şarıl şarıl bol su indirildiği bildirilir.",
+      "patternAr": "وَأَنزَلْنَا مِنَ ٱلْمُعْصِرَٰتِ مَآءً ثَجَّاجًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "rainwater",
+        "labelTr": "Bol yağmur suyu",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "send_down_abundant_rain",
+        "labelTr": "Bulutlardan bol su indirme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:15",
+        "78:16"
+      ],
+      "scopeTr": "Su indirme fiili, sonraki ayetlerdeki bitkisel canlanma ve rızık üretiminin aracı olarak sunulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-15-produce-grain-plants",
+      "verseId": "78:15",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "İndirilen suyun maksadının topraktan taneler ve bitkiler çıkarmak olduğu belirtilir.",
+      "patternAr": "لِّنُخْرِجَ بِهِۦ حَبًّا وَنَبَاتًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "grain_and_plants",
+        "labelTr": "Tane ve bitkiler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "bring_forth_grain_plants",
+        "labelTr": "Su ile tane ve bitki çıkarma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Yağmurla tane ve bitki çıkarma",
+          "verseId": "78:15",
+          "patternAr": "لِّنُخْرِجَ بِهِۦ حَبًّا وَنَبَاتًا"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:14",
+        "78:16"
+      ],
+      "scopeTr": "Başındaki «li» edatı 78:14’teki yağmur indirme fiilinin rızık ve ihya amacını açıklar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-16-dense-gardens",
+      "verseId": "78:16",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Aynı suyla ağaçları birbirine sarılmış gür bahçeler yetiştirildiği eklenir.",
+      "patternAr": "وَجَنَّٰتٍ أَلْفَافًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "dense_gardens",
+        "labelTr": "Sarmaş dolaş bahçeler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "produce_dense_gardens",
+        "labelTr": "Sarmaş dolaş bahçeler yetiştirme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:14",
+        "78:15"
+      ],
+      "scopeTr": "78:15’teki «linuhrice» fiiline atfedilir; dünyadaki bitkisel diriliş nimetini tamamlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-17-day-of-sorting-appointed",
+      "verseId": "78:17",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Hak ile bâtılın ayrılacağı fasl gününün kesinlikle belirlenmiş bir vakit olduğu bildirilir.",
+      "patternAr": "إِنَّ يَوْمَ ٱلْفَصْلِ كَانَ مِيقَٰتًا",
+      "actor": {
+        "id": "day_of_judgment",
+        "labelTr": "Fasl (hüküm ve ayrışma) günü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_appointed_time",
+        "labelTr": "Belirlenmiş kesin vakit olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:18"
+      ],
+      "scopeTr": "Yaratılış delillerinden sonra kıyametin ertelenmez bir vakit olduğu kesin dille vurgulanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-18-trumpet-crowds",
+      "verseId": "78:18",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Sûra üfleneceği gün insanların bölük bölük mahşere gelecekleri bildirilir.",
+      "patternAr": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ فَتَأْتُونَ أَفْوَاجًا",
+      "actor": {
+        "id": "humanity",
+        "labelTr": "Mahşere gelen insanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "come_in_crowds_at_trumpet",
+        "labelTr": "Sûra üflenince bölük bölük gelme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:17",
+        "78:19"
+      ],
+      "scopeTr": "Fasl gününün başlangıcı olan diriliş ve toplanma sahnesini tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-19-sky-opened-gates",
+      "verseId": "78:19",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "O gün göğün açılıp kapı kapı olacağı bildirilir.",
+      "patternAr": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتْ أَبْوَٰبًا",
+      "actor": {
+        "id": "sky",
+        "labelTr": "Gök",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_opened_into_gates",
+        "labelTr": "Açılıp kapılar hâline gelme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:18",
+        "78:20"
+      ],
+      "scopeTr": "Kıyamet anında mevcut gök düzeninin yarılıp değişeceğini haber verir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-20-mountains-mirage",
+      "verseId": "78:20",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Dağların yerlerinden yürütülüp bir serap gibi dağılacağı bildirilir.",
+      "patternAr": "وَسُيِّرَتِ ٱلْجِبَالُ فَكَانَتْ سَرَابًا",
+      "actor": {
+        "id": "mountains",
+        "labelTr": "Dağlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_moved_become_mirage",
+        "labelTr": "Yürütülüp serap hâline gelme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:7",
+        "78:19"
+      ],
+      "scopeTr": "78:7’de kazıklar olarak anılan dağların kıyamette çözülüşünü göstererek kozmik dönüşümü vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-21-hell-ambush",
+      "verseId": "78:21",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Cehennemin pusuda bekleyen bir gözetleme yeri olduğu kesin dille bildirilir.",
+      "patternAr": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
+      "actor": {
+        "id": "hellfire",
+        "labelTr": "Cehennem",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "lie_in_wait",
+        "labelTr": "Gözetleme yeri (mirsâd) olma"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:22"
+      ],
+      "scopeTr": "Azgınların kaçamayacağı ilâhî ceza yurdunun hazır beklediğini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-22-return-for-transgressors",
+      "verseId": "78:22",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Cehennemin haddi aşan azgınlar için dönüş ve varış yeri olduğu belirtilir.",
+      "patternAr": "لِّلطَّٰغِينَ مَـَٔابًا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Azgınlar (tâğîn)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "have_hell_as_return",
+        "labelTr": "Cehennemi dönüş yeri edinme"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:21",
+        "78:23"
+      ],
+      "scopeTr": "Ceza hedefini genel insanlığa değil, özellikle azgınlık yolunu seçenlere tahsis eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-23-stay-ages",
+      "verseId": "78:23",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Azgınların cehennemde uzun çağlar boyunca kalacakları bildirilir.",
+      "patternAr": "لَّٰبِثِينَ فِيهَآ أَحْقَابًا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Azgınlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "remain_in_hell_for_ages",
+        "labelTr": "Cehennemde çağlarca kalma"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:22",
+        "78:24"
+      ],
+      "scopeTr": "«Ahkâb» art arda gelen uzun dönemleri ifade eder; azabın süreklilik ve ağırlık boyutunu gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-24-no-coolness-drink",
+      "verseId": "78:24",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Azgınların cehennemde hiçbir serinlik ve ferahlatıcı içecek tatmayacakları bildirilir.",
+      "patternAr": "لَّا يَذُوقُونَ فِيهَا بَرْدًا وَلَا شَرَابًا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Cehennemdeki azgınlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "taste_no_coolness_or_drink",
+        "labelTr": "Serinlik ve içecek tatmama"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:23",
+        "78:25"
+      ],
+      "scopeTr": "Olumsuz yargı 78:25’teki istisna ile tamamlanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-25-scalding-pus",
+      "verseId": "78:25",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Onların tadacakları tek şeyin kaynar su (hamîm) ve irin/dondurucu sıvı (ğassâk) olduğu istisna olarak belirtilir.",
+      "patternAr": "إِلَّا حَمِيمًا وَغَسَّاقًا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Cehennemdeki azgınlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "receive_only_scalding_and_pus",
+        "labelTr": "Yalnızca kaynar su ve ğassâk ile karşılaşma"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Kaynar su ve ğassâk istisnası",
+          "verseId": "78:25",
+          "patternAr": "إِلَّا حَمِيمًا وَغَسَّاقًا"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:24"
+      ],
+      "scopeTr": "78:24’teki yoksunluk hükmünün istisnasıdır; ğassâk kelimesinin irin veya aşırı soğuk yorumları açık bırakılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-26-fitting-recompense",
+      "verseId": "78:26",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Bu cezanın onların amellerine tam denk düşen uygun bir karşılık olduğu bildirilir.",
+      "patternAr": "جَزَآءً وِفَاقًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Adaletle karşılık veren Allah",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "give_fitting_recompense",
+        "labelTr": "Amellere uygun tam karşılık verme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:25",
+        "78:27"
+      ],
+      "scopeTr": "Azabın keyfî değil, ilâhî adalete ve işlenen suçlara uygun karşılık olduğunu vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-27-expected-no-reckoning",
+      "verseId": "78:27",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Azgınların bu karşılığı hak etmelerinin gerekçelerinden biri olarak hesap gününü hiç ummamaları gösterilir.",
+      "patternAr": "إِنَّهُمْ كَانُوا۟ لَا يَرْجُونَ حِسَابًا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Azgınlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "not_expect_reckoning",
+        "labelTr": "Hesap gününü ummama"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:26",
+        "78:28"
+      ],
+      "scopeTr": "Başındaki «innehum» gerekçe bildirir; âhiret sorumluluğunu reddetmenin ahlâkî köküne işaret eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-28-denied-signs-utterly",
+      "verseId": "78:28",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Onların Allah’ın ayetlerini şiddetle ve ısrarla yalanladıkları belirtilir.",
+      "patternAr": "وَكَذَّبُوا۟ بِـَٔايَٰتِنَا كِذَّابًا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Azgınlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "utterly_deny_divine_signs",
+        "labelTr": "Allah’ın ayetlerini şiddetle yalanlama"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:27",
+        "78:29"
+      ],
+      "scopeTr": "«Kizzâbâ» mastarı yalanlamanın bilinçli ve sürekli niteliğini pekiştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-29-everything-recorded",
+      "verseId": "78:29",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "nar-world-account"
+      ],
+      "statementTr": "Allah’ın her şeyi tek tek sayıp bir kitapta eksiksiz kaydettiği bildirilir.",
+      "patternAr": "وَكُلَّ شَىْءٍ أَحْصَيْنَٰهُ كِتَٰبًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "enumerate_everything_in_record",
+        "labelTr": "Her şeyi kitapta sayıp kaydetme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:28",
+        "78:30"
+      ],
+      "scopeTr": "Amellerin eksiksiz kaydı, âhiret hesabının adalet ve delil temelini kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-30-taste-only-more-torment",
+      "verseId": "78:30",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Azgınlara «Artık tadın; size azaptan başka bir şey artırmayacağız» şeklinde kesin hüküm yöneltilir.",
+      "patternAr": "فَذُوقُوا۟ فَلَن نَّزِيدَكُمْ إِلَّا عَذَابًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "transgressors",
+        "labelTr": "Azgınlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "increase_only_torment",
+        "labelTr": "Yalnızca azabı artırma hükmü"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:29"
+      ],
+      "scopeTr": "Kayıt ve yalanlama sürecinin nihai karşılığı olan ilâhî azap hitabıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-31-muttaqin-triumph",
+      "verseId": "78:31",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Takva sahipleri için kesin bir kurtuluş ve zafer yurdu (mefâz) bulunduğu müjdelenir.",
+      "patternAr": "إِنَّ لِلْمُتَّقِينَ مَفَازًا",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Muttakîler (takva sahipleri)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "attain_triumph_salvation",
+        "labelTr": "Kurtuluş ve zafere erme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:32"
+      ],
+      "scopeTr": "Azgınların akıbetinden sonra muttakîlerin ödül tablosunu açan ana önermedir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-32-gardens-vineyards",
+      "verseId": "78:32",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Muttakîlerin kurtuluş yurdunun bahçeler ve üzüm bağlarıyla donatıldığı belirtilir.",
+      "patternAr": "حَدَآئِقَ وَأَعْنَٰبًا",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Muttakîler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "receive_gardens_and_vineyards",
+        "labelTr": "Bahçeler ve üzüm bağlarına kavuşma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:31",
+        "78:33"
+      ],
+      "scopeTr": "78:31’deki mefâz kavramının cennet nimetlerinden ilk somut unsurudur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-33-companions-equal-age",
+      "verseId": "78:33",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Muttakîlere cennette yaşıt ve uyumlu eşler verileceği bildirilir.",
+      "patternAr": "وَكَوَاعِبَ أَتْرَابًا",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Muttakîler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "receive_matched_companions",
+        "labelTr": "Yaşıt eşler nimetine kavuşma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:31",
+        "78:32",
+        "78:34"
+      ],
+      "scopeTr": "Cennet nimetleri dizisinin bir parçasıdır; 78:31’deki müjdeye bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-34-full-cup",
+      "verseId": "78:34",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Onlara dopdolu kadehlerin sunulacağı bildirilir.",
+      "patternAr": "وَكَأْسًا دِهَاقًا",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Muttakîler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "receive_overflowing_cup",
+        "labelTr": "Dopdolu kadehlerle ikram görme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:31",
+        "78:35"
+      ],
+      "scopeTr": "Cehennemdeki kaynar su ve irin yoksunluğuna karşılık cennet ikramını tamamlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-35-no-idle-talk-lying",
+      "verseId": "78:35",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s088-ghashiya-reckoning-signs-reminder"
+      ],
+      "statementTr": "Muttakîlerin cennette ne boş söz ne de yalanlama işitmeyecekleri bildirilir.",
+      "patternAr": "لَّا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّٰبًا",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Cennetteki muttakîler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "hear_no_idle_talk_or_lying",
+        "labelTr": "Boş söz ve yalanlama işitmeme"
+      },
+      "polarity": "negative",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:31",
+        "78:36"
+      ],
+      "scopeTr": "Cennet ortamının maddî nimetlerin yanında huzurlu ve temiz iletişim niteliğini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-36-reward-ample-gift",
+      "verseId": "78:36",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "Bütün bu nimetlerin Rabbin katından yeterli ve bol bir karşılık ve bağış olduğu belirtilir.",
+      "patternAr": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Rab (Allah)",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "god_conscious",
+        "labelTr": "Muttakîler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "grant_ample_reward_gift",
+        "labelTr": "Yeterli ve bol bağış olarak mükâfat verme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:31",
+        "78:37"
+      ],
+      "scopeTr": "«Atâen hisâbâ», amelin karşılığını aşan yeterli ilâhî lütfu ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-37-lord-heavens-no-address",
+      "verseId": "78:37",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s095-097-creation-revelation-kadr"
+      ],
+      "statementTr": "Göklerin, yerin ve aralarındakilerin Rahmân Rabbi huzurunda insanların kendiliğinden söz söyleme yetkisine sahip olmadıkları bildirilir.",
+      "patternAr": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَٰنِ لَا يَمْلِكُونَ مِنْهُ خِطَابًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Göklerin ve yerin Rahmân Rabbi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "hold_sole_authority_over_speech",
+        "labelTr": "Huzurunda izinsiz hitaba kapalı mutlak egemenlik"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:36",
+        "78:38"
+      ],
+      "scopeTr": "Hesap günündeki mutlak ilâhî heybeti bildirir; konuşma istisnası 78:38’de gelir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-39-true-day-take-return",
+      "verseId": "78:39",
+      "familyIds": [
+        "s078-naba-creation-judgment"
+      ],
+      "statementTr": "O günün hak ve gerçek olduğu vurgulanarak dileyenin Rabbine varan bir dönüş yolu tutması çağrısı yapılır.",
+      "patternAr": "ذَٰلِكَ ٱلْيَوْمُ ٱلْحَقُّ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ مَـَٔابًا",
+      "actor": {
+        "id": "humanity",
+        "labelTr": "Dileyen kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "choose_path_of_return_to_lord",
+        "labelTr": "Rabbine varan dönüş yolu tutma"
+      },
+      "polarity": "positive",
+      "modality": "exhortation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:38",
+        "78:40"
+      ],
+      "scopeTr": "«Femen şâe» ifadesi insanın iradî sorumluluğunu ve tebliğin açık çağrısını vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s078-40-near-torment-warning",
+      "verseId": "78:40",
+      "familyIds": [
+        "s078-naba-creation-judgment",
+        "s089-090-trial-steep-path"
+      ],
+      "statementTr": "Kişinin elleriyle önceden gönderdiğine bakacağı ve inkârcının «Keşke toprak olsaydım» diyeceği yakın bir azap konusunda muhataplar uyarılır.",
+      "patternAr": "إِنَّآ أَنذَرْنَٰكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ ٱلْكَافِرُ يَٰلَيْتَنِى كُنتُ تُرَٰبًۢا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "humanity",
+        "labelTr": "Muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "warn_of_near_torment_and_regret",
+        "labelTr": "Yakın azap ve pişmanlık günüyle uyarma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "78:39"
+      ],
+      "scopeTr": "Sûreyi kapatan kapsamlı uyarıdır; inkârcının pişmanlık sözünü alıntılar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-1-oath-pulling-violently",
+      "verseId": "79:1",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Şiddetle söküp çıkaranlara (en-nâziât) yemin edilerek sûrenin diriliş uyarısına giriş yapılır.",
+      "patternAr": "وَٱلنَّٰزِعَٰتِ غَرْقًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Yemin eden ilâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "swear_by_violent_extractors",
+        "labelTr": "Şiddetle söküp çıkaranlara yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:2",
+        "79:6"
+      ],
+      "scopeTr": "Nâziât ifadesinin ölüm melekleri, yıldızlar veya savaş atları şeklindeki tefsir yorumları tek seçeneğe kapatılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-2-oath-drawing-gently",
+      "verseId": "79:2",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Yumuşaklık ve kolaylıkla çekip alanlara (en-nâşitât) yemin edilir.",
+      "patternAr": "وَٱلنَّٰشِطَٰتِ نَشْطًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Yemin eden ilâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "swear_by_gentle_drawers",
+        "labelTr": "Kolaylıkla çekip alanlara yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:1",
+        "79:3"
+      ],
+      "scopeTr": "79:1’deki şiddetli çekişin karşısında yumuşak ve kolay işleyişe dikkat çeker.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-3-oath-gliding-swiftly",
+      "verseId": "79:3",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Hızla yüzüp süzülerek hareket edenlere (es-sâbihât) yemin edilir.",
+      "patternAr": "وَٱلسَّٰبِحَٰتِ سَبْحًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Yemin eden ilâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "swear_by_swift_gliders",
+        "labelTr": "Hızla süzülüp hareket edenlere yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:2",
+        "79:4"
+      ],
+      "scopeTr": "Meleklerin ilâhî emirleri süratle taşıması veya gök cisimlerinin yörüngede akışı yorumları açık tutulur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-4-oath-racing-ahead",
+      "verseId": "79:4",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Öne geçip yarışanlara (es-sâbikât) yemin edilir.",
+      "patternAr": "فَٱلسَّٰبِقَٰتِ سَبْقًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Yemin eden ilâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "swear_by_foremost_racers",
+        "labelTr": "Öne geçip yarışanlara yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:3",
+        "79:5"
+      ],
+      "scopeTr": "İlâhî emirlerin icrasında sürat ve öncelik sergileyen varlıklara yemindir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-5-oath-managing-affair",
+      "verseId": "79:5",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "İlâhî emri tedbir edip yürütenlere (el-müdebbirât) yemin edilerek yemin dizisi tamamlanır.",
+      "patternAr": "فَٱلْمُدَبِّرَٰتِ أَمْرًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Yemin eden ilâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "swear_by_executors_of_command",
+        "labelTr": "Emri tedbir edip yürütenlere yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:4",
+        "79:6"
+      ],
+      "scopeTr": "Yemin cevabı (mutlaka diriltileceksiniz) hazfedilmiş olup 79:6’daki kıyamet sarsıntısıyla somutlaşır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-6-day-quake-shakes",
+      "verseId": "79:6",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Büyük sarsıntının (er-râcife) bütün varlığı sarsacağı kıyamet günü hatırlatılır.",
+      "patternAr": "يَوْمَ تَرْجُفُ ٱلرَّاجِفَةُ",
+      "actor": {
+        "id": "first_quake",
+        "labelTr": "İlk büyük sarsıntı (râcife)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "shake_violently_on_day",
+        "labelTr": "Kıyamet günü şiddetle sarsma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:5",
+        "79:7",
+        "79:8"
+      ],
+      "scopeTr": "İlk sûra üfleme ve evrensel sarsıntı aşamasını bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-7-followed-by-second",
+      "verseId": "79:7",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "İlk büyük sarsıntıyı hemen ardından ikinci bir sarsıntının (er-râdife) izleyeceği bildirilir.",
+      "patternAr": "تَتْبَعُهَا ٱلرَّادِفَةُ",
+      "actor": {
+        "id": "second_quake",
+        "labelTr": "İkinci sarsıntı (râdife)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "follow_first_quake",
+        "labelTr": "İlk sarsıntıyı izleme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:6",
+        "79:8"
+      ],
+      "scopeTr": "Diriliş için ikinci üfleme veya ardışık kıyamet sarsıntısını ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-8-hearts-pounding",
+      "verseId": "79:8",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "O gün birtakım kalplerin şiddetli korku ve kaygıyla çarpacağı bildirilir.",
+      "patternAr": "قُلُوبٌ يَوْمَئِذٍ وَاجِفَةٌ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Korku içindeki kalpler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "pound_with_terror",
+        "labelTr": "Şiddetli korkuyla çarpma"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:6",
+        "79:9"
+      ],
+      "scopeTr": "Nekre kullanım («kulûbun»), özellikle inkârcı ve gafil kimselerin o günkü dehşetine işaret eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-9-eyes-humbled",
+      "verseId": "79:9",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s088-ghashiya-reckoning-signs-reminder"
+      ],
+      "statementTr": "O kalplerin sahiplerinin gözlerinin zillet ve korkuyla yere eğilmiş olacağı belirtilir.",
+      "patternAr": "أَبْصَٰرُهَا خَٰشِعَةٌ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Korkuya kapılanların gözleri",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "be_downcast_in_humiliation",
+        "labelTr": "Gözlerin zilletle öne eğilmesi"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:8"
+      ],
+      "scopeTr": "79:8’deki kalp dehşetinin dışa yansıyan mahcubiyet ve zillet hâlidir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-10-objection-returned-first-state",
+      "verseId": "79:10",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "İnkârcıların «Gerçekten biz ilk hâlimize (hayata) geri mi döndürüleceğiz?» diyerek dirilişi alaycı biçimde sorguladıkları aktarılır.",
+      "patternAr": "يَقُولُونَ أَءِنَّا لَمَرْدُودُونَ فِى ٱلْحَافِرَةِ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Dirilişi inkâr edenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "question_return_to_life",
+        "labelTr": "İlk hâle döndürülme konusunda inkâr sorusu sorma"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "speaker": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcılar"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:11",
+        "79:12"
+      ],
+      "scopeTr": "Aktarılan inkâr sorusudur; Kur’an bu itirazı onaylamaz, 79:13–14’te reddeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-11-objection-decayed-bones",
+      "verseId": "79:11",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "nar-resurrection-argument"
+      ],
+      "statementTr": "İnkârcıların «Çürümüş kemikler hâline geldikten sonra mı diriltileceğiz?» diye itirazlarını sürdürdükleri aktarılır.",
+      "patternAr": "أَءِذَا كُنَّا عِظَٰمًا نَّخِرَةً",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Dirilişi inkâr edenler",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "object_via_decayed_bones",
+        "labelTr": "Çürümüş kemikler üzerinden dirilişe itiraz etme"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "speaker": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcılar"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:10",
+        "79:12"
+      ],
+      "scopeTr": "Maddî dağılmayı dirilişe engel sanan tipik inkârcı itirazını kaydeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-12-losing-return-scoff",
+      "verseId": "79:12",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "İnkârcıların «Öyleyse bu çok zararlı bir dönüş olur» diyerek âhiret dirilişini küçümsedikleri aktarılır.",
+      "patternAr": "قَالُوا۟ تِلْكَ إِذًا كَرَّةٌ خَاسِرَةٌ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcılar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "mock_resurrection_as_losing_return",
+        "labelTr": "Dirilişi zararlı bir dönüş diye alaya alma"
+      },
+      "polarity": "positive",
+      "modality": "reported_claim",
+      "speaker": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcılar"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:10",
+        "79:11",
+        "79:13"
+      ],
+      "scopeTr": "Alaycı bir varsayım cümlesidir; gerçekte onlar için hüsran olacak olan dönüşü hafife almalarını yansıtır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-13-only-single-blast",
+      "verseId": "79:13",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "İnkârcıların zor gördüğü dirilişin Allah katında yalnızca tek bir şiddetli çağrıdan (zecre) ibaret olduğu bildirilir.",
+      "patternAr": "فَإِنَّمَا هِىَ زَجْرَةٌ وَٰحِدَةٌ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah’ın kudreti",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "effect_resurrection_by_single_blast",
+        "labelTr": "Dirilişi tek bir sayha ile gerçekleştirme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:12",
+        "79:14"
+      ],
+      "scopeTr": "«Feinnemâ» hasır edatı, dirilişin zahmetsizliğini ve hızını kesin biçimde ortaya koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-14-suddenly-on-plain",
+      "verseId": "79:14",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "O tek çağrıyla insanların anında açık mahşer düzlüğünde (sâhire) toplanıverecekleri bildirilir.",
+      "patternAr": "فَإِذَا هُم بِٱلسَّاهِرَةِ",
+      "actor": {
+        "id": "humanity",
+        "labelTr": "Diriltilen insanlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "appear_suddenly_on_plain",
+        "labelTr": "Anında açık yeryüzünde (sâhirede) hazır olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:13"
+      ],
+      "scopeTr": "«Feizâ» ansızın gerçekleşmeyi bildirir; inkârcıların imkânsız saydığı dönüşün ânîliğini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-15-story-of-moses",
+      "verseId": "79:15",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Elçiye «Mûsâ’nın haberi sana ulaştı mı?» sorusuyla ibret verici Firavun kıssasına giriş yapılır.",
+      "patternAr": "هَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "introduce_moses_narrative",
+        "labelTr": "Mûsâ kıssasını dikkat çekerek açma"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:16",
+        "79:17"
+      ],
+      "scopeTr": "Elçiyi teselli ve inkârcıları uyarma amacıyla tarihsel ibret örneğini açar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-16-called-valley-tuwa",
+      "verseId": "79:16",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "nar-moses-call"
+      ],
+      "statementTr": "Rabbinin Mûsâ’ya kutsal Tuvâ vadisinde seslendiği hatırlatılır.",
+      "patternAr": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Rab (Allah)",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "call_moses_in_sacred_valley",
+        "labelTr": "Mûsâ’ya kutsal Tuvâ vadisinde seslenme"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:15",
+        "79:17"
+      ],
+      "scopeTr": "Mûsâ’nın peygamberlik görevlendirmesinin başlangıç sahnesini özetler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-17-go-to-pharaoh-transgressed",
+      "verseId": "79:17",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "nar-moses-call"
+      ],
+      "statementTr": "Mûsâ’ya, azgınlık edip sınırı aştığı için Firavun’a gitmesi emredilir.",
+      "patternAr": "ٱذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "pharaoh",
+        "labelTr": "Azgınlaşan Firavun",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "go_to_transgressing_pharaoh",
+        "labelTr": "Azgınlaşan Firavun’a gitme emri"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:16",
+        "79:18"
+      ],
+      "scopeTr": "«İnnehu tağâ» ifadesi görevin gerekçesini ve Firavun’un temel kusurunu belirler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-18-invite-to-purify",
+      "verseId": "79:18",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "Mûsâ’dan Firavun’a yumuşak bir davet üslubuyla «Arınmaya yönelmek ister misin?» demesi istenir.",
+      "patternAr": "فَقُلْ هَل لَّكَ إِلَىٰٓ أَن تَزَكَّىٰ",
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "addressee": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "invite_to_self_purification",
+        "labelTr": "Arınmaya davet etme"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:17",
+        "79:19"
+      ],
+      "scopeTr": "Azgın bir muhataba dahi önce arınma ve ıslah kapısını açan nebevî tebliğ yöntemini gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-19-guide-to-lord-fear",
+      "verseId": "79:19",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Mûsâ’nın Firavun’u Rabbine yöneltip O’na karşı derin saygı ve korku (haşyet) duymaya çağırması emredilir.",
+      "patternAr": "وَأَهْدِيَكَ إِلَىٰ رَبِّكَ فَتَخْشَىٰ",
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "addressee": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "guide_to_lord_for_reverence",
+        "labelTr": "Rabbe yöneltip haşyete çağırma"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:18",
+        "79:20"
+      ],
+      "scopeTr": "Hidayetin hedefinin Rabbe karşı haşyet bilinci kazanmak olduğunu vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-20-showed-great-sign",
+      "verseId": "79:20",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Mûsâ’nın Firavun’a en büyük mucizeyi (âyet-i kübrâ) gösterdiği bildirilir.",
+      "patternAr": "فَأَرَىٰهُ ٱلْـَٔايَةَ ٱلْكُبْرَىٰ",
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "show_greatest_sign",
+        "labelTr": "Büyük mucizeyi gösterme"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:19",
+        "79:21"
+      ],
+      "scopeTr": "Tebliğin yalnızca sözle değil, açık delil ve mucizeyle desteklendiğini kaydeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-21-denied-disobeyed",
+      "verseId": "79:21",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s020-b-moses-pharaoh-response"
+      ],
+      "statementTr": "Firavun’un açık delile rağmen yalanlayıp isyan ettiği bildirilir.",
+      "patternAr": "فَكَذَّبَ وَعَصَىٰ",
+      "actor": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "deny_and_disobey",
+        "labelTr": "Yalanlama ve isyan etme"
+      },
+      "polarity": "negative",
+      "modality": "narration",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:20",
+        "79:22"
+      ],
+      "scopeTr": "Firavun’un reddinin delil eksikliğinden değil, bilinçli kibir ve isyandan kaynaklandığını gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-22-turned-back-scheming",
+      "verseId": "79:22",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Ardından Firavun’un hakka sırt çevirip karşı koymak üzere hızla çaba harcadığı anlatılır.",
+      "patternAr": "ثُمَّ أَدْبَرَ يَسْعَىٰ",
+      "actor": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "turn_away_and_strive_against",
+        "labelTr": "Sırt çevirip karşı çaba yürütme"
+      },
+      "polarity": "negative",
+      "modality": "narration",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:21",
+        "79:23"
+      ],
+      "scopeTr": "Yalnızca pasif inkâr değil, hakikate karşı örgütlü mücadele başlattığını kaydeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-23-gathered-proclaimed",
+      "verseId": "79:23",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "nar-pharaoh-reversal"
+      ],
+      "statementTr": "Firavun’un adamlarını ve halkını toplayıp yüksek sesle seslendiği bildirilir.",
+      "patternAr": "فَحَشَرَ فَنَادَىٰ",
+      "actor": {
+        "id": "pharaoh",
+        "labelTr": "Firavun",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "gather_people_and_proclaim",
+        "labelTr": "Topluluğu toplayıp seslenme"
+      },
+      "polarity": "positive",
+      "modality": "narration",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:22",
+        "79:24"
+      ],
+      "scopeTr": "79:24’teki ulûhiyet iddiasının sahnesini ve kamusal ilan biçimini hazırlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-27-harder-create-or-sky",
+      "verseId": "79:27",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s091-092-purification-striving"
+      ],
+      "statementTr": "Dirilişi inkâr edenlere «Yaratılışça siz mi daha çetinsiniz, yoksa Allah’ın bina ettiği gök mü?» sorusu yöneltilir.",
+      "patternAr": "ءَأَنتُمْ أَشَدُّ خَلْقًا أَمِ ٱلسَّمَآءُ بَنَىٰهَا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Göğü bina eden Allah",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "disbelievers",
+        "labelTr": "Dirilişi inkâr eden muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "challenge_via_sky_creation",
+        "labelTr": "Göğün yaratılışı üzerinden diriliş inkârını sorgulama"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:28",
+        "79:30"
+      ],
+      "scopeTr": "Büyük olanı (göğü) yaratan kudretin insanı yeniden yaratmaya elbette kadir olduğu akıl yürütmesini kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-28-raised-ceiling-proportioned",
+      "verseId": "79:28",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Allah’ın göğün tavanını yükselttiği ve onu kusursuz bir ölçüyle düzenlediği bildirilir.",
+      "patternAr": "رَفَعَ سَمْكَهَا فَسَوَّىٰهَا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "sky",
+        "labelTr": "Gök",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "raise_and_proportion_sky",
+        "labelTr": "Göğün tavanını yükseltip düzenleme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:27",
+        "79:29"
+      ],
+      "scopeTr": "Göğün bina edilişindeki yükseklik ve ahenk ayrıntısını verir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-29-darkened-night-brought-morning",
+      "verseId": "79:29",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Allah’ın göğün gecesini kararttığı ve kuşluk aydınlığını çıkardığı belirtilir.",
+      "patternAr": "وَأَغْطَشَ لَيْلَهَا وَأَخْرَجَ ضُحَىٰهَا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "night_and_day",
+        "labelTr": "Gece ve gündüz aydınlığı",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "alternate_darkness_and_daylight",
+        "labelTr": "Geceyi karartıp gündüz aydınlığını çıkarma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:28",
+        "79:30"
+      ],
+      "scopeTr": "Karanlık-aydınlık döngüsünün ilâhî tedbirle yürütüldüğünü vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-30-earth-spread-out",
+      "verseId": "79:30",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Bundan sonra Allah’ın yeryüzünü yayıp yaşama elverişli biçimde döşediği bildirilir.",
+      "patternAr": "وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَآ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "earth",
+        "labelTr": "Yeryüzü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "spread_out_earth",
+        "labelTr": "Yeryüzünü yayıp döşeme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:27",
+        "79:31"
+      ],
+      "scopeTr": "«Dehâhâ» fiili yerin yaşanabilir biçimde yayılıp hazırlanmasını ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-31-brought-water-pasture",
+      "verseId": "79:31",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "Allah’ın yeryüzünden kendi suyunu ve otlağını çıkardığı bildirilir.",
+      "patternAr": "أَخْرَجَ مِنْهَا مَآءَهَا وَمَرْعَىٰهَا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "earth_water_pasture",
+        "labelTr": "Yerin suyu ve otlağı",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "bring_forth_water_and_pasture",
+        "labelTr": "Yerden su ve otlak çıkarma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:30",
+        "79:33"
+      ],
+      "scopeTr": "Yerin döşenmesinin somut hayat kaynaklarıyla tamamlandığını gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-32-anchored-mountains",
+      "verseId": "79:32",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Dağların yeryüzüne sağlamca oturtulup sabitlendiği belirtilir.",
+      "patternAr": "وَٱلْجِبَالَ أَرْسَىٰهَا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "mountains",
+        "labelTr": "Dağlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "anchor_mountains_firmly",
+        "labelTr": "Dağları sağlamca yerleştirme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:30",
+        "79:33"
+      ],
+      "scopeTr": "Yeryüzü donanımının istikrar unsurunu kaydeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-33-provision-for-you-livestock",
+      "verseId": "79:33",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Bütün bu yer düzeninin insanlar ve hayvanları için bir geçimlik ve faydalanma vesilesi olarak kılındığı bildirilir.",
+      "patternAr": "مَتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context"
+      },
+      "patient": {
+        "id": "humanity",
+        "labelTr": "İnsanlar ve hayvanları",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "provide_sustenance_for_humans_livestock",
+        "labelTr": "İnsanlar ve hayvanlar için geçimlik kılma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "İnsanlar ve hayvanlar için geçimlik olma",
+          "verseId": "79:33",
+          "patternAr": "مَتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:30",
+        "79:31",
+        "79:32"
+      ],
+      "scopeTr": "Kozmik yaratılışın insan lehine rahmet ve nimet boyutunu özetler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-34-great-overwhelming-event",
+      "verseId": "79:34",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Her şeyi bastıran en büyük felaket (et-tâmmetü’l-kübrâ / kıyamet) geldiğinde başlayacak hesap sahnesi açılır.",
+      "patternAr": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+      "actor": {
+        "id": "day_of_judgment",
+        "labelTr": "En büyük felaket (kıyamet)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "arrive_overwhelming_catastrophe",
+        "labelTr": "Her şeyi kaplayan en büyük olayın gelmesi"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "En büyük felaketin gelmesi",
+          "verseId": "79:34",
+          "patternAr": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:35",
+        "79:36"
+      ],
+      "scopeTr": "Şart cümlesi kıyametin kuşatıcı dehşetini belirler; sonuç 79:35–41’de açılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-35-man-remembers-striving",
+      "verseId": "79:35",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s089-090-trial-steep-path"
+      ],
+      "statementTr": "O gün insanın dünyada uğrunda çaba harcadığı bütün amellerini hatırlayacağı bildirilir.",
+      "patternAr": "يَوْمَ يَتَذَكَّرُ ٱلْإِنسَٰنُ مَا سَعَىٰ",
+      "actor": {
+        "id": "humanity",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "remember_all_striving",
+        "labelTr": "Bütün çabasını ve yaptıklarını hatırlama"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:34",
+        "79:36"
+      ],
+      "scopeTr": "Hesap günündeki farkındalığı bildirir; fayda verip vermemesi önceki tercihine bağlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-37-whoever-transgressed",
+      "verseId": "79:37",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Sınırı aşıp azgınlık eden (tağâ) kimsenin durumu ilk tipoloji olarak belirlenir.",
+      "patternAr": "فَأَمَّا مَن طَغَىٰ",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Azgınlık eden kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "transgress_bounds",
+        "labelTr": "Azgınlık edip sınırı aşma"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Azgınlık etme şartı",
+          "verseId": "79:37",
+          "patternAr": "فَأَمَّا مَن طَغَىٰ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:38",
+        "79:39"
+      ],
+      "scopeTr": "Firavun kıssasındaki «tağâ» (79:17) niteliğini evrensel ahlâkî ölçüte dönüştürür.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-38-preferred-worldly-life",
+      "verseId": "79:38",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "nar-world-account"
+      ],
+      "statementTr": "Azgın kişinin dünya hayatını âhirete tercih etmesi ikinci nitelik olarak eklenir.",
+      "patternAr": "وَءَاثَرَ ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Dünya hayatını tercih eden kimse",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "prefer_worldly_life",
+        "labelTr": "Dünya hayatını öne geçirme"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:37",
+        "79:39"
+      ],
+      "scopeTr": "Dünyadan meşru yararlanmayı değil, âhireti dışlayacak biçimde dünyayı öncelikli kılmayı eleştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-39-hell-is-abode",
+      "verseId": "79:39",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "Azgınlık edip dünya hayatını tercih edenin barınağının kesinlikle cehennem (el-cahîm) olacağı bildirilir.",
+      "patternAr": "فَإِنَّ ٱلْجَحِيمَ هِىَ ٱلْمَأْوَىٰ",
+      "actor": {
+        "id": "transgressors",
+        "labelTr": "Azgın ve dünyayı tercih eden kimse",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "have_hellfire_as_abode",
+        "labelTr": "Cehennemi barınak edinme"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:36",
+        "79:37",
+        "79:38"
+      ],
+      "scopeTr": "79:37–38’deki iki şartın birlikte doğurduğu âhiret karşılığıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-40-feared-standing-restrained-desire",
+      "verseId": "79:40",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s014-a-message-responsibility"
+      ],
+      "statementTr": "Rabbinin huzurunda durmaktan korkan ve nefsini bayağı arzulardan (hevâdan) alıkoyan kimsenin tutumu övülür.",
+      "patternAr": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Rabbinin makamından korkup nefsini dizginleyen kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "fear_lord_standing_and_restrain_desire",
+        "labelTr": "Rabbin makamından korkma ve nefsi hevâdan alıkoyma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Rabbin makamından korkma ve nefsi hevâdan alıkoyma",
+          "verseId": "79:40",
+          "patternAr": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:41"
+      ],
+      "scopeTr": "Kurtuluşu yalnız korku duygusuna değil, nefsi hevâdan alıkoyan fiilî özdenetime bağlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-41-paradise-is-abode",
+      "verseId": "79:41",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Rabbinin makamından korkup nefsini hevâdan alıkoyan kimsenin barınağının kesinlikle cennet olacağı müjdelenir.",
+      "patternAr": "فَإِنَّ ٱلْجَنَّةَ هِىَ ٱلْمَأْوَىٰ",
+      "actor": {
+        "id": "god_conscious",
+        "labelTr": "Rabbinden korkup nefsini dizginleyen kimse",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "have_paradise_as_abode",
+        "labelTr": "Cenneti barınak edinme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:40"
+      ],
+      "scopeTr": "79:40’taki imanî korku ve ahlâkî özdenetim şartının karşılığıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-42-ask-about-hour",
+      "verseId": "79:42",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s007-h-revelation-response"
+      ],
+      "statementTr": "Muhatapların elçiye kıyamet saatinin ne zaman gelip çatacağını sordukları bildirilir.",
+      "patternAr": "يَسْـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرْسَىٰهَا",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Kıyamet vaktini soranlar",
+        "resolution": "editorial_context"
+      },
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "ask_when_hour_will_arrive",
+        "labelTr": "Kıyamet saatinin vaktini sorma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:43",
+        "79:44"
+      ],
+      "scopeTr": "İnkârcıların kıyamet tarihini sıkıştırarak sormasını kaydeder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-43-how-could-you-mention-time",
+      "verseId": "79:43",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice"
+      ],
+      "statementTr": "Elçinin kıyamet saatinin kesin vaktini bildirme konumunda olmadığı istifham üslubuyla belirtilir.",
+      "patternAr": "فِيمَ أَنتَ مِن ذِكْرَىٰهَآ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "have_no_commission_to_specify_hour",
+        "labelTr": "Kıyamet vaktini bildirme konumunda olmama"
+      },
+      "polarity": "negative",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:42",
+        "79:44"
+      ],
+      "scopeTr": "Peygamberin gaybî vakit bilgisini değil, uyarı görevini üstlendiğini belirginleştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-44-ultimate-knowledge-lord",
+      "verseId": "79:44",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s007-h-revelation-response"
+      ],
+      "statementTr": "Kıyamet saatinin nihai bilgi ve kararının yalnızca Rabbe ait olduğu kesinlenir.",
+      "patternAr": "إِلَىٰ رَبِّكَ مُنتَهَىٰهَآ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Rab (Allah)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "hold_ultimate_knowledge_of_hour",
+        "labelTr": "Kıyamet saatinin nihai bilgisine yalnız sahip olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:42",
+        "79:43",
+        "79:45"
+      ],
+      "scopeTr": "Vakit bilgisini Allah’a hasrederek her türlü tarih tahminini dışlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-45-only-warner-for-fearing",
+      "verseId": "79:45",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "Elçinin görevinin kıyametin vaktini söylemek değil, yalnızca ondan korku ve saygı (haşyet) duyanları uyarmak olduğu belirtilir.",
+      "patternAr": "إِنَّمَآ أَنتَ مُنذِرُ مَن يَخْشَىٰهَا",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "reverent_person",
+        "labelTr": "Kıyametten haşyet duyan kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "serve_as_warner_for_fearing",
+        "labelTr": "Haşyet duyanların uyarıcısı olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:44",
+        "79:46"
+      ],
+      "scopeTr": "Uyarı herkese yöneltilse de ondan fiilen yararlananların haşyet sahipleri olduğu vurgulanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s079-46-seemed-evening-morning",
+      "verseId": "79:46",
+      "familyIds": [
+        "s079-naziat-resurrection-pharaoh-choice",
+        "s010-b-recompense-truth"
+      ],
+      "statementTr": "İnsanların kıyameti gördükleri gün dünyada sanki yalnızca bir akşam veya onun kuşluk vakti kadar kalmış gibi hissedecekleri bildirilir.",
+      "patternAr": "كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوٓا۟ إِلَّا عَشِيَّةً أَوْ ضُحَىٰهَا",
+      "actor": {
+        "id": "humanity",
+        "labelTr": "Kıyameti gören insanlar",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "perceive_earthly_stay_as_brief",
+        "labelTr": "Dünya kalışını bir akşam ya da kuşluk kadar kısa algılama"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "79:42",
+        "79:45"
+      ],
+      "scopeTr": "Kıyamet saatinin uzak görülmesinin yanıltıcı olduğunu, gerçekleştiğinde dünya ömrünün son derece kısa hissedileceğini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s078-r-ask-great-news",
+      "from": "s078-1-what-they-ask",
+      "to": "s078-2-great-news",
+      "type": "explained_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "78:1’deki «birbirlerine neyi soruyorlar?» sorusu, 78:2’de «büyük haberi» yanıtıyla açıklığa kavuşturulur.",
+      "contributionTr": "Sûrenin başındaki soru üslubunun rastgele bir merakı değil, âhiret ve diriliş merkezli büyük haberi hedeflediği netleşir.",
+      "differenceTr": "78:1 soru ve dikkat çekme cümlesi; 78:2 sorulan konunun «büyük haber» diye adlandırılmasıdır.",
+      "scopeTr": "İki ayet tek bir hitap akışında okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-news-dispute",
+      "from": "s078-2-great-news",
+      "to": "s078-3-they-differ",
+      "type": "specified_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Büyük haber, muhatapların hakkında ihtilafa düştükleri mesele olarak nitelenir.",
+      "contributionTr": "Haberin muhataplar arasında tartışma ve inkâr konusu olduğu belirginleşir.",
+      "differenceTr": "78:2 haberin büyüklüğünü bildirir; 78:3 muhatapların bu haber karşısındaki ihtilaf hâlini ekler.",
+      "scopeTr": "İhtilaf, haberin kendi belirsizliğinden değil muhatapların inkâr tutumundan kaynaklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-dispute-soon-know",
+      "from": "s078-3-they-differ",
+      "to": "s102h-78-4-soon-know",
+      "type": "contrasted_with",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Muhatapların büyük haber hakkındaki ihtilaf ve şüphe tutumu, «Hayır! Yakında bilecekler» kesin reddiyle karşıtlanır.",
+      "contributionTr": "Şüphe ve tartışmanın hakikati değiştirmeyeceği, kesin bilgiyle yüzleşmenin kaçınılmaz olduğu görülür.",
+      "differenceTr": "78:3 inkârcıların çekişmeli tutumu; 78:4 ilâhî kesinlik ve uyarı cevabıdır.",
+      "scopeTr": "Mevcut 78:4 önermesi (s102h-78-4-soon-know) yeniden kullanılarak aile tutarlılığı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-soon-know-repeat",
+      "from": "s102h-78-4-soon-know",
+      "to": "s078-5-again-soon-know",
+      "type": "reformulated_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "78:4’teki «Hayır! Yakında bilecekler» uyarısı, 78:5’te «Sonra yine hayır! Yakında bilecekler» ifadesiyle pekiştirilerek yinelenir.",
+      "contributionTr": "Uyarının sıradan bir ihtar değil, kademeli ve kesin bir gerçekleşme bildirimi olduğu güçlenir.",
+      "differenceTr": "78:4 ilk red ve uyarı; 78:5 «sümme» edatıyla şiddetlendirilmiş ikinci vurgudur.",
+      "scopeTr": "Tekrarın ölüm ve diriliş aşamalarına işaret ettiği yorumları açık tutulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-earth-mountains",
+      "from": "s078-6-earth-cradle",
+      "to": "s078-7-mountains-pegs",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Yeryüzünün döşek kılınması, dağların kazıklar kılınmasıyla birlikte yerin yaşanabilirlik düzenini tamamlar.",
+      "contributionTr": "Yaratılış delillerinin insanın yerleşik hayatına hizmet eden bir bütün oluşturduğu görülür.",
+      "differenceTr": "78:6 yerin yayılıp döşenmesi; 78:7 dağların sabitleyici kazıklar olarak konumlandırılmasıdır.",
+      "scopeTr": "İki ayet aynı istifham-ı takrîrî zincirinin parçalarıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-sleep-night",
+      "from": "s078-9-sleep-rest",
+      "to": "s078-10-night-garment",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Uykunun dinlenme kılınması, gecenin bürüyen bir örtü kılınmasıyla tamamlanır.",
+      "contributionTr": "İnsanın biyolojik dinlenme ihtiyacı ile kozmik gece düzeni arasındaki uyum görünür olur.",
+      "differenceTr": "78:9 insan bedenindeki uyku nimeti; 78:10 bu dinlenmeyi çevreleyen gece karanlığıdır.",
+      "scopeTr": "Fizyolojik ve kozmik deliller birbirine indirgenmeden birlikte okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-night-day",
+      "from": "s078-10-night-garment",
+      "to": "s078-11-day-livelihood",
+      "type": "contrasted_with",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Gecenin sükûnet sağlayan örtü işlevi, gündüzün geçim ve çalışma vakti olmasıyla karşıtlık içinde düzenlenir.",
+      "contributionTr": "Zaman döngüsünün dinlenme ve çalışma dengesini gözeten hikmetli bir ölçü taşıdığı anlaşılır.",
+      "differenceTr": "78:10 örtü ve dinlenme zamanı olan gece; 78:11 hareket ve rızık arayışı zamanı olan gündüzdür.",
+      "scopeTr": "Karşıtlık çatışma değil, tamamlayıcı işlev ayrımıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-heavens-lamp",
+      "from": "s078-12-seven-strong-heavens",
+      "to": "s078-13-blazing-lamp",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Üstümüzde yedi sağlam göğün bina edilmesi, ışık ve ısı yayan parlak kandilin yerleştirilmesiyle tamamlanır.",
+      "contributionTr": "Gök mimarisinin yalnız büyüklük değil, yeryüzündeki hayatı besleyen enerji kaynağıyla birlikte kurulduğu görülür.",
+      "differenceTr": "78:12 yedi sağlam göğün yapısı; 78:13 bu sistemdeki parlak güneş kandilidir.",
+      "scopeTr": "Kevnî deliller diriliş kudretine hazırlık işlevi taşır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-rain-grain",
+      "from": "s078-14-rain-from-clouds",
+      "to": "s078-15-produce-grain-plants",
+      "type": "means_to_goal",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Yoğun bulutlardan bol yağmur indirilmesi, topraktan taneler ve bitkiler çıkarma maksadına yöneliktir.",
+      "contributionTr": "Yağmurun tesadüfî bir doğa olayı değil, rızık ve canlandırma gayesine bağlı ilâhî bir araç olduğu görülür.",
+      "differenceTr": "78:14 suyun indirilmesi aracı; 78:15 bu suyla tane ve bitki çıkarılması gayesidir.",
+      "scopeTr": "78:15’teki «li» edatı araç-amaç ilişkisini metin içinde doğrudan kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-plants-gardens",
+      "from": "s078-15-produce-grain-plants",
+      "to": "s078-16-dense-gardens",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Tane ve bitkilerin çıkarılması, sarmaş dolaş gür bahçelerin yetiştirilmesiyle tamamlanır.",
+      "contributionTr": "Toprağın dirilişinin temel besinlerden zengin bahçelere uzanan bereketli yelpazesi görünür olur.",
+      "differenceTr": "78:15 temel tane ve bitkiler; 78:16 sık ağaçlı bahçelerdir.",
+      "scopeTr": "İki ayet aynı ilâhî ihya fiiline bağlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-day-sorting-trumpet",
+      "from": "s078-17-day-of-sorting-appointed",
+      "to": "s078-18-trumpet-crowds",
+      "type": "specified_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Belirlenmiş fasl günü, sûra üflenip insanların bölük bölük gelmesi sahnesiyle somutlaştırılır.",
+      "contributionTr": "Fasl gününün soyut bir tarih değil, bütün insanlığın toplanacağı somut bir kıyamet günü olduğu anlaşılır.",
+      "differenceTr": "78:17 günün belirlenmiş vakit hükmü; 78:18 o gün sûra üflenmesi ve toplanma sahnesidir.",
+      "scopeTr": "78:18, 78:17’deki «yevme’l-fasl» ibaresinden bedel konumundadır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-sky-opened-mountains-mirage",
+      "from": "s078-19-sky-opened-gates",
+      "to": "s078-20-mountains-mirage",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Göğün kapı kapı açılması, dağların yürütülüp serap hâline gelmesiyle kıyametteki kozmik çözülüşü tamamlar.",
+      "contributionTr": "Sûrenin ilk bölümünde sağlamlığı vurgulanan gök ve dağların kıyamette ilâhî emirle çözüleceği görülür.",
+      "differenceTr": "78:19 gök kubbenin açılması; 78:20 yeryüzündeki dağların dağılıp serap olmasıdır.",
+      "scopeTr": "İki ayet 78:6–13’teki yaratılış düzeninin kıyamet günündeki dönüşümünü sergiler.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-hell-ambush-transgressors",
+      "from": "s078-21-hell-ambush",
+      "to": "s078-22-return-for-transgressors",
+      "type": "specified_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Gözetleme yeri olarak bekleyen cehennemin muhatapları, azgınlar için dönüş yeri olduğu belirtilerek sınırlandırılır.",
+      "contributionTr": "Cehennemin keyfî bir tehdit değil, haddi aşan azgınların varış yurdu olduğu netleşir.",
+      "differenceTr": "78:21 cehennemin pusuda hazır oluşu; 78:22 onun azgınlara mahsus dönüş yeri olmasıdır.",
+      "scopeTr": "Azgınlık niteliğinin gerekçeleri 78:27–28’de açıklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-no-coolness-scalding",
+      "from": "s078-24-no-coolness-drink",
+      "to": "s078-25-scalding-pus",
+      "type": "conditioned_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Cehennemde serinlik ve içecek tadılmaması yargısı, kaynar su ve ğassâk istisnasıyla sınırlandırılır.",
+      "contributionTr": "Azabın yalnız yoksunluktan değil, yakıcı ve elem verici bir karşılıktan oluştuğu somutlaşır.",
+      "differenceTr": "78:24 ferahlatıcı her unsurun nefyi; 78:25 «illâ» ile getirilen yakıcı istisnadır.",
+      "scopeTr": "İstisna, serinlik ve içecek yokluğunu hafifletmez, azabın şiddetini vurgular.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-fitting-recompense-no-reckoning",
+      "from": "s078-26-fitting-recompense",
+      "to": "s078-27-expected-no-reckoning",
+      "type": "supported_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Azabın tam uygun bir karşılık (cezâen vifâkâ) olması, onların hesap gününü hiç ummamış olmaları gerekçesiyle desteklenir.",
+      "contributionTr": "Âhiret cezasının adalet temeli, inkârcıların hesabı yok sayan bilinçli tutumuna bağlanır.",
+      "differenceTr": "78:26 cezanın uygunluk hükmü; 78:27 bu hükmün dayandığı hesabı ummama gerekçesidir.",
+      "scopeTr": "78:27–28 birlikte 78:26’nın gerekçesini oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-no-reckoning-denied-signs",
+      "from": "s078-27-expected-no-reckoning",
+      "to": "s078-28-denied-signs-utterly",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Hesap gününü ummama tutumu, Allah’ın ayetlerini şiddetle yalanlama fiiliyle tamamlanır.",
+      "contributionTr": "Sorumluluk bilincinin yokluğu ile vahyi yalanlamanın birbirini besleyen iki yön olduğu görülür.",
+      "differenceTr": "78:27 âhiret hesabını beklememe; 78:28 ilâhî ayetleri ısrarla yalanlamadır.",
+      "scopeTr": "İki gerekçe birlikte azgınlığın mahiyetini ortaya koyar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-recorded-taste",
+      "from": "s078-29-everything-recorded",
+      "to": "s078-30-taste-only-more-torment",
+      "type": "cause_to_consequence",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Her şeyin bir kitapta eksiksiz sayılıp kaydedilmesi, azgınlara «artık tadın, size azaptan başka bir şey artırmayacağız» karşılığını doğurur.",
+      "contributionTr": "Kayıtların eksiksizliği karşısında inkârcının itiraz imkânı kalmadan cezayı tadacağı görülür.",
+      "differenceTr": "78:29 amellerin eksiksiz kaydı; 78:30 bu kayda dayalı kesin azap hükmüdür.",
+      "scopeTr": "«Fezûkû» başındaki «fe» harfi sonuç bağlantısını doğrudan kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-hell-vs-muttaqin",
+      "from": "s078-22-return-for-transgressors",
+      "to": "s078-31-muttaqin-triumph",
+      "type": "contrasted_with",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Azgınların cehennem dönüşü ile muttakîlerin kurtuluş ve zafer yurdu kesin bir karşıtlık içinde sunulur.",
+      "contributionTr": "Fasl gününün adını hak edecek biçimde iki zümrenin akıbetini kesin çizgiyle ayırdığı görülür.",
+      "differenceTr": "78:22 azgınlar için cehennem dönüşü; 78:31 takva sahipleri için kurtuluş ve zaferdir.",
+      "scopeTr": "İki zümrenin zıt akıbeti 78:39’daki iradî tercih çağrısına zemin hazırlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-triumph-gardens",
+      "from": "s078-31-muttaqin-triumph",
+      "to": "s078-32-gardens-vineyards",
+      "type": "specified_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Muttakîler için müjdelenen kurtuluş ve zafer (mefâz), bahçeler ve üzüm bağlarıyla ayrıntılandırılır.",
+      "contributionTr": "Genel kurtuluş müjdesinin cennet nimetleriyle somut karşılığı görünür olur.",
+      "differenceTr": "78:31 genel kurtuluş hükmü; 78:32 bu kurtuluşun ilk somut nimet örneğidir.",
+      "scopeTr": "78:32–35 arası nimetlerin tamamı 78:31’deki mefâzın açılımıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-reward-lord-rahman",
+      "from": "s078-36-reward-ample-gift",
+      "to": "s078-37-lord-heavens-no-address",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Muttakîlere verilen yeterli ilâhî ihsan, verenin göklerin ve yerin Rahmân Rabbi olduğu ve huzurunda kimsenin izinsiz hitap edemeyeceği beyanıyla tamamlanır.",
+      "contributionTr": "Rahmet ve ikramın, mutlak egemenlik ve heybetle birlikte tek Rabde toplandığı görülür.",
+      "differenceTr": "78:36 Rabbin yeterli ihsanı; 78:37 O’nun gökler ve yer üzerindeki mutlak egemenliğidir.",
+      "scopeTr": "78:37’deki «Rabbi’s-semâvâti» ifadesi 78:36’daki «Rabbike» kelimesinin sıfat-bedelidir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-no-address-spirit-permission",
+      "from": "s078-37-lord-heavens-no-address",
+      "to": "s097h-78-38-spirit-angels-stand",
+      "type": "conditioned_by",
+      "familyId": "s095-097-creation-revelation-kadr",
+      "bridgeTr": "Rahmân’ın huzurunda kimsenin konuşma yetkisine sahip olmaması, 78:38’de Rahmân’ın izin verdiği ve doğruyu söyleyen kimse istisnasıyla sınırlandırılır.",
+      "contributionTr": "Kıyamet gününde şefaat ve konuşmanın tamamen ilâhî izne ve hak söz şartına bağlı olduğu netleşir.",
+      "differenceTr": "78:37 genel konuşma yetkisizliği; 78:38 Rûh ve meleklerin saf durduğu günde ilâhî izin istisnasıdır.",
+      "scopeTr": "Mevcut 78:38 önermesi (s097h-78-38-spirit-angels-stand) yeniden kullanılarak aile uyumu sağlanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-true-day-near-warning",
+      "from": "s078-39-true-day-take-return",
+      "to": "s078-40-near-torment-warning",
+      "type": "supported_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Hak olan güne hazırlık olarak Rabbine dönüş yolu tutma çağrısı, yakın azap ve kişinin yaptıklarına bakacağı gün uyarısıyla desteklenir.",
+      "contributionTr": "İradî yöneliş çağrısının aciliyeti, azabın yakınlığı ve geri dönülmez pişmanlık tablosuyla güçlenir.",
+      "differenceTr": "78:39 dileyenin Rabbine dönüş yolu tutma çağrısı; 78:40 yakın azap ve kâfirin pişmanlık uyarısıdır.",
+      "scopeTr": "İki ayet sûrenin sonuç çağrısını ve uyarısını birlikte tamamlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-6-20-53",
+      "from": "s078-6-earth-cradle",
+      "to": "s020-53-earth",
+      "type": "complemented_by",
+      "familyId": "s020-b-moses-pharaoh-response",
+      "bridgeTr": "Nebe’ 78:6’da yeryüzünün döşek (mihâd) kılınması, Tâhâ 20:53’te yerin beşik (mehd) kılınıp onda yollar açılmasıyla birlikte okunur.",
+      "contributionTr": "Yerin yaşanabilirlik ve ulaşılabilirlik nimeti iki sûrede ortak kevnî delil olarak belirginleşir.",
+      "differenceTr": "78:6 kısa istifham-ı takrîrî vurgusu; 20:53 yerin beşik kılınmasını yollar ve yağmurla açan açıklamadır.",
+      "scopeTr": "Farklı sûre bağlamları (diriliş delili / Firavun’a Rab tanıtımı) korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-7-88-19",
+      "from": "s078-7-mountains-pegs",
+      "to": "s088-19-look-at-mountains",
+      "type": "complemented_by",
+      "familyId": "s088-ghashiya-reckoning-signs-reminder",
+      "bridgeTr": "Nebe’ 78:7’de dağların kazıklar kılınması, Ğâşiye 88:19’da dağların nasıl sağlamca dikildiğine bakma çağrısıyla tamamlanır.",
+      "contributionTr": "Dağların yeryüzündeki sabitleyici konumunun hem yaratılış beyanı hem tefekkür çağrısı olduğu görülür.",
+      "differenceTr": "78:7 kazık benzetmesiyle işlevi bildirir; 88:19 muhatabı doğrudan gözlem ve tefekküre çağırır.",
+      "scopeTr": "İki ayet farklı sûrelerin yaratılış delilleri dizisinde yer alır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-10-10-67",
+      "from": "s078-10-night-garment",
+      "to": "s010-67-night",
+      "type": "complemented_by",
+      "familyId": "s010-c-account-revelation-noah",
+      "bridgeTr": "Nebe’ 78:10’da gecenin örtü kılınması, Yûnus 10:67’de gecenin insanın dinlenmesi için var edilmesiyle bütünleşir.",
+      "contributionTr": "Gece örtüsünün ardındaki rahmet amacının sükûnet ve dinlenme olduğu netleşir.",
+      "differenceTr": "78:10 örtü benzetmesini kullanır; 10:67 dinlenme gayesini doğrudan adlandırır.",
+      "scopeTr": "İki ayetin farklı bağlam ve hitap biçimleri korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-14-50-9",
+      "from": "s078-14-rain-from-clouds",
+      "to": "nar-50-9-rain-food",
+      "type": "complemented_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "Nebe’ 78:14’te bulutlardan bol su indirilmesi, Kâf 50:9’da gökten indirilen bereketli suyla bahçeler ve taneler yetiştirilmesiyle tamamlanır.",
+      "contributionTr": "Yağmurla toprağın canlandırılmasının Kur’an’da diriliş kudretinin tekrar eden ortak delili olduğu görülür.",
+      "differenceTr": "78:14 yağmurun yoğun bulutlardan inişini vurgular; 50:9 suyun bereketini ve yetişen ürünleri tek ayette özetler.",
+      "scopeTr": "İki sûrenin diriliş delili kurgusu paralel okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-18-20-102",
+      "from": "s078-18-trumpet-crowds",
+      "to": "s020-102-trumpet",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Nebe’ 78:18’de sûra üflenip bölük bölük gelinmesi, Tâhâ 20:102’deki sûra üfleme günüyle birlikte okunur.",
+      "contributionTr": "Kıyamet toplanmasının sûra üfleme vaktiyle başlayan evrensel bir haşir sahnesi olduğu belirginleşir.",
+      "differenceTr": "78:18 bölük bölük gelişi vurgular; 20:102 sûra üfleme gününde suçluların toplanmasına kapı açar.",
+      "scopeTr": "İki ayet farklı sûrelerde aynı kıyamet anının ayrı yönlerini aktarır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-20-20-105",
+      "from": "s078-20-mountains-mirage",
+      "to": "s020-105-mountains",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Nebe’ 78:20’de dağların yürütülüp serap olması, Tâhâ 20:105’te Rabbin dağları ufalayıp savuracağı bildirimiyle tamamlanır.",
+      "contributionTr": "Dağların kıyametteki akıbetinin hem görüntüde seraplaşma hem maddî olarak savrulma boyutuyla anlatıldığı görülür.",
+      "differenceTr": "78:20 yürütülme ve serap benzetmesi; 20:105 soruya cevap olarak dağların savrulacağı bildirimidir.",
+      "scopeTr": "İki tasvir birbirini tamamlar, tek bir mecaza indirgenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-29-18-49",
+      "from": "s078-29-everything-recorded",
+      "to": "nar-18-49-record",
+      "type": "illustrated_by",
+      "familyId": "nar-world-account",
+      "bridgeTr": "Nebe’ 78:29’da her şeyin bir kitapta eksiksiz sayılıp kaydedilmesi ilkesi, Kehf 18:49’da günahkârların amel defteri karşısındaki şaşkınlığıyla somutlaşır.",
+      "contributionTr": "İlâhî kaydın küçük büyük hiçbir şeyi dışarıda bırakmadığı, hesap sahnesindeki tanıklıkla görünür olur.",
+      "differenceTr": "78:29 Allah’ın her şeyi kaydettiğini haber verir; 18:49 günahkârların bu kaydı görünce verdikleri tepkiyi aktarır.",
+      "scopeTr": "Kayıt ilkesi ile hesap anındaki itiraf ayrı konuşmacılara aittir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-35-88-11",
+      "from": "s078-35-no-idle-talk-lying",
+      "to": "s088-11-no-idle-talk",
+      "type": "complemented_by",
+      "familyId": "s088-ghashiya-reckoning-signs-reminder",
+      "bridgeTr": "Nebe’ 78:35’te cennette boş söz ve yalanlama işitilmemesi, Ğâşiye 88:11’deki boş söz işitilmemesi tasviriyle bütünleşir.",
+      "contributionTr": "Cennet huzurunun yalan, incitme ve anlamsız sözden arınmış iletişim ortamı olarak iki sûrede ortak vurgulandığı görülür.",
+      "differenceTr": "78:35 boş sözün yanına yalanlamayı da ekler; 88:11 yüksek cennette boş sözün yokluğunu özetler.",
+      "scopeTr": "Farklı sûrelerin cennet tasvirleri kendi bağlamında korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s078-r-78-40-89-24",
+      "from": "s078-40-near-torment-warning",
+      "to": "s089-24-wish-sent-ahead",
+      "type": "complemented_by",
+      "familyId": "s089-090-trial-steep-path",
+      "bridgeTr": "Nebe’ 78:40’ta kişinin ellerinin önceden gönderdiğine bakacağı ve kâfirin toprak olmayı dileyeceği uyarı, Fecr 89:24’te insanın «keşke hayatım için önceden amel gönderseydim» pişmanlığıyla tamamlanır.",
+      "contributionTr": "Önceden gönderilen amellerin (mâ kaddemet) hesap günündeki belirleyiciliği ve geç kalmış pişmanlık iki sûrede birlikte görülür.",
+      "differenceTr": "78:40 kâfirin yok olmayı temenni etmesi; 89:24 insanın salih amel hazırlamamış olmaktan duyduğu hayıflanmadır.",
+      "scopeTr": "İki pişmanlık ifadesi ayrı sûre kapanışlarında geçer.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-oath-pull-draw",
+      "from": "s079-1-oath-pulling-violently",
+      "to": "s079-2-oath-drawing-gently",
+      "type": "contrasted_with",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "79:1’de şiddetle söküp çıkaranlara yemin edilmesi, 79:2’de yumuşaklıkla çekip alanlara yemin edilmesiyle karşıtlık oluşturur.",
+      "contributionTr": "Yemin dizisinin başında iki farklı uygulama veya durumun (şiddetli ve yumuşak) yan yana konduğu görülür.",
+      "differenceTr": "79:1 sert ve derin söküş; 79:2 kolay ve yumuşak çekiş niteliğidir.",
+      "scopeTr": "Tefsirde mümin ve kâfir ruhlarının alınışı veya farklı melekî görevler yorumları açık bırakılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-oath-race-manage",
+      "from": "s079-4-oath-racing-ahead",
+      "to": "s079-5-oath-managing-affair",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Öne geçip yarışanlara yemin, ilâhî emri tedbir edip yürütenlere yeminle tamamlanır.",
+      "contributionTr": "Yemin dizisinin hareketten düzenli emir icrasına doğru doruğa ulaştığı görülür.",
+      "differenceTr": "79:4 sürat ve öncelik; 79:5 ilâhî emrin tedbir ve icrasıdır.",
+      "scopeTr": "Beşli yemin dizisi kıyamet sarsıntısının kesinliğine hazırlık yapar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-first-quake-second",
+      "from": "s079-6-day-quake-shakes",
+      "to": "s079-7-followed-by-second",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "İlk büyük sarsıntının (râcife) vukuu, hemen ardından ikinci sarsıntının (râdife) gelmesiyle tamamlanır.",
+      "contributionTr": "Kıyamet sürecinin tek bir an değil, birbirini izleyen iki kesin aşamadan oluştuğu anlaşılır.",
+      "differenceTr": "79:6 ilk sarsıntı; 79:7 onu takip eden ikinci sarsıntıdır.",
+      "scopeTr": "İki üfleme (sûr) yorumu bu ardışıklıkla uyumludur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-quake-hearts-pounding",
+      "from": "s079-6-day-quake-shakes",
+      "to": "s079-8-hearts-pounding",
+      "type": "cause_to_consequence",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Büyük sarsıntı gününün gelmesi, kalplerin şiddetli korkuyla çarpması sonucuna bağlanır.",
+      "contributionTr": "Kıyametin kozmik sarsıntısının insan vicdanında doğurduğu derin dehşet görünür olur.",
+      "differenceTr": "79:6 evrensel sarsıntı olayı; 79:8 o günde kalplerin içine düştüğü korkudur.",
+      "scopeTr": "Dehşet hâli özellikle hazırlıksız inkârcılar için belirgindir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-hearts-eyes-downcast",
+      "from": "s079-8-hearts-pounding",
+      "to": "s079-9-eyes-humbled",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Korkuyla çarpan kalpler, zilletle öne eğilmiş gözlerle birlikte tasvir edilir.",
+      "contributionTr": "İçteki kaygı ile dışa yansıyan mahcubiyetin aynı hesap sahnesini tamamladığı görülür.",
+      "differenceTr": "79:8 kalbin içsel sarsıntısı; 79:9 gözlerin zilletle yere eğilmesidir.",
+      "scopeTr": "İki ayet tek bir psikolojik-bedensel korku tablosu çizer.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-objection-return-bones",
+      "from": "s079-10-objection-returned-first-state",
+      "to": "s079-11-objection-decayed-bones",
+      "type": "specified_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "İnkârcıların ilk hâle döndürülme itirazı, çürümüş kemikler hâline geldikten sonra dirilme sorusuyla somutlaştırılır.",
+      "contributionTr": "İnkârın temel dayanağının bedenin çürümesini ilâhî kudrete engel görmek olduğu anlaşılır.",
+      "differenceTr": "79:10 genel dönüş itirazı; 79:11 çürümüş kemik örneğiyle somutlaştırılmış itirazdır.",
+      "scopeTr": "Her iki ayet de inkârcıların aktarılan sözleridir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-objection-single-blast",
+      "from": "s079-12-losing-return-scoff",
+      "to": "s079-13-only-single-blast",
+      "type": "contrasted_with",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "İnkârcıların dirilişi «zararlı dönüş» diye alaya alması, dirilişin Allah için yalnızca tek bir sayhadan ibaret olduğu bildirimiyle reddedilir.",
+      "contributionTr": "İnsan gözünde imkânsız veya alay konusu sayılan dirilişin ilâhî kudret açısından son derece kolay olduğu görülür.",
+      "differenceTr": "79:12 inkârcıların alaycı küçümsemesi; 79:13 ilâhî kudretin tek çağrıyla gerçekleşen kesin cevabıdır.",
+      "scopeTr": "Alaycı iddia ile ilâhî gerçeklik karşıt konuşmacılarla ayrılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-single-blast-plain",
+      "from": "s079-13-only-single-blast",
+      "to": "s079-14-suddenly-on-plain",
+      "type": "cause_to_consequence",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Tek bir şiddetli çağrının (zecre) vuku bulması, insanların anında açık mahşer düzlüğünde hazır olmaları sonucunu doğurur.",
+      "contributionTr": "Diriliş emri ile gerçekleşmesi arasında hiçbir gecikme veya zorluk bulunmadığı görülür.",
+      "differenceTr": "79:13 tek bir sayha sebebi; 79:14 insanların anında sâhirede toplanması sonucudur.",
+      "scopeTr": "«Feizâ» ifadesi ânî sebep-sonuç geçişini kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-moses-story-tuwa",
+      "from": "s079-15-story-of-moses",
+      "to": "s079-16-called-valley-tuwa",
+      "type": "specified_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Mûsâ’nın haberi sorusu, Rabbinin ona kutsal Tuvâ vadisinde seslenmesi sahnesiyle ayrıntılandırılır.",
+      "contributionTr": "Kıssanın doğrudan vahiy ve görevlendirme anından başlatıldığı görülür.",
+      "differenceTr": "79:15 kıssaya dikkat çekici giriş sorusu; 79:16 Tuvâ vadisindeki ilâhî çağrı olayıdır.",
+      "scopeTr": "79:16, 79:15’teki Mûsâ haberinin ilk tarihsel adımıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-go-pharaoh-purify",
+      "from": "s079-17-go-to-pharaoh-transgressed",
+      "to": "s079-18-invite-to-purify",
+      "type": "means_to_goal",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Mûsâ’nın azgınlaşan Firavun’a gitme görevi, onu arınmaya davet etme gayesine yöneliktir.",
+      "contributionTr": "Peygamberlik görevinin öncelikle cezalandırma değil, azgın muhatabı arınmaya çağırma amacı taşıdığı görülür.",
+      "differenceTr": "79:17 Firavun’a gitme hareket emri; 79:18 bu gidişin hedefi olan arınma davetidir.",
+      "scopeTr": "Tebliğ yöntemi yumuşak soru üslubuyla sunulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-purify-guide-fear",
+      "from": "s079-18-invite-to-purify",
+      "to": "s079-19-guide-to-lord-fear",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Arınma daveti, Firavun’u Rabbine yöneltip haşyet duymasına rehberlik etme teklifiyle tamamlanır.",
+      "contributionTr": "Arınmanın soyut bir ahlâk değil, Rabbe yönelme ve haşyet bilinciyle bütünleştiği görülür.",
+      "differenceTr": "79:18 kötülük ve kibrinden arınma; 79:19 Rabbe iletilip saygıyla korkma aşamasıdır.",
+      "scopeTr": "İki ayet Mûsâ’nın Firavun’a sunacağı davetin çekirdeğini oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-great-sign-denied",
+      "from": "s079-20-showed-great-sign",
+      "to": "s079-21-denied-disobeyed",
+      "type": "contrasted_with",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Mûsâ’nın en büyük mucizeyi göstermesi, Firavun’un yalanlayıp isyan etmesiyle karşıtlık oluşturur.",
+      "contributionTr": "Firavun’un reddinin delil yokluğundan değil, açık mucizeye rağmen direnmesinden kaynaklandığı belirginleşir.",
+      "differenceTr": "79:20 açık ilâhî delilin sunulması; 79:21 bu delilin yalanlanıp isyanla karşılanmasıdır.",
+      "scopeTr": "İki ayet kıssada hüccetin ikame edildiğini gösterir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-gathered-claimed",
+      "from": "s079-23-gathered-proclaimed",
+      "to": "nar-79-24-pharaoh-claim",
+      "type": "specified_by",
+      "familyId": "nar-pharaoh-reversal",
+      "bridgeTr": "Firavun’un topluluğunu toplayıp seslenmesi, 79:24’te «en yüce rabbiniz benim» iddiasıyla somutlaşır.",
+      "contributionTr": "Firavun’un azgınlığının gizli bir kibir değil, halka açık ulûhiyet iddiasına dönüştüğü görülür.",
+      "differenceTr": "79:23 toplama ve seslenme eylemi; 79:24 bu seslenişin aktarılan iddia içeriğidir.",
+      "scopeTr": "Mevcut 79:24 önermesi (nar-79-24-pharaoh-claim) yeniden kullanılır; 79:24–26 arasındaki mevcut anlatı bağları korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-harder-create-sky-raised",
+      "from": "s079-27-harder-create-or-sky",
+      "to": "s079-28-raised-ceiling-proportioned",
+      "type": "specified_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Göğün bina edilmesi vurgusu, tavanının yükseltilip kusursuz bir ölçüyle düzenlenmesiyle ayrıntılandırılır.",
+      "contributionTr": "Göğün yaratılışındaki azamet ve denge, insanı yeniden yaratmanın kolaylığına delil olarak somutlaşır.",
+      "differenceTr": "79:27 göğün yaratılışıyla mukayese sorusu; 79:28 göğün yükseltilip düzenlenme ayrıntısıdır.",
+      "scopeTr": "79:28–29 gök yaratılışının detaylarını verir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-sky-earth-spread",
+      "from": "s079-27-harder-create-or-sky",
+      "to": "s079-30-earth-spread-out",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Göğün bina edilmesi delili, ardından yeryüzünün yayılıp yaşama elverişli kılınmasıyla tamamlanır.",
+      "contributionTr": "Diriliş kudretinin hem gök mimarisinde hem yeryüzü düzeninde birlikte tezahür ettiği görülür.",
+      "differenceTr": "79:27 göğün inşası; 79:30 yerin yayılıp döşenmesidir.",
+      "scopeTr": "Gök ve yer delilleri tek bir kudret argümanının iki kanadıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-earth-water-mountains-provision",
+      "from": "s079-31-brought-water-pasture",
+      "to": "s079-33-provision-for-you-livestock",
+      "type": "means_to_goal",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Yerden su ve otlağın çıkarılması, insanlar ve hayvanları için geçimlik sağlama amacına bağlanır.",
+      "contributionTr": "Kozmik düzenin insan ve canlı hayatına hizmet eden merhametli bir gaye taşıdığı anlaşılır.",
+      "differenceTr": "79:31 su ve otlak çıkarma fiili; 79:33 bunun insanlar ve hayvanlar için geçimlik olması maksadıdır.",
+      "scopeTr": "79:33, 79:30–32’deki yer hazırlığının tamamına yönelik gaye bildirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-overwhelming-catastrophe-remember",
+      "from": "s079-34-great-overwhelming-event",
+      "to": "s079-35-man-remembers-striving",
+      "type": "cause_to_consequence",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Her şeyi bastıran en büyük felaketin gelmesi, insanın dünyada yaptığı bütün çabaları hatırlaması sonucunu doğurur.",
+      "contributionTr": "Dünyada unutulan veya hafife alınan amellerin kıyamet ânında tam bir yüzleşmeyle hatırlanacağı görülür.",
+      "differenceTr": "79:34 kıyamet olayının gelişi; 79:35 insanın kendi çabasını hatırlamasıdır.",
+      "scopeTr": "Hatırlamanın geç kalmışlığı 79:37–39’daki azgınlar için ağırlaşır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-transgressor-prefer-world",
+      "from": "s079-37-whoever-transgressed",
+      "to": "s079-38-preferred-worldly-life",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Azgınlık etme tutumu, dünya hayatını âhirete tercih etme tavrıyla tamamlanır.",
+      "contributionTr": "Azgınlığın yalnız siyasî kibir değil, dünya hayatını her şeyin önüne geçiren değer sapması olduğu görülür.",
+      "differenceTr": "79:37 sınırı aşma; 79:38 dünya hayatını öncelikli kılmadır.",
+      "scopeTr": "İki nitelik birlikte 79:39’daki cehennem karşılığının şartını kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-transgressor-hell-abode",
+      "from": "s079-38-preferred-worldly-life",
+      "to": "s079-39-hell-is-abode",
+      "type": "cause_to_consequence",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Azgınlık ve dünya hayatını tercih etme tutumu, cehennemin barınak olması sonucuna bağlanır.",
+      "contributionTr": "Dünyayı mutlaklaştıran tercihin âhiretteki karşılığının kesin bir uyarı olarak konduğu görülür.",
+      "differenceTr": "79:38 dünya hayatını öne geçirme sebebi; 79:39 cehennemin barınak olması sonucudur.",
+      "scopeTr": "Sonuç, 79:37’deki azgınlık şartıyla birlikte işler.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-hell-abode-displayed",
+      "from": "s079-39-hell-is-abode",
+      "to": "s102h-79-36-hellfire-displayed",
+      "type": "complemented_by",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Azgınların barınağının cehennem olması, 79:36’da cehennemin görene apaçık sergilenmesi sahnesiyle bütünleşir.",
+      "contributionTr": "Cehennemin gizli bir tehdit değil, hesap gününde apaçık görülecek bir barınak olduğu belirginleşir.",
+      "differenceTr": "79:39 azgınların barınağı hükmü; 79:36 cehennemin görene açıkça gösterilmesi sahnesidir.",
+      "scopeTr": "Mevcut 79:36 önermesi (s102h-79-36-hellfire-displayed) yeniden kullanılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-fear-lord-paradise",
+      "from": "s079-40-feared-standing-restrained-desire",
+      "to": "s079-41-paradise-is-abode",
+      "type": "cause_to_consequence",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Rabbinin makamından korkup nefsi hevâdan alıkoyma, cennetin barınak olması karşılığına bağlanır.",
+      "contributionTr": "Kurtuluşun imanî sorumluluk bilinci (haşyet) ile ahlâkî özdenetimin (nefsi dizginleme) birleşimine bağlı olduğu görülür.",
+      "differenceTr": "79:40 korku ve nefsi alıkoyma şartı; 79:41 cennet barınağı mükâfatıdır.",
+      "scopeTr": "İki ayet sûrenin olumlu kurtuluş ölçütünü kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-transgressor-vs-fearing",
+      "from": "s079-39-hell-is-abode",
+      "to": "s079-41-paradise-is-abode",
+      "type": "contrasted_with",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Azgın ve dünyaya düşkünlerin cehennem barınağı ile nefsini dizginleyenlerin cennet barınağı kesin bir karşıtlıkla ayrılır.",
+      "contributionTr": "İnsanlığın önündeki iki temel yolun (hevâya uymak / Rabbin makamından çekinmek) zıt sonuçları netleşir.",
+      "differenceTr": "79:39 cehennem barınağı; 79:41 cennet barınağıdır.",
+      "scopeTr": "79:37–39 ve 79:40–41 blokları simetrik bir karşıtlık oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-ask-hour-lord-end",
+      "from": "s079-42-ask-about-hour",
+      "to": "s079-44-ultimate-knowledge-lord",
+      "type": "explained_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Kıyamet saatinin ne zaman kopacağı sorusu, onun nihai bilgisinin yalnızca Rabbe ait olduğu gerçeğiyle yanıtlanır.",
+      "contributionTr": "Vakit merakının peygamberlik sınırını aştığı ve bu bilginin yalnız ilâhî ilme mahsus olduğu kesinleşir.",
+      "differenceTr": "79:42 muhatapların vakit sorusu; 79:44 nihai bilginin Rabbe aidiyetidir.",
+      "scopeTr": "79:43 elçinin bu vakti bildirme konumunda olmadığını vurgulayarak geçişi sağlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-hour-warner-fearing",
+      "from": "s079-44-ultimate-knowledge-lord",
+      "to": "s079-45-only-warner-for-fearing",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Kıyamet bilgisinin Rabbe aidiyeti, elçinin görevinin yalnızca ondan haşyet duyanları uyarmak olmasıyla tamamlanır.",
+      "contributionTr": "Gaybî tarih bilgisi ile nebevî uyarı görevinin sınırları net biçimde ayrılır.",
+      "differenceTr": "79:44 vakit bilgisinin Allah’a hasredilmesi; 79:45 elçinin uyarıcılık görevidir.",
+      "scopeTr": "Haşyet vurgusu sûre içindeki 79:19, 79:26 ve 79:40 ile tematik bütünlük kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-hour-brief-stay",
+      "from": "s079-42-ask-about-hour",
+      "to": "s079-46-seemed-evening-morning",
+      "type": "complemented_by",
+      "familyId": "s079-naziat-resurrection-pharaoh-choice",
+      "bridgeTr": "Kıyamet vaktini soranlara, onu gördükleri gün dünyada yalnızca bir akşam veya kuşluk kadar kalmış gibi hissedecekleri bildirilir.",
+      "contributionTr": "Önemli olanın kıyamet tarihini bilmek değil, son derece kısa hissedilecek dünya ömrünü hazırlıklı geçirmek olduğu anlaşılır.",
+      "differenceTr": "79:42 vakit sorma tavrı; 79:46 kıyamet ânındaki zaman algısıdır.",
+      "scopeTr": "Sûreyi kapatan uyarı, vakit tartışmasını ahlâkî hazırlık bilincine çevirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-9-88-2",
+      "from": "s079-9-eyes-humbled",
+      "to": "s088-2-faces-humiliated",
+      "type": "complemented_by",
+      "familyId": "s088-ghashiya-reckoning-signs-reminder",
+      "bridgeTr": "Nâziât 79:9’da gözlerin zilletle öne eğilmesi, Ğâşiye 88:2’de o gün birtakım yüzlerin zillet içinde eğilmiş olmasıyla bütünleşir.",
+      "contributionTr": "Hesap günündeki mahcubiyet ve korkunun hem gözlerde hem yüzlerde yansıyan ortak kıyamet tablosu görülür.",
+      "differenceTr": "79:9 korkan kalplerin gözlerini; 88:2 genel olarak yüzlerin zillet hâlini tasvir eder.",
+      "scopeTr": "İki ayet farklı sûrelerin kıyamet başlangıç sahnelerinde yer alır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-11-36-78",
+      "from": "s079-11-objection-decayed-bones",
+      "to": "nar-36-78-objection",
+      "type": "reformulated_by",
+      "familyId": "nar-resurrection-argument",
+      "bridgeTr": "Nâziât 79:11’deki «çürümüş kemikler olduktan sonra mı?» itirazı, Yâsîn 36:78’deki «çürümüş kemikleri kim diriltecek?» sorusuyla paralel biçimde dile getirilir.",
+      "contributionTr": "İnkârcıların dirilişe yönelik temel itirazının Kur’an’da aynı çürümüş kemik argümanı etrafında tekrarlandığı görülür.",
+      "differenceTr": "79:11 toplu inkâr sorusu; 36:78 tekil bir itirazcının elçiye yönelttiği sorudur.",
+      "scopeTr": "Her iki ayet de aktarılan itiraz cümlesidir; cevapları kendi sûrelerinde verilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-16-20-12",
+      "from": "s079-16-called-valley-tuwa",
+      "to": "s020-12-valley",
+      "type": "complemented_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Nâziât 79:16’da Rabbinin Mûsâ’ya kutsal Tuvâ vadisinde seslenmesi, Tâhâ 20:12’de Mûsâ’ya kutsal Tuvâ vadisinde olduğunun doğrudan bildirilmesiyle tamamlanır.",
+      "contributionTr": "Kısa kıssa özeti ile ayrıntılı vahiy diyaloğunun aynı mekân ve olay etrafında örtüştüğü görülür.",
+      "differenceTr": "79:16 üçüncü şahıs özeti; 20:12 doğrudan ilâhî hitap içindeki mekân bildirimidir.",
+      "scopeTr": "İki sûrenin anlatım yoğunluğu farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-17-20-24",
+      "from": "s079-17-go-to-pharaoh-transgressed",
+      "to": "nar-20-24-mission",
+      "type": "reformulated_by",
+      "familyId": "nar-moses-call",
+      "bridgeTr": "Nâziât 79:17’deki «Firavun’a git, çünkü o azgınlaştı» emri, Tâhâ 20:24’teki aynı görevlendirme emriyle birebir paralel kurulur.",
+      "contributionTr": "Firavun’a gönderilişin temel gerekçesinin «tağâ» (azgınlık) olduğu iki sûrede ortak eksen olarak teyit edilir.",
+      "differenceTr": "79:17 arınma ve haşyet davetine; 20:24 Mûsâ’nın göğüs genişliği duasına ve Harun talebine açılır.",
+      "scopeTr": "İki sûrenin sonraki anlatı akışları ayrı tutulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-18-87-14",
+      "from": "s079-18-invite-to-purify",
+      "to": "s087-14-purified-succeeds",
+      "type": "supported_by",
+      "familyId": "s087-ala-glorification-reminder",
+      "bridgeTr": "Mûsâ’nın Firavun’u arınmaya (tezekkî) davet etmesi, A’lâ 87:14’teki «arınan kurtuluşa erdi» genel ilkesiyle desteklenir.",
+      "contributionTr": "Arınma çağrısının yalnız Firavun’a özel bir teklif değil, kurtuluşun evrensel ölçütü olduğu görülür.",
+      "differenceTr": "79:18 belirli bir muhataba (Firavun) yöneltilen davet; 87:14 arınan herkes için geçerli genel kurtuluş hükmüdür.",
+      "scopeTr": "Tezekkî kavramı iki ayette de şirk ve azgınlıktan arınma anlamında ortaktır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-21-20-56",
+      "from": "s079-21-denied-disobeyed",
+      "to": "s020-56-deny",
+      "type": "complemented_by",
+      "familyId": "s020-b-moses-pharaoh-response",
+      "bridgeTr": "Nâziât 79:21’de Firavun’un yalanlayıp isyan etmesi, Tâhâ 20:56’da bütün ayetler gösterilmesine rağmen yalanlayıp direnmesiyle tamamlanır.",
+      "contributionTr": "Firavun’un inkârının açık delillere rağmen sürdürülen inatçı bir red olduğu iki sûrede pekişir.",
+      "differenceTr": "79:21 yalanlama ve isyanı (asâ); 20:56 yalanlama ve kabulden kaçınmayı (ebâ) vurgular.",
+      "scopeTr": "İki ayet aynı tarihsel tutumun farklı yönlerini kaydeder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-27-91-5",
+      "from": "s079-27-harder-create-or-sky",
+      "to": "s091-5-oath-sky-built",
+      "type": "complemented_by",
+      "familyId": "s091-092-purification-striving",
+      "bridgeTr": "Nâziât 79:27’de göğün bina edilmesinin diriliş kudretine delil getirilmesi, Şems 91:5’te göğe ve onu bina edene yemin edilmesiyle bütünleşir.",
+      "contributionTr": "Göğün inşasının hem diriliş akıl yürütmesinde hem yemin üslubunda ilâhî kudretin büyük işareti olarak anıldığı görülür.",
+      "differenceTr": "79:27 istifham-ı inkârî ile mukayese kurar; 91:5 yeminle göğün inşasına dikkat çeker.",
+      "scopeTr": "Farklı üslup ve sûre işlevleri korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-31-87-4",
+      "from": "s079-31-brought-water-pasture",
+      "to": "s087-4-brought-forth-pasture",
+      "type": "complemented_by",
+      "familyId": "s087-ala-glorification-reminder",
+      "bridgeTr": "Nâziât 79:31’de yerden su ve otlak çıkarılması, A’lâ 87:4’te Rabbin yeryüzünden otlak çıkarmasıyla birlikte okunur.",
+      "contributionTr": "Canlıların rızkı olan otlağın çıkarılmasının ilâhî yaratma ve rızıklandırma sıfatının somut göstergesi olduğu görülür.",
+      "differenceTr": "79:31 su ve otlağı insan-hayvan geçimliği bağlamında; 87:4 otlağı Rabbin tesbih edilen sıfatları içinde anar.",
+      "scopeTr": "İki ayetin bağlam farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-35-89-23",
+      "from": "s079-35-man-remembers-striving",
+      "to": "s089-23-hell-brought-remembrance",
+      "type": "complemented_by",
+      "familyId": "s089-090-trial-steep-path",
+      "bridgeTr": "Nâziât 79:35’te insanın o gün bütün çabasını hatırlaması, Fecr 89:23’te cehennem getirildiğinde insanın hatırlayıp ancak bunun artık fayda vermemesiyle tamamlanır.",
+      "contributionTr": "Kıyamet günündeki hatırlamanın gerçeği kavratacağı fakat inkârcı için telafi imkânı sunmayacağı anlaşılır.",
+      "differenceTr": "79:35 çabanın hatırlanmasını bildirir; 89:23 bu hatırlamanın artık fayda vermeyeceğini açıkça ekler.",
+      "scopeTr": "İki ayet hesap günündeki geç farkındalığı birlikte aydınlatır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-38-87-16",
+      "from": "s079-38-preferred-worldly-life",
+      "to": "nar-87-16-prefer-world",
+      "type": "reformulated_by",
+      "familyId": "nar-world-account",
+      "bridgeTr": "Nâziât 79:38’deki dünya hayatını tercih etme (âsere’l-hayâte’d-dünyâ) niteliği, A’lâ 87:16’daki «siz dünya hayatını tercih ediyorsunuz» eleştirisiyle yeniden ifade edilir.",
+      "contributionTr": "Dünyayı âhiretin önüne geçirmenin Kur’an’da temel bir ahlâkî sapma ölçütü olduğu belirginleşir.",
+      "differenceTr": "79:38 azgın tipolojisinin şartı içinde üçüncü şahısla; 87:16 doğrudan muhataplara yönelen eleştiriyle kurulur.",
+      "scopeTr": "87:17’deki âhiretin daha hayırlı ve kalıcı olması vurgusu bu eleştiriyi derinleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-40-14-14",
+      "from": "s079-40-feared-standing-restrained-desire",
+      "to": "s014-14-fear",
+      "type": "complemented_by",
+      "familyId": "s014-a-message-responsibility",
+      "bridgeTr": "Nâziât 79:40’ta Rabbinin makamından korkma (hâfe makâme Rabbihî) şartı, İbrâhîm 14:14’teki «makamımdan korkanlar» ölçütüyle bütünleşir.",
+      "contributionTr": "Allah’ın huzurunda hesap verme bilincinin hem dünyevî ilâhî yardımın hem uhrevî cennet barınağının ortak şartı olduğu görülür.",
+      "differenceTr": "79:40 buna nefsi hevâdan alıkoymayı ekleyip cenneti vaat eder; 14:14 zalimlerden sonra yurda yerleştirme vaadini buna bağlar.",
+      "scopeTr": "İki vaadin dünya ve âhiret düzlemleri birbirine karıştırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-42-7-187",
+      "from": "s079-42-ask-about-hour",
+      "to": "s007-187-ask",
+      "type": "complemented_by",
+      "familyId": "s007-h-revelation-response",
+      "bridgeTr": "Nâziât 79:42’de elçiye kıyamet saatinin ne zaman gelip çatacağının sorulması, A’râf 7:187’deki aynı soruyla birlikte okunur.",
+      "contributionTr": "İnkârcıların kıyamet tarihini sıkıştırarak sorma tavrının Mekkî sûrelerde tekrar eden ortak bir itiraz kalıbı olduğu görülür.",
+      "differenceTr": "79:42 kısa ve özlü soru aktarımı; 7:187 ardından kıyametin ağırlığını ve ansızın gelişini açan geniş cevabın girişidir.",
+      "scopeTr": "İki sûrenin cevap derinliği farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-44-7-187",
+      "from": "s079-44-ultimate-knowledge-lord",
+      "to": "s007-187-knowledge",
+      "type": "explained_by",
+      "familyId": "s007-h-revelation-response",
+      "bridgeTr": "Nâziât 79:44’te kıyamet saatinin nihai bilgisinin Rabbe ait olması, A’râf 7:187’de bu bilginin yalnız Rabbin katında olduğu ve elçiye bunu açıkça söylemesinin emredilmesiyle açıklanır.",
+      "contributionTr": "«İlâ Rabbike müntehâhâ» ifadesinin kıyamet vaktini yalnız Allah’ın bilmesi anlamına geldiği netleşir.",
+      "differenceTr": "79:44 özlü bir tahsis cümlesi; 7:187 bunu doğrudan «ilmi ancak Rabbimin katındadır» diyerek açıklayan tebliğ emridir.",
+      "scopeTr": "İki ayet de gaybî vakit bilgisini Allah’a hasreder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-45-87-10",
+      "from": "s079-45-only-warner-for-fearing",
+      "to": "s087-10-fearing-remembers",
+      "type": "complemented_by",
+      "familyId": "s087-ala-glorification-reminder",
+      "bridgeTr": "Nâziât 79:45’te elçinin kıyametten haşyet duyanların uyarıcısı olması, A’lâ 87:10’da haşyet duyan kimsenin öğüt alacağı ilkesiyle tamamlanır.",
+      "contributionTr": "Uyarı ve öğütten yararlanmanın temel içsel şartının Allah’a karşı saygı ve korku (haşyet) olduğu belirginleşir.",
+      "differenceTr": "79:45 elçinin uyarıcılık rolünü haşyet sahiplerine bağlar; 87:10 öğüt alma sonucunu haşyet sahibine bağlar.",
+      "scopeTr": "İki ayet tebliğin herkese ulaşmasını değil, kimde meyve verdiğini açıklar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s079-r-79-46-10-45",
+      "from": "s079-46-seemed-evening-morning",
+      "to": "s010-45-gather",
+      "type": "complemented_by",
+      "familyId": "s010-b-recompense-truth",
+      "bridgeTr": "Nâziât 79:46’da kıyameti görenlerin dünyada bir akşam veya kuşluk kadar kalmış gibi hissetmeleri, Yûnus 10:45’te toplanma gününde gündüzün bir saati kadar kalınmış sanılmasıyla bütünleşir.",
+      "contributionTr": "Âhiretin haşmeti karşısında dünya ömrünün son derece kısa algılanacağı gerçeği iki sûrede ortak uyarı olarak pekişir.",
+      "differenceTr": "79:46 akşam veya kuşluk benzetmesini; 10:45 gündüzün bir saati ve insanların birbirini tanıması sahnesini kullanır.",
+      "scopeTr": "İki benzetme de dünya hayatının geçiciliğini vurgular.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "78:12",
+      "toVerse": "12:48",
+      "reasonTr": "«سَبْعًا شِدَادًا» ibaresi 78:12’de insanların üstüne bina edilen yedi sağlam göğü, 12:48’de ise Yûsuf’un rüya tabirindeki yedi zorlu kıtlık yılını ifade eder; aynı lafız ve kök (sbE/$dd) örtüşmesi kavramsal anlam bağı kurmaz."
+    },
+    {
+      "fromVerse": "78:24",
+      "toVerse": "21:69",
+      "reasonTr": "«بَرْدًا» (brd) kelimesi 78:24’te cehennemdeki azgınların serinlik tatmayacağını, 21:69’da ise Hz. İbrâhîm’in atıldığı ateşe verilen «serin ve esenlikli ol» emrini anlatır; farklı olay ve muhataplar arasında anlam köprüsü kurulmaz."
+    },
+    {
+      "fromVerse": "79:1",
+      "toVerse": "15:47",
+      "reasonTr": "«nzE» kökü 79:1’de şiddetle söküp çıkaranlara (en-nâziât) edilen yeminde, 15:47’de ise cennet ehlinin göğüslerindeki kinin giderilmesinde geçer; ortak fiil kökü iki ayet arasında önermesel bağ oluşturmaz."
+    },
+    {
+      "fromVerse": "79:3",
+      "toVerse": "87:1",
+      "reasonTr": "«sbH» kökü 79:3’te hızla yüzüp süzülenlere (es-sâbihât) edilen yeminde hareket anlamında, 87:1’de ise Yüce Rabbin adını tesbih etme emrinde ibadet anlamında kullanılır; eşköklü anlam ayrışması nedeniyle bağ kurulmaz."
+    }
+  ]
+}
