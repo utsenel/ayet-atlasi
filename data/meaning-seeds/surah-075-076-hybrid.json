@@ -1,0 +1,3859 @@
+{
+  "metadata": {
+    "id": "surah-075-076-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [
+    {
+      "id": "s075-qiyama-resurrection-reckoning",
+      "titleTr": "Kıyâmet: Diriliş yemini, hesap şahitliği ve ölüm anı",
+      "questionTr": "Kıyâmet sûresi insanın diriliş inkârını, kendi nefsine şahitliğini, vahyi alma âdâbını, âhiretteki iki yüz tablosunu ve ölüm anındaki dönüşü nasıl kurar?",
+      "summaryTr": "Kıyâmet sûresindeki diriliş yemini, kemiklerin ve parmak uçlarının yeniden düzenlenmesi, kıyamet sahneleri, vahyi acele etmeden dinleme emri, nurlu ve asık yüzler karşıtlığı, ölüm anı ve yaratılış delili sınırlı Arapça önermelerle ilişkilendirilir.",
+      "searchTermsTr": [
+        "kıyamet",
+        "nefs-i levvame",
+        "diriliş",
+        "hesap",
+        "vahiy",
+        "ölüm",
+        "nutfe"
+      ],
+      "mainVerseIds": [
+        "75:1",
+        "75:3",
+        "75:4",
+        "75:13",
+        "75:14",
+        "75:16",
+        "75:22",
+        "75:26",
+        "75:36",
+        "75:40"
+      ]
+    },
+    {
+      "id": "s076-insan-trial-righteous-reward",
+      "titleTr": "İnsân: Yaratılış imtihanı, ebrârın hasbî iyiliği ve cennet mükâfatı",
+      "questionTr": "İnsân sûresi insanın imtihan için yaratılışını, şükür-küfür ayrımını, ebrârın karşılıksız infakı ile cennet nimetlerini ve vahiy karşısında sabır-zikir emrini nasıl bütünleştirir?",
+      "summaryTr": "İnsân sûresindeki yaratılış ve imtihan çerçevesi, yol gösterilmesi karşısında şükür veya nankörlük tercihi, ebrârın adak ve karşılıksız doyurma ahlâkı, ayrıntılı cennet tasvirleri ile Kur’an karşısında sabır, zikir ve ilâhî meşîet ilkeleri önerme bağlarıyla kurulur.",
+      "searchTermsTr": [
+        "insan",
+        "dehr",
+        "imtihan",
+        "şükür",
+        "ebrar",
+        "cennet",
+        "sabır",
+        "zikir",
+        "meşiet"
+      ],
+      "mainVerseIds": [
+        "76:1",
+        "76:2",
+        "76:3",
+        "76:5",
+        "76:8",
+        "76:9",
+        "76:12",
+        "76:22",
+        "76:24",
+        "76:29",
+        "76:30"
+      ]
+    }
+  ],
+  "propositions": [
+    {
+      "id": "s075-1-oath-resurrection-day",
+      "verseId": "75:1",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Allah, kıyamet gününe yemin ederek dirilişin kesinliğini güçlü biçimde vurgular.",
+      "patternAr": "لَآ أُقْسِمُ بِيَوْمِ ٱلْقِيَٰمَةِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "swear_by_resurrection_day",
+        "labelTr": "Kıyamet gününe yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:2",
+        "75:3"
+      ],
+      "scopeTr": "Baştaki «lâ» edatı yemini pekiştirme veya inkârcıların zannını reddetme işleviyle okunur; yeminin cevabı 75:3’teki diriliş beyanında açılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-2-oath-reproaching-soul",
+      "verseId": "75:2",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s091-092-purification-striving"
+      ],
+      "statementTr": "Kendini çokça kınayan nefse (nefs-i levvâmeye) yemin edilerek insanın vicdanî sorumluluğu öne çıkarılır.",
+      "patternAr": "وَلَآ أُقْسِمُ بِٱلنَّفْسِ ٱللَّوَّامَةِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "swear_by_self_reproaching_soul",
+        "labelTr": "Kendini kınayan nefse yemin etme"
+      },
+      "polarity": "positive",
+      "modality": "oath",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:1",
+        "75:3"
+      ],
+      "scopeTr": "Nefs-i levvâme hem müminin kusurlarından dolayı kendini kınaması hem kıyamet günü her nefsin pişmanlığı yönleriyle tefsir edilir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-3-think-bones-not-gathered",
+      "verseId": "75:3",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "İnsanın, çürüyüp dağılmış kemiklerini Allah’ın bir araya getiremeyeceğini sanması kınayıcı soruyla reddedilir.",
+      "patternAr": "أَيَحْسَبُ ٱلْإِنسَٰنُ أَلَّن نَّجْمَعَ عِظَامَهُۥ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "doubt_gathering_of_bones",
+        "labelTr": "Kemiklerin yeniden toplanamayacağını sanma"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:1",
+        "75:2",
+        "75:4"
+      ],
+      "scopeTr": "Soru inkârcı insanın dirilişi imkânsız görme zannını teşhir eder; bütün insanların aynı inkârda olduğu anlamı çıkarılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-4-restore-fingertips",
+      "verseId": "75:4",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "nar-resurrection-argument",
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "Allah’ın yalnız kemikleri değil, insanın parmak uçlarını dahi eksiksiz biçimde yeniden düzenlemeye kadir olduğu bildirilir.",
+      "patternAr": "بَلَىٰ قَٰدِرِينَ عَلَىٰٓ أَن نُّسَوِّىَ بَنَانَهُۥ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "capable_of_restoring_fingertips",
+        "labelTr": "Parmak uçlarını dahi eksiksiz düzenlemeye kadir olma"
+      },
+      "patient": {
+        "id": "mankind",
+        "labelTr": "İnsanın parmak uçları",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:3"
+      ],
+      "scopeTr": "«Benân»ın inceliği yeniden yaratmadaki eksiksiz kudreti vurgular; modern parmak izi yorumu metnin tek zorunlu anlamı sayılmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-5-man-wants-sin-ahead",
+      "verseId": "75:5",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "İnsanın dirilişi inkârının ardında, önündeki günleri de günah ve taşkınlık içinde sürdürme arzusu bulunduğu bildirilir.",
+      "patternAr": "بَلْ يُرِيدُ ٱلْإِنسَٰنُ لِيَفْجُرَ أَمَامَهُۥ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnsan (inkârcı tipoloji)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "desire_to_persist_in_immorality",
+        "labelTr": "Önündeki süreçte de fücura devam etmek isteme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:3",
+        "75:6"
+      ],
+      "scopeTr": "İnkârın yalnız zihnî kuşku değil ahlâkî sorumsuzluk eğilimiyle beslendiğini teşhis eder; «emâmehû» gelecek zaman veya önündeki kıyamet olarak okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-6-asks-when-qiyama",
+      "verseId": "75:6",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "İnkârcı insan, alay ve uzak görme tavrıyla «Kıyamet günü ne zamanmış?» diye sorar.",
+      "patternAr": "يَسْـَٔلُ أَيَّانَ يَوْمُ ٱلْقِيَٰمَةِ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnkârcı insan",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:5"
+        ],
+        "resolutionNoteTr": "Fiilin gizli öznesi 75:5’te anılan inkârcı insan tipolojisidir."
+      },
+      "predicate": {
+        "id": "ask_scoffingly_when_resurrection",
+        "labelTr": "Kıyamet gününün zamanını alayla sorma"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:5",
+        "75:7"
+      ],
+      "scopeTr": "Soru bilgi edinme merakı değil, 75:5’teki fücur eğiliminin uzantısı olan uzak görme ve istihza tavrıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-7-sight-dazzled",
+      "verseId": "75:7",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Kıyamet dehşetiyle gözlerin kamaşıp şaşkınlık içinde donakalacağı an şart dizisinin ilk sahnesi olarak bildirilir.",
+      "patternAr": "فَإِذَا بَرِقَ ٱلْبَصَرُ",
+      "actor": {
+        "id": "human_sight",
+        "labelTr": "İnsan gözü",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_dazzled_in_terror",
+        "labelTr": "Dehşetten gözün kamaşıp donması"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Gözün dehşetten kamaşması anı",
+          "verseId": "75:7",
+          "patternAr": "فَإِذَا بَرِقَ ٱلْبَصَرُ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:6",
+        "75:8",
+        "75:10"
+      ],
+      "scopeTr": "75:6’daki «ne zaman?» sorusuna zaman takvimiyle değil, gerçekleşme anının dehşet alâmetleriyle cevap verir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-8-moon-eclipsed",
+      "verseId": "75:8",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Kıyamet alâmeti olarak ayın tutulup ışığının söneceği bildirilir.",
+      "patternAr": "وَخَسَفَ ٱلْقَمَرُ",
+      "actor": {
+        "id": "moon",
+        "labelTr": "Ay",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "lose_light_be_eclipsed",
+        "labelTr": "Tutulup ışığını kaybetme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:7",
+        "75:9"
+      ],
+      "scopeTr": "Olağan astronomik ay tutulmasından farklı olarak kozmik düzenin bozulduğu kıyamet sahnesini tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-9-sun-moon-joined",
+      "verseId": "75:9",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s081-takwir-upheaval-revelation",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "Kıyamet sahnesinde güneş ile ayın bir araya getirileceği bildirilir.",
+      "patternAr": "وَجُمِعَ ٱلشَّمْسُ وَٱلْقَمَرُ",
+      "predicate": {
+        "id": "join_sun_and_moon",
+        "labelTr": "Güneş ile ayın bir araya getirilmesi"
+      },
+      "patient": {
+        "id": "sun_and_moon",
+        "labelTr": "Güneş ve ay",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:8",
+        "75:10"
+      ],
+      "scopeTr": "Güneş ve ayın olağan yörünge düzeninin sona erdiği kozmik kırılmayı ifade eder; fiziksel mekanizma spekülasyonuna girilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-11-no-refuge",
+      "verseId": "75:11",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s099-102-reckoning-scales"
+      ],
+      "statementTr": "İnsanın kaçış arayışı kesin bir redle karşılanır ve o gün sığınılacak hiçbir yer bulunmadığı bildirilir.",
+      "patternAr": "كَلَّا لَا وَزَرَ",
+      "predicate": {
+        "id": "deny_any_refuge",
+        "labelTr": "Hiçbir sığınak bulunmadığını bildirme"
+      },
+      "polarity": "negative",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:10",
+        "75:12"
+      ],
+      "scopeTr": "«Vezer» kelimesi burada günah yükü değil sığınılacak dağ/kale ve koruyucu merci anlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-12-return-place-lord",
+      "verseId": "75:12",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "O gün varılıp durulacak tek yerin yalnız Rabbin huzuru olduğu bildirilir.",
+      "patternAr": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمُسْتَقَرُّ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Rab (Allah)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_final_destination",
+        "labelTr": "O gün varılacak nihaî merci olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:11",
+        "75:13"
+      ],
+      "scopeTr": "75:11’deki sığınak yokluğunun ardından kaçınılmaz dönüş noktasını belirler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-13-informed-deeds",
+      "verseId": "75:13",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s082-infitar-rupture-reckoning"
+      ],
+      "statementTr": "O gün insana önceden yapıp gönderdiği ve geride bıraktığı bütün amellerinin haber verileceği bildirilir.",
+      "patternAr": "يُنَبَّؤُا۟ ٱلْإِنسَٰنُ يَوْمَئِذٍۭ بِمَا قَدَّمَ وَأَخَّرَ",
+      "predicate": {
+        "id": "be_informed_of_all_deeds",
+        "labelTr": "Önce gönderilen ve geride bırakılan amellerin bildirilmesi"
+      },
+      "patient": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:12",
+        "75:14"
+      ],
+      "scopeTr": "«Kaddeme ve ahhara» hem işlenen/ihmal edilen amelleri hem hayattayken yapılanlarla geride bırakılan izleri kapsar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-14-man-witness-against-self",
+      "verseId": "75:14",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s017-a-guidance-account-care"
+      ],
+      "statementTr": "İnsanın kendi nefsi üzerinde apaçık bir şahit ve basiret sahibi olduğu bildirilir.",
+      "patternAr": "بَلِ ٱلْإِنسَٰنُ عَلَىٰ نَفْسِهِۦ بَصِيرَةٌ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_clear_witness_against_self",
+        "labelTr": "Kendi nefsine karşı apaçık şahit olma"
+      },
+      "patient": {
+        "id": "mankind",
+        "labelTr": "Kendi nefsi",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:13",
+        "75:15"
+      ],
+      "scopeTr": "Kişinin kendi amellerinin iç yüzünü bildiği ve organlarının/vicdanının aleyhine şahitlik edeceği anlamını taşır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-15-even-if-offers-excuses",
+      "verseId": "75:15",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "İnsan bütün mazeretlerini ortaya dökse dahi kendi aleyhindeki bu şahitliğin ortadan kalkmayacağı bildirilir.",
+      "patternAr": "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُۥ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:14"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 75:14’teki kendi nefsine şahit olan insandır."
+      },
+      "predicate": {
+        "id": "offer_unavailing_excuses",
+        "labelTr": "Fayda vermeyen mazeretler ileri sürme"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Mazeretlerini ortaya dökse bile",
+          "verseId": "75:15",
+          "patternAr": "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُۥ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:14"
+      ],
+      "scopeTr": "75:14’ün hükmünü pekiştiren istisna-dışı (vasliyye) kayıt olup, hesap gününde bahanelerin geçersizliğini vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-16-dont-move-tongue-hastily",
+      "verseId": "75:16",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Elçiye, vahyi çabucak bellemek amacıyla dilini aceleyle hareket ettirmemesi emredilir.",
+      "patternAr": "لَا تُحَرِّكْ بِهِۦ لِسَانَكَ لِتَعْجَلَ بِهِۦٓ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "avoid_moving_tongue_hastily_with_revelation",
+        "labelTr": "Vahiyde acele ederek dili kıpırdatmama"
+      },
+      "polarity": "negative",
+      "modality": "prohibition",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "Vahyi aceleyle bellemeye çalışma maksadı",
+          "verseId": "75:16",
+          "patternAr": "لِتَعْجَلَ بِهِۦٓ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:17",
+        "75:18",
+        "75:19"
+      ],
+      "scopeTr": "Vahyin telakkisinde elçiye özgü sükûnet ve teslimiyet terbiyesini verir; sonraki üç ayetteki ilâhî teminatla bütünleşir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-17-ours-collection-recitation",
+      "verseId": "75:17",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "Kur’an’ı elçinin kalbinde toplamanın ve onu okutmanın Allah’ın sorumluluğunda olduğu teminat olarak bildirilir.",
+      "patternAr": "إِنَّ عَلَيْنَا جَمْعَهُۥ وَقُرْءَانَهُۥ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "guarantee_collection_and_recitation",
+        "labelTr": "Vahyi toplamayı ve okutmayı üstlenme"
+      },
+      "patient": {
+        "id": "quran",
+        "labelTr": "Kur’an vahyi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:16"
+        ],
+        "resolutionNoteTr": "Zamir 75:16’da indirilen Kur’an vahyine döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:16",
+        "75:18",
+        "75:19"
+      ],
+      "scopeTr": "75:16’daki acele etmeme yasağının gerekçesidir; vahyin hıfzı ve kıraatinin ilâhî güvence altında olduğunu bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-18-follow-its-recitation",
+      "verseId": "75:18",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Vahiy elçiye okunduğunda onun bu okuyuşu sükûnetle izleyip tâbi olması emredilir.",
+      "patternAr": "فَإِذَا قَرَأْنَٰهُ فَٱتَّبِعْ قُرْءَانَهُۥ",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "follow_revelation_recitation",
+        "labelTr": "Okunan vahiy kıraatini izleme"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Vahiy okunduğu zaman",
+          "verseId": "75:18",
+          "patternAr": "فَإِذَا قَرَأْنَٰهُ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:16",
+        "75:17",
+        "75:19"
+      ],
+      "scopeTr": "Okuyuşun Cebrâil aracılığıyla ilâhî kıraat olarak takdim edildiği anlaşılmakta olup, dinleme ve ardından tâbi olma sırasını belirler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-19-ours-explanation",
+      "verseId": "75:19",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Vahyin toplanıp okutulmasının ardından onu açıklamanın da Allah’a ait olduğu bildirilir.",
+      "patternAr": "ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُۥ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "guarantee_explanation_of_revelation",
+        "labelTr": "Vahyin açıklanmasını üstlenme"
+      },
+      "patient": {
+        "id": "quran",
+        "labelTr": "Kur’an vahyi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:17"
+        ],
+        "resolutionNoteTr": "Zamir 75:17’deki Kur’an vahyine döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:17",
+        "75:18"
+      ],
+      "scopeTr": "Vahyin anlaşılması ve beyanının ilâhî rehberlikle tamamlanacağını vurgular; beşerî tefsir çabasını yasaklamaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-20-love-fleeting-world",
+      "verseId": "75:20",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s076-insan-trial-righteous-reward",
+        "nar-world-account"
+      ],
+      "statementTr": "Muhatapların hakikati reddetmesinin ardında, çabucak geçip giden dünya hayatını sevmelerinin yattığı kesin bir uyarıyla teşhis edilir.",
+      "patternAr": "كَلَّا بَلْ تُحِبُّونَ ٱلْعَاجِلَةَ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "Dünyaya bağlanan muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "love_fleeting_world",
+        "labelTr": "Geçici dünyayı sevme"
+      },
+      "patient": {
+        "id": "worldly_life",
+        "labelTr": "Çabuk geçici dünya (âcile)",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "reproach",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:21"
+      ],
+      "scopeTr": "Dünyevî meşru yararlanmayı değil, âhireti terk ettirecek derecede dünyaya tutkulu bağlılığı eleştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-21-neglect-hereafter",
+      "verseId": "75:21",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s076-insan-trial-righteous-reward",
+        "nar-world-account"
+      ],
+      "statementTr": "Geçici dünyaya bağlılık yüzünden muhatapların âhireti ihmal edip bıraktıkları bildirilir.",
+      "patternAr": "وَتَذَرُونَ ٱلْـَٔاخِرَةَ",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "Dünyaya bağlanan muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "neglect_hereafter",
+        "labelTr": "Âhireti ihmal edip bırakma"
+      },
+      "patient": {
+        "id": "hereafter",
+        "labelTr": "Âhiret",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "reproach",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:20"
+      ],
+      "scopeTr": "75:20 ile birlikte değer tercihindeki çarpıklığı ortaya koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-22-faces-radiant",
+      "verseId": "75:22",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s080-abasa-sakhkha-faces",
+        "s088-ghashiya-reckoning-signs-reminder"
+      ],
+      "statementTr": "Kıyamet günü bir kısım yüzlerin sevinç ve nimetten dolayı ışıl ışıl parlayacağı müjdelenir.",
+      "patternAr": "وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ",
+      "actor": {
+        "id": "believers",
+        "labelTr": "Müminlerin yüzleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:23"
+        ],
+        "resolutionNoteTr": "Rablerine nazar eden nurlu yüzler bağlamdan müminler olarak çözümlenir."
+      },
+      "predicate": {
+        "id": "have_radiant_faces",
+        "labelTr": "O gün nurlu ve parlak yüzlü olma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:23",
+        "75:24"
+      ],
+      "scopeTr": "75:24–25’teki asık yüzlerle doğrudan karşıtlık içinde âhiret saadetinin ilk görünümünü verir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-23-looking-at-lord",
+      "verseId": "75:23",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "O nurlu yüzlerin Rablerine yönelmiş hâlde bakacakları bildirilir.",
+      "patternAr": "إِلَىٰ رَبِّهَا نَاظِرَةٌ",
+      "actor": {
+        "id": "believers",
+        "labelTr": "Nurlu yüz sahipleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:22"
+        ],
+        "resolutionNoteTr": "Zamir 75:22’deki nurlu yüzlere döner."
+      },
+      "predicate": {
+        "id": "look_toward_their_lord",
+        "labelTr": "Rablerine yönelip bakma"
+      },
+      "patient": {
+        "id": "allah",
+        "labelTr": "Rableri (Allah)",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:22"
+      ],
+      "scopeTr": "Kelâm geleneğindeki rü’yetullah ve rahmet beklentisi yorumları tek bir mezhep formülüne sıkıştırılmadan metnin açık ifadesi korunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-24-faces-scowling",
+      "verseId": "75:24",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s080-abasa-sakhkha-faces",
+        "s088-ghashiya-reckoning-signs-reminder"
+      ],
+      "statementTr": "O gün başka bir kısım yüzlerin ise keder ve korkudan asık ve kararmış olacağı bildirilir.",
+      "patternAr": "وَوُجُوهٌ يَوْمَئِذٍۭ بَاسِرَةٌ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Âhireti ihmal eden inkârcıların yüzleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:20",
+          "75:25"
+        ],
+        "resolutionNoteTr": "Bel kıran felaket bekleyen asık yüzler bağlamdan inkârcılar olarak çözümlenir."
+      },
+      "predicate": {
+        "id": "have_scowling_faces",
+        "labelTr": "O gün asık ve kararmış yüzlü olma"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:22",
+        "75:25"
+      ],
+      "scopeTr": "75:22’deki parlak yüzlerin tam karşıtı olan âhiret hüznünü ve korkusunu tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-25-expecting-calamity",
+      "verseId": "75:25",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Asık yüzlü kimselerin, kendilerine bel kemiklerini kıracak büyük bir felaketin yapılacağını sezerek bekleyecekleri bildirilir.",
+      "patternAr": "تَظُنُّ أَن يُفْعَلَ بِهَا فَاقِرَةٌ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "Asık yüz sahipleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:24"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 75:24’teki asık yüzlerdir."
+      },
+      "predicate": {
+        "id": "expect_backbreaking_calamity",
+        "labelTr": "Bel kıran bir felakete uğrayacağını sezme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:24"
+      ],
+      "scopeTr": "«Zann» burada belirsiz tahmin değil, azabın yaklaştığını kesin biçimde hissetme anlamındadır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-26-soul-reaches-collarbones",
+      "verseId": "75:26",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Dünya tutkusu reddedilerek, canın köprücük kemiklerine dayandığı ölüm anı hatırlatılır.",
+      "patternAr": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+      "actor": {
+        "id": "human_soul",
+        "labelTr": "Ölmekte olan kişinin canı (ruh)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:27",
+          "75:28"
+        ],
+        "resolutionNoteTr": "Müennes fiilin gizli öznesi ölüm bağlamından can/nefis olarak çözümlenir."
+      },
+      "predicate": {
+        "id": "reach_collarbones_at_death",
+        "labelTr": "Canın köprücük kemiklerine ulaşması"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Can köprücük kemiklerine dayandığında",
+          "verseId": "75:26",
+          "patternAr": "إِذَا بَلَغَتِ ٱلتَّرَاقِىَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:27",
+        "75:28",
+        "75:30"
+      ],
+      "scopeTr": "75:26–30 arasındaki ölüm sahnesinin şart cümlesini başlatır; dünya sevgisinin geçiciliğini ölüm gerçeğiyle yüzleştirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-27-who-can-heal",
+      "verseId": "75:27",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Ölüm anında çaresizlik içinde «Tedavi edecek / okuyup kurtaracak kim var?» denildiği bildirilir.",
+      "patternAr": "وَقِيلَ مَنْ رَاقٍ",
+      "predicate": {
+        "id": "ask_desperately_for_healer",
+        "labelTr": "Çaresizlik içinde kurtarıcı/şifacı arama"
+      },
+      "polarity": "positive",
+      "modality": "reported_speech",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:26",
+        "75:28"
+      ],
+      "scopeTr": "«Râk» kelimesi hem şifa verecek tabip/okuyucu hem ruhu yükseltecek melek yorumlarını içerir; her iki okuma da insanî aczi gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-28-realizes-parting",
+      "verseId": "75:28",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Ölmekte olan kişi artık bunun dünyadan kesin ayrılık vakti olduğunu anlar.",
+      "patternAr": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ",
+      "actor": {
+        "id": "dying_person",
+        "labelTr": "Ölmekte olan kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:26",
+          "75:27"
+        ],
+        "resolutionNoteTr": "Özne 75:26’da canı boğaza dayanan kişidir."
+      },
+      "predicate": {
+        "id": "realize_time_of_parting",
+        "labelTr": "Kesin ayrılık anının geldiğini anlama"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:26",
+        "75:27",
+        "75:29"
+      ],
+      "scopeTr": "Dünyaya bağlılığın ölüm eşiğinde yerini kesin ayrılık bilincine bıraktığını bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-29-leg-entwined-leg",
+      "verseId": "75:29",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Ölüm şiddetinde bacağın bacağa dolaşacağı (veya şiddet üstüne şiddetin eklenip sarılacağı) tasvir edilir.",
+      "patternAr": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+      "predicate": {
+        "id": "experience_compounded_death_agony",
+        "labelTr": "Ölüm şiddetinde bacağın bacağa dolaşması / zorluğun katlanması"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:28",
+        "75:30"
+      ],
+      "scopeTr": "Hem ölüm anındaki bedensel hâl hem dünya ayrılığıyla âhiret dehşetinin birleşmesi mecazı olarak okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-30-driven-to-lord",
+      "verseId": "75:30",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "O gün sevk edilişin yalnız Rabbin huzuruna olacağı şart dizisinin cevabı olarak bildirilir.",
+      "patternAr": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Rab (Allah)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_destination_of_driving",
+        "labelTr": "O gün sevk edilecek merci olma"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:26",
+        "75:29"
+      ],
+      "scopeTr": "75:26’daki şart cümlesinin cevabıdır ve 75:12’deki «el-mustekarr» vurgusunu ölüm sonrası sevk boyutuyla tamamlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-31-neither-believed-nor-prayed",
+      "verseId": "75:31",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "İnkârcı kişinin dünyada ne hakikati tasdik ettiği ne de namaz kıldığı bildirilir.",
+      "patternAr": "فَلَا صَدَّقَ وَلَا صَلَّىٰ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcı kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:32",
+          "75:33"
+        ],
+        "resolutionNoteTr": "Fiillerin öznesi 75:31–33’te nitelenen inkârcı şahıs/tipolojidir."
+      },
+      "predicate": {
+        "id": "neither_believe_nor_pray",
+        "labelTr": "Ne tasdik etme ne namaz kılma"
+      },
+      "polarity": "negative",
+      "modality": "reproach",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:32",
+        "75:33"
+      ],
+      "scopeTr": "İman tasdiki ile ibadet (namaz) sorumluluğunun ikisinin birden terk edilmesini kınar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-32-belied-turned-away",
+      "verseId": "75:32",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s091-092-purification-striving",
+        "s095-097-creation-revelation-kadr"
+      ],
+      "statementTr": "Aksine o kişinin hakkı yalanladığı ve yüz çevirdiği bildirilir.",
+      "patternAr": "وَلَٰكِن كَذَّبَ وَتَوَلَّىٰ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcı kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:31"
+        ],
+        "resolutionNoteTr": "75:31’deki öznenin olumlu karşıt fiilleri belirtilir."
+      },
+      "predicate": {
+        "id": "deny_truth_and_turn_away",
+        "labelTr": "Hakkı yalanlama ve yüz çevirme"
+      },
+      "polarity": "positive",
+      "modality": "reproach",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:31",
+        "75:33"
+      ],
+      "scopeTr": "75:31’deki tasdik ve namaz yokluğunun pasif ihmal değil aktif yalanlama ve sırt çevirme olduğunu açar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-33-walked-arrogantly-family",
+      "verseId": "75:33",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "s084-inshiqaq-obedience-toil-books"
+      ],
+      "statementTr": "Ardından o kişinin kibirle çalım satarak ailesinin yanına döndüğü tasvir edilir.",
+      "patternAr": "ثُمَّ ذَهَبَ إِلَىٰٓ أَهْلِهِۦ يَتَمَطَّىٰٓ",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcı kişi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:32"
+        ],
+        "resolutionNoteTr": "75:32’de yalanlayıp yüz çeviren kişidir."
+      },
+      "predicate": {
+        "id": "strut_arrogantly_to_family",
+        "labelTr": "Çalım satarak ailesine gitme"
+      },
+      "polarity": "positive",
+      "modality": "reproach",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:32",
+        "75:34"
+      ],
+      "scopeTr": "Hakkı reddettikten sonraki böbürlenme ve aldırmazlık tutumunu somutlaştırır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-34-woe-to-you-first",
+      "verseId": "75:34",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Kibirli inkârcıya «Azap sana pek yakındır, yazıklar olsun sana!» şeklinde ağır bir tehdit yöneltilir.",
+      "patternAr": "أَوْلَىٰ لَكَ فَأَوْلَىٰ",
+      "addressee": {
+        "id": "disbelievers",
+        "labelTr": "Kibirli inkârcı",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:33"
+        ],
+        "resolutionNoteTr": "Hitap 75:31–33’te betimlenen inkârcıya döner."
+      },
+      "predicate": {
+        "id": "pronounce_imminent_woe",
+        "labelTr": "Yaklaşan helâk ve azap tehdidi yöneltme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:33",
+        "75:35"
+      ],
+      "scopeTr": "Arapçada tehdit ve yaklaşan felaket uyarısı deyimidir; 75:31–33’teki tavrın doğrudan karşılığıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-35-woe-to-you-repeated",
+      "verseId": "75:35",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning"
+      ],
+      "statementTr": "Aynı azap ve helâk tehdidi «Sonra yine yazıklar olsun sana!» ifadesiyle pekiştirilerek tekrarlanır.",
+      "patternAr": "ثُمَّ أَوْلَىٰ لَكَ فَأَوْلَىٰٓ",
+      "addressee": {
+        "id": "disbelievers",
+        "labelTr": "Kibirli inkârcı",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:34"
+        ],
+        "resolutionNoteTr": "Hitap 75:34’teki inkârcıya döner."
+      },
+      "predicate": {
+        "id": "reiterate_imminent_woe",
+        "labelTr": "Helâk tehdidini pekiştirerek yineleme"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:34"
+      ],
+      "scopeTr": "Tekrar, tehdidin kesinliğini ve dünya-âhiret merhalelerindeki kaçınılmazlığını vurgular.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-36-left-aimless",
+      "verseId": "75:36",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "nar-resurrection-argument"
+      ],
+      "statementTr": "İnsanın sorumsuz ve başıboş bırakılacağını sanması kınayıcı soruyla reddedilir.",
+      "patternAr": "أَيَحْسَبُ ٱلْإِنسَٰنُ أَن يُتْرَكَ سُدًى",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "suppose_to_be_left_unaccountable",
+        "labelTr": "Başıboş ve hesapsız bırakılacağını sanma"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:37",
+        "75:38",
+        "75:40"
+      ],
+      "scopeTr": "İnsanın emir, yasak ve âhiret hesabından muaf olmadığını vurgular; 75:37–40’taki yaratılış deliline giriş yapar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s075-39-male-female",
+      "verseId": "75:39",
+      "familyIds": [
+        "s075-qiyama-resurrection-reckoning",
+        "nar-resurrection-argument",
+        "s091-092-purification-striving"
+      ],
+      "statementTr": "Allah’ın o başlangıçtan erkek ve dişi olmak üzere iki eşi var ettiği bildirilir.",
+      "patternAr": "فَجَعَلَ مِنْهُ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "75:38"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 75:38’de yaratan ve düzenleyen Allah’tır."
+      },
+      "predicate": {
+        "id": "create_two_sexes_from_origin",
+        "labelTr": "Aynı kökenden erkek ve dişi iki eş kılma"
+      },
+      "patient": {
+        "id": "male_and_female",
+        "labelTr": "Erkek ve dişi iki eş",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "75:37",
+        "75:38",
+        "75:40"
+      ],
+      "scopeTr": "İnsan yaratılışındaki düzenli farklılaşmayı 75:40’taki diriltme kudreti istidlâline bağlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-1-time-nothing-mentioned",
+      "verseId": "76:1",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s019-c-resurrection-account-tawhid"
+      ],
+      "statementTr": "İnsanın üzerinden, henüz anılmaya değer bir varlık olmadığı uzun bir zaman diliminin geçtiği hatırlatılır.",
+      "patternAr": "هَلْ أَتَىٰ عَلَى ٱلْإِنسَٰنِ حِينٌ مِّنَ ٱلدَّهْرِ لَمْ يَكُن شَيْـًٔا مَّذْكُورًا",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "pass_through_period_before_existence",
+        "labelTr": "Anılan bir varlık olmadığı zaman diliminden geçme"
+      },
+      "polarity": "positive",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:2"
+      ],
+      "scopeTr": "Baştaki «hel» takrir ve tahkik («elbette geçmiştir») anlamında okunur; insanın yaratılmışlık ve sonradan var olma gerçeğini kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-2-created-mixed-drop-test",
+      "verseId": "76:2",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "nar-gratitude",
+        "s080-abasa-guidance-provision"
+      ],
+      "statementTr": "Allah’ın insanı katışık bir nutfeden yarattığı, onu imtihan etmek amacıyla işiten ve gören bir varlık kıldığı bildirilir.",
+      "patternAr": "إِنَّا خَلَقْنَا ٱلْإِنسَٰنَ مِن نُّطْفَةٍ أَمْشَاجٍ نَّبْتَلِيهِ فَجَعَلْنَٰهُ سَمِيعًۢا بَصِيرًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "create_for_trial_with_faculties",
+        "labelTr": "Katışık nutfeden imtihan için işiten ve gören olarak yaratma"
+      },
+      "patient": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [
+        {
+          "labelTr": "İnsanı imtihan etme amacı",
+          "verseId": "76:2",
+          "patternAr": "نَّبْتَلِيهِ"
+        }
+      ],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:1",
+        "76:3"
+      ],
+      "scopeTr": "Duyuların (işitme ve görme) verilmesini doğrudan mükellefiyet ve imtihan gayesine bağlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-3-guided-way-grateful-ungrateful",
+      "verseId": "76:3",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s089-090-trial-steep-path",
+        "s080-abasa-guidance-provision"
+      ],
+      "statementTr": "Allah’ın insana doğru yolu gösterdiği; artık insanın ya şükredici ya da nankör olma tercihinde bulunduğu bildirilir.",
+      "patternAr": "إِنَّا هَدَيْنَٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "show_path_for_gratitude_or_ingratitude",
+        "labelTr": "Yolu göstererek şükür veya nankörlük ayrımını kurma"
+      },
+      "patient": {
+        "id": "mankind",
+        "labelTr": "İnsan",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:2"
+        ],
+        "resolutionNoteTr": "Zamir 76:2’de yaratılan insana döner."
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:2",
+        "76:4",
+        "76:5"
+      ],
+      "scopeTr": "Hidayet burada yolun apaçık gösterilmesi ve irade imkânı verilmesidir; cebir değil sorumluluk zeminini ifade eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-4-chains-for-disbelievers",
+      "verseId": "76:4",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s018-d-justice-promise-account"
+      ],
+      "statementTr": "Nankörlüğü seçen inkârcılar için zincirler, demir halkalar ve alevli bir ateş hazırlandığı bildirilir.",
+      "patternAr": "إِنَّآ أَعْتَدْنَا لِلْكَٰفِرِينَ سَلَٰسِلَا۟ وَأَغْلَٰلًا وَسَعِيرًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "prepare_chains_shackles_blaze",
+        "labelTr": "Kâfirler için zincirler, halkalar ve alevli ateş hazırlama"
+      },
+      "patient": {
+        "id": "disbelievers",
+        "labelTr": "Kâfirler",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:3",
+        "76:5"
+      ],
+      "scopeTr": "76:3’teki «kefûr» tercihinin âhiretteki azap karşılığını özetle ortaya koyar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-5-righteous-drink-kafur",
+      "verseId": "76:5",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "İyilerin (ebrârın) cennette kâfûr katkılı bir kadehten içecekleri müjdelenir.",
+      "patternAr": "إِنَّ ٱلْأَبْرَارَ يَشْرَبُونَ مِن كَأْسٍ كَانَ مِزَاجُهَا كَافُورًا",
+      "actor": {
+        "id": "righteous",
+        "labelTr": "İyiler (ebrâr)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "drink_kafur_blended_cup",
+        "labelTr": "Kâfûr katkılı kadehten içme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:4",
+        "76:6",
+        "76:7"
+      ],
+      "scopeTr": "76:4’teki kâfirlerin azabıyla doğrudan karşıtlık içinde ebrârın mükâfat tablosunu açar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-6-spring-gushed-by-servants",
+      "verseId": "76:6",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "O içeceğin, Allah’ın kullarının içip diledikleri yere kolayca akıttıkları bir pınar olduğu açıklanır.",
+      "patternAr": "عَيْنًا يَشْرَبُ بِهَا عِبَادُ ٱللَّهِ يُفَجِّرُونَهَا تَفْجِيرًا",
+      "actor": {
+        "id": "servants_of_allah",
+        "labelTr": "Allah’ın kulları (ebrâr)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "drink_and_channel_paradise_spring",
+        "labelTr": "Cennet pınarından içip onu dilediğince akıtma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:5"
+      ],
+      "scopeTr": "76:5’te anılan kâfûr katkısının kaynağı olan pınarı ve cennet nimetindeki serbestliği ayrıntılandırır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-7-fulfill-vow-fear-day",
+      "verseId": "76:7",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "eth-solidarity",
+        "s013-a-signs-response"
+      ],
+      "statementTr": "Ebrârın adaklarını yerine getirdikleri ve kötülüğü her yanı kuşatan kıyamet gününden korktukları bildirilir.",
+      "patternAr": "يُوفُونَ بِٱلنَّذْرِ وَيَخَافُونَ يَوْمًا كَانَ شَرُّهُۥ مُسْتَطِيرًا",
+      "actor": {
+        "id": "righteous",
+        "labelTr": "İyiler (ebrâr)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:5",
+          "76:6"
+        ],
+        "resolutionNoteTr": "Fiillerin öznesi 76:5–6’da anılan ebrâr ve Allah’ın kullarıdır."
+      },
+      "predicate": {
+        "id": "fulfill_vows_and_fear_judgment_day",
+        "labelTr": "Adağa vefa gösterme ve kıyamet gününden korkma"
+      },
+      "polarity": "positive",
+      "modality": "commendation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:5",
+        "76:8",
+        "76:10"
+      ],
+      "scopeTr": "Ebrârın cennet mükâfatına layık görülmesinin gerekçesi olan kulluk sadakati ve hesap bilincini tanıtır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-10-fear-grim-day",
+      "verseId": "76:10",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "eth-giving-intent"
+      ],
+      "statementTr": "Yedirenler, karşılıksız iyiliklerinin gerekçesi olarak Rablerinden gelecek çetin ve yüzleri asan bir günden korktuklarını ifade ederler.",
+      "patternAr": "إِنَّا نَخَافُ مِن رَّبِّنَا يَوْمًا عَبُوسًا قَمْطَرِيرًا",
+      "actor": {
+        "id": "righteous_feeders",
+        "labelTr": "Pasajda övülen yedirenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:8",
+          "76:9"
+        ],
+        "resolutionNoteTr": "Konuşanlar 76:8–9’da yoksulu, yetimi ve esiri doyuran iyilerdir."
+      },
+      "predicate": {
+        "id": "fear_frowning_grim_day_from_lord",
+        "labelTr": "Rabden gelecek çetin ve asık yüzlü günden korkma"
+      },
+      "polarity": "positive",
+      "modality": "reported_intention",
+      "speaker": {
+        "id": "righteous_feeders_reported",
+        "labelTr": "Yedirenlerin aktarılan sözü"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:8",
+        "76:9",
+        "76:11"
+      ],
+      "scopeTr": "Hesap günü korkusu, karşılık beklemeyen ahlâkî ihlasın içsel dayanağı olarak aktarılır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-11-allah-protects-radiance",
+      "verseId": "76:11",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Allah’ın onları korktukları o günün şerrinden koruyup yüzlerine parlaklık ve gönüllerine sevinç verdiği bildirilir.",
+      "patternAr": "فَوَقَىٰهُمُ ٱللَّهُ شَرَّ ذَٰلِكَ ٱلْيَوْمِ وَلَقَّىٰهُمْ نَضْرَةً وَسُرُورًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "protect_from_day_and_grant_radiance_joy",
+        "labelTr": "O günün şerrinden koruma, parlaklık ve sevinç verme"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "İyiler (ebrâr)",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:7",
+          "76:10"
+        ],
+        "resolutionNoteTr": "Zamir 76:7–10’da nitelenen iyilere döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:10",
+        "76:12"
+      ],
+      "scopeTr": "76:10’daki korkuya tam karşılık olarak ilâhî koruma, yüz parlaklığı ve iç huzurunun verilmesini bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-12-rewarded-patience-garden-silk",
+      "verseId": "76:12",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Allah’ın sabretmelerine karşılık onları cennet ve ipek elbiselerle mükâfatlandırdığı bildirilir.",
+      "patternAr": "وَجَزَىٰهُم بِمَا صَبَرُوا۟ جَنَّةً وَحَرِيرًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:11"
+        ],
+        "resolutionNoteTr": "Fiilin öznesi 76:11’de anılan Allah’tır."
+      },
+      "predicate": {
+        "id": "reward_patience_with_garden_and_silk",
+        "labelTr": "Sabra karşılık cennet ve ipekle mükâfatlandırma"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "Sabreden iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:11"
+        ],
+        "resolutionNoteTr": "Zamir 76:11’deki iyilere döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Sabretmelerine karşılık",
+          "verseId": "76:12",
+          "patternAr": "بِمَا صَبَرُوا۟"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:11",
+        "76:13"
+      ],
+      "scopeTr": "Mükâfatın gerekçesi olarak sabır öne çıkarılır; sabır hem ibadette sebat hem infakta fedakârlık boyutlarını kapsar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-13-reclining-no-sun-cold",
+      "verseId": "76:13",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s083-mutaffifin-measure-records-mockery"
+      ],
+      "statementTr": "Cennette koltuklara yaslanmış hâlde ne yakıcı güneş ne de dondurucu soğuk görmeyecekleri tasvir edilir.",
+      "patternAr": "مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلْأَرَآئِكِ لَا يَرَوْنَ فِيهَا شَمْسًا وَلَا زَمْهَرِيرًا",
+      "actor": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:12"
+        ],
+        "resolutionNoteTr": "76:12’de cennetle ödüllendirilen iyilerin hâlidir."
+      },
+      "predicate": {
+        "id": "recline_in_temperate_comfort",
+        "labelTr": "Koltuklara yaslanıp aşırı sıcak ve soğuktan uzak yaşama"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:12",
+        "76:14"
+      ],
+      "scopeTr": "Cennetteki iklim dengesini ve huzurlu istirahat hâlini tasvir eder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-14-shade-low-fruits",
+      "verseId": "76:14",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Cennet ağaçlarının gölgelerinin üzerlerine sarkmış ve meyvelerinin koparılması tamamen kolaylaştırılmış olduğu bildirilir.",
+      "patternAr": "وَدَانِيَةً عَلَيْهِمْ ظِلَٰلُهَا وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلًا",
+      "predicate": {
+        "id": "provide_close_shade_and_accessible_fruits",
+        "labelTr": "Yakın gölgeler ve kolayca erişilen meyveler sunma"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:13"
+        ],
+        "resolutionNoteTr": "Zamir 76:13’teki cennet ehline döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:13",
+        "76:15"
+      ],
+      "scopeTr": "76:13’teki iklim konforunu zahmetsiz nimet erişimiyle tamamlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-15-silver-vessels-goblets",
+      "verseId": "76:15",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Etraflarında gümüş kaplar ve billur gibi şeffaf kadehlerle dolaşılacağı bildirilir.",
+      "patternAr": "وَيُطَافُ عَلَيْهِم بِـَٔانِيَةٍ مِّن فِضَّةٍ وَأَكْوَابٍ كَانَتْ قَوَارِيرَا۠",
+      "predicate": {
+        "id": "be_served_with_silver_and_crystal_vessels",
+        "labelTr": "Gümüş kaplar ve billur kadehlerle ikram görme"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:14"
+        ],
+        "resolutionNoteTr": "Zamir 76:14’teki cennet ehline döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:14",
+        "76:16"
+      ],
+      "scopeTr": "Cennetteki ikram zarafetini tasvir eder; 76:16’daki nitelemeyle tamamlanır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-16-crystal-silver-measured",
+      "verseId": "76:16",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "O billurların gümüşten olup sunanlarca tam ölçüsüne göre takdir edildiği açıklanır.",
+      "patternAr": "قَوَارِيرَا۟ مِن فِضَّةٍ قَدَّرُوهَا تَقْدِيرًا",
+      "predicate": {
+        "id": "measure_silver_crystal_vessels_precisely",
+        "labelTr": "Gümüşten billur kapların tam ölçüyle hazırlanması"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:15"
+      ],
+      "scopeTr": "76:15’teki «kavârîr» ifadesini gümüşün parlaklığı ile billurun şeffaflığını birleştiren ve tam ihtiyaç ölçüsünde sunulan ikram olarak açar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-17-cup-mixed-ginger",
+      "verseId": "76:17",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Cennette kendilerine zencefil katkılı bir kadehten içirileceği bildirilir.",
+      "patternAr": "وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنجَبِيلًا",
+      "predicate": {
+        "id": "be_given_ginger_blended_cup",
+        "labelTr": "Zencefil katkılı kadehten içirilme"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:15"
+        ],
+        "resolutionNoteTr": "Zamir 76:15’teki cennet ehline döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:5",
+        "76:18"
+      ],
+      "scopeTr": "76:5’teki kâfûr katkılı içeceğe ek olarak cennet ikramlarının çeşitliliğini gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-18-spring-salsabil",
+      "verseId": "76:18",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "O içeceğin cennette «Selsebîl» diye adlandırılan bir pınardan olduğu açıklanır.",
+      "patternAr": "عَيْنًا فِيهَا تُسَمَّىٰ سَلْسَبِيلًا",
+      "predicate": {
+        "id": "name_paradise_spring_salsabil",
+        "labelTr": "Selsebîl adlı cennet pınarından olma"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:17"
+      ],
+      "scopeTr": "76:17’deki zencefil katkılı içeceğin kaynağını içimi kolay ve latif pınar olarak belirler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-19-immortal-youths-pearls",
+      "verseId": "76:19",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Etraflarında daima genç kalan hizmetçilerin dolaşacağı ve görüldüklerinde saçılmış inciler sanılacakları tasvir edilir.",
+      "patternAr": "وَيَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًا مَّنثُورًا",
+      "predicate": {
+        "id": "be_attended_by_immortal_youths",
+        "labelTr": "Saçılmış inci gibi daima genç hizmetçilerce ağırlanma"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:17"
+        ],
+        "resolutionNoteTr": "Zamir cennet ehline döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:15",
+        "76:20"
+      ],
+      "scopeTr": "Cennet hizmetinin güzellik, canlılık ve düzenini benzetmeyle anlatır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-20-bliss-great-kingdom",
+      "verseId": "76:20",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Cennette nereye bakılırsa bakılsın büyük bir nimet ve engin bir hükümranlık görüleceği bildirilir.",
+      "patternAr": "وَإِذَا رَأَيْتَ ثَمَّ رَأَيْتَ نَعِيمًا وَمُلْكًا كَبِيرًا",
+      "predicate": {
+        "id": "behold_abundant_bliss_and_great_kingdom",
+        "labelTr": "Engin nimet ve büyük mülk görme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Oraya bakıldığında",
+          "verseId": "76:20",
+          "patternAr": "وَإِذَا رَأَيْتَ ثَمَّ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:19",
+        "76:21"
+      ],
+      "scopeTr": "Tek tek sayılan nimetlerin ötesinde cennetin kapsayıcı ihtişamını özetler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-21-green-silk-pure-drink",
+      "verseId": "76:21",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Üzerlerinde ince yeşil ipek ve kalın atlas elbiseler, gümüş bilezikler bulunacağı ve Rablerinin onlara tertemiz bir içecek içireceği bildirilir.",
+      "patternAr": "عَٰلِيَهُمْ ثِيَابُ سُندُسٍ خُضْرٌ وَإِسْتَبْرَقٌ وَحُلُّوٓا۟ أَسَاوِرَ مِن فِضَّةٍ وَسَقَىٰهُمْ رَبُّهُمْ شَرَابًا طَهُورًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Rableri (Allah)",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "clothe_in_silk_and_give_pure_drink",
+        "labelTr": "Yeşil ipek ve gümüş bilezikle süslenme, Rabden tertemiz içecek ikramı"
+      },
+      "patient": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:19"
+        ],
+        "resolutionNoteTr": "Zamirler cennet ehline döner."
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:20",
+        "76:22"
+      ],
+      "scopeTr": "İkramın doğrudan Rabbin kendisine nispet edilmesi («ve sekâhum rabbuhum») manevî şeref ve arınmayı öne çıkarır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-22-reward-effort-appreciated",
+      "verseId": "76:22",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s017-a-guidance-account-care"
+      ],
+      "statementTr": "Bütün bu nimetlerin onlara bir karşılık olduğu ve dünyadaki çabalarının Allah katında takdir edildiği bildirilir.",
+      "patternAr": "إِنَّ هَٰذَا كَانَ لَكُمْ جَزَآءً وَكَانَ سَعْيُكُم مَّشْكُورًا",
+      "addressee": {
+        "id": "righteous",
+        "labelTr": "Cennet ehli iyiler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "declare_reward_and_appreciated_effort",
+        "labelTr": "Nimetin karşılık ve çabanın meşkûr olduğunu ilân etme"
+      },
+      "polarity": "positive",
+      "modality": "promise",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:9",
+        "76:21"
+      ],
+      "scopeTr": "76:9’da insanlardan karşılık ve şükür beklemeyen iyilerin, çabalarının Allah katında «meşkûr» (takdir edilmiş) kılındığını gösterir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-23-sent-down-quran-gradually",
+      "verseId": "76:23",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s017-d-message-response"
+      ],
+      "statementTr": "Kur’an’ı elçiye parça parça ve aşamalı olarak indiren zâtın bizzat Allah olduğu vurgulanır.",
+      "patternAr": "إِنَّا نَحْنُ نَزَّلْنَا عَلَيْكَ ٱلْقُرْءَانَ تَنزِيلًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "addressee": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "reveal_quran_gradually",
+        "labelTr": "Kur’an’ı aşamalı olarak indirme"
+      },
+      "patient": {
+        "id": "quran",
+        "labelTr": "Kur’an",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:24"
+      ],
+      "scopeTr": "76:24–26’daki sabır ve ibadet emirlerinin vahiy merkezli temelini kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-24-patient-obey-not-sinner",
+      "verseId": "76:24",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s018-b-wealth-account-response"
+      ],
+      "statementTr": "Elçiye, Rabbinin hükmüne sabretmesi ve onlardan günahkâr veya aşırı nankör hiçbir kimseye boyun eğmemesi emredilir.",
+      "patternAr": "فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تُطِعْ مِنْهُمْ ءَاثِمًا أَوْ كَفُورًا",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "be_patient_and_refuse_obedience_to_sinner",
+        "labelTr": "Rabbin hükmüne sabretme ve günahkâr/nanköre uymama"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:23",
+        "76:25",
+        "76:26"
+      ],
+      "scopeTr": "Vahyin tebliği sürecinde hem ilâhî takdire sabrı hem inkârcı baskılara karşı ilkeli direnci emreder.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-25-remember-lord-morning-evening",
+      "verseId": "76:25",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s087-ala-glorification-reminder"
+      ],
+      "statementTr": "Elçiye sabah ve akşam Rabbinin adını anması emredilir.",
+      "patternAr": "وَٱذْكُرِ ٱسْمَ رَبِّكَ بُكْرَةً وَأَصِيلًا",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "remember_lords_name_morning_evening",
+        "labelTr": "Sabah akşam Rabbin adını anma"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:24",
+        "76:26"
+      ],
+      "scopeTr": "76:24’teki sabır ve direniş emrini gündüzün başı ve sonundaki zikir ve namaz disipliniyle destekler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-26-prostrate-glorify-night",
+      "verseId": "76:26",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s020-d-guidance-account"
+      ],
+      "statementTr": "Gecenin bir bölümünde Allah’a secde etmesi ve gece boyunca O’nu uzun uzun tesbih etmesi emredilir.",
+      "patternAr": "وَمِنَ ٱلَّيْلِ فَٱسْجُدْ لَهُۥ وَسَبِّحْهُ لَيْلًا طَوِيلًا",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Hitap edilen elçi",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "prostrate_and_glorify_long_at_night",
+        "labelTr": "Geceleyin secde etme ve uzun süre tesbih etme"
+      },
+      "polarity": "positive",
+      "modality": "command",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:25"
+      ],
+      "scopeTr": "76:25’teki sabah-akşam zikrini gece secde ve tesbihiyle tamamlayarak tam gün kulluk direncini kurar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-27-love-fleeting-neglect-heavy-day",
+      "verseId": "76:27",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s075-qiyama-resurrection-reckoning",
+        "nar-world-account"
+      ],
+      "statementTr": "İnkârcıların çabucak geçen dünyayı sevdikleri ve önlerindeki ağır hesap gününü arkalarına attıkları bildirilir.",
+      "patternAr": "إِنَّ هَٰٓؤُلَآءِ يُحِبُّونَ ٱلْعَاجِلَةَ وَيَذَرُونَ وَرَآءَهُمْ يَوْمًا ثَقِيلًا",
+      "actor": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcı muhataplar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "prefer_fleeting_world_over_heavy_day",
+        "labelTr": "Geçici dünyayı sevip ağır günü arkaya atma"
+      },
+      "polarity": "positive",
+      "modality": "reproach",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:24",
+        "76:28"
+      ],
+      "scopeTr": "76:24’te kendilerine uyulmaması emredilen kesimin temel dünya görüşünü teşhis eder; 75:20–21 ile paralel eksendedir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-28-we-created-can-replace",
+      "verseId": "76:28",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Onları yaratan ve beden yapılarını sağlamlaştıranın Allah olduğu, dilediğinde yerlerine benzerlerini getirebileceği bildirilir.",
+      "patternAr": "نَّحْنُ خَلَقْنَٰهُمْ وَشَدَدْنَآ أَسْرَهُمْ وَإِذَا شِئْنَا بَدَّلْنَآ أَمْثَٰلَهُمْ تَبْدِيلًا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "create_strengthen_and_able_to_replace",
+        "labelTr": "Yaratma, yapıyı sağlamlaştırma ve dileyince değiştirme kudreti"
+      },
+      "patient": {
+        "id": "disbelievers",
+        "labelTr": "İnkârcı muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:27"
+        ],
+        "resolutionNoteTr": "Zamir 76:27’deki inkârcılara döner."
+      },
+      "polarity": "positive",
+      "modality": "warning",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Allah dilediği zaman",
+          "verseId": "76:28",
+          "patternAr": "وَإِذَا شِئْنَا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:27"
+      ],
+      "scopeTr": "İnkârcıların dünyevî gücüne karşı ilâhî yaratma ve değiştirme kudretini hatırlatır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-29-reminder-whoever-wills-way",
+      "verseId": "76:29",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "s078-naba-creation-judgment",
+        "s080-abasa-guidance-provision",
+        "nar-trial-agency"
+      ],
+      "statementTr": "Bu vahyin bir öğüt ve hatırlatma olduğu, dileyen kimsenin Rabbine ulaştıran bir yol tutacağı bildirilir.",
+      "patternAr": "إِنَّ هَٰذِهِۦ تَذْكِرَةٌ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "Dileyen kimse",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "take_way_to_lord_from_reminder",
+        "labelTr": "Öğütten yararlanarak Rabbe varan yol tutma"
+      },
+      "polarity": "positive",
+      "modality": "exhortation",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Dileyen kimse",
+          "verseId": "76:29",
+          "patternAr": "فَمَن شَآءَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:3",
+        "76:30"
+      ],
+      "scopeTr": "76:3’teki yol gösterme ve tercih temasını sûre sonunda yeniden özetler.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-30-not-will-unless-allah-wills",
+      "verseId": "76:30",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward",
+        "nar-trial-agency"
+      ],
+      "statementTr": "İnsanların dilemesinin Allah’ın dilemesinden bağımsız olmadığı, Allah’ın hakkıyla bilen ve hikmet sahibi olduğu bildirilir.",
+      "patternAr": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًا",
+      "actor": {
+        "id": "mankind",
+        "labelTr": "Muhatap insanlar",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "will_only_within_divine_will",
+        "labelTr": "Yalnız Allah’ın dilemesi kapsamında dileyebilme"
+      },
+      "polarity": "negative",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [
+        {
+          "labelTr": "Allah’ın dilemesi müstesna",
+          "verseId": "76:30",
+          "patternAr": "إِلَّآ أَن يَشَآءَ ٱللَّهُ"
+        }
+      ],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:29",
+        "76:31"
+      ],
+      "scopeTr": "76:29’daki insanî tercihi inkâr etmeden, o tercihin ilâhî ilim, hikmet ve meşîet çerçevesinde işlediğini sınırlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "s076-31-admits-mercy-torment-wrongdoers",
+      "verseId": "76:31",
+      "familyIds": [
+        "s076-insan-trial-righteous-reward"
+      ],
+      "statementTr": "Allah’ın dilediği kimseyi rahmetine dâhil edeceği, zalimler için ise elem verici bir azap hazırladığı bildirilir.",
+      "patternAr": "يُدْخِلُ مَن يَشَآءُ فِى رَحْمَتِهِۦ وَٱلظَّٰلِمِينَ أَعَدَّ لَهُمْ عَذَابًا أَلِيمًۢا",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "76:30"
+        ],
+        "resolutionNoteTr": "Özne 76:30’da anılan Alîm ve Hakîm Allah’tır."
+      },
+      "predicate": {
+        "id": "admit_to_mercy_and_prepare_torment_for_wrongdoers",
+        "labelTr": "Dilediğini rahmetine alma ve zalimlere acıklı azap hazırlama"
+      },
+      "patient": {
+        "id": "mankind",
+        "labelTr": "Rahmete alınanlar ve zalimler",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "76:30"
+      ],
+      "scopeTr": "Rahmetin ilâhî meşîete, azabın ise zulüm vasfına bağlanmasıyla adalet ve rahmet dengesini kurarak sûreyi kapatır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s075h-r-oath-day-soul",
+      "from": "s075-1-oath-resurrection-day",
+      "to": "s075-2-oath-reproaching-soul",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Kıyamet gününe edilen yemin, insanın kendini kınayan nefsine edilen yeminle tamamlanır.",
+      "contributionTr": "Sûrenin açılışında kozmik hesap günü ile insanın iç vicdanî muhasebesinin birbirine bağlı iki dayanak olduğu görülür.",
+      "differenceTr": "75:1 dışsal ve kozmik kıyamet gününe; 75:2 insanın kendi içindeki kınayıcı nefse yönelir.",
+      "scopeTr": "İki yemin birlikte 75:3’teki diriliş itirazına hazırlık zemini kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-bones-fingertips",
+      "from": "s075-3-think-bones-not-gathered",
+      "to": "s075-4-restore-fingertips",
+      "type": "contrasted_with",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "İnsanın kemiklerinin toplanamayacağı yönündeki zannı, Allah’ın parmak uçlarını dahi eksiksiz düzenlemeye kadir olduğu kesin cevabıyla karşılanır.",
+      "contributionTr": "Diriliş itirazının yalnız reddedilmekle kalmayıp en ince uzuvlara kadar kudret vurgusuyla aşıldığı görülür.",
+      "differenceTr": "75:3 inkârcının kemiklerin toplanamayacağı zannı; 75:4 «belâ» ile gelen en ince yeniden yaratma kudreti beyanıdır.",
+      "scopeTr": "Karşıtlık inkâr zannı ile ilâhî kudret gerçeği arasındadır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-bones-want-sin",
+      "from": "s075-3-think-bones-not-gathered",
+      "to": "s075-5-man-wants-sin-ahead",
+      "type": "explained_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "İnsanın dirilişi imkânsız görme tavrı, önündeki hayatı da fücur ve sorumsuzluk içinde sürdürme arzusuyla açıklanır.",
+      "contributionTr": "Kıyamet inkârının yalnızca akıl yürütme hatası değil, ahlâkî kısıtlamadan kaçma eğilimi olduğu belirginleşir.",
+      "differenceTr": "75:3 dirilişi kuşkuyla karşılayan zannı; 75:5 bu zannın arkasındaki fücur iradesini bildirir.",
+      "scopeTr": "Açıklama inkârcı tutumun psikolojik-ahlâkî kökenine odaklanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-want-sin-asks-when",
+      "from": "s075-5-man-wants-sin-ahead",
+      "to": "s075-6-asks-when-qiyama",
+      "type": "cause_to_consequence",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Önündeki süreçte günaha devam etme arzusu, inkârcıyı kıyamet gününün zamanını alay ve uzak görmeyle sormaya sevk eder.",
+      "contributionTr": "75:6’daki «ne zaman?» sorusunun samimi bir bilgi talebi değil, 75:5’teki fücur arzusunun dışavurumu olduğu anlaşılır.",
+      "differenceTr": "75:5 içsel fücur eğilimi; 75:6 bu eğilimin kıyameti uzak gören sözlü sorusudur.",
+      "scopeTr": "Bağ, metnin ardışık psikolojik akışı içinde kurulur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-asks-when-sight-dazzled",
+      "from": "s075-6-asks-when-qiyama",
+      "to": "s075-7-sight-dazzled",
+      "type": "narrative_resolved_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Kıyametin ne zaman kopacağına dair alaylı soru, gözlerin dehşetten kamaştığı gerçekleşme anının tasviriyle karşılık bulur.",
+      "contributionTr": "Kur’an’ın kıyamet tarihi vermek yerine gerçekleşme anının sarsıcı belirtilerini öne çıkardığı görülür.",
+      "differenceTr": "75:6 alaycı zaman sorusu; 75:7 o anın ilk bedensel dehşet belirtisidir.",
+      "scopeTr": "75:7–9 birlikte tek bir kıyamet şart dizisi oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-sight-moon-eclipsed",
+      "from": "s075-7-sight-dazzled",
+      "to": "s075-8-moon-eclipsed",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "İnsanın gözündeki dehşet kamaşması, ayın tutulup ışığını yitirmesi kozmik belirtisiyle tamamlanır.",
+      "contributionTr": "Kıyamet sahnesinin hem insanî dehşeti hem göksel düzenin sarsılmasını birlikte kuşattığı görülür.",
+      "differenceTr": "75:7 insandaki görsel şaşkınlık; 75:8 gökyüzünde ayın kararmasıdır.",
+      "scopeTr": "İki belirti aynı şart zincirinin ardışık halkalarıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-moon-sun-joined",
+      "from": "s075-8-moon-eclipsed",
+      "to": "s075-9-sun-moon-joined",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Ayın tutulup ışığını yitirmesi, güneş ile ayın bir araya getirilmesi sahnesiyle tamamlanır.",
+      "contributionTr": "Kozmik düzenin çözülüşünün aşamalı bir yoğunlukla 75:10’daki kaçış çığlığına zemin hazırladığı görülür.",
+      "differenceTr": "75:8 ayın sönmesi; 75:9 güneş ve ayın olağan ayrılığının kaldırılıp birleştirilmesidir.",
+      "scopeTr": "Kozmik tasvirler mecazî değil kıyamet anına özgü olağanüstü alâmetler olarak okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-sun-moon-escape",
+      "from": "s075-9-sun-moon-joined",
+      "to": "s099h-75-10-man-asks-escape",
+      "type": "cause_to_consequence",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "Güneş ile ayın bir araya getirildiği kıyamet şartlarının gerçekleşmesi, insanın dehşet içinde «Kaçacak yer neresi?» demesiyle sonuçlanır.",
+      "contributionTr": "75:7–9’daki şart cümlelerinin cevabının 75:10’daki panik sözü olduğu yapısal olarak netleşir.",
+      "differenceTr": "75:9 kozmik altüst oluş şartı; 75:10 bu sahne karşısında insanın çaresiz kaçış sorusudur.",
+      "scopeTr": "Mevcut kanonik 75:10 önermesi (s099h-75-10-man-asks-escape) üzerinden kurulmuştur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-escape-no-refuge",
+      "from": "s099h-75-10-man-asks-escape",
+      "to": "s075-11-no-refuge",
+      "type": "contrasted_with",
+      "familyId": "s099-102-reckoning-scales",
+      "bridgeTr": "İnsanın «Kaçacak yer neresi?» sorusu, «Hayır, hiçbir sığınak yoktur!» kesin reddiyesiyle kesilir.",
+      "contributionTr": "Kıyamet anında kaçış umudunun tamamen kapandığı dramatik diyalog yapısıyla belirginleşir.",
+      "differenceTr": "75:10 insanın kaçış arayışı; 75:11 ilâhî hitabın sığınak ihtimalini kesin biçimde reddetmesidir.",
+      "scopeTr": "Mevcut kanonik 75:10 önermesi yeniden kullanılarak bağ kurulmuştur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-no-refuge-return-lord",
+      "from": "s075-11-no-refuge",
+      "to": "s075-12-return-place-lord",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Hiçbir sığınak bulunmadığı hükmü, o gün varılıp durulacak tek yerin Rabbin huzuru olduğu bildirimiyle tamamlanır.",
+      "contributionTr": "Olumsuz reddiyenin ardından zorunlu dönüş merciinin açıkça tayin edildiği görülür.",
+      "differenceTr": "75:11 kaçış ve sığınak yokluğu; 75:12 Rabbin huzurunda karar kılma zorunluluğudur.",
+      "scopeTr": "İki ayet birlikte hesap huzurundan kaçışın imkânsızlığını kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-return-informed-deeds",
+      "from": "s075-12-return-place-lord",
+      "to": "s075-13-informed-deeds",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Rabbin huzurunda varılıp durulması, o gün insana önceden gönderdiği ve geride bıraktığı tüm amellerin bildirilmesiyle bütünleşir.",
+      "contributionTr": "Dönüşün yalnız mekânsal bir toplanma değil, eksiksiz bir amel yüzleşmesi olduğu görülür.",
+      "differenceTr": "75:12 dönüş merciini; 75:13 bu mercide gerçekleşecek amel bildirimini öne çıkarır.",
+      "scopeTr": "Hesap ayrıntıları sonraki şahitlik ayetleriyle devam eder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-informed-self-witness",
+      "from": "s075-13-informed-deeds",
+      "to": "s075-14-man-witness-against-self",
+      "type": "supported_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "İnsana bütün yapıp ettiklerinin haber verilmesi, esasen insanın kendi nefsine karşı apaçık bir şahit olmasıyla desteklenir.",
+      "contributionTr": "Hesap günündeki bildirimin dışsal bir isnat değil, kişinin kendi gerçeğiyle örtüşen tartışmasız bir şahitlik olduğu anlaşılır.",
+      "differenceTr": "75:13 amellerin insana bildirilmesi; 75:14 insanın bizzat kendi nefsine basiret ve şahit olmasıdır.",
+      "scopeTr": "«Bel» edatı bildirimi kişinin öz şahitliğiyle daha da derinleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-self-witness-excuses",
+      "from": "s075-14-man-witness-against-self",
+      "to": "s075-15-even-if-offers-excuses",
+      "type": "conditioned_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "İnsanın kendi nefsine şahitliği hükmü, mazeretlerini ortaya dökse bile geçerliliğini koruyacağı kaydıyla pekiştirilir.",
+      "contributionTr": "İleri sürülen bahanelerin öz şahitliği ve sorumluluğu geçersiz kılamayacağı netleşir.",
+      "differenceTr": "75:14 kendi nefsine şahitlik ilkesi; 75:15 mazeretlerin bu şahitliği bozamayacağı istisna-dışı kayıttır.",
+      "scopeTr": "«Ve lev» kalıbı şarta bağlı zayıflatma değil genelleştirici pekiştirme kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-tongue-guarantee-collect",
+      "from": "s075-16-dont-move-tongue-hastily",
+      "to": "s075-17-ours-collection-recitation",
+      "type": "supported_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Elçiye vahyi bellemek için dilini aceleyle kıpırdatmaması emri, Kur’an’ı toplama ve okutmanın Allah’a ait olduğu teminatıyla desteklenir.",
+      "contributionTr": "Yasağın elçiyi zorlamak için değil, vahyin muhafazasının ilâhî güvencede olduğunu bildirerek onu rahatlatmak için geldiği görülür.",
+      "differenceTr": "75:16 acele etmeme yasağı; 75:17 toplama ve okutma sorumluluğunu üstlenen ilâhî teminattır.",
+      "scopeTr": "Vahiy telakkisine özgü bu parantez, sûrenin kıyamet hattından ayrı bir alt birim olarak korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-collect-follow-recitation",
+      "from": "s075-17-ours-collection-recitation",
+      "to": "s075-18-follow-its-recitation",
+      "type": "cause_to_consequence",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Vahyi toplama ve okutmanın Allah’a ait olması, vahiy okunduğunda elçinin o okuyuşu sükûnetle izlemesi emrine bağlanır.",
+      "contributionTr": "İlâhî teminatın ardından elçiden beklenen pratik tavrın dinleme ve ardından tâbi olma olduğu belirginleşir.",
+      "differenceTr": "75:17 ilâhî teminat; 75:18 bu teminata dayanan «okunduğunda tâbi ol» emridir.",
+      "scopeTr": "Emrin başındaki «fe» harfi ardışık gerekçe bağını gösterir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-follow-explanation",
+      "from": "s075-18-follow-its-recitation",
+      "to": "s075-19-ours-explanation",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Vahiy okuyuşunu izleme emri, ardından onun açıklanmasının da Allah’a ait olduğu teminatıyla tamamlanır.",
+      "contributionTr": "Vahyin yalnız lafzî hıfzının değil, anlaşılma ve beyan boyutunun da ilâhî rehberlik altında olduğu görülür.",
+      "differenceTr": "75:18 okuyuşa tâbi olma emri; 75:19 sonraki aşamada beyanın Allah’a ait olması teminatıdır.",
+      "scopeTr": "«Sümme» tertip harfi hıfz/kıraat ile beyan arasındaki aşamayı belirtir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-love-world-neglect-hereafter",
+      "from": "s075-20-love-fleeting-world",
+      "to": "s075-21-neglect-hereafter",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Geçici dünyayı sevme eleştirisi, bunun doğrudan karşılığı olan âhireti terk etme tespitiyle tamamlanır.",
+      "contributionTr": "Dünya tutkusunun tek başına nötr bir duygu değil, âhireti ihmal ettiren bir değer tercihi olduğu görülür.",
+      "differenceTr": "75:20 geçici dünyaya yönelme; 75:21 kalıcı âhireti bırakmadır.",
+      "scopeTr": "İki ayet birlikte sûrenin ahlâkî teşhis merkezini oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-radiant-looking-lord",
+      "from": "s075-22-faces-radiant",
+      "to": "s075-23-looking-at-lord",
+      "type": "explained_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Kıyamet günü bir kısım yüzlerin ışıl ışıl parlaması, Rablerine yönelmiş hâlde bakmalarıyla açıklanır.",
+      "contributionTr": "Cennet ehlinin yüzlerindeki parlaklığın en yüce kaynağının Rablerine yöneliş ve nazar olduğu belirginleşir.",
+      "differenceTr": "75:22 yüzlerdeki parlaklık hâli; 75:23 bu sevincin sebebi ve zirvesi olan Rabbe bakıştır.",
+      "scopeTr": "Kelâmî yorum farklılıkları saklı tutularak metnin açıklayıcı bağı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-radiant-scowling-contrast",
+      "from": "s075-22-faces-radiant",
+      "to": "s075-24-faces-scowling",
+      "type": "contrasted_with",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "O gün nurlu ve parlak olacak yüzler, kederden asık ve kararmış olacak yüzlerle doğrudan karşıtlık oluşturur.",
+      "contributionTr": "Âhiretteki iki zıt akıbetin yüz ifadeleri üzerinden simetrik biçimde resmedildiği görülür.",
+      "differenceTr": "75:22 müminlerin parlak yüzleri; 75:24 inkârcıların asık yüzleridir.",
+      "scopeTr": "Karşıtlık 75:23 ve 75:25’teki beklenti farkıyla pekişir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-scowling-expect-calamity",
+      "from": "s075-24-faces-scowling",
+      "to": "s075-25-expecting-calamity",
+      "type": "explained_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "O gün bir kısım yüzlerin asık ve kararmış olması, başlarına bel kıran büyük bir felaketin geleceğini sezmeleriyle açıklanır.",
+      "contributionTr": "Yüzdeki kararmanın yaklaşan ağır azap bilincinin dışavurumu olduğu görülür.",
+      "differenceTr": "75:24 asık yüz tasviri; 75:25 bu hâlin sebebi olan ağır felaket beklentisidir.",
+      "scopeTr": "75:22–23 çiftiyle tam yapısal simetri taşır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-collarbones-healer",
+      "from": "s075-26-soul-reaches-collarbones",
+      "to": "s075-27-who-can-heal",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Canın köprücük kemiklerine dayandığı an, çevredeki çaresiz «Kurtaracak kim var?» arayışıyla tamamlanır.",
+      "contributionTr": "Ölüm anında bütün dünyevî çarelerin tükendiği canlı bir sahneyle görünür olur.",
+      "differenceTr": "75:26 ölmekte olan kişinin bedensel eşiği; 75:27 çaresiz kurtarıcı çağrısıdır.",
+      "scopeTr": "75:26–29 şart dizisinin ardışık unsurlarıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-healer-parting",
+      "from": "s075-27-who-can-heal",
+      "to": "s075-28-realizes-parting",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Kurtarıcı arayışının sonuçsuzluğu, ölmekte olan kişinin artık kesin ayrılık vaktinin geldiğini anlamasıyla tamamlanır.",
+      "contributionTr": "Dışsal çare arayışından içsel ayrılık yakînine geçiş dramatik biçimde izlenir.",
+      "differenceTr": "75:27 çevreden gelen çaresiz soru; 75:28 ölen kişinin kesin ayrılık idrakidir.",
+      "scopeTr": "Ölüm sahnesinin üçüncü halkasıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-parting-leg-entwined",
+      "from": "s075-28-realizes-parting",
+      "to": "s075-29-leg-entwined-leg",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Kesin ayrılık bilinci, ölüm şiddetinde bacağın bacağa dolaşması tasviriyle tamamlanır.",
+      "contributionTr": "Ölüm eşiğinin hem zihnî ayrılık hem bedensel şiddet boyutuyla ağırlaştığı görülür.",
+      "differenceTr": "75:28 ayrılığın idraki; 75:29 ölüm zorluğunun zirveye ulaşmasıdır.",
+      "scopeTr": "Şart dizisini 75:30’daki cevaba bağlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-collarbones-driven-lord",
+      "from": "s075-26-soul-reaches-collarbones",
+      "to": "s075-30-driven-to-lord",
+      "type": "cause_to_consequence",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Canın köprücük kemiklerine dayandığı ölüm şartı, o gün sevk edilişin yalnız Rabbin huzuruna olacağı kesin sonuçla bağlanır.",
+      "contributionTr": "75:26–29’daki tüm ölüm tasvirinin nihaî hedefinin Rabbin huzuruna sevk olduğu yapısal olarak ortaya çıkar.",
+      "differenceTr": "75:26 ölüm anının başlangıcı; 75:30 bu sürecin nihaî sevk noktası olan Rabbin huzurudur.",
+      "scopeTr": "75:12’deki «el-mustekarr» ile paralel sûre içi dönüş eksenini kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-no-believe-belied",
+      "from": "s075-31-neither-believed-nor-prayed",
+      "to": "s075-32-belied-turned-away",
+      "type": "contrasted_with",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "İnkârcının ne tasdik ettiği ne de namaz kıldığı tespiti, aksine hakkı yalanlayıp yüz çevirmesiyle karşıtlık içinde açılır.",
+      "contributionTr": "Kulluktan yoksunluğun salt ihmal değil, aktif yalanlama ve sırt çevirme tercihi olduğu görülür.",
+      "differenceTr": "75:31 olumlu iman ve ibadetin yokluğu; 75:32 bunun yerine seçilen yalanlama ve yüz çevirmedir.",
+      "scopeTr": "«Velâkin» edatı metindeki karşıtlık geçişini açıkça kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-belied-strutted",
+      "from": "s075-32-belied-turned-away",
+      "to": "s075-33-walked-arrogantly-family",
+      "type": "complemented_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Hakkı yalanlayıp yüz çevirme tutumu, kibirle çalım satarak ailesinin yanına dönme davranışıyla tamamlanır.",
+      "contributionTr": "İnkârın yalnız inanç düzleminde kalmayıp günlük tavırda böbürlenme ve aldırmazlığa dönüştüğü görülür.",
+      "differenceTr": "75:32 hakka karşı inançsal ret; 75:33 sosyal çevresine kibirli dönüşüdür.",
+      "scopeTr": "75:34’teki tehdit bu kibirli tablonun hemen ardından gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-strutted-woe",
+      "from": "s075-33-walked-arrogantly-family",
+      "to": "s075-34-woe-to-you-first",
+      "type": "cause_to_consequence",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Hakkı yalanlayıp kibirle çalım satması, inkârcıya «Yazıklar olsun sana!» şeklinde yaklaşan azap tehdidinin yöneltilmesine yol açar.",
+      "contributionTr": "75:34’teki ağır tehdidin keyfî değil, 75:31–33’teki inkâr ve kibir tutumunun doğrudan karşılığı olduğu görülür.",
+      "differenceTr": "75:33 kibirli aldırmazlık davranışı; 75:34 buna karşılık gelen ilâhî helâk tehdididir.",
+      "scopeTr": "Tehdit, muhatabı uyanmaya çağıran ağır bir uyarı işlevi görür.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-woe-repeated",
+      "from": "s075-34-woe-to-you-first",
+      "to": "s075-35-woe-to-you-repeated",
+      "type": "reformulated_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Yaklaşan helâk ve azap tehdidi, «Sonra yine yazıklar olsun sana!» ifadesiyle pekiştirilerek yeniden dile getirilir.",
+      "contributionTr": "Tekrarın üslup fazlası değil, azabın kesinliğini ve sürekliliğini vurgulayan güçlü bir tekit olduğu anlaşılır.",
+      "differenceTr": "75:34 ilk helâk uyarısı; 75:35 «sümme» ile pekiştirilmiş ikinci uyarıdır.",
+      "scopeTr": "İki ayet birlikte sûrenin tehdit zirvesini oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-aimless-nutfa",
+      "from": "s075-36-left-aimless",
+      "to": "nar-75-37-origin",
+      "type": "supported_by",
+      "familyId": "nar-resurrection-argument",
+      "bridgeTr": "İnsanın başıboş bırakılmayacağı vurgusu, bir zamanlar dökülen meniden bir nutfe olduğu yaratılış hatırlatmasıyla desteklenir.",
+      "contributionTr": "Hesap sorumluluğunun insanın başlangıcındaki ilâhî takdir ve yaratılış gerçeğine dayandırıldığı görülür.",
+      "differenceTr": "75:36 başıboş bırakılma zannının reddi; 75:37 bu reddi temellendiren nutfe kökeni sorusudur.",
+      "scopeTr": "Mevcut kanonik nar-75-37-origin önermesi yeniden kullanılarak bağ kurulmuştur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-formation-male-female",
+      "from": "nar-75-38-formation",
+      "to": "s075-39-male-female",
+      "type": "complemented_by",
+      "familyId": "nar-resurrection-argument",
+      "bridgeTr": "Alakadan yaratılıp düzenlenme aşaması, aynı kökenden erkek ve dişi iki eşin var edilmesiyle tamamlanır.",
+      "contributionTr": "İnsanın yaratılışındaki aşamalı düzenin cinsiyet farklılaşmasıyla 75:40’taki diriltme deliline ulaştığı görülür.",
+      "differenceTr": "75:38 alaka aşaması ve biçimlendirme; 75:39 erkek ve dişi iki eşin kılınmasıdır.",
+      "scopeTr": "Mevcut nar-75-38-formation önermesiyle nar-resurrection-argument ailesi içinde bağlanmıştır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-fingertips-revival-power",
+      "from": "s075-4-restore-fingertips",
+      "to": "nar-75-40-revival-power",
+      "type": "supported_by",
+      "familyId": "nar-resurrection-argument",
+      "bridgeTr": "Sûrenin başındaki parmak uçlarını dahi yeniden düzenleme kudreti, sûrenin sonundaki «ilk yaratışı yapanın ölüleri diriltmeye kadir oluşu» istidlâliyle desteklenir.",
+      "contributionTr": "Kıyâmet sûresinin başı ile sonunun aynı diriltme kudreti argümanıyla dairesel bir bütünlük kurduğu görülür.",
+      "differenceTr": "75:4 yeniden yaratmada parmak uçlarına kadar incelik; 75:40 ilk yaratıştan hareketle ölüleri diriltme kudretinin genel ilânıdır.",
+      "scopeTr": "Mevcut nar-75-40-revival-power önermesi yeniden kullanılmıştır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-2-91-7",
+      "from": "s075-2-oath-reproaching-soul",
+      "to": "s091-7-oath-soul-proportioned",
+      "type": "complemented_by",
+      "familyId": "s091-092-purification-striving",
+      "bridgeTr": "Kendini kınayan nefse edilen yemin, Şems 91:7’deki nefse ve onu dengeli biçimde düzenleyene edilen yeminle birlikte okunur.",
+      "contributionTr": "İnsanın nefsinin hem fıtrî dengeyle yaratıldığı hem de iç muhasebe ve kınama yetisiyle donatıldığı bütünlüklü biçimde görülür.",
+      "differenceTr": "75:2 nefsin kendini kınayan ahlâkî duyarlılığını; 91:7 nefsin yaratılıştaki dengeli biçimlenişini öne çıkarır.",
+      "scopeTr": "Sırf yemin kalıbı değil, nefsin ahlâkî sorumluluk boyutu ortak eksendir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-3-19-66",
+      "from": "s075-3-think-bones-not-gathered",
+      "to": "s019-66-doubt",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "İnsanın kemiklerinin toplanamayacağını sanması, Meryem 19:66’daki «Öldüğümde gerçekten diri olarak çıkarılacak mıyım?» şüphesiyle bütünleşir.",
+      "contributionTr": "Dirilişe yönelik insanî kuşkunun farklı sûrelerde hem kemiklerin dağılması hem ölümden sonra dirilme sorusu üzerinden ele alındığı görülür.",
+      "differenceTr": "75:3 kemiklerin bir araya getirilmesine itiraz; 19:66 ölümden sonra diri çıkarılma sorusudur.",
+      "scopeTr": "İki sûrenin ayrı hitap ve delillendirme bağlamları korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-9-81-1",
+      "from": "s075-9-sun-moon-joined",
+      "to": "s081-1-sun-folded",
+      "type": "complemented_by",
+      "familyId": "s081-takwir-upheaval-revelation",
+      "bridgeTr": "Güneş ile ayın bir araya getirilmesi kıyamet sahnesi, Tekvîr 81:1’deki güneşin dürülüp ışığının söndürülmesiyle tamamlanır.",
+      "contributionTr": "Kıyamette göksel düzenin sona erişinin farklı sûrelerde birbirini tamamlayan kozmik işaretlerle anlatıldığı görülür.",
+      "differenceTr": "75:9 güneş ve ayın birleştirilmesi; 81:1 güneşin dürülmesidir.",
+      "scopeTr": "Kozmik alâmetlerin zamansal sırası hakkında kesin bir kronoloji iddia edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-13-82-5",
+      "from": "s075-13-informed-deeds",
+      "to": "s082-5-soul-knows-deeds",
+      "type": "complemented_by",
+      "familyId": "s082-infitar-rupture-reckoning",
+      "bridgeTr": "O gün insana önceden gönderdiği ve geride bıraktığı amellerin bildirilmesi, İnfitâr 82:5’teki her nefsin bunları kesin olarak bilmesiyle tamamlanır.",
+      "contributionTr": "Hesap gününde amel bilgisinin hem ilâhî bildirim hem kişisel kesin idrak yönüyle eksiksiz olduğu görülür.",
+      "differenceTr": "75:13 meçhul fiille amellerin insana haber verilmesi; 82:5 nefsin bizzat bunları bilmesidir.",
+      "scopeTr": "İki ayet «mâ kaddeme ve ahhara» ekseninde aynı hesap hakikatini farklı açılardan kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-14-17-14",
+      "from": "s075-14-man-witness-against-self",
+      "to": "s017-14-account",
+      "type": "complemented_by",
+      "familyId": "s017-a-guidance-account-care",
+      "bridgeTr": "İnsanın kendi nefsine karşı apaçık şahit olması, İsrâ 17:14’teki «Bugün kendi aleyhine hesap görücü olarak nefsin yeter» beyanıyla tamamlanır.",
+      "contributionTr": "Âhiret hesabında kişinin kendi öz şahitliğinin inkâr edilemez bir delil olduğu iki sûrede ortak ilke olarak belirginleşir.",
+      "differenceTr": "75:14 insanın kendi nefsine basiret/şahit oluşu; 17:14 amel defterini okurken nefsinin hesap görücü olarak yetmesidir.",
+      "scopeTr": "İsrâ 17:14’teki amel defteri bağlamı ile Kıyâmet 75:14’teki öz şahitlik ayrımı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-16-20-114",
+      "from": "s075-16-dont-move-tongue-hastily",
+      "to": "s020-114-wait",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Elçiye vahyi bellemek için dilini aceleyle kıpırdatmaması emri, Tâhâ 20:114’teki vahiy tamamlanmadan Kur’an konusunda acele etmeme emriyle tamamlanır.",
+      "contributionTr": "Vahiy alma âdâbının acelecilikten uzak, ilâhî tamamlanmayı bekleyen bir teslimiyet gerektirdiği iki ayette birlikte görülür.",
+      "differenceTr": "75:16 dilin hareketi üzerinden fiilî acele yasağı; 20:114 vahiy tamamlanmadan önce acele etmeme ve ilim artırma duası bağlamıdır.",
+      "scopeTr": "Her iki ayet de elçinin vahyi telakki sürecine özgüdür.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-17-87-6",
+      "from": "s075-17-ours-collection-recitation",
+      "to": "s087-6-recite-not-forget",
+      "type": "complemented_by",
+      "familyId": "s087-ala-glorification-reminder",
+      "bridgeTr": "Kur’an’ı toplama ve okutmanın Allah’a ait olduğu teminatı, A’lâ 87:6’daki «Sana okutacağız da unutmayacaksın» güvencesiyle tamamlanır.",
+      "contributionTr": "Vahyin elçinin hafızasında korunmasının doğrudan ilâhî teminat altında olduğu iki sûrede pekişir.",
+      "differenceTr": "75:17 toplama ve kıraat sorumluluğunun üstlenilmesi; 87:6 okutma ve unutmama vaadidir.",
+      "scopeTr": "87:7’deki ilâhî meşîet istisnası kendi sûre bağlamında saklı kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-20-87-16",
+      "from": "s075-20-love-fleeting-world",
+      "to": "nar-87-16-prefer-world",
+      "type": "complemented_by",
+      "familyId": "nar-world-account",
+      "bridgeTr": "Geçici dünyayı sevme eleştirisi, A’lâ 87:16’daki dünya hayatını öne geçirme kınamasıyla tamamlanır.",
+      "contributionTr": "İnkâr ve gafletin temelindeki dünya önceliği teşhisinin Mekkî sûrelerde ortak bir ahlâkî eksen olduğu görülür.",
+      "differenceTr": "75:20 «âcile»yi (çabuk geleni) sevme; 87:16 dünya hayatını tercih edip öne geçirmedir.",
+      "scopeTr": "İki ayet de meşru dünya geçimini değil âhireti bastıran tutkuyu eleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-22-80-38",
+      "from": "s075-22-faces-radiant",
+      "to": "s080-38-faces-bright",
+      "type": "complemented_by",
+      "familyId": "s080-abasa-sakhkha-faces",
+      "bridgeTr": "Kıyamet günü yüzlerin ışıl ışıl parlaması, Abese 80:38’deki parlak ve aydınlık yüzler tasviriyle tamamlanır.",
+      "contributionTr": "Âhiret saadetinin yüzlerdeki aydınlık ve neşe üzerinden anlatılması iki sûrede ortak bir tablo oluşturur.",
+      "differenceTr": "75:22 «nâdıra» (nimet ve sevinçle parlak); 80:38 «musfira» (aydınlık, güleç) yüz tasviridir.",
+      "scopeTr": "İki sûrenin kendi karşıt yüz çiftleri (75:24 ve 80:40) birlikte gözetilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-24-88-2",
+      "from": "s075-24-faces-scowling",
+      "to": "s088-2-faces-humiliated",
+      "type": "complemented_by",
+      "familyId": "s088-ghashiya-reckoning-signs-reminder",
+      "bridgeTr": "Asık ve kararmış yüzler tasviri, Gâşiye 88:2’deki zillet ve korkuyla öne eğilmiş yüzler tasviriyle tamamlanır.",
+      "contributionTr": "Âhiretteki inkârcı akıbetinin hem felaket beklentisi hem zillet ve bitkinlik yönleriyle tasvir edildiği görülür.",
+      "differenceTr": "75:24 asık ve kararmış yüz; 88:2 zilletle öne eğilmiş yüz tasviridir.",
+      "scopeTr": "Farklı sûrelerin azap sahneleri tek bir ana indirgenmeden birlikte okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-32-92-16",
+      "from": "s075-32-belied-turned-away",
+      "to": "s092-16-denied-turned-away",
+      "type": "complemented_by",
+      "familyId": "s091-092-purification-striving",
+      "bridgeTr": "Hakkı yalanlayıp yüz çevirme tutumu, Leyl 92:16’daki alevli ateşe girecek bedbahtın «yalanlayıp yüz çeviren» tanımıyla tamamlanır.",
+      "contributionTr": "Yalanlama ve yüz çevirme ikilisinin Kur’an’da azaba müstahak inkârcı tutumun belirleyici ölçütü olduğu görülür.",
+      "differenceTr": "75:32 bireysel tipoloji içinde yalanlama ve yüz çevirme; 92:16 ateş ehlinin genel tanımıdır.",
+      "scopeTr": "Yalnız fiil benzerliği değil, aynı ahlâkî-itikadî reddediş kalıbı bağın temelidir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-33-84-13",
+      "from": "s075-33-walked-arrogantly-family",
+      "to": "s084-13-was-joyful-among-family",
+      "type": "complemented_by",
+      "familyId": "s084-inshiqaq-obedience-toil-books",
+      "bridgeTr": "İnkârcının kibirle çalım satarak ailesinin yanına gitmesi, İnşikâk 84:13’teki dünyada ailesi içinde şımarık bir sevinçle yaşaması tasviriyle tamamlanır.",
+      "contributionTr": "Âhiret kaygısından uzak dünyevî kibir ve aldanışın aile çevresindeki tavırla somutlaştırıldığı görülür.",
+      "differenceTr": "75:33 çalım satarak ailesine dönüş; 84:13 ailesi içinde âhiretsiz şımarık sevinç hâlidir.",
+      "scopeTr": "Aile sevgisi değil, vahyi reddeden kibirli gaflet ortak eleştiri konusudur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075h-r-75-39-92-3",
+      "from": "s075-39-male-female",
+      "to": "s092-3-oath-creator-male-female",
+      "type": "complemented_by",
+      "familyId": "s091-092-purification-striving",
+      "bridgeTr": "Aynı nutfe kökeninden erkek ve dişi iki eşin yaratılması, Leyl 92:3’te erkeği ve dişiyi yaratana edilen yeminle birlikte okunur.",
+      "contributionTr": "İki eşin yaratılışının hem diriliş kudretine delil hem çabaların çeşitliliğine yemin dayanağı olduğu görülür.",
+      "differenceTr": "75:39 insan oluşum zinciri içinde erkek-dişi yaratılışı; 92:3 bu yaratışa edilen yemindir.",
+      "scopeTr": "İki ayetin farklı sûre tezleri (diriliş kudreti / amellerin çeşitliliği) korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s075-076h-r-love-fleeting-world",
+      "from": "s075-20-love-fleeting-world",
+      "to": "s076-27-love-fleeting-neglect-heavy-day",
+      "type": "reformulated_by",
+      "familyId": "s075-qiyama-resurrection-reckoning",
+      "bridgeTr": "Kıyâmet 75:20–21’de muhataplara doğrudan yöneltilen «geçici dünyayı sevip âhireti bırakma» eleştirisi, İnsân 76:27’de inkârcıların «ağır günü arkalarına atmaları» şeklinde yeniden ifade edilir.",
+      "contributionTr": "Peş peşe gelen iki sûrenin inkârın temel sebebi olarak aynı dünya tutkusunu ve âhiret ihmalini teşhis ettiği görülür.",
+      "differenceTr": "75:20 doğrudan ikinci şahıs hitabı («tuhibbûn»); 76:27 elçiye teselli bağlamında üçüncü şahıs teşhisidir («yuhibbûn»).",
+      "scopeTr": "İki sûre arasındaki metinsel ve tematik sürekliliği belgeleyen güçlü bir köprüdür.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-nothing-created-trial",
+      "from": "s076-1-time-nothing-mentioned",
+      "to": "s076-2-created-mixed-drop-test",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "İnsanın henüz anılan bir varlık olmadığı dönem hatırlatması, ardından katışık nutfeden imtihan amacıyla işiten ve gören olarak yaratılmasıyla tamamlanır.",
+      "contributionTr": "Yokluktan varlığa çıkarılışın tesadüfî değil, duyularla donatılmış bilinçli bir imtihan başlangıcı olduğu görülür.",
+      "differenceTr": "76:1 insanın varlık öncesi durumu; 76:2 katışık nutfeden imtihan için yaratılışıdır.",
+      "scopeTr": "İki ayet birlikte İnsân sûresinin antropolojik temelini kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-created-guided-way",
+      "from": "s076-2-created-mixed-drop-test",
+      "to": "s076-3-guided-way-grateful-ungrateful",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "İnsanın işitme ve görme duyularıyla imtihan için yaratılması, kendisine doğru yolun gösterilip şükür veya nankörlük tercihine bırakılmasıyla tamamlanır.",
+      "contributionTr": "İmtihanın yalnız yaratılış donanımıyla değil, yolun gösterilmesiyle adil bir sorumluluk zeminine oturduğu görülür.",
+      "differenceTr": "76:2 fıtrî duyu donanımı ve imtihan gayesi; 76:3 yolun gösterilmesi ve iki ahlâkî tercihtir.",
+      "scopeTr": "Hidayet burada beyan ve yol gösterme olup insanın iradesini ortadan kaldırmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-way-disbelievers-chains",
+      "from": "s076-3-guided-way-grateful-ungrateful",
+      "to": "s076-4-chains-for-disbelievers",
+      "type": "specified_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "76:3’te anılan iki tercihten nankörlük (kefûr) yolunun akıbeti, kâfirler için hazırlanan zincirler, halkalar ve alevli ateşle somutlaştırılır.",
+      "contributionTr": "Tercihin sonuçsuz kalmadığı, nankörlük yönünün ağır bir âhiret cezasıyla karşılık bulduğu görülür.",
+      "differenceTr": "76:3 şükür ve küfür ikili ayrımı; 76:4 yalnız küfür tercihinin azap karşılığıdır.",
+      "scopeTr": "Şükür tercihinin karşılığı hemen 76:5’ten itibaren açılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-chains-righteous-contrast",
+      "from": "s076-4-chains-for-disbelievers",
+      "to": "s076-5-righteous-drink-kafur",
+      "type": "contrasted_with",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Kâfirler için hazırlanan zincirler ve alevli ateş, iyilerin (ebrârın) kâfûr katkılı kadehten içmeleriyle keskin bir karşıtlık oluşturur.",
+      "contributionTr": "İki yolun âhiretteki zıt akıbeti (azap ve nimet) sûrenin başında net biçimde ayrılır.",
+      "differenceTr": "76:4 kâfirlere hazırlanan azap; 76:5 iyilere sunulan serin ve ferahlatıcı cennet içeceğidir.",
+      "scopeTr": "Karşıtlık 76:3’teki «şâkir / kefûr» ayrımının doğrudan sonucudur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-kafur-spring",
+      "from": "s076-5-righteous-drink-kafur",
+      "to": "s076-6-spring-gushed-by-servants",
+      "type": "specified_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "İyilerin kâfûr katkılı kadehten içmesi, Allah’ın kullarının içip diledikleri yere akıttıkları pınar ayrıntısıyla somutlaştırılır.",
+      "contributionTr": "İkramın tükenmez bir kaynağa dayandığı ve cennet ehline tam bir tasarruf genişliği verildiği görülür.",
+      "differenceTr": "76:5 kâfûr katkılı kadeh; 76:6 bu içeceğin kaynağı olan ve dilediğince akıtılan pınardır.",
+      "scopeTr": "76:5–6 birlikte mükâfat girişini oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-kafur-fulfill-vow",
+      "from": "s076-5-righteous-drink-kafur",
+      "to": "s076-7-fulfill-vow-fear-day",
+      "type": "supported_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Ebrârın cennet mükâfatına erişmesi, dünyada adaklarını yerine getirmeleri ve kıyamet gününden korkmaları vasıflarıyla gerekçelendirilir.",
+      "contributionTr": "Cennet nimetinin keyfî değil, ahde vefa ve âhiret sorumluluğu taşıyan ahlâkî yaşayışın karşılığı olduğu görülür.",
+      "differenceTr": "76:5 cennet içeceği müjdesi; 76:7 bu müjdeyi hak eden ebrârın dünyevî kulluk vasıflarıdır.",
+      "scopeTr": "Gerekçelendirme 76:8–10’daki infak ve ihlas vasıflarıyla devam eder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-vow-feed-poor",
+      "from": "s076-7-fulfill-vow-fear-day",
+      "to": "eth-76-8-feed",
+      "type": "complemented_by",
+      "familyId": "eth-solidarity",
+      "bridgeTr": "Ebrârın adaklarını yerine getirip hesap gününden korkması, yoksula, yetime ve esire sevdikleri yiyeceği yedirmeleriyle tamamlanır.",
+      "contributionTr": "Allah’a verilen söze sadakat ile toplumun en kırılgan kesimlerine fedakârca iyilik etmenin ayrılmaz bir bütün olduğu görülür.",
+      "differenceTr": "76:7 adağa vefa ve hesap bilinci; 76:8 yoksul, yetim ve esiri doyurma dayanışmasıdır.",
+      "scopeTr": "Mevcut kanonik eth-76-8-feed önermesi yeniden kullanılarak bağ kurulmuştur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-feed-no-return",
+      "from": "eth-76-8-feed",
+      "to": "eth-76-9-no-return",
+      "type": "explained_by",
+      "familyId": "eth-giving-intent",
+      "bridgeTr": "Yoksulu, yetimi ve esiri doyurma eylemi, bunu yalnız Allah’ın rızası için yapıp karşılık veya teşekkür beklemedikleri niyet beyanıyla açıklanır.",
+      "contributionTr": "İnfakın ahlâkî değerinin yalnızca verilen yiyecekte değil, minnet ve çıkar beklentisinden arınmış niyette olduğu belirginleşir.",
+      "differenceTr": "76:8 dışsal doyurma fiili; 76:9 bu fiilin arkasındaki hasbî niyet ve karşılık reddi beyanıdır.",
+      "scopeTr": "Mevcut eth-76-8-feed ve eth-76-9-no-return kanonik önermeleri arasında kurulmuştur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-no-return-fear-grim-day",
+      "from": "eth-76-9-no-return",
+      "to": "s076-10-fear-grim-day",
+      "type": "supported_by",
+      "familyId": "eth-giving-intent",
+      "bridgeTr": "İnsanlardan karşılık ve teşekkür beklememe niyeti, Rablerinden gelecek çetin ve yüzleri asan günden korkmaları gerekçesiyle desteklenir.",
+      "contributionTr": "Dünyevî teşekkürden müstağni olmanın kaynağının âhiret hesabına duyulan derin saygı ve haşyet olduğu görülür.",
+      "differenceTr": "76:9 karşılık beklememe beyanı; 76:10 bu ihlasın dayandığı hesap günü korkusudur.",
+      "scopeTr": "Mevcut kanonik eth-76-9-no-return önermesi üzerinden bağlanmıştır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-fear-day-allah-protects",
+      "from": "s076-10-fear-grim-day",
+      "to": "s076-11-allah-protects-radiance",
+      "type": "cause_to_consequence",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Ebrârın Rablerinden gelecek çetin günden korkarak ihlasla davranması, Allah’ın onları o günün şerrinden koruyup parlaklık ve sevinç vermesiyle sonuçlanır.",
+      "contributionTr": "Dünyadaki haşyetin âhirette güvene, asık yüzlü günden korkmanın ise yüz parlaklığı ve sevince dönüştüğü görülür.",
+      "differenceTr": "76:10 «abûs» (asık) günden duyulan korku; 76:11 o günün şerrinden korunma ve «nadra» (parlaklık) mükâfatıdır.",
+      "scopeTr": "«Fe» harfi korku ve ihlasın doğrudan ilâhî koruma sonucunu gösterir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-protects-reward-patience",
+      "from": "s076-11-allah-protects-radiance",
+      "to": "s076-12-rewarded-patience-garden-silk",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "O günün şerrinden korunup parlaklık ve sevinç verilmesi, sabırlarına karşılık cennet ve ipekle mükâfatlandırılmalarıyla tamamlanır.",
+      "contributionTr": "Önce zarardan korunma ve iç huzuru, ardından kalıcı cennet yurdu ve ikramının verildiği görülür.",
+      "differenceTr": "76:11 şerden korunma ve sevinç; 76:12 sabra karşılık cennet ve ipek mükâfatıdır.",
+      "scopeTr": "76:12, 76:13–21’deki ayrıntılı cennet tasvirinin başlığı niteliğindedir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-garden-reclining",
+      "from": "s076-12-rewarded-patience-garden-silk",
+      "to": "s076-13-reclining-no-sun-cold",
+      "type": "specified_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Sabra karşılık verilen cennet mükâfatı, koltuklara yaslanarak ne yakıcı güneş ne dondurucu soğuk görmeme konforuyla ayrıntılandırılır.",
+      "contributionTr": "Genel cennet vaadinin ilk somut mekân ve iklim tasviriyle görünür hâle geldiği izlenir.",
+      "differenceTr": "76:12 genel cennet ve ipek ödülü; 76:13 cennetteki istirahat ve ölçülü iklim tasviridir.",
+      "scopeTr": "76:13–21 boyunca süren tasvir dizisinin ilk ayrıntısıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-reclining-shade-fruits",
+      "from": "s076-13-reclining-no-sun-cold",
+      "to": "s076-14-shade-low-fruits",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Aşırı sıcak ve soğuktan uzak istirahat hâli, yakın gölgeler ve kolayca erişilen meyvelerle tamamlanır.",
+      "contributionTr": "Cennetteki bedensel rahatlığın zahmetsiz rızık ve gölge ikramıyla bütünleştiği görülür.",
+      "differenceTr": "76:13 iklim dengesi ve yaslanma; 76:14 sarkmış gölgeler ve kolayca koparılan meyvelerdir.",
+      "scopeTr": "İki ayet cennetin doğal çevre nimetlerini birleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-vessels-measured",
+      "from": "s076-15-silver-vessels-goblets",
+      "to": "s076-16-crystal-silver-measured",
+      "type": "explained_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Gümüş kaplar ve billur kadehlerle ikram edilmesi, o billurların gümüşten olup tam ölçüsünde takdir edildiği ayrıntısıyla açıklanır.",
+      "contributionTr": "Cennetteki kapların dünyevî maddelerin üstünde bir zarafet ve tam ölçü taşıdığı belirginleşir.",
+      "differenceTr": "76:15 gümüş kaplar ve billur kadehler; 76:16 bu billurların gümüş mahiyeti ve ölçülü hazırlanışıdır.",
+      "scopeTr": "76:16 doğrudan 76:15’teki «kavârîr» kelimesinin bedel/açıklamasıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-vessels-ginger-cup",
+      "from": "s076-15-silver-vessels-goblets",
+      "to": "s076-17-cup-mixed-ginger",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Gümüş ve billur kaplarla dolaşılması, kendilerine zencefil katkılı kadehten içirilmesiyle tamamlanır.",
+      "contributionTr": "İkram kaplarının ardından sunulan içeceğin nitelik ve çeşidinin belirtildiği görülür.",
+      "differenceTr": "76:15 sunum kapları; 76:17 sunulan zencefil katkılı içecektir.",
+      "scopeTr": "76:5’teki kâfûr katkılı içecekle birlikte cennet ikram çeşitliliğini gösterir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-ginger-salsabil",
+      "from": "s076-17-cup-mixed-ginger",
+      "to": "s076-18-spring-salsabil",
+      "type": "specified_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Zencefil katkılı içeceğin sunulması, onun cennette «Selsebîl» adlı bir pınardan olduğu bilgisiyle ayrıntılandırılır.",
+      "contributionTr": "76:5–6’daki kâfûr-pınar yapısının 76:17–18’de zencefil-Selsebîl çiftiyle simetrik biçimde yinelendiği görülür.",
+      "differenceTr": "76:17 zencefil katkılı kadeh; 76:18 bu içeceğin Selsebîl adlı pınar kaynağıdır.",
+      "scopeTr": "Metin içi paralellik cennet nimetlerinin sürekliliğini vurgular.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-youths-great-kingdom",
+      "from": "s076-19-immortal-youths-pearls",
+      "to": "s076-20-bliss-great-kingdom",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Saçılmış inci gibi genç hizmetçilerin dolaşması tasviri, oraya bakıldığında engin bir nimet ve büyük bir hükümranlık görüleceği özetiyle tamamlanır.",
+      "contributionTr": "Ayrıntılı hizmet sahnesinden cennetin kuşatıcı ihtişamına yükselen anlatım akışı görülür.",
+      "differenceTr": "76:19 hizmet eden gençler tasviri; 76:20 genel nimet ve büyük mülk görünümüdür.",
+      "scopeTr": "İki ayet cennetin görsel ve manevî genişliğini birleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-kingdom-silk-pure-drink",
+      "from": "s076-20-bliss-great-kingdom",
+      "to": "s076-21-green-silk-pure-drink",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Engin nimet ve büyük mülk tablosu, yeşil ipek elbiseler, gümüş bilezikler ve Rabbin tertemiz içecek ikramıyla tamamlanır.",
+      "contributionTr": "Cennet mükâfatının doruk noktasının bizzat Rabbin ikram ettiği tertemiz içecek olduğu görülür.",
+      "differenceTr": "76:20 genel nimet ve mülk; 76:21 giysi, ziynet ve Rabden gelen tertemiz içecektir.",
+      "scopeTr": "76:22’deki nihaî takdir ilânına doğrudan zemin hazırlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-pure-drink-effort-appreciated",
+      "from": "s076-21-green-silk-pure-drink",
+      "to": "s076-22-reward-effort-appreciated",
+      "type": "explained_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Cennetteki bütün giysi, ziynet ve Rabbin tertemiz içecek ikramı, bunun onlara bir karşılık ve çabalarının takdir edilmesi olduğu ilânıyla anlamlandırılır.",
+      "contributionTr": "76:5–21 arasındaki uzun cennet tablosunun tamamının, kulun dünyadaki gayretinin Allah katında boşa gitmediğini gösteren bir mükâfat olduğu netleşir.",
+      "differenceTr": "76:21 somut cennet nimetleri ve ikram; 76:22 bütün bu nimetlerin «cezâ» ve «meşkûr çaba» ilânıdır.",
+      "scopeTr": "76:9’daki «şükür beklememe» ile 76:22’deki «çabanın meşkûr olması» arasında ince bir anlam simetrisi bulunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-quran-gradual-patience",
+      "from": "s076-23-sent-down-quran-gradually",
+      "to": "s076-24-patient-obey-not-sinner",
+      "type": "cause_to_consequence",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Kur’an’ın aşamalı olarak bizzat Allah tarafından indirilmesi, elçinin Rabbinin hükmüne sabretmesi ve günahkâr ya da nankörlere boyun eğmemesi emrine bağlanır.",
+      "contributionTr": "Tebliğdeki sabır ve ilkeli duruşun dayanağının vahyin ilâhî kaynağı olduğu görülür.",
+      "differenceTr": "76:23 Kur’an’ın Allah tarafından indirilmesi; 76:24 bu vahiy karşısında sabır ve boyun eğmeme emridir.",
+      "scopeTr": "«Fe» harfi vahiy gerçeği ile sabır emri arasındaki doğrudan sonucu kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-patience-remember-lord",
+      "from": "s076-24-patient-obey-not-sinner",
+      "to": "s076-25-remember-lord-morning-evening",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Rabbin hükmüne sabretme ve inkârcılara uymama emri, sabah akşam Rabbin adını anma emriyle tamamlanır.",
+      "contributionTr": "Dış baskılara karşı sabır direncinin düzenli zikir ve Allah’la bağ sayesinde ayakta tutulacağı görülür.",
+      "differenceTr": "76:24 sabır ve inkârcılara uymama; 76:25 sabah akşam Rabbin adını anmadır.",
+      "scopeTr": "76:26’daki gece ibadetiyle üçlü bir manevî destek hattı oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-morning-evening-night",
+      "from": "s076-25-remember-lord-morning-evening",
+      "to": "s076-26-prostrate-glorify-night",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Sabah ve akşam Rabbin adını anma emri, gecenin bir bölümünde secde etme ve uzun süre tesbih etme emriyle tamamlanır.",
+      "contributionTr": "Gündüzün uç vakitlerinden geceye uzanan kesintisiz bir kulluk ritmi kurulduğu görülür.",
+      "differenceTr": "76:25 sabah-akşam zikir; 76:26 geceleyin secde ve uzun tesbihtir.",
+      "scopeTr": "Elçiye yönelik özel kulluk eğitimi genel müminler için de örnek ufuk sunar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-not-obey-love-fleeting",
+      "from": "s076-24-patient-obey-not-sinner",
+      "to": "s076-27-love-fleeting-neglect-heavy-day",
+      "type": "supported_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Günahkâr ve nankörlere uymama emri, onların geçici dünyayı sevip ağır hesap gününü arkalarına atmaları tespitiyle gerekçelendirilir.",
+      "contributionTr": "İnkârcı muhalefetin temelinde hakikat arayışı değil, kısa vadeli dünya bağlılığı ve âhiret ihmali olduğu anlaşılır.",
+      "differenceTr": "76:24 inkârcılara boyun eğmeme emri; 76:27 o kesimin dünya tutkusu ve ağır günü ihmalidir.",
+      "scopeTr": "İki ayet arasında elçinin sabrı ile inkârcıların aceleciliği karşıtlık oluşturur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-love-fleeting-can-replace",
+      "from": "s076-27-love-fleeting-neglect-heavy-day",
+      "to": "s076-28-we-created-can-replace",
+      "type": "contrasted_with",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "İnkârcıların geçici dünyaya güvenip ağır günü ihmal etmeleri, onları yaratan ve dilediğinde yerlerine benzerlerini getirebilecek olan Allah’ın kudretiyle karşılaştırılır.",
+      "contributionTr": "İnkârcıların kendi varlık ve güçleri üzerinde mutlak bir egemenliğe sahip olmadıkları belirginleşir.",
+      "differenceTr": "76:27 inkârcıların dünyaya bağlılık gafleti; 76:28 Allah’ın yaratma ve değiştirme kudretidir.",
+      "scopeTr": "Yaratıcı kudret vurgusu 76:1–2’deki başlangıç temasına geri döner.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-reminder-divine-will",
+      "from": "s076-29-reminder-whoever-wills-way",
+      "to": "s076-30-not-will-unless-allah-wills",
+      "type": "conditioned_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Dileyen kimsenin Rabbine varan bir yol tutacağı çağrısı, insanların dilemesinin Allah’ın dilemesi dışında bağımsız olmadığı kaydıyla sınırlandırılır.",
+      "contributionTr": "İnsanî irade ve sorumluluk ile ilâhî ilim, hikmet ve meşîet arasındaki Kur’anî denge birlikte okunur.",
+      "differenceTr": "76:29 insanın yol seçme iradesi; 76:30 bu iradenin Alîm ve Hakîm Allah’ın meşîeti içinde yer almasıdır.",
+      "scopeTr": "76:30 insanın sorumluluğunu iptal etmez; mutlak bağımsızlık vehmini sınırlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-divine-will-mercy-torment",
+      "from": "s076-30-not-will-unless-allah-wills",
+      "to": "s076-31-admits-mercy-torment-wrongdoers",
+      "type": "complemented_by",
+      "familyId": "s076-insan-trial-righteous-reward",
+      "bridgeTr": "Allah’ın Alîm ve Hakîm olarak meşîet sahibi olması, dilediğini rahmetine dâhil edip zalimlere acıklı azap hazırlamasıyla tamamlanır.",
+      "contributionTr": "İlâhî meşîetin keyfî değil; ilim, hikmet, rahmet ve zulme karşı adalet ilkeleriyle birlikte işlediği görülür.",
+      "differenceTr": "76:30 meşîet, ilim ve hikmet ilkesi; 76:31 rahmete kabul ile zalimlere azap hükmüdür.",
+      "scopeTr": "Sûrenin kapanışında sorumluluk (zulüm) ile rahmet dengesi korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-1-19-67",
+      "from": "s076-1-time-nothing-mentioned",
+      "to": "s019-67-created",
+      "type": "complemented_by",
+      "familyId": "s019-c-resurrection-account-tawhid",
+      "bridgeTr": "İnsanın henüz anılan bir şey olmadığı dönemin hatırlatılması, Meryem 19:67’deki «daha önce hiçbir şey değilken seni biz yarattık» beyanıyla tamamlanır.",
+      "contributionTr": "İnsanın yokluktan var edilişi gerçeğinin hem yaratılış tefekkürü hem diriliş istidlâli için ortak temel olduğu görülür.",
+      "differenceTr": "76:1 insanın varlık öncesi zamansal hâli; 19:67 hiçbir şey değilken yaratılmış olmasının dirilişe delil kılınmasıdır.",
+      "scopeTr": "İki sûrenin farklı hitap bağlamları (genel insanlık / dirilişten kuşkulanan kişi) korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-2-16-78",
+      "from": "s076-2-created-mixed-drop-test",
+      "to": "nar-16-78-faculties",
+      "type": "complemented_by",
+      "familyId": "nar-gratitude",
+      "bridgeTr": "İnsanın imtihan için işiten ve gören kılınması, Nahl 16:78’deki işitme, görme ve gönüllerin şükür amacıyla verilmesiyle tamamlanır.",
+      "contributionTr": "Duyuların verilmesinin hem imtihan sorumluluğu hem şükür bilinciyle doğrudan bağlantılı olduğu görülür.",
+      "differenceTr": "76:2 katışık nutfe ve imtihan için işitme-görme; 16:78 doğum sonrası bilgiye erişim ve şükür için işitme-görme-gönüllerdir.",
+      "scopeTr": "Her iki ayet de duyuları yalnız biyolojik organ değil ahlâkî sorumluluk nimeti olarak sunar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-3-90-10",
+      "from": "s076-3-guided-way-grateful-ungrateful",
+      "to": "s090-10-guided-two-highways",
+      "type": "complemented_by",
+      "familyId": "s089-090-trial-steep-path",
+      "bridgeTr": "İnsana yolun gösterilip şükür veya nankörlük ayrımına bırakılması, Beled 90:10’daki iki apaçık yolun (necdeyn) gösterilmesiyle tamamlanır.",
+      "contributionTr": "Kur’an’ın insanı hayır ve şer ayrımını tanıyabilecek hidayet bilgisiyle sorumlu kıldığı iki sûrede ortak ilke olarak belirginleşir.",
+      "differenceTr": "76:3 tek yolun gösterilmesi karşısında şükür veya küfür tercihi; 90:10 hayır ve şer olmak üzere iki yolun gösterilmesidir.",
+      "scopeTr": "İki ayet de insanî irade ve ahlâkî sorumluluk zeminini vurgular.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-5-83-22",
+      "from": "s076-5-righteous-drink-kafur",
+      "to": "s083-22-righteous-in-bliss",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Ebrârın kâfûr katkılı kadehten içmeleri, Mutaffifîn 83:22’deki ebrârın nimet içinde olacakları genel müjdesiyle bütünleşir.",
+      "contributionTr": "Ebrâr zümresinin âhiret nimetlerinin iki sûrede genel müjde ve somut ikram tasvirleriyle örtüştüğü görülür.",
+      "differenceTr": "76:5 kâfûr katkılı kadeh ikramı; 83:22 ebrârın nimet içinde olacağı genel bildirimi verir.",
+      "scopeTr": "83:22–28 ile 76:5–21 arasında çok katmanlı cennet tasviri paralelliği bulunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-6-83-28",
+      "from": "s076-6-spring-gushed-by-servants",
+      "to": "s083-28-spring-for-brought-near",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Allah’ın kullarının içip akıttıkları cennet pınarı, Mutaffifîn 83:28’deki mukarrebûnun içtiği Tesnîm pınarıyla birlikte okunur.",
+      "contributionTr": "Cennet içeceklerinin seçkin kullara özel pınar kaynaklarıyla anılması iki sûrede ortak bir şeref göstergesi olarak görünür.",
+      "differenceTr": "76:6 kulların dilediğince akıttığı kâfûr pınarı; 83:28 mukarrebûnun içtiği Tesnîm pınarıdır.",
+      "scopeTr": "İki pınar aynı tek mekâna indirgenmeden tamamlayıcı cennet ikramı olarak okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-7-13-20",
+      "from": "s076-7-fulfill-vow-fear-day",
+      "to": "s013-20-keep",
+      "type": "complemented_by",
+      "familyId": "s013-a-signs-response",
+      "bridgeTr": "Ebrârın adaklarını yerine getirmeleri, Ra’d 13:20’deki akıl sahiplerinin Allah’ın ahdine vefa göstermeleriyle tamamlanır.",
+      "contributionTr": "Verilen söze ve ahde sadakatin hem ibadet adağında hem genel ilâhî ahitte temel mümin vasfı olduğu görülür.",
+      "differenceTr": "76:7 kişisel adak (nezir) ve kıyamet korkusu; 13:20 Allah’ın ahdine genel vefa göstergesidir.",
+      "scopeTr": "Adak ile genel ahit arasındaki fıkhî kapsam farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-11-83-24",
+      "from": "s076-11-allah-protects-radiance",
+      "to": "s083-24-radiance-of-bliss",
+      "type": "complemented_by",
+      "familyId": "s083-mutaffifin-measure-records-mockery",
+      "bridgeTr": "Allah’ın iyilere yüz parlaklığı (nadra) ve sevinç vermesi, Mutaffifîn 83:24’teki yüzlerinde nimet parıltısının (nadra) tanınmasıyla tamamlanır.",
+      "contributionTr": "İyilerin âhiret huzurunun yüzlerindeki parıltı üzerinden iki sûrede aynı kavramla ifade edildiği görülür.",
+      "differenceTr": "76:11 Allah’ın parlaklık ve sevinç lûtfetmesi; 83:24 bakanın o yüzlerde nimet parıltısını tanımasıdır.",
+      "scopeTr": "Sırf «nDr» kökü değil, ebrârın âhiret sevinci ortak bağlamdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-21-18-31",
+      "from": "s076-21-green-silk-pure-drink",
+      "to": "s018-31-adornment",
+      "type": "complemented_by",
+      "familyId": "s018-b-wealth-account-response",
+      "bridgeTr": "Cennet ehlinin ince yeşil ipek ve kalın atlas giyip gümüş bileziklerle süslenmesi, Kehf 18:31’deki yeşil ipek giysi ve bilezik tasviriyle tamamlanır.",
+      "contributionTr": "Cennet nimetlerinde sündüs-istebrak giysileri ve bilezik ikramının iki sûrede benzer bir ikram diliyle sunulduğu görülür.",
+      "differenceTr": "76:21 gümüş bilezik ve Rabbin tertemiz içeceğini; 18:31 altın bilezik ve yeşil ipek giysiyi öne çıkarır.",
+      "scopeTr": "Gümüş ve altın bilezik ayrıntıları çelişki değil, cennet nimetlerinin çeşitliliği olarak okunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-22-17-19",
+      "from": "s076-22-reward-effort-appreciated",
+      "to": "s017-19-effort",
+      "type": "complemented_by",
+      "familyId": "s017-a-guidance-account-care",
+      "bridgeTr": "Cennet ehlinin çabasının takdir edilmiş («meşkûr») olduğunun ilânı, İsrâ 17:19’daki âhireti isteyip ona uygun çaba gösteren müminlerin çabasının takdir edilmesi ilkesiyle bütünleşir.",
+      "contributionTr": "İsrâ 17:19’da genel kural olarak bildirilen «çabanın meşkûr olması» vaadinin, İnsân 76:22’de cennette bizzat müminlere hitaben gerçekleştiği görülür.",
+      "differenceTr": "76:22 cennet nimetlerinin ardından çabanın meşkûr olduğunun müjdelenmesi; 17:19 dünyadaki imanlı çabanın genel takdir kuralıdır.",
+      "scopeTr": "İki ayet arasında vaatten gerçekleşmeye uzanan güçlü bir anlam köprüsü vardır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-23-17-106",
+      "from": "s076-23-sent-down-quran-gradually",
+      "to": "s017-106-division",
+      "type": "complemented_by",
+      "familyId": "s017-d-message-response",
+      "bridgeTr": "Kur’an’ın aşamalı olarak indirilmesi («tenzîl»), İsrâ 17:106’daki insanlara aralıklarla okunabilmesi için ayrılıp indirilmesiyle tamamlanır.",
+      "contributionTr": "Kur’an’ın tek seferde değil zamana yayılarak indirilmesinin tebliğ ve sindirme hikmeti iki ayette birlikte görünür.",
+      "differenceTr": "76:23 indirmenin Allah’a aidiyeti ve aşamalı vurgusu; 17:106 aralıklarla okuma hikmetinin açıkça belirtilmesidir.",
+      "scopeTr": "Her iki ayet de vahyin tedricî nüzulünü vurgular.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-24-18-28",
+      "from": "s076-24-patient-obey-not-sinner",
+      "to": "s018-28-not-obey",
+      "type": "complemented_by",
+      "familyId": "s018-b-wealth-account-response",
+      "bridgeTr": "Günahkâr veya nankör hiçbir kimseye boyun eğmeme emri, Kehf 18:28’deki kalbi zikirden gafil ve hevasına uyan kimseye uymama emriyle tamamlanır.",
+      "contributionTr": "Elçiye yönelik ilkeli bağımsızlık uyarısının hem inkârcı baskıya hem heva ve gaflet ehline karşı geçerli olduğu görülür.",
+      "differenceTr": "76:24 günahkâr (âsim) ve nankör (kefûr) tanımı; 18:28 kalbi gafil ve ölçüyü aşan kişi tanımıdır.",
+      "scopeTr": "İki emir de sabır ve zikir bağlamı içinde yer alır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-26-20-130",
+      "from": "s076-26-prostrate-glorify-night",
+      "to": "s020-130-praise",
+      "type": "complemented_by",
+      "familyId": "s020-d-guidance-account",
+      "bridgeTr": "Geceleyin secde etme ve uzun süre tesbih etme emri, Tâhâ 20:130’daki günün ve gecenin vakitlerinde Rabbi hamd ile tesbih etme emriyle tamamlanır.",
+      "contributionTr": "Tebliğ sıkıntılarına karşı sabrın vakitli tesbih ve gece ibadetiyle desteklenmesi iki sûrede ortak bir kulluk yöntemi olarak öne çıkar.",
+      "differenceTr": "76:26 gece secdesi ve uzun tesbih; 20:130 güneşin doğuşu, batışı ve gece saatlerinde hamd ile tesbihtir.",
+      "scopeTr": "İki ayet de elçiye yönelik sabır emrinin hemen ardından gelir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-29-78-39",
+      "from": "s076-29-reminder-whoever-wills-way",
+      "to": "s078-39-true-day-take-return",
+      "type": "complemented_by",
+      "familyId": "s078-naba-creation-judgment",
+      "bridgeTr": "Bu vahyin bir öğüt olduğu ve dileyenin Rabbine varan bir yol tutacağı çağrısı, Nebe 78:39’daki «Dileyen Rabbine varan bir dönüş yolu tutsun» çağrısıyla tamamlanır.",
+      "contributionTr": "Mekkî sûre sonlarında vahyin öğüt işlevi ile insanın Rabbine yönelme tercihinin ortak bir davet cümlesiyle kurulduğu görülür.",
+      "differenceTr": "76:29 vahyin tezkire olması ve «sebîl» (yol) tutma; 78:39 hak gün vurgusu ve «meâb» (dönüş yolu) tutmadır.",
+      "scopeTr": "İki ayet de zorlama olmadan sorumluluk çağrısı yapar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s076h-r-76-30-81-29",
+      "from": "s076-30-not-will-unless-allah-wills",
+      "to": "nar-81-29-divine-will",
+      "type": "reformulated_by",
+      "familyId": "nar-trial-agency",
+      "bridgeTr": "İnsanların ancak Allah’ın dilemesiyle dileyebileceği ilkesi, Tekvîr 81:29’daki «Âlemlerin Rabbi Allah dilemedikçe siz dileyemezsiniz» beyanıyla aynı eksende yeniden ifade edilir.",
+      "contributionTr": "İki farklı sûrenin sonunda insanî irade çağrısının (76:29 ve 81:28) hemen ardından aynı ilâhî meşîet sınırının konulduğu görülür.",
+      "differenceTr": "76:30 meşîeti Allah’ın Alîm ve Hakîm sıfatlarıyla; 81:29 âlemlerin Rabbi (Rabbu’l-âlemîn) vasfıyla bağlar.",
+      "scopeTr": "İki ayet birlikte kelâmî cebir değil, hikmetli ilâhî meşîet çerçevesini kurar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "75:11",
+      "toVerse": "53:38",
+      "reasonTr": "«wzr» kökü 75:11’de («lâ vezer») kıyamette sığınılacak yer/kale anlamında, 53:38’de («vizra uhrâ») ise başkasının günah yükü anlamında kullanılır; eşköklülük ve eşseslilik nedeniyle anlam bağı kurulmaz."
+    },
+    {
+      "fromVerse": "75:34",
+      "toVerse": "19:70",
+      "reasonTr": "«أَوْلَىٰ» ifadesi 75:34’te («evlâ leke») yaklaşan helâk ve azap tehdidi deyimi, 19:70’te («evlâ bihâ sıliyyâ») ise «daha lâyık/öncelikli» anlamında ism-i tafdîldir; lafzî benzerlik anlam köprüsü oluşturmaz."
+    },
+    {
+      "fromVerse": "75:1",
+      "toVerse": "90:1",
+      "reasonTr": "Her iki ayette de «لَآ أُقْسِمُ» yemin kalıbı geçse de 75:1 kıyamet gününe ve diriliş hesabına, 90:1 ise Mekke beldesine ve insanın meşakkat içindeki imtihanına yemin eder; salt yemin kalıbı anlam ilişkisi sayılmaz."
+    },
+    {
+      "fromVerse": "76:1",
+      "toVerse": "79:35",
+      "reasonTr": "«*kr» ve «Ans» kökleri 76:1’de insanın henüz anılan bir varlık olmadığı yaratılış öncesi dönemi («şey’en mezkûrâ»), 79:35’te ise insanın kıyamette yapıp ettiklerini hatırlamasını («yetezekkeru») anlatır; ortak kökler farklı kavramlar taşır."
+    }
+  ]
+}
