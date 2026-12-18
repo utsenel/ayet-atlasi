@@ -142,6 +142,7 @@ Task: V5 editorial meaning review (Part B: Savcı-Hakem) for Surahs <S_START>..<
    <ADIM_1_CIKTISI>
 5. Cross-surah relations may point to existing propositions anywhere in data/meaning-seeds/.
 6. Strict V5 rules: only the 12 V5 relation types; no same-verse relations; both endpoints share relation.familyId; patternAr must be an exact verbatim substring of the verse Arabic in data/corpus.json (never edit corpus.json); evidenceStatus 'editorial_reasoned'; Turkish text fields; never claim expert approval.
+6b. Mümkün olan yerlerde genel complemented_by yerine daha spesifik ilişki türlerini (cause_to_consequence, conditioned_by, contrasted_with, means_to_goal, specified_by) tercih et.
 7. Create ONLY these files (delete any temporary helper scripts before finishing!):
    - data/meaning-seeds/surah-<XXX>-<YYY>-hybrid.json
    - data/surah-reviews/surah-<NNN>.json ...
