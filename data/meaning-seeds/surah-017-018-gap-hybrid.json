@@ -1,0 +1,277 @@
+{
+  "metadata": {
+    "id": "surah-017-018-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g3b2-p-001",
+      "verseId": "18:21",
+      "familyIds": [
+        "s018-a-revelation-cave",
+        "nar-life-signs"
+      ],
+      "statementTr": "Mağara halkının durumu, bir topluluğun kendi arasında tartıştığı konu olarak anlatılır.",
+      "patternAr": "إِذْ يَتَنَٰزَعُونَ بَيْنَهُمْ أَمْرَهُمْ",
+      "actor": {
+        "id": "s018_21_disputing_group",
+        "labelTr": "Mağara halkının durumunu kendi arasında tartışan topluluk",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "g3b2_18_21_dispute",
+        "labelTr": "Mağara halkının durumu, bir topluluğun kendi arasında tartıştığı konu olarak anlatılır."
+      },
+      "modality": "narration",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:19",
+        "18:22"
+      ],
+      "scopeTr": "Önerme yalnız tartışmanın varlığını ve konusunu kaydeder; tartışan grubun kimliği, sayısı ve tartışmanın ayrıntısı metinde belirlenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "g3b2-p-002",
+      "verseId": "18:60",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Kıssanın anlatımı, Mûsâ'nın sözünü yanındaki genç yol arkadaşına yönelttiği sahneyle açılır.",
+      "patternAr": "وَإِذْ قَالَ مُوسَىٰ لِفَتَىٰهُ",
+      "actor": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "addressee": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "g3b2_18_60_addressee",
+        "labelTr": "Kıssanın anlatımı, Mûsâ'nın sözünü yanındaki genç yol arkadaşına yönelttiği sahneyle açılır."
+      },
+      "modality": "narration",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî anlatım",
+        "resolution": "explicit_text"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:61"
+      ],
+      "scopeTr": "Önerme, sözün kime yöneldiği bilgisiyle sınırlıdır; genç arkadaşın adı, statüsü ve kimliği metnin dışından doldurulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "g3b2-p-003",
+      "verseId": "18:63",
+      "familyIds": [
+        "nar-kahf-explanations"
+      ],
+      "statementTr": "Genç arkadaşın sözü, kaya yanındaki konaklamayı hatırlatan bir «fark ettin mi» sorusuyla başlar.",
+      "patternAr": "قَالَ أَرَءَيْتَ",
+      "actor": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "addressee": {
+        "id": "moses",
+        "labelTr": "Mûsâ",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "g3b2_18_63_attention_question",
+        "labelTr": "Genç arkadaşın sözü, kaya yanındaki konaklamayı hatırlatan bir «fark ettin mi» sorusuyla başlar."
+      },
+      "modality": "reported_question",
+      "polarity": "positive",
+      "speaker": {
+        "id": "kahf_moses_companion",
+        "labelTr": "Mûsâ'nın yol arkadaşı olan genç",
+        "resolution": "editorial_context"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "18:62"
+      ],
+      "scopeTr": "Soru bir bilgi yoklaması değil, ardından gelen balık hatırasını açan dikkat çekmedir; «أرأيت» kalıbının bu işlevi metnin akışına dayandırılır, başka kullanımlarına genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "g3b2-r-001",
+      "from": "s017-84-disposition",
+      "to": "s017-83-blessing",
+      "type": "illustrated_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Herkesin kendi şâkilesine göre davrandığını söyleme emri, 17:83'te nimet verilince yüz çevirip uzaklaşan insanın bu tutumuyla örneklenir.",
+      "contributionTr": "Genel önerme, soyut bir karakter tarifinden çıkarak nimet karşısındaki somut davranışta okunabilir bir karşılık kazanır.",
+      "differenceTr": "17:84 kuralı «şâkile» kavramıyla genel biçimde söyletir; 17:83 ise tek bir durumda insanın ne yaptığını anlatır.",
+      "scopeTr": "Örnekleme yalnız nimet karşısındaki tutumla sınırlıdır; şâkile kavramının bütün içeriğini 17:83'teki davranışa indirgemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-002",
+      "from": "s017-84-knows",
+      "to": "s017-72-blindness",
+      "type": "contrasted_with",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Yolca daha doğru olanın kim olduğunun Rabbe bırakılması, 17:72'de burada kör olanın yol bakımından daha sapmış sayılmasıyla karşıtlık içinde okunur.",
+      "contributionTr": "İki cümle aynı «yol» karşılaştırmasını kullanır; biri hükmü insanlardan alıp Rabbe verirken diğeri körlüğün ahiretteki sonucunu bildirir.",
+      "differenceTr": "17:72 buradaki körlüğe ahirette daha sapkın bir yol yükler; 17:84 ise daha doğru yolda olanı belirlemeyi insanın değil Rabbin bilgisine bırakır.",
+      "scopeTr": "Karşıtlık, hüküm verme yetkisinin kime ait olduğuyla sınırlıdır; 17:72'nin hükmünü geçersiz kılmaz veya hafifletmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-003",
+      "from": "s017-85-answer",
+      "to": "s017-86-withdraw",
+      "type": "supported_by",
+      "familyId": "s017-c-human-revelation-worship",
+      "bridgeTr": "Ruhun Rabbin emrinden olduğu cevabı, 17:86'da Allah'ın dilediğinde vahyettiğini giderebileceğini bildirmesiyle desteklenir.",
+      "contributionTr": "Ruh ile vahyin Rabbin emrinde durduğu, insan tasarrufuna kapalı bir alan olarak görünür; verilenin geri alınabilmesi de bu emir altında olmayı gösterir.",
+      "differenceTr": "17:85 ruh hakkında sorulan soruya verilen cevabı; 17:86 ise vahiy hakkında farazî bir ilâhî kudret bildirimini aktarır.",
+      "scopeTr": "Dayanak, ruh ve vahiy üzerindeki ilâhî tasarruf fikriyle sınırlıdır; 17:86'daki farazî bildirim vahyin fiilen kaldırıldığı anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-004",
+      "from": "s018-9-wonder",
+      "to": "s018-17-sign",
+      "type": "supported_by",
+      "familyId": "s018-a-revelation-cave",
+      "bridgeTr": "Mağara halkının ilâhî işaretler içindeki yerini soran 18:9'un sorusu, 18:17'de mağaradaki güneş düzeninin Allah'ın işaretlerinden sayılmasıyla desteklenir.",
+      "contributionTr": "İşaret olmanın yalnız mağara halkının şaşırtıcılığına bağlı olmadığı, aynı sahnedeki düzenin de işaret diye adlandırıldığı görülür.",
+      "differenceTr": "18:9 bir soruyla işaretler arasındaki konumu tartışmaya açar; 18:17 ise güneşin doğuş ve batış düzenine açık bir işaret adı verir.",
+      "scopeTr": "Dayanak, aynı kıssa sahnesinde işaret niteliğinin nerelere verildiğiyle sınırlıdır; 18:9'un sorusunu doğrudan cevapladığı ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-005",
+      "from": "s018-60-resolve",
+      "to": "s018-62-fatigue",
+      "type": "illustrated_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Mûsâ'nın iki denizin birleşmesine dek gerekirse uzun süre yol alacağını söylemesi, 18:62'de bu yolculukta yorgunluk yaşadıklarını söylemesiyle somutlaşır.",
+      "contributionTr": "Uzun süre yürüme kararı, soyut bir azim ifadesi olmaktan çıkıp yolun gerçekten yorucu olduğunun anlatıldığı bir sahneye oturur.",
+      "differenceTr": "18:60 gidilecek yere ve süreye dair sözü; 18:62 ise gelinen yolun yorgunluğuna dair itirafı bildirir.",
+      "scopeTr": "Örnekleme kıssadaki bu yolculuğun yorgunluğuyla sınırlıdır; Mûsâ'nın sözüyle 18:62 arasında tarihî bir süre hesabı kurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-006",
+      "from": "s018-62-food",
+      "to": "s018-63-forgot",
+      "type": "cause_to_consequence",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Mûsâ'nın gençten yiyecek getirmesini istemesi, gencin kaya yanındaki konaklamada balığı unuttuğunu söylemesine yol açan anlatısal nedendir.",
+      "contributionTr": "Yemek isteği, unutulan balığın ve denizdeki yolun anılmasını doğurur; kıssanın gidişatını değiştiren hatırlama bu istekle başlar.",
+      "differenceTr": "18:62 yiyecek için yöneltilen isteği; 18:63 ise bu isteğe gelen cevapta dile getirilen hatırlamayı aktarır.",
+      "scopeTr": "Nedensellik, kıssadaki olay sırasının akışıyla sınırlıdır; unutmanın ilâhî takdirle ilişkisi 18:63'teki istisna kaydına bırakılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-007",
+      "from": "g3b2-p-001",
+      "to": "nar-18-22-number-limit",
+      "type": "specified_by",
+      "familyId": "nar-life-signs",
+      "bridgeTr": "18:21'de aralarında mağara halkının durumunu tartışan topluluk, 18:22'de bu tartışmanın sayı tarafına ve açık olanla sınırına bağlanır.",
+      "contributionTr": "Tartışmanın yalnız varlığı değil, ağırlık merkezinin sayı konusuna kaydığı ve orada da bir sınır tanındığı görülür.",
+      "differenceTr": "18:21 tartışmayı anlatı içinde haber verir; 18:22 ise muhataba yönelen «açık olanın ötesinde tartışma yürütme» kaydıdır.",
+      "scopeTr": "Bağ, tartışmanın konusu ve sınırıyla ilgili olup tartışan grubun kimliğini veya tarihî taraflarını belirlemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-008",
+      "from": "g3b2-p-002",
+      "to": "s018-62-food",
+      "type": "specified_by",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Mûsâ'nın sözünü yönelttiği genç yol arkadaşı, 18:62'de aynı «genç arkadaşı» ifadesiyle yiyecek istenen kişi olarak belirginleşir.",
+      "contributionTr": "Kıssadaki muhatabın kimliği, sonraki sahnede aynı kişiye yönelen istekle anlatı içinde süreklilik kazanır; genç figürü isimsiz bir hatıra olarak kalmaz.",
+      "differenceTr": "18:60 sözün kime söylendiğini bildirir; 18:62 bu kişiye yöneltilen isteğin kendisini aktarır.",
+      "scopeTr": "Belirginleşme, aynı anlatı kişisinin ardışık sahnelerde anılmasıyla sınırlıdır; gencin adı ve tarihî kimliği hakkında hüküm kurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g3b2-r-009",
+      "from": "g3b2-p-003",
+      "to": "s018-64-sign",
+      "type": "cause_to_consequence",
+      "familyId": "nar-kahf-explanations",
+      "bridgeTr": "Gencin kaya yanındaki konaklamayı hatırlatan sorusu, 18:64'te Mûsâ'nın bunun aradıkları şey olduğunu söylemesiyle sonuçlanan anlatı adımını başlatır.",
+      "contributionTr": "Hatırlatma sorusunun kıssadaki işlevi görünür olur: balığın bıraktığı iz, aradıkları işarete açılan kapıyı aralar.",
+      "differenceTr": "18:63 gencin sorusuyla hatırlamayı dile getirir; 18:64 ise Mûsâ'nın bu hatırlamayı aradıkları şey diye tanımasıdır.",
+      "scopeTr": "Bağ, hatırlama ile tanıma arasındaki anlatı akışıyla sınırlıdır; balığın yolunun mahiyeti ve coğrafi çıkarımlar bu bağın dışında kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": []
+}
