@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "id": "surah-009-a-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g8-9-9-exchange-cause-barring",
+      "verseId": "9:9",
+      "familyIds": [
+        "s009-a-covenant-faith",
+        "s005-justice"
+      ],
+      "statementTr": "Ayetleri az bir bedelle değiştirmeleri, Allah'ın yolundan alıkoymalarına sebep olarak bildirilir.",
+      "patternAr": "ٱشْتَرَوْا۟ بِـَٔايَٰتِ ٱللَّهِ ثَمَنًا قَلِيلًا فَصَدُّوا۟ عَن سَبِيلِهِۦٓ",
+      "actor": {
+        "id": "s009_hostile_group",
+        "labelTr": "8–13 bağlamında tasvir edilen hasım grup",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "9:8",
+          "9:10"
+        ],
+        "resolutionNoteTr": "Gönderge, seçili ibarenin öznesi ve ilgili pasaj bağlamından sınırlı olarak çözülür."
+      },
+      "predicate": {
+        "id": "g8_exchange_causes_barring",
+        "labelTr": "Bedel karşılığı değiştirmenin yolundan alıkoymaya sebep olması"
+      },
+      "modality": "causal_assertion",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [
+        {
+          "labelTr": "Yolundan alıkoyma sonucu",
+          "verseId": "9:9",
+          "patternAr": "فَصَدُّوا۟ عَن سَبِيلِهِۦٓ"
+        }
+      ],
+      "contextVerseIds": [
+        "9:8",
+        "9:10"
+      ],
+      "scopeTr": "Sebep-sonuç bağı yalnız bu ayette anılan bedel değişimi ile yolundan alıkoyma arasında kurulur; her ayet değişiminin aynı sonucu doğurduğu genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g8-9-16-no-walija-criterion",
+      "verseId": "9:16",
+      "familyIds": [
+        "s009-a-covenant-faith",
+        "s003-community"
+      ],
+      "statementTr": "Çaba gösterenlerin niteliği, Allah, Resulü ve müminler dışında bir sırdaş edinmemek olarak bildirilir.",
+      "patternAr": "وَلَمْ يَتَّخِذُوا۟ مِن دُونِ ٱللَّهِ وَلَا رَسُولِهِۦ وَلَا ٱلْمُؤْمِنِينَ وَلِيجَةً",
+      "actor": {
+        "id": "believers",
+        "labelTr": "İman eden muhataplar",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "g8_no_confidant_beyond_allah_messenger_believers",
+        "labelTr": "Allah, Resulü ve müminler dışında sırdaş edinmeme niteliği"
+      },
+      "modality": "normative_boundary",
+      "polarity": "negative",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:12",
+        "9:13"
+      ],
+      "scopeTr": "Sırdaş edinmeme kaydı Allah, Resulü ve müminler dışındaki herkesi düşman saymaz; ayet bunu imtihanda ayırt edici bir nitelik olarak anar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g8-9-28-approach-ban",
+      "verseId": "9:28",
+      "familyIds": [
+        "s009-a-covenant-faith",
+        "s022b-harem-pilgrimage-rites"
+      ],
+      "statementTr": "Müşriklerin, belirtilen yıldan sonra Mescid-i Harâm'a yaklaşmamaları emredilir.",
+      "patternAr": "فَلَا يَقْرَبُوا۟ ٱلْمَسْجِدَ ٱلْحَرَامَ بَعْدَ عَامِهِمْ هَٰذَا",
+      "actor": {
+        "id": "polytheists",
+        "labelTr": "Müşrikler",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "g8_bar_polytheists_from_sacred_mosque",
+        "labelTr": "Müşriklerin Mescid-i Harâm'a yaklaşmasının yasaklanması"
+      },
+      "modality": "qualified_prohibition",
+      "polarity": "negative",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Ayette anılan yılın geçmiş olması",
+          "verseId": "9:28",
+          "patternAr": "بَعْدَ عَامِهِمْ هَٰذَا"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "9:17",
+        "9:18"
+      ],
+      "scopeTr": "Yaklaşmama hükmü Mescid-i Harâm ile ve ayetteki yıl kaydıyla sınırlıdır; başka mekânlara veya bütün gayrimüslimlere genelleştirilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "g8-r-001",
+      "from": "s009-1-notice",
+      "to": "s009-2-term",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "9:1'deki berâet bildirimi genel bir kesme hükmü olarak durur; 9:2 aynı bildirimin muhataplarına tanınan süreyi dört ay ile sınırlar.",
+      "contributionTr": "İki önerme birlikte okununca bildirimin hemen uygulanan bir sonlandırma değil, muhataplara süre tanıyan bir bildirim olduğu görülür.",
+      "differenceTr": "9:1 taraf ilişkisini ve bildirimi kurar; 9:2 süreyi, yeryüzünde dolaşma imkânını ve âciz bırakamama uyarısını ekler.",
+      "scopeTr": "Süre kaydı 9:1'in muhatabı olan antlaşmalı müşriklerle sınırlıdır; 9:4'teki istisna ayrıca korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g8-r-002",
+      "from": "s009-2-inability",
+      "to": "s009-3-turn-away",
+      "type": "reformulated_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "9:2'de muhataplara bildirilen «Allah'ı âciz bırakamama» yargısı, 9:3'te «yüz çevirirseniz bilin ki» kaydıyla neredeyse aynı ibareyle yinelenir.",
+      "contributionTr": "Tekrar, bu sınırın bir defalık uyarı değil, bildirimin muhatap tutumlarına eşlik eden sürekli bir çerçeve olduğunu gösterir.",
+      "differenceTr": "9:2 yargıyı doğrudan bildirir; 9:3 ise onu yüz çevirme şartına bağlar ve bilme emriyle sunar.",
+      "scopeTr": "Yinelenen yargı kudret sınırına ilişkindir; iki ayetin şart ve hitap farkları silinip tek hüküm sayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g8-r-003",
+      "from": "g8-9-9-exchange-cause-barring",
+      "to": "s005-044-no-sale",
+      "type": "contrasted_with",
+      "familyId": "s005-justice",
+      "bridgeTr": "5:44 ayetleri az bir bedelle değiştirmeyi yasaklar; 9:9 aynı fiilin gerçekleştiğini ve Allah'ın yolundan alıkoymaya sebep olduğunu bildirir.",
+      "contributionTr": "Yasak ile ihlal yan yana gelince ayet değiştirmenin sıradan bir alışveriş değil, yol engellemeye götüren bir sapma olduğu anlaşılır.",
+      "differenceTr": "5:44 muhatabı uyaran bir yasak cümlesidir; 9:9 ise olmuş bir fiili ve onun sonucunu tasvir eder.",
+      "scopeTr": "Karşılaştırma yalnız bu fiil etrafındadır; 5:44'ün bütün hükümleri 9:9'a taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g8-r-004",
+      "from": "g8-9-16-no-walija-criterion",
+      "to": "s003-118-intimacy",
+      "type": "reformulated_by",
+      "familyId": "s003-community",
+      "bridgeTr": "3:118 müminlerin kendi dışından sırdaş edinmesini yasaklar; 9:16 aynı sınırı Allah, Resulü ve müminler dışında velîce edinmemek biçiminde anar.",
+      "contributionTr": "İki kayıt birlikte okununca sadakatin dışa kapalı tutulması gereken alanın sırdaşlık olduğu ve bunun iman topluluğuyla sınırlandığı görülür.",
+      "differenceTr": "3:118 açık bir yasak hitabıdır; 9:16 ise bu sınırı imtihanda çaba gösterenlerin ayırt edici niteliği olarak soru içinde dile getirir.",
+      "scopeTr": "Sınır sırdaş edinilebilecek kimselere ilişkindir; iki ayet de dışarıdaki herkesle ilişkiyi bütünüyle yasaklamaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g8-r-005",
+      "from": "g8-9-16-no-walija-criterion",
+      "to": "s009-23-allegiance",
+      "type": "specified_by",
+      "familyId": "s009-a-covenant-faith",
+      "bridgeTr": "9:16 sırdaşlık sınırını Allah, Resulü ve müminlerle çizer; 9:23 bu sınırın yakın akrabaya ilişkin somut hâlini baba ve kardeşler üzerinden gösterir.",
+      "contributionTr": "Genel sınır ile yakın akraba örneği birleşince velâyet yasağının akrabalık bağına rağmen işlediği görülür.",
+      "differenceTr": "9:16 imtihandaki niteliği sayar; 9:23 inkârı imana tercih şartıyla doğrudan bir velî edinmeme emri verir.",
+      "scopeTr": "Uygulama yalnız küfrü imana tercih eden yakınlar kaydıyla sınırlıdır; akrabalık bağının bütünüyle kesilmesi sonucu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g8-r-006",
+      "from": "g8-9-28-approach-ban",
+      "to": "s022b-25-bar-haram",
+      "type": "contrasted_with",
+      "familyId": "s022b-harem-pilgrimage-rites",
+      "bridgeTr": "22:25 inkârcıların insanları Allah'ın yolundan ve Mescid-i Harâm'dan alıkoymasını kınar; 9:28 müşriklerin bu yıldan sonra Mescid-i Harâm'a yaklaşmamasını bildirir.",
+      "contributionTr": "İki ayet birlikte aynı mekânın erişim düzenini iki yönüyle gösterir: başkalarını engellemek kınanırken müşriklerin kendi yaklaşması sınırlanır.",
+      "differenceTr": "22:25 bir engelleme fiilini eleştirir; 9:28 ise yaklaşmama yönünde düzenleme getirir ve gerekçesini necis nitelemesine bağlar.",
+      "scopeTr": "Karşıtlık Mescid-i Harâm'a erişim etrafındadır; 9:28'in hükmü 22:25'in kınadığı engellemeyi meşrulaştırma iddiası taşımaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g8-r-007",
+      "from": "s009-29-bound",
+      "to": "s061-9-religion-of-truth-prevails",
+      "type": "contrasted_with",
+      "familyId": "s009-b-belief-accountability",
+      "bridgeTr": "9:29 kitap verilenlerden bir kesimin hak dinini din edinmediğini söyler; 61:9 aynı hak din ile gönderilen elçinin onu bütün dinlere üstün kılacağını bildirir.",
+      "contributionTr": "İki kayıt birlikte okununca 9:29'daki inkâr nitelemesinin, Allah'ın hak dini üstün kılma iradesiyle karşı karşıya durduğu görülür.",
+      "differenceTr": "9:29 tarihî çatışma emri ve cizye sınırı içinde konuşur; 61:9 ise gönderilişin maksadını ve sonucunu bildirir.",
+      "scopeTr": "Ortaklık «hak din» ifadesi etrafındadır; 61:9'un vaadinden 9:29'un hükmüne dair yeni bir sonuç çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "9:2",
+      "toVerse": "2:226",
+      "reasonTr": "9:2'deki «dört ay» antlaşmalı muhataplara tanınan süredir; 2:226'daki «dört ay» eşlerine yaklaşmamaya yemin edenlerin bekleme süresidir. Aynı sayı ve süre kalıbı iki hükmü aynı düzenleme yapmaz."
+    },
+    {
+      "fromVerse": "9:9",
+      "toVerse": "9:34",
+      "reasonTr": "«Allah yolundan alıkoyma» ifadesi 9:9'da antlaşmayı bozan hasım gruba, 9:34'te din bilginlerinin birçoğuna yöneliktir; ibare benzerliği iki grubu ve hükümlerini aynı kayıt altında birleştirmez."
+    }
+  ]
+}

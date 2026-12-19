@@ -1,0 +1,555 @@
+{
+  "metadata": {
+    "id": "surah-007-b-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g6-p160-revelation",
+      "verseId": "7:160",
+      "familyIds": [
+        "s007-g-mercy-covenant",
+        "s002a-liberation"
+      ],
+      "statementTr": "Kavmi kendisinden su isteyince Mûsâ’ya vahyolunduğu bildirilir.",
+      "patternAr": "وَأَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ إِذِ ٱسْتَسْقَىٰهُ قَوْمُهُۥٓ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "reveal_to_moses_upon_water_request",
+        "labelTr": "Kavmin su istemesi üzerine Mûsâ’ya vahiy"
+      },
+      "modality": "narrative_assertion",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [
+        {
+          "labelTr": "Kavmin Mûsâ’dan su istemesi",
+          "verseId": "7:160",
+          "patternAr": "إِذِ ٱسْتَسْقَىٰهُ قَوْمُهُۥٓ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "2:60"
+      ],
+      "scopeTr": "Vahyin bağlandığı durum kavmin su istemesidir; vahyin içeriği olan asaya vurma emri ayrı önermede durur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g6-p169-question",
+      "verseId": "7:169",
+      "familyIds": [
+        "s007-g-mercy-covenant"
+      ],
+      "statementTr": "Muhatap, «akletmez misiniz?» sorusuyla düşünmeye çağrılır.",
+      "patternAr": "أَفَلَا تَعْقِلُونَ",
+      "actor": {
+        "id": "addressees_of_verse",
+        "labelTr": "Ayetin muhatapları",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "call_to_reason",
+        "labelTr": "Akletmeye çağırma"
+      },
+      "modality": "rhetorical_question",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:170"
+      ],
+      "scopeTr": "Soru, hemen önce anlatılan ahit ve âhiret yurdu karşılaştırmasına yöneliktir; akletmenin nesnesi ayetin bağlamıyla sınırlıdır.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g6-p203-basair",
+      "verseId": "7:203",
+      "familyIds": [
+        "s007-h-revelation-response",
+        "s006-creation-discernment"
+      ],
+      "statementTr": "Bu bildirimin, Rablerinden gelen basiretler (kalp gözünü açan kanıtlar) olduğu bildirilir.",
+      "patternAr": "هَٰذَا بَصَآئِرُ مِن رَّبِّكُمْ",
+      "actor": {
+        "id": "quran_text",
+        "labelTr": "Kur’an metni",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "basair_from_lord",
+        "labelTr": "Rabden gelen basiretler oluşu"
+      },
+      "modality": "assertion",
+      "polarity": "positive",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygamber (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:204"
+      ],
+      "scopeTr": "Basiret niteliği ‘hâzâ’ ile işaret edilen bu bildiriye aittir; başka bildirilere genellenmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g6-p203-huda-rahma",
+      "verseId": "7:203",
+      "familyIds": [
+        "s007-h-revelation-response",
+        "s045-jasiya-responsibility-sharia"
+      ],
+      "statementTr": "Bu bildirimin inanan bir topluluk için hidayet ve rahmet olduğu bildirilir.",
+      "patternAr": "وَهُدًى وَرَحْمَةٌ لِّقَوْمٍ يُؤْمِنُونَ",
+      "actor": {
+        "id": "quran_text",
+        "labelTr": "Kur’an metni",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "guidance_and_mercy_for_believers",
+        "labelTr": "İnanan topluluk için hidayet ve rahmet oluşu"
+      },
+      "modality": "assertion",
+      "polarity": "positive",
+      "speaker": {
+        "id": "muhammad",
+        "labelTr": "Peygamber (söylemesi emredilen söz)",
+        "resolution": "editorial_context"
+      },
+      "conditions": [
+        {
+          "labelTr": "Muhatabın inanan topluluk olması",
+          "verseId": "7:203",
+          "patternAr": "لِّقَوْمٍ يُؤْمِنُونَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:204"
+      ],
+      "scopeTr": "Hidayet ve rahmet «inanan topluluk» kaydıyla sınırlanır; koşul başka topluluklara genişletilmez.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "g6-r-001",
+      "from": "s007-118-false",
+      "to": "s007-119-defeat",
+      "type": "cause_to_consequence",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Onların yapıp geldiklerinin bâtıl olması, Firavun tarafının oradaki yenilgisiyle metinsel bir sebep-sonuç ilişkisi kurar.",
+      "contributionTr": "İkisi birlikte okunduğunda sihrin geçersizleşmesinin yalnız bir hüküm değil, karşı tarafın yenilgisini doğuran olay örgüsü olduğu görülür.",
+      "differenceTr": "118’de hüküm sihirbazların işinin bâtıl oluşuna, 119’da ise yenilen tarafın orada yenilip küçük düşerek dönmesine aittir.",
+      "scopeTr": "Sebep 118’de modellenen bâtıl olma hükmüdür; yenilginin bütün ayrıntıları ya da tarihsel tecellisi bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-002",
+      "from": "s007-119-humble",
+      "to": "s007-120-prostrate",
+      "type": "contrasted_with",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Aynı olayın ardından bir tarafın küçük düşerek dönmesi ile sihirbazların secdeye kapanması karşıt iki sonuç olarak yan yana durur.",
+      "contributionTr": "Karşıtlık, yenilginin kime ait olduğunu ve aynı sahnede boyun eğen tarafın tavrını ayırt etmeyi sağlar.",
+      "differenceTr": "119’da aşağılanarak dönme, 120’de ise secdeye bırakılma anlatılır; özneler ve fiiller ayrıdır.",
+      "scopeTr": "Karşıtlık yalnız aynı sahnedeki iki grup üzerinedir; secdenin içtenliği veya yenilginin bütün taraftarları kapsadığı bu bağdan türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-003",
+      "from": "s007-124-threat",
+      "to": "s007-125-return",
+      "type": "contrasted_with",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Firavun’un kesme ve asma tehdidi, sihirbazların «biz Rabbimize döneceğiz» cevabıyla karşıtlanır.",
+      "contributionTr": "Tehdidin hemen ardından gelen cevap, sihirbazların korku yerine aidiyet ikrarını öne çıkardığını gösterir.",
+      "differenceTr": "124 bedenî cezayı bildiren bir tehdit cümlesidir; 125 ise Rabbe dönüşü bildiren bir ikrardır.",
+      "scopeTr": "Karşıtlık tehdit ile cevap arasındaki tutum farkına sınırlıdır; tehdidin fiilen uygulandığı varsayılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-004",
+      "from": "s007-125-return",
+      "to": "s026-50-no-harm-return",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Rabbe dönüş ikrarı, Şuarâ’daki anlatımda «zararı yok, biz Rabbimize döneceğiz» sözüyle yeniden kurulur.",
+      "contributionTr": "Şuarâ’nın eklediği «zararı yok» kaydı, 125’teki kısa ikrarın tehdit karşısındaki anlamını açar.",
+      "differenceTr": "125 yalnız dönüşü bildirir; 26:50 buna tehdidin zarar vermeyeceği kaydını ekler.",
+      "scopeTr": "Bağ iki anlatımdaki aynı ikrarın söz dağarcığıyla sınırlıdır; dönüşün mahiyeti hakkında ek hüküm kurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-005",
+      "from": "s007-131-correction",
+      "to": "s007-130-drought",
+      "type": "explained_by",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "Başlarına gelenin «Allah katında» olduğu düzeltmesi, önceki ayette bildirilen kıtlık yıllarının kim tarafından gönderildiğini açıklar.",
+      "contributionTr": "Kıtlığın ilâhî ikaz oluşu ile uğursuzluk isnadının reddi birlikte okunduğunda, isnadın hangi olguyu yanlış yere bağladığı görülür.",
+      "differenceTr": "130 olayı (senelerce kıtlık ve ürün eksikliği) bildirir; 131 ise bu olaylar karşısındaki yorumu düzeltir.",
+      "scopeTr": "Açıklama 130’da anılan kıtlık ve ürün eksikliğiyle sınırlıdır; her kötülüğün aynı biçimde yorumlanacağı kuralı kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-006",
+      "from": "s007-131-blame",
+      "to": "s007-132-refusal",
+      "type": "complemented_by",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "Kötülük karşısında Mûsâ’yı uğursuz sayma tutumu, bir sonraki ayette işaretlere inanmama kararlılığıyla tamamlanır.",
+      "contributionTr": "İki ayet birlikte, uğursuzluk isnadının işaret karşısındaki kapalı tutumla aynı zemini paylaştığını gösterir.",
+      "differenceTr": "131’de suçlama Mûsâ ve beraberindekilere yönelir; 132’de ret getirilecek her işarete yöneliktir.",
+      "scopeTr": "Bağ anlatıdaki tutum benzerliğiyle sınırlıdır; 131’deki isnadın 132’deki sözün sebebi olduğu ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-007",
+      "from": "s007-138-idol-request",
+      "to": "s007-140-reject",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "Mûsâ’dan «bize bir ilâh yap» isteği, 140’taki «Allah’tan başka ilâh mı arayayım?» sorusuyla anlatı içinde karşılık bulur.",
+      "contributionTr": "Talebin ardından gelen ret sorusu, put isteyen topluluğun ve onlara cevap veren elçinin sözünü aynı sahnenin iki yüzü olarak görmeyi sağlar.",
+      "differenceTr": "138 isteği aktarır; 140 ise Allah’ın verdiği üstünlüğü hatırlatarak isteği reddeder.",
+      "scopeTr": "Açıklama aynı kıssa sahnesindeki istek–cevap ilişkisini kapsar; reddin her put talebine uygulanacak bir hüküm olduğu çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-008",
+      "from": "s007-140-reject",
+      "to": "s007-141-rescue",
+      "type": "specified_by",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "Allah’ın onları âlemlere üstün kıldığı ifadesi, 141’de Firavun çevresinden kurtarılma ve imtihan anlatısıyla somutlaşır.",
+      "contributionTr": "Üstünlüğün neye dayandığı sorusu, iki ayet birlikte okunduğunda tarihsel kurtuluş ve imtihanla cevaplanır.",
+      "differenceTr": "140 üstünlüğü bir soru cümlesi içinde hatırlatır; 141 kurtarma fiilini ve onun imtihan yönünü bildirir.",
+      "scopeTr": "Üstünlüğün kapsamı bu kıssadaki kurtuluşla sınırlı tutulur; başka topluluklara genellenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-009",
+      "from": "s007-146-reason",
+      "to": "s007-147-deeds",
+      "type": "cause_to_consequence",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "146’da işaretleri yalanlama ve gaflet olarak modellenen sebep, 147’de amellerin boşa çıkmasıyla sonuçlanır.",
+      "contributionTr": "Aynı yalanlama iki ayette de öne çıktığı için karşılığın dışarıdan bir ceza değil amelin kendi akıbeti olduğu görülür.",
+      "differenceTr": "146 sebebi (yalanlama ve gaflet) bildirir; 147 iki yönlü yalanlamayı (ayetler ve âhiret buluşması) ve amellerin boşa çıkışını anlatır.",
+      "scopeTr": "Sonuç 147’de adlandırılan grup ve amellerin boşa çıkmasıyla sınırlıdır; her gafletin aynı karşılığı doğuracağı söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-010",
+      "from": "s007-148-wrong",
+      "to": "s007-149-regret",
+      "type": "cause_to_consequence",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "Buzağıyı edinmelerinin zulüm olarak nitelenmesi, 149’da sapmayı görüp pişman olmalarıyla sonuçlanan olay örgüsünü hazırlar.",
+      "contributionTr": "Birlikte okuma, pişmanlığın kendiliğinden değil önce zulüm olarak adlandırılan fiilin fark edilmesiyle doğduğunu gösterir.",
+      "differenceTr": "148 fiili ve onun zulüm niteliğini bildirir; 149 pişmanlığı ve sapmanın görülmesini anlatır.",
+      "scopeTr": "Bağ buzağı olayındaki iki adımı kapsar; pişmanlığın bütün zulüm sonrası durumlarda aynı biçimde doğacağı çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-011",
+      "from": "s007-149-prayer",
+      "to": "s007-151-prayer",
+      "type": "complemented_by",
+      "familyId": "s007-f-liberation-covenant",
+      "bridgeTr": "Kavmin «Rabbimiz merhamet etmezse kaybedenlerden oluruz» duası, Mûsâ’nın kendisi ve kardeşi için bağışlanma dileğiyle tamamlanır.",
+      "contributionTr": "İki dua birlikte, aynı kıssada merhamet talebinin hem topluluğun hem elçinin diliyle dile getirildiğini gösterir.",
+      "differenceTr": "149’daki dua koşulludur ve topluluğa aittir; 151’deki dua Mûsâ’nın kendisi ve Hârûn için doğrudan dilekte bulunur.",
+      "scopeTr": "Bağ iki dua cümlesinin içeriğiyle sınırlıdır; duaların kabulü hakkında hüküm kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-012",
+      "from": "s007-154-guidance",
+      "to": "s007-156-assigned-mercy",
+      "type": "reformulated_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Levhaların yazısında Rablerinden korkanlar için hidayet ve rahmet bulunması, 156’da rahmetin takvâ sahiplerine yazılacağı bildirimiyle yeniden ele alınır.",
+      "contributionTr": "İki ayet birlikte, rahmetin muhatap şartının kıssa içinde aynı takvâ ölçüsüyle kurulduğunu gösterir.",
+      "differenceTr": "154 hidayet ve rahmeti levhaların yazısına bağlar; 156 daha geniş bir vaat cümlesiyle rahmeti takvâ sahiplerine, zekât verenlere ve ayetlere iman edenlere tahsis eder.",
+      "scopeTr": "Bağ rahmetin muhatap şartıyla sınırlıdır; iki ayetin kapsam ve bağlam farkı ortadan kaldırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-013",
+      "from": "s007-181-justice",
+      "to": "s007-178-guidance",
+      "type": "supported_by",
+      "familyId": "s007-h-revelation-response",
+      "bridgeTr": "Yaratılanlar içinde hakla yol gösteren bir topluluğun varlığı, Allah’ın hidayet verdiği kimsenin hidayete eren olduğu ilkesiyle gerekçelendirilir.",
+      "contributionTr": "Topluluğun varlığı, hidayetin kaynağına ilişkin ilkeyi somut bir örnekle destekler; ikisi birlikte hidayetin hem ilkesini hem görünürlüğünü verir.",
+      "differenceTr": "178 ilkeyi tekil kişi üzerinden kurar; 181 yaratılanlar arasında hakla yönlendiren bir topluluğu bildirir.",
+      "scopeTr": "Bağ hidayetin kaynağı ile bir topluluğun varlığı arasındaki ilişkiyle sınırlıdır; topluluğun kimliği veya sayısı buradan belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-014",
+      "from": "s007-181-justice",
+      "to": "s007-186-no-guide",
+      "type": "contrasted_with",
+      "familyId": "s007-h-revelation-response",
+      "bridgeTr": "Hakla yol gösteren bir topluluğun bulunması, Allah’ın saptırdığı kimse için yol gösterici bulunmamasıyla karşıt iki hüküm olarak okunur.",
+      "contributionTr": "Karşıtlık, hidayetin toplumsal görünürlüğü ile sapmanın kişisel çaresizliğini ayırt etmeyi sağlar.",
+      "differenceTr": "181 yaratılanların içinden bir topluluğu yönlendirici olarak anar; 186 saptırılan kişi için hiçbir hidayet edici bulunmadığını bildirir.",
+      "scopeTr": "Karşıtlık iki hükmün kapsamıyla sınırlıdır; topluluğun varlığının saptırılan için bir istisna oluşturduğu ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-015",
+      "from": "s002a-060-strike-command",
+      "to": "g6-p160-revelation",
+      "type": "reformulated_by",
+      "familyId": "s002a-liberation",
+      "bridgeTr": "Taşa vurma emri Bakara’da «dedik» kipliğiyle, A‘râf’ta ise Tanrı’nın Mûsâ’ya vahyetmesi fiiliyle aktarılır.",
+      "contributionTr": "İki anlatımın yan yana konması, kıssadaki ilâhî bildirimin hem söz hem vahiy olarak nitelendiğini, ikisinin çatışmadığını gösterir.",
+      "differenceTr": "2:60 emri «قلنا» (dedik) ile ve su istemeden bağımsız verir; 7:160 ise vahiy fiilini kavmin su istemesi durumuna bağlar.",
+      "scopeTr": "Bağ yalnız aynı emrin iki anlatımdaki kipliğini karşılaştırır; vahyin mahiyeti hakkında ek hüküm kurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-016",
+      "from": "g6-p169-question",
+      "to": "s007-170-reward",
+      "type": "complemented_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Kitap ahdini hatırlatan «akletmez misiniz?» sorusu, 170’te kitaba sarılanların ecrinin zayi edilmeyeceği bildirimiyle tamamlanır.",
+      "contributionTr": "Soru ve hemen ardından gelen vaat birlikte okunduğunda, akletme çağrısının somut karşılığı kitaba sarılma ve namazla görünür olur.",
+      "differenceTr": "169 sorusu bir ayıplama ve düşünmeye çağırma cümlesidir; 170 ise bir vaat ve ödül bildirimidir.",
+      "scopeTr": "Bağ iki ayetin ardışıklığına dayanır; akletmenin bütün ödül koşullarını kapsadığı söylenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-017",
+      "from": "s006-104-insights",
+      "to": "g6-p203-basair",
+      "type": "specified_by",
+      "familyId": "s006-creation-discernment",
+      "bridgeTr": "Rabden basiretler geldiğini bildiren genel hüküm, 203’te bu bildirinin basiretler oluşuyla belirli bir söze tahsis edilir.",
+      "contributionTr": "Tahsis sayesinde 6:104’teki genel «basiretler geldi» ifadesinin bu vahiyle neyi kastettiği görünür olur.",
+      "differenceTr": "6:104 gelen basiretleri muhataba yönelik genel bir bildirim olarak sunar; 7:203 bunların «hâzâ» ile işaret edilen bu bildiri olduğunu söyler.",
+      "scopeTr": "Tahsis yalnız 203’te işaret edilen bildiriye yöneliktir; basiret kavramının bütün kullanımları bu hükme bağlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-018",
+      "from": "g6-p203-huda-rahma",
+      "to": "s045-20-insights-guidance-mercy",
+      "type": "reformulated_by",
+      "familyId": "s045-jasiya-responsibility-sharia",
+      "bridgeTr": "Vahyin inanan topluluk için hidayet ve rahmet oluşu, Câsiye’de insanlar için basiretler ve kesin inanan topluluk için hidayet ile rahmet sözleriyle yeniden kurulur.",
+      "contributionTr": "Câsiye’nin eklediği «insanlar için basiretler» kaydı, 203’teki hidayet ve rahmetin muhatap şartını daha açık hâle getirir.",
+      "differenceTr": "203 hidayet ve rahmeti inanan topluluğa bağlar; 45:20 aynı ikiliye insanlara yönelik basiretleri ekler ve topluluğu kesin inanan diye niteler.",
+      "scopeTr": "Bağ iki ayetin ortak söz kalıbı ve muhatap şartıyla sınırlıdır; rahmetin kapsamı genişletilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-019",
+      "from": "s007-104-messenger",
+      "to": "s026-16b-envoys-of-lord",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Mûsâ’nın âlemlerin Rabbinden bir elçi olduğu beyanı, Şuarâ’da Firavun’a söylenecek «biz âlemlerin Rabbinin elçileriyiz» sözüyle yeniden ifade edilir.",
+      "contributionTr": "İki anlatım birlikte, risâlet beyanının şahıs değiştiğinde de aynı görev tanımını koruduğunu gösterir.",
+      "differenceTr": "7:104 Mûsâ’nın birinci tekil hitabıdır; 26:16 iki elçinin ortak sözü olarak çoğul gelir.",
+      "scopeTr": "Bağ risâlet beyanının iki pasajdaki söyleyişine sınırlıdır; elçiliğin kapsamı hakkında yeni hüküm kurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-020",
+      "from": "s007-109-magician",
+      "to": "s026-34-magician-claim",
+      "type": "contrasted_with",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Aynı «bilgili sihirbaz» ithamı 7:109’da Firavun’un ileri gelenlerine, 26:34’te Firavun’un kendisine nispet edilir.",
+      "contributionTr": "Söyleyenin farkı, ithamın kimden çıktığını ayırt etmeyi ve ayetin isnadı kime bağladığını görmeyi sağlar.",
+      "differenceTr": "109’da cümlenin öznesi Firavun’un kavminden ileri gelenlerdir; 26:34’te Firavun çevresindekilere hitaben konuşur.",
+      "scopeTr": "Karşıtlık yalnız söyleyenin kimliğine ilişkindir; her iki anlatımda da itham insan sözüdür ve ilâhî onay taşımaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-021",
+      "from": "s007-105-release",
+      "to": "s026-17-release-israel",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "İsrâiloğullarının «benimle gönderilmesi» talebi, Şuarâ’da «İsrâiloğullarını bizimle salıver» sözüyle yeniden söylenir.",
+      "contributionTr": "İki anlatım birlikte, salıverme talebinin kıssanın ortak ve değişmeyen çekirdeği olduğunu gösterir.",
+      "differenceTr": "7:105 talebi Mûsâ’nın tek başına söylediği emir kipiyle verir; 26:17 bunu iki elçinin ortak sözü olarak aktarır.",
+      "scopeTr": "Bağ talebin söyleniş biçimine sınırlıdır; salıvermenin kapsamı veya sonucu buradan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-022",
+      "from": "s007-113-reward",
+      "to": "s026-41-reward-if-win",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Sihirbazların galibiyet şartına bağlı ücret beklentisi, Şuarâ’da soru kalıbıyla («bize ücret var değil mi?») tekrarlanır.",
+      "contributionTr": "Soru kalıbı, 113’teki beklentinin bildirim değil onay arayan bir talep olduğunu açığa çıkarır.",
+      "differenceTr": "7:113 ücreti kesin bir beklenti olarak bildirir; 26:41 bunu Firavun’dan onay isteyen soruya çevirir.",
+      "scopeTr": "Bağ aynı ücret pazarlığının iki anlatımdaki kipliğini karşılaştırmakla sınırlıdır; ücretin ödenip ödenmediği bu bağdan çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-023",
+      "from": "s007-117-swallow",
+      "to": "s026-45-staff-swallows",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Asanın onların uydurduklarını yutması, Şuarâ’da aynı fiil («mâ ya‘fikûn») ve asanın atılmasıyla birlikte anlatılır.",
+      "contributionTr": "Şuarâ’nın Mûsâ asasını atar kaydı, 117’deki yutma sahnesinin nasıl başladığını ve kimin fiiliyle olduğunu tamamlar.",
+      "differenceTr": "117 yutmayı vahyin hemen ardından ve yalnız asanın işi olarak verir; 26:45 atma fiilini de anlatıya katar.",
+      "scopeTr": "Bağ aynı sahnenin iki anlatımdaki fiil kadrosuyla sınırlıdır; yutmanın mahiyeti hakkında ek açıklama getirmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-024",
+      "from": "s007-123-permission",
+      "to": "s026-49a-believed-before-permission",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "Firavun’un «izin vermeden iman mı ettiniz?» sorusu, Şuarâ’da aynı itirazla başlayıp farklı bir suçlamayla sürer.",
+      "contributionTr": "İki anlatım yan yana konduğunda itirazın ortak çekirdeğinin izin meselesi olduğu, suçlamanın ise her pasajda ayrı kurulduğu görülür.",
+      "differenceTr": "7:123 imanı şehirde kurulan bir tuzak olarak niteler; 26:49 Mûsâ’yı sihri öğreten büyükleri sayar.",
+      "scopeTr": "Bağ itirazın ortak çekirdeği ve suçlamanın farkıyla sınırlıdır; iki suçlamanın birlikte doğru sayıldığı ileri sürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-025",
+      "from": "s007-110-expel",
+      "to": "s026-35-expel-by-magic",
+      "type": "reformulated_by",
+      "familyId": "s007-e-musa-signs-faith",
+      "bridgeTr": "«Sizi yurdunuzdan çıkarmak istiyor, ne buyurursunuz?» cümlesi Şuarâ’da aynı sırayla, ancak «sihriyle» kaydı eklenerek tekrarlanır.",
+      "contributionTr": "Şuarâ’daki «sihriyle» kaydı, 110’daki çıkarma isnadının hangi araca bağlandığını gösterir.",
+      "differenceTr": "7:110 çıkarma isteğini araçsız bildirir; 26:35 bunu sihirle ilişkilendirir.",
+      "scopeTr": "Bağ aynı isnadın iki anlatımdaki araç kaydına sınırlıdır; suçlamanın doğruluğu buradan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-026",
+      "from": "s007-164-question",
+      "to": "s007-165-punishment",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "«Allah’ın helâk edeceği veya ağır azap edeceği bir kavme ne diye öğüt veriyorsunuz?» sorusu, 165’te zulmedenlerin azaba uğratılmasıyla karşılık bulur.",
+      "contributionTr": "Soru iki ihtimali (helâk ya da şiddetli azap) adlandırır; 165’te azabın gerçekleşmesi anlatının hangi koluyla karşılık verdiğini gösterir.",
+      "differenceTr": "164 soruyu ve öğüt verenlerin cevabını aktarır; 165 kurtarılanlarla azaba uğrayanların ayrımını bildirir.",
+      "scopeTr": "Açıklama yalnız bu kıssadaki karşılığa ilişkindir; öğüt verenlerin akıbeti hakkında hüküm kurulmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g6-r-027",
+      "from": "s007-169-hereafter",
+      "to": "s007-170-reward",
+      "type": "principle_applied_by",
+      "familyId": "s007-g-mercy-covenant",
+      "bridgeTr": "Âhiret yurdunun takvâ sahipleri için daha hayırlı olduğu ilkesi, 170’te kitaba sarılıp namazı ikame edenlerin ecrinin zayi edilmemesiyle somut bir duruma uygulanır.",
+      "contributionTr": "Genel üstünlük ilkesi, kitaba sarılma ve namaz örneğinde görünür bir vaade dönüşür; ikisi birlikte ilkenin kıssadaki uygulanışını verir.",
+      "differenceTr": "169 ilkeyi âhiret yurdunun üstünlüğü biçiminde genel kurar; 170 ecrin korunmasını belirli davranışlara bağlar.",
+      "scopeTr": "Uygulama yalnız 170’te sayılan davranışlarla sınırlıdır; ilkeden her iyi amele aynı vaadin çıkarılması hedeflenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "7:152",
+      "toVerse": "7:154",
+      "reasonTr": "غضب kelimesi 152’de Rabbin gazabını, 154’te Mûsâ’nın öfkesini anlatır; aynı kök farklı özneye bağlı olduğu için anlam bağı kurmaz."
+    },
+    {
+      "fromVerse": "7:103",
+      "toVerse": "7:148",
+      "reasonTr": "ظلم kökü 103’te ayetler karşısındaki tutumu, 148’de buzağı edinmeyi niteler; kök ortaklığı tek başına anlam bağı değildir."
+    }
+  ]
+}

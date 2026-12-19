@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "id": "surah-013-022-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g1322-13-5-wonder",
+      "verseId": "13:5",
+      "familyIds": [
+        "s013-a-signs-response"
+      ],
+      "statementTr": "Asıl şaşılacak şeyin, muhatapların yeniden yaratılışı sorgulayan sözü olduğu bildirilir.",
+      "patternAr": "وَإِن تَعْجَبْ فَعَجَبٌ قَوْلُهُمْ",
+      "predicate": {
+        "id": "g1322_13_5_wonder",
+        "labelTr": "Asıl şaşılacak şeyin, muhatapların yeniden yaratılışı sorgulayan sözü olduğu bildirilir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "polarity": "positive",
+      "modality": "conditional_assertion",
+      "conditions": [
+        {
+          "verseId": "13:5",
+          "patternAr": "وَإِن تَعْجَبْ",
+          "labelTr": "Şaşma vurgusunun şartlı kuruluşu"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "13:4"
+      ],
+      "scopeTr": "Şaşma vurgusu muhatapların sözüne yöneliktir; önerme inkârın bütün biçimlerini değil, ayette anılan yeniden yaratılış itirazını şaşılacak şey olarak sınırlar.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "rad_deniers",
+        "labelTr": "Sözü şaşkınlık konusu olan muhataplar",
+        "resolution": "editorial_context"
+      }
+    },
+    {
+      "id": "g1322-22-15-look",
+      "verseId": "22:15",
+      "familyIds": [
+        "s022-a-resurrection-worship"
+      ],
+      "statementTr": "Bu kişinin, hilesinin öfkelendiği şeyi giderip gidermeyeceğine bakması istenir.",
+      "patternAr": "فَلْيَنظُرْ هَلْ يُذْهِبَنَّ كَيْدُهُۥ مَا يَغِيظُ",
+      "predicate": {
+        "id": "g1322_22_15_look",
+        "labelTr": "Bu kişinin, hilesinin öfkelendiği şeyi giderip gidermeyeceğine bakması istenir."
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "editorial_context"
+      },
+      "polarity": "unmarked",
+      "modality": "conditional_challenge",
+      "conditions": [
+        {
+          "verseId": "22:15",
+          "patternAr": "مَن كَانَ يَظُنُّ أَن لَّن يَنصُرَهُ ٱللَّهُ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+          "labelTr": "Allah'ın dünya ve âhirette yardım etmeyeceğini düşünme"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "22:11"
+      ],
+      "scopeTr": "Soru, hilesinin öfkelendiği şeyi giderebileceğini değil gideremeyeceğini göstermeye yönelik retorik bir meydan okumadır; kastedilen 'كَيْد' ve 'مَا يَغِيظُ' göndergeleri belirlenmedi.",
+      "interpretationNotesTr": [
+        "İfade bir eylem talimatı değil, aczi gösterme kastı taşıyan şartlı hitaptır."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false,
+      "actor": {
+        "id": "s022_15_thinker",
+        "labelTr": "Allah'ın yardım etmeyeceğini düşünen kişi",
+        "resolution": "editorial_context"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "g1322-r-001",
+      "from": "s013-31-calamity",
+      "to": "s013-32-seizure",
+      "type": "illustrated_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "13:31 inkârcılara yaptıkları sebebiyle çarpan olayların vaad gelinceye kadar süreceğini bildirir; 13:32 geçmiş elçilerin inkârcılarının mühlet verildikten sonra yakalanmasıyla bu sürece bir örnek verir.",
+      "contributionTr": "Çarpan olayların nereye varacağı, geçmişteki yakalanma örneğiyle somutlaşır ve mühletin ardından gelen karşılık görünür hâle gelir.",
+      "differenceTr": "13:31 hâlen sürmekte olan olayları ve gelecek olan vaadi, 13:32 ise geçmişte tamamlanmış bir mühlet-yakalama örneğini anlatır.",
+      "scopeTr": "13:32'deki örnek, 13:31'deki her olayın sebebini tek tek açıklamaz; ikisi de yalnız inkârcıların karşılaştığı ilâhî karşılığı bağlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-002",
+      "from": "s013-32-respite",
+      "to": "s022b-48-respite-seize-return",
+      "type": "reformulated_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "13:32 inkârcılara mühlet verilmesini, 22:48 ise zulmedip duran beldeye mühlet verilip sonra yakalanmasını bildirir; ikisi aynı mühlet ve ardından yakalama sırasını taşır.",
+      "contributionTr": "Aynı ilâhî tutumun iki ayrı hitapta yeniden dile getirilişi, mühletin terkedilme değil geciktirme olduğunu gösterir.",
+      "differenceTr": "13:32 elçilerle alay eden inkârcıları, 22:48 ise zulümde ısrar eden beldeyi konu alır ve dönüşün Allah'a olduğunu ekler.",
+      "scopeTr": "Bu yeniden ifade iki ayetin aynı olayı anlattığını göstermez; ortaklık yalnız mühlet verme ve ardından yakalama sırasındadır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-003",
+      "from": "s014-4-language",
+      "to": "s013-37-arabic",
+      "type": "principle_applied_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "14:4 her elçinin kavminin diliyle gönderildiğini bildirir; 13:37 bu elçiliğin somut örneği olarak indirilenin Arapça bir hüküm oluşunu bildirir.",
+      "contributionTr": "Vahyin Arapça indirilmesi, elçinin muhatabına kendi diliyle açıklama yapması ilkesinin bir uygulaması olarak okunur.",
+      "differenceTr": "14:4 bütün elçileri kapsayan ilkeyi, 13:37 ise bu elçiye indirilenin dil ve hüküm niteliğini verir.",
+      "scopeTr": "Bu uygulama Arapçanın üstünlüğü gibi bir sonuç doğurmaz; ilke, anlaşılabilirlik gerekçesine bağlı kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-004",
+      "from": "s013-37-warning",
+      "to": "s013-34-no-protector",
+      "type": "reformulated_by",
+      "familyId": "s013-b-message-outcome",
+      "bridgeTr": "13:34 inkârcılar için Allah'a karşı bir koruyucu bulunmadığını, 13:37 ise bilgi geldikten sonra arzulara uyan muhatap için veli ve koruyucu kalmayacağını bildirir; ikisi aynı koruyucusuzluk yargısını taşır.",
+      "contributionTr": "Koruyucusuzluk yargısının bir kez inkârcılar bir kez de uyarılan muhatap için dile getirilmesi, sınırın kişilere değil tutuma bağlı olduğunu gösterir.",
+      "differenceTr": "13:34 inkârcılar hakkında kesin bir bildirimde bulunur, 13:37 ise şarta bağlı bir uyarıya 'ولىّ' kelimesini ekler.",
+      "scopeTr": "Buradan her bilgi sahibinin aynı hükme girdiği sonucu çıkarılmaz; uyarı yalnız bilgi sonrasında arzulara uyma şartına bağlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-005",
+      "from": "s022-15-challenge",
+      "to": "s022-14-will",
+      "type": "supported_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "22:15 Allah'ın yardımını engellemeye çalışanın aczini gösteren şartlı meydan okumayı kurar; bu meydan okumanın dayanağı 22:14'te Allah'ın dilediğini yapmasıdır.",
+      "contributionTr": "Meydan okumanın boşluğa değil, Allah'ın iradesini serbestçe gerçekleştirmesi anlayışına dayandığı görülür.",
+      "differenceTr": "22:14 genel bir ilâhî tasarruf bildirimi, 22:15 ise bu tasarrufa karşı kurulan hileyi sınayan bir hitaptır.",
+      "scopeTr": "Buradan hileye kalkışanın dünyada cezalandırılacağı sonucu çıkarılmaz; meydan okuma yalnız hileyi sonuçsuz bırakır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-006",
+      "from": "g1322-22-15-look",
+      "to": "s022-18-honor",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "22:15'in son sorusu hilenin öfke konusunu giderip gidermeyeceğini sınar; 22:18 ise Allah'ın hor kıldığına kimsenin ikram edemeyeceğini bildirir; ikisi de ilâhî hükmü geri çeviren bir gücün bulunmadığını gösterir.",
+      "contributionTr": "Hilenin boşluğu, insan eliyle ilâhî hükmün değiştirilemeyeceği bildirimiyle tamamlanır.",
+      "differenceTr": "22:15 belirli bir kişinin çabasını soruyla dener, 22:18 ise hor kılınanlar hakkında genel bir yargı verir.",
+      "scopeTr": "Bu tamamlama hor kılınanın kimliğinin belirlendiği anlamına gelmez; iki ayet yalnız ilâhî kararın geri çevrilemezliğinde buluşur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-007",
+      "from": "s022-18-will",
+      "to": "s022-16-guide",
+      "type": "specified_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "22:18'de Allah'ın dilediğini yaptığı genel olarak bildirilir; 22:16 bu genel tasarrufun hidayet alanındaki görünümünü, dilediğini doğru yola iletmesiyle verir.",
+      "contributionTr": "İlâhî iradenin sınırlanamazlığı, hidayetin de yalnız O'nun dilemesine bağlı olduğunu gösteren somut bir ayrıntı kazanır.",
+      "differenceTr": "22:18 eylemin bütününü kapsayan dilediğini yapar cümlesini, 22:16 ise yalnız hidayet fiilini bildirir.",
+      "scopeTr": "Bu ayrıntı kimin hidayete erdirileceğini belirlemez; dileme ile hidayet arasındaki ilişkiyi lafız sınırında bırakır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-008",
+      "from": "s022-16-revelation",
+      "to": "s022-8-unfounded",
+      "type": "complemented_by",
+      "familyId": "s022-a-resurrection-worship",
+      "bridgeTr": "22:8 kendisinde bilgi, rehberlik ve aydınlatıcı kitap olmadan tartışanlardan söz eder; 22:16 ise indirilenin açık ayetler halinde olduğunu bildirir; tartışmacının yoksun olduğu aydınlatıcı kitap 22:16'daki ayetlerdir.",
+      "contributionTr": "Bilgisiz tartışmanın karşısına, tartışmacının elinde bulunmayan aydınlatıcı kitabın ne olduğu konularak tamamlanır.",
+      "differenceTr": "22:8 tartışmacıların eksikliğini anlatır, 22:16 ise vahyin niteliğini ve hidayeti bildirir.",
+      "scopeTr": "Buradan 22:8'deki tartışmacıların belirli bir gruba ait olduğu sonucu çıkarılmaz; ayetler yalnız kitap ile bilgisizlik karşıtlığında birleşir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g1322-r-009",
+      "from": "s013-1-truth",
+      "to": "g1322-13-5-wonder",
+      "type": "contrasted_with",
+      "familyId": "s013-a-signs-response",
+      "bridgeTr": "13:1 Rabbinden indirilenin hak olduğunu bildirir; 13:5 ise asıl şaşılacak şeyin muhatapların yeniden yaratılışı sorgulayan sözü olduğunu söyler.",
+      "contributionTr": "İndirilenin hak oluşu, yeniden yaratılış itirazının neden şaşkınlık verdiğini görünür kılar.",
+      "differenceTr": "13:1 vahyin hak oluşunu, 13:5 ise inkârcıların sözünün şaşılacak oluşunu konu edinir.",
+      "scopeTr": "Bu karşıtlık 13:5'teki sözün bütün inkâr biçimlerini temsil ettiği anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "13:37",
+      "toVerse": "43:4",
+      "reasonTr": "Arapça hüküm olarak indirilen vahiy ile Ana Kitap'ta yüce ve hikemli kayıt aynı 'kitap' lafzına dayansa da biri indirilenin dili diğeri ezelî kaydın niteliğidir; sırf kitap kelimesi anlam bağı kurmaz."
+    },
+    {
+      "fromVerse": "22:16",
+      "toVerse": "22:5",
+      "reasonTr": "Açık ayetler ile 'size açıklamak için' ifadesindeki beyan kökü ortaklığı iki ayeti aynı hükme indirgemez; biri vahyin niteliği diğeri yaratılış anlatısının amacıdır."
+    }
+  ]
+}

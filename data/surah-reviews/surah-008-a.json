@@ -18,11 +18,9 @@
         "s008-1-authority",
         "s008-1-reconcile"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Besmele kaydı ile soru, yetki, takvâ, uzlaşma ve itaat ayrı kapsamda ayrıntılandırılmalı; 41 ile nesih ihtilafı açık."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Enfâl sorusu, 'ganimetler Allah'a ve Resûlüne aittir' cevabı ve iman şartına bağlanan üç buyruk (takvâ, arayı düzeltme, itaat) üç önermede kayıtlıdır: soru, yetki beyanı ve birleşik buyruk cümlesi. Besmele kopyada ayrı alan (arabicBismillahPrefix) olduğu için ayet kapsamına katılmadı; 41. ayetle ilişki nesih değil tahsis tartışmasıdır ve model hükmü olarak atanmadı, s008-1-authority → s008-41-share bağıyla grafa bağlandı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:2",
@@ -30,13 +28,12 @@
       "propositionIds": [
         "s008-2-awe",
         "s008-2-increase",
-        "s008-2-trust"
+        "s008-2-trust",
+        "g07-8-2-hasr"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İnnemâ hasrı ve iman artışının kelâmî yorumları; ayrı rol çözümlemeleri."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "'إنما' hasrı g07-8-2-hasr önermesiyle eklendi; kalplerin ürpermesi, imanın artması ve tevekkül ayrı üç önermedir. İmanın artması ifadesinin kelâmî yorumu ayetin sözünü aştığı için model kapsamına alınmadı; hasr 2–4. ayetlerdeki niteliklerin bütününe yöneliktir.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:3",
@@ -45,11 +42,9 @@
         "s008-3-prayer",
         "s008-3-spend"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İnfakın kapsamı ve namaz ile önceki sıla cümlesi ilişkisi kaynakla ayrıntılandırılmalı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Namazın ikamesi ve verilen rızıktan infak iki önermedir; ayet 2. ayetteki ilgi cümlesinin devamı olduğu için contextVerseIds 8:2'ye bağlıdır. İnfakın miktarı veya kapsamı ayetin 'mimma razaknahum' kaydıyla sınırlıdır; namazla infak arasındaki sıralama ayrı bir hüküm doğurmaz.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:4",
@@ -58,24 +53,21 @@
         "s008-4-true",
         "s008-4-reward"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Dereceler ve rızkın bağlamı ile işaret zamiri tefsir kontrolü."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İşaret zamiri 2–3. ayetlerde tarif edilenlere döner; 'gerçek müminler' nitelemesi buna bağlanır. Dereceler, bağışlanma ve değerli rızık aynı önermede rab katına nispetle bildirilir; derecelerin mahiyeti ile 'رزق كريم' ifadesinin ayrıntısı ayetin sözünü aştığı için belirlenmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:5",
       "status": "editorial_draft",
       "propositionIds": [
         "s008-5-departure",
-        "s008-5-reluctance"
+        "s008-5-reluctance",
+        "g07-8-5-comparison"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Kema bağlacının hangi önceki yargıya döndüğü ve istişare rivayetleri."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Rabbin Peygamberi hak üzere evinden çıkarması ile müminlerden bir grubun isteksizliği iki önermede kayıtlıdır; açılıştaki 'كما' benzetmesi g07-8-5-comparison ile eklendi ve 1. ayetteki soruya bağlandı. Edatın tam göndergesi ihtilaflıdır; istişare rivayetleri bu görevde kaynak denetimine alınmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:6",
@@ -84,11 +76,9 @@
         "s008-6-dispute",
         "s008-6-simile"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Hak kelimesi ve ölüm benzetmesinin kaynak yorumları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Hak belirginleştikten sonra süren tartışma ile grubun göz göre göre ölüme sürüklenme benzetmesi iki önermedir. Tartışmanın konusundaki 'hak' kelimesinin kapsamı yorum farkıdır; benzetme gerçek ölümü bildirmediği gibi anlatının sınırı 5. ayetteki isteksiz grupla korunmuştur.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:7",
@@ -98,11 +88,9 @@
         "s008-7-preference",
         "s008-7-intent"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İki grubun tarihî göndergesi ve vaadin kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İki taifeden birinin vaat edilmesi, güçsüz olanın tercihi ve Allah'ın hakkı gerçekleştirme muradı üç önermede ayrıdır. Taifelerin tarihî göndergesi (kervan ile Kureyş ordusu) tefsir yorumudur; model 'إحدى الطائفتين' ifadesiyle sınırlı kalır ve vaat belirli Bedir bağlamına bağlıdır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:8",
@@ -110,11 +98,9 @@
       "propositionIds": [
         "s008-8-purpose"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Maksat cümlesinin önceki fiile bağlanışı ve suçlular göndergesi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Hakkın gerçekleşmesi ve bâtılın geçersiz kılınması, suçluların hoşnutsuzluğuna rağmen amaç olarak tek önermede kayıtlıdır. Cümle 7. ayetteki ilâhî muradın devamıdır (contextVerseIds 8:7); 'المجرمون' göndergesi anlatıdaki inkârcı tarafla sınırlıdır, genel bir topluluk adı değildir.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:9",
@@ -123,11 +109,9 @@
         "s008-9-appeal",
         "s008-9-response"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Meleklerin ardışıklığı ve fiilî rolü konusunda farklı yorumlar."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Yardım talebi ve Allah'ın 'bin melekle destek' cevabı iki önermedir. 'مردفين' ifadesinin peş peşe gelme anlamı önerme kapsamındadır; meleklerin fiilî rolü ve sayının mahiyeti hakkındaki yorum ayrılıkları model kapsamına alınmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:10",
@@ -137,11 +121,9 @@
         "s008-10-victory",
         "s008-10-attributes"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Müjdeye dönen zamir, hasr ve meleklerin rolü ayrıntıları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Yardımın müjde ve kalp yatışması amacı, 'nصر yalnız Allah katındandır' hasrı ve Allah'ın izzet-hikmet nitelikleri üç önermedir. 'جعله' zamiri 9. ayetteki yardım bildirimine döner; meleklerin rolüne dair ayrıntı ayetin sözünü aştığı için kaydedilmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:11",
@@ -150,11 +132,9 @@
         "s008-11-sleep",
         "s008-11-rain"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Suyun dört maksadı ve şeytanın riczinin tefsir yorumları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Uyku ile verilen emniyet ve gökten indirilen su iki önermedir; suyun dört amacı (temizlenme, şeytan kirinin giderilmesi, kalplerin bağlanması, ayakların sağlamlaştırılması) purposes fasetinde ayrı ayrı kayıtlıdır. 'رجز الشيطان' ifadesinin tefsir yorumları modele alınmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:12",
@@ -164,11 +144,9 @@
         "s008-12-fear",
         "s008-12-battle-speech"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Son alıntı emirlerinin muhatabına ilişkin ihtilaf; olay sınırı ve ayrı söz edimleri."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Meleklere beraberlik bildirimi ve iman edenleri sağlamlaştırma emri, korku bırakma vaadi ve çatışma hitabının iki buyruğu üç ayrı önermede, farklı söz edimleriyle kayıtlıdır. Son buyrukların muhatabının kim olduğu yorum farkıdır; tarihî sınır Bedir anlatısıyla korunmuştur.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:13",
@@ -177,11 +155,9 @@
         "s008-13-cause",
         "s008-13-warning"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Şikak fiili, işaret zamiri ve şart kapsamının tefsir karşılaştırması."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İki cümle: 'ذلك' zamiriyle önceki savaş anlatısına dönen gerekçe (Allah'a ve resulüne karşı çıkmaları) ve koşullu ceza uyarısı. 'شاقّ' fiilinin karşı çıkma anlamı ve şartın kapsamı ayetin açık koşuluyla sınırlıdır; insanlara ceza uygulama yetkisi çıkarılmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:14",
@@ -190,11 +166,9 @@
         "s008-14-taste",
         "s008-14-fire"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Dünyevî ve uhrevî karşılığın ayrımı ve hitap göndergesi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "'ذلكم' hitabı önceki ayetteki karşılığa işaret eder: tadılması emredilen karşılık ve kâfirlere ateş azabı iki önermedir; dünya ile âhiret ayrımı ayet içi olduğu için notla sınırlandı. Ayet 13. ayet uyarısına specified_by ve 19. ayetin vazgeçme şartına contrasted_with bağlarıyla grafa bağlandı; hitap Bedir'deki karşıt tarafa yöneliktir.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:15",
@@ -202,11 +176,9 @@
       "propositionIds": [
         "s008-15-retreat"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Karşılaşma şartı ve 16 ile birlikte hukukî kapsamın uzman incelemesi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İman edenlere toplu hâlde karşılaşma şartıyla arka dönmeme buyruğu tek önermedir; 16. ayetin iki istisnası bu önermenin exceptions fasetinde 8:16 kanıtıyla kayıtlıdır. Açılıştaki 'يأيها الذين آمنوا' hitabı muhatabı belirler; hukukî ayrıntı uzman incelemesi olmadan çıkarılmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:16",
@@ -214,11 +186,9 @@
       "propositionIds": [
         "s008-16-exception"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İki istisnanın tam tarihî/fıkhî kapsamı ve yaptırımın yorumları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "O gün arka dönme şartı, iki istisna (çatışma için yön değiştirme, bir gruba katılma) ve ilâhî gazap ile cehennem sonuçları tek önermede fasetleriyle kayıtlıdır. İstisnaların tarihî ve fıkhî kapsamı ile yaptırımın mahiyeti ayetin sözünü aştığı için yorum olarak bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:17",
@@ -229,11 +199,9 @@
         "s008-17-trial",
         "s008-17-attributes"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İnsan fiili ile ilâhî nispetin kelâmî boyutu ve belâ yorumu."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Öldürme fiilinin Allah'a nispeti, atma fiilinin nispeti, 'belâen hasenen' amacı ve işiten-bilen nitelikleri dört önermedir. İnsan fiiliyle ilâhî nispetin kelâmî yorumu ve 'belâ' kelimesinin olumlu bağlamdaki anlamı modele alınmadı; iki düzey ayrımı scope notlarında korundu.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:18",
@@ -241,11 +209,9 @@
       "propositionIds": [
         "s008-18-plot"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İşaret zamiri ve keyd ifadesinin tarihî kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "'ذلكم' ifadesi 17. ayetteki ilâhî nispet açıklamasına işaret eder ve bağımsız hüküm taşımadığı için ayrı önerme açılmadı; ayetin hükmü Allah'ın kâfirlerin tuzağını zayıflatmasıdır. 'كيد' ifadesinin tarihî kapsamı Bedir anlatısıyla sınırlıdır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:19",
@@ -257,11 +223,9 @@
         "s008-19-numbers",
         "s008-19-with"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Muhatap kimliği ve feth, dönüş ve beraberlik yorumlarının kaynak kontrolü."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Beş önerme: fetih veya hüküm talebine 'geldi' cevabı, vazgeçmenin daha iyi olması, geri dönülürse karşılığın dönmesi, topluluğun çokluğunun fayda vermemesi ve Allah'ın müminlerle beraberliği. Hitabın muhatabı 18. ayet bağlamındaki inkârcı taraftır; 'الفتح' kelimesinin anlamı ve beraberliğin mahiyeti yorum farkı olarak bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:20",
@@ -270,11 +234,9 @@
         "s008-20-obey",
         "s008-20-turn"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Tekil zamirin gönderge ihtimalleri ve işitme kaydı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İtaat emri ve 'işitmekte olduğunuz hâlde yüz çevirmeyin' yasağı iki önermedir; açılıştaki iman hitabı iki emrin muhatabını belirler. 'عنه' zamirinin göndergesi (Allah, resul veya emir) yorum farkıdır; işitme burada davranışla ilişkilendirilmiştir.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:21",
@@ -283,11 +245,9 @@
         "s008-21-claim",
         "s008-21-avoid"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Aktarılan sözün konuşmacı grubu ve işitmenin mecazî işlevi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "'İşittik' diyen fakat işitmeyenlerin sözü ve bu tutuma benzemenin yasaklanması iki önermedir. Aktarılan sözün konuşmacı grubu anlatıdaki tutum sahipleri olarak çözümlendi; 'لا يسمعون' ifadesinin fiziksel değil işlevsel anlamı scope notunda korundu.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:22",
@@ -295,11 +255,9 @@
       "propositionIds": [
         "s008-22-judgment"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Mecazlı nitelemenin tefsir kaynağı ve sınırları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Allah katında canlıların en kötüsünün sağır, dilsiz ve akletmeyenler olarak değerlendirilmesi tek önermedir. 21. ayetteki 'işittik' sözüyle karşıtlık ve 23. ayetteki karşı-olgusal gerekçeyle açıklama bağları kuruldu; nitelemenin engellilikle ilgisi olmadığı scope notunda saklıdır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:23",
@@ -308,11 +266,9 @@
         "s008-23-if-good",
         "s008-23-if-heard"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "İki lev kolu, hayır ve işitme kavramlarının irade yorumu."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İki karşı-olgusal cümle: onlarda hayır bilinirse işittirilmesi ve işittirilse bile yüz çevirecek olmaları ayrı iki önermedir. 'لو' şartlarının irade yorumu ve 'hayır' kavramının kapsamı model dışı kalır; şartlar 22. ayetteki tutum sahipleriyle sınırlıdır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:24",
@@ -322,11 +278,9 @@
         "s008-24-heart",
         "s008-24-gather"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Hayat veren çağrının kapsamı ve kalbe ilişkin kelâmî yorumlar."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Hayat veren çağrıya icabet emri, Allah'ın kişi ile kalbi arasına girmesi ve O'na toplanılacağı üç önermedir; açılış hitabı muhatabı belirler. 'لما يحييكم' ifadesinin kapsamı ve kalbe ilişkin ilâhî tasarrufun kelâmî yorumu ayetin sözünü aştığı için kaydedilmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:25",
@@ -335,11 +289,9 @@
         "s008-25-fitna",
         "s008-25-punishment"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Fitnenin yayılması ile bireysel kusurun ayrıntılı hukukî/ahlâkî sınırı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Yalnız zulmedenlere dokunmakla kalmayan fitneden sakınma emri ve Allah'ın cezasının şiddeti iki önermedir. Fitnenin yayılmasının bireysel kusurla eşitlenmemesi scope notunda korunur; hukukî ve ahlâkî sınır ayetin sözüyle yetinilerek çıkarılmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:26",
@@ -349,11 +301,9 @@
         "s008-26-shelter",
         "s008-26-gratitude"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Geçmiş dönem göndergesi, üç nimet ve şükür maksadı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Azlık, güçsüzlük ve korku döneminin hatırlanması; Allah'ın barınma, destek ve temiz rızık nimeti; şükür amacı üç önermedir. Üç nimet aynı öznenin aynı muhataplara nimeti olduğu için tek önermede toplandı. Ayet 10. ayetin yardım ilkesinin tarihî örneği olarak bağlandı; dönemin tarihî adı ayetin sözünde yoktur.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:27",
@@ -361,11 +311,9 @@
       "propositionIds": [
         "eth-8-27-no-betrayal"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Mevcut kanonik önerme korunur; emanet türleri ve iniş bağlamı kontrolü açık."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Mevcut kanonik önerme eth-8-27-no-betrayal korundu: Allah'a, resule ve emanetlere bile bile hainlik yasağı. 'أماناتكم' ifadesinin türleri ve iniş bağlamı ayetin sözünü aştığından tek tek sayılmadı; 'bile bile' kaydı şart fasetiyle kayıtlıdır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:28",
@@ -374,11 +322,9 @@
         "s008-28-trial",
         "s008-28-reward"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Mal ve çocukla sınanma, 27 ile bağ ve ödülün yorum ayrıntıları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Malların ve çocukların fitne oluşu ile büyük ödülün Allah katında bulunması iki önermedir; 27. ayetin sorumluluk bağlamı contextVerseIds ile korunur. Mal ve çocukların özünde kötü sayılmadığı, sınamanın ödülden ayrıldığı scope notlarında açıktır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "8:29",
@@ -388,11 +334,9 @@
         "s008-29-forgive",
         "s008-29-grace"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayet ve yakın pasaj bağlamı ilk editoryal okumada incelendi; bağımsız uzman onayı değildir.",
-      "unresolvedTr": [
-        "Furkan yorumları ve üç şartlı sonucun ayrı yargılar halinde ayrıntılandırılması."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Takvâ şartına bağlı üç sonuç: furkan verilmesi (29-discern), kötülüklerin örtülmesi ve bağışlanma (29-forgive) ile Allah'ın büyük lütuf sahibi oluşu ayrı önermelerdir. Furkanın anlamı yorum farkıdır; 'تكفير' ile 'مغفرة' aynı şartlı cevabın iki fiili olduğundan tek önermede birlikte kayıtlıdır.",
+      "unresolvedTr": []
     }
   ],
   "sourceChecks": [

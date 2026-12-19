@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "id": "surah-006-a-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s006-006-see",
+      "verseId": "6:6",
+      "familyIds": [
+        "s006-opening"
+      ],
+      "statementTr": "Muhataplara, kendilerinden önce nice nesli helâk ettiğimizi görüp görmedikleri sorulur.",
+      "patternAr": "أَلَمْ يَرَوْا۟ كَمْ أَهْلَكْنَا مِن قَبْلِهِم مِّن قَرْنٍ",
+      "actor": {
+        "id": "s006-addressed_people",
+        "labelTr": "Muhataplar",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:6"
+        ],
+        "resolutionNoteTr": "Soru, kendilerine hitap edilen mevcut muhataplara yöneltilir; rol ayetin hitap bağlamıyla sınırlı çözümlenir."
+      },
+      "predicate": {
+        "id": "s006-006-see-predicate",
+        "labelTr": "Geçmiş nesillerin helâkini görüp düşünmeye çağıran soru"
+      },
+      "polarity": "unmarked",
+      "modality": "rhetorical_question",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:11"
+      ],
+      "scopeTr": "Soru, helâk edilen nesillerin sayısını değil, onların akıbetinden ibret alınmasını hatırlatır; zamir mevcut inkârcı muhataplara döner.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s006-007-magic-claim",
+      "verseId": "6:7",
+      "familyIds": [
+        "s006-opening",
+        "s006-witness-account"
+      ],
+      "statementTr": "İnkâr edenlerin, yazılı bir kitaba elleriyle dokunsalar bile onu apaçık büyü diye niteleyecekleri aktarılır.",
+      "patternAr": "إِنْ هَٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
+      "actor": {
+        "id": "s006-disbelievers",
+        "labelTr": "İnkâr edenler",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:7"
+        ],
+        "resolutionNoteTr": "Alıntıyı söyleyenler, aynı ayetteki «ٱلَّذِينَ كَفَرُوٓا۟» ifadesiyle belirlenen inkârcılardır; rol yakın bağlamla sınırlı çözümlenir."
+      },
+      "predicate": {
+        "id": "s006-007-magic-claim-predicate",
+        "labelTr": "Vahyi apaçık büyü diye niteleme"
+      },
+      "polarity": "negative",
+      "modality": "quoted_counterfactual",
+      "speaker": {
+        "id": "s006-disbelievers",
+        "labelTr": "İnkârcıların aktarılan sözü"
+      },
+      "conditions": [
+        {
+          "labelTr": "Yazılı kitabın indirilmesi ve elle dokunulması varsayımı",
+          "verseId": "6:7",
+          "patternAr": "وَلَوْ نَزَّلْنَا عَلَيْكَ كِتَٰبًا فِى قِرْطَاسٍ فَلَمَسُوهُ بِأَيْدِيهِمْ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "6:25"
+      ],
+      "scopeTr": "Alıntı, inkârcıların karşıolgusal sözüdür; ileri sürülen iddia anlatıcı tarafından onaylanmaz ve gerçekleşmiş bir olay olarak sunulmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "g03-r-001",
+      "from": "s006-007-magic-claim",
+      "to": "s006-025-tales-claim",
+      "type": "reformulated_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Vahyi reddetme, 6:7'de «bu ancak apaçık bir büyü» sözüyle, 6:25'te ise «bu ancak eskilerin masalları» sözüyle aynı inkâr kalıbı içinde dile getirilir.",
+      "contributionTr": "İnkârcıların vahyi kabul etmeme tutumunun «إنْ هذا إلا...» kalıbıyla farklı nitelemeler kullanılarak tekrarlandığı görülür.",
+      "differenceTr": "6:7 sözü elle dokunulacak yazılı bir kitap varsayımına yöneltir; 6:25 ise dinledikleri Kur'an için eskilerin masalları nitelemesini kullanır.",
+      "scopeTr": "İki sözün aynı kişilerce aynı anda söylendiği iddia edilmez; ortak olan, vahyi reddeden kalıbın iki farklı bağlamda tekrarıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-002",
+      "from": "s006-007-counterfactual",
+      "to": "s054-2-sign-turn-magic",
+      "type": "illustrated_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Yazılı kitap karşısında bile «apaçık büyü» deneceği faraziyesi, 54:2'de gördükleri işaret karşısında söylenen «süregelen bir büyü» sözüyle somutlaşır.",
+      "contributionTr": "Delil karşısında inkârın büyü nitelemesine dönüşmesinin hem varsayılan hem gerçekleşmiş biçimi yan yana görünür.",
+      "differenceTr": "6:7 gerçekleşmemiş bir varsayımda sözü önceden bildirir; 54:2 ise gösterilen işaret üzerine yüz çevirip aynı nitelemeyi fiilen yapar.",
+      "scopeTr": "54:2'deki olayın ayrıntısı 6:7'ye taşınmaz; bağ yalnız büyü nitelemesiyle yüz çevirme ortaklığına dayanır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-003",
+      "from": "s006-018-sovereignty",
+      "to": "s006-017-harm",
+      "type": "specified_by",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Allah'ın kulları üzerinde mutlak hâkimiyeti, zarar dokunduğunda onu kaldıracak başka bir merci bulunmamasıyla somutlaşır.",
+      "contributionTr": "Kahir oluşun pratik anlamı, zarar üzerindeki tekel yetkinin gösterilmesiyle anlaşılır.",
+      "differenceTr": "18. ayet kullar üzerindeki tasarrufu genel bir niteleme olarak söyler; 17. ayet aynı yetkiyi zararın dokunması ve kaldırılması örneğinde ayrıntılandırır.",
+      "scopeTr": "Bu okuma zararın giderilmesinde tıbbî veya beşerî aracılığı dışlayan bir hüküm kurmaz; iki ayet de yalnız ilâhî tasarrufu bildirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-004",
+      "from": "s006-025-listen",
+      "to": "s006-026-prevent",
+      "type": "contrasted_with",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Peygamberi dinleyenlerin bulunması, aynı grubun insanları ondan uzak tutup kendilerinin de uzaklaşmasıyla karşıt bir tablo içinde okunur.",
+      "contributionTr": "6:25'teki dinleyişin anlamaya dönüşmediği, 6:26'daki engelleme ve uzaklaşma davranışıyla daha açık görülür.",
+      "differenceTr": "25. ayet bir kısmın dinleyişini haber verir; 26. ayet o grubun engellemesini, uzaklaşmasını ve ancak kendini mahvettiğini bildirir.",
+      "scopeTr": "Dinleyenlerle engelleyenlerin aynı kişiler olduğu otomatik olarak varsayılmaz; karşıtlık 6:25-26 pasajının anlattığı tutumla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-005",
+      "from": "s006-029-no-resurrection",
+      "to": "s006-031-denial-loss",
+      "type": "cause_to_consequence",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "«Yeniden diriltilmeyeceğiz» sözü, Allah'a kavuşmayı yalanlayanların kayba uğradığı bildirimiyle sebep-sonuç ilişkisi kurar.",
+      "contributionTr": "Dirilişi inkâr eden iddianın, ilâhî karşılaşmayı yalanlamanın sonucu olan kayıpla nasıl bağlandığı görülür.",
+      "differenceTr": "29. ayet inkârcıların ağzından çıkan bir iddiayı aktarır; 31. ayet bu inkârı taşıyanların âkıbetini ilâhî bildirim olarak söyler.",
+      "scopeTr": "Sebep, iddianın doğruluğu değil inkârcıların bu tutumudur; buradan dünyevî bir ceza hükmü çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-006",
+      "from": "s006-031-denial-loss",
+      "to": "s006-032-better-hereafter",
+      "type": "contrasted_with",
+      "familyId": "s006-witness-account",
+      "bridgeTr": "Allah'a kavuşmayı yalanlayıp kayba uğrayanlar, âhiret yurdunun takvâ sahipleri için daha hayırlı olduğu bildirimiyle karşıtlaşır.",
+      "contributionTr": "Kaybın kimlerde gerçekleştiği, âhireti üstün gören takvâ sahipleriyle karşılaştırılarak seçilir.",
+      "differenceTr": "31. ayet inkâr edenlerin kaybını ve pişmanlığını anlatır; 32. ayet takvâ sahipleri için âhiretin daha hayırlı oluşunu bildirir.",
+      "scopeTr": "Karşıtlık iki ayetin anlattığı tutumlarla sınırlıdır; dünya nimetlerinin tümünü kötüleyen bir hüküm çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-007",
+      "from": "s006-040-question",
+      "to": "s006-047-destruction-question",
+      "type": "complemented_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Allah'ın azabı ya da saatin gelmesi faraziyesinde 6:40 kime yalvarılacağını, 6:47 ise helâkin kimi bulacağını sorar.",
+      "contributionTr": "Azap anının iki yönü, yönelenin kime çağırdığı ve azabın kimi helâk ettiği birlikte görünür.",
+      "differenceTr": "40. ayetin sorusu yalvarmanın muhatabı üzerinedir; 47. ayetin sorusu helâkin kapsamı üzerinedir.",
+      "scopeTr": "İki soru aynı cevaba indirgenmez; 47. ayetteki istisna yalnız zulmeden toplulukla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-008",
+      "from": "s006-047-destruction-question",
+      "to": "s006-045-end",
+      "type": "illustrated_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Zalim topluluktan başkasının helâk olmayacağı sorusu, zulmeden topluluğun kökünün kesildiği bildirimiyle örneklenir.",
+      "contributionTr": "Soru kalıbındaki ilkenin geçmişte nasıl gerçekleştiği görünür olur.",
+      "differenceTr": "47. ayet geleceğe dönük bir faraziyeyi sorar; 45. ayet gerçekleşmiş bir topluluk hakkında hüküm bildirir.",
+      "scopeTr": "45. ayetteki topluluğun kimliği belirlenmez ve her zulmedenin aynı akıbete uğrayacağı genellemesi yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-009",
+      "from": "s006-055-detail",
+      "to": "s006-046-explain",
+      "type": "reformulated_by",
+      "familyId": "s006-response-mercy",
+      "bridgeTr": "Ayetlerin açılması 6:55'te amaç belirtilerek, 6:46'da ise ayetlerin nasıl çevrilip açıldığına bakma emriyle dile getirilir.",
+      "contributionTr": "İlâhî açıklama fiilinin hem yöntemi hem amacı birlikte görünür.",
+      "differenceTr": "46. ayet ayetlerin çeşitli biçimlerde açıklanışına bakmayı ister; 55. ayet ayrıntılandırmayı suçluların yolunun belirginleşmesi amacına bağlar.",
+      "scopeTr": "Bağ, iki ayetin aynı ilâhî açıklama fiilini bildirmesine dayanır; 46. ayetteki bakma emrinin kapsamı 55. ayete genişletilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-010",
+      "from": "s006-066-reject",
+      "to": "s006-057-proof",
+      "type": "supported_by",
+      "familyId": "s006-authority-guidance",
+      "bridgeTr": "Kur'an'ın hak olduğu halde kavmince yalanlanması, peygamberin Rabbinden gelen apaçık delile dayandığı bildirimiyle desteklenir.",
+      "contributionTr": "Yalanlama karşısındaki hak nitelemesinin dayanağı olarak peygamberin beyyinesi görünür.",
+      "differenceTr": "66. ayet kavmin yalanlamasını ve metnin hak oluşunu bildirir; 57. ayet peygamberin dayandığı delili bildirir.",
+      "scopeTr": "57. ayetteki delilin içeriği 66. ayete taşınmaz; bağ yalnız hak nitelemesinin ilâhî dayanağına işaret eder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-011",
+      "from": "s006-066-reject",
+      "to": "s006-067-news",
+      "type": "narrative_resolved_by",
+      "familyId": "s006-authority-guidance",
+      "bridgeTr": "Kavmin yalanlaması, her haberin bir karar vakti olduğu ve yakında bilineceği bildirimiyle karşılık bulur.",
+      "contributionTr": "Yalanlamanın hemen cezalandırılmaması, haberin vaktine bağlanarak anlaşılır.",
+      "differenceTr": "66. ayet yalanlamayı bildirir; 67. ayet bu haberin vakti ile sonucunun ileride öğrenileceğini söyler.",
+      "scopeTr": "67. ayet belirli bir ceza zamanı göstermez; ifade her haberin bir karar vakti bulunduğuyla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g03-r-012",
+      "from": "s006-006-see",
+      "to": "s006-011-observe",
+      "type": "specified_by",
+      "familyId": "s006-opening",
+      "bridgeTr": "Geçmiş nesillerin helâk edildiğini görüp görmedikleri sorusu, yeryüzünde dolaşıp yalanlayanların akıbetine bakma emriyle somutlaşır.",
+      "contributionTr": "Soruyla hatırlatılan helâk, gözleme dayalı bir incelemeye yönelerek anlam kazanır.",
+      "differenceTr": "6. ayet olumsuz soru kalıbıyla geçmişi hatırlatır; 11. ayet muhataba yönelen bir dolaşma ve bakma emridir.",
+      "scopeTr": "11. ayetin gözlem çağrısı bütün tarihsel olayların aynı sonla biteceği genellemesine genişletilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:31",
+      "toVerse": "6:164",
+      "reasonTr": "«أَوْزَارَهُمْ عَلَىٰ ظُهُورِهِمْ» (6:31) ile «وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ» (6:164) ortak v-z-r kökünü paylaşsa da biri günahkârın kendi yükünü sırtında taşımasını, diğeri kimsenin başkasının yükünü taşımadığını bildirir; kök tekrarı tek başına anlam bağı kurmaz."
+    },
+    {
+      "fromVerse": "6:18",
+      "toVerse": "6:73",
+      "reasonTr": "«وَهُوَ ٱلْحَكِيمُ ٱلْخَبِيرُ» kapanış kalıbının 6:18 ve 6:73'te aynı sözlerle tekrarı, iki ayetin aynı bağlamı konuştuğunu göstermez; 73. ayet yaratma ve sûra üfleme bağlamındadır."
+    }
+  ]
+}

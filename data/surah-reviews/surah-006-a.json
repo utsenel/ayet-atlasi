@@ -17,11 +17,9 @@
         "s006-001-equal",
         "s001-creation-praise"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ibare, söz edimi, bağlam ve kapsam ilk editoryal turda incelendi; uzman onayı değildir.",
-      "unresolvedTr": [
-        "Besmele korpusta 6:1 başında bulunur; sûre numaralandırması bağlamı korunur, hamd kanonik kayıtla temsil edildi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Hamd, gökleri ve yeri yaratan, karanlıkları ve aydınlığı var eden Allah'a yöneltilir; ardından inkârcıların Rablerine denk tuttuğu bildirilir. Ayet başındaki besmele korpusun sûre başlangıcı kaydıdır; hamd cümlesi s001-creation-praise, denk tutma cümlesi s006-001-equal ile kapsandığı için besmele ayrı önerme yapılmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "6:2",
@@ -32,11 +30,9 @@
         "s006-002-appointed",
         "s006-002-doubt"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ibare, söz edimi, bağlam ve kapsam ilk editoryal turda incelendi; uzman onayı değildir.",
-      "unresolvedTr": [
-        "İki ecelin yorum ayrımları için gerekli birincil tefsirin tam açıklaması erişilemedi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Sizi balçıktan yaratan, bir ecel belirleyen, O'nun katında belirlenmiş bir ecel bulunan ve buna rağmen kuşku duyan muhatapları anlatan dört cümle dört önermeyle kayıtlıdır. İki ecelden hangisinin ölüm, hangisinin kıyamet olduğu tefsir ihtilafıdır; ayetin lafzı bu atamayı yapmadığı için yorum farkı önerme konusu edilmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "6:3",
@@ -75,29 +71,27 @@
       "verseId": "6:6",
       "status": "editorial_draft",
       "propositionIds": [
+        "s006-006-see",
         "s006-006-power",
         "s006-006-rain",
         "s006-006-rivers",
         "s006-006-destroy",
         "s006-006-replace"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ibare, söz edimi, bağlam ve kapsam ilk editoryal turda incelendi; uzman onayı değildir.",
-      "unresolvedTr": [
-        "Açılıştaki geçmiş nesilleri görme sorusunun ayrıca soru işleviyle modellenmesi gerekiyor."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Açılıştaki «görmediler mi» sorusu yeni s006-006-see önermesiyle soru işleviyle kaydedildi; imkân verilmesi, bol yağış, ırmaklar, günahları sebebiyle helâk ve ardından yeni nesillerin var edilmesi ayrı önermelerde durur. Helâkın günah sebebine bağlanması s006-006-destroy içinde korunur; sıralama nesillerin karşılaştırılmasıyla sınırlıdır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "6:7",
       "status": "editorial_draft",
       "propositionIds": [
-        "s006-007-counterfactual"
+        "s006-007-counterfactual",
+        "s006-007-magic-claim"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ibare, söz edimi, bağlam ve kapsam ilk editoryal turda incelendi; uzman onayı değildir.",
-      "unresolvedTr": [
-        "Aktarılan büyü iddiası şartlı önermede saklandı; alıntı söyleyen için ayrı önerme ve analitik not gerekiyor."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Yazılı bir kitabın indirilip elle dokunulması varsayımında inkârcıların «bu apaçık büyüden başka bir şey değildir» diyeceği şartlı cümle olarak kayıtlıdır; söylenecek söz artık alıntı söyleyeniyle birlikte ayrı bir önerme (s006-007-magic-claim) olarak durur. Karşıolgusal cümlenin gerçekleşmiş olay bildirmediği sınırı korunur.",
+      "unresolvedTr": []
     },
     {
       "verseId": "6:8",
@@ -154,11 +148,9 @@
         "s006-012-loss",
         "nisa-a-6-12-gather"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ibare, söz edimi, bağlam ve kapsam ilk editoryal turda incelendi; uzman onayı değildir.",
-      "unresolvedTr": [
-        "Soru ve cevap, rahmet ve toplanma ayrı tutuldu; aidiyet cevabında aktarılmış sözün rolü ikinci incelemede ayrıntılandırılacak."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Kimin olduğu sorusu, cevabın Allah'a ait olduğu emredilmiş sözü, rahmetin O'nun kendisine yazması, kıyamet gününe toplama ve kendini kayba uğratanların iman etmemesi ayrı önermelerle kaydedilir. Aidiyet cevabı «قل لله» emredilmiş sözü olduğundan mevcut s006-012-ownership kaydı bu söz edimini zaten kapsar; ek önerme açılmadı.",
+      "unresolvedTr": []
     }
   ],
   "sourceChecks": [

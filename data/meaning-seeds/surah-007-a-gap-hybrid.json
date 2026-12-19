@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "id": "surah-007-a-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s007g-38-gathering",
+      "verseId": "7:38",
+      "familyIds": [
+        "s007-b-provision-recompense"
+      ],
+      "statementTr": "Ateşte bir araya gelen topluluklardan sonrakiler öncekilere seslenir.",
+      "patternAr": "حَتَّىٰٓ إِذَا ٱدَّارَكُوا۟ فِيهَا جَمِيعًا قَالَتْ أُخْرَىٰهُمْ لِأُولَىٰهُمْ",
+      "actor": {
+        "id": "s007-fire-communities",
+        "labelTr": "Ateşte bir araya gelen önceki ve sonraki topluluklar",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "s007_38_gathering_address",
+        "labelTr": "Ateşte bir araya gelme ve sonrakilerin öncekilere yönelmesi"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:39"
+      ],
+      "scopeTr": "Kapsam, toplulukların ateşte hep birlikte toplanması ve sonrakilerin öncekilere yönelmesiyle sınırlıdır; yönelmenin içeriği 7:38’in devamındaki suçlamaya, karşılığı 7:39’a aittir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007g-48-call",
+      "verseId": "7:48",
+      "familyIds": [
+        "s007-b-provision-recompense"
+      ],
+      "statementTr": "A‘râf ehli simalarından tanıdığı kişilere seslenir.",
+      "patternAr": "وَنَادَىٰٓ أَصْحَٰبُ ٱلْأَعْرَافِ رِجَالًا يَعْرِفُونَهُم بِسِيمَىٰهُمْ",
+      "actor": {
+        "id": "s007-araf-dwellers",
+        "labelTr": "A‘râf ehli",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "s007_48_call_by_marks",
+        "labelTr": "Simalarından tanıdığı kişilere seslenme"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "7:46",
+        "7:47"
+      ],
+      "scopeTr": "Seslenmenin muhatabı simalarından tanıdığı kişiler kaydıyla sınırlıdır; bu kişilerin adı, sayısı ve seslenmenin tonu metinde belirtilmez, sözün içeriği ayrı önermededir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "s007g-82-hasr",
+      "verseId": "7:82",
+      "familyIds": [
+        "s007-d-lut-shuayb-warning"
+      ],
+      "statementTr": "Kavmin cevabının, onları çıkarmayı istemekten ibaret olduğu hasırla bildirilir.",
+      "patternAr": "وَمَا كَانَ جَوَابَ قَوْمِهِۦٓ إِلَّآ أَن قَالُوٓا۟",
+      "actor": {
+        "id": "s007-lot-responders",
+        "labelTr": "Lût kavminden cevap verenler",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "s007_82_hasr_of_response",
+        "labelTr": "Cevabı çıkarma isteğiyle sınırlayan hasır"
+      },
+      "polarity": "positive",
+      "modality": "assertion",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "27:56"
+      ],
+      "scopeTr": "Hasır, cevabın yalnız çıkarma talebinden ibaret olduğunu bildirir; talebin gerekçesi ve nitelemenin tonu bu önermenin dışında, 7:82’nin diğer önermeleriyle ve 27:56’daki paralel anlatımla okunur.",
+      "interpretationNotesTr": [],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "g05-r-001",
+      "from": "s007-4-timing",
+      "to": "s007-5-confession",
+      "type": "cause_to_consequence",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "7:4 azabın geceleyin ya da gündüz dinlenirlerken geldiğini, 7:5 ise azap geldiği anda o toplulukların ne söylediğini bildirir.",
+      "contributionTr": "Geliş vakti ile o vakitte söylenen söz yan yana konunca helâk anında toplulukların savunmaya değil itirafa yöneldiği görülür.",
+      "differenceTr": "7:4 vaktin çeşitliliğini ve helâk edilen yerleşimlerin çokluğunu kayda geçirir; 7:5 o anı toplulukların ağzından aktarır.",
+      "scopeTr": "Bağ azabın geliş anı ve o andaki tek sözle sınırlıdır; toplulukların sayısı ya da azabın niteliği bu iki ayetin ötesine taşınmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-002",
+      "from": "s007-10-settlement",
+      "to": "s007-24-earth-term",
+      "type": "specified_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "7:10 yeryüzünde yerleşme ve geçim imkânının insanlara verildiğini, 7:24 ise bu yerleşmenin belirli bir süreye kadar süreceğini bildirir.",
+      "contributionTr": "İki kayıt birlikte okununca yeryüzüne yerleştirme nimetinin süre kaydıyla sınırlı bir düzenleme olduğu anlaşılır.",
+      "differenceTr": "7:10 imkânı ve geçim kaynaklarını sayar; 7:24 aynı yerleşmeye süre kaydını ekler ve iniş hitabının muhatabına döner.",
+      "scopeTr": "Sürenin uzunluğu ve yeryüzü yerleşmesinin mahiyeti bu iki ayette sayısal olarak belirlenmediği için ayrıntı eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-003",
+      "from": "s007-17-ungrateful",
+      "to": "s007-10-little-thanks",
+      "type": "supported_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "İblîs’in insanların çoğunu şükreden bulamayacağına dair sözü, 7:10’daki pek az şükrediyorsunuz değerlendirmesiyle karşılaşır.",
+      "contributionTr": "İleri sürülen iddianın, muhatapların şükürsüzlüğünü bildiren ilâhî değerlendirmeyle desteklendiği görülür.",
+      "differenceTr": "7:17 bir iddianın raporudur ve geleceğe yönelir; 7:10 muhatapların mevcut durumunu niteleyen ilâhî bir hükümdür.",
+      "scopeTr": "Bağ şükürsüzlük nitelemesiyle sınırlıdır; 7:17’deki sözün doğruluğu bu ilişkiyle genel bir ilkeye dönüştürülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-004",
+      "from": "s007-16-ambush",
+      "to": "s007-17-approach",
+      "type": "specified_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "7:16’da doğru yol üzerinde oturma kararı, 7:17’de bu oturmanın ön, arka, sağ ve sol yönlerle ayrıntılandırılmasıyla tamamlanır.",
+      "contributionTr": "Yaklaşma yönlerinin sayılması, 7:16’daki bekleme niyetinin insanı kuşatacak biçimde genişletildiğini gösterir.",
+      "differenceTr": "7:16 yeri ve duruşu bildirir (yolun üzerinde oturmak); 7:17 yönleri ve kapsamı sıralar.",
+      "scopeTr": "Dört yönün insanın bütün güzergâhını kuşattığı yorumu metnin sıralamasıyla sınırlıdır; vesvesenin yöntemine dair ayrıntı eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-005",
+      "from": "s007-22-cover",
+      "to": "s007-26-clothes",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "7:22’de ağacı tattıklarında mahrem yerleri görünüp cennet yapraklarıyla örtünmeye başlamaları, 7:26’da Âdemoğullarına verilen giysi bildirimiyle ardından açıklanır.",
+      "contributionTr": "Çıplaklığın yapraklarla örtülmesi sahnesinin devamı, örtünmenin insana sonradan verilmiş bir düzen olarak sunulduğunu gösterir.",
+      "differenceTr": "7:22 olup biten bir olayı ve aceleci örtünmeyi anlatır; 7:26 aynı ihtiyaca verilen kalıcı giysiyi ve takvâ elbisesini değerlendirir.",
+      "scopeTr": "Örtünme ayetin savât ifadesiyle sınırlıdır; giysinin biçimi, çeşitleri ve fıkhî hükümleri bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-006",
+      "from": "s007-26-clothes",
+      "to": "s007-27-warning",
+      "type": "contrasted_with",
+      "familyId": "s007-revelation-account-adam",
+      "bridgeTr": "7:26 giysiyi Allah’ın Âdemoğullarına verdiği örtü olarak tanıtırken, 7:27 şeytanın bu örtüyü sıyırmayı hedeflediğini hatırlatır.",
+      "contributionTr": "Verilen örtüyle onu sıyırmaya çalışan düşmanın karşı karşıya getirilmesi, giysi bahsinin neden bir uyarıyla sürdüğünü açıklar.",
+      "differenceTr": "7:26 nimetin kaynağını ve üstünlüğünü bildirir; 7:27 düşmanın yöntemini ve hedefini gösterir.",
+      "scopeTr": "Karşıtlık giysi ve örtüsü üzerinedir; 7:27’deki fitne uyarısının bütün kapsamı bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-007",
+      "from": "s007-43-inherit",
+      "to": "s007-44-fulfilled",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-b-provision-recompense",
+      "bridgeTr": "7:43’te cennet ehlinin yaptıklarına karşılık mirasçı kılındıkları cennetle karşılanması, 7:44’te Rabbin vaadini gerçek bulduklarını söylemeleriyle tamamlanır.",
+      "contributionTr": "Seslenişin ardından gelen ikrar, cennetin verilişiyle ilâhî vaadin gerçekleşmesi arasındaki örtüşmeyi gösterir.",
+      "differenceTr": "7:43 verilen karşılığı duyurur; 7:44 bu karşılığı vaadin doğrulanması olarak dile getirir, ardından ateş ehline bakılır.",
+      "scopeTr": "Vaadin gerçek bulunması cennet ehlinin sözüyle sınırlıdır; vaadin kapsamına dair hesap ya da derece ayrıntısı eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-008",
+      "from": "s007-44-curse",
+      "to": "s007-45-obstruct",
+      "type": "specified_by",
+      "familyId": "s007-b-provision-recompense",
+      "bridgeTr": "7:44’te lânetin zalimler üzerine olduğunu duyuran nida, 7:45’te bu zalimlerin kimler olduğunu sıralar.",
+      "contributionTr": "Lânetin hedefi olan zalimler nitelemesinin yol kesme ve ahireti inkârla somutlaştırılması hitabın kime yöneldiğini netleştirir.",
+      "differenceTr": "7:44 lânet hükmünü duyurur; 7:45 o hükmün muhatabını üç davranışla tanımlar.",
+      "scopeTr": "Zalimlerin tanımı 7:45’te sayılan alıkoyma, eğri gösterme ve ahireti inkârla sınırlıdır; başka günahlar bu tanıma eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-009",
+      "from": "s007-45-deny",
+      "to": "s007-51-neglect",
+      "type": "cause_to_consequence",
+      "familyId": "s007-b-provision-recompense",
+      "bridgeTr": "7:45’te ahireti inkâr eden grubun karşılığı, 7:51’de bu günlerini unuttukları gibi bugün de onların unutulması biçiminde bildirilir.",
+      "contributionTr": "İnkâr ile unutulma arasındaki bağ, ahireti yok saymanın karşılığının aynı fiille, yani unutmayla verildiğini gösterir.",
+      "differenceTr": "7:45 inkârı bir niteleme olarak kaydeder; 7:51 o nitelemenin ahiretteki sonucunu ve gerekçesini bildirir.",
+      "scopeTr": "Unutulma 7:51’deki bağlamla (dünya hayatının aldatması, ayetlerin inkârı) sınırlıdır; ilâhî unutmanın mahiyeti üzerine kelâmî ayrıntı eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-010",
+      "from": "s007-54-command",
+      "to": "s007-57-produce",
+      "type": "illustrated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "7:54’te yaratma da emir de O’nundur diye kapanan hüküm, 7:57’de rüzgârın, bulutun ve suyun ardından meyvelerin çıkarılışıyla örneklenir.",
+      "contributionTr": "Emrin Allah’a tahsisi, yağmurun ölü beldeye sevki ve ürünün çıkışı üzerinden tabiatta işleyen bir düzen olarak görünür.",
+      "differenceTr": "7:54 yaratma ve emri tek bir hükümde toplar; 7:57 bu hükmün ardışık aşamalarını anlatır.",
+      "scopeTr": "Örnekleme rüzgâr-bulut-su-meyve sırasıyla sınırlıdır; emir kavramının felsefî ya da kelâmî açılımı bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-011",
+      "from": "s007-64-saved",
+      "to": "s007-72-saved",
+      "type": "reformulated_by",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "7:64’te Nûh ve gemide yanında bulunanların kurtarılması, 7:72’de Hûd ve beraberindekilerin rahmetle kurtarılması biçiminde yeniden dile getirilir.",
+      "contributionTr": "Kurtarma kalıbının iki kıssada aynı sırayla tekrarlanması, elçi ve ona uyanların akıbetinin ortak bir kalıba bağlandığını gösterir.",
+      "differenceTr": "7:64 kurtarmayı gemide bulunmaya, 7:72 ise Rabden bir rahmete nispet eder; kavimlerin yok oluşu ayrı önermelerde kalır.",
+      "scopeTr": "Kalıbın bütün elçilere genellenmesi bu iki kayıtla sınırlıdır; kurtarılanların sayısı ya da niteliği eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-012",
+      "from": "s007-64-deny",
+      "to": "s007-72-end",
+      "type": "cause_to_consequence",
+      "familyId": "s007-c-creation-prophetic-call",
+      "bridgeTr": "7:64’te kavmin Nûh’u yalanladığı bildirilir; 7:72’de ayetleri yalanlayan ve iman etmeyenlerin kökünün kesildiği anlatılır.",
+      "contributionTr": "Yalanlamanın kökün kesilmesiyle sonuçlanması, kıssalarda inkârın akıbetinin değişmeyen bir kalıp olarak verildiğini gösterir.",
+      "differenceTr": "7:64 yalnız yalanlama fiilini kaydeder; 7:72 yalanlamayı iman etmeme ile birlikte anıp sonucu bildirir.",
+      "scopeTr": "Kökün kesilmesi ifadesi kavmin dünyadaki sonuyla sınırlı tutulur; ahiretteki karşılığın ayrıntısı bu bağa yüklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-013",
+      "from": "s007-97-night",
+      "to": "s007-99-security",
+      "type": "reformulated_by",
+      "familyId": "s007-d-lut-shuayb-warning",
+      "bridgeTr": "7:97’de yerleşim halkının gece uykusunda azaba yakalanmaktan emin olup olmadığı sorulur; 7:99 aynı soruyu Allah’ın mekrinden emin olma biçiminde genelleştirir.",
+      "contributionTr": "Tek tek vakitler üzerinden sorulan sorunun genel bir hükme dönüşmesi, güven duygusunun hangi topluluk için yıkıcı olduğunu belirler.",
+      "differenceTr": "7:97 tek bir vakti, uykuyu soruya konu eder; 7:99 soruyu mekr kavramına yayar ve cevabı kaybeden topluluk diye verir.",
+      "scopeTr": "Bağ sorunun kapsamının genişletilmesiyle sınırlıdır; mekr kavramının nasıl işlediğine dair açıklama ayetlerin dışına taşırılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-014",
+      "from": "s007-101-refusal",
+      "to": "s007-102-covenant",
+      "type": "explained_by",
+      "familyId": "s007-d-lut-shuayb-warning",
+      "bridgeTr": "7:101’de toplulukların daha önce yalanladıkları şeye iman etmeyecekleri bildirilir; 7:102 bunun gerekçesini ahde bağlılığın bulunmaması olarak verir.",
+      "contributionTr": "Yalanlamanın nedeninin ahdi korumamaya bağlanması, inkârın yalnız bir bilgi sorunu değil bağlılık sorunu olarak sunulduğunu gösterir.",
+      "differenceTr": "7:101 imanın gerçekleşmemesini haber verir; 7:102 bu durumun ilâhî tespitini, yani ahdin yokluğunu ve fıskı kayda geçirir.",
+      "scopeTr": "Ahdin türü ve çoğunluk kaydının kapsamı bu ayetlerde belirlenmediği için çıkarım yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-015",
+      "from": "s007-102-majority",
+      "to": "s007-96-denial",
+      "type": "supported_by",
+      "familyId": "s007-d-lut-shuayb-warning",
+      "bridgeTr": "7:102’de anılan toplulukların çoğunun fâsık bulunduğu hükmü, 7:96’da o halkın yalanladığı bildirimiyle yan yana durur.",
+      "contributionTr": "Fısk hükmünün yanına yalanlama kaydının konması, çoğunluk nitelemesinin ayetteki somut karşılığını gösterir.",
+      "differenceTr": "7:102 bir topluluk değerlendirmesi yapar (ahit ve fısk); 7:96 ise o halkın fiilini, yani yalanlamayı ve ardından yakalanışını anlatır.",
+      "scopeTr": "Bağ 7:96’daki yalanlama kaydıyla sınırlıdır; fıskın tanımı ve çoğunluğun oranı bu iki ayetten çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-016",
+      "from": "s007g-38-gathering",
+      "to": "s007-39-earning",
+      "type": "narrative_resolved_by",
+      "familyId": "s007-b-provision-recompense",
+      "bridgeTr": "7:38’de topluluklar ateşte bir araya gelip sonrakiler öncekilere yönelince, 7:39’da öncekilerin cevabı gelir: sizin bize üstünlüğünüz yoktur, kazandığınızın karşılığını tadın.",
+      "contributionTr": "Sahnenin ardından gelen cevap, topluluklar arası suçlamanın hangi hükümle kapandığını gösterir.",
+      "differenceTr": "7:38 bir araya gelişi ve yönelmeyi anlatır; 7:39 karşı tarafın sözünü ve gerekçeyi, yani kazanılan karşılığı verir.",
+      "scopeTr": "Bağ 7:38 ile 7:39 arasındaki konuşma sırasıyla sınırlıdır; azabın dereceleri ya da toplulukların kimliği bu bağdan çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-017",
+      "from": "s007-46-recognize",
+      "to": "s007g-48-call",
+      "type": "principle_applied_by",
+      "familyId": "s007-b-provision-recompense",
+      "bridgeTr": "7:46’da A‘râf üzerindekilerin her birini simalarından tanıdığı bildirilir; 7:48’de bu tanıma, tanıdığı kişilere seslenme olarak uygulanır.",
+      "contributionTr": "Tanımanın seslenmeye dönüşmesi, 7:46’daki simalardan bilme kaydının 7:48’deki hitabın zemini olduğunu gösterir.",
+      "differenceTr": "7:46 tanımayı bir durum olarak kaydeder; 7:48 tanınan kişilere yönelen seslenmeyi ve ardından söylenen sözü anlatır.",
+      "scopeTr": "Tanınan kişilerin kimliği ve sima kavramının içeriği belirlenmediği için bağ bu iki ayetin lafzıyla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    },
+    {
+      "id": "g05-r-018",
+      "from": "s007g-82-hasr",
+      "to": "s027-56-cikarin-cevabi",
+      "type": "reformulated_by",
+      "familyId": "s007-d-lut-shuayb-warning",
+      "bridgeTr": "7:82’de kavmin cevabının çıkarın demelerinden ibaret olduğu hasırla bildirilir; 27:56 aynı cevabı, çıkarılacakları Lût ailesi olarak belirleyip temizlenen insanlar nitelemesiyle birlikte tekrarlar.",
+      "contributionTr": "Aynı cevabın iki sûrede aynı hasır kalıbıyla gelmesi, kıssanın bu bölümünün yerleşik bir anlatım birimine dayandığını gösterir.",
+      "differenceTr": "7:82 cevabı çıkarın onları sözüyle kısa keser; 27:56 çıkarılacakları adlandırır ve nitelemeyi daha açık verir.",
+      "scopeTr": "Bağ, cevabın hasırla sınırlanması ve çıkarma talebiyle sınırlıdır; iki sûredeki anlatım farklarının sebebine dair yorum eklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi.",
+      "expertReviewed": false,
+      "automaticLogicalInference": false
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "7:4",
+      "toVerse": "7:94",
+      "reasonTr": "7:4’te yerleşimlere gelen بَأْسُنَا helâk edici geliştir; 7:94’te aynı b-ʾ-s kökünden بِٱلْبَأْسَآءِ وَٱلضَّرَّآءِ yalvarıp yakarışa yönelmeleri için verilen darlıktır. Kök ortaklığı ve karye kelimesinin iki ayette geçmesi, aynı olayın iki ayette anlatıldığını göstermez."
+    },
+    {
+      "fromVerse": "7:57",
+      "toVerse": "7:84",
+      "reasonTr": "7:57’de indirilen su ölü beldeyi diriltir ve meyve çıkarır; 7:84’te وَأَمْطَرْنَا عَلَيْهِم مَّطَرًا Lût kavminin üzerine yağdırılan azaptır. Yağmur kelimesinin ortaklığı iki ayeti aynı olayın anlatımı yapmaz; birincisi rahmet, ikincisi cezadır."
+    }
+  ]
+}

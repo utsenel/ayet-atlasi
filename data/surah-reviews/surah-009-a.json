@@ -16,11 +16,9 @@
       "propositionIds": [
         "s009-1-notice"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Berâet teriminin hukukî karşılığı ve antlaşma tarafları; 4 ve 7 istisnası."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Ayetin tek cümlesi, Allah ve Resulünden antlaşmalı müşrik taraflara yönelen bir berâet bildirimi olarak s009-1-notice önermesiyle kapsanır. «Berâet» teriminin fıkhî karşılığı (ahdin sona erdirilmesi mi, savaş ilanı mı) tefsir ihtilafıdır; metin terimi tanımlamadığı için bu karşılık model kapsamına alınmadı. 9:4 istisnası önermenin exceptions alanında, 9:7 ise contextVerseIds alanında kayıtlıdır; antlaşma tarafları ayette adlandırılmadığı için kimlik doldurulmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:2",
@@ -30,11 +28,9 @@
         "s009-2-inability",
         "s009-2-disgrace"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Dört ayın başlangıcı ve kalan antlaşma süreleri hakkında rivayetler."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Üç cümle ayrı ayrı modellendi: tanınan dört aylık süre (s009-2-term), muhatapların Allah'ı âciz bırakamayacağı (s009-2-inability) ve inkârcıların küçük düşürüleceği (s009-2-disgrace); ayet bu turda 9:1 bildirimine (g8-r-001) ve 9:3'te aynı yargının tekrarına (g8-r-002) bağlandı. Dört ayın başlangıcı ile 9:4'teki kalan sürelere dair rivayetler tarihî hesap tartışmasıdır; ayet süreyi sayıyla verip başlangıcını belirtmediği için modelde tarih yorumu kurulmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:3",
@@ -45,11 +41,9 @@
         "s009-3-turn-away",
         "s009-3-warning"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Büyük hac günü yorumu; ilan zamanı ile muhatapların kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Duyuru cümlesi (s009-3-public), tövbe şartına bağlı hayır bildirimi (s009-3-repent), yüz çevirme uyarısı (s009-3-turn-away) ve inkârcılara acı azap haberi (s009-3-warning) dört önermede kayıtlıdır. «Büyük hac günü»nün arefe mi kurban günü mü olduğu ve ilanın kime ulaştığı tefsir rivayetlerine dayanır; metin yalnız «insanlar»a duyuruyu söylediği için bu ayrıntılar kapsam dışı bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:4",
@@ -58,11 +52,9 @@
         "s009-4-love",
         "eth-9-4-unbroken-pact"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Mevcut kanonik ahit önermesi yeniden kullanıldı; istisnanın tarihî tarafları ve süre ayrıntısı açık."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İstisna cümlesi 9:1 önermesinin exceptions alanında, ahdi süresinin sonuna kadar tamamlama yükümlülüğü ise mevcut kanonik eth-9-4-unbroken-pact önermesinde durur; bu ayet için yeni kopya önerme açılmadı. İstisnanın tarihî tarafları (hangi antlaşmalı gruplar) ayette isimle geçmez ve «müddet»in miktarı belirtilmez; bu iki ayrıntı siyer-tefsir bilgisi gerektirdiğinden sözlü kapsam notu olarak bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:5",
@@ -72,11 +64,9 @@
         "s009-5-release",
         "s009-5-mercy"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Haram aylar, tarihî savaş kapsamı, 4 ve 6–7 istisnaları ve nesih yorumları; 5'in tefsir gövdesi tam görülmedi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Haram ayların bitişine bağlı çatışma emri (s009-5-conflict-bound), tövbe-namaz-zekât şartıyla yolun serbest bırakılması (s009-5-release) ve bağışlayıcılık bildirimi (s009-5-mercy) üç önermeyle kapsanır. Haram ayların hangi aylar olduğu, emrin tarihî savaş kapsamı ve nesih iddiaları tefsir düzeyinde tartışma olduğundan hükme dönüştürülmedi; 9:4 ve 9:6 istisnaları önermenin exceptions, 9:7 ise contextVerseIds alanındadır. Kur'an Yolu'nun 9:5 tefsir gövdesi bu turda doğrulanmadı; kaynak denetimi kaydı açık kalır.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:6",
@@ -86,11 +76,9 @@
         "s009-6-safe-return",
         "s009-6-knowledge"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Emânın süresi, güvenli yer ve dinleme şartı; tefsirin bu kısmı tam görülmedi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Sığınma isteğine güvence (s009-6-protection), güvenli yere ulaştırma (s009-6-safe-return) ve bilmeyen topluluk gerekçesi (s009-6-knowledge) üç önermede işlendi; dinleme sınırı önermenin purposes alanında «Allah'ın sözünü işitmesi» kaydıyla korunuyor. Emânın süresi, güvenli yerin niteliği ve dinleme şartının ayrıntısı ayette tanımlanmadığından tefsir bilgisi gerektirir; Kur'an Yolu tefsirinin bu kısmı tam görülmedi, kaynak notu açık bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:7",
@@ -100,11 +88,9 @@
         "s009-7-reciprocity",
         "s009-7-love"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Mescid-i Harâm yanında yapılan antlaşmanın tarafları ve süreye dair farklı görüşler."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Genel sorgulama ile Mescid-i Harâm yanındaki antlaşma istisnası (s009-7-exception), karşılıklı dürüstlük şartı (s009-7-reciprocity) ve sakınanları sevme bildirimi (s009-7-love) üç önermeyle kaydedildi. Antlaşmanın tarafları ve süresi hakkındaki farklı görüşler tarihî yorum farkıdır; ayet yalnız antlaşmanın yapıldığı yeri belirtir, taraf kimliği ve süre hesabı modelde kurulmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:8",
@@ -114,11 +100,9 @@
         "s009-8-mouth-heart",
         "s009-8-most"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "İll ve zimmet sözcükleri; çoğunluk kaydı ve zamirlerin tarihî referenti."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Üstünlük elde etmeleri hâlinde bağ ve güvencenin gözetilmeyeceği (s009-8-conditional-breach), dil ile hoşnut etme karşısında kalbin karşı çıkması (s009-8-mouth-heart) ve çoğunluğun fâsıklığı (s009-8-most) üç önermede kayıtlıdır. «İll» ve «zimmet» sözcüklerinin kapsamı, çoğunluk kaydı ve zamirlerin tarihî referenti sözlüksel-yorum sorunudur; metnin verdiği kadarıyla sınırlandı, dış referans çözümü yapılmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:9",
@@ -126,13 +110,12 @@
       "propositionIds": [
         "s009-9-exchange",
         "s009-9-obstruction",
-        "s009-9-censure"
+        "s009-9-censure",
+        "g8-9-9-exchange-cause-barring"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Bedelin türü ve Allah yolundan engellemenin somut tarihî kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Bedel karşılığı değiştirme (s009-9-exchange), yolundan alıkoyma (s009-9-obstruction) ve işlerin kötülüğü (s009-9-censure) üç önermeyle kapsanır; değiştirmenin alıkoymaya sebep oluşu bu turda eklenen g8-9-9-exchange-cause-barring önermesiyle modellendi ve 5:44'teki yasakla karşıtlık bağı (g8-r-003) kuruldu. Bedelin türü (mal, söz, konum) ayette belirtilmediği ve engellemenin somut tarihî kapsamı rivayetlere dayandığı için bunlar kapsam dışı bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:10",
@@ -141,11 +124,9 @@
         "s009-10-disregard",
         "s009-10-transgression"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "İll/zimmet anlamları ve 8 ile referent ilişkisi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Bir mümin hakkında bağ ve güvence gözetmeme (s009-10-disregard) ile sınırı aşanlar nitelemesi (s009-10-transgression) iki önermede işlendi. «İll» ve «zimmet»in anlamı ile buradaki zamirlerin 9:8'deki grupla aynı olup olmadığı yorum konusudur; ayet yakın pasajla okundu, tarihî referent doldurulmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:11",
@@ -154,11 +135,9 @@
         "s009-11-brotherhood",
         "s009-11-explication"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Din kardeşliği ile dünyevî hukukî statü ve tövbenin kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Tövbe, namazı ikame ve zekât verme şartlarının ardından din kardeşliği bildirimi (s009-11-brotherhood) ve ayetlerin bilenler için ayrıntılandırılması (s009-11-explication) iki önermeyle kapsandı. Din kardeşliğinin dünyevî hukukî statüye etkisi ve tövbenin kapsamı fıkıh-tefsir tartışması olduğundan tek hükme bağlanmadı; ayet 9:5 ve 9:6 bağlamıyla okundu.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:12",
@@ -167,11 +146,9 @@
         "s009-12-breach-context",
         "s009-12-oaths"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Eymân/îmân kıraati ve önderlerin kimliği; bileşik şartın hukukî ayrıntıları."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Yemin bozma ve dine saldırı şartına bağlı çatışma emri ile vazgeçme ümidi (s009-12-breach-context) ve hasımların yeminsizliği (s009-12-oaths) iki önermede kayıtlıdır. «Eymân»ın «îmân» okunması biçimindeki kıraat farkı metin kapsamına alınmadı; «küfrün önderleri»nin kimliği de ayette adlandırılmadığı için boş bırakıldı. Bileşik şart (yemin bozma ve dine saldırı) önermede birlikte korunmuştur.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:13",
@@ -180,11 +157,9 @@
         "s009-13-grounds",
         "s009-13-fear"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Nüzul bağlamında Kureyş veya müttefik gruplar hakkındaki farklı rivayetler."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Yemini bozan, resulü çıkarmaya yeltenen ve ilk saldıran topluluk üzerinden savaş çağrısının gerekçelendirilmesi (s009-13-grounds) ve mümin kaydıyla Allah'tan çekinmenin önceliği (s009-13-fear) iki önermeyle kapsanır. Nüzul bağlamında Kureyş veya müttefik gruplara dair anlatılar birbirinden farklı rivayetlerdir; ayet grup adı vermediği için tarihî kimlik belirlenmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:14",
@@ -194,11 +169,9 @@
         "s009-14-support",
         "s009-14-hearts"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "14'teki topluluğun kimliği, ilâhî sonuçların kip ve tarihî sınırı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Çatışma emrinin ilâhî faile bağlanması (s009-14-divine-agency), yardım vaadi (s009-14-support) ve mümin toplumun gönlünün ferahlatılması (s009-14-hearts) üç önermede kayıtlıdır. Sözü edilen topluluğun kimliği ve ilâhî sonuç bildirimlerinin tarihî sınırı rivayetlere ve tefsir yorumlarına bağlıdır; vaat kipleri korundu, tarihî uygulama iddiası eklenmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:15",
@@ -208,24 +181,21 @@
         "s009-15-repentance",
         "s009-15-attributes"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "14'ten gelen özne/zamir ilişkisi ve tövbe dilemesi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Kalplerden öfkenin giderilmesi (s009-15-anger), Allah'ın dilediğinin tövbesini kabul etmesi (s009-15-repentance) ve bilen-hikmet sahibi oluşu (s009-15-attributes) üç önermeyle kapsanır; cümleler 9:14'teki emrin cevabı olarak sürdüğü için bağlam ayeti 9:14 kaydedildi. Tövbenin dileme kaydıyla anılması teolojik yorum farkına açıktır; ayetin söylediği kadarıyla sınırlı tutuldu.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:16",
       "status": "editorial_draft",
       "propositionIds": [
         "s009-16-trial",
-        "s009-16-knowledge"
+        "s009-16-knowledge",
+        "g8-9-16-no-walija-criterion"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "İmtihan ve ilâhî bilgi ifadesi, velîce kavramı ve bağlılık kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İmtihan sorusu (s009-16-trial) ve Allah'ın yapılanlardan haberdar oluşu (s009-16-knowledge) mevcut önermelerdir; velîce kaydı bu turda eklenen g8-9-16-no-walija-criterion önermesiyle nitelik olarak modellendi ve 3:118 (g8-r-004) ile 9:23 (g8-r-005) bağları kuruldu. «Velîce»nin içten dost, danışman veya sığınak anlamları sözlüksel tartışmadır; ayet kavramı sınırlamadığı için tek karşılık seçilmedi, bağlılık kapsamı da kurulan bağlarla daraltıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:17",
@@ -235,11 +205,9 @@
         "s009-17-works",
         "s009-17-fire"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Mescit imarının maddî/mânevî anlamları; amellerin boşa çıkmasının tefsir kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Müşriklerin kendi küfürlerine tanıklık ederken mescitleri imar etmesinin uygun görülmemesi (s009-17-exclusion), amellerin boşa çıkması (s009-17-works) ve ateşte kalıcılık (s009-17-fire) üç önermeyle kayıtlıdır. İmarın maddî tamir mi mânevî canlandırma mı olduğu ve ateşte kalıcılığın tefsir kapsamı yorumlara bağlıdır; metin ikisini de dışlamadığı için tek anlam seçilmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:18",
@@ -248,11 +216,9 @@
         "s009-18-criteria",
         "s009-18-hope"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "İmar hasrı, umut kipi ve niteliklerin uygulanışı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Mescit imarının iman, âhirete iman, namaz, zekât ve yalnız Allah'tan korkma nitelikleriyle sınırlanması (s009-18-criteria) ile hidayet ehli olma umudu (s009-18-hope) iki önermede işlendi. «İnnemâ» hasrı önermede korunmuş; «asâ»nın umut kipi ve niteliklerin uygulanışı yorum konusu olduğu için hükme dönüştürülmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:19",
@@ -261,11 +227,9 @@
         "s009-19-unequal",
         "s009-19-guidance"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Sikâye ve imâre hizmetlerinin tarihî referenti, karşılaştırmanın nüzul rivayetleri."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Sikâye ve imârenin iman edip cihad edenle eşit tutulamayacağı (s009-19-unequal) ve zalim topluluğun hidayete erdirilmemesi (s009-19-guidance) iki önermeyle kapsanır. Sikâye ve imâre hizmetlerinin tarihî referenti ile karşılaştırmanın nüzul rivayetleri tarihî bilgiye dayanır; ayet hizmetleri adlandırır, kişileri adlandırmaz, bu yüzden şahıs adı eklenmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:20",
@@ -274,11 +238,9 @@
         "s009-20-rank",
         "s009-20-success"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "İman, hicret ve çabanın birleşik niteliği, derece karşılaştırmasının kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İman, hicret ve mal-can ile çabanın Allah katında üstün derecesi (s009-20-rank) ve kurtuluşa erenler nitelemesi (s009-20-success) iki önermede kayıtlıdır. İman-hicret-cihad üçlüsü önerme ifadesinde birlikte korunmuş; derece karşılaştırmasının kimlere göre yapıldığı ayette sınırlanmadığı için genişletilmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:21",
@@ -287,11 +249,9 @@
         "s009-21-glad-tidings",
         "s009-21-bliss"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Rahmet, rıdvân ve cennet müjdesinin kavramsal ayrımı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Rabbin rahmet, hoşnutluk ve cennet müjdesi (s009-21-glad-tidings) ile cennette kalıcı nimet bildirimi (s009-21-bliss) iki önermede işlendi. Rahmet, rıdvân ve cennetin kavramsal ayrımı tefsirlere göre değişen yorumlardır; ayet üçünü birlikte müjdelediği için sıralı bir derecelendirme kurulmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:22",
@@ -300,11 +260,9 @@
         "s009-22-abiding",
         "s009-22-reward"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "21'den gelen yer ve kişi zamirleri ile ödül ifadesi."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Cennette ebedî kalış (s009-22-abiding) ve Allah katında büyük ödül (s009-22-reward) iki önermeyle kapsanır; yer ve kişi zamirleri 9:20–21'deki iman edip hicret edenlere bağlanır ve bu bağlam contextVerseIds alanındadır. Ödül ifadesinin niteliği ayette ayrıntılandırılmadığı için yorum eklenmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:23",
@@ -313,11 +271,9 @@
         "s009-23-allegiance",
         "s009-23-judgment"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Velâyetin anlam sınırları, nüzul rivayetleri ve yakınlara iyilik yükümlülüğüyle karşılaştırma."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "İnkârı imana tercih etmeleri şartıyla baba ve kardeşlerin velî edinilmemesi (s009-23-allegiance) ve onları velî edinenlerin zalim sayılması (s009-23-judgment) iki önermede kayıtlıdır. Velâyetin anlam sınırı, nüzul rivayetleri ve yakınlara iyilik yükümlülüğüyle karşılaştırma fıkıh-tefsir tartışmasıdır; şart kaydı korunarak hüküm genişletilmedi.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:24",
@@ -326,11 +282,9 @@
         "s009-24-priority",
         "s009-24-guidance"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Allah buyruğunun gelişi, sevgi hiyerarşisi ve aktarılan sözün kapsamı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Aile, mal, ticaret ve meskenin Allah, Resulü ve cihaddan daha sevimli tutulması hâlinde bekleyiş emri (s009-24-priority) ve fâsık topluluğun hidayete erdirilmemesi (s009-24-guidance) iki önermeyle kapsanır. «Allah'ın emrinin gelişi»nin tarihî karşılığı ve sevgi hiyerarşisinin kapsamı ayette açılmadığı için yorum eklenmedi; söz «kul» emriyle geldiğinden reported_conditional_assertion kipi kullanıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:25",
@@ -340,11 +294,9 @@
         "s009-25-numbers",
         "s009-25-retreat"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Huneyn tarihî bağlamı; Diyanet indeksinde yalnız meal görüldü, tefsir gövdesi doğrulanmadı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Üç cümle ayrı modellendi: birçok yerde ve Huneyn'de yardım (s009-25-help), çokluğun yarar sağlamaması (s009-25-numbers) ve darlık hissi ardından geri çekilme (s009-25-retreat). Huneyn'in tarihî bağlamı tefsir kaynaklarına dayanır; Diyanet indeksinde yalnız meal görüldüğü ve tefsir gövdesinin doğrulanmadığı bu turda da geçerli olduğundan kaynak notu açık bırakıldı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:26",
@@ -354,11 +306,9 @@
         "s009-26-unseen",
         "s009-26-punishment"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Sekînet ve görünmeyen orduların yorumu; tefsir gövdesi doğrulanmadı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Resul ve müminler üzerine sekînet indirilmesi (s009-26-tranquility), görülmeyen ordular (s009-26-unseen) ve inkârcılara ceza (s009-26-punishment) üç önermeyle kayıtlıdır. Sekînetin mahiyeti ve görünmeyen orduların ne olduğu tefsir yorumu olarak kaldı; ayetin indirme ve destek fiilleriyle sınırlı tutuldu, Kur'an Yolu tefsir gövdesi doğrulanmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:27",
@@ -367,11 +317,9 @@
         "s009-27-repentance",
         "s009-27-mercy"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "26 sonrası tövbe ve dileme ilişkisi; tefsir gövdesi doğrulanmadı."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Bundan sonra Allah'ın dilediğinin tövbesini kabul etmesi (s009-27-repentance) ve bağışlayıcı-merhametli oluşu (s009-27-mercy) iki önermede kapsanır; 9:26'daki azap tasvirinin ardından gelen bu dönüş, 9:15'teki ifadenin yeniden ele alınışı olarak mevcut ilişki kaydında korunmuştur. Tövbeyi dileme kaydı ayetin kendi sınırı olarak bırakıldı; tefsir gövdesi doğrulanmadı.",
+      "unresolvedTr": []
     },
     {
       "verseId": "9:28",
@@ -379,13 +327,12 @@
       "propositionIds": [
         "s009-28-restriction",
         "s009-28-provision",
-        "s009-28-attributes"
+        "s009-28-attributes",
+        "g8-9-28-approach-ban"
       ],
-      "clauseCoverage": "partial",
-      "reviewNoteTr": "Özgün Arapça ayetin tamamı yakın pasajıyla okundu; aşağıdaki ayrıntılar açık tutuldu. Bağımsız uzman onayı yoktur.",
-      "unresolvedTr": [
-        "Necis nitelemesinin yorumu, Harem/Mescid-i Harâm ve Ehl-i kitap kapsamı, ekonomik endişe."
-      ]
+      "clauseCoverage": "reviewed",
+      "reviewNoteTr": "Necis nitelemesiyle Mescid-i Harâm'a yaklaşmama düzenlemesi (s009-28-restriction), yoksulluk endişesine karşı lütuf vaadi (s009-28-provision) ve ilim-hikmet bildirimi (s009-28-attributes) mevcut önermelerdir; yaklaşma yasağı bu turda eklenen g8-9-28-approach-ban önermesiyle ayrıca modellendi ve 22:25'teki engelleme kınanasıyla karşıtlık bağı (g8-r-006) kuruldu. Necis nitelemesinin yorumu, Harem sınırı ve Ehl-i kitabın kapsamı ile ekonomik endişenin niteliği tefsir tartışmalarıdır; ayet kapsamını saymadığı için bu ayrıntılar hükme dönüştürülmedi.",
+      "unresolvedTr": []
     }
   ],
   "sourceChecks": [

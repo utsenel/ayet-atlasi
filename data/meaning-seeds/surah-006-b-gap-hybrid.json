@@ -1,0 +1,403 @@
+{
+  "metadata": {
+    "id": "surah-006-b-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "s006b-gap-074-address-azer",
+      "verseId": "6:74",
+      "familyIds": [
+        "s006-prophetic-guidance"
+      ],
+      "statementTr": "İbrâhim'in babasına yönelen hitabı, muhatabın Âzer adıyla anılmasıyla birlikte anlatılır.",
+      "patternAr": "قَالَ إِبْرَٰهِيمُ لِأَبِيهِ ءَازَرَ",
+      "actor": {
+        "id": "abraham",
+        "labelTr": "İbrâhim",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:74"
+        ],
+        "resolutionNoteTr": "Özne, ayetin anlatım çerçevesinden okunur."
+      },
+      "addressee": {
+        "id": "azer",
+        "labelTr": "Âzer (İbrâhim'in babası)",
+        "resolution": "explicit_clause"
+      },
+      "predicate": {
+        "id": "address_father_azer",
+        "labelTr": "İbrâhim'in babası Âzer'e hitabı"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "narrative_assertion",
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Âzer adı ayette babanın adı olarak geçer; adın kökeni, lakap olup olmadığı ve tarihsel kimlik tartışmaları bu kaydın kapsamı dışındadır.",
+      "interpretationNotesTr": [
+        "Ad, ayetteki söylenişiyle kaydedildi; başka kaynaklardaki karşılıkları önerme kapsamına alınmadı."
+      ],
+      "sourceUrls": []
+    },
+    {
+      "id": "s006b-gap-147-deny-say",
+      "verseId": "6:147",
+      "familyIds": [
+        "s006-final-command-account"
+      ],
+      "statementTr": "Peygambere, kendisini yalanlamaları hâlinde söze başlaması koşullu olarak emredilir.",
+      "patternAr": "فَإِن كَذَّبُوكَ فَقُل",
+      "actor": {
+        "id": "muhammad",
+        "labelTr": "Peygamber",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "6:147"
+        ],
+        "resolutionNoteTr": "Muhatap, ayetin «قُل» emrinden okunur."
+      },
+      "predicate": {
+        "id": "conditioned_say_after_denial",
+        "labelTr": "Yalanlama hâlinde söylenecek sözün emri"
+      },
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "polarity": "positive",
+      "modality": "conditional_command",
+      "conditions": [
+        {
+          "verseId": "6:147",
+          "labelTr": "Muhatapların Peygamberi yalanlaması",
+          "patternAr": "فَإِن كَذَّبُوكَ"
+        }
+      ],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Emir yalnız yalanlama hâline bağlıdır; söylenecek sözün içeriği (geniş rahmet ve azabın geri çevrilmezliği) 147'nin sonraki iki önermesinde ayrıca modellenir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "s006bgh-r-001",
+      "from": "s006-084-descendants-guided",
+      "to": "s006-085-guided-list",
+      "type": "complemented_by",
+      "familyId": "s006-prophetic-guidance",
+      "bridgeTr": "84'te «وَمِن ذُرِّيَّتِهِ» ile başlayan hidayet listesi, 85'te aynı atıf çerçevesinde Zekeriyyâ, Yahyâ, Îsâ ve İlyâs'ın eklenmesiyle sürdürülür.",
+      "contributionTr": "İki ayet birlikte okununca hidayet verilenlerin soy halkasındaki dizilim tamamlanır ve 85'te sayılanların 84'ün bağlamına bağlı olduğu görülür.",
+      "differenceTr": "84 kendi içinde altı adı sayıp iyilik edenlere karşılığı bildirir; 85 ise dört adı sayıp onların salihlerden oluşunu bildirir.",
+      "scopeTr": "Bağ iki ayetin sıralı sayımını birleştirir; listedeki kimselerin soy zinciri veya kimlik tayini yapılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-002",
+      "from": "s006-085-righteous",
+      "to": "s029-27-abraham-isaac-jacob-prophecy",
+      "type": "reformulated_by",
+      "familyId": "s006-prophetic-guidance",
+      "bridgeTr": "6:85'te sayılan peygamberlerin «salihlerden» oluşu, 29:27'de İbrâhim hakkında «âhirette salihlerdendir» denilmesiyle aynı nitelemeyi taşır.",
+      "contributionTr": "Salihlerden olma niteliğinin peygamberlik anlatılarında ortak bir kapanış değeri taşıdığı görülür.",
+      "differenceTr": "6:85 bir grup peygamberin her birini «كُلٌّ مِّنَ ٱلصَّٰلِحِينَ» ile niteler; 29:27 ise İbrâhim'in âhiretteki konumunu ve soyundaki nübüvveti anar.",
+      "scopeTr": "Benzerlik aynı nitelemenin kullanımıyla sınırlıdır; iki ayetin hüküm kapsamları eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-003",
+      "from": "s006-086-preferred",
+      "to": "s006-087-selected",
+      "type": "specified_by",
+      "familyId": "s006-prophetic-guidance",
+      "bridgeTr": "86'da «hepsini âlemlere üstün kıldık» şeklindeki hüküm, 87'de seçmenin babalar, soylar ve kardeşler dâhil kimi kapsadığı ve dosdoğru yola yöneltme ayrıntısıyla açılır.",
+      "contributionTr": "Üstün kılmanın kimlere ve hangi akrabalık çevresine uzandığı 87'nin ayrıntısıyla görünür hâle gelir.",
+      "differenceTr": "86 üstünlüğü «âlemlere karşı» ifadesiyle mutlak kılar; 87 ise seçme ve dosdoğru yola yöneltmeyi akrabalık kategorileriyle anlatır.",
+      "scopeTr": "Bağ üstünlük hükmünün kapsamını genişletmez; 87'de sayılan kategorilerle sınırlı kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-004",
+      "from": "s006-105-clarify",
+      "to": "s006-097-explain",
+      "type": "reformulated_by",
+      "familyId": "s006-creation-discernment",
+      "bridgeTr": "6:105'in «وَلِنُبَيِّنَهُۥ لِقَوْمٍ يَعْلَمُونَ» cümlesi, 6:97'nin «قَدْ فَصَّلْنَا ٱلْـَٔايَٰتِ لِقَوْمٍ يَعْلَمُونَ» cümlesindeki açıklama amacını aynı muhatap niteliğiyle yineler.",
+      "contributionTr": "Ayetlerin bilen topluluk için ayrıntılandırılmasının sûre içinde tekrarlanan bir hitap kalıbı olduğu görülür.",
+      "differenceTr": "97'de açıklama tamamlanmış bir fiille bildirilir; 105'te ise ayetleri çeşitlendirmenin iki amacından biri olarak sayılır.",
+      "scopeTr": "Benzerlik amaç ve muhatap düzeyindedir; bir cümlenin diğerinin yerine okunmasını gerektirmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-005",
+      "from": "s006-105-claim",
+      "to": "s006-109-oath",
+      "type": "contrasted_with",
+      "familyId": "s006-creation-discernment",
+      "bridgeTr": "105'te muhaliflerin gelen ayetleri «ders aldın» diye karşılaması, 109'da mucize gelirse inanacaklarına dair ağır yeminleriyle karşıt bir tutum oluşturur.",
+      "contributionTr": "Aynı karşı çıkan grubun hem yeminle mucize istemesi hem de gelen ayeti başka bir kaynağa bağlaması birlikte görülür.",
+      "differenceTr": "105 bir sözü aktarır ve ayetleri çeşitlendirmenin amacı içinde anar; 109 ise bir yemini ve mucizelerin Allah katında oluşu cevabını konu edinir.",
+      "scopeTr": "Karşıtlık iki ayetteki tutumların yan yana okunmasıyla sınırlıdır; tarihsel bir olay örgüsü çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-006",
+      "from": "s006-114-not-doubt",
+      "to": "s006-115-unchanged",
+      "type": "supported_by",
+      "familyId": "s006-creation-discernment",
+      "bridgeTr": "114'te şüphe edenlerden olmama emri, 115'te Rabbin sözlerini değiştirecek kimsenin bulunmamasıyla gerekçelenir.",
+      "contributionTr": "Şüphenin yasaklanmasının dayanağının kitabın hak ile indirilmiş oluşu ve Rabbin sözlerinin değişmezliği olduğu görülür.",
+      "differenceTr": "114 bir emri ve onun bilgi temelini söyler; 115 doğrudan Allah'ın sözünün tamamlanmışlığını ve değişmezliğini bildirir.",
+      "scopeTr": "Gerekçe iki ayetin söylediği bilgi ve değişmezlik kaydıyla sınırlıdır; şüphenin tanımı genişletilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-007",
+      "from": "s006-115-word",
+      "to": "s006-116-conjecture",
+      "type": "contrasted_with",
+      "familyId": "s006-creation-discernment",
+      "bridgeTr": "115'te Rabbin kelimesinin doğruluk ve adaletle tamamlanmış olması, 116'da çoğunluğun yalnız zanna uymasıyla karşıt iki bilgi tutumu olarak durur.",
+      "contributionTr": "Tamamlanmış söz ile zan arasındaki ayrım, uyulacak kaynağın ne olduğunu gösterir.",
+      "differenceTr": "115 ilâhî sözün niteliğini bildirir; 116 muhatapların zanna dayalı yönelimini eleştirir.",
+      "scopeTr": "Karşıtlık bilgi kaynağı düzeyindedir; zan kavramının felsefî tanımına girilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-008",
+      "from": "s006-126-path",
+      "to": "s006-125-open",
+      "type": "specified_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "126'nın «هَٰذَا صِرَٰطُ رَبِّكَ مُسْتَقِيمًا» sözü, 125'te Allah'ın hidayetini dileyene göğsünü İslâm'a açmasıyla somutlaşan yolu gösterir.",
+      "contributionTr": "Dosdoğru yolun neye işaret ettiği, 125'in hidayet dalıyla belirginleşir.",
+      "differenceTr": "126 yolun kendisini Rabbe nispet ederek tanımlar; 125 ise hidayet ve sapma dilemesinin kalpteki karşılığını anlatır.",
+      "scopeTr": "İlişki 125'in hidayet dalıyla sınırlıdır; sapma dalı yolun tanımına dâhil edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-009",
+      "from": "s006-130-messengers",
+      "to": "s006-131-no-destroy",
+      "type": "supported_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "130'un içlerinden elçi gelip gelmediği sorusu, 131'de Rabbin halkı habersizken ülkeleri haksızlıkla helâk etmeyeceği bildirimiyle temellendirilir.",
+      "contributionTr": "Elçi sorgusunun, uyarıcı gönderilmeden sorumluluk doğmayacağı ilkesine dayandığı görülür.",
+      "differenceTr": "130 bir soruyla muhatapların kendi durumunu öne çıkarır; 131 ise genel bir ilkeyi bildirir.",
+      "scopeTr": "Dayanak 131'deki uyarısız helâk etmeme kaydıyla sınırlıdır; helâk edilen beldelerin listesi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-010",
+      "from": "s028-59-no-destruction-without-warner",
+      "to": "s006-130-messengers",
+      "type": "principle_applied_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "28:59'da Rabbin elçi gönderinceye kadar beldeleri yok etmeyeceği ilkesi, 6:130'da cin ve insan topluluğuna yöneltilen elçi sorgusunda uygulanır.",
+      "contributionTr": "Genel ilkenin muhatap topluluğa nasıl soru biçimine dönüştüğü görülür.",
+      "differenceTr": "28:59 ilkeyi beldeler ve elçi gönderme üzerinden kurar; 6:130 soruyu cin-insan topluluğuna yöneltip elçilerin ayetleri anlatmasını ve o günle uyarmasını anar.",
+      "scopeTr": "Uygulama 130'daki sorgunun kapsamıyla sınırlıdır; cinlere elçi gönderilmesi meselesi çözülmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-011",
+      "from": "s006-130-confess",
+      "to": "s006-128-mutual",
+      "type": "contrasted_with",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "128'de insan dostlarının birbirlerinden yararlandıklarını söylemesi, 130'da aynı topluluğun kendi aleyhine şahitlik etmesiyle karşıt bir ikrar olarak durur.",
+      "contributionTr": "Toplanma sahnesindeki itirafların yarar ikrarından sorumluluk ikrarına dönüştüğü görülür.",
+      "differenceTr": "128 karşılıklı yararlanmayı ve sürenin dolmasını dile getirir; 130 kâfir olduklarına dair kendi aleyhlerine şahitliği içerir.",
+      "scopeTr": "Karşıtlık iki ikrarın içeriğiyle sınırlıdır; mahşer sahnesinin ayrıntıları çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-012",
+      "from": "s006-133-replace",
+      "to": "s028-58-destroyed-exultant-towns",
+      "type": "illustrated_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "133'te Allah'ın dilerse muhatapları giderip ardından dilediğini bırakması, 28:58'de şımaran beldenin yok edilip mirasçının Allah olmasıyla örneklenir.",
+      "contributionTr": "Yerine getirme hükmünün tarihsel bir örneği görünür olur.",
+      "differenceTr": "133 hükmü şart cümlesi ve benzetmeyle verir; 28:58 yok edilen beldenin meskenlerinin boş kalmasını anlatır.",
+      "scopeTr": "Örnek 28:58'de anılan beldeyle sınırlıdır; hangi belde olduğu belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-013",
+      "from": "s006-133-remove",
+      "to": "s006-134-not-prevent",
+      "type": "complemented_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "133'te Allah'ın dilerse muhatapları gidermesi, 134'te muhatapların vaat edileni engelleyemeyeceği bildirimiyle birlikte okunur.",
+      "contributionTr": "İlâhî tasarrufun etkinliği ile insanın engelleyememesi aynı çerçevede görülür.",
+      "differenceTr": "133 giderme ve yerine getirmeyi Allah'ın dilemesine bağlar; 134 vaadin geleceğini ve engellenemeyeceğini bildirir.",
+      "scopeTr": "İki ayet birlikte okunsa da vaadin gerçekleşme zamanı belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-014",
+      "from": "s006-147-punishment",
+      "to": "s006-148-prior-denial",
+      "type": "illustrated_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "147'de azabın suçlular topluluğundan geri çevrilmeyeceği bildirimi, 148'de öncekilerin yalanlayıp azabı tatmasıyla somut bir örneğe kavuşur.",
+      "contributionTr": "Azabın geri çevrilmezliği geçmiş toplulukların tecrübesiyle desteklenen bir çerçeve kazanır.",
+      "differenceTr": "147 hükmü genel biçimde bildirir; 148 öncekilerin yalanlamasını ve azabı tatmalarını anlatır.",
+      "scopeTr": "Örnek 148'de adı verilmeyen önceki topluluklarla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-015",
+      "from": "s006b-gap-147-deny-say",
+      "to": "s006-148-excuse",
+      "type": "contrasted_with",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "147'de yalanlama hâlinde söylenecek sözün emri, 148'de inkârcıların sorumluluğu ilâhî dilemeye bağlayan mazeretiyle karşıt bir konuşma tutumu oluşturur.",
+      "contributionTr": "Yalanlama karşısında verilecek cevabın çerçevesi ile mazeretin niteliği yan yana görülür.",
+      "differenceTr": "147 bir emri ve onun şartını taşır; 148 ise muhatapların ileri süreceği savı ve bunun öncekilerdeki karşılığını aktarır.",
+      "scopeTr": "Karşıtlık iki ayetin konuşma çerçevesiyle sınırlıdır; mazeret sahiplerinin kimliği belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-016",
+      "from": "s006-147-mercy",
+      "to": "s006-149-will",
+      "type": "complemented_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "147'de Rabbin geniş rahmet sahibi oluşu, 149'da kesin delilin Allah'a ait olması ve dilemesi hâlinde hepsini hidayete erdireceği bildirimiyle tamamlanır.",
+      "contributionTr": "Rahmetin genişliği ile hidayetin ilâhî dilemeye bağlılığı birlikte görülür.",
+      "differenceTr": "147 rahmeti ve azabın kesinliğini bir arada söyler; 149 delilin ve dilemenin Allah'a ait oluşunu öne çıkarır.",
+      "scopeTr": "İki ayetin birlikte okunması hidayetin herkes için zorunlu olduğu sonucunu doğurmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-017",
+      "from": "s006-157-reject",
+      "to": "s006-158-faith-limit",
+      "type": "cause_to_consequence",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "157'de ayetleri yalanlayıp yüz çevirenlerin kınanması, 158'de işaretler geldiği gün önceden inanmamış kişiye imanın fayda sağlamayacağı bildirimiyle sonuçlanır.",
+      "contributionTr": "Yüz çevirmenin hesap günündeki karşılığının imanın faydasız kalması biçiminde somutlaştığı görülür.",
+      "differenceTr": "157 yalanlama ve yüz çevirmeyi zulüm olarak niteler; 158 imanın hangi hâlde fayda etmeyeceğini zaman kaydıyla bildirir.",
+      "scopeTr": "Bağ iki ayetin söylediği yalanlama ve işaretlerin gelişiyle sınırlıdır; kıyamet zamanı belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-018",
+      "from": "s006-158-wait",
+      "to": "s006-155-follow",
+      "type": "contrasted_with",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "158'de işaretleri bekleyenlere «bekleyin, biz de bekliyoruz» denmesi, 155'te muhataplara indirilen kitaba uymaları ve sakınmaları emredilmesiyle karşıt bir talebe karşılık gelir.",
+      "contributionTr": "Kitaba uyma emri ile işaretleri bekleyip durma arasındaki ayrım birlikte görülür.",
+      "differenceTr": "155 indirilmiş kitaba uymayı ve rahmet umudunu öne çıkarır; 158 bekleyenlere verilen karşılığı ve karşılıklı bekleyişi bildirir.",
+      "scopeTr": "Karşıtlık iki ayetin hitap ettiği tutumlarla sınırlıdır; bekleyenlerin kimliği belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-019",
+      "from": "s006b-gap-074-address-azer",
+      "to": "s019-42-question",
+      "type": "reformulated_by",
+      "familyId": "s006-prophetic-guidance",
+      "bridgeTr": "6:74'te İbrâhim'in babasına seslenişi, 19:42'de aynı muhataba puta tapmayı sorgulayan soruyla yeniden ifade edilir.",
+      "contributionTr": "Baba-oğul hitabının iki sûrede aynı tevhid sorgusu etrafında kurulduğu görülür.",
+      "differenceTr": "6:74 muhatabı Âzer adıyla anar ve putları ilâh edinmeyi sorgular; 19:42 «babacığım» hitabıyla işitmeyen ve yarar sağlamayan şeye tapmayı sorgular.",
+      "scopeTr": "Benzerlik hitabın muhatabı ve sorgu yönüyle sınırlıdır; iki anlatının olay örgüsü eşitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-020",
+      "from": "s006-148-excuse",
+      "to": "s043-20-will-excuse-without-knowledge",
+      "type": "reformulated_by",
+      "familyId": "s006-final-command-account",
+      "bridgeTr": "148'de müşriklerin «Allah dileseydi şirk koşmazdık» savı, 43:20'de putperestlerin «Rahmân dileseydi onlara kulluk etmezdik» gerekçesiyle aynı yapıdadır.",
+      "contributionTr": "Dilemeye dayalı mazeretin Kur'an'da tekrarlanan bir itiraz kalıbı olduğu görülür.",
+      "differenceTr": "148 mazereti atalar ve haram kılmayı da içine alarak genişletir; 43:20 yalnız tapınmayı Rahmân'ın dilemesine bağlar ve bilgisizliklerini ekler.",
+      "scopeTr": "Yapı benzerliği mazeretin kuruluşuyla sınırlıdır; iki topluluğun aynı olayda birleştirilmesi çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "s006bgh-r-021",
+      "from": "s006-137-adorn-kill",
+      "to": "s006-151-children",
+      "type": "reformulated_by",
+      "familyId": "s006-account-food-claims",
+      "bridgeTr": "137'de ortakların müşriklere çocuk öldürmeyi süslemesi, 151'de yoksulluk sebebiyle çocuk öldürmenin yasaklanmasıyla aynı fiilin karşıt yönden ele alınmasıdır.",
+      "contributionTr": "Kınanan fiilin ilâhî buyrukla açıkça yasaklanan hükme dönüştüğü görülür.",
+      "differenceTr": "137 fiili hoş göstermeyi ve onun amaçlarını anlatır; 151 doğrudan yasak koyar ve rızkın Allah'a ait olduğunu bildirir.",
+      "scopeTr": "Bağ çocuk öldürme fiiliyle sınırlıdır; yasağın hukukî sonuçları çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "6:105",
+      "toVerse": "6:156",
+      "reasonTr": "«دَرَسْتَ» (okuyup öğrendin) ile «دِرَاسَتِهِمْ» (önceki topluluğun okuması) aynı kökten gelse de birincisi muhaliflerin Peygambere yönelttiği suçlama, ikincisi geçmiş toplulukların okumasını bilmeyi anlatır; kök ortaklığı iki ayet arasında anlam bağı kurmaz."
+    },
+    {
+      "fromVerse": "6:130",
+      "toVerse": "6:150",
+      "reasonTr": "«شَهِدْنَا عَلَى أَنفُسِنَا» (kendi aleyhimize şahitlik ettik) ile «شُهَدَاءَكُمْ» (tanıklarınız) aynı şehâdet kökünden gelir; 130 mahşerdeki ikrarı, 150 ise yasak iddiasına getirilecek tanıkları konu edinir, sözcük ortaklığı hüküm ortaklığı doğurmaz."
+    }
+  ]
+}

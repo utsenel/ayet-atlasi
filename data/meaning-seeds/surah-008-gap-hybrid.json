@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "id": "surah-008-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g07-8-2-hasr",
+      "verseId": "8:2",
+      "familyIds": [
+        "s008-a-faith-response"
+      ],
+      "statementTr": "Müminler, ancak Allah anıldığında kalpleri ürperen, O’nun âyetleri okunduğunda imanları artan ve rablerine tevekkül eden kimseler olarak sınırlanır.",
+      "patternAr": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ",
+      "actor": {
+        "id": "s008_a_believers",
+        "labelTr": "Pasajın iman eden muhatapları",
+        "resolution": "editorial_context"
+      },
+      "predicate": {
+        "id": "s008_2_believers_restriction",
+        "labelTr": "Müminlerin sayılan niteliklerle sınırlanması"
+      },
+      "modality": "restriction",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:3",
+        "8:4"
+      ],
+      "scopeTr": "Sınırlama (إنما) 2–4. ayetlerde sıralanan niteliklerin bütününe yöneliktir; bu niteliklerden hareketle kişiler hakkında hüküm verme yetkisi doğurmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g07-8-5-comparison",
+      "verseId": "8:5",
+      "familyIds": [
+        "s008-a-faith-response"
+      ],
+      "statementTr": "Ayetin açılışındaki benzeştirme, söz konusu durumu Rabbin Peygamberi hak üzere evinden çıkarması olayına bağlar.",
+      "patternAr": "كَمَآ أَخْرَجَكَ رَبُّكَ مِنۢ بَيْتِكَ بِٱلْحَقِّ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "patient": {
+        "id": "muhammad",
+        "labelTr": "Peygamber",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "s008_5_departure_simile",
+        "labelTr": "Rabbin çıkarışına benzeştirme"
+      },
+      "modality": "simile",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "8:1",
+        "8:6"
+      ],
+      "scopeTr": "Benzetmenin tam göndergesi (ganimet hükmü ya da hitabın bütünü) yorum farkıdır; burada yalnız كما edatının açıkça kurduğu benzeyiş kaydedilmiştir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g07-8-48-severe-penalty",
+      "verseId": "8:48",
+      "familyIds": [
+        "s008-b-accountability"
+      ],
+      "statementTr": "Şeytanın alıntılanan sözünün sonunda Allah’ın cezasının şiddetli olduğu bildirilir.",
+      "patternAr": "وَٱللَّهُ شَدِيدُ ٱلْعِقَابِ",
+      "actor": {
+        "id": "allah",
+        "labelTr": "Allah",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "s008_48_severe_penalty",
+        "labelTr": "Allah’ın cezasının şiddetli olması"
+      },
+      "modality": "quoted_assertion",
+      "polarity": "positive",
+      "speaker": {
+        "id": "satan",
+        "labelTr": "Şeytan"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [],
+      "scopeTr": "Cümlenin şeytanın alıntısının sonu mu yoksa anlatıcının sözü mü olduğu yorum farkıdır; burada ayetin akışına göre alıntı içinde kaydedildi ve hüküm yalnız Allah’ın cezasının şiddeti bildirimiyle sınırlandı.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "g07-r-001",
+      "from": "s008-13-warning",
+      "to": "s008-14-fire",
+      "type": "specified_by",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "8:13’te Allah’a ve resulüne karşı çıkanlara bildirilen şiddetli ceza, 8:14’te “tadın” hitabı ve kâfirlere ateş azabı olarak açılır.",
+      "contributionTr": "İki ayet birlikte okununca 13’teki genel şiddet bildiriminin hem dünyada tadılan karşılığa hem cehennem azabına işaret ettiği görülür.",
+      "differenceTr": "8:13 koşula bağlı uyarı cümlesidir; 8:14 doğrudan muhataplara yönelen “tadın” emri ile kâfirler için ateş bildirimidir.",
+      "scopeTr": "Belirginleştirme kâfirlere yönelik ateş azabı bildirimiyle sınırlıdır; 13’ün koşulu kaldırılmaz, yalnız kapsamı açılır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-002",
+      "from": "s008-14-taste",
+      "to": "s008-19-cease",
+      "type": "contrasted_with",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "8:14’te önceki karşılığın tadılması emredilirken, 8:19’da aynı muhataplara vazgeçmeleri hâlinde bunun daha iyi olacağı bildirilir.",
+      "contributionTr": "Birlikte okununca tadılan karşılığın son söz olmadığı, vazgeçme hâlinde daha iyinin önerildiği ve uyarının bir çağrıyla birlikte geldiği görülür.",
+      "differenceTr": "8:14 geçmişte olanın tadılmasını emreder; 8:19 vazgeçme ve geri dönme şartlarına göre karşılığı yeniden düzenler.",
+      "scopeTr": "Karşıtlık aynı inkârcı muhataplara yönelen iki hitap arasındadır; 19’un şartları 14’ün hitabını ortadan kaldırmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-003",
+      "from": "s008-22-judgment",
+      "to": "s008-23-if-good",
+      "type": "explained_by",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "8:22’de akletmeyen ve işitmeyen tutum sahipleri hakkındaki ağır değerlendirme, 8:23’te onlarda hayır bilinmesi şartına bağlanan karşı-olgusal gerekçeyle açıklanır.",
+      "contributionTr": "Birlikte okununca işittirilmemenin sebebi görünür: onlarda hayır bilinmediği için işittirilme gerçekleşmemiştir.",
+      "differenceTr": "8:22 mevcut tutumu niteler ve Allah katındaki değerlendirmeyi bildirir; 8:23 olmayan bir şartı varsayarak sonucu tartışır.",
+      "scopeTr": "Açıklama 20–23 bağlamındaki tutum sahipleriyle sınırlıdır; işitme kaybı yaşayan kişiler hakkında hüküm değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-004",
+      "from": "s008-21-claim",
+      "to": "s008-22-judgment",
+      "type": "contrasted_with",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "8:21’de “işittik” diyen fakat işitmeyenlerin sözü, 8:22’de sağır, dilsiz ve akletmeyenler olarak nitelenen tutumla karşı karşıya gelir.",
+      "contributionTr": "Birlikte okununca söz ile fiilî işitme arasındaki çelişkinin 22’deki değerlendirmeyi doğurduğu görülür.",
+      "differenceTr": "8:21 aktarılan sözü ve işitmeme hâlini anar; 8:22 Allah katındaki hükmü bildirir.",
+      "scopeTr": "Karşıtlık 20–22 bağlamındaki tutum sahipleriyle sınırlıdır; fiziksel duyu yoksunluğuna ilişkin bir yargı değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-005",
+      "from": "s008-10-victory",
+      "to": "s008-26-shelter",
+      "type": "illustrated_by",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "Yardımın yalnız Allah katından geldiği bildirimi, 8:26’da O’nun “yardımıyla desteklemesi” anlatısıyla somutlaşır.",
+      "contributionTr": "Birlikte okununca 8:10’daki ilkenin Bedir öncesindeki topluluk üzerinde gerçekleşmiş bir örneği görülür; destek, barınma ve rızık aynı ilâhî nispete bağlıdır.",
+      "differenceTr": "8:10 yardımın kaynağını bildiren genel yargıdır; 8:26 geçmiş bir dönemi hatırlatan nimet sayımıdır.",
+      "scopeTr": "Örnekleme 8:26’daki muhatap topluluğun geçmişiyle sınırlıdır; her topluluk için aynı nimet dizisi vaat edilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-006",
+      "from": "s008-34-guardians",
+      "to": "s008-35-worship",
+      "type": "specified_by",
+      "familyId": "s008-b-accountability",
+      "bridgeTr": "8:34’te Mescid-i Harâm’ın velâyetinin bu karşıtlara ait olmadığı bildirilir; 8:35 bu hükmü onların Beyt yanındaki salâtının ıslık ve el çırpmadan ibaret oluşuyla ayrıntılandırır.",
+      "contributionTr": "Birlikte okununca velâyet hükmünün ölçüsünün aidiyet değil, ibadetin neye karşılık geldiği olduğu görülür.",
+      "differenceTr": "8:34 velâyetin kime ait olduğunu bildirir; 8:35 onların fiilî davranışını tasvir eder.",
+      "scopeTr": "Ayrıntı 34’te anılan Mescid-i Harâm bağlamındaki aynı grupla sınırlıdır; başka ibadet biçimlerinin sınıflandırılması değildir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-007",
+      "from": "s008-35-consequence",
+      "to": "s008-50-address",
+      "type": "reformulated_by",
+      "familyId": "s008-b-accountability",
+      "bridgeTr": "8:35’te inkârları sebebiyle tadılması söylenen azap, 8:50’de meleklerin can alırken söylediği “tadın yakıcı azabı” hitabıyla yeniden ifade edilir.",
+      "contributionTr": "Birlikte okununca azap hitabının farklı sahnelerde aynı içerikle yinelendiği ve Beyt bağlamındaki uyarının eskatolojik tasvirle bütünlendiği görülür.",
+      "differenceTr": "8:35 Beyt yanındaki karşıtlara yönelir; 8:50 can alınma anında meleklerin sözü olarak aktarılır.",
+      "scopeTr": "Ortaklık azap hitabının içeriğiyle sınırlıdır; iki sahnenin tarihî zamanı özdeşleştirilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-008",
+      "from": "s008-57-war-context",
+      "to": "s008-58-notice",
+      "type": "contrasted_with",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "8:57 savaşta ele geçirilen ahit bozuculara, 8:58 ise ihanetinden korkulan tarafa uygulanacak farklı muameleyi bildirir.",
+      "contributionTr": "Birlikte okununca iki hükmün aynı durum için birbirinin yerine geçmediği, savaş hâli ile ahit feshi usulünün ayrı düzenlendiği görülür.",
+      "differenceTr": "8:57 fiilî çatışmada ele geçirmeye bağlı bir hitaptır; 8:58 ortada fiilî çatışma yokken ihanet endişesine bağlı fesih bildirimidir.",
+      "scopeTr": "Ayrım iki hükmün şartlarıyla sınırlıdır; tefsirdeki nesih tartışmasına bu bağdan karar bağlanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-009",
+      "from": "s008-57-war-context",
+      "to": "s008-59-inability",
+      "type": "supported_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "8:57’nin savaşta ele geçirilen ahit bozuculara yönelen hitabı, 8:59’da inkârcıların Allah’ı âciz bırakamayacağı bildirimiyle desteklenir.",
+      "contributionTr": "Birlikte okununca 57’deki muamelenin keyfî bir güç kullanımı değil, karşı tarafın ilâhî kudret karşısındaki konumundan doğan bir sonuç olduğu görülür.",
+      "differenceTr": "8:57 savaşta ele geçirme şartına bağlı somut bir hitap verir; 8:59 inkârcıların acizliğini genel bir yargı olarak bildirir.",
+      "scopeTr": "Destek 56–57’de anılan tarihî taraf ve savaş şartıyla sınırlıdır; genel bir savaş hükmü türetilmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-010",
+      "from": "s008-59-escape",
+      "to": "s008-60-readiness",
+      "type": "complemented_by",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "8:59 inkârcıların kurtulduklarını sanmasını reddeder; 8:60 ise onlara karşı gücün yetebildiği kadar hazırlığı emreder.",
+      "contributionTr": "Birlikte okununca kurtuluş sanısının reddi, hazırlık emrinin gerekçesi olarak görünür; hazırlık amaçsız güç gösterisi değildir.",
+      "differenceTr": "8:59 bir sanıyı düzeltir; 8:60 ölçü ve caydırma amacı kaydıyla yükümlülük getirir.",
+      "scopeTr": "Bağlantı Bedir sonrası hitap bağlamıyla sınırlıdır; hazırlık emrinin hukukî sonuçları bu iki ayetten çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-011",
+      "from": "s008-60-readiness",
+      "to": "s008-61-trust",
+      "type": "contrasted_with",
+      "familyId": "s008-c-covenant-solidarity",
+      "bridgeTr": "8:60 gücün yetebildiği kadar kuvvet ve bağlı at hazırlığını emreder; 8:61 karşı taraf barışa yanaşırsa barışa yönelip Allah’a tevekkül etmeyi ister.",
+      "contributionTr": "Birlikte okununca hazırlık emrinin barış ihtimalini dışlamadığı, barış hitabının da hazırlığı ortadan kaldırmadığı görülür.",
+      "differenceTr": "8:60 savaş hazırlığının ölçüsünü ve caydırma amacını bildirir; 8:61 barışa yönelme şartına bağlı karşılığı ve tevekkülü ister.",
+      "scopeTr": "Karşıtlık iki hükmün şartlarıyla sınırlıdır; barışa yönelme şartı gerçekleşmeden 61’in hükmü işlemez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-012",
+      "from": "g07-8-2-hasr",
+      "to": "s008-4-true",
+      "type": "reformulated_by",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "8:2’de müminlerin sayılan niteliklerle sınırlanması, 8:4’te “işte onlar gerçek müminlerdir” cümlesiyle yeniden ifade edilir.",
+      "contributionTr": "Birlikte okununca 2. ayetteki sınırlamanın 4. ayette aynı muhatap grubuna yönelik bir tasdikle karşılandığı görülür.",
+      "differenceTr": "8:2 hasr ile nitelikleri sayar; 8:4 bu nitelikleri taşıyanları “gerçek müminler” olarak adlandırıp ödülü bildirir.",
+      "scopeTr": "Yeniden ifade 2–3. ayetlerde tarif edilen grupla sınırlıdır; başkaları hakkında hüküm çıkarmaya elvermez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-013",
+      "from": "s008-1-question",
+      "to": "g07-8-5-comparison",
+      "type": "explained_by",
+      "familyId": "s008-a-faith-response",
+      "bridgeTr": "Enfâl hakkındaki soru ve ona eşlik eden hoşnutsuzluk, 8:5’te Rabbin Peygamberi hak üzere evinden çıkarmasına benzetilerek ele alınır.",
+      "contributionTr": "Birlikte okununca sorunun arkasındaki isteksizliğin daha önce çıkışta da yaşanan bir tutum olduğu ve ilâhî tasarrufun hak üzere olduğu görülür.",
+      "differenceTr": "8:1 soruyu ve ganimet hükmünü bildirir; 8:5 bu durumu geçmiş bir olaya benzetir.",
+      "scopeTr": "Benzetmenin tam göndergesi (ganimet hükmü mü, hitabın bütünü mü) yorum farkıdır; burada yalnız benzetmenin açık içeriği kayıtlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g07-r-014",
+      "from": "g07-8-48-severe-penalty",
+      "to": "s008-52-power",
+      "type": "reformulated_by",
+      "familyId": "s008-b-accountability",
+      "bridgeTr": "8:48’de şeytanın sözünün sonunda geçen “Allah’ın cezası şiddetlidir” ifadesi, 8:52’de “Allah güçlüdür, cezası şiddetlidir” biçiminde yeniden dile getirilir.",
+      "contributionTr": "Birlikte okununca aynı ilâhî niteliğin hem aktarılan sözde hem de anlatıcının bildiriminde yer aldığı görülür.",
+      "differenceTr": "8:48’deki cümle şeytana nispet edilen sözün parçasıdır; 8:52 muhataplara yönelik ilâhî bildirimdir.",
+      "scopeTr": "Bağ, iki cümlenin aynı ilâhî niteliği bildirmesiyle sınırlıdır; alıntı sınırına dair yorum farkı korunur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "8:22",
+      "toVerse": "8:55",
+      "reasonTr": "“شر الدواب عند الله” formülünün iki ayette aynen geçmesi aynı hükmü bildirdiklerini göstermez: 8:22 akletmeyen tutum sahiplerini, 8:55 ahdi bozan topluluğu niteler; ortak ibare bağ kurmanın gerekçesi değildir."
+    }
+  ]
+}
