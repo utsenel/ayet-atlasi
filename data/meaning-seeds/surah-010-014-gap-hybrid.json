@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "id": "surah-010-014-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g2b2-p-001",
+      "verseId": "14:24",
+      "familyIds": [
+        "s014-b-word-prayer-account"
+      ],
+      "statementTr": "Muhataptan, Allah'ın nasıl bir temsil getirdiğini görüp kavraması sorgulanır.",
+      "patternAr": "أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًا",
+      "actor": {
+        "id": "addressed_listener",
+        "labelTr": "Kendisine hitap edilen dinleyici",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "g2b2_14_24_see_parable",
+        "labelTr": "Allah'ın temsil kurmasına dikkat çekme"
+      },
+      "modality": "rhetorical_question",
+      "polarity": "unmarked",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "14:25"
+      ],
+      "scopeTr": "Soru, temsilin kuruluş biçimine dikkat çeker; güzel sözün neye karşılık geldiğini ya da ağacın hangi varlığa benzediğini bu önerme belirlemez.",
+      "interpretationNotesTr": [
+        "«أَلَمْ تَرَ» kalıbı bilgi sorusu değil, dikkat çekmeye yönelen retorik sorudur."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false
+    },
+    {
+      "id": "g2b2-p-002",
+      "verseId": "14:28",
+      "familyIds": [
+        "s014-b-word-prayer-account"
+      ],
+      "statementTr": "Muhataptan, Allah'ın nimetini nankörlükle değiştirenlere bakıp onları görmesi sorgulanır.",
+      "patternAr": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ بَدَّلُوا۟ نِعْمَتَ ٱللَّهِ كُفْرًا",
+      "actor": {
+        "id": "addressed_listener",
+        "labelTr": "Kendisine hitap edilen dinleyici",
+        "resolution": "explicit_address"
+      },
+      "predicate": {
+        "id": "g2b2_14_28_see_exchangers",
+        "labelTr": "Nimeti nankörlükle değiştirenlere dikkat çekme"
+      },
+      "modality": "rhetorical_question",
+      "polarity": "unmarked",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap",
+        "resolution": "explicit_text"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "14:29"
+      ],
+      "scopeTr": "Soru, anılan grubun kimliğini belirlemez; nimetin ne olduğu ve bu kişilerin tarihî göndergesi tefsirde tartışılır.",
+      "interpretationNotesTr": [
+        "«أَلَمْ تَرَ إِلَى» kalıbı görme fiiliyle kurulmuş retorik bir dikkat çekmedir."
+      ],
+      "sourceUrls": [],
+      "expertReviewed": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "g2b2-r-001",
+      "from": "g2b2-p-001",
+      "to": "s014-25-examples",
+      "type": "explained_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "14:24 «görmedin mi Allah nasıl temsil getirdi» diye sorar; 14:25 bu temsillerin insanlara öğüt almaları için verildiğini bildirir.",
+      "contributionTr": "Temsilin niçin kurulduğu, öğüt alma amacıyla birlikte okununca sorunun yönü belirginleşir.",
+      "differenceTr": "14:24 temsilin kuruluşuna dikkat çeken bir soru, 14:25 ise temsillerin verilme amacını bildiren bir cümledir.",
+      "scopeTr": "Bu okuma, 14:25'teki öğüt amacını 14:24'teki her ayrıntının açıklaması saymaz; yalnız temsil getirmenin nedenini bağlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-002",
+      "from": "g2b2-p-002",
+      "to": "s014-30-rivals",
+      "type": "specified_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "14:28 nimeti nankörlükle değiştirenlere işaret eder; 14:30 aynı kişileri Allah'a denkler koşturup O'nun yolundan saptıranlar olarak tanımlar.",
+      "contributionTr": "İşaret edilen grubun fiili, 14:30'daki denk koşturma ve saptırma niteliğiyle somutlaşır.",
+      "differenceTr": "14:28 onların nimete karşı tutumunu ve kavimlerini helâk yurduna sürükleyişini, 14:30 ise ortak koşmalarını ve saptırma yönlerini öne çıkarır.",
+      "scopeTr": "Bu ayrıntı, 14:28'deki grubun tarihî kimliğini belirlemez; ortak gönderge yalnız nimeti nankörlükle değiştirenlerle sınırlı kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-003",
+      "from": "s014-46-known",
+      "to": "s014-42-not-unaware",
+      "type": "explained_by",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "14:46 düzenlerinin Allah katında olduğunu söyler; 14:42 Allah'ı zalimlerin yaptıklarından habersiz sanmamayı emrederek bunun ne anlama geldiğini açıklar.",
+      "contributionTr": "«عِندَ ٱللَّهِ مَكْرُهُمْ» ifadesi, Allah'ın zalimlerin işinden habersiz olmadığı ve onları bir güne ertelediği bildirimiyle anlam kazanır.",
+      "differenceTr": "14:46 düzenin Allah katında bulunuşunu, 14:42 ise habersiz sanma yasağını ve erteleme gününü bildirir.",
+      "scopeTr": "Bu açıklama düzenlerin cezasız kalacağı anlamına gelmez; 14:42'deki erteleme kaydı zulme onay olarak okunmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-004",
+      "from": "s014-46-mountains",
+      "to": "s014-47-promise",
+      "type": "contrasted_with",
+      "familyId": "s014-b-word-prayer-account",
+      "bridgeTr": "14:46 düzenlerinin dağları yerinden kaldıracak güçte olmadığını, 14:47 ise Allah'ın elçilerine verdiği sözden dönmeyeceğini bildirir.",
+      "contributionTr": "Düzenin aczi ile ilâhî vaadin kesinliği yan yana gelince, kurulan tuzağın ölçüsü görünür olur.",
+      "differenceTr": "14:46 kurulan düzenin sınırını, 14:47 Allah'ın sözünü tutacağını ve karşılık sahibi olduğunu bildirir.",
+      "scopeTr": "Bu karşıtlık, her düzenin dünyada boşa çıkacağı yönünde bir kural koymaz; yalnız 14:46'daki düzenin dağları yerinden oynatacak güçte sayılmadığını sınırlar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-005",
+      "from": "s010-1-book",
+      "to": "s010-2-revelation",
+      "type": "specified_by",
+      "familyId": "s010-a-revelation-return",
+      "bridgeTr": "10:1 ayetleri hikmetli kitabın ayetleri olarak tanıtır; 10:2 aynı ayetlerin insanlardan bir adama insanları uyarması için vahyedilişini konu eder.",
+      "contributionTr": "Kitabın ayetleri olmanın neye karşılık geldiği, vahyin kime ve hangi amaçla geldiğiyle somutlaşır.",
+      "differenceTr": "10:1 kitabın niteliğini, 10:2 ise vahyin muhatabını, içeriğini ve ona yönelen itirazı bildirir.",
+      "scopeTr": "10:2'deki vahiy ayrıntısı, 10:1'deki «حَكِيم» nitelemesinin anlamını tefsir etmez; yalnız kapsamı ayrıntılandırır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-006",
+      "from": "s010-1-book",
+      "to": "s010-2-accusation",
+      "type": "contrasted_with",
+      "familyId": "s010-a-revelation-return",
+      "bridgeTr": "10:1 ayetleri hikmetli kitaba nispet eder; 10:2'de inkâr edenler aynı vahyi getirene «سَٰحِرٌ مُّبِينٌ» der.",
+      "contributionTr": "Kitabın hikmetli oluşu ile ona yönelen büyücülük isnadı yan yana konunca ayetlerin kabul edilişindeki karşıtlık görünür olur.",
+      "differenceTr": "10:1 metnin kendi tanımını, 10:2 muhaliflerin nitelemesini aktarır.",
+      "scopeTr": "Bu karşıtlık inkârcıların her sözünün böyle nitelendiği anlamına gelmez; yalnız 10:2'de aktarılan isnat kaydedilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-007",
+      "from": "s010-11-leave",
+      "to": "s010-7-world",
+      "type": "specified_by",
+      "familyId": "s010-a-revelation-return",
+      "bridgeTr": "10:11 kavuşmayı beklemeyenlerin taşkınlıkları içinde bocalamaya bırakıldığını bildirir; 10:7 bu grubu kavuşmayı beklemeyip dünya hayatına razı olan ve ayetlerden gafil olanlar diye tanımlar.",
+      "contributionTr": "Bırakılanların kimliği, 10:7'deki iki nitelikle somutlaşır ve ilâhî kararın muhatabı belirginleşir.",
+      "differenceTr": "10:11 ilâhî bırakma kararını, 10:7 ise o kararın muhatabı olan tutumu anlatır.",
+      "scopeTr": "10:7'deki tasvir her dünya hayatına yöneleni aynı kapsama almaz; eşleşme yalnız «لَا يَرْجُونَ لِقَآءَنَا» kaydı üzerindendir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-008",
+      "from": "s010-11-counterfactual",
+      "to": "s010-19-deferred",
+      "type": "explained_by",
+      "familyId": "s010-a-revelation-return",
+      "bridgeTr": "10:11 Allah şerri acele verseydi ecellerin biteceğini, 10:19 ise Rabden önce geçmiş bir söz olmasaydı aralarında hüküm verileceğini bildirir.",
+      "contributionTr": "Şerrin hemen verilmemesinin nedeni, önceden geçmiş ilâhî sözle açıklanır.",
+      "differenceTr": "10:11 insanların hayrı acele istemesini, 10:19 ayrılığa düşenler arasındaki hükmün gecikmesini konu alır.",
+      "scopeTr": "Bu açıklama her ertelemenin aynı sözle gerekçelendiğini iddia etmez; yalnız iki ayetin kurduğu karşıolgusal kalıbı birleştirir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-009",
+      "from": "s010-32-truth",
+      "to": "s010-33-word",
+      "type": "cause_to_consequence",
+      "familyId": "s010-b-recompense-truth",
+      "bridgeTr": "10:32 hak dışında yalnız dalâlet bulunduğunu ve çevrilmenin nasıl olduğunu sorar; 10:33 «كَذَٰلِكَ» bağıyla fısk edenler hakkında Rabbin sözünün gerçekleşmesini bildirir.",
+      "contributionTr": "Haktan çevrilme, Rabbin sözünün o kesim hakkında gerçekleşmesiyle sonuçlanır.",
+      "differenceTr": "10:32 bir sorgulama ve karşıtlık cümlesi, 10:33 ise ilâhî sözün gerçekleştiğini bildiren sonuç cümlesidir.",
+      "scopeTr": "Bu sonuç, fısk edenlerin her eyleminin tek tek o sözle önceden yazıldığı anlamına gelmez; bağ 10:32'nin çevrilme sorusuyla 10:33'ün «كَذَٰلِكَ» bağıyla sınırlıdır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-010",
+      "from": "s010-33-word",
+      "to": "s010-44-self-wrong",
+      "type": "supported_by",
+      "familyId": "s010-b-recompense-truth",
+      "bridgeTr": "10:33 fısk edenler hakkında iman etmeyeceklerine dair sözün gerçekleştiğini, 10:44 ise Allah'ın kimseye zulmetmediğini ve insanların kendilerine zulmettiğini bildirir.",
+      "contributionTr": "Rabbin sözünün adaletsizlik sayılmamasının gerekçesi, insanın kendi zulmüyle karşılık bulmasıdır.",
+      "differenceTr": "10:33 ilâhî sözün gerçekleşmesini, 10:44 zulmün kaynağını bildirir.",
+      "scopeTr": "Bu destek, inkârın yalnız insanın kendi zulmüyle açıklandığı ya da ilâhî sözün insan fiiliyle hiçbir ilgisi kalmadığı sonucuna varmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-011",
+      "from": "s064-2-created-believer-disbeliever",
+      "to": "s064-9-day-of-taghabun-reward",
+      "type": "specified_by",
+      "familyId": "s064-taghabun-creation-reckoning-trial",
+      "bridgeTr": "64:2 içlerinden kiminin mümin olduğunu bildirir; 64:9 teğâbün gününde Allah'a iman edip salih amel işleyenlerin karşılığını açıklar.",
+      "contributionTr": "«مُؤْمِنٌ»ün kim olduğu ve karşılığının neyi kapsadığı, 64:9'daki iman-amel ve örtülme bildirimiyle somutlaşır.",
+      "differenceTr": "64:2 yaratmayı, iki grubun varlığını ve Allah'ın görmesini; 64:9 ise toplanma gününü ve müminin mükâfatını bildirir.",
+      "scopeTr": "64:9'daki ayrıntı 64:2'de anılan kâfir grubun hükmünü içermez; her iki grubun karşılığı ayrı ayetlerde kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-012",
+      "from": "s064-2-created-believer-disbeliever",
+      "to": "s064-11-calamity-by-permission-guided-heart",
+      "type": "specified_by",
+      "familyId": "s064-taghabun-creation-reckoning-trial",
+      "bridgeTr": "64:2 içlerinde inananların bulunduğunu bildirir; 64:11 Allah'a iman edenin kalbine Allah'ın hidayet vereceğini açıklar.",
+      "contributionTr": "İman edenin durumu, musibet karşısında kalbinin hidayetle desteklenmesiyle ayrıntılanır.",
+      "differenceTr": "64:2 grubun varlığını ve Allah'ın gördüğünü, 64:11 ise imanın bireysel sonucunu ve musibetin izin kaydını bildirir.",
+      "scopeTr": "Bu ayrıntı iman edenin musibetten muaf tutulacağı anlamına gelmez; 64:11 musibeti Allah'ın izni altında tutar.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-013",
+      "from": "s064-13-tawhid-tawakkul",
+      "to": "s064-11-calamity-by-permission-guided-heart",
+      "type": "supported_by",
+      "familyId": "s064-taghabun-creation-reckoning-trial",
+      "bridgeTr": "64:13 müminlerin yalnız Allah'a tevekkül etmesini emreder; 64:11 hiçbir musibetin Allah'ın izni olmadan isabet etmediğini ve iman edenin kalbine hidayet verildiğini bildirir.",
+      "contributionTr": "Tevekkül emrinin dayanağı, musibet üzerinde tek yetkinin Allah'ta olması ve kalbin hidayetle desteklenmesidir.",
+      "differenceTr": "64:13 bir tevhid ilânı ve tevekkül emri, 64:11 ise izin kaydı ve hidayet vaadidir.",
+      "scopeTr": "Bu destek, tevekkülün sebepleri büsbütün terketmesi anlamına gelmediği gibi, 64:11'i her iman edenin kalbinin akışı açıklanmaz biçimde yönlendirilmesi saymaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b2-r-014",
+      "from": "s067-22-face-down-vs-straight-path",
+      "to": "s067-29-rahman-believe-trust",
+      "type": "contrasted_with",
+      "familyId": "s067-mulk-earth-provision-trust",
+      "bridgeTr": "67:22 yüzüstü kapanarak yürüyenle dosdoğru bir yolda düz yürüyenin eşit olmadığını sorar; 67:29 iman edilenin Rahmân olduğunu ilân edip kimin apaçık sapıklıkta olduğunun yakında bilineceğini bildirir.",
+      "contributionTr": "Yürüyüş benzetmesindeki karşıtlık, iman ve tevekkül ile apaçık sapıklık arasındaki ayrımla sonuca bağlanır.",
+      "differenceTr": "67:22 soru biçiminde bir kıyas kurar, 67:29 ise iman edilenin Rahmân olduğunu ilân ederek sapıklığın açıklığını bildirir.",
+      "scopeTr": "Bu karşıtlık 67:22'deki yürüyüşün fizikî bir betimleme olduğu ya da 67:29'un belirli bir kişiyi hedeflediği anlamına gelmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "10:1",
+      "toVerse": "41:1",
+      "reasonTr": "İki ayetin de kesik harflerle başlaması anlam bağı kurmaya yetmez; harflerin mahiyeti tartışmalı olduğu için yalnız yüzey benzerliği kalır."
+    },
+    {
+      "fromVerse": "67:22",
+      "toVerse": "67:15",
+      "reasonTr": "İki ayette de yürüme fiilinin geçmesi yüzey benzerliğidir; 67:15 yeryüzünde dolaşmayı, 67:22 ise iki yürüyüş biçimini kıyaslar."
+    }
+  ]
+}

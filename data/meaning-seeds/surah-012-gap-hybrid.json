@@ -1,0 +1,392 @@
+{
+  "metadata": {
+    "id": "surah-012-gap-hybrid",
+    "method": "hybrid_v6h_arabic_proposition_reading",
+    "status": "editorial_semantic_draft"
+  },
+  "families": [],
+  "propositions": [
+    {
+      "id": "g2b8-p-001",
+      "verseId": "12:50",
+      "familyIds": [
+        "s012-b-prison-trust",
+        "nar-yusuf-trials"
+      ],
+      "statementTr": "Kralın gönderdiği elçinin Yûsuf'a geldiği anlatılır.",
+      "patternAr": "فَلَمَّا جَآءَهُ ٱلرَّسُولُ",
+      "actor": {
+        "id": "s012_king_messenger",
+        "labelTr": "Kralın gönderdiği elçi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "12:50"
+        ],
+        "resolutionNoteTr": "Elçinin kim için geldiği aynı ayetteki kralın «onu bana getirin» emrinden çözümlenir; ayet elçiye isim vermez."
+      },
+      "predicate": {
+        "id": "g2b8_messenger_arrival",
+        "labelTr": "Elçinin Yûsuf'a gelişi"
+      },
+      "modality": "narrative_report",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "12:49",
+        "12:51"
+      ],
+      "scopeTr": "Kayıt yalnız elçinin Yûsuf'a ulaşmasını bildirir; elçinin adı, getirdiği haberin içeriği ve arada geçen süre ayette yazılı değildir. Yûsuf'un cevabı ayrı önermededir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g2b8-p-002",
+      "verseId": "12:88",
+      "familyIds": [
+        "s012-d-reunion-message",
+        "s012-c-brothers-return"
+      ],
+      "statementTr": "Kardeşlerin Yûsuf'un huzuruna girişi anlatılır.",
+      "patternAr": "فَلَمَّا دَخَلُوا۟ عَلَيْهِ",
+      "actor": {
+        "id": "s012_brothers",
+        "labelTr": "Yûsuf'un kardeşleri",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "12:87"
+        ],
+        "resolutionNoteTr": "«دخلوا» fiilinin öznesi 12:87'de babalarının hitap ettiği oğullardır; ayette isim geçmez."
+      },
+      "predicate": {
+        "id": "g2b8_enter_upon_yusuf",
+        "labelTr": "Kardeşlerin Yûsuf'un huzuruna girmesi"
+      },
+      "modality": "narrative_report",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "12:87"
+      ],
+      "scopeTr": "Girişin kaç kişiyle ve kimlerle gerçekleştiği metinde sayılmaz; girişin ardından gelen sözler ayrı önermelerde durur ve burada tekrarlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g2b8-p-003",
+      "verseId": "12:99",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "statementTr": "Ailenin Yûsuf'un huzuruna girişi anlatılır.",
+      "patternAr": "فَلَمَّا دَخَلُوا۟ عَلَىٰ يُوسُفَ",
+      "actor": {
+        "id": "s012_yusuf_family",
+        "labelTr": "Yûsuf'un ailesi",
+        "resolution": "editorial_context",
+        "resolutionContextVerseIds": [
+          "12:93",
+          "12:98"
+        ],
+        "resolutionNoteTr": "Özne çoğul zamirdir; 12:93'teki «bütün ailenizi getirin» isteği ve 12:98'deki bağışlanma vaadinin ardından gelen aile fertleridir, ayette isim sayılmaz."
+      },
+      "predicate": {
+        "id": "g2b8_family_enters_yusuf",
+        "labelTr": "Ailenin Yûsuf'un huzuruna girmesi"
+      },
+      "modality": "narrative_report",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "12:93",
+        "12:98"
+      ],
+      "scopeTr": "Ailenin hangi fertleriyle girdiği ayette tek tek sayılmaz; «أبويه» göndergesinin ihtilafı 12:99'un kendi kaydında kalır ve burada tek kimliğe bağlanmaz.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    },
+    {
+      "id": "g2b8-p-004",
+      "verseId": "12:94",
+      "familyIds": [
+        "s012-d-reunion-message"
+      ],
+      "statementTr": "Kervanın yola koyulduğu anlatılır.",
+      "patternAr": "وَلَمَّا فَصَلَتِ ٱلْعِيرُ",
+      "actor": {
+        "id": "s012_caravan",
+        "labelTr": "Kervan",
+        "resolution": "explicit_text"
+      },
+      "predicate": {
+        "id": "g2b8_caravan_departs",
+        "labelTr": "Kervanın yola çıkması"
+      },
+      "modality": "narrative_report",
+      "polarity": "positive",
+      "speaker": {
+        "id": "divine_address",
+        "labelTr": "İlâhî hitap"
+      },
+      "conditions": [],
+      "exceptions": [],
+      "purposes": [],
+      "consequences": [],
+      "contextVerseIds": [
+        "12:93"
+      ],
+      "scopeTr": "Kervanın nereden nereye gittiği ve taşıdığı yük ayette yazılı değildir; kayıt yalnız ayrılışı ve bunun Ya‘kūb'un sözünden önce geldiğini bildirir.",
+      "interpretationNotesTr": [],
+      "sourceUrls": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "g2b8-r-001",
+      "from": "s012-13-wolf",
+      "to": "s012-14-loss",
+      "type": "contrasted_with",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "12:13'te Ya‘kūb, oğullarının habersizliği sırasında Yûsuf'u kurdun yemesinden korktuğunu söyler; 12:14'te kardeşler aynı kurt varsayımını alıp kalabalık bir grup olduklarını öne sürerek koşullu bir öz değerlendirmeye çevirir.",
+      "contributionTr": "İki kayıt birlikte okununca babanın kaygısı ile oğulların o kaygıyı bastırmaya dönük güven beyanı karşı karşıya gelir ve 12:15'teki kararın ardındaki tutum görünür.",
+      "differenceTr": "12:13 babanın kendi duygusunu ve korkusunu anlatır; 12:14 ise oğulların koşullu özgüven cümlesidir ve kurdun yemesi hâlinde kendilerini kaybeden sayacaklarını bildirir.",
+      "scopeTr": "Karşıtlık aynı kurt varsayımına verilen iki farklı tutumla sınırlıdır; 12:14'teki kayıp, gerçekleşmiş bir olayın kabulü değil koşula bağlı bir beyandır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-002",
+      "from": "s012-14-loss",
+      "to": "s012-17-story",
+      "type": "narrative_resolved_by",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "12:14'te kardeşler kurdun Yûsuf'u yemesi varsayımını gündeme getirir; 12:17'de aynı kurt senaryosu babalarına sunulan haberin içeriği olur.",
+      "contributionTr": "İki ayet birlikte okununca 12:14'teki koşullu taahhüdün babaya dönük anlatının taşıyıcı senaryosu olduğu ve bir olay bildirmediği görülür.",
+      "differenceTr": "12:14 koşul cümlesiyle kendi kaybını konuşur ve bir olayın gerçekleştiğini söylemez; 12:17 ise kurdun onu yediğini olmuş bir olay gibi aktarır.",
+      "scopeTr": "Bağ, iki ayette geçen «ذئب» kelimesinin benzerliğine değil senaryonun anlatı içindeki yerine dayanır; kardeşlerin 12:14'te olayı önceden tasarladığı sonucu bu ayetin lafzından çıkmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-003",
+      "from": "s012-16-cry",
+      "to": "s012-18-patience",
+      "type": "contrasted_with",
+      "familyId": "s012-a-revelation-trial",
+      "bridgeTr": "12:16'da kardeşler akşam ağlayarak babalarına gelir; 12:18'de aynı sahnede babaları «güzel sabır» tutumunu dile getirir.",
+      "contributionTr": "İki kayıt yan yana gelince evin içindeki üzüntü gösterisi ile babanın sakin dayanma tutumu arasındaki fark görünür.",
+      "differenceTr": "12:16 oğulların davranışını (akşam vakti, ağlayarak geliş) bildirir; 12:18 ise babanın sözlü tutumunu, «güzel sabır» diyerek kendi tavrını bildirir.",
+      "scopeTr": "Karşıtlık iki tutum arasındadır; ağlamanın samimiyetsizliği hükmü bu bağda verilmez, bağ yalnız iki tutumun karşıtlığını kaydeder.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-004",
+      "from": "s012-16-cry",
+      "to": "nar-12-18-false-blood",
+      "type": "complemented_by",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "12:16'da kardeşlerin akşam ağlayarak babalarına dönüşü, 12:18'de aynı dönüşün gömlekle getirilen sahte kanla birleşmesiyle tamamlanır.",
+      "contributionTr": "İki kayıt birlikte, babaya sunulan kayıp haberinin önce gözyaşı sonra sahte kan deliliyle kurulan iki adımını gösterir.",
+      "differenceTr": "12:16 yalnız geliş anını ve ağlamayı verir, hiçbir delil içermez; 12:18 ise gömleğe konmuş «yalan kan»ı ve bunun anlatıcı tarafından sahte olarak nitelenmesini getirir.",
+      "scopeTr": "Tamamlayıcılık aynı sahnenin iki adımını kapsar; gözyaşının iç durumuna dair hüküm verilmez ve sahte kanın kim tarafından hazırlandığı ayette yazmadığı için atanmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-005",
+      "from": "s012-50-summon",
+      "to": "s012-54-summon",
+      "type": "reformulated_by",
+      "familyId": "s012-b-prison-trust",
+      "bridgeTr": "12:50'de kral «onu bana getirin» der; 12:54'te aynı emir «onu bana getirin, onu kendime özel ayırayım» biçiminde amacı eklenerek yinelenir.",
+      "contributionTr": "İki çağrı birlikte okununca ilk çağrının soruşturma öncesi, ikincisinin ise Yûsuf'un doğruluğu açığa çıktıktan sonra gelen ve göreve hazırlık taşıyan bir çağrı olduğu görülür.",
+      "differenceTr": "12:50 yalnız getirilme emrini verir ve soruşturma süreci başlar; 12:54 ise «أستخلصه لنفسي» kaydıyla kralın Yûsuf'u kendine özel ayırma isteğini taşır.",
+      "scopeTr": "Yinelenen emir aynı kişiye yöneliktir; ilk çağrının hükmü ikinciyle ortadan kalkmaz ve ikisinin arasındaki soruşturma (12:50-51) açık kalır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-006",
+      "from": "s012-54-trust",
+      "to": "s012-51-truth",
+      "type": "supported_by",
+      "familyId": "s012-b-prison-trust",
+      "bridgeTr": "12:54'te kral Yûsuf'a «bugün yanımızda makam sahibi ve güvenilirsin» der; bu beyan 12:51'de Azîz'in eşinin Yûsuf'un doğru söylediğini kabul etmesine dayanır.",
+      "contributionTr": "İki kayıt birlikte okununca kralın güven beyanının soruşturmadaki itirafla desteklendiği ve Yûsuf'un makamının bu doğrulamanın ardından geldiği görülür.",
+      "differenceTr": "12:54 kralın ikram ve güven cümlesidir; 12:51 ise soruşturma sırasında kadının ağzından çıkan itiraf ve doğrulama kaydıdır.",
+      "scopeTr": "Destek ilişkisi güven beyanının dayanağına ilişkindir; 12:51'deki itirafın bütün sonuçları 12:54'e taşınmaz ve makamın ilâhî tesis olduğu 12:56'da ayrıca bildirilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-007",
+      "from": "g2b8-p-001",
+      "to": "s012-51-question",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-b-prison-trust",
+      "bridgeTr": "12:50'de elçinin Yûsuf'a gelişi ve Yûsuf'un onu efendisine geri göndermesi anlatılır; 12:51'de kral kadınlara soruşturma sorusunu sorar.",
+      "contributionTr": "İki kayıt birlikte okununca elçinin gelişinin Yûsuf'un talebini krala ulaştıran adım olduğu ve soruşturmanın bu yolla başladığı görülür.",
+      "differenceTr": "12:50 elçinin gelişini ve Yûsuf'un geri gönderme isteğini bildirir; 12:51 ise kralın kadınlara yönelttiği soruyu ve alınan cevapları içerir.",
+      "scopeTr": "Bağ, elçinin gelişiyle soruşturma sorusu arasındaki anlatı sırasına dayanır; sorunun krala nasıl iletildiğine dair ara ayrıntı metinde yoktur.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-008",
+      "from": "s012-51-truth",
+      "to": "s012-52-purpose",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-b-prison-trust",
+      "bridgeTr": "12:51'de Azîz'in eşi gerçeğin açığa çıktığını söyleyip Yûsuf'u ayartma girişimini kabul eder; 12:52'de söz «gıyapta ona ihanet etmediğimin bilinmesi» amacına bağlanır.",
+      "contributionTr": "İki ayet birlikte okununca itirafın yalnız olayı açıklamakla kalmadığı, aynı söz bütününde gıyapta ihanet etmeme kaydının da yer aldığı görülür.",
+      "differenceTr": "12:51 itiraf ve doğrulama cümlesidir; 12:52 ise bunun hangi bilinme amacına hizmet ettiğini bildirir ve konuşmacısı ihtilaflıdır.",
+      "scopeTr": "Konuşmacının Yûsuf veya Azîz'in eşi olması ihtilafı korunur; bağ iki ayetin anlatı sırasına dayanır ve kimlik sabitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-009",
+      "from": "s012-52-betrayal",
+      "to": "s012-28-plot",
+      "type": "contrasted_with",
+      "familyId": "nar-yusuf-trials",
+      "bridgeTr": "12:28'de ev sahibi kadınların tuzağını «büyük» diye niteler; 12:52'de Allah'ın hainlerin tuzağını hedefe ulaştırmayacağı bildirilir.",
+      "contributionTr": "İki kayıt birlikte okununca insan tuzağının büyüklüğü ile ilâhî yönlendirmenin onu başarısız bırakması yan yana gelir.",
+      "differenceTr": "12:28 bir kıssa kişisinin o andaki kınama sözüdür; 12:52 ise ilâhî bir ilkeyi bildiren cümledir ve konuşmacısı ihtilaflıdır.",
+      "scopeTr": "Bağ «كيد» kelimesinin ortaklığına dayanmaz; 12:28'deki eylem ev içi bir ayartma girişimi, 12:52'deki ilke ise genel bir hainlik hükmüdür ve 12:28'in cezası 12:52'den çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-010",
+      "from": "s012-52-purpose",
+      "to": "s012-53-self",
+      "type": "contrasted_with",
+      "familyId": "s012-b-prison-trust",
+      "bridgeTr": "12:52'de söyleyen gıyapta ihanet etmediğinin bilinmesini amaçlar; 12:53'te nefsini temize çıkarmadığını söyleyerek kendisi hakkında övgü kurmaktan kaçınır.",
+      "contributionTr": "İki cümle birlikte okununca masumiyet beyanının kişisel bir övünmeye dönüşmesini engelleyen sınırın metinde birlikte durduğu görülür.",
+      "differenceTr": "12:52 olay hakkında bilinmesi istenen bir amacı bildirir; 12:53 ise nefsin kötülüğü emrettiğini kabul eden genel bir beyandır.",
+      "scopeTr": "Bağ iki ayetin sıralı söz bütünlüğüne dayanır; söyleyenin kimliği ihtilaflı olduğundan kimin nefsini kastettiği sabitlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-011",
+      "from": "s012-53-self-urge",
+      "to": "s012-33-fear",
+      "type": "illustrated_by",
+      "familyId": "s012-b-prison-trust",
+      "bridgeTr": "12:53'te nefsin kötülüğü emredici olduğu genel olarak bildirilir; 12:33'te Yûsuf «tuzağı benden çevirmezsen onlara meylederim» diyerek bu durumun somut hâlini dile getirir.",
+      "contributionTr": "Genel yargı ile Yûsuf'un koşullu itirafı birlikte okununca nefsin kötülüğü emretmesinin bu kıssadaki somut karşılığı görünür.",
+      "differenceTr": "12:53 nefse dair genel bir yargı ve Rabbin merhameti istisnasını içerir; 12:33 ise belirli bir baskı sahnesindeki dua ve koşullu itiraftır.",
+      "scopeTr": "Örnekleme yalnız nefsin kötülüğe yönelmesiyle sınırlıdır; 12:33'teki sözün gerçekleşmiş bir fiil sayılmadığı ve Yûsuf'un korunduğu 12:24 ile açıktır.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-012",
+      "from": "s012-87-search",
+      "to": "g2b8-p-002",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-c-brothers-return",
+      "bridgeTr": "12:87'de Ya‘kūb oğullarına Yûsuf'u ve kardeşini araştırmalarını söyler; 12:88'de oğullar Yûsuf'un huzuruna girer.",
+      "contributionTr": "İki kayıt birlikte okununca babanın araştırma emrinin oğulların Yûsuf'un huzuruna girişiyle karşılık bulduğu görülür.",
+      "differenceTr": "12:87 babanın emri ve ümit kesmeme öğüdüdür; 12:88 ise oğulların huzura girişini ve ardından gelen sıkıntı beyanını içerir.",
+      "scopeTr": "Bağ, emir ile giriş arasındaki anlatı akışına dayanır; 12:88'de Yûsuf'un hâlâ tanınmadığı ve kimliğin 12:90'da açıldığı gözetilir.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-013",
+      "from": "s012-93-family",
+      "to": "g2b8-p-004",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "12:93'te Yûsuf kardeşlere «bütün ailenizi bana getirin» der; 12:94'te kervan yola çıkar.",
+      "contributionTr": "İki kayıt birlikte okununca ailenin getirilmesi isteğinin kervanın yola çıkışıyla harekete geçtiği görülür.",
+      "differenceTr": "12:93 Yûsuf'un emri ve görme vaadidir; 12:94 ise kervanın ayrılışını ve Ya‘kūb'un koku beyanını içerir.",
+      "scopeTr": "Bağ, emrin kervanın ayrılışıyla ilişkilendirilmesine dayanır; kervanda kimlerin bulunduğu 12:94'te sayılmadığı için özel bir liste çıkarılmaz.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-014",
+      "from": "g2b8-p-004",
+      "to": "g2b8-p-003",
+      "type": "narrative_resolved_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "12:94'te kervan yola çıkar; 12:99'da aile Yûsuf'un huzuruna girer.",
+      "contributionTr": "Ayrılış ile giriş yan yana gelince 12:95-98 arasındaki haberleşme ve hazırlığın yolculukla tamamlandığı görülür.",
+      "differenceTr": "12:94 yalnız kervanın ayrılışını ve Ya‘kūb'un sözünü verir; 12:99 ise Mısır'da Yûsuf'un huzuruna girişi ve kucaklaşmayı anlatır.",
+      "scopeTr": "Bağ anlatı sırasına dayanır; aradaki ayetlerin (12:95-98) ayrıntıları bu iki kayda yüklenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    },
+    {
+      "id": "g2b8-r-015",
+      "from": "s012-107-punishment",
+      "to": "s012-110-punishment",
+      "type": "reformulated_by",
+      "familyId": "s012-d-reunion-message",
+      "bridgeTr": "12:107'de muhataplara, Allah'ın azabından kuşatıcı bir felâketin veya kıyametin ansızın gelmesinden emin olup olmadıkları sorulur; 12:110'da suçlu toplumdan azabın geri çevrilmeyeceği bildirilir.",
+      "contributionTr": "Soru ile kesin bildirim birlikte okununca 12:107'deki uyarının azabın geri çevrilemezliği ilkesine dayandığı görülür.",
+      "differenceTr": "12:107 bir soru kalıbıyla iki ihtimali (kuşatıcı azap, ansızın kıyamet) öne çıkarır; 12:110 ise elçiler kıssasının sonunda azabın geri çevrilmemesini bildiren düz bir cümledir.",
+      "scopeTr": "Bağ yalnız azabın geri çevrilemezliği etrafındadır; 12:107'deki iki ihtimalin hangi topluluğa ne zaman gerçekleşeceği belirlenmez.",
+      "evidenceStatus": "editorial_reasoned",
+      "sourceUrls": [],
+      "sourceSummaryTr": "V6-H tam korpus taraması sonrası Savcı-Hakem editoryal denetimi."
+    }
+  ],
+  "negativePairs": [
+    {
+      "fromVerse": "12:53",
+      "toVerse": "12:98",
+      "reasonTr": "12:53'ün kapanışındaki «غفور رحيم» nitelikleri ile 12:98'in «الغفور الرحيم» kalıbı aynı iki isimden gelir; ancak birincisi nefsin kötülüğü emretmesi bağlamında, ikincisi Ya‘kūb'un oğullarına bağışlanma dileği vaadi bağlamındadır. Kalıp kapanışların yinelenmesi tek başına anlam bağı kurmaz."
+    },
+    {
+      "fromVerse": "12:54",
+      "toVerse": "12:56",
+      "reasonTr": "12:54'teki «مكين» kralın yanındaki makam beyanıdır; 12:56'daki «مكنا» ise Allah'ın Yûsuf'u ülkede tesis etmesidir. Aynı kökten gelen iki kelime farklı özne ve farklı hüküm bildirdiği için kök ortaklığı bağ sayılmadı."
+    },
+    {
+      "fromVerse": "12:107",
+      "toVerse": "12:99",
+      "reasonTr": "12:107'deki «أفأمنوا» ilâhî azaptan emin olma iddiasını sorgulayan bir sorudur; 12:99'daki «آمنين» ise şehre güven içinde girme dileğidir. امن kökünün ortaklığı bu iki farklı söz edimini birbirine bağlamaz."
+    }
+  ]
+}
