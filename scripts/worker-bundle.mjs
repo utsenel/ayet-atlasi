@@ -19,11 +19,13 @@ function namespace(source, imports = {}) {
 }
 
 export async function buildWorker(root, assetPaths) {
-  const mime = {html:'text/html',css:'text/css',mjs:'text/javascript',js:'text/javascript',json:'application/json',jsonld:'application/ld+json',ttl:'text/turtle',webmanifest:'application/manifest+json',svg:'image/svg+xml',txt:'text/plain'};
+  const mime = {html:'text/html',css:'text/css',mjs:'text/javascript',js:'text/javascript',json:'application/json',jsonld:'application/ld+json',ttl:'text/turtle',webmanifest:'application/manifest+json',svg:'image/svg+xml',txt:'text/plain',woff2:'font/woff2'};
   const records = [];
   for (const path of assetPaths) {
-    const body = await readFile(resolve(root,'dist',path),'utf8');
-    records.push({path:'/'+path,gzipBase64:gzipSync(Buffer.from(body),{level:9}).toString('base64'),uncompressedBytes:Buffer.byteLength(body),type:(mime[path.split('.').at(-1)]||'text/plain')+'; charset=utf-8',etag:'W/"'+createHash('sha256').update(body).digest('hex').slice(0,24)+'"'});
+    const extension = path.split('.').at(-1);
+    const body = await readFile(resolve(root,'dist',path));
+    const type = mime[extension] || 'text/plain';
+    records.push({path:'/'+path,gzipBase64:gzipSync(body,{level:9}).toString('base64'),uncompressedBytes:body.length,type:extension==='woff2'?type:type+'; charset=utf-8',etag:'W/"'+createHash('sha256').update(body).digest('hex').slice(0,24)+'"'});
   }
   const ontologySource = await readFile(resolve(root,'domain/ontology.mjs'),'utf8');
   const apiSource = await readFile(resolve(root,'worker/ontology-api.mjs'),'utf8');

@@ -1,6 +1,7 @@
 import {createEngine,normalizeText,tokenize} from './domain/engine.mjs';
 import {createOntologyUI} from './ontology-ui.mjs';
 import {createAtlasUI} from './atlas-ui.mjs';
+import {readAtlasContext, researchHash, researchHref, verseGraphHref} from './graph-ui.mjs';
 import {loadWorkspace,validateWorkspace,persistWorkspace} from './domain/workspace.mjs';
 
 const $=selector=>document.querySelector(selector);
@@ -10,9 +11,10 @@ const safeUrl=value=>{try{const u=new URL(value);return ['http:','https:'].inclu
 const paths={graph:'M5 6h.01M19 6h.01M12 18h.01M6 7l5 9m2 0 5-9M7 6h10M7 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm14 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm-7 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0z',book:'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1m0-14c3-2 6-2 9-1v14c-3-1-6-1-9 1V6',search:'M20 20l-5-5m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0z',note:'M5 3h10l4 4v14H5V3zm10 0v5h4M8 12h8m-8 4h6',chart:'M4 3v17h17M8 15v-4m5 4V7m5 8v-7',source:'M6 3h12v18H6V3zm3 4h6m-6 4h6m-6 4h3',bookmark:'M6 3h12v18l-6-4-6 4V3z',plus:'M12 5v14M5 12h14',minus:'M5 12h14',close:'M6 6l12 12M18 6 6 18',external:'M14 3h7v7m0-7L10 14M10 5H4v15h15v-6',download:'M12 3v12m-4-4 4 4 4-4M4 15v5h16v-5',upload:'M12 16V4m-4 4 4-4 4 4M4 16v4h16v-4',compare:'M5 4v16m14-16v16M2 7h6m8 10h6M5 12l5-5m4 10 5-5',check:'M5 12l4 4L20 5',chevron:'M9 5l7 7-7 7',settings:'M9 3h6l1 3 3 1 2 5-2 5-3 1-1 3H9l-1-3-3-1-2-5 2-5 3-1 1-3zm6 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',expand:'M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5',path:'M5 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm18 14a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM5 5h8a4 4 0 0 1 0 8H9a3 3 0 0 0 0 6h10',info:'M12 11v6m0-10h.01M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z',leaf:'M20 3c-9 0-17 3-17 10 0 5 6 8 11 4 4-3 6-8 6-14zM4 20l11-11',sun:'M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z',shield:'M12 3 3 7v6c0 4 4 7 9 9 5-2 9-5 9-9V7l-9-4zm-4 9 3 3 5-6',trash:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',edit:'M15 4l5 5M4 20l5-1L21 7l-5-5L4 14v6z',offline:'M3 8a16 16 0 0 1 18 0M6 12a10 10 0 0 1 12 0m-9 4a5 5 0 0 1 6 0m-3 4h.01',refresh:'M20 7V2m0 5h-5M4 17v5m0-5h5M20 7a9 9 0 0 0-16 2m0 8a9 9 0 0 0 16-2',quote:'M4 6h6v7H6c0 3 1 4 3 5M14 6h6v7h-4c0 3 1 4 3 5'};
 const icon=(name,cls='')=>`<svg class="icon ${cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[name]||paths.graph}"></path></svg>`;
 const state={view:'atlas',focus:'49:6',selected:'49:6',mode:'verses',candidates:true,perspective:'all',analysisKind:'all',includeAutomatic:false,includeContext:false,activeReadingPath:null,detailTab:'meal',zoom:1,showPath:false,pathTo:'31:13',pathResult:null,query:'',answer:null,answerExpanded:false,readerSurah:1,readerPage:0,analysisSurah:0,comparison:[],bookmarks:[],notes:[],personalRelations:[]};
+let atlasContext = {};
 let ontologyData,ontologyUI,atlasData,tafsirData,meaningData,atlasUI;
 let corpus,relationData,readingPaths={paths:[]},engine,currentGraph,modalOpener=null,toastTimer=null,installPrompt=null;
-const views={atlas:['Keşfet','graph'],ontology:['Ayrıntılı rol analizi','graph'],explore:['Tefsir bağları','book'],reader:['Kur’an','book'],research:['Araştır','search'],analysis:['Analiz','chart'],notebooks:['Çalışmalarım','note'],sources:['Kaynaklar','source']};
+const views={atlas:['Ayet incele','graph'],ontology:['Ayrıntılı rol analizi','graph'],explore:['Tefsir bağları','book'],reader:['Kur’an','book'],research:['Kavram ara','search'],analysis:['Analiz','chart'],notebooks:['Çalışmalarım','note'],sources:['Kaynaklar','source']};
 const fmt=n=>Number(n||0).toLocaleString('tr-TR');
 const verseLabel=id=>{const v=engine?.verse(id);return v?`${engine.surah(v.surah)?.name||v.surah} ${v.ayah}`:id;};
 const trusted=edge=>['source_attributed','reviewed'].includes(edge?.status);
@@ -39,13 +41,78 @@ function saveWorkspace(next){try{const clean=validateWorkspace(next,{isVerse:id=
 function saveStore(key,value){return saveWorkspace({notes:state.notes,bookmarks:state.bookmarks,relations:state.personalRelations,[key]:value});}
 function toast(text){clearTimeout(toastTimer);$('#toast').textContent=text;$('#toast').classList.add('visible');toastTimer=setTimeout(()=>$('#toast').classList.remove('visible'),4200);}
 function rebuildEngine(){engine=createEngine(corpus,{...relationData,relations:[...relationData.relations,...state.personalRelations],sources:[...relationData.sources,{id:'personal-notebook',title:'Kişisel araştırma notları',notes:'Kullanıcının bu cihazda oluşturduğu çalışma ilişkileri.'}]});}
-function route(view,focus){if(!views[view]||(focus&&!engine.verse(focus))){toast('Bu ayet kaydı bulunamadı.');return;}state.view=view;if(focus){state.focus=focus;state.selected=focus;state.detailTab='meal';state.pathResult=null;state.zoom=1;}const params=new URLSearchParams();if(['atlas','ontology','explore'].includes(view)){params.set('ayet',state.focus);if(state.perspective!=='all')params.set('bakis',state.perspective);}if(view==='reader')params.set('sure',state.readerSurah);history.replaceState(null,'',`#${view}${params.size?'?'+params:''}`);if(view==='ontology')ontologyUI?.setFocus(state.focus);if(view==='atlas')atlasUI?.setFocus(state.focus);render();window.scrollTo({top:0,behavior:'instant'});}
-function parseRoute(){const [key,query]=location.hash.slice(1).split('?');if(views[key])state.view=key;const p=new URLSearchParams(query);if(p.get('ayet')&&engine.verse(p.get('ayet')))state.focus=state.selected=p.get('ayet');if(['all','tafsir','analytic'].includes(p.get('bakis'))){state.perspective=p.get('bakis');state.includeAutomatic=state.perspective==='analytic';}if(p.get('sure')&&engine.surah(+p.get('sure')))state.readerSurah=+p.get('sure');}
+function contextFor(id=state.focus) {
+ return {id,layer:atlasContext.layer,language:atlasContext.language,edge:id===atlasContext.id?atlasContext.edge:null};
+}
+function route(view,focus){
+ if(!Object.hasOwn(views,view)||(focus&&!engine.verse(focus))){toast('Bu ayet kaydı bulunamadı.');return;}
+ state.view=view;
+ if(focus){state.focus=focus;state.selected=focus;state.detailTab='meal';state.pathResult=null;state.zoom=1;}
+ const params={};
+ if(['atlas','ontology','explore'].includes(view)&&state.perspective!=='all')params.bakis=state.perspective;
+ if(view==='reader'){
+  params.sure=state.readerSurah;
+  if(state.readerPage)params.sayfa=state.readerPage+1;
+ }
+ const hash=researchHash(contextFor(),view,params);
+ if(hash!==location.hash)history.pushState(null,'',hash);
+ if(view==='ontology')ontologyUI?.setFocus(state.focus);
+ if(view==='atlas')atlasUI?.setFocus(state.focus);
+ render();
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function parseRoute(){
+ const [key,query]=location.hash.slice(1).split('?');
+ state.view=Object.hasOwn(views,key)?key:'atlas';
+ const params=new URLSearchParams(query);
+ atlasContext=readAtlasContext(params);
+ const id=engine.verse(atlasContext.id)?atlasContext.id:'49:6';
+ state.focus=state.selected=id;
+ state.detailTab='meal';
+ state.pathResult=null;
+ const perspective=params.get('bakis');
+ state.perspective=['tafsir','analytic'].includes(perspective)?perspective:'all';
+ state.includeAutomatic=state.perspective==='analytic';
+ if(state.view==='reader'){
+  const verse=engine.verse(id);
+  const explicitSurah=engine.surah(Number(params.get('sure')));
+  const surah=explicitSurah||engine.surah(verse.surah);
+  const page=Number(params.get('sayfa'));
+  state.readerSurah=surah.id;
+  state.readerPage=explicitSurah
+   ? (Number.isInteger(page)?Math.max(0,Math.min(page-1,Math.ceil(surah.verseCount/30)-1)):0)
+   : Math.floor((verse.ayah-1)/30);
+ }
+}
+function openReader(id) {
+ const verse=engine.verse(id);
+ if(!verse)return;
+ state.readerSurah=verse.surah;
+ state.readerPage=Math.floor((verse.ayah-1)/30);
+ route('reader',id);
+ document.getElementById('verse-'+verse.ayah)?.scrollIntoView({block:'start'});
+}
 function arabicHtml(verse){const prefix=verse.arabicBismillahIncluded&&verse.arabicBismillahPrefix;if(prefix&&verse.arabic.startsWith(prefix))return `<p class="arabic bismillah" lang="ar" dir="rtl">${h(prefix)}</p><p class="arabic" lang="ar" dir="rtl">${h(verse.arabic.slice(prefix.length))}</p>`;return `<p class="arabic" lang="ar" dir="rtl">${h(verse.arabic)}</p>`;}
 const selectSurahs=(selected,all=false)=>`${all?'<option value="0">Kur’an’ın tamamı</option>':''}${engine.surahs.map(s=>`<option value="${s.id}" ${s.id===Number(selected)?'selected':''}>${s.id}. ${h(s.name)}</option>`).join('')}`;
-function shell(content){return `<aside class="sidebar"><a class="brand" href="#atlas" data-action="navigate" data-view="atlas"><img src="/icon.svg" alt=""><div><div class="brand-title">Âyet Atlası</div><div class="brand-caption">Kur’an araştırma alanı</div></div></a><nav class="nav" aria-label="Ana gezinme">${['atlas','reader','research','notebooks','sources'].map(key=>[key,views[key]]).map(([key,[label,ico]])=>`<button class="nav-button ${state.view===key?'active':''}" data-action="navigate" data-view="${key}" ${state.view===key?'aria-current="page"':''}>${icon(ico)}${label}</button>`).join('')}</nav><details class="advanced-tools" ${['ontology','explore','analysis'].includes(state.view)?'open':''}><summary>Araştırma araçları</summary>${['ontology','explore','analysis'].map(key=>`<button class="nav-button ${state.view===key?'active':''}" data-action="navigate" data-view="${key}" ${state.view===key?'aria-current="page"':''}>${icon(views[key][1])}${views[key][0]}</button>`).join('')}</details><div class="sidebar-line"></div><p class="sidebar-note">Ayetleri birlikte oku.<br>Bağlantıların kaynağına ulaş.<br>Kendi çalışmanı oluştur.</p><div class="sidebar-footer"><span class="status-pill">${icon('book')} ${fmt(corpus.verses.length)} ayet · Türkçe / Arapça</span><div class="small">Kaynaklar görünür.<br>Çalışmaların sana ait.</div></div></aside><div class="page"><header class="topbar"><div class="crumb"><span>Araştırma alanı</span>${icon('chevron')}<strong>${window.innerWidth<=760?'Âyet Atlası':views[state.view][0]}</strong></div><div class="top-actions"><button class="top-search" data-action="search-modal" aria-label="Ayet veya konu ara">${icon('search')}<span>Ayet, kavram veya sûre ara</span><kbd>⌘ K</kbd></button><button class="icon-button" data-action="settings" aria-label="Uygulama bilgisi ve dışa aktarım">${icon('settings')}</button><div class="avatar" title="Kişisel araştırma alanı">ÂA</div></div></header><main id="main" class="main">${content}</main></div><nav class="bottom-nav" aria-label="Mobil gezinme">${['atlas','reader','research','notebooks','sources'].map(key=>`<button data-action="navigate" data-view="${key}" class="${state.view===key?'active':''}" ${state.view===key?'aria-current="page"':''}>${icon(views[key][1])}<span>${views[key][0]}</span></button>`).join('')}</nav>${state.comparison.length?`<div class="compare-tray"><span><strong>${state.comparison.length}</strong> ayet seçildi</span><button class="button primary small-button" data-action="compare-open">${icon('compare')} Karşılaştır</button><button class="icon-button" data-action="compare-clear" aria-label="Karşılaştırmayı temizle">${icon('close')}</button></div>`:''}`;}
+function researchContext(){
+ const id=engine.verse(state.selected)?state.selected:state.focus;
+ const context=contextFor(id);
+ const edge=context.edge&&context.layer==='meaning'&&meaningData.relations.find(relation=>relation.id===context.edge&&(relation.fromVerseId===id||relation.toVerseId===id));
+ const related=edge&&(edge.fromVerseId===id?edge.toVerseId:edge.fromVerseId);
+ return `<section class="research-context" aria-label="İncelenen ayet">
+  <div>
+   <strong>${h(verseLabel(id))}</strong> <span class="research-reference">${h(id)}</span>
+   ${related?`<span class="research-reference">Bağlantı · ${h(verseLabel(related))}</span>`:''}
+  </div>
+  <div class="research-context-actions">
+   <a class="button" href="${h(verseGraphHref(context))}">Ayet grafına dön</a>
+   <button class="button" data-action="note-new" data-id="${h(id)}">Bu ayete not ekle</button>
+  </div>
+ </section>`;
+}
+function shell(content){return `<aside class="sidebar"><nav class="nav" aria-label="Araştırma araçları">${['atlas','reader','research','notebooks','sources'].map(key=>[key,views[key]]).map(([key,[label,ico]])=>`<button class="nav-button ${state.view===key?'active':''}" data-action="navigate" data-view="${key}" ${state.view===key?'aria-current="page"':''}>${icon(ico)}${label}</button>`).join('')}</nav><details class="advanced-tools" ${['ontology','explore','analysis'].includes(state.view)?'open':''}><summary>Araştırma araçları</summary>${['ontology','explore','analysis'].map(key=>`<button class="nav-button ${state.view===key?'active':''}" data-action="navigate" data-view="${key}" ${state.view===key?'aria-current="page"':''}>${icon(views[key][1])}${views[key][0]}</button>`).join('')}</details></aside><div class="page"><header class="topbar"><div class="crumb"><strong>${views[state.view][0]}</strong></div><div class="top-actions"><button class="top-search" data-action="search-modal" aria-label="Ayet veya konu ara">${icon('search')}<span>Ayet, kavram veya sûre ara</span><kbd>⌘ K</kbd></button><button class="icon-button" data-action="settings" aria-label="Uygulama bilgisi ve dışa aktarım">${icon('settings')}</button></div></header><main id="main" class="main" tabindex="-1">${researchContext()}${content}</main></div><nav class="bottom-nav" aria-label="Mobil gezinme">${['atlas','reader','research','notebooks','sources'].map(key=>`<button data-action="navigate" data-view="${key}" class="${state.view===key?'active':''}" ${state.view===key?'aria-current="page"':''}>${icon(views[key][1])}<span>${views[key][0]}</span></button>`).join('')}</nav>${state.comparison.length?`<div class="compare-tray"><span><strong>${state.comparison.length}</strong> ayet seçildi</span><button class="button primary small-button" data-action="compare-open">${icon('compare')} Karşılaştır</button><button class="icon-button" data-action="compare-clear" aria-label="Karşılaştırmayı temizle">${icon('close')}</button></div>`:''}`;}
 function pageHead(title,subtitle,extra='',eyebrow='KUR’AN ARAŞTIRMA ALANI'){return `<div class="page-head"><div><div class="eyebrow">${eyebrow}</div><h1>${title}</h1><p class="subtitle">${subtitle}</p></div>${extra}</div>`;}
-function render(){if(!engine)return;const renderers={atlas:()=>atlasUI.render(),ontology:()=>ontologyUI.render(),explore:renderExplore,reader:renderReader,research:renderResearch,analysis:renderAnalysis,notebooks:renderNotebooks,sources:renderSources};$('#app').innerHTML=shell(renderers[state.view]());if(state.view==='reader'&&state.readerPage>0)$('#main').focus?.();}
+function render(){if(!engine)return;const renderers={atlas:()=>atlasUI.render(),ontology:()=>ontologyUI.render(),explore:renderExplore,reader:renderReader,research:renderResearch,analysis:renderAnalysis,notebooks:renderNotebooks,sources:renderSources};$('#app').innerHTML=shell(renderers[state.view]());const id=engine.verse(state.selected)?state.selected:state.focus;$('#research-verse-graph').href=verseGraphHref(contextFor(id));$('#research-main-link').href=researchHref(contextFor(id));if(state.view==='reader'&&state.readerPage>0)$('#main').focus?.();}
 function renderExplore(){
  const v=engine.verse(state.focus);currentGraph=engine.neighbors(state.focus,{...graphOptions(),limit:window.innerWidth<=760?6:9});
  const counts={source:currentGraph.edges.filter(trusted).length,analytic:currentGraph.edges.filter(e=>!trusted(e)).length};
@@ -104,7 +171,7 @@ function backupExport(){const value={app:'ayet-atlasi',schemaVersion:1,exportedA
 async function backupImport(){const input=document.createElement('input');input.type='file';input.accept='.json,application/json';input.onchange=async()=>{try{const file=input.files?.[0];if(!file)return;if(file.size>4*1024*1024)throw new Error('Yedek dosyası 4 MB sınırını aşıyor.');const data=JSON.parse(await file.text());if(data.app!=='ayet-atlasi'||data.schemaVersion!==1||!Array.isArray(data.notes)||!Array.isArray(data.bookmarks)||!Array.isArray(data.relations))throw new Error('Geçerli bir Âyet Atlası yedeği değil.');const incoming=validateWorkspace(data,{isVerse:id=>Boolean(engine.verse(id))});const notes=incoming.notes,relations=incoming.relations;const merged={notes:[...new Map([...state.notes,...notes].map(n=>[n.id,n])).values()],bookmarks:[...new Set([...state.bookmarks,...incoming.bookmarks])],relations:[...new Map([...state.personalRelations,...relations].map(e=>[e.id,e])).values()]};if(!saveWorkspace(merged))return;rebuildEngine();closeModal();route('notebooks');toast('Yedek mevcut çalışmalarınla birleştirildi.');}catch(error){toast(error.message||'Yedek okunamadı.');}};input.click();}
 
 document.addEventListener('click',async event=>{const button=event.target.closest('[data-action]');if(!button)return;event.preventDefault();const action=button.dataset.action,id=button.dataset.id;if(action.startsWith('atlas-')){await atlasUI.action(button);return;}if(action.startsWith('onto-')){await ontologyUI.action(button);return;}switch(action){
- case'navigate':route(button.dataset.view);break;
+ case'navigate':if(button.dataset.view==='reader')openReader(engine.verse(state.selected)?state.selected:state.focus);else route(button.dataset.view);break;
  case'focus':route('atlas',id);break;
  case'modal-focus':closeModal();route('atlas',id);break;
  case'modal-sources':closeModal();route('sources');break;
@@ -142,7 +209,7 @@ document.addEventListener('click',async event=>{const button=event.target.closes
  case'note-from-answer':showNote({type:'general',title:state.query,body:state.answer?.summary||'',refs:state.answer?.verses.map(v=>v.id)||[state.focus]});break;
  case'note-from-compare':showNote({type:'comparison',title:state.comparison.map(verseLabel).join(' / '),body:'Karşılaştırılan ayetler: '+state.comparison.join(', '),refs:state.comparison});break;
  case'relation-new':showRelation();break;
- case'reader-open':{const v=engine.verse(id);state.readerSurah=v.surah;state.readerPage=Math.floor((v.ayah-1)/30);route('reader');setTimeout(()=>document.getElementById('verse-'+v.ayah)?.scrollIntoView({block:'start'}),40);break;}
+ case'reader-open':openReader(id);break;
  case'reader-surah':state.readerSurah=+id;state.readerPage=0;route('reader');break;
  case'reader-page':state.readerPage=Math.max(0,state.readerPage+Number(button.dataset.delta));route('reader');break;
  case'export-modal':showExport();break;
@@ -159,6 +226,10 @@ document.addEventListener('change',event=>{if(atlasUI?.change(event)||ontologyUI
 let quickTimer;document.addEventListener('input',event=>{if(event.target.id==='quick-search'){clearTimeout(quickTimer);quickTimer=setTimeout(()=>{const input=$('#quick-search');if(!input)return;const q=input.value.trim();const hits=q?engine.search(q,{limit:7}):[];$('#quick-results').innerHTML=hits.map(v=>`<button data-action="quick-open" data-id="${v.id}"><strong>${h(verseLabel(v.id))} · ${v.id}</strong><p>${h(v.translation.slice(0,180))}${v.translation.length>180?'…':''}</p></button>`).join('')+(q?`<button class="button primary" data-action="quick-all">“${h(q)}” için araştırma aç</button>`:'<p class="small">Sûre adı, ayet numarası veya konu yaz.</p>');},120);}});
 document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();showSearchModal();return;}const modal=$('#modal-root .modal');if(event.key==='Escape'&&modal){closeModal();return;}if(event.key==='Tab'&&modal){const nodes=[...modal.querySelectorAll('button,a[href],input,select,textarea,[tabindex="0"]')].filter(n=>!n.disabled);const first=nodes[0],last=nodes.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}}if(event.key==='Enter'&&event.target.id==='quick-search'){event.preventDefault();runResearch(event.target.value);}if(['Enter',' '].includes(event.key)&&event.target.matches('g.graph-node,.edge-hit,g.onto-node,.atlas-map-node,.atlas-edge-hit')){event.preventDefault();event.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
 document.addEventListener('click',event=>{if(event.target.classList.contains('modal-overlay'))closeModal();});
+document.querySelector('.skip-link').addEventListener('click',event=>{
+ const main=$('#main');if(!main)return;
+ event.preventDefault();main.focus();main.scrollIntoView({block:'start'});
+});
 window.addEventListener('hashchange',()=>{if(engine){parseRoute();if(state.view==='ontology')ontologyUI?.setFocus(state.focus);if(state.view==='atlas')atlasUI?.setFocus(state.focus);render();}});
 window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;});
 

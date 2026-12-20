@@ -34,7 +34,7 @@ function statusText(card) {
 }
 
 function starts(focus) {
-  return `<a class="gx-study-link" href="/sureler.html"><strong>Sûre sûre Kur’an atlası</strong><span>114 sûrenin anlam graflarını ve inceleme ilerlemesini aç</span></a><div class="gx-starts" aria-label="Keşfe başla">${GRAPH_STARTS.map(item=>`<button class="gx-start ${item.id===focus?'active':''}" data-action="atlas-graph-start" data-id="${h(item.id)}" aria-pressed="${item.id===focus}"><strong>${h(item.title)}</strong><span>${h(item.question)}</span></button>`).join('')}</div>`;
+  return `<div class="gx-starts" aria-label="Keşfe başla">${GRAPH_STARTS.map(item=>`<button class="gx-start ${item.id===focus?'active':''}" data-action="atlas-graph-start" data-id="${h(item.id)}" aria-pressed="${item.id===focus}"><strong>${h(item.title)}</strong><span>${h(item.question)}</span></button>`).join('')}</div>`;
 }
 
 function preview(info, selected, options) {

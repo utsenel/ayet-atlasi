@@ -11,8 +11,13 @@ assert.equal(typeof module.default?.fetch,'function');
 const db=createLocalD1({migrationDir:resolve(root,'drizzle')});
 const origin='https://atlas-validation.test';
 try{
-  for(const path of ['/arastirma.html','/surah-network.mjs','/surah-network.css','/verse-reader.mjs','/verse-reader.css','/data/surah-network.json','/sureler.html','/surah-studies.mjs','/surah-studies.css','/data/surah-progress.json','/data/linguistic-links.json','/data/surah-studies/001.json','/data/surah-studies/002.json','/data/surah-studies/114.json','/data/surah-meaning.ttl','/nisa-orneklem.html','/nisa-study.mjs','/nisa-study.css','/data/nisa-study.json','/data/nisa-study.ttl','/','/app.mjs','/ontology-ui.mjs','/ontology.css','/atlas.css','/atlas-ui.mjs','/graph-explorer.mjs','/graph-explorer.css','/domain/atlas.mjs','/domain/meaning.mjs','/domain/ontology.mjs','/data/corpus.json','/data/ontology.json','/sw.js']){
+  for(const path of ['/harita.html','/quran-graph.css','/quran-graph.mjs','/arastirma.html','/research-shell.css','/surah-network.mjs','/surah-network.css','/verse-reader.mjs','/verse-reader.css','/graph-theme.css','/graph-ui.mjs','/data/surah-network.json','/sureler.html','/surah-studies.mjs','/surah-studies.css','/data/surah-progress.json','/data/linguistic-links.json','/data/surah-studies/001.json','/data/surah-studies/002.json','/data/surah-studies/114.json','/data/surah-meaning.ttl','/nisa-orneklem.html','/nisa-study.mjs','/nisa-study.css','/data/nisa-study.json','/data/nisa-study.ttl','/','/app.mjs','/ontology-ui.mjs','/ontology.css','/atlas.css','/atlas-ui.mjs','/graph-explorer.mjs','/graph-explorer.css','/domain/atlas.mjs','/domain/meaning.mjs','/domain/ontology.mjs','/data/corpus.json','/data/ontology.json','/sw.js']){
     const response=await module.default.fetch(new Request(origin+path),{DB:db});assert.equal(response.status,200,path);assert.ok((await response.text()).length>0,path);
+  }
+  for(const path of ['/fonts/sourcesans3-latin.woff2','/fonts/sourcesans3-latin-ext.woff2','/fonts/notonaskharabic-arabic.woff2']){
+    const response=await module.default.fetch(new Request(origin+path),{DB:db});
+    assert.equal(response.headers.get('content-type'),'font/woff2');
+    assert.deepEqual(Buffer.from(await response.arrayBuffer()),await readFile(resolve(root,'app'+path)));
   }
   const compressed=await module.default.fetch(new Request(origin+'/data/semantic-atlas.json',{headers:{'accept-encoding':'gzip'}}),{DB:db});
   assert.equal(compressed.headers.get('content-encoding'),'gzip');
@@ -27,6 +32,12 @@ try{
   const surahResponse=await module.default.fetch(new Request(origin+'/data/surah-progress.json'),{DB:db});
   const surahData=await surahResponse.json();assert.equal(surahData.surahs.length,114);assert.equal(surahData.metadata.counts.verses,6236);
   assert.equal(surahData.metadata.counts.expertReviewedVerses,0);
+  const quranGraph=await(await module.default.fetch(new Request(origin+'/data/quran-graph.json'),{DB:db})).json();
+  assert.equal(quranGraph.surahs.length,114);
+  assert.equal(quranGraph.surahs.reduce((total,surah)=>total+surah.verseCount,0),6236);
+  assert.equal(quranGraph.meaning.length,meaningData.relations.length);
+  assert.equal(quranGraph.analytical.length,surahData.metadata.counts.analyticalRelations);
+  assert.ok([...quranGraph.meaning,...quranGraph.analytical].flat().every(index=>Number.isInteger(index)&&index>=0&&index<6236));
   const networkData=await(await module.default.fetch(new Request(origin+'/data/surah-network.json'),{DB:db})).json();
   assert.equal(networkData.surahs.length,114);assert.equal(networkData.metadata.meaningSnapshotId,meaningData.metadata.snapshotId);
   const sharedCorpus=await(await module.default.fetch(new Request(origin+'/data/corpus.json'),{DB:db})).json();

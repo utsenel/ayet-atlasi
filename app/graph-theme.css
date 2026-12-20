@@ -1,0 +1,282 @@
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(./fonts/notonaskharabic-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(./fonts/sourcesans3-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(./fonts/sourcesans3-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+body:is(.atlas-graph, .atlas-research) {
+  --bg: #f7f3e8;
+  --paper: #fffdf7;
+  --ink: #18243a;
+  --muted: #505b72;
+  --indigo: #3448a3;
+  --copper: #9a4e22;
+  --indigo-tint: #eef0fa;
+  --copper-tint: #f8ede3;
+  --line: #d8d2c3;
+  --line-strong: #9b9689;
+  --grid: #d7d1c3;
+  --map: #f3efe4;
+  --green: var(--indigo);
+  --blue: var(--copper);
+  --light: var(--indigo-tint);
+  --edge: var(--indigo);
+  --edge-tint: var(--indigo-tint);
+  min-width: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.atlas-graph :is(.surah-graph, .graph-panel, .pair-detail, .detail) {
+  --edge: var(--indigo);
+  --edge-tint: var(--indigo-tint);
+}
+.atlas-graph :is(.surah-graph, .graph-panel, .pair-detail, .detail).analytical {
+  --edge: var(--copper);
+  --edge-tint: var(--copper-tint);
+}
+.atlas-graph .analytical :is(.surah-line, .edge-line) { stroke-dasharray: 2.1 1.5; }
+.atlas-shell-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  padding: 10px max(18px, calc((100vw - 1248px) / 2));
+  min-height: 64px;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.atlas-shell-header .brand {
+  font: 650 20px/1 "Source Sans 3", system-ui, sans-serif;
+  min-height: 44px;
+  gap: 8px;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.atlas-shell-header .brand span { font: inherit; }
+.atlas-shell-header .brand .brand-mark {
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: var(--paper);
+}
+.atlas-shell-header nav { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.atlas-shell-header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 15px;
+}
+.atlas-shell-header nav a[aria-current] {
+  color: var(--indigo);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.atlas-graph h1 {
+  font: 650 clamp(30px, 5vw, 60px)/1.02 "Source Sans 3", system-ui, sans-serif;
+  letter-spacing: -.025em;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+.atlas-graph h2 { letter-spacing: -.018em; line-height: 1.15; }
+.atlas-graph :is(h1,h2,h3,.graph-center strong,.graph-node strong,.endpoint-head strong) { font-family: inherit; }
+.atlas-graph :is(button, .button, input, select) {
+  min-height: 44px;
+  border-radius: 8px;
+}
+.atlas-graph :is(button, .button) {
+  border-color: var(--line-strong);
+  background: var(--paper);
+  color: var(--ink);
+}
+.atlas-graph :is(button, .button):hover:not(:disabled) {
+  border-color: var(--edge);
+  background-color: var(--edge-tint);
+}
+.atlas-graph :is(button.primary, .primary-link) {
+  background: var(--indigo);
+  color: #fff;
+  border-color: var(--indigo);
+}
+.atlas-graph :is(button.primary, .primary-link):hover:not(:disabled) { background: #26367e; color: #fff; }
+.atlas-graph :is(input,select) {
+  min-width: 0;
+  border: 1px solid var(--line-strong);
+  padding: 6px 10px;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 16px;
+}
+.atlas-graph input::placeholder { color: var(--muted); }
+.atlas-graph input[aria-invalid="true"] { border-color: var(--copper); }
+.atlas-graph [type="checkbox"] { accent-color: var(--indigo); min-height: auto; }
+.atlas-graph :focus-visible {
+  outline: 3px solid var(--indigo);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 2px var(--paper);
+}
+.atlas-graph :is(.network-tabs, .mode-tabs) {
+  height: auto;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.atlas-graph :is(.network-tabs, .mode-tabs) button[aria-pressed="true"] {
+  border-color: var(--indigo);
+  background: var(--indigo-tint);
+  color: var(--indigo);
+}
+.atlas-graph :is(.network-tabs, .mode-tabs) button[data-id="analytical"][aria-pressed="true"] {
+  border-color: var(--copper);
+  background: var(--copper-tint);
+  color: var(--copper);
+}
+.atlas-graph :is(.graph-panel, .detail, .relation-table, .context-panel, .catalog-panel, .source-checks, .scope-review-panel, .guardrails) {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: none;
+}
+.atlas-graph #study-main {
+  max-width: 1344px;
+  padding: clamp(20px, 4vw, 48px) clamp(14px, 3.5vw, 48px) 40px;
+}
+.atlas-graph .study-heading { margin-bottom: 16px; }
+.atlas-graph .study-heading p { font-size: 19px; }
+.atlas-graph .study-workspace { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+.atlas-graph .graph-panel .network {
+  background: radial-gradient(circle, var(--grid) 1px, transparent 1.1px) 0 0 / 20px 20px, var(--map);
+  color: var(--ink);
+}
+.atlas-graph .graph-panel .edge-line { stroke: var(--edge); }
+.atlas-graph .graph-lines { color: var(--edge); }
+.atlas-graph .graph-panel button.graph-center,
+.atlas-graph .graph-panel button.graph-center:hover {
+  color: #fff;
+  background: var(--edge);
+  border-color: var(--edge);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.atlas-graph .graph-center :is(em,small) { color: #fff; }
+.atlas-graph .graph-node {
+  border-color: var(--line-strong);
+  background: var(--paper);
+  box-shadow: none;
+}
+.atlas-graph .graph-panel .graph-node.selected,
+.atlas-graph .list-edge[aria-pressed="true"],
+.atlas-graph .sibling-list button[aria-pressed="true"],
+.atlas-graph .mini-surah.selected {
+  border: 2px solid var(--edge);
+  background: var(--edge-tint);
+  color: var(--ink);
+}
+.atlas-graph :is(.graph-node span, .graph-node small, .detail-pair, .scope, .verse-journey, .attribution, .record-id, .small-ref) {
+  color: var(--muted);
+}
+.atlas-graph :is(.endpoint, .why, .difference, .relation-label, .role-note) {
+  background: var(--edge-tint);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.atlas-graph :is(.detail-kicker, .bridge-type) { color: var(--edge); }
+.atlas-graph .detail-kicker { letter-spacing: .045em; }
+.atlas-graph .endpoint-head { flex-wrap: wrap; }
+.atlas-graph .endpoint-read { margin-inline-start: auto; }
+.atlas-graph :is(.arabic, .reader-arabic) { font-family: "Noto Naskh Arabic", "Amiri", serif; }
+.atlas-graph .pagination { display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 6px; margin-block: 8px; }
+.atlas-graph .study-load-error { padding: 12px 16px; border: 1px solid var(--copper); border-radius: 8px; margin-bottom: 12px; }
+.atlas-graph .study-load-error p { margin-bottom: 6px; }
+.atlas-graph :is(.surah-grid, .mini-surah-grid) > * { content-visibility: auto; contain-intrinsic-size: auto 96px; }
+.atlas-graph ::selection { color: #fff; background: var(--indigo); }
+
+@media (max-width: 760px) {
+  .atlas-graph .study-workspace { grid-template-columns: minmax(0, 1fr); }
+  .atlas-graph .graph-panel .network { min-height: 340px; }
+  .atlas-graph .graph-node > span { display: none; }
+  .atlas-graph .graph-node strong { font-size: 15px; line-height: 1.1; }
+  .atlas-graph .graph-node small { font-size: 12px; }
+}
+@media (max-width: 440px) {
+  .atlas-graph .surah-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .atlas-graph .mode-toolbar { flex-wrap: wrap; gap: 6px; }
+  .atlas-shell-header { padding: 4px 14px; gap: 0 8px; }
+  .atlas-shell-header nav { gap: 0 9px; }
+  .atlas-shell-header nav a { font-size: 14px; }
+  .atlas-shell-header .brand { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-graph *, .atlas-graph *::before, .atlas-graph *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+
+.study-reading {
+  padding: 14px clamp(14px, 3vw, 24px);
+  margin-block: 8px 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.study-reading-head, .study-reading-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.study-reading-actions { justify-content: flex-start; }
+.study-reading-head h2 { margin: 0; }
+.study-reading-text {
+  max-width: 75ch;
+  max-height: min(34vh, 15rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+.study-reading small { display: block; color: var(--muted); margin-bottom: 8px; }
+.study-research-notes { padding: 16px; margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.study-research-notes label { display: grid; gap: 4px; margin-bottom: 8px; }
+.study-research-notes textarea { width: 100%; padding: 8px; font: inherit; color: inherit; background: var(--paper); border: 1px solid var(--line-strong); border-radius: 8px; }
+.study-research-notes li { white-space: pre-wrap; }
+.study-research-notes button { margin-bottom: 8px; }
+.study-research-secondary { margin-top: 14px; }
+@media (max-width: 465px) {
+  .atlas-shell-header nav { justify-content: flex-start; }
+}

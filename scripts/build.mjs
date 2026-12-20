@@ -26,6 +26,18 @@ const corpus=JSON.parse(await readFile(resolve(root,'data/corpus.json'),'utf8'))
 const relations=JSON.parse(await readFile(resolve(root,'data/relations.json'),'utf8'));
 const ontology=JSON.parse(await readFile(resolve(root,'data/ontology.json'),'utf8'));
 if(corpus.verses.length!==6236||corpus.surahs.length!==114) throw new Error('Kur’an kapsamı doğrulanamadı');
+const verseIndices=new Map(corpus.verses.map((verse,index)=>[verse.id,index]));
+const graphEdges=rows=>rows.map(({fromVerseId,toVerseId})=>{
+ const from=verseIndices.get(fromVerseId),to=verseIndices.get(toVerseId);
+ if(from===undefined||to===undefined)throw new Error('Kur’an grafında ayet başvurusu bulunamadı.');
+ return [from,to];
+});
+await writeFile(resolve(root,'dist/data/quran-graph.json'),JSON.stringify({
+ surahs:corpus.surahs.map(({id,name,verseCount})=>({id,name,verseCount})),
+ meaning:graphEdges(meaning.relations),
+ analytical:graphEdges(surahStudies.analytical)
+}));
+
 const manifest=JSON.parse(await readFile(resolve(root,'.openai/hosting.json'),'utf8'));
 if(!manifest.project_id||manifest.static||manifest.d1!=='DB') throw new Error('Worker / D1 hosting manifest invalid');
 await writeFile(resolve(root,'dist/build-info.json'),JSON.stringify({version:'0.7.0',builtAt:new Date().toISOString(),verses:corpus.verses.length,relations:relations.relations.length,hadiths:relations.hadiths.length,ontologySnapshotId:ontology.metadata.snapshotId,semanticClaims:ontology.claims.length,semanticRelations:ontology.relations.length,atlasSnapshotId:atlas.metadata.snapshotId,atlasCounts:atlas.metadata.counts,meaningSnapshotId:meaning.metadata.snapshotId,meaningCounts:meaning.metadata.counts,surahProgress:surahStudies.manifest.metadata.counts}));
