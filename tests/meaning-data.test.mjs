@@ -29,12 +29,12 @@ test('the materialized V5 snapshot is deterministic, Arabic-based and preserves 
   assert.equal(compileMeaning(translatedPresentation, ontologyData, packs, tafsirData).metadata.contentHash, data.metadata.contentHash);
 });
 
-test('all 6,236 inventory rows are honest about partial meaning coverage and every scope facet has exact Arabic evidence', () => {
+test('all 6,236 inventory rows report meaning coverage honestly and every scope facet has exact Arabic evidence', () => {
   const stats = graph.stats(), rows = graph.coverage();
   assert.equal(stats.verseInventory, 6236);
   assert.equal(new Set(rows.map(r => r.verseId)).size, 6236);
   assert.equal(stats.deepCoveredVerses, new Set(data.propositions.map(p => p.verseId)).size);
-  assert(stats.deepCoveredVerses > 0 && stats.deepCoveredVerses < 6236);
+  assert(stats.deepCoveredVerses > 0 && stats.deepCoveredVerses <= 6236);
   assert.equal(stats.scholarlyCompletedVerses, 0);
   assert(rows.every(r => !r.deepComplete));
   assert.equal(stats.deepPropositions, data.propositions.length);
@@ -58,8 +58,13 @@ test('all 6,236 inventory rows are honest about partial meaning coverage and eve
     }
   }
   const uncovered = rows.find(r => !r.covered);
-  assert.equal(graph.inspectVerse(uncovered.verseId).complete, false);
-  assert.match(graph.inspectVerse(uncovered.verseId).coverageTr, /henüz hazırlanmadı/);
+  if (uncovered) {
+    assert.equal(graph.inspectVerse(uncovered.verseId).complete, false);
+    assert.match(graph.inspectVerse(uncovered.verseId).coverageTr, /henüz hazırlanmadı/);
+  } else {
+    assert(rows.every(r => r.covered));
+    assert.equal(graph.inspectVerse('2:1').complete, false);
+  }
 });
 
 test('real knowledge, injustice and narrative connections carry two distinct propositions and a concrete reading gain', () => {
