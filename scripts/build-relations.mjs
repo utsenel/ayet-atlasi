@@ -13,9 +13,12 @@ for(const edge of relations){
  if(['source_attributed','reviewed'].includes(edge.status)&&(!edge.evidence?.sourceId||!edge.evidence?.url))throw new Error(`Kaynak dayanağı eksik: ${edge.id}`);
  ids.add(edge.id);
 }
+const routeIds=new Set();
 for(const guide of guides.paths){
+ if(routeIds.has(guide.id)||!guide.steps.some(step=>step.verseId===guide.focus))throw new Error(`Rota kimliği veya odak ayeti geçersiz: ${guide.id}`);
  if(guide.status!=='editorial_reading_guide')throw new Error(`Rota statüsü geçersiz: ${guide.id}`);
  for(const step of guide.steps)if(!verses.has(step.verseId)||!step.why)throw new Error(`Rota adımı geçersiz: ${guide.id}`);
+ routeIds.add(guide.id);
 }
 const sources=[...new Map([...base.sources,...diyanet.sources,...analytic.sources].map(s=>[s.id,s])).values()];
 const sourceRelations=relations.filter(e=>['source_attributed','reviewed'].includes(e.status)).length;

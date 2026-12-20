@@ -3,7 +3,7 @@ import {resolve,relative} from 'node:path';
 import {createHash} from 'node:crypto';
 import {deflateSync} from 'node:zlib';
 
-const shell=['index.html','harita.html','hikayeler.html','stories.mjs','quran-graph.mjs','quran-graph.css','sureler.html','nisa-orneklem.html','surah-network.mjs','surah-network.css','surah-studies.mjs','surah-studies.css','verse-reader.mjs','verse-reader.css','graph-theme.css','graph-ui.mjs','nisa-study.mjs','nisa-study.css','icon.svg'];
+const shell=['index.html','harita.html','hikayeler.html','stories.mjs','yontem.html','method.mjs','quran-graph.mjs','quran-graph.css','sureler.html','nisa-orneklem.html','surah-network.mjs','surah-network.css','surah-studies.mjs','surah-studies.css','verse-reader.mjs','verse-reader.css','graph-theme.css','graph-ui.mjs','nisa-study.mjs','nisa-study.css','icon.svg'];
 const fonts=['sourcesans3-latin.woff2','sourcesans3-latin-ext.woff2','notonaskharabic-arabic.woff2','sourcesans3-OFL.txt','notonaskharabic-OFL.txt'];
 const data=['corpus.json','relations.json','tafsir-insights-v4.json','research-paths-v2.json','quran-graph.json','meaning-graph.json','surah-network.json','surah-progress.json','surah-meaning.ttl','linguistic-links.json','nisa-study.json','nisa-study.ttl','NOTICE.txt','NOTICE-v4.txt'];
 const names=['arastirma.html','manifest.webmanifest','sw.js',...shell];
@@ -43,7 +43,7 @@ export async function buildPages(root){
  for(const s of [192,512])await writeFile(resolve(out,'icon-'+s+'.png'),png(s));
  const about='<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Âyet Atlası · Kaynaklar</title><link rel="stylesheet" href="'+base+'nisa-study.css"><main style="max-width:740px;margin:2rem auto;padding:1rem"><a href="'+base+'">← Sûre haritası</a><h1>Kaynaklar ve yayın kapsamı</h1><p>Bu GitHub Pages sürümü araştırma ve okuma önizlemesidir. Ayet notları bu tarayıcıda saklanır. Hesap ve sunucuda eşitleme özellikleri bağlı değildir. İlişkiler editoryal çalışma kayıtlarıdır.</p><p>Arapça: <a href="https://tanzil.net/">Tanzil Uthmani 1.1</a>, özgün metin değiştirilmez. Türkçe meal: Ali Özek ve heyet, <a href="https://quranenc.com/en/browse/turkish_shahin/">QuranEnc</a>. Kur’an Yolu tefsir bağlantıları ilgili kayıtlarda gösterilir.</p><p><a href="'+base+'data/NOTICE.txt">Metin ve meal telif bildirimi</a> · <a href="'+base+'data/NOTICE-v4.txt">Araştırma anotasyonları ve lisansları</a> · <a href="https://github.com/utsenel/ayet-atlasi">Kaynak depo</a></p><p>GitHub barındırması ve açılan harici kaynaklar kendi gizlilik koşullarına tabidir. Dağıtım koşulları ve bağımsız ilmî inceleme, nihai mağaza yayını öncesi ayrıca denetlenecektir.</p><a href="'+base+'sureler.html">Ayet grafını aç</a></main></html>';
  await writeFile(resolve(out,'arastirma.html'),about);
- for(const f of ['index.html','harita.html','sureler.html','hikayeler.html','nisa-orneklem.html']){
+ for(const f of ['index.html','harita.html','sureler.html','hikayeler.html','yontem.html','nisa-orneklem.html']){
  let s=await readFile(resolve(out,f),'utf8');
  if(!s.includes('rel="manifest"'))s=s.replace('</head>','<link rel="manifest" href="'+base+'manifest.webmanifest"></head>');
  s=s.replace('</body>','<footer style="padding:1rem;text-align:center"><a href="'+base+'arastirma.html">Kaynaklar, lisanslar ve önizleme kapsamı</a> · <a href="'+base+'data/NOTICE.txt">Tanzil / QuranEnc</a></footer><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("'+base+'sw.js").catch(()=>{});</script></body>');

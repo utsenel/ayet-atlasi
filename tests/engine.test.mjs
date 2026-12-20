@@ -51,6 +51,20 @@ test('direct references and surah names resolve with ranges and invalid referenc
   assert.equal(e.search('Fatiha').length, 3);
 });
 
+test('topic search distinguishes clothing from a metaphorical covering', () => {
+  const e = createEngine({ verses: [
+    { id: '6:25', surah: 6, ayah: 25, translation: 'Kalplerinin üzerine örtüler koyduk.' },
+    { id: '33:59', surah: 33, ayah: 59, translation: 'Dış örtülerini üstlerine almalarını söyle.' },
+    { id: '24:31', surah: 24, ayah: 31, translation: 'Başörtülerini yakalarının üzerine örtsünler.' },
+  ] });
+  for (const query of ['Örtünme', 'tesettür', 'Baş örtüsü', 'Kur’an’da örtünme var mı?', 'Kadınların örtünmesi ile ilgili ayetler']) {
+    assert.deepEqual(e.search(query).map(v => v.id), ['24:31', '33:59']);
+    assert.match(e.search(query)[0].topicReason, /Başörtüsü/);
+  }
+  assert.equal(e.search('kalbin örtüsü')[0].id, '6:25');
+  assert.equal(e.search('24:31')[0].matchType, 'reference');
+});
+
 test('unknown questions and stopword-only questions do not invent source evidence', () => {
   const e = createEngine(corpus, graph);
   for (const input of ['', null, 'kuantumsal roketmotoru', 'kuran ayetleri hakkında anlat']) {

@@ -65,7 +65,7 @@ function graph(){
 function catalog(){
  const q=norm(state.query);
  return manifest.surahs.filter(s=>!q||norm(s.name).includes(q)||String(s.id)===q||norm(s.transliteration).includes(q)).map(s=>{
-  const c=s.counts;return '<button class="mini-surah '+(state.surah===s.id?'selected':'')+'" data-network-action="surah" data-id="'+s.id+'"><span>'+s.id+'</span><strong>'+h(s.name)+'</strong><small>'+c.editorialVerses+'/'+s.verseCount+' ayet incelendi</small></button>';
+  return '<button class="mini-surah '+(state.surah===s.id?'selected':'')+'" data-network-action="surah" data-id="'+s.id+'"><span>'+s.id+'</span><strong>'+h(s.name)+'</strong></button>';
  }).join('')||'<p>Bu adla sûre bulunamadı.</p>';
 }
 function list() {
@@ -80,7 +80,7 @@ function list() {
 }
 function render(push=false){
  const restoreFocus=rememberFocus(main), catalogOpen=main.querySelector('#all-surahs')?.open;
- const s=bySurah.get(state.surah),c=manifest.metadata.counts,p=activePair();state.pair=p?.id||null;
+ const s=bySurah.get(state.surah),p=activePair();state.pair=p?.id||null;
  setAtlasSelection(context(reading?.id||s.defaultVerseId,reading?.relation));
  writeSelection('#sure='+state.surah+'&katman='+state.layer+(state.pair?'&bag='+encodeURIComponent(state.pair):''),state.trail,push);
  main.innerHTML=
@@ -89,10 +89,10 @@ function render(push=false){
  '<p class="network-caption">'+(state.layer==='meaning'?'Açıklama, şart, gerekçe ve kapsam ilişkileri.':'Şart, istisna, söyleyen ve ifade yapılarının editoryal karşılaştırması.')+' Çizgiler kayıtlı ayet ilişkilerinden oluşur.</p>'+
  '<div class="network-view-bar"><h2>Sûre bağlantıları</h2><button class="view-toggle" data-network-action="view">'+(state.view==='graph'?'Liste görünümü':'Graf görünümü')+'</button></div>'+
  '<div class="network-workspace"><div class="study-visual">'+(state.view==='graph'?graph():list())+networkReading()+'</div>'+pairDetail()+'</div>'+
- '<section class="reading-shortcuts"><div><h2>'+h(s.name)+' içinde dolaş</h2><p>'+fmt(s.counts.editorialVerses)+' / '+fmt(s.verseCount)+' ayette ilk inceleme'+(s.counts.partialVerses?' · '+s.counts.partialVerses+' açık kapsam notu':'')+'</p></div><a class="button primary-link" href="'+h(url(s.defaultVerseId))+'">Ayet bağlantılarını aç</a><button data-network-action="read" data-verse="'+s.id+':1">İlk ayetten okumaya başla</button></section>'+
- '<details class="all-surahs" id="all-surahs"><summary>114 sûreyi ve inceleme ilerlemesini gör</summary><p>'+fmt(c.editorialVerses)+' / 6.236 ayette ilk editoryal inceleme · '+fmt(c.partialVerses)+' kapsam notu açık. Arapça metin ve dil analizi bütün Kur’an’ı kapsar; anlam incelemesi sûre sırasıyla genişliyor.</p><label>Sûre ara<input id="catalog-query" type="search" placeholder="Sûre adı veya numarası" value="'+h(state.query)+'"></label><div class="mini-surah-grid" id="mini-surah-grid">'+catalog()+'</div></details>'+
- '<footer class="network-footer"><div><strong>Her bağlantı incelenebilir.</strong><p>Türkçe sunum, özgün Arapça dayanak, açık kaynak ve yorum sınırları. Editoryal ilişkiler bağımsız uzman onayı taşımaz.</p></div><a href="'+h(researchHref(context(s.defaultVerseId)))+'">Ayet araştırması</a><a href="/data/surah-network.json" download>Sûre grafını JSON indir</a></footer>';
- main.querySelector('#all-surahs').open=Boolean(catalogOpen);
+ '<section class="reading-shortcuts"><div><h2>'+h(s.name)+' içinde dolaş</h2></div><a class="button primary-link" href="'+h(url(s.defaultVerseId))+'">Ayet bağlantılarını aç</a><button data-network-action="read" data-verse="'+s.id+':1">İlk ayetten okumaya başla</button></section>'+
+ '<details class="all-surahs" id="all-surahs" open><summary>Sûre dizini</summary><label>Sûre ara<input id="catalog-query" type="search" placeholder="Sûre adı veya numarası" value="'+h(state.query)+'"></label><div class="mini-surah-grid" id="mini-surah-grid" role="region" aria-label="Sûre listesi" tabindex="0">'+catalog()+'</div></details>'+
+ '<footer class="network-footer"><div><strong>Her bağlantı incelenebilir.</strong><p>Türkçe sunum, özgün Arapça dayanak, açık kaynak ve yorum sınırları. Editoryal ilişkiler bağımsız uzman onayı taşımaz.</p></div><a href="'+h(researchHref(context(s.defaultVerseId)))+'">Ayet araştırması</a><a href="/yontem.html">Yöntem</a><a href="/data/surah-network.json" download>Sûre grafını JSON indir</a></footer>';
+ if(catalogOpen!==undefined)main.querySelector('#all-surahs').open=catalogOpen;
  restoreFocus();
 }
 function networkReading(){
@@ -189,7 +189,7 @@ window.addEventListener('hashchange',()=>{if(network&&bySurah)restoreSelection()
 async function loadNetwork() {
  main.setAttribute('aria-busy','true');
  try {
-  [network,manifest]=await Promise.all([fetchData('/data/surah-network.json','Harita verisi yüklenemedi.'),fetchData('/data/surah-progress.json','Sûre ilerlemesi yüklenemedi.')]);
+  [network,manifest]=await Promise.all([fetchData('/data/surah-network.json','Harita verisi yüklenemedi.'),fetchData('/data/surah-progress.json','Sûre dizini yüklenemedi.')]);
   if(network.metadata.meaningSnapshotId!==manifest.metadata.meaningSnapshotId)throw Error('Harita sürümleri eşleşmiyor.');
   bySurah=new Map(manifest.surahs.map(s=>[s.id,s]));
   byRelation=new Map(network.relations.map(r=>[r.id,r]));

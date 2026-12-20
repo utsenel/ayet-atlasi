@@ -35,7 +35,13 @@ function render({moveFocus=false}={}) {
       <p id="story-note" class="story-intro"></p>
     </section>`;
   const picker=document.querySelector('#story-path');
-  picker.replaceChildren(...paths.map(route=>new Option(route.title,route.id,false,route.id===path.id)));
+  const groups=[['Kıssalar',paths.filter(route=>route.kind==='narrative')],['Tematik okumalar',paths.filter(route=>route.kind!=='narrative')]];
+  picker.replaceChildren(...groups.filter(([,routes])=>routes.length).map(([label,routes])=>{
+    const group=document.createElement('optgroup');
+    group.label=label;
+    group.append(...routes.map(route=>new Option(route.title,route.id,false,route.id===path.id)));
+    return group;
+  }));
   picker.addEventListener('change',()=>{location.hash=stepHash(picker.value,1);});
   document.querySelector('#story-title').textContent=path.title;
   document.querySelector('#story-question').textContent=path.question;

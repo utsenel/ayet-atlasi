@@ -25,6 +25,65 @@ const SEARCH_EXPANSIONS = {
   bilgi: ['bilgi', 'ilim', 'bilmek'],
   tevhit: ['tevhid', 'tevhit', 'birligi'],
 };
+const SEARCH_TOPICS = [
+  {
+    title: 'Örtünme ve tesettür',
+    terms: ['örtünme', 'örtünmek', 'örtünmesi', 'tesettür', 'başörtüsü', 'baş örtüsü', 'başını örtmek', 'kadınların örtünmesi', 'örtünme ve tesettür', 'dış örtü', 'cilbab', 'cilbâb'],
+    passages: [
+      ['24:31', 'Başörtüsünün yaka üzerine örtülmesi ve ziynetin gösterilmesi aynı ayette ele alınır.'],
+      ['33:59', 'Dış örtü ifadesi ve tanınma, incitilmeme bağlamı.'],
+      ['24:60', 'Evlenme ümidi kalmamış yaşlı kadınların üstlüklerine ilişkin ifade ve şartı.'],
+      ['24:30', 'Önceki ayette erkeklerin bakış ve iffetine ilişkin yakın bağlam.'],
+    ],
+  },
+  {
+    title: 'Kalbin örtülmesi',
+    terms: ['kalbin örtüsü', 'kalplerin örtüsü', 'kalbin örtülmesi', 'kalbe perde', 'kalplerin mühürlenmesi', 'kalp mührü'],
+    passages: [
+      ['6:25', 'Anlamayı engelleyen kalp örtüsü ve işitme ifadesi.'],
+      ['17:46', 'Kur’an okunurken kalplerin üzerindeki örtü ve kulaklardaki ağırlık.'],
+      ['41:5', 'Muhatapların kalplerini örtülü diye nitelemesi.'],
+      ['2:7', 'Kalp ve işitme için mühür, gözler için perde ifadesi.'],
+    ],
+  },
+  {
+    title: 'Abdest ve teyemmüm',
+    terms: ['abdest', 'namaz abdesti', 'boy abdesti', 'gusül', 'gusul', 'teyemmüm', 'abdest ve teyemmüm'],
+    passages: [
+      ['5:6', 'Namaza hazırlık, yıkanma ve su bulunamadığında teyemmüm.'],
+      ['4:43', 'Namaza yaklaşma ve su bulunamadığında teyemmümün bağlamı.'],
+    ],
+  },
+  {
+    title: 'Oruç',
+    terms: ['oruç', 'oruç tutmak', 'ramazan orucu', 'oruç ayetleri', 'imsak oruç'],
+    passages: [
+      ['2:183', 'Oruç yükümlülüğü ve ayette belirtilen amacı.'],
+      ['2:184', 'Sayılı günler, hastalık, yolculuk ve fidye bağlamı.'],
+      ['2:185', 'Ramazan ayı ve kolaylık vurgusu.'],
+      ['2:187', 'Oruç gecesi ve günün başlangıç ve bitiş sınırları.'],
+    ],
+  },
+  {
+    title: 'Faiz ve borç',
+    terms: ['faiz', 'ribâ', 'faiz yasağı', 'faiz ve borç', 'faiz haram'],
+    passages: [
+      ['2:275', 'Alışveriş ile faiz arasında ayette kurulan ayrım.'],
+      ['2:278', 'Faizden geri kalanın terk edilmesi çağrısı.'],
+      ['2:279', 'Ana para ve haksızlık etmeme ifadesi.'],
+      ['2:280', 'Darlık içindeki borçluya süre tanınması.'],
+      ['3:130', 'Kat kat artırılmış faiz ifadesinin geçtiği ayet.'],
+    ],
+  },
+  {
+    title: 'İstişare ve danışma',
+    terms: ['istişare', 'müşavere', 'danışma', 'istişare ve danışma'],
+    passages: [
+      ['42:38', 'Ortak işlerin danışma ile yürütülmesi.'],
+      ['3:159', 'Danışmanın karar ve Allah’a güvenme ile birlikte anılması.'],
+    ],
+  },
+];
 
 function asText(value) { return typeof value === 'string' ? value : value == null ? '' : String(value); }
 const unique = values => [...new Set(values)];
@@ -56,6 +115,9 @@ export function tokenize(value, { graph = false, keepStopWords = false } = {}) {
   const stops = graph ? GRAPH_STOP : SEARCH_STOP;
   return unique(words.filter(word => word.length >= 2 && (keepStopWords || !stops.has(word))).map(stem).filter(word => keepStopWords || !graph || (!stops.has(word) && !ANALYTIC_STOP.has(word))));
 }
+
+const topicsByQuery = new Map(SEARCH_TOPICS.flatMap(topic => topic.terms.map(term => [tokenize(term).join(' '), topic])));
+const topicQueryFillers = new Set(['kuranda','konusu','var','seyler','delili','delil']);
 
 function cleanEvidence(value = {}, fallback = {}) {
   const source = value && typeof value === 'object' ? value : {};
@@ -278,6 +340,15 @@ export function createEngine(corpus = {}, relationData = {}) {
       .map(v => ({ ...v, score: 60, matchedTerms: [wholeSurah.alias], matchType: 'surah' }));
     const queryTokens = tokenize(input);
     if (!queryTokens.length) return [];
+    const topic = topicsByQuery.get(queryTokens.filter(term => !topicQueryFillers.has(term)).join(' '));
+    if (topic) {
+      const passages = topic.passages.flatMap(([id, topicReason]) => {
+        const verse = byId.get(id);
+        if (!verse || (source && source !== 'all' && verse.translationSourceId !== source && verse.arabicSourceId !== source)) return [];
+        return [{ ...verse, score: 95, matchedTerms: queryTokens, matchType: 'topic', topicTitle: topic.title, topicReason }];
+      });
+      if (passages.length) return passages.slice(0, limit);
+    }
     const terms = new Map(queryTokens.map(t => [t, 1]));
     const expansions = [];
     for (const rawToken of normalizeText(input).split(/\s+/)) {

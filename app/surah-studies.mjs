@@ -118,12 +118,11 @@ function roleNotes(p){
 }
 function endpoint(r,side){
  const id=r[`${side}VerseId`],p=state.mode==='meaning'?props.get(r[`${side}PropositionId`]):null,e=p?.evidence||r[`${side}Evidence`];
- const review=(data.reviewContext||data.reviews).find(v=>v.verseId===id);
- return `<section class="endpoint"><div class="endpoint-head"><strong>${h(label(id))}</strong><span>${h(id)}</span><button class="endpoint-read" data-action="read" data-id="${h(id)}" data-edge="${h(r.id)}" aria-label="${h(label(id))} · Meali oku">Meali oku</button></div>${p?`<p>${h(p.statementTr)}</p>`:''}${review?.clauseCoverage==='partial'?`<p class="scope"><strong>Açık kapsam notu:</strong> ${h((review.unresolvedTr||[]).join(' '))}</p>`:''}${evidence(e)}${p?`<ul class="facets">${facetList(p)}</ul><details><summary>Önermenin kapsamı</summary><p>${h(p.scopeTr)}</p>${roleNotes(p)}${(p.interpretationNotesTr||[]).map(n=>`<p>${h(n)}</p>`).join('')}</details>`:''}</section>`;
+ return `<section class="endpoint"><div class="endpoint-head"><strong>${h(label(id))}</strong><span>${h(id)}</span><button class="endpoint-read" data-action="read" data-id="${h(id)}" data-edge="${h(r.id)}" aria-label="${h(label(id))} · Meali oku">Meali oku</button></div>${p?`<p>${h(p.statementTr)}</p>`:''}${evidence(e)}${p?`<ul class="facets">${facetList(p)}</ul><details><summary>Önermenin kapsamı</summary><p>${h(p.scopeTr)}</p>${roleNotes(p)}${(p.interpretationNotesTr||[]).map(n=>`<p>${h(n)}</p>`).join('')}</details>`:''}</section>`;
 }
 function detail({showResearchLink=state.pane==='graph'}={}){
  const r=selected();
- if(!r)return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><h2>${state.mode==='meaning'?'Gerekçeli anlam bağı henüz yok':'Editoryal yapı bağı henüz yok'}</h2><p>${state.mode==='meaning'?'Ayetin Arapça metnini ve varsa anlam önermelerini aşağıdan açabilirsin. Sûre incelemesi ilerledikçe bağlantılar eklenecek.':'Arapça dil anotasyonlarını görmek için “Dil verilerini de göster” seçeneğini açabilirsin.'}</p><div class="detail-actions"><button data-action="read" data-id="${h(state.focus)}">Meali oku</button><button data-action="context">Ayet ve önermelerini aç</button>${showResearchLink?researchLink():''}</div></aside>`;
+ if(!r)return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><h2>${state.mode==='meaning'?'Gerekçeli anlam bağı henüz yok':'Editoryal yapı bağı henüz yok'}</h2><p>${state.mode==='meaning'?'Meali ve varsa anlam önermelerini bu sayfada inceleyebilirsin.':'Arapça dil anotasyonlarını görmek için “Dil verilerini de göster” seçeneğini açabilirsin.'}</p><div class="detail-actions"><button data-action="read" data-id="${h(state.focus)}">Meali oku</button><button data-action="context">Ayet ve önermelerini aç</button>${showResearchLink?researchLink():''}</div></aside>`;
  const target=other(r),siblings=relations().filter(e=>other(e)===target);
  const sources=[...new Set([...(r.sourceUrls||[]),sourceUrl(r.fromVerseId),sourceUrl(r.toVerseId)])];
  return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><div class="detail-kicker">${state.mode==='meaning'?(r.status==='source_attributed'?'TEFSİR ATFIYLA DESTEKLENEN ANLAM BAĞI':'ANLAM BAĞLANTISI'):r.origin==='linguistic_annotation'?'DİL VERİSİ · ANLAM ONAYI DEĞİL':'EDİTORYAL YAPI İNCELEMESİ'}</div><h2>${h(label(r.fromVerseId))} <span class="detail-pair">/ ${h(label(r.toVerseId))}</span></h2><span class="relation-label">${h(type(r))}</span>${siblings.length>1?`<div class="sibling-list" aria-label="Aynı ayetler arasındaki farklı bağlantılar">${siblings.map((e,i)=>`<button data-action="edge" data-id="${h(e.id)}" class="${e.id===r.id?'active':''}" aria-pressed="${e.id===r.id}">${i+1}. ${h(state.mode==='meaning'?types[e.type]||e.type:e.typeLabelTr)}</button>`).join('')}</div>`:''}<div class="why"><h3>Birlikte ne açıklıyor?</h3><p>${h(r.contributionTr||r.bridgeTr)}</p>${r.contributionTr&&r.bridgeTr!==r.contributionTr?`<p>${h(r.bridgeTr)}</p>`:''}${showResearchLink?researchLink():''}</div>${r.differenceTr||r.scopeTr?`<div class="difference"><h3>Fark ve kapsam</h3>${r.differenceTr?`<p>${h(r.differenceTr)}</p>`:''}${r.scopeTr?`<p class="scope">${h(r.scopeTr)}</p>`:''}</div>`:''}${endpoint(r,'from')}${endpoint(r,'to')}${r.sourceSummaryTr?`<p class="source-note">${h(r.sourceSummaryTr)}</p>`:''}<details class="sources"><summary>Kaynak ve kayıt bilgisi</summary><p>${state.mode==='meaning'?(r.status==='source_attributed'?'Tefsirde bu ayetler arasında kaynak atfı kayıtlıdır; önerme sınırları ve ilişki türü editoryal modellemedir.':'Arapça önermeler arasında gerekçeli editoryal ilişki.'):r.origin==='linguistic_annotation'?'Kaynak veya kural tabanlı Arapça dil anotasyonu. Bağımsız anlam ilişkisi olarak onaylanmamıştır.':'Arapça ibarelerden hazırlanmış editoryal yapı karşılaştırması.'} İlmî heyet onayı değildir.</p>${r.sourceAttribution?.locator?`<p>${h(r.sourceAttribution.locator)}</p>`:''}${r.sourceAttribution?.verification==='indexed_primary_page_checked'?'<p>Atıf, birincil kaynağın arama dizinindeki metni üzerinden kontrol edilmiştir.</p>':''}<div>${sources.map((url,i)=>sourceLink(url,`Kaynak ${i+1}`)).join('')}</div><p class="record-id">Kayıt: ${h(r.id)}</p></details><div class="detail-actions">${target!==state.focus?`<button class="primary" data-action="focus" data-id="${h(target)}">${h(label(target))} ile devam et</button>`:''}</div></aside>`;
@@ -138,20 +137,14 @@ function graph(){
  return `<section class="graph-panel ${state.mode}"><div class="graph-toolbar"><span><strong>${h(label(state.focus))}</strong> · ${groups.length} bağlantılı ayet</span><button data-action="back" ${state.trail.length?'':'disabled'}>Önceki ayet</button></div><div class="network" aria-label="${h(label(state.focus))} için ${state.mode==='meaning'?'anlam':'analitik'} graf"><svg class="graph-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="end-arrow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5" fill="currentColor"></path></marker></defs>${paths}</svg><button class="graph-center" data-action="preview" data-id="${h(state.focus)}"><strong>${h(label(state.focus))}</strong><small>${h(title(state.focus))}</small><em>Meali oku</em></button>${visible.map((g,i)=>{const [x,y]=positions[i],active=g.edges.some(e=>e.id===chosen?.id);return `<button class="graph-node ${active?'selected':''}" style="left:${x}%;top:${y}%" data-action="edge" data-id="${h(g.edges[0].id)}" aria-pressed="${active}"><strong>${h(label(g.id))}</strong><span>${h(cut(nodeText(g),small()?88:100))}</span><small>${g.edges.length>1?g.edges.length+' ayrı bağlantı':h(type(g.edges[0]))}</small></button>`;}).join('')}${!visible.length?'<p class="network-empty">Bu katmanda gerekçeli bağlantı henüz yok.</p>':''}</div><div class="graph-footer"><p>Bir ayet seçerek bağlantının gerekçesini incele.</p>${pages>1?`<div class="pagination"><button data-action="page" data-delta="-1" aria-label="Önceki bağlantılar" ${state.page===0?'disabled':''}>Önceki</button><span>${state.page+1} / ${pages}</span><button data-action="page" data-delta="1" aria-label="Sonraki bağlantılar" ${state.page>=pages-1?'disabled':''}>Sonraki</button></div>`:''}</div>${self.length?`<div class="self-edges"><span>AYETİN KENDİ İÇİNDE</span>${self.map(r=>`<button data-action="edge" data-id="${h(r.id)}" class="${r.id===chosen?.id?'active':''}">${h(r.typeLabelTr)}</button>`).join('')}</div>`:''}</section>`;
 }
 function context(){
- const verse=verses.get(state.focus),note=notes.get(state.focus),ps=data.propositions.filter(p=>p.verseId===state.focus),review=data.reviews.find(r=>r.verseId===state.focus);
- return `<section class="context-panel" id="verse-context"><details><summary>${h(label(state.focus))} · Arapça metin ve anlam birimleri</summary><p class="arabic full-verse" lang="ar" dir="rtl">${h(verse.arabic)}</p><p>${h(verse.translation)}</p><p class="attribution">Arapça: Tanzil Uthmani · Meal: Ali Özek ve heyet / QuranEnc</p>${review?`<div class="verse-review"><strong>${review.clauseCoverage==='reviewed'?'İlk editoryal kapsam kontrolü yapıldı':'Kapsam incelemesi sürüyor'}</strong><p>${h(review.reviewNoteTr)}</p>${(review.unresolvedTr||[]).map(x=>`<p class="scope">${h(x)}</p>`).join('')}</div>`:'<p class="scope">Bu ayetin sûre sırasındaki ayrıntılı incelemesi henüz kaydedilmedi.</p>'}${note?`<h3>Pasajdaki işlevi</h3><p>${h(note.summaryTr)}</p>${note.scopeTr&&note.scopeTr!==note.summaryTr?`<p class="scope">${h(note.scopeTr)}</p>`:''}`:''}<h3>${ps.length} anlam önermesi</h3>${ps.map(p=>`<details class="proposition"><summary>${h(p.statementTr)}</summary>${evidence(p.evidence)}<dl class="role-grid"><dt>Söyleyen</dt><dd>${h(p.speaker?.labelTr||'Belirtilmedi')}</dd><dt>Özne / katılımcı</dt><dd>${h(p.actor?.labelTr||'Belirtilmedi')}${p.actor?.resolution==='editorial_context'?'<small> · Bağlamdan çözümlendi</small>':''}</dd><dt>Yüklem</dt><dd>${h(p.predicate?.labelTr||'Belirtilmedi')}</dd>${p.patient?`<dt>İlgili varlık</dt><dd>${h(p.patient.labelTr)}</dd>`:''}${p.addressee?`<dt>Muhatap</dt><dd>${h(p.addressee.labelTr)}</dd>`:''}<dt>Kutupluluk</dt><dd>${p.polarity==='negative'?'Olumsuz':p.polarity==='positive'?'Olumlu':'İşaretlenmemiş'}</dd></dl>${roleNotes(p)}<ul class="facets">${facetList(p)}</ul><p>${h(p.scopeTr)}</p>${(p.interpretationNotesTr||[]).map(n=>`<p>${h(n)}</p>`).join('')}</details>`).join('')}${note?`<h3>Arapça yapı kayıtları</h3>${(note.clauses||[]).map(c=>`<div class="clause"><strong>${h(c.labelTr)}</strong>${evidence(c.evidence)}</div>`).join('')}`:`<p>Yapı notları sûre incelemesiyle birlikte genişletiliyor.</p>`}${sourceLink(sourceUrl(state.focus),'Diyanet Kur’an Yolu tefsirini aç')}</details></section>`;
-}
-function openScopeNotes(){
- const rows=data.reviews.filter(r=>r.clauseCoverage==='partial');
- if(!rows.length)return '';
- return `<details class="scope-review-panel" id="scope-review"><summary>${rows.length} açık kapsam notunu incele</summary><p>Bu ayetler ilk turdan geçti; aşağıdaki alanlar sonraki incelemeye açık kaldı.</p><div class="scope-review-list">${rows.map(r=>`<article><button data-action="review-verse" data-id="${h(r.verseId)}">${h(label(r.verseId))} ayetini incele</button>${(r.unresolvedTr||[]).map(note=>`<p>${h(note)}</p>`).join('')}</article>`).join('')}</div></details>`;
+ const note=notes.get(state.focus),ps=data.propositions.filter(p=>p.verseId===state.focus);
+ return `<section class="context-panel" id="verse-context"><details id="verse-structure" open><summary>${h(label(state.focus))} · Anlam birimleri</summary>${note?`<h3>Pasajdaki işlevi</h3><p>${h(note.summaryTr)}</p>${note.scopeTr&&note.scopeTr!==note.summaryTr?`<p class="scope">${h(note.scopeTr)}</p>`:''}`:''}<h3>${ps.length} anlam önermesi</h3>${ps.map(p=>`<details class="proposition"><summary>${h(p.statementTr)}</summary>${evidence(p.evidence)}<dl class="role-grid"><dt>Söyleyen</dt><dd>${h(p.speaker?.labelTr||'Belirtilmedi')}</dd><dt>Özne / katılımcı</dt><dd>${h(p.actor?.labelTr||'Belirtilmedi')}${p.actor?.resolution==='editorial_context'?'<small> · Bağlamdan çözümlendi</small>':''}</dd><dt>Yüklem</dt><dd>${h(p.predicate?.labelTr||'Belirtilmedi')}</dd>${p.patient?`<dt>İlgili varlık</dt><dd>${h(p.patient.labelTr)}</dd>`:''}${p.addressee?`<dt>Muhatap</dt><dd>${h(p.addressee.labelTr)}</dd>`:''}<dt>Kutupluluk</dt><dd>${p.polarity==='negative'?'Olumsuz':p.polarity==='positive'?'Olumlu':'İşaretlenmemiş'}</dd></dl>${roleNotes(p)}<ul class="facets">${facetList(p)}</ul><p>${h(p.scopeTr)}</p>${(p.interpretationNotesTr||[]).map(n=>`<p>${h(n)}</p>`).join('')}</details>`).join('')}${note?`<h3>Arapça yapı kayıtları</h3>${(note.clauses||[]).map(c=>`<div class="clause"><strong>${h(c.labelTr)}</strong>${evidence(c.evidence)}</div>`).join('')}`:`<p>Bu ayet için ayrı Arapça yapı notu bulunmuyor.</p>`}${sourceLink(sourceUrl(state.focus),'Diyanet Kur’an Yolu tefsirini aç')}</details></section>`;
 }
 function list(){const rows=relations();return `<section class="relation-table"><h2 tabindex="-1">${h(label(state.focus))} için bütün bağlantılar</h2>${rows.length?rows.map(r=>`<button data-action="edge" data-id="${h(r.id)}" class="list-edge ${selected()?.id===r.id?'active':''}" aria-pressed="${selected()?.id===r.id}"><span>${h(label(r.fromVerseId))} / ${h(label(r.toVerseId))}</span><strong>${h(type(r))}</strong><p>${h(r.bridgeTr)}</p></button>`).join(''):'<p>Bu katmanda gerekçeli bağlantı henüz yok.</p>'}</section>`;}
-const statusLabel={queued:'İnceleme bekliyor',in_progress:'İnceleme sürüyor',scope_review:'Açık kapsam notları var',first_pass_ready:'İlk inceleme hazır'};
 const normalize=text=>String(text||'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[\s'’\-]/g,'');
 function catalogCards(){
  const q=normalize(state.query);
- return manifest.surahs.filter(s=>/^\d+$/.test(q)?String(s.id)===q:normalize(`${s.id} ${s.name} ${s.transliteration}`).includes(q)).map(s=>`<button class="surah-card ${s.id===state.surah?'selected':''}" data-action="surah" data-id="${s.id}"><span class="surah-number">${s.id}</span><strong>${h(s.name)}</strong><span>${s.verseCount} ayet</span><span class="surah-state ${s.status}">${h(statusLabel[s.status])}</span><progress value="${s.counts.editorialVerses}" max="${s.verseCount}" aria-label="${h(s.name)} ilk inceleme ilerlemesi"></progress><small>${s.counts.editorialVerses} / ${s.verseCount} ilk inceleme · ${s.counts.meaningRelations} anlam bağı</small></button>`).join('')||'<p role="status">Sûre bulunamadı.</p>';
+ return manifest.surahs.filter(s=>/^\d+$/.test(q)?String(s.id)===q:normalize(`${s.id} ${s.name} ${s.transliteration}`).includes(q)).map(s=>`<button class="surah-card ${s.id===state.surah?'selected':''}" data-action="surah" data-id="${s.id}"><span class="surah-number">${s.id}</span><strong>${h(s.name)}</strong><span>${s.verseCount} ayet</span></button>`).join('')||'<p role="status">Sûre bulunamadı.</p>';
 }
 function journey(){
  const path=[...state.trail.map(x=>x.focus),state.focus].filter(Boolean).slice(-6);
@@ -198,16 +191,20 @@ function researchResults(){
  if(!searchResults)return '';
  const {verses:hits,families,hadiths,citations,relations}=searchResults;
  if(!hits.length&&!families.length&&!hadiths.length)return '<p>Sonuç bulunamadı. Bir kavramı daha kısa yazabilir veya ayet numarasıyla arayabilirsin.</p>';
+ const topic=hits[0]?.topicTitle;
  return `
+  ${hits.length?`<section class="research-results-section"><h3>${topic?h(topic):'Ayetler'}</h3><ul class="research-results-list">${hits.map(verse=>
+   `<li><a class="result-verse" data-action="search-verse" data-id="${h(verse.id)}" href="${h(researchUrl(verse.id,null))}">${h(label(verse.id))}</a>
+     ${verse.topicReason?`<p class="search-result-context">${h(verse.topicReason)}</p>`:''}
+     <p>${h(cut(verse.translation,280))}</p><div class="search-result-links">
+     <a href="${h(verseGraphHref({id:verse.id,layer:'meaning'}))}">Ayet grafını aç</a>
+     ${topic?sourceLink(sourceUrl(verse.id),'Kur’an Yolu tefsiri'):''}</div></li>`).join('')}</ul></section>`:''}
   ${families.length?`<section class="research-results-section"><h3>Anlam rotaları</h3><ul class="research-results-list">${families.map(family=>{
    const first=family.mainVerseIds?.[0]||family.verseIds[0];
    return `<li><strong>${h(family.titleTr)}</strong><p>${h(family.questionTr)}</p><p>${h(family.summaryTr)}</p>
     <span>${family.relationCount} kayıtlı bağ</span>${first?` · <a href="${h(verseGraphHref({id:first,layer:'meaning'}))}">${h(label(first))} grafını aç</a>`:''}</li>`;
   }).join('')}</ul></section>`:''}
-  ${hits.length?`<section class="research-results-section"><h3>Ayetler</h3><ul class="research-results-list">${hits.map(verse=>
-   `<li><a class="result-verse" href="${h(researchUrl(verse.id,null))}">${h(label(verse.id))}</a><p>${h(cut(verse.translation,250))}</p>
-     <a href="${h(verseGraphHref({id:verse.id,layer:'meaning'}))}">Ayet grafını aç</a></li>`).join('')}</ul></section>`:''}
-  ${hadiths.length||relations.length?`<details class="research-disclosure"><summary>Bağlantılı kaynak kayıtları</summary>
+  ${hadiths.length||relations.length?`<details class="research-disclosure" id="research-source-results" open><summary>Bağlantılı kaynak kayıtları</summary>
    <ul class="research-results-list">${relations.map(relation=>`<li><strong>${h(relation.label)}</strong><p>${h(relation.evidence?.summary||'')}</p>${sourceLink(relation.evidence?.url,'Kaynağı aç')}</li>`).join('')}
    ${hadiths.map(record=>{
     const citation=citations.find(item=>item.id===record.id);
@@ -219,10 +216,14 @@ function researchSearch(){
   <h2 id="research-search-title">Kur’an’da ara</h2>
   <form id="study-search-form"><label for="study-query">Kavram, Arapça ifade veya ayet numarası</label>
    <div class="research-search-controls">
-    <input id="study-query" name="query" value="${h(researchQuery)}" required maxlength="160" placeholder="Örn. sabır, Nisâ 94 veya 4:94">
+    <input id="study-query" name="query" value="${h(researchQuery)}" required maxlength="160" placeholder="Örn. örtünme, sabır veya Nisâ 94">
     <button type="submit" class="primary">Ara</button>
+    ${searchResults?'<button type="button" data-action="clear-search">Temizle</button>':''}
    </div>
   </form>
+  <div class="search-topics" role="group" aria-label="Örnek aramalar">
+   ${['Örtünme','Abdest','Oruç','İstişare','Faiz'].map(topic=>`<button type="button" data-action="search-topic" data-id="${topic}">${topic}</button>`).join('')}
+  </div>
   <div id="study-search-results" aria-live="polite">${researchResults()}</div>
  </section>`;
 }
@@ -256,40 +257,42 @@ function researchPane(){
  return `<div class="research-view">
   ${studyHeading()}
   ${researchSearch()}
+  ${searchResults?'':`
   ${connectionSummary({research:true})}
   ${readPreview(state.focus,{research:true})}
-  <details class="research-disclosure" id="research-evidence">
+  <details class="research-disclosure" id="research-evidence" open>
    <summary>Dayanak ve kaynaklar</summary>
    ${relation?detail():''}
    ${context()}
   </details>
-  <details class="research-disclosure" id="research-tools">
+  <details class="research-disclosure" id="research-tools" open>
    <summary>Notlar ve araçlar</summary>
    ${researchNotes()}
    <p class="research-advanced"><a href="${h(advancedResearchHref(graphContext()))}">İleri araştırma araçları</a></p>
-  </details>
+  </details>`}
+  <footer class="method-link"><a href="/yontem.html">Yöntem</a></footer>
  </div>`;
 }
 function graphExplanation(){
  if(!selected())return detail();
  return `<aside class="graph-explanation">
   ${connectionSummary()}
-  <details class="research-disclosure" id="graph-evidence">
+  <details class="research-disclosure" id="graph-evidence" open>
    <summary>Bağlantı ayrıntıları</summary>
    ${detail({showResearchLink:false})}
   </details>
  </aside>`;
 }
-function restoreOpenPanels(ids){
- for(const id of ids){
+function restorePanels(panels){
+ for(const [id,open] of panels){
   const panel=document.getElementById(id);
-  if(panel)panel.open=true;
+  if(panel)panel.open=open;
  }
 }
 function render(push=false){
  const restoreFocus=rememberFocus(main);
- const openPanels=[...main.querySelectorAll('details[id][open]')].map(element=>element.id);
- const c=data.metadata.counts,global=manifest.metadata.counts;
+ const panels=[...main.querySelectorAll('details[id]')].map(element=>[element.id,element.open]);
+ const c=data.metadata.counts;
  const relation=selected();
  state.edge=relation?.id||null;
  const ayah=Number(state.focus.split(':')[1]),record=data.surah;
@@ -305,7 +308,7 @@ function render(push=false){
  writeSelection('#'+hash+(state.pane==='research'?'&incele=1':'')+previewHash(),state.trail,push);
  if(state.pane==='research'){
   main.innerHTML=researchPane();
-  restoreOpenPanels(openPanels);
+  restorePanels(panels);
   restoreFocus();
   return;
  }
@@ -314,13 +317,12 @@ function render(push=false){
  <section class="mode-toolbar"><div class="mode-tabs" role="group" aria-label="Graf katmanı"><button data-action="mode" data-id="meaning" class="${state.mode==='meaning'?'active':''}" aria-pressed="${state.mode==='meaning'}">Anlam grafı</button><button data-action="mode" data-id="analytical" class="${state.mode==='analytical'?'active':''}" aria-pressed="${state.mode==='analytical'}">Analitik graf</button></div><button class="view-toggle" data-action="view">${state.view==='graph'?'Liste görünümü':'Graf görünümü'}</button></section>
  <p class="layer-caption">${state.mode==='meaning'?'Bir ayetin yargısı diğer ayetle nasıl açıklanıyor, sınırlanıyor veya karşılaştırılıyor?':'Şart, istisna, söyleyen ve ifade yapısı. Her bağlantının kapsamı ayrıca gösterilir.'}</p>${state.mode==='analytical'?`<label class="language-toggle"><input type="checkbox" id="language-toggle" ${state.language?'checked':''}>Dil verilerini de göster <span>${c.linguisticRelations} anotasyon · anlam onayı değildir</span></label>`:''}
  ${state.notice?`<p class="scope" role="alert">${h(state.notice)}</p>`:''}${journey()}<div class="study-workspace"><div class="study-visual">${state.view==='graph'?graph():list()}${readPreview(state.preview&&verses.has(state.preview)?state.preview:state.focus)}</div>${graphExplanation()}</div>
- <section class="surah-progress-line"><div><strong>${c.editorialVerses} / ${c.verses}</strong> ayette ilk inceleme <span>${c.partialVerses?`· ${c.partialVerses} kapsam notu açık`:''}</span></div><button data-action="catalog">114 sûrenin ilerlemesi</button><progress value="${c.editorialVerses}" max="${c.verses}" aria-label="Bu sûrenin ilk inceleme ilerlemesi"></progress></section>
-${context()}${openScopeNotes()}
- ${data.analytical.guardrails.length?`<details class="guardrails"><summary>Bu sûrede korunan önemli ayrımlar</summary><div class="guard-grid">${data.analytical.guardrails.map(g=>`<article><h3>${h(g.titleTr)}</h3><p>${h(g.detailTr)}</p><span>${h(g.verseIds.join(' · '))}</span></article>`).join('')}</div></details>`:''}
- <details class="catalog-panel" id="surah-catalog"><summary>Bütün Kur’an’da ilerleme · ${global.editorialVerses} / ${global.verses} ayet</summary><div class="global-metrics"><span><strong>${global.firstPassSurahs} / 114</strong>ilk incelemesi hazır sûre</span><span><strong>${global.meaningCoveredVerses}</strong>anlam önermesi bulunan ayet</span><span><strong>${global.meaningRelations}</strong>gerekçeli anlam bağı</span></div><p>Dil analizi 6.236 ayeti kapsar. İlk editoryal inceleme, anlam önermesi bulunması ve bağımsız uzman onayı ayrı aşamalardır. Bağımsız uzman onayı henüz yoktur.</p><p>${manifest.nextWork?`Sıradaki çalışma: <strong>${h(manifest.nextWork.surahName)} ${h(manifest.nextWork.verseId.split(':')[1])}</strong>.`:'Sûrelerin ilk inceleme kayıtları hazır; sonraki tur kaynak ve kapsam kontrolüdür.'}</p><label class="catalog-search">Sûre ara<input id="surah-search" type="search" placeholder="Sûre adı veya numarası" value="${h(state.query)}"></label><div class="surah-grid" id="surah-grid">${catalogCards()}</div></details>
- <details class="source-checks"><summary>Bu sûrenin kaynak kontrolleri · ${data.sourceChecks.length} kayıt</summary>${data.sourceChecks.map(c=>`<article><strong>${h(c.verseIds.join(" · "))}</strong><p>${h(c.noteTr)}</p><small>${c.verification==="indexed_primary_page_checked"?"Arama dizinindeki birincil kaynak metni kontrol edildi":"Birincil kaynak metni kontrol edildi"}</small>${sourceLink(c.url,"İncelenen kaynak sayfasını aç")}</article>`).join("")||"<p>Bu sûre için kaynak kontrol kaydı henüz eklenmedi.</p>"}</details>
- <footer class="study-footer"><div><strong>Gerekçesi açık, sürümlü inceleme</strong><p>İlişkiler özgün Arapça ibarelere bağlı editoryal modellerdir. Açık kapsam notları tamamlanmış sayılmaz. Her yeni sûre turu aynı grafa eklenir.</p></div><div class="exports"><button class="button" data-action="download-json">Bu sûreyi JSON indir</button><a class="button" href="/data/surah-meaning.ttl" download="Ayet_Atlasi_Anlam_Grafi.ttl">Anlam grafını RDF indir</a><a class="button" href="/">Sûreler arası graf</a><a class="button" href="/nisa-orneklem.html">Nisâ örneklemi</a></div><small>Anlam sürümü ${h(data.metadata.meaningSnapshotId)} · ${global.editorialVerses} ayet ilk inceleme · ${global.partialVerses} kapsam notu açık</small></footer>`;
- restoreOpenPanels(openPanels);
+ ${context()}
+ ${data.analytical.guardrails.length?`<details class="guardrails" id="study-distinctions" open><summary>Bu sûrede korunan önemli ayrımlar</summary><div class="guard-grid">${data.analytical.guardrails.map(g=>`<article><h3>${h(g.titleTr)}</h3><p>${h(g.detailTr)}</p><span>${h(g.verseIds.join(' · '))}</span></article>`).join('')}</div></details>`:''}
+ <details class="catalog-panel" id="surah-catalog" open><summary>Sûre dizini</summary><label class="catalog-search">Sûre ara<input id="surah-search" type="search" placeholder="Sûre adı veya numarası" value="${h(state.query)}"></label><div class="surah-grid" id="surah-grid" role="region" aria-label="Sûre listesi" tabindex="0">${catalogCards()}</div></details>
+ <details class="source-checks" id="study-source-checks" open><summary>Bu sûrenin kaynak kontrolleri · ${data.sourceChecks.length} kayıt</summary>${data.sourceChecks.map(c=>`<article><strong>${h(c.verseIds.join(" · "))}</strong><p>${h(c.noteTr)}</p><small>${c.verification==="indexed_primary_page_checked"?"Arama dizinindeki birincil kaynak metni kontrol edildi":"Birincil kaynak metni kontrol edildi"}</small>${sourceLink(c.url,"İncelenen kaynak sayfasını aç")}</article>`).join("")||"<p>Bu sûre için kaynak kontrol kaydı henüz eklenmedi.</p>"}</details>
+ <footer class="study-footer"><div><strong>Gerekçesi açık, sürümlü inceleme</strong><p>İlişkiler özgün Arapça ibarelere bağlı editoryal modellerdir.</p></div><div class="exports"><button class="button" data-action="download-json">Bu sûreyi JSON indir</button><a class="button" href="/data/surah-meaning.ttl" download="Ayet_Atlasi_Anlam_Grafi.ttl">Anlam grafını RDF indir</a><a class="button" href="/">Sûreler arası graf</a><a class="button" href="/nisa-orneklem.html">Nisâ örneklemi</a></div><a href="/yontem.html">Yöntem</a></footer>`;
+ restorePanels(panels);
  if(pendingRetry)main.insertAdjacentHTML('afterbegin','<div class="study-load-error"><p role="alert">Seçilen sûre yüklenemedi.</p><button data-action="retry">Tekrar dene</button></div>');
  restoreFocus();
 }
@@ -328,6 +330,23 @@ document.addEventListener('click',async event=>{
  const el=event.target.closest('[data-action]');if(!el)return;const a=el.dataset.action,id=el.dataset.id;
  if(a==='download-json'){const url=URL.createObjectURL(new Blob([JSON.stringify(downloadData,null,2)+'\n'],{type:'application/json'}));const anchor=document.createElement('a');anchor.href=url;anchor.download=`Sure_${data.surah.id}_Ontoloji.json`;anchor.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
  else if(a==='retry')await pendingRetry?.();
+ else if(a==='search-topic'){
+  const form=main.querySelector('#study-search-form');
+  form.elements.query.value=id;
+  form.requestSubmit();
+ }
+ else if(a==='clear-search'){
+  researchQuery='';
+  searchResults=null;
+  render();
+  main.querySelector('#study-query').focus();
+ }
+ else if(a==='search-verse'&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey){
+  event.preventDefault();
+  researchQuery='';
+  searchResults=null;
+  if(await focus(id))showSection(main.querySelector('#study-reading'),{block:'nearest'});
+ }
  else if(a==='focus'){
   if(await focus(id)){
    showSection(main.querySelector('.graph-center, .relation-table h2'),{block:'nearest'});
@@ -366,13 +385,7 @@ document.addEventListener('click',async event=>{
  }
  else if(a==='step'){await focus(`${state.surah}:${Number(state.focus.split(':')[1])+Number(el.dataset.delta)}`);}
  else if(a==='surah'){if(await loadSurah(Number(id),null,{push:true}))showSection(document.querySelector('#surah-select'));}
- else if(a==='catalog'){
-  const panel=document.querySelector('#surah-catalog');
-  panel.open=true;
-  showSection(panel.querySelector('summary'));
- }
- else if(a==='review-verse'||a==='context'){
-  if(a==='review-verse'&&!(await focus(id)))return;
+ else if(a==='context'){
   const panel=document.querySelector('#verse-context details');
   panel.open=true;
   showSection(panel.querySelector('summary'));
@@ -441,11 +454,11 @@ main.addEventListener('submit',async event=>{
   const {engine,graph}=await getSearchTools();
   if(!form.isConnected||query!==researchQuery)return;
   const verses=engine.search(query,{limit:10});
-  const exact=verses.some(verse=>verse.matchType==='reference');
+  const targeted=verses.some(verse=>verse.matchType==='reference'||verse.matchType==='topic');
   const answer=engine.answer(query,{mode:'all',includeCandidates:false,includeAutomatic:false,includeContext:false});
   searchResults={
    verses,
-   families:exact?[]:graph.search(query,{limit:3}),
+   families:targeted?[]:graph.search(query,{limit:3}),
    hadiths:answer.hadiths,
    citations:answer.citations,
    relations:answer.relations.filter(relation=>['source_attributed','reviewed'].includes(relation.status)).slice(0,6)
@@ -486,7 +499,7 @@ document.querySelector('.skip-link').addEventListener('click',event=>{
 window.addEventListener('hashchange',()=>{if(manifest)void restoreSelection();});
 async function init(){
  try{
-  manifest=await fetchData('/data/surah-progress.json','Sûre ilerleme kaydı yüklenemedi.');
+  manifest=await fetchData('/data/surah-progress.json','Sûre dizini yüklenemedi.');
   await restoreSelection();
  }catch(error){
   pendingRetry=init;
