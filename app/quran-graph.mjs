@@ -1,0 +1,352 @@
+import {fetchData, researchHref, showSection, verseGraphHref} from './graph-ui.mjs';
+
+const byId = id => document.getElementById(id);
+const canvas = byId('quran-canvas');
+const pen = canvas.getContext('2d');
+const status = byId('quran-status');
+const surahSelect = byId('quran-surah');
+const ayahSelect = byId('quran-ayah');
+const layerSelect = byId('quran-layer');
+const reading = byId('quran-reading');
+const initial = new URLSearchParams(location.hash.slice(1));
+const palette = {ink:'#18243a', muted:'#505b72', paper:'#fffdf7', line:'#b0a898', meaning:'#3448a3', analytical:'#9a4e22'};
+const world = {width:1200,height:1010};
+const camera = {x:world.width / 2,y:world.height / 2,scale:1};
+const pointers = new Map();
+const nodes = [];
+let groups, edges, verseById, selectedGroup, selectedVerse, readingOpener, corpusPromise, readingToken = 0;
+let width = 0, height = 0, fit = 0, raf = 0, tap, suppressTap = false, basedOnDetail = false;
+
+const option = (text, value) => new Option(text, value);
+const caption = node => `${node.group.name} ${node.ayah}`;
+const detailed = () => camera.scale >= Math.max(fit * 2.7, 1.4);
+const layer = () => layerSelect.value === 'analytical' ? 'analytical' : 'meaning';
+const contextAt = node => ({id:node.id,layer:layer()});
+const screen = point => ({x:(point.x-camera.x)*camera.scale+width/2,y:(point.y-camera.y)*camera.scale+height/2});
+const layers = () => layerSelect.value === 'all' ? ['meaning','analytical'] : [layer()];
+
+function makeGraph(data) {
+  groups = data.surahs.map((surah, i) => {
+    const group = {...surah, x:65+(i%12)*97, y:53+Math.floor(i/12)*100, nodes:[]};
+    for (let ayah=1; ayah<=surah.verseCount; ayah++) {
+      const angle=(ayah-1)*2.3999632297;
+      const radius=36*Math.sqrt((ayah-.5)/Math.max(surah.verseCount,8));
+      const node={id:`${surah.id}:${ayah}`,ayah,group,x:group.x+Math.cos(angle)*radius,y:group.y+Math.sin(angle)*radius};
+      group.nodes.push(node);
+      nodes.push(node);
+    }
+    return group;
+  });
+  verseById=new Map(nodes.map(node=>[node.id,node]));
+  edges=Object.fromEntries(['meaning','analytical'].map(kind=>{
+    const pairs=new Map();
+    const verses=data[kind].map(([from,to])=>[nodes[from],nodes[to]]).filter(([a,b])=>a&&b);
+    for(const [a,b] of verses){
+      if(a.group===b.group)continue;
+      const ids=[a.group.id,b.group.id].sort((x,y)=>x-y).join(':');
+      if(!pairs.has(ids))pairs.set(ids,[a.group,b.group]);
+    }
+    return [kind,{verses,surahs:[...pairs.values()]}];
+  }));
+}
+
+function resize() {
+  const rect=canvas.getBoundingClientRect();
+  width=rect.width;
+  height=canvas.clientHeight;
+  const previous=fit;
+  fit=Math.min(width/world.width,height/world.height);
+  camera.scale=previous?(camera.scale/previous)*fit:fit;
+  const density=Math.min(devicePixelRatio||1,2);
+  canvas.width=Math.round(width*density);
+  canvas.height=Math.round(height*density);
+  pen.setTransform(density,0,0,density,0,0);
+  invalidate();
+}
+
+function invalidate() {
+  if (!raf) raf=requestAnimationFrame(()=>{raf=0;draw();});
+}
+
+function describe(detail) {
+  const count=layers().reduce((total,kind)=>total+edges[kind].verses.length,0);
+  status.textContent=detail
+    ? (selectedGroup?`${selectedGroup.name} · ${selectedGroup.verseCount.toLocaleString('tr-TR')} ayet`:'Ayet düğümleri görünür')
+    : `Bütün Kur’an · ${count.toLocaleString('tr-TR')} kayıtlı bağ`;
+  basedOnDetail=detail;
+  canvas.dataset.level=detail?'verse':'surah';
+}
+
+function draw() {
+  pen.clearRect(0,0,width,height);
+  if(!groups)return;
+  const detail=detailed();
+  if(detail!==basedOnDetail||!canvas.dataset.level)describe(detail);
+  const project = detail ? nodes : groups;
+  const activePoint=detail?selectedVerse:selectedGroup;
+  const inFrame=({x,y})=>x>=-8&&x<=width+8&&y>=-8&&y<=height+8;
+  for(const kind of layers()) {
+    pen.strokeStyle=palette[kind];
+    pen.setLineDash(kind==='analytical'?[4,3]:[]);
+    for(const emphasis of activePoint?[false,true]:[false]){
+      pen.beginPath();
+      pen.globalAlpha=emphasis ? .68 : detail ? .13 : .24;
+      pen.lineWidth=emphasis ? 1.65 : 1;
+      for(const [a,b] of edges[kind][detail?'verses':'surahs']){
+        if(a===b||Boolean(activePoint&&(a===activePoint||b===activePoint))!==emphasis)continue;
+        const p=screen(a),q=screen(b);
+        if(!inFrame(p)&&!inFrame(q))continue;
+        pen.moveTo(p.x,p.y);
+        pen.lineTo(q.x,q.y);
+      }
+      pen.stroke();
+    }
+  }
+  pen.setLineDash([]);
+  pen.globalAlpha=1;
+  pen.textAlign='center';
+  pen.textBaseline='middle';
+  for(const point of project) {
+    const p=screen(point);
+    if(p.x < -30||p.y < -24||p.x > width+30||p.y > height+24)continue;
+    const active=detail?point===selectedVerse:point===selectedGroup;
+    if(detail) {
+      const radius=active?5:Math.max(2,Math.min(camera.scale*.92,4));
+      pen.beginPath();
+      pen.arc(p.x,p.y,radius,0,Math.PI*2);
+      pen.fillStyle=active?palette[layer()]:palette.ink;
+      pen.fill();
+      if(active||camera.scale>=5) {
+        pen.font='600 12px "Source Sans 3", sans-serif';
+        pen.strokeStyle=palette.paper;
+        pen.lineWidth=3;
+        pen.strokeText(String(point.ayah),p.x,p.y+12);
+        pen.fillText(String(point.ayah),p.x,p.y+12);
+      }
+    } else {
+      const boxWidth=Math.max(22,Math.min(91,camera.scale*88));
+      const boxHeight=Math.max(18,Math.min(32,camera.scale*32));
+      pen.beginPath();
+      pen.roundRect(p.x-boxWidth/2,p.y-boxHeight/2,boxWidth,boxHeight,4);
+      pen.fillStyle=active?palette[layer()]:palette.paper;
+      pen.fill();
+      pen.strokeStyle=active?palette[layer()]:palette.line;
+      pen.lineWidth=1;
+      pen.stroke();
+      pen.fillStyle=active?'#fff':palette.ink;
+      pen.font=`650 ${boxWidth<42?10:13}px "Source Sans 3", sans-serif`;
+      pen.fillText(boxWidth<42?String(point.id):point.name,p.x,p.y,boxWidth-4);
+    }
+  }
+}
+
+function zoom(factor,x=width/2,y=height/2) {
+  const before=camera.scale;
+  const after=Math.max(fit*.8,Math.min(Math.max(fit*16,10),before*factor));
+  camera.x+=(x-width/2)*(1/before-1/after);
+  camera.y+=(y-height/2)*(1/before-1/after);
+  camera.scale=after;
+  invalidate();
+}
+
+function saveSelection() {
+  const params=new URLSearchParams({katman:layerSelect.value});
+  if(selectedVerse)params.set('ayet',selectedVerse.id);
+  else if(selectedGroup)params.set('sure',selectedGroup.id);
+  history.replaceState(null,'','#'+params);
+}
+
+function selectGroup(group,{center=true}={}) {
+  selectedGroup=group;
+  surahSelect.value=group.id;
+  ayahSelect.replaceChildren(option('Ayet seç',''),...group.nodes.map(node=>option(String(node.ayah),node.id)));
+  ayahSelect.disabled=false;
+  if(center)Object.assign(camera,{x:group.x,y:group.y,scale:Math.max(fit*3.4,Math.min(width,height)/125,1.55)});
+  updateNavigation(group.nodes[0]);
+  describe(detailed());
+  invalidate();
+}
+
+function updateNavigation(node) {
+  byId('quran-study').href=verseGraphHref(contextAt(node));
+  byId('quran-research').href=researchHref(contextAt(node));
+}
+
+async function openVerse(node,opener) {
+  if(selectedGroup!==node.group)selectGroup(node.group,{center:false});
+  selectedVerse=node;
+  ayahSelect.value=node.id;
+  readingOpener=opener;
+  const token=++readingToken;
+  const body=byId('quran-reading-body');
+  reading.hidden=false;
+  byId('quran-reading-title').textContent=caption(node);
+  body.textContent='Meal yükleniyor…';
+  byId('quran-verse-link').href=verseGraphHref(contextAt(node));
+  byId('quran-verse-research').href=researchHref(contextAt(node));
+  updateNavigation(node);
+  saveSelection();
+  invalidate();
+  showSection(reading);
+  try{
+    corpusPromise ||= fetchData('/data/corpus.json','Meal yüklenemedi.').then(data=>new Map(data.verses.map(verse=>[verse.id,verse]))).catch(error=>{
+      corpusPromise=null;
+      throw error;
+    });
+    const verse=(await corpusPromise).get(node.id);
+    if(token!==readingToken)return;
+    const text=document.createElement('p');
+    text.className='study-reading-text';
+    text.textContent=verse.translation;
+    const attribution=document.createElement('small');
+    attribution.textContent='Meal: Ali Özek ve heyet / QuranEnc';
+    body.replaceChildren(text,attribution);
+  }catch{
+    if(token!==readingToken)return;
+    const message=document.createElement('p');
+    message.textContent='Meal yüklenemedi.';
+    const retry=document.createElement('button');
+    retry.textContent='Tekrar dene';
+    retry.addEventListener('click',()=>void openVerse(node,opener));
+    body.replaceChildren(message,retry);
+  }
+}
+
+function closeReading(restoreFocus=false) {
+  readingToken++;
+  reading.hidden=true;
+  if(restoreFocus)readingOpener?.focus({preventScroll:true});
+}
+
+function pick(x,y) {
+  const detail=detailed();
+  let nearest;
+  let distance=detail?Math.max(10,Math.min(16,camera.scale*3)):Math.max(15,camera.scale*32);
+  for(const point of detail?nodes:groups){
+    const p=screen(point);
+    const next=Math.hypot(p.x-x,p.y-y);
+    if(next<distance){nearest=point;distance=next;}
+  }
+  if(!nearest)return;
+  if(detail)void openVerse(nearest,canvas);
+  else {closeReading();selectedVerse=null;selectGroup(nearest);saveSelection();}
+}
+
+function point(event) {
+  const rect=canvas.getBoundingClientRect();
+  return {x:event.clientX-rect.left,y:event.clientY-rect.top};
+}
+canvas.addEventListener('wheel',event=>{
+  if(!groups)return;
+  event.preventDefault();
+  const p=point(event);
+  zoom(Math.exp(-Math.max(-200,Math.min(200,event.deltaY))*.0035),p.x,p.y);
+},{passive:false});
+canvas.addEventListener('pointerdown',event=>{
+  if(!groups||event.button!==0)return;
+  const p=point(event);
+  if(!pointers.size){tap=p;suppressTap=false;}
+  pointers.set(event.pointerId,p);
+  if(pointers.size>1)suppressTap=true;
+  canvas.setPointerCapture(event.pointerId);
+});
+canvas.addEventListener('pointermove',event=>{
+  const previous=pointers.get(event.pointerId);
+  if(!previous)return;
+  const p=point(event);
+  const other=[...pointers].find(([id])=>id!==event.pointerId)?.[1];
+  if(other) {
+    const before=Math.hypot(previous.x-other.x,previous.y-other.y);
+    if(before>0)zoom(Math.hypot(p.x-other.x,p.y-other.y)/before,(other.x+previous.x)/2,(other.y+previous.y)/2);
+  }
+  if(other||suppressTap||Math.hypot(p.x-tap.x,p.y-tap.y)>5) {
+    const origin=suppressTap?previous:tap;
+    const divisor=camera.scale*(other?2:1);
+    camera.x-=(p.x-origin.x)/divisor;
+    camera.y-=(p.y-origin.y)/divisor;
+    suppressTap=true;
+    invalidate();
+  }
+  pointers.set(event.pointerId,p);
+});
+canvas.addEventListener('pointerup',event=>{
+  if(!pointers.delete(event.pointerId)||pointers.size||suppressTap)return;
+  const p=point(event);
+  pick(p.x,p.y);
+});
+canvas.addEventListener('pointercancel',event=>pointers.delete(event.pointerId));
+canvas.addEventListener('keydown',event=>{
+  if(!groups)return;
+  const vectors={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};
+  if(event.key==='+'||event.key==='=')zoom(1.5);
+  else if(event.key==='-')zoom(1/1.5);
+  else if(event.key==='Home')byId('quran-reset').click();
+  else if(Object.hasOwn(vectors,event.key)){
+    const [x,y]=vectors[event.key];
+    camera.x+=x*60/camera.scale;
+    camera.y+=y*60/camera.scale;
+    invalidate();
+  }else return;
+  event.preventDefault();
+});
+byId('quran-in').addEventListener('click',()=>zoom(1.65));
+byId('quran-out').addEventListener('click',()=>zoom(1/1.65));
+byId('quran-close-reading').addEventListener('click',()=>closeReading(true));
+byId('quran-reset').addEventListener('click',()=>{
+  Object.assign(camera,{x:world.width/2,y:world.height/2,scale:fit});
+  selectedGroup=selectedVerse=null;
+  surahSelect.value='';
+  ayahSelect.value='';
+  ayahSelect.disabled=true;
+  closeReading();
+  updateNavigation(nodes[0]);
+  saveSelection();
+  describe(false);
+  invalidate();
+});
+surahSelect.addEventListener('change',()=>{
+  const group=groups.find(item=>item.id===Number(surahSelect.value));
+  if(group){closeReading();selectedVerse=null;selectGroup(group);saveSelection();}
+  else byId('quran-reset').click();
+});
+ayahSelect.addEventListener('change',()=>{
+  const node=verseById.get(ayahSelect.value);
+  if(node){camera.x=node.x;camera.y=node.y;void openVerse(node,ayahSelect);}
+  else {selectedVerse=null;closeReading();updateNavigation(selectedGroup.nodes[0]);saveSelection();invalidate();}
+});
+layerSelect.addEventListener('change',()=>{
+  if(selectedVerse) {
+    byId('quran-verse-link').href=verseGraphHref(contextAt(selectedVerse));
+    byId('quran-verse-research').href=researchHref(contextAt(selectedVerse));
+
+  }
+  updateNavigation(selectedVerse||selectedGroup?.nodes[0]||nodes[0]);
+  saveSelection();
+  describe(detailed());
+  invalidate();
+});
+
+async function start() {
+  try{
+    makeGraph(await fetchData('/data/quran-graph.json','Kur’an grafı yüklenemedi.'));
+    surahSelect.replaceChildren(option('Sûre seç',''),...groups.map(group=>option(`${group.id}. ${group.name}`,String(group.id))));
+    for(const key of ['quran-surah','quran-layer','quran-in','quran-out','quran-reset'])byId(key).disabled=false;
+    if([...layerSelect.options].some(item=>item.value===initial.get('katman')))layerSelect.value=initial.get('katman');
+    resize();
+    new ResizeObserver(resize).observe(canvas);
+    const node=verseById.get(initial.get('ayet'));
+    if(node){selectGroup(node.group);void openVerse(node,canvas);}
+    else {
+      const group=groups.find(item=>item.id===Number(initial.get('sure')));
+      if(group)selectGroup(group);
+    }
+  }catch{
+    status.textContent='Kur’an grafı yüklenemedi. ';
+    const retry=document.createElement('button');
+    retry.textContent='Tekrar dene';
+    retry.addEventListener('click',()=>void start(),{once:true});
+    status.append(retry);
+  }
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+void start();

@@ -2,15 +2,19 @@
 <html lang="tr">
 <head>
  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
- <meta name="theme-color" content="#123e3b"><meta name="description" content="Kur’an ayetleri arasındaki ilişkileri keşfedin. Ayet, hadis ve tefsir çalışmalarını kaynaklarıyla birlikte inceleyin.">
+ <meta name="theme-color" content="#f7f3e8"><meta name="description" content="Kur’an ayetleri arasındaki ilişkileri keşfedin. Ayet, hadis ve tefsir çalışmalarını kaynaklarıyla birlikte inceleyin.">
  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
  <title>Âyet Atlası — Kur’an araştırma alanı</title>
- <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/ontology.css"><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/graph-explorer.css">
+ <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/ontology.css"><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/graph-explorer.css"><link rel="stylesheet" href="/graph-theme.css"><link rel="stylesheet" href="/research-shell.css">
 </head>
-<body>
+<body class="atlas-research">
  <a href="#main" class="skip-link">İçeriğe geç</a>
- <div id="app"><div class="boot"><div class="boot-logo">Â</div><h1>Âyet Atlası</h1><p>Kur’an araştırma alanınız hazırlanıyor.</p><span class="loader" aria-label="Yükleniyor"></span></div></div>
+ <header class="atlas-shell-header"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">Â</span><span>Âyet Atlası</span></a><nav aria-label="Ana gezinme"><a href="/harita.html">Kur’an grafı</a><a href="/">Sûreler</a><a id="research-verse-graph" href="/sureler.html">Ayet grafı</a><a id="research-main-link" href="/sureler.html#sure=1&amp;incele=1">Araştırma</a></nav></header>
+ <div id="app"><div class="boot"><div class="boot-logo">Â</div><h1>Âyet Atlası</h1><p>Araştırma araçları yükleniyor…</p><span class="loader" aria-label="Yükleniyor"></span></div></div>
  <div id="modal-root"></div><div id="toast" class="toast" role="status" aria-live="polite"></div>
- <script type="module" src="/app.mjs"></script>
+ <script type="module">
+ if (location.hash) import('./app.mjs');
+ else location.replace('./sureler.html#sure=1&incele=1');
+ </script>
 </body>
 </html>

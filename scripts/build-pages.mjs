@@ -3,8 +3,9 @@ import {resolve,relative} from 'node:path';
 import {createHash} from 'node:crypto';
 import {deflateSync} from 'node:zlib';
 
-const shell=['index.html','sureler.html','nisa-orneklem.html','surah-network.mjs','surah-network.css','surah-studies.mjs','surah-studies.css','verse-reader.mjs','verse-reader.css','nisa-study.mjs','nisa-study.css','icon.svg'];
-const data=['corpus.json','meaning-graph.json','surah-network.json','surah-progress.json','surah-meaning.ttl','linguistic-links.json','nisa-study.json','nisa-study.ttl','NOTICE.txt','NOTICE-v4.txt'];
+const shell=['index.html','harita.html','quran-graph.mjs','quran-graph.css','sureler.html','nisa-orneklem.html','surah-network.mjs','surah-network.css','surah-studies.mjs','surah-studies.css','verse-reader.mjs','verse-reader.css','graph-theme.css','graph-ui.mjs','nisa-study.mjs','nisa-study.css','icon.svg'];
+const fonts=['sourcesans3-latin.woff2','sourcesans3-latin-ext.woff2','notonaskharabic-arabic.woff2','sourcesans3-OFL.txt','notonaskharabic-OFL.txt'];
+const data=['corpus.json','quran-graph.json','meaning-graph.json','surah-network.json','surah-progress.json','surah-meaning.ttl','linguistic-links.json','nisa-study.json','nisa-study.ttl','NOTICE.txt','NOTICE-v4.txt'];
 const names=['arastirma.html','manifest.webmanifest','sw.js',...shell];
 function prefixPaths(text,base){
  // Only rewrite known app paths, not external source URLs or SVG closing tags.
@@ -26,28 +27,29 @@ export async function buildPages(root){
  if(!/^\/(?:[a-zA-Z0-9_.-]+\/)*$/.test(base)||base.includes('..'))throw Error('Invalid Pages base path');
  const src=resolve(root,'dist'),out=resolve(root,'dist-pages');
  await rm(out,{recursive:true,force:true});await mkdir(resolve(out,'data'),{recursive:true});await mkdir(resolve(out,'domain'),{recursive:true});
- for(const f of shell){let c=await readFile(resolve(src,f),'utf8');if(/\.(html|mjs|css)$/.test(f)){c=prefixPaths(c,base);c=c.replaceAll('Hadis, tefsir ve çalışma araçları ↗','Kaynaklar ve yayın kapsamı ↗').replaceAll('Genel haritada aç','Kaynaklar ve yayın kapsamı');}await writeFile(resolve(out,f),c);}
+ for(const f of shell){let c=await readFile(resolve(src,f),'utf8');if(/\.(html|mjs|css)$/.test(f)){c=prefixPaths(c,base);c=c.replaceAll('Hadis, tefsir ve çalışma araçları','Kaynaklar ve yayın kapsamı ↗').replaceAll('Tefsir, hadis ve ayrıntılı rol analizi','Kaynaklar ve yayın kapsamı');}await writeFile(resolve(out,f),c);}
+ await cp(resolve(src,'fonts'),resolve(out,'fonts'),{recursive:true});
  for(const f of data)await cp(resolve(src,'data',f),resolve(out,'data',f));
  await cp(resolve(src,'data/surah-studies'),resolve(out,'data/surah-studies'),{recursive:true});
- await cp(resolve(src,'domain/surah-transport.mjs'),resolve(out,'domain/surah-transport.mjs'));
+ for(const file of ['surah-transport.mjs','workspace.mjs','engine.mjs'])await cp(resolve(src,'domain',file),resolve(out,'domain',file));
  await cp(resolve(src,'build-info.json'),resolve(out,'build-info.json'));
  const progress=JSON.parse(await readFile(resolve(out,'data/surah-progress.json'),'utf8'));
  // Preserve the derived manifest's data shape; only adapt paths for Pages.
  function adapt(v){if(Array.isArray(v))return v.map(adapt);if(v&&typeof v==='object')return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,adapt(x)]));return typeof v==='string'&&v.startsWith('/data/')?base+v.slice(1):v;}
  await writeFile(resolve(out,'data/surah-progress.json'),JSON.stringify(adapt(progress)));
  const version=createHash('sha256').update(await readFile(resolve(out,'build-info.json'))).digest('hex').slice(0,20);
- const manifest={id:base,name:'Âyet Atlası — Kur’an’ın Anlam Haritası',short_name:'Âyet Atlası',lang:'tr',description:'Ayet ve sûreler arasında gerekçeli anlam ilişkileri',start_url:base,scope:base,display:'standalone',background_color:'#f4f6f5',theme_color:'#123e3b',icons:[192,512].map(s=>({src:base+'icon-'+s+'.png',sizes:s+'x'+s,type:'image/png',purpose:'any'}))};
+ const manifest={id:base,name:'Âyet Atlası — Kur’an’ın Anlam Haritası',short_name:'Âyet Atlası',lang:'tr',description:'Ayet ve sûreler arasında gerekçeli anlam ilişkileri',start_url:base,scope:base,display:'standalone',background_color:'#f7f3e8',theme_color:'#f7f3e8',icons:[192,512].map(s=>({src:base+'icon-'+s+'.png',sizes:s+'x'+s,type:'image/png',purpose:'any'}))};
  await writeFile(resolve(out,'manifest.webmanifest'),JSON.stringify(manifest));
  for(const s of [192,512])await writeFile(resolve(out,'icon-'+s+'.png'),png(s));
- const about='<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Âyet Atlası · Kaynaklar</title><link rel="stylesheet" href="'+base+'nisa-study.css"><main style="max-width:740px;margin:2rem auto;padding:1rem"><a href="'+base+'">← Sûre haritası</a><h1>Kaynaklar ve yayın kapsamı</h1><p>Bu GitHub Pages sürümü salt okunur araştırma önizlemesidir. Kişisel D1 notları, hesap ve sunucu özellikleri bu yayına dahil değildir. İlişkiler bağımsız uzman onayı taşımaz; açık kapsamlar tamamlanmış değildir.</p><p>Arapça: <a href="https://tanzil.net/">Tanzil Uthmani 1.1</a>, özgün metin değiştirilmez. Türkçe meal: Ali Özek ve heyet, <a href="https://quranenc.com/en/browse/turkish_shahin/">QuranEnc</a>. Kur’an Yolu tefsir bağlantıları ilgili kayıtlarda gösterilir.</p><p><a href="'+base+'data/NOTICE.txt">Metin ve meal telif bildirimi</a> · <a href="'+base+'data/NOTICE-v4.txt">Araştırma anotasyonları ve lisansları</a> · <a href="https://github.com/utsenel/ayet-atlasi">Kaynak depo</a></p><p>Bu sürüm hesap veya not saklama hizmeti sunmaz. GitHub barındırması ve açılan harici kaynaklar kendi gizlilik koşullarına tabidir. Dağıtım koşulları ve bağımsız ilmî inceleme, nihai mağaza yayını öncesi ayrıca denetlenecektir.</p><a href="'+base+'sureler.html">Ayet grafını aç</a></main></html>';
+ const about='<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Âyet Atlası · Kaynaklar</title><link rel="stylesheet" href="'+base+'nisa-study.css"><main style="max-width:740px;margin:2rem auto;padding:1rem"><a href="'+base+'">← Sûre haritası</a><h1>Kaynaklar ve yayın kapsamı</h1><p>Bu GitHub Pages sürümü araştırma ve okuma önizlemesidir. Ayet notları bu tarayıcıda saklanır. Hesap ve sunucuda eşitleme özellikleri bağlı değildir. İlişkiler editoryal çalışma kayıtlarıdır.</p><p>Arapça: <a href="https://tanzil.net/">Tanzil Uthmani 1.1</a>, özgün metin değiştirilmez. Türkçe meal: Ali Özek ve heyet, <a href="https://quranenc.com/en/browse/turkish_shahin/">QuranEnc</a>. Kur’an Yolu tefsir bağlantıları ilgili kayıtlarda gösterilir.</p><p><a href="'+base+'data/NOTICE.txt">Metin ve meal telif bildirimi</a> · <a href="'+base+'data/NOTICE-v4.txt">Araştırma anotasyonları ve lisansları</a> · <a href="https://github.com/utsenel/ayet-atlasi">Kaynak depo</a></p><p>GitHub barındırması ve açılan harici kaynaklar kendi gizlilik koşullarına tabidir. Dağıtım koşulları ve bağımsız ilmî inceleme, nihai mağaza yayını öncesi ayrıca denetlenecektir.</p><a href="'+base+'sureler.html">Ayet grafını aç</a></main></html>';
  await writeFile(resolve(out,'arastirma.html'),about);
- for(const f of ['index.html','sureler.html','nisa-orneklem.html']){
+ for(const f of ['index.html','harita.html','sureler.html','nisa-orneklem.html']){
  let s=await readFile(resolve(out,f),'utf8');
  if(!s.includes('rel="manifest"'))s=s.replace('</head>','<link rel="manifest" href="'+base+'manifest.webmanifest"></head>');
  s=s.replace('</body>','<footer style="padding:1rem;text-align:center"><a href="'+base+'arastirma.html">Kaynaklar, lisanslar ve önizleme kapsamı</a> · <a href="'+base+'data/NOTICE.txt">Tanzil / QuranEnc</a></footer><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("'+base+'sw.js").catch(()=>{});</script></body>');
  await writeFile(resolve(out,f),s);
  }
- const precache=[...shell,'arastirma.html','manifest.webmanifest','icon-192.png','icon-512.png','domain/surah-transport.mjs','data/surah-network.json','data/surah-progress.json'];
+ const precache=[...shell,...fonts.map(f=>'fonts/'+f),'arastirma.html','manifest.webmanifest','icon-192.png','icon-512.png','domain/surah-transport.mjs','domain/workspace.mjs','domain/engine.mjs','data/quran-graph.json','data/surah-network.json','data/surah-progress.json'];
  const sw='const BASE='+JSON.stringify(base)+', CACHE='+JSON.stringify('ayet-atlasi-pages-'+version)+', SHELL='+JSON.stringify(precache.map(f=>base+f))+';\n'+
  'self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));\n'+
  'self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith("ayet-atlasi-pages-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));\n'+

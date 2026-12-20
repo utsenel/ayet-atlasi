@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#f7f3e8">
+ <title>Kur’an grafı · Âyet Atlası</title>
+ <meta name="description" content="114 sûrenin ve 6.236 ayetin bağlantı haritasını yakınlaştırarak keşfet.">
+ <link rel="icon" href="/icon.svg" type="image/svg+xml">
+ <link rel="manifest" href="/manifest.webmanifest">
+ <link rel="stylesheet" href="/nisa-study.css">
+ <link rel="stylesheet" href="/graph-theme.css">
+ <link rel="stylesheet" href="/quran-graph.css">
+</head>
+<body class="atlas-graph">
+ <a class="skip-link" href="#quran-main">İçeriğe geç</a>
+ <header class="atlas-shell-header"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">Â</span><span>Âyet Atlası</span></a><nav aria-label="Ana gezinme"><a href="/harita.html" aria-current="page">Kur’an grafı</a><a href="/">Sûreler</a><a id="quran-study" href="/sureler.html">Ayet grafı</a><a id="quran-research" href="/sureler.html#sure=1&amp;incele=1">Araştırma</a></nav></header>
+ <main id="quran-main" tabindex="-1">
+  <h1>Kur’an grafı</h1>
+  <p class="quran-caption">114 sûre · 6.236 ayet. Yakınlaştıkça ayetler görünür. Çizgiler, kaydı bulunan anlam veya analitik bağları gösterir.</p>
+  <section class="quran-reading study-reading" id="quran-reading" aria-labelledby="quran-reading-title" tabindex="-1" hidden>
+   <div class="study-reading-head"><h2 id="quran-reading-title">Seçili ayet</h2><button type="button" id="quran-close-reading">Meali kapat</button></div>
+   <div id="quran-reading-body" aria-live="polite"></div>
+   <div class="study-reading-actions"><a class="button primary-link" id="quran-verse-link">Ayet grafını aç</a><a class="button" id="quran-verse-research">Bu ayeti araştır</a></div>
+  </section>
+  <section class="quran-map" aria-label="Kur’an haritası">
+   <div class="quran-controls">
+    <label>Sûre <select id="quran-surah" disabled></select></label>
+    <label>Ayet <select id="quran-ayah" disabled></select></label>
+    <label>Bağlantılar <select id="quran-layer" disabled><option value="meaning">Anlam</option><option value="analytical">Analitik</option><option value="all">İkisi de</option></select></label>
+    <div class="quran-zoom" role="group" aria-label="Yakınlaştırma">
+     <button type="button" id="quran-out" aria-label="− Uzaklaştır" disabled>−</button><button type="button" id="quran-in" aria-label="+ Yakınlaştır" disabled>+</button><button type="button" id="quran-reset" disabled>Bütün Kur’an</button>
+    </div>
+   </div>
+   <div id="quran-status" class="quran-status" role="status">Graf yükleniyor…</div>
+   <canvas id="quran-canvas" tabindex="0" aria-label="Kur’an grafı" aria-describedby="quran-help"></canvas>
+   <p class="quran-help" id="quran-help">Bir sûreyi seçerek ayetlerine in. Haritayı kaydırmak için sürükle veya yön tuşlarını kullan. Yakınlaştırmak için + ve − tuşlarını, fare tekerleğini veya iki parmağını kullan.</p>
+  </section>
+ </main>
+ <script type="module" src="/quran-graph.mjs"></script>
+</body>
+</html>

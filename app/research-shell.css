@@ -1,0 +1,127 @@
+.atlas-research {
+  --surface: var(--paper);
+  --green-deep: var(--ink);
+  --green-light: var(--indigo-tint);
+  --gold: var(--copper);
+  --gold-light: var(--copper-tint);
+  --radius: 14px;
+}
+.atlas-research #app:has(> .sidebar) {
+  display: grid;
+  grid-template-columns: var(--sidebar) minmax(0, 1fr);
+  max-width: 1344px;
+  margin-inline: auto;
+}
+.atlas-research .sidebar {
+  position: static;
+  width: auto;
+  padding: 22px 14px;
+  background: transparent;
+  color: var(--ink);
+  border-inline-end: 1px solid var(--line);
+  z-index: auto;
+}
+.atlas-research .sidebar .nav { margin: 0; }
+.atlas-research :is(.nav-button, .advanced-tools summary) {
+  color: var(--muted);
+  min-height: 44px;
+}
+.atlas-research .nav-button:is(:hover, .active) {
+  color: var(--indigo);
+  background: var(--indigo-tint);
+}
+.atlas-research .advanced-tools {
+  margin-top: 12px;
+  border-color: var(--line);
+}
+.atlas-research .page {
+  min-width: 0;
+  margin-inline-start: 0;
+}
+.atlas-research .topbar {
+  position: static;
+  height: auto;
+  min-height: 64px;
+  background: transparent;
+  border-color: var(--line);
+}
+.atlas-research .topbar .crumb strong { font-family: inherit; font-size: 1rem; }
+.atlas-research .top-search { min-height: 44px; background: var(--paper); }
+.atlas-research .top-actions .icon-button { min-width: 44px; min-height: 44px; }
+.atlas-research :is(h1, h2, h3, .gx-heading h1, .atlas-heading h1) { font-family: inherit; }
+.atlas-research .arabic { font-family: "Noto Naskh Arabic", "Amiri", serif; }
+.atlas-research .bottom-nav {
+  background: var(--paper);
+  border-color: var(--line);
+}
+.atlas-research .bottom-nav button { min-height: 44px; }
+.atlas-research .bottom-nav button.active { color: var(--indigo); }
+.atlas-research :focus-visible {
+  outline: 3px solid var(--indigo);
+  outline-offset: 3px;
+}
+.research-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-block: 0 20px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+}
+.research-context > div:first-child { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.research-reference { font-size: 14px; color: var(--muted); }
+.research-context-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.research-context-actions .button { min-height: 44px; white-space: normal; }
+/* Carry the atlas palette through to the interactive research graph. */
+.atlas-research :is(.gx-heading, .gx-starts, .gx-workspace, .gx-footer) {
+  --gx-ink: var(--ink);
+  --gx-muted: var(--muted);
+  --gx-line: var(--line);
+  --gx-mint: var(--indigo-tint);
+  --gx-meaning: var(--indigo);
+  --gx-analytical: var(--copper);
+  --gx-tafsir: #726632;
+  --gx-context: #757365;
+  --gx-focus: var(--indigo);
+}
+.atlas-research .gx-space {
+  background: radial-gradient(circle, #d7d1c3 1px, transparent 1.1px) 0 0 / 20px 20px, #f3efe4;
+}
+.atlas-research :is(.gx-map-area, .gx-filter, .gx-map-tools) {
+  background: var(--paper);
+  border-color: var(--line);
+}
+.atlas-research :is(.gx-filter select, .gx-start, .gx-node) {
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--line);
+}
+.atlas-research .gx-start > span,
+.atlas-research :is(.gx-node-ref, .gx-node-gist) { color: var(--muted); }
+.atlas-research .gx-node.meaning { border-color: var(--indigo); }
+.atlas-research .gx-node.analytical { border-color: var(--copper); }
+.atlas-research :is(.gx-start, .gx-node)[aria-pressed="true"] {
+  color: var(--indigo);
+  background: var(--indigo-tint);
+  border-color: var(--indigo);
+  box-shadow: none;
+}
+.atlas-research :is(.gx-center, .gx-node.gx-center) {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: #fff;
+  box-shadow: none;
+}
+.atlas-research :is(.gx-center-kicker, .gx-center-gist) { color: #fff; }
+.atlas-research .gx-node strong { color: inherit; }
+
+@media (max-width: 760px) {
+  .atlas-research #app:has(> .sidebar) { display: block; }
+  .atlas-research .topbar { min-height: 54px; }
+  .atlas-research .top-search { width: 44px; }
+  .research-context { margin-bottom: 14px; }
+}
