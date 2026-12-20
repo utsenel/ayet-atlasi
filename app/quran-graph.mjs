@@ -14,13 +14,18 @@ const world = {width:1200,height:1010};
 const camera = {x:world.width / 2,y:world.height / 2,scale:1};
 const pointers = new Map();
 const nodes = [];
-let groups, edges, verseById, selectedGroup, selectedVerse, corpusPromise, readingToken = 0;
+const previews = [];
+const textScale = 8;
+const maxScale = 44;
+const previewWidth = 164, previewHeight = 62;
+let groups, edges, verseById, selectedGroup, selectedVerse, corpus, corpusPromise, readingToken = 0;
 let columns=12;
-let width = 0, height = 0, fit = 0, raf = 0, tap, suppressTap = false, basedOnDetail = false;
+let width = 0, height = 0, fit = 0, raf = 0, tap, suppressTap = false;
 
 const option = (text, value) => new Option(text, value);
 const caption = node => `${node.group.name} ${node.ayah}`;
 const detailed = () => camera.scale >= Math.max(fit * 2.7, 1.4);
+const graphLevel = () => camera.scale>=textScale?'text':detailed()?'verse':'surah';
 const layer = () => layerSelect.value === 'analytical' ? 'analytical' : 'meaning';
 const contextAt = node => ({id:node.id,layer:layer()});
 const screen = point => ({x:(point.x-camera.x)*camera.scale+width/2,y:(point.y-camera.y)*camera.scale+height/2});
@@ -69,7 +74,7 @@ function resize() {
   const rect=canvas.getBoundingClientRect();
   const nextHeight=canvas.clientHeight;
   if(!rect.width||!nextHeight)return;
-  const wasDetailed=fit>0&&detailed();
+  const level=fit>0?graphLevel():'surah';
   width=rect.width;
   height=nextHeight;
   const previous=fit;
@@ -81,8 +86,9 @@ function resize() {
     camera.y=focus?.y??world.height/2;
   }
   fit=Math.min(width/world.width,height/world.height);
-  camera.scale=previous?(camera.scale/previous)*fit:fit;
-  if(wasDetailed)camera.scale=Math.max(camera.scale,fit*2.7,1.4);
+  camera.scale=previous?Math.min(maxScale,(camera.scale/previous)*fit):fit;
+  if(level!=='surah')camera.scale=Math.max(camera.scale,fit*2.7,1.4);
+  if(level==='text')camera.scale=Math.max(camera.scale,textScale);
   const density=Math.min(devicePixelRatio||1,2);
   canvas.width=Math.round(width*density);
   canvas.height=Math.round(height*density);
@@ -94,20 +100,86 @@ function invalidate() {
   if (!raf) raf=requestAnimationFrame(()=>{raf=0;draw();});
 }
 
-function describe(detail) {
+function loadCorpus() {
+  corpusPromise ||= fetchData('/data/corpus.json','Meal yüklenemedi.').then(data=>{
+    corpus=new Map(data.verses.map(verse=>[verse.id,verse]));
+    invalidate();
+    return corpus;
+  }).catch(error=>{
+    corpusPromise=null;
+    throw error;
+  });
+  return corpusPromise;
+}
+
+function describe(level=graphLevel()) {
   const count=layers().reduce((total,kind)=>total+edges[kind].verses.length,0);
-  status.textContent=detail
-    ? (selectedGroup?`${selectedGroup.id}. ${selectedGroup.name} · ${selectedGroup.verseCount.toLocaleString('tr-TR')} ayet`:'Ayet düğümleri görünür')
-    : `Bütün Kur’an · ${count.toLocaleString('tr-TR')} kayıtlı bağ`;
-  basedOnDetail=detail;
-  canvas.dataset.level=detail?'verse':'surah';
+  const scope=selectedGroup?`${selectedGroup.id}. ${selectedGroup.name} · ${selectedGroup.verseCount.toLocaleString('tr-TR')} ayet`:'Ayet düğümleri';
+  status.textContent=level==='surah'?`Bütün Kur’an · ${count.toLocaleString('tr-TR')} kayıtlı bağ`:
+    level==='text'?`${scope} · Tam meal için bir ayet seç.`:scope;
+  if(level==='text'&&canvas.dataset.level!==level)void loadCorpus().catch(()=>{});
+  canvas.dataset.level=level;
+}
+
+function previewLines(text) {
+  const lines=[];
+  const maxWidth=previewWidth-16;
+  let line='';
+  for(const word of text.trim().split(/\s+/)) {
+    const candidate=line?`${line} ${word}`:word;
+    if(pen.measureText(candidate).width<=maxWidth){line=candidate;continue;}
+    if(lines.length||!line) {
+      let ending=line||word;
+      while(pen.measureText(ending+'…').width>maxWidth)ending=ending.slice(0,-1);
+      return [...lines,ending+'…'];
+    }
+    lines.push(line);
+    line=word;
+  }
+  if(pen.measureText(line).width>maxWidth) {
+    while(pen.measureText(line+'…').width>maxWidth)line=line.slice(0,-1);
+    line+='…';
+  }
+  return [...lines,line];
+}
+
+function drawVersePreviews(visible) {
+  if(!corpus)return;
+  const distance=({p})=>Math.hypot(p.x-width/2,p.y-height/2);
+  visible.sort((a,b)=>Number(b.node===selectedVerse)-Number(a.node===selectedVerse)||distance(a)-distance(b));
+  pen.textAlign='left';
+  for(const {node,p} of visible) {
+    const verse=corpus.get(node.id);
+    if(!verse?.translation)continue;
+    const x=Math.max(6,Math.min(width-previewWidth-6,p.x-previewWidth/2));
+    const y=p.y+8+previewHeight<=height-6?p.y+8:p.y-previewHeight-8;
+    if(y<6||previews.some(box=>Math.abs(box.x-x)<previewWidth+6&&Math.abs(box.y-y)<previewHeight+6))continue;
+    previews.push({node,x,y});
+    const active=node===selectedVerse;
+    pen.beginPath();
+    pen.roundRect(x,y,previewWidth,previewHeight,6);
+    pen.fillStyle=palette.paper;
+    pen.fill();
+    pen.strokeStyle=active?palette[layer()]:palette.line;
+    pen.lineWidth=active?2:1;
+    pen.stroke();
+    pen.fillStyle=palette[layer()];
+    pen.font='700 12px "Source Sans 3", sans-serif';
+    pen.fillText(caption(node),x+8,y+12);
+    pen.fillStyle=palette.ink;
+    pen.font='400 13px "Source Sans 3", sans-serif';
+    previewLines(verse.translation).forEach((line,index)=>pen.fillText(line,x+8,y+30+16*index));
+  }
 }
 
 function draw() {
   pen.clearRect(0,0,width,height);
   if(!groups)return;
-  const detail=detailed();
-  if(detail!==basedOnDetail||!canvas.dataset.level)describe(detail);
+  const level=graphLevel();
+  const detail=level!=='surah';
+  if(level!==canvas.dataset.level)describe(level);
+  previews.length=0;
+  const visible=[];
   const project = detail ? nodes : groups;
   const activePoint=detail?selectedVerse:selectedGroup;
   const inFrame=({x,y})=>x>=-8&&x<=width+8&&y>=-8&&y<=height+8;
@@ -142,6 +214,7 @@ function draw() {
       pen.arc(p.x,p.y,radius,0,Math.PI*2);
       pen.fillStyle=active?palette[layer()]:palette.ink;
       pen.fill();
+      if(level==='text'&&p.x>=0&&p.x<=width&&p.y>=0&&p.y<=height)visible.push({node:point,p});
       if(active||camera.scale>=5) {
         pen.font='600 12px "Source Sans 3", sans-serif';
         pen.strokeStyle=palette.paper;
@@ -167,11 +240,12 @@ function draw() {
       pen.fillText(point.name,p.x,p.y+boxHeight*.19,boxWidth-4);
     }
   }
+  if(level==='text')drawVersePreviews(visible);
 }
 
 function zoom(factor,x=width/2,y=height/2) {
   const before=camera.scale;
-  const after=Math.max(fit*.8,Math.min(Math.max(fit*16,10),before*factor));
+  const after=Math.max(fit*.8,Math.min(maxScale,before*factor));
   camera.x+=(x-width/2)*(1/before-1/after);
   camera.y+=(y-height/2)*(1/before-1/after);
   camera.scale=after;
@@ -192,7 +266,7 @@ function selectGroup(group,{center=true}={}) {
   ayahSelect.disabled=false;
   if(center)Object.assign(camera,{x:group.x,y:group.y,scale:Math.max(fit*3.4,Math.min(width,height)/125,1.55)});
   updateNavigation(group.nodes[0]);
-  describe(detailed());
+  describe();
   invalidate();
 }
 
@@ -217,11 +291,7 @@ async function openVerse(node,opener) {
   invalidate();
   if(opener)showSection(reading,{block:'nearest'});
   try{
-    corpusPromise ||= fetchData('/data/corpus.json','Meal yüklenemedi.').then(data=>new Map(data.verses.map(verse=>[verse.id,verse]))).catch(error=>{
-      corpusPromise=null;
-      throw error;
-    });
-    const verse=(await corpusPromise).get(node.id);
+    const verse=(await loadCorpus()).get(node.id);
     if(token!==readingToken)return;
     body.innerHTML=verseReadingHtml(verse);
     byId('quran-reading-actions').hidden=false;
@@ -242,6 +312,10 @@ function resetReading() {
 }
 
 function pick(x,y) {
+  if(graphLevel()==='text') {
+    const preview=previews.find(box=>x>=box.x&&x<=box.x+previewWidth&&y>=box.y&&y<=box.y+previewHeight);
+    if(preview){void openVerse(preview.node,canvas);return;}
+  }
   const detail=detailed();
   let nearest;
   let distance=detail?Math.max(10,Math.min(16,camera.scale*3)):Math.max(15,camera.scale*32);
@@ -323,7 +397,7 @@ byId('quran-reset').addEventListener('click',()=>{
   resetReading();
   updateNavigation(nodes[0]);
   saveSelection();
-  describe(false);
+  describe();
   invalidate();
 });
 surahSelect.addEventListener('change',()=>{
@@ -344,7 +418,7 @@ layerSelect.addEventListener('change',()=>{
   }
   updateNavigation(selectedVerse||selectedGroup?.nodes[0]||nodes[0]);
   saveSelection();
-  describe(detailed());
+  describe();
   invalidate();
 });
 
