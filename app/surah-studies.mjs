@@ -164,7 +164,10 @@ function readPreview(id,{research=false}={}){
  return `<section class="study-reading" aria-labelledby="study-reading-title" id="study-reading" tabindex="-1">
   <div class="study-reading-head"><h2 id="study-reading-title">${research?'Meal':h(label(id))+' · Meal'}</h2></div>
   ${verseReadingHtml(verse)}
-  ${!research?`<div class="study-reading-actions"><a class="button" href="${h(researchUrl(id,state.edge))}">Bu ayeti araştır</a></div>`:''}
+  ${!research?`<div class="study-reading-actions">
+    ${id!==state.focus?`<button type="button" class="button primary-link" data-action="focus" data-id="${h(id)}">${h(label(id))} ${state.view==='graph'?'grafını aç':'bağlantılarına git'}</button>`:''}
+    <a class="button" href="${h(researchUrl(id,state.edge))}">Bu ayeti araştır</a>
+  </div>`:''}
  </section>`;
 }
 function researchNotes(){
@@ -327,7 +330,7 @@ document.addEventListener('click',async event=>{
  else if(a==='retry')await pendingRetry?.();
  else if(a==='focus'){
   if(await focus(id)){
-   showSection(main.querySelector('#study-reading, .graph-center, .relation-table h2'));
+   showSection(main.querySelector('.graph-center, .relation-table h2'),{block:'nearest'});
    announce(`${label(id)} bağlantıları açıldı.`);
   }
  }
