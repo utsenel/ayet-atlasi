@@ -20,10 +20,10 @@ Keşfin merkezinde gerçek sûre ve ayet bağlantıları bulunur. Harita, sıcak
 
 ## Atlas ile araştırma arasındaki geçiş
 
-Sûre haritası, Ayet grafı ve Araştırma aynı üst gezinmeyi kullanır. Araştırma araçları bu gezinmenin altında yer alır. Grafikten veya mealden açılan araştırma, ilgili ayeti gösterir. Ayet grafına dönüş bağlantısı mevcut ayeti, geçerli bağlantı kaydını ve katmanı taşır. Çalışma defterine not eklerken incelenen ayet otomatik olarak seçilir.
+Ana gezinme Kur’an grafı, Sûreler, Ayet grafı, Araştırma ve Hikâyeler arasında geçiş sağlar. Tablet ve telefonda gezinme en alttadır. Grafikten veya mealden açılan araştırma, ilgili ayeti gösterir. Ayet grafına dönüş bağlantısı mevcut ayeti, geçerli bağlantı kaydını ve katmanı taşır. Çalışma defterine not eklerken incelenen ayet otomatik olarak seçilir.
 
 ## Bütün Kur’an ve ayet araştırması
 
-Kur’an grafında uzak görünüm sûreleri, yakın görünüm ayetleri verir. Grafın seçimleri sûre ve ayet menülerinden de yapılabilir. Görsel yakınlaştırma ilişki kanıtı üretmez; sadece kayıtlı anlam ve analitik bağlar çizilir. Seçili ayetin meali grafın üstünde açılır.
+Kur’an grafında uzak görünüm sûreleri, yakın görünüm ayetleri verir. Grafın seçimleri sûre ve ayet menülerinden de yapılabilir. Görsel yakınlaştırma ilişki kanıtı üretmez; sadece kayıtlı anlam ve analitik bağlar çizilir. Ayet seçildiğinde meal bölümü grafın hemen altında açılır. Arapça metin aynı bölümde isteğe bağlı açılır. Masaüstünde bağlantı gerekçesi yan sütunda, mobilde mealin altında yer alır.
 
-Ayet araştırması aynı sayfada açılır. Ayetin meali, anlam birimleri, bağlantı gerekçesi, metin araması ve notlar bu görünümde bulunur. Tefsir, hadis ve ayrıntılı inceleme araçlarına isteğe bağlı geçilir.
+Ayet araştırması aynı sayfada açılır. Araştırma kavram, Arapça ifade ve ayet referansıyla arama yapar. Eşleşen ayetleri ve kayıtlı anlam rotalarını gösterir. İncelenen ayetin gerekçesi, dayanakları, kaynakları ve notları aynı görünümde bulunur. Hikâyeler, mevcut editoryal okuma rotalarını ayet, meal ve adım gerekçesiyle sunar.

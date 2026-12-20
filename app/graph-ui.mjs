@@ -18,9 +18,9 @@ export function rememberFocus(root) {
   };
 }
 
-export function showSection(element) {
+export function showSection(element, {block = 'start'} = {}) {
   element?.focus({preventScroll: true});
-  element?.scrollIntoView({block: 'start'});
+  element?.scrollIntoView({block});
 }
 
 export function writeSelection(hash, trail, push) {
@@ -72,4 +72,22 @@ export function verseGraphHref(context) {
   const params = new URLSearchParams({sure: context.id.split(':')[0]});
   for (const [key, value] of atlasContextParams(context)) params.set(key, value);
   return '/sureler.html#' + params;
+}
+
+const escapeText = value => String(value ?? '').replace(/[&<>"']/g, character =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[character]);
+
+export function verseReadingHtml(verse) {
+  return `<p class="study-reading-text">${escapeText(verse.translation)}</p>
+    <small>Meal: Ali Özek ve heyet / QuranEnc</small>
+    <details class="inline-arabic">
+      <summary>Arapça metin</summary>
+      <p class="arabic" lang="ar" dir="rtl">${escapeText(verse.arabic)}</p>
+      <small>Arapça: Tanzil Uthmani</small>
+    </details>`;
+}
+
+export function setAtlasSelection(context) {
+  for (const link of document.querySelectorAll('[data-atlas-page="verse"]')) link.href=verseGraphHref(context);
+  for (const link of document.querySelectorAll('[data-atlas-page="research"]')) link.href=researchHref(context);
 }

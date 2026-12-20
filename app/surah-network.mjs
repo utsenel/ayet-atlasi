@@ -1,5 +1,4 @@
-import {createVerseReader} from './verse-reader.mjs';
-import {fetchData, rememberFocus, showSection, writeSelection, researchHref, verseGraphHref} from './graph-ui.mjs';
+import {fetchData, rememberFocus, showSection, writeSelection, researchHref, setAtlasSelection, verseGraphHref, verseReadingHtml} from './graph-ui.mjs';
 
 const main = document.querySelector('#network-main');
 const h=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -7,7 +6,8 @@ const norm=v=>String(v??'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\
 const fmt=n=>Number(n||0).toLocaleString('tr-TR');
 const typeLabels={narrative_resolved_by:'Anlatının açıklanması',explained_by:'Açıklama',specified_by:'Kapsamı ayrıntılandırma',conditioned_by:'Şart ve kapsam',illustrated_by:'Somut örnek',supported_by:'Gerekçe',complemented_by:'Tamamlayıcı okuma',contrasted_with:'Farkları karşılaştırma',principle_applied_by:'İlke ve uygulama',reformulated_by:'Farklı ifadeyle aynı yargı',cause_to_consequence:'Sebep ve sonuç',means_to_goal:'Araç ve amaç'};
 const state={surah:4,layer:'meaning',pair:null,page:0,edgePage:0,type:'all',query:'',trail:history.state?.atlasTrail || [],view:'graph',jump:'',notice:''};
-let network,manifest,bySurah,byRelation,reader,corpusPromise;
+let network,manifest,bySurah,byRelation,corpusPromise,mealRequest=0;
+let reading;
 const mobile=()=>matchMedia('(max-width:760px)').matches;
 const pageSize=()=>mobile()?4:6;
 const syncPage=()=>{state.page=Math.max(0,Math.floor(neighbors().findIndex(p=>p.id===state.pair)/pageSize()));};
@@ -81,29 +81,63 @@ function list() {
 function render(push=false){
  const restoreFocus=rememberFocus(main), catalogOpen=main.querySelector('#all-surahs')?.open;
  const s=bySurah.get(state.surah),c=manifest.metadata.counts,p=activePair();state.pair=p?.id||null;
- document.querySelector('#atlas-research-link').href=researchHref(context(s.defaultVerseId));
+ setAtlasSelection(context(reading?.id||s.defaultVerseId,reading?.relation));
  writeSelection('#sure='+state.surah+'&katman='+state.layer+(state.pair?'&bag='+encodeURIComponent(state.pair):''),state.trail,push);
  main.innerHTML=
  '<section class="network-intro"><div><h1>Kur’an’ı bağlantılarıyla oku.</h1><p>Sûreden ayete, ayetten başka bir ayete.<br class="desktop-break"> Her çizginin gerekçesine ve Arapça dayanağına ulaş.</p><a class="button primary-link network-overview-link" href="/harita.html">Bütün Kur’an grafını aç</a></div></section>'+
  '<section class="discovery-controls"><label class="surah-picker">İncelenen sûre<select id="network-surah" aria-label="Haritada sûre seç">'+manifest.surahs.map(x=>'<option value="'+x.id+'"'+(x.id===state.surah?' selected':'')+'>'+x.id+'. '+h(x.name)+'</option>').join('')+'</select></label><form id="jump-form"><label for="jump-input">Doğrudan ayete git</label><div><input id="jump-input" name="ayet" value="'+h(state.jump)+'" placeholder="Örn. 4:94 veya Bakara…" aria-describedby="network-notice" aria-invalid="'+Boolean(state.notice)+'" autocomplete="off" spellcheck="false"><button type="submit" aria-label="Git: Ayeti veya sûreyi aç">Git</button></div><p class="network-notice" id="network-notice" role="status">'+h(state.notice)+'</p></form><div class="network-tabs" role="group" aria-label="Sûre bağlantı katmanı"><button data-network-action="layer" data-id="meaning" class="'+(state.layer==='meaning'?'active':'')+'" aria-pressed="'+(state.layer==='meaning')+'">Anlam</button><button data-network-action="layer" data-id="analytical" class="'+(state.layer==='analytical'?'active':'')+'" aria-pressed="'+(state.layer==='analytical')+'">Analitik</button></div></section>'+
  '<p class="network-caption">'+(state.layer==='meaning'?'Açıklama, şart, gerekçe ve kapsam ilişkileri.':'Şart, istisna, söyleyen ve ifade yapılarının editoryal karşılaştırması.')+' Çizgiler kayıtlı ayet ilişkilerinden oluşur.</p>'+
  '<div class="network-view-bar"><h2>Sûre bağlantıları</h2><button class="view-toggle" data-network-action="view">'+(state.view==='graph'?'Liste görünümü':'Graf görünümü')+'</button></div>'+
- '<div class="network-workspace">'+(state.view==='graph'?graph():list())+pairDetail()+'</div>'+
+ '<div class="network-workspace"><div class="study-visual">'+(state.view==='graph'?graph():list())+networkReading()+'</div>'+pairDetail()+'</div>'+
  '<section class="reading-shortcuts"><div><h2>'+h(s.name)+' içinde dolaş</h2><p>'+fmt(s.counts.editorialVerses)+' / '+fmt(s.verseCount)+' ayette ilk inceleme'+(s.counts.partialVerses?' · '+s.counts.partialVerses+' açık kapsam notu':'')+'</p></div><a class="button primary-link" href="'+h(url(s.defaultVerseId))+'">Ayet bağlantılarını aç</a><button data-network-action="read" data-verse="'+s.id+':1">İlk ayetten okumaya başla</button></section>'+
  '<details class="all-surahs" id="all-surahs"><summary>114 sûreyi ve inceleme ilerlemesini gör</summary><p>'+fmt(c.editorialVerses)+' / 6.236 ayette ilk editoryal inceleme · '+fmt(c.partialVerses)+' kapsam notu açık. Arapça metin ve dil analizi bütün Kur’an’ı kapsar; anlam incelemesi sûre sırasıyla genişliyor.</p><label>Sûre ara<input id="catalog-query" type="search" placeholder="Sûre adı veya numarası" value="'+h(state.query)+'"></label><div class="mini-surah-grid" id="mini-surah-grid">'+catalog()+'</div></details>'+
  '<footer class="network-footer"><div><strong>Her bağlantı incelenebilir.</strong><p>Türkçe sunum, özgün Arapça dayanak, açık kaynak ve yorum sınırları. Editoryal ilişkiler bağımsız uzman onayı taşımaz.</p></div><a href="'+h(researchHref(context(s.defaultVerseId)))+'">Ayet araştırması</a><a href="/data/surah-network.json" download>Sûre grafını JSON indir</a></footer>';
  main.querySelector('#all-surahs').open=Boolean(catalogOpen);
  restoreFocus();
 }
-function selectSurah(id){
+function networkReading(){
+ const id=reading?.id;
+ if(!id)return '';
+ return `<section class="study-reading" id="network-reading" aria-labelledby="network-reading-title" tabindex="-1">
+  <h2 id="network-reading-title">${h(vName(id))} · Meal</h2>
+  ${reading?.verse?` ${verseReadingHtml(reading.verse)}<a class="button" href="${h(url(id,reading.relation))}">Ayet grafını aç</a>`
+   : reading?.failed?`<p role="alert">Meal yüklenemedi.</p><button data-network-action="read" data-verse="${h(id)}" data-edge="${h(reading.relation?.id)}">Tekrar dene</button>`
+   : '<p role="status">Meal yükleniyor…</p>'}
+ </section>`;
+}
+async function openMeal(id,relation){
+ const current=++mealRequest;
+ reading={id,relation};
+ render();
+ showSection(main.querySelector('#network-reading'),{block:'nearest'});
+ try{
+  const verse=await getVerse(id);
+  if(current!==mealRequest)return;
+  if(!verse)throw Error('Ayet bulunamadı.');
+  reading.verse=verse;
+ }catch{
+  if(current!==mealRequest)return;
+  reading.failed=true;
+ }
+ const focused=document.activeElement?.id==='network-reading';
+ render();
+ if(focused)main.querySelector('#network-reading').focus({preventScroll:true});
+}
+function clearReading(){
+ mealRequest++;
+ reading=null;
+}
+function selectSurah(id,{remember=true}={}){
  if(!bySurah.has(Number(id)))return;
- if(state.surah!==Number(id))state.trail.push(state.surah);
+ clearReading();
+ if(remember&&state.surah!==Number(id))state.trail.push(state.surah);
  state.surah=Number(id);state.page=0;state.edgePage=0;state.pair=null;state.type='all';state.notice='';render(true);
 }
 document.addEventListener('click',async event=>{
  const b=event.target.closest('[data-network-action]');if(!b)return;const a=b.dataset.networkAction,id=b.dataset.id;
  if(a==='surah'){selectSurah(id);showSection(document.querySelector('#network-surah'));}
  if(a==='pair'){
+  clearReading();
   state.pair=id;state.edgePage=0;state.type='all';syncPage();render(true);
   if(mobile())showSection(document.querySelector('#pair-detail'));
   document.querySelector('#network-announcement').textContent=sName(other(activePair()))+' bağlantıları gösteriliyor.';
@@ -112,9 +146,9 @@ document.addEventListener('click',async event=>{
  if(a==='layer'){state.layer=id;state.page=0;state.edgePage=0;state.type='all';state.pair=null;render(true);}
  if(a==='page'){state.page=Math.max(0,state.page+Number(b.dataset.delta));state.pair=neighbors()[state.page*pageSize()]?.id;state.type='all';state.edgePage=0;render(true);}
  if(a==='edge-page'){state.edgePage=Math.max(0,state.edgePage+Number(b.dataset.delta));render();}
- if(a==='back'&&state.trail.length){state.surah=state.trail.pop();state.pair=null;state.page=0;state.edgePage=0;state.type='all';render(true);}
+ if(a==='back'&&state.trail.length)selectSurah(state.trail.pop(),{remember:false});
  if(a==='retry'){await loadNetwork();document.querySelector('#network-surah')?.focus();}
- if(a==='read'){const r=byRelation.get(b.dataset.edge);await reader.open(b.dataset.verse,r?{...r,typeLabelTr:label(r)}:null,{trigger:b});}
+ if(a==='read'){const r=byRelation.get(b.dataset.edge);await openMeal(b.dataset.verse,r);}
 });
 document.addEventListener('change',e=>{if(e.target.id==='network-surah')selectSurah(e.target.value);if(e.target.id==='pair-type'){state.type=e.target.value;state.edgePage=0;render();}});
 document.addEventListener('input',e=>{if(e.target.id==='jump-input'){
@@ -126,7 +160,7 @@ document.addEventListener('input',e=>{if(e.target.id==='jump-input'){
  if(e.target.id==='catalog-query'){state.query=e.target.value;document.querySelector('#mini-surah-grid').innerHTML=catalog();}});
 document.addEventListener('submit',async e=>{
  if(e.target.id!=='jump-form')return;e.preventDefault();const value=document.querySelector('#jump-input').value.trim(),m=value.match(/^(\d+)\s*[:/.,]\s*(\d+)$/);
- if(m){const sid=Number(m[1]),ayah=Number(m[2]),s=bySurah.get(sid);if(s&&ayah>=1&&ayah<=s.verseCount){await reader.open(sid+':'+ayah,null,{trigger:document.querySelector('#jump-input')});return;}}
+ if(m){const sid=Number(m[1]),ayah=Number(m[2]),s=bySurah.get(sid);if(s&&ayah>=1&&ayah<=s.verseCount){await openMeal(sid+':'+ayah,null);return;}}
  const q=norm(value),s=manifest.surahs.find(s=>norm(s.name)===q||norm(s.transliteration)===q||String(s.id)===value);
  if(s){selectSurah(s.id);return;}state.notice=m?'Bu sûre ve ayet numarası bulunamadı. Örnek: 4:94.':'Sûre adı veya sûre:ayet biçimini kullan. Örnek: Nisâ ya da 4:94.';
  const input=document.querySelector('#jump-input');
@@ -134,7 +168,7 @@ document.addEventListener('submit',async e=>{
  document.querySelector('#network-notice').textContent=state.notice;
  input.focus();
 });
-matchMedia('(max-width:760px)').addEventListener('change',()=>{if(reader){syncPage();render();}});
+matchMedia('(max-width:760px)').addEventListener('change',()=>{if(network&&bySurah){syncPage();render();}});
 function restoreSelection() {
  const params=new URLSearchParams(location.hash.slice(1));
  const id=Number(params.get('sure'));
@@ -151,7 +185,7 @@ document.querySelector('.skip-link').addEventListener('click',event=>{
  event.preventDefault();
  showSection(main);
 });
-window.addEventListener('hashchange',()=>{if(reader)restoreSelection();});
+window.addEventListener('hashchange',()=>{if(network&&bySurah)restoreSelection();});
 async function loadNetwork() {
  main.setAttribute('aria-busy','true');
  try {
@@ -159,7 +193,6 @@ async function loadNetwork() {
   if(network.metadata.meaningSnapshotId!==manifest.metadata.meaningSnapshotId)throw Error('Harita sürümleri eşleşmiyor.');
   bySurah=new Map(manifest.surahs.map(s=>[s.id,s]));
   byRelation=new Map(network.relations.map(r=>[r.id,r]));
-  reader=createVerseReader({getVerse,label:vName,surahs:manifest.surahs,researchLink:(id,r)=>researchHref(context(id,r)),onExplore:async(id,r)=>{location.href=url(id,r);}});
   restoreSelection();
  }catch(error){
   main.innerHTML='<section class="loading"><h1>Harita açılamadı</h1><p role="alert">'+h(error.message)+'</p><button data-network-action="retry">Tekrar dene</button> <a href="/sureler.html">Ayet grafını aç</a></section>';
