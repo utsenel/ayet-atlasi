@@ -32,6 +32,8 @@ function showProgress(manifest) {
    ['İlk incelemesi yapılan ayet',format.format(data.editorialVerses)+' / '+format.format(data.verses)],
    ['Anlam önermesi bulunan ayet',data.meaningCoveredVerses],
    ['Gerekçeli anlam bağı',data.meaningRelations],
+   ['Editoryal yapı karşılaştırması',data.analyticalRelations],
+   ['Dil anotasyonu',data.linguisticRelations],
    ['Kaynak kontrolü yapılan ayet',data.sourceCheckedVerses],
    ['Açık kapsam notu bulunan ayet',data.partialVerses],
    ['Bağımsız uzman incelemesi tamamlanan ayet',data.expertReviewedVerses],

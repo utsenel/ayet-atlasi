@@ -372,6 +372,8 @@ body:is(.atlas-graph, .atlas-research) {
 .method-link { margin-top: 20px; }
 .method-link a { display: inline-flex; align-items: center; min-height: 44px; }
 .method-progress { margin-top: 16px; }
+#analitik { scroll-margin-top: 16px; }
+#analitik dd { margin: 4px 0 12px; }
 .method-filter { display: grid; gap: 4px; max-width: 25ch; }
 .method-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 8px 16px; }
 .method-metrics div { border-top: 1px solid var(--line); padding-top: 8px; }
