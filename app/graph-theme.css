@@ -402,6 +402,45 @@ body:is(.atlas-graph, .atlas-research) {
 .method-link { margin-top: 20px; }
 .method-link a { display: inline-flex; align-items: center; min-height: 44px; }
 .method-progress { margin-top: 16px; }
+.method-pipeline > p { max-width: 68ch; }
+.method-flow {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+}
+.method-flow li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: clamp(10px, 2.5vw, 22px);
+  padding-bottom: 20px;
+}
+.method-flow li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset: 30px auto 0 15px;
+  border-left: 2px solid var(--line);
+}
+.method-step-number {
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  align-self: start;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--indigo);
+  color: #fff;
+  font-weight: 700;
+}
+.method-step { padding-bottom: 10px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.method-step h3 { margin: 2px 0 5px; text-wrap: balance; }
+.method-step p { margin: 0 0 8px; }
+.method-step .method-output { margin: 8px 0 2px; color: var(--indigo); }
+.method-output strong { font-variant-numeric: tabular-nums; }
+.method-step :is(summary, .method-example) { min-height: 44px; padding-block: 10px; }
+.method-example { display: inline-block; }
+.method-step details p { max-width: 65ch; }
 #analitik { scroll-margin-top: 16px; }
 #analitik dd { margin: 4px 0 12px; }
 .method-filter { display: grid; gap: 4px; max-width: 25ch; }

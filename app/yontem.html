@@ -15,12 +15,55 @@
  <header class="atlas-shell-header"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">Â</span><span>Âyet Atlası</span></a><nav class="atlas-tabs" aria-label="Ana gezinme"><a href="/harita.html" data-atlas-page="map"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zm5-2v14m6-12v14"/></svg><span>Kur’an grafı</span></a><a href="/" data-atlas-page="surahs"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h14M2 5h.01M2 12h.01M2 19h.01"/></svg><span>Sûreler</span></a><a href="/sureler.html" data-atlas-page="verse"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 6h10m-9 2 3 7m5-7-3 7M7 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-5 11a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg><span>Ayet grafı</span></a><a href="/sureler.html#sure=1&amp;incele=1" data-atlas-page="research"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm5 12 5 5"/></svg><span>Araştırma</span></a><a href="/hikayeler.html" data-atlas-page="stories"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1m0-14c3-2 6-2 9-1v14c-3-1-6-1-9 1zm0 0v14"/></svg><span>Hikâyeler</span></a></nav></header>
  <main id="method-main" tabindex="-1">
   <h1>Yöntem ve çalışma ilerlemesi</h1>
-  <section class="story-route" aria-labelledby="method-title">
-   <h2 id="method-title">Ayet bağlantıları nasıl hazırlanıyor?</h2>
-   <ol>
-    <li>Ayet özgün Arapça ibareleri ve çevresindeki ayetlerle birlikte okunur. Bir ayette birden fazla yargı varsa ayrı anlam önermeleri olarak kaydedilir.</li>
-    <li>Bağlantıda ortak nokta, farklı bağlamlar ve varsa şart ya da istisna açıklanır. Arapça dayanak ilgili kayda eklenir.</li>
-    <li>Bir kaynak açıkça başka bir ayete atıf yapıyorsa kaynak kaydı gösterilir. Analitik yapı karşılaştırmaları grafın ayrı katmanında yer alır.</li>
+  <section class="story-route method-pipeline" aria-labelledby="method-title">
+   <h2 id="method-title">Kur’an metninden grafa</h2>
+   <p>Özgün Arapça metinden başlayan dört adım, önce incelenecek ayet çiftlerini bulur, sonra gerekçeli anlam bağlarını ve analitik karşılaştırmaları hazırlar.</p>
+   <ol class="method-flow" role="list">
+    <li>
+     <span class="method-step-number" aria-hidden="true">1</span>
+     <div class="method-step">
+      <h3>Metni vektörleştir</h3>
+      <p>Özgün Arapça korunur. Arama için Arapça ayet ve Türkçe meal ayrı ayrı sayısal temsillere, yani vektörlere dönüştürülür.</p>
+      <p class="method-output"><strong>6.236 ayet</strong> arama için hazırlanır.</p>
+      <details><summary>Modeller ve arama kanalları</summary>
+       <p>GPU profili <code>BAAI/bge-m3</code>, yerel CPU profili çok dilli MiniLM kullanır. Karakter benzerliği (TF-IDF), Arapça kök ve lemma üzerinden BM25, Türkçe BM25 ve ontoloji kayıtları da ayrı arama sinyalleri sağlar. Tam tarama özeti kapsamı kaydeder. Kullanılan model profili özette belirtilmez.</p>
+       <a href="https://github.com/utsenel/ayet-atlasi/tree/main/research/hybrid-v6">Tarama kodu</a>
+      </details>
+     </div>
+    </li>
+    <li>
+     <span class="method-step-number" aria-hidden="true">2</span>
+     <div class="method-step">
+      <h3>Aday bağları bul ve yeniden sırala</h3>
+      <p>Her ayet diğer 6.235 ayetle karşılaştırılır. Ayrı arama kanallarının adayları birleştirilir. Güçlü adaylar, iki ayetin yakın bağlamı birlikte değerlendirilerek yeniden sıralanır.</p>
+      <p class="method-output"><strong>38.881.460 yönlü karşılaştırma</strong> inceleme kuyruğunu besler.</p>
+      <details><summary>Sıralama ve inceleme kuyruğu</summary>
+       <p>Kanal sıraları RRF ile birleşir. Kanal kotaları, tek bir yöntemin sonuçlara baskın gelmesini azaltır. Çapraz kodlayıcı (<code>bge-reranker-v2-m3</code> ailesi) kısa aday listesindeki çiftleri yakın bağlamlarıyla yeniden sıralar. Açık kaynak atıfları ve mevcut kayıtlı bağlar korumalı kuyrukta tutulur.</p>
+       <a href="https://github.com/utsenel/ayet-atlasi/blob/main/work/hybrid-v6/FULL_QURAN_SCAN_SUMMARY.json">Tam tarama özeti</a>
+      </details>
+     </div>
+    </li>
+    <li>
+     <span class="method-step-number" aria-hidden="true">3</span>
+     <div class="method-step">
+      <h3>Anlam haritasını kur</h3>
+      <p>Editoryal incelemede ayetlerdeki yargılar ayrı önermeler olarak kaydedilir. Kabul edilen bağ, iki önermeyi özgün Arapça dayanakla birlikte açıklama, şart veya karşılaştırma gibi bir ilişkiyle birleştirir.</p>
+      <p class="method-output"><strong data-method-total="meaningPropositions">10.936</strong> önerme · <strong data-method-total="meaningRelations">7.809</strong> anlam bağı</p>
+      <details><summary>Bir adayın anlam bağına dönüşmesi</summary>
+       <p>İki uçta da önerme, Arapça ibare, bağın türü ve yönü, gerekçe ve kapsam kaydedilir. Ortak kök veya kalıp ifade yüzünden yanıltıcı görünen adaylar, elenme gerekçeleriyle saklanır. Fâtiha 2 ile Câsiye 36, “âlemlerin Rabbi” ifadesini açan bir örnektir.</p>
+       <a href="/sureler.html#sure=1&amp;ayet=1%3A2&amp;katman=meaning&amp;bag=s001h-r-lord-45-36">Fâtiha 2–Câsiye 36 bağını aç</a>
+      </details>
+     </div>
+    </li>
+    <li>
+     <span class="method-step-number" aria-hidden="true">4</span>
+     <div class="method-step">
+      <h3>Analitik katmanı hazırla</h3>
+      <p>Bu katmanda ibarelerin cümledeki görevi karşılaştırılır. Şartın hangi ifadeyi etkilediği, sözü kimin söylediği ve bir zamirin neye döndüğü Arapça dayanaklar üzerinden gösterilir.</p>
+      <p class="method-output"><strong data-method-total="analyticalRelations">674</strong> editoryal karşılaştırma · <strong data-method-total="linguisticRelations">6.869</strong> dil anotasyonu</p>
+      <a class="method-example" href="#analitik">Analitik yöntemi ve örneği gör</a>
+     </div>
+    </li>
    </ol>
    <p>İlk editoryal inceleme, kaynak kontrolü ve bağımsız uzman incelemesi ayrı aşamalardır.</p>
    <p>Araştırmada sık kullanılan bazı kavramlar editoryal olarak seçilmiş ayetlerle eşleştirilir. Hikâyelerdeki sıralamalar birer okuma önerisidir.</p>

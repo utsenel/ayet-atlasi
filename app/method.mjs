@@ -23,6 +23,10 @@ function showProgress(manifest) {
  const select=progress.querySelector('select');
  const list=progress.querySelector('dl');
  const {counts,meaningSnapshotId}=manifest.metadata;
+ for(const total of document.querySelectorAll('[data-method-total]')){
+  const value=counts[total.dataset.methodTotal];
+  if(Number.isFinite(value))total.textContent=format.format(value);
+ }
  select.append(...manifest.surahs.map(surah=>new Option(surah.id+'. '+surah.name,surah.id)));
 
  function render() {
