@@ -8,7 +8,8 @@ const main=document.querySelector('#study-main');
 const h=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cut=(text,n=145)=>String(text||'').length>n?String(text).slice(0,n-1)+'…':String(text||'');
 const types={narrative_resolved_by:'Anlatının açıklanması',explained_by:'Açıklama',specified_by:'Kapsamı ayrıntılandırma',conditioned_by:'Şart ve kapsam',illustrated_by:'Somut örnek',supported_by:'Gerekçe',complemented_by:'Tamamlayıcı okuma',contrasted_with:'Farkları karşılaştırma',principle_applied_by:'İlke ve uygulama',reformulated_by:'Farklı ifadeyle aynı yargı',cause_to_consequence:'Sebep ve sonuç',means_to_goal:'Araç ve amaç'};
-const state={surah:1,focus:null,mode:'meaning',language:false,view:'graph',pane:'graph',preview:null,edge:null,page:0,trail:history.state?.atlasTrail || [],query:'',notice:''};
+const state={surah:1,focus:null,mode:'meaning',language:false,view:'graph',pane:'graph',preview:null,neighbor:null,edge:null,page:0,trail:history.state?.atlasTrail || [],query:'',notice:''};
+const verificationExample='na-verification-triggers';
 let pendingRetry;
 let researchQuery='',searchResults=null,searchTools;
 let data,downloadData,verses,props,notes,manifest,loadToken=0,linguisticPromise,sharedPromise;
@@ -117,13 +118,57 @@ function roleNotes(p){
  const labels={speaker:'Söyleyen',actor:'Özne / katılımcı',patient:'İlgili varlık',addressee:'Muhatap'};
  return Object.entries(labels).map(([key,name])=>{const r=p?.[key];if(!r?.resolutionNoteTr)return '';return `<div class="role-note"><strong>${h(name)} nasıl çözümlendi?</strong><p>${h(r.resolutionNoteTr)}</p><div>${(r.resolutionContextVerseIds||[]).map(id=>sourceLink(sourceUrl(id),`${id} bağlamını aç`)).join(' · ')}</div></div>`;}).join('');
 }
-function endpoint(r,side){
- const id=r[`${side}VerseId`],p=state.mode==='meaning'?props.get(r[`${side}PropositionId`]):null,e=p?.evidence||r[`${side}Evidence`];
- return `<section class="endpoint"><div class="endpoint-head"><strong>${h(label(id))}</strong><span>${h(id)}</span><button class="endpoint-read" data-action="read" data-id="${h(id)}" data-edge="${h(r.id)}" aria-label="${h(label(id))} · Meali oku">Meali oku</button></div>${p?`<p>${h(p.statementTr)}</p>`:''}${evidence(e)}${p?`<ul class="facets">${facetList(p)}</ul><details><summary>Önermenin kapsamı</summary><p>${h(p.scopeTr)}</p>${roleNotes(p)}${(p.interpretationNotesTr||[]).map(n=>`<p>${h(n)}</p>`).join('')}</details>`:''}</section>`;
+function passageCard(id,{anchor,proposition,relationId,part,highlightCommand}={}){
+ const verse=verses.get(id);
+ const original=anchor?.text;
+ const commandStart=highlightCommand&&original?original.lastIndexOf(' ')+1:0;
+ const quote=original
+  ? `<p class="passage-quote" lang="ar" dir="rtl">${h(original.slice(0,commandStart))}<mark>${h(original.slice(commandStart))}</mark></p>`
+  : `<details class="passage-original"><summary>Arapça metin</summary><p class="passage-quote" lang="ar" dir="rtl">${h(verse?.arabic)}</p></details>`;
+ return `<section class="passage-card">
+  <h4>${h(label(id))}${part?` <small>· ${h(part)}</small>`:''}</h4>
+  ${quote}
+  <div><p>${h(proposition?.statementTr||cut(verse?.translation,180))}</p>
+   ${proposition?`<details><summary>Önermenin kapsamı</summary><p>${h(proposition.scopeTr)}</p>${roleNotes(proposition)}<ul class="facets">${facetList(proposition)}</ul>${(proposition.interpretationNotesTr||[]).map(note=>`<p>${h(note)}</p>`).join('')}</details>`:''}
+  </div>
+  <button type="button" data-action="read" data-id="${h(id)}" ${relationId?`data-edge="${h(relationId)}"`:''} aria-label="${h(label(id))}${part?` · ${h(part)}`:''} · Meali oku">Meali oku</button>
+ </section>`;
+}
+function passageComparison(relation){
+ const sides=['from','to'];
+ const internal=relation.fromVerseId===relation.toVerseId;
+ const comparison=sides.map((side,index)=>{
+  const id=relation[side+'VerseId'],proposition=props.get(relation[side+'PropositionId']);
+  const anchor=relation[side+'Evidence']||proposition?.evidence||relation.evidence?.[index];
+  return passageCard(id,{anchor,proposition,relationId:relation.id,part:internal?`${index+1}. ibare`:null,highlightCommand:relation.id===verificationExample});
+ }).join('');
+ return `<section class="passage-comparison" id="passage-comparison" aria-labelledby="passage-comparison-title" tabindex="-1">
+  <h3 id="passage-comparison-title">Pasajları karşılaştır</h3>
+  <p>${h(relation.bridgeTr||relation.contributionTr)}</p>
+  <div class="passage-pair">${comparison}</div>
+  ${relation.contributionTr&&relation.contributionTr!==relation.bridgeTr?`<h4>Birlikte ne açıklıyor?</h4><p>${h(relation.contributionTr)}</p>`:''}
+  ${relation.differenceTr?`<h4>Bağlam farkı</h4><p>${h(relation.differenceTr)}</p>`:''}
+  ${relation.scopeTr?`<h4>Karşılaştırmanın sınırı</h4><p>${h(relation.scopeTr)}</p>`:''}
+  ${relation.id===verificationExample?'<h4>Okuma sorusu</h4><p>Araştırmanın ardından her ayet hangi davranışa dikkat çekiyor?</p>':''}
+ </section>`;
+}
+function nearbyComparison(){
+ const index=data.verseIds.indexOf(state.focus);
+ const neighbors=[data.verseIds[index-1],data.verseIds[index+1]].filter(Boolean);
+ if(index<0||!neighbors.length)return '';
+ const neighbor=neighbors.includes(state.neighbor)?state.neighbor:neighbors.at(-1);
+ const ids=data.verseIds[index-1]===neighbor?[neighbor,state.focus]:[state.focus,neighbor];
+ return `<details class="context-panel passage-comparison" id="nearby-comparison">
+  <summary>Yakın bağlamı karşılaştır</summary>
+  <p>Sûre sırasındaki iki komşu ayeti birlikte oku.</p>
+  ${neighbors.length>1?`<label class="passage-neighbor" for="passage-neighbor">Komşu ayet
+   <select id="passage-neighbor">${neighbors.map(id=>`<option value="${h(id)}" ${id===neighbor?'selected':''}>${h(label(id))}</option>`).join('')}</select></label>`:''}
+  <div class="passage-pair">${ids.map(id=>passageCard(id)).join('')}</div>
+ </details>`;
 }
 function detail({showResearchLink=state.pane==='graph'}={}){
  const r=selected();
- if(!r)return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><h2>${state.mode==='meaning'?'Gerekçeli anlam bağı henüz yok':'Editoryal yapı bağı henüz yok'}</h2><p>${state.mode==='meaning'?'Meali ve varsa anlam önermelerini bu sayfada inceleyebilirsin.':'Arapça dil anotasyonlarını görmek için “Dil verilerini de göster” seçeneğini açabilirsin.'}</p><div class="detail-actions"><button data-action="read" data-id="${h(state.focus)}">Meali oku</button><button data-action="context">Ayet ve önermelerini aç</button>${showResearchLink?researchLink():''}</div></aside>`;
+ if(!r)return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><h2>${state.mode==='meaning'?'Gerekçeli anlam bağı henüz yok':'Editoryal yapı bağı henüz yok'}</h2><p>${state.mode==='meaning'?'Meali ve varsa anlam önermelerini bu sayfada inceleyebilirsin.':'Arapça dil anotasyonlarını görmek için “Dil verilerini de göster” seçeneğini açabilirsin.'}</p><div class="detail-actions"><button data-action="read" data-id="${h(state.focus)}">Meali oku</button><button data-action="context">Ayet ve önermelerini aç</button><button type="button" data-action="compare-nearby" aria-controls="nearby-comparison">Yakın bağlamı karşılaştır</button>${showResearchLink?researchLink():''}</div></aside>`;
  const target=other(r),siblings=relations().filter(e=>other(e)===target);
  const sources=[...new Set([...(r.sourceUrls||[]),sourceUrl(r.fromVerseId),sourceUrl(r.toVerseId)])];
  const badge=state.mode==='meaning'
@@ -131,7 +176,7 @@ function detail({showResearchLink=state.pane==='graph'}={}){
   : r.origin==='linguistic_annotation'
    ? (r.status==='source_annotation'?'Kaynak anotasyonu':'Dilsel karşılaştırma adayı')
    : 'Editoryal yapı karşılaştırması';
- return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><div class="detail-kicker">${h(badge)}</div><h2>${h(label(r.fromVerseId))} <span class="detail-pair">/ ${h(label(r.toVerseId))}</span></h2><span class="relation-label">${h(type(r))}</span>${siblings.length>1?`<div class="sibling-list" aria-label="Aynı ayetler arasındaki farklı bağlantılar">${siblings.map((e,i)=>`<button data-action="edge" data-id="${h(e.id)}" class="${e.id===r.id?'active':''}" aria-pressed="${e.id===r.id}">${i+1}. ${h(type(e))}</button>`).join('')}</div>`:''}<div class="why"><h3>Birlikte ne açıklıyor?</h3><p>${h(r.contributionTr||r.bridgeTr)}</p>${r.contributionTr&&r.bridgeTr!==r.contributionTr?`<p>${h(r.bridgeTr)}</p>`:''}${showResearchLink?researchLink():''}</div>${r.differenceTr||r.scopeTr?`<div class="difference"><h3>Fark ve kapsam</h3>${r.differenceTr?`<p>${h(r.differenceTr)}</p>`:''}${r.scopeTr?`<p class="scope">${h(r.scopeTr)}</p>`:''}</div>`:''}${endpoint(r,'from')}${endpoint(r,'to')}${r.sourceSummaryTr?`<p class="source-note">${h(r.sourceSummaryTr)}</p>`:''}<details class="sources"><summary>Kaynak ve kayıt bilgisi</summary><p>${state.mode==='meaning'?(r.status==='source_attributed'?'Tefsirde bu ayetler arasında kaynak atfı kayıtlıdır; önerme sınırları ve ilişki türü editoryal modellemedir.':'Arapça önermeler arasında gerekçeli editoryal ilişki.'):r.origin==='linguistic_annotation'?'Kaynak veya kural tabanlı Arapça dil anotasyonu. Bağımsız anlam ilişkisi olarak onaylanmamıştır.':'Arapça ibarelerden hazırlanmış editoryal yapı karşılaştırması.'} İlmî heyet onayı değildir.</p>${r.sourceAttribution?.locator?`<p>${h(r.sourceAttribution.locator)}</p>`:''}${r.sourceAttribution?.verification==='indexed_primary_page_checked'?'<p>Atıf, birincil kaynağın arama dizinindeki metni üzerinden kontrol edilmiştir.</p>':''}<div>${sources.map((url,i)=>sourceLink(url,`Kaynak ${i+1}`)).join('')}</div><p class="record-id">Kayıt: ${h(r.id)}</p></details><div class="detail-actions">${target!==state.focus?`<button class="primary" data-action="focus" data-id="${h(target)}">${h(label(target))} ile devam et</button>`:''}</div></aside>`;
+ return `<aside class="detail ${state.mode}" id="edge-detail" tabindex="-1"><div class="detail-kicker">${h(badge)}</div><h2>${h(label(r.fromVerseId))} <span class="detail-pair">/ ${h(label(r.toVerseId))}</span></h2><span class="relation-label">${h(type(r))}</span>${siblings.length>1?`<div class="sibling-list" aria-label="Aynı ayetler arasındaki farklı bağlantılar">${siblings.map((e,i)=>`<button data-action="edge" data-id="${h(e.id)}" class="${e.id===r.id?'active':''}" aria-pressed="${e.id===r.id}">${i+1}. ${h(type(e))}</button>`).join('')}</div>`:''} ${passageComparison(r)}${r.sourceSummaryTr?`<p class="source-note">${h(r.sourceSummaryTr)}</p>`:''}<details class="sources"><summary>Kaynak ve kayıt bilgisi</summary><p>${state.mode==='meaning'?(r.status==='source_attributed'?'Tefsirde bu ayetler arasında kaynak atfı kayıtlıdır; önerme sınırları ve ilişki türü editoryal modellemedir.':'Arapça önermeler arasında gerekçeli editoryal ilişki.'):r.origin==='linguistic_annotation'?'Kaynak veya kural tabanlı Arapça dil anotasyonu. Bağımsız anlam ilişkisi olarak onaylanmamıştır.':'Arapça ibarelerden hazırlanmış editoryal yapı karşılaştırması.'} İlmî heyet onayı değildir.</p>${r.sourceAttribution?.locator?`<p>${h(r.sourceAttribution.locator)}</p>`:''}${r.sourceAttribution?.verification==='indexed_primary_page_checked'?'<p>Atıf, birincil kaynağın arama dizinindeki metni üzerinden kontrol edilmiştir.</p>':''}<div>${sources.map((url,i)=>sourceLink(url,`Kaynak ${i+1}`)).join('')}</div><p class="record-id">Kayıt: ${h(r.id)}</p></details><div class="detail-actions">${target!==state.focus?`<button class="primary" data-action="focus" data-id="${h(target)}">${h(label(target))} ile devam et</button>`:''}</div></aside>`;
 }
 function nodeText(group){const r=group.edges[0],p=props.get(r.fromVerseId===group.id?r.fromPropositionId:r.toPropositionId);return state.mode==='meaning'?p?.statementTr||r.bridgeTr:r.bridgeTr;}
 function graph(){
@@ -245,6 +290,7 @@ function connectionSummary({research=false}={}){
  if(!relation)return `<section class="research-reason" aria-labelledby="research-reason-title">
   <h2 id="research-reason-title">Ayet bağlantıları</h2>
   <p>Bu katmanda kayıtlı bağlantı bulunamadı.</p>
+  <button type="button" class="button primary-link" data-action="compare-nearby" aria-controls="nearby-comparison">Yakın bağlamı karşılaştır</button>
  </section>`;
 
  const target=other(relation);
@@ -255,6 +301,7 @@ function connectionSummary({research=false}={}){
   <p class="research-kind">${h(type(relation))}</p>
   <p>${h(relation.contributionTr||relation.bridgeTr)}</p>
   ${relation.differenceTr?`<p><strong>Fark</strong> ${h(relation.differenceTr)}</p>`:''}
+  <button type="button" class="button primary-link" data-action="compare-passages" aria-controls="passage-comparison">Pasajları karşılaştır</button>
   ${research?(target!==state.focus?`<a href="${h(researchUrl(target,relation.id))}">${h(label(target))} ayetini incele</a>`:''):researchLink()}
  </section>`;
 }
@@ -271,6 +318,7 @@ function researchPane(){
    ${relation?detail():''}
    ${context()}
   </details>
+  ${nearbyComparison()}
   <details class="research-disclosure" id="research-tools" open>
    <summary>Notlar ve araçlar</summary>
    ${researchNotes()}
@@ -323,6 +371,7 @@ function render(push=false){
  <section class="mode-toolbar"><div class="mode-tabs" role="group" aria-label="Graf katmanı"><button data-action="mode" data-id="meaning" class="${state.mode==='meaning'?'active':''}" aria-pressed="${state.mode==='meaning'}">Anlam grafı</button><button data-action="mode" data-id="analytical" class="${state.mode==='analytical'?'active':''}" aria-pressed="${state.mode==='analytical'}">Analitik graf</button></div><button class="view-toggle" data-action="view">${state.view==='graph'?'Liste görünümü':'Graf görünümü'}</button></section>
  <p class="layer-caption">${state.mode==='meaning'?'Bir ayetin yargısı diğer ayetle nasıl açıklanıyor, sınırlanıyor veya karşılaştırılıyor?':`Şart, istisna, söyleyen ve ifade yapısı. <a href="/yontem.html#analitik">Analitik graf yöntemi</a>.`}</p>${state.mode==='analytical'?`<label class="language-toggle"><input type="checkbox" id="language-toggle" ${state.language?'checked':''}>Dil verilerini de göster <span>${c.linguisticRelations} anotasyon · anlam onayı değildir</span></label>`:''}
  ${state.notice?`<p class="scope" role="alert">${h(state.notice)}</p>`:''}${journey()}<div class="study-workspace"><div class="study-visual">${state.view==='graph'?graph():list()}${readPreview(state.preview&&verses.has(state.preview)?state.preview:state.focus)}</div>${graphExplanation()}</div>
+ ${nearbyComparison()}
  ${context()}
  ${data.analytical.guardrails.length?`<details class="guardrails" id="study-distinctions" open><summary>Bu sûrede korunan önemli ayrımlar</summary><div class="guard-grid">${data.analytical.guardrails.map(g=>`<article><h3>${h(g.titleTr)}</h3><p>${h(g.detailTr)}</p><span>${h(g.verseIds.join(' · '))}</span></article>`).join('')}</div></details>`:''}
  <details class="catalog-panel" id="surah-catalog" open><summary>Sûre dizini</summary><label class="catalog-search">Sûre ara<input id="surah-search" type="search" placeholder="Sûre adı veya numarası" value="${h(state.query)}"></label><div class="surah-grid" id="surah-grid" role="region" aria-label="Sûre listesi" tabindex="0">${catalogCards()}</div></details>
@@ -358,6 +407,17 @@ document.addEventListener('click',async event=>{
    showSection(main.querySelector('.graph-center, .relation-table h2'),{block:'nearest'});
    announce(`${label(id)} bağlantıları açıldı.`);
   }
+ }
+ else if(a==='compare-nearby'){
+  const panel=main.querySelector('#nearby-comparison');
+  panel.open=true;
+  showSection(panel.querySelector('summary'));
+ }
+ else if(a==='compare-passages'){
+  const comparison=main.querySelector('#passage-comparison');
+  const panel=comparison?.closest('details');
+  if(panel)panel.open=true;
+  showSection(comparison,{block:'start'});
  }
  else if(a==='edge'){
   selectEdge(id);
@@ -401,6 +461,10 @@ matchMedia('(max-width:760px)').addEventListener('change',()=>{if(data){selectEd
 document.addEventListener('change',async event=>{
  if(event.target.id==='surah-select')await loadSurah(Number(event.target.value),null,{push:true});
  else if(event.target.id==='verse-select')await focus(event.target.value);
+ else if(event.target.id==='passage-neighbor'){
+  state.neighbor=event.target.value;
+  render();
+ }
  else if(event.target.id==='language-toggle'){
   const input=event.target, target=data, token=loadToken;
   state.notice='';

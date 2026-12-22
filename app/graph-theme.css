@@ -272,6 +272,36 @@ body:is(.atlas-graph, .atlas-research) {
 }
 .study-reading small { display: block; color: var(--muted); margin-bottom: 8px; }
 .study-visual, .graph-explanation { min-width: 0; width: 100%; }
+.passage-comparison { margin-block: 14px; scroll-margin-top: 16px; }
+.passage-comparison h3, .passage-comparison h4 { margin: 0 0 6px; }
+.passage-comparison > h4 { margin-top: 14px; }
+.passage-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.passage-card {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 4;
+  align-items: start;
+  gap: 8px;
+  padding: clamp(7px, 1.5vw, 14px);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow-wrap: break-word;
+}
+.passage-card :is(h4, p) { margin: 0; }
+.passage-card strong { display: block; }
+.passage-card button { justify-self: start; }
+.passage-card h4 small { color: var(--muted); font-weight: 400; }
+.passage-neighbor { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-block: 8px 12px; }
+.passage-card .facets { overflow-wrap: anywhere; }
+.passage-card .passage-quote {
+  align-self: stretch;
+  padding: 6px;
+  font: clamp(19px, 3vw, 24px)/1.8 "Noto Naskh Arabic", serif;
+  background: var(--map);
+  border-radius: 6px;
+}
+.passage-quote mark { background: #f4d8a8; color: var(--ink); }
 .study-visual > .graph-panel { position: relative; top: auto; }
 .study-visual .study-reading, .quran-map .study-reading { margin-block: 12px 0; }
 .quran-map .study-reading { margin-inline: 12px; }
