@@ -24,10 +24,18 @@ from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Set, Tuple
 
 import numpy as np
-from rank_bm25 import BM25Okapi
-from sklearn.feature_extraction.text import TfidfVectorizer
 
+from lexical_numpy import CharTfidf
 from normalize import VerseRecord, tokenize_turkish
+
+try:
+    from rank_bm25 import BM25Okapi
+except ImportError:
+    from lexical_numpy import BM25Okapi
+try:
+    from sklearn.feature_extraction.text import TfidfVectorizer
+except ImportError:
+    TfidfVectorizer = None
 
 
 class RetrievalChannels:
@@ -64,8 +72,12 @@ class RetrievalChannels:
 
     def _build_ar_char_tfidf(self) -> None:
         t0 = time.perf_counter()
-        vec = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True)
-        self.ar_char_mat = vec.fit_transform([v.arabic_norm for v in self.verses])
+        texts = [v.arabic_norm for v in self.verses]
+        if TfidfVectorizer is None:
+            self.ar_char_scores = CharTfidf(texts, ngram_range=(3, 5)).cosine_to_all
+        else:
+            mat = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True).fit_transform(texts)
+            self.ar_char_scores = lambda idx: mat[idx].dot(mat.T).toarray().ravel()
         self.timings["index_ar_char_tfidf_s"] = round(time.perf_counter() - t0, 3)
 
     def _build_ar_morph_bm25(self) -> None:
@@ -195,7 +207,7 @@ class RetrievalChannels:
         """Score ALL 6,236 verses for a given query verse (self masked to -inf)."""
         scores: Dict[str, np.ndarray] = {}
 
-        s_char = np.asarray(self.ar_char_mat[query_idx].dot(self.ar_char_mat.T).toarray()).ravel().astype(np.float32)
+        s_char = np.asarray(self.ar_char_scores(query_idx)).astype(np.float32)
         s_char[query_idx] = -np.inf
         scores["ar_char_tfidf"] = s_char
 

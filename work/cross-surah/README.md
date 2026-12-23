@@ -4,6 +4,7 @@ Plan: [2026-12-23 ayet grafı iyileştirme](../../docs/superpowers/plans/2026-12
 
 - `lists/`: yalnız kapsaması izlenen çift listeleri. Bir çiftin listede olması bağ gerekçesi değildir.
 - `queues/`: karara bağlanması gereken adaylar. `decisions/`: kararlar. `follow-ups.md`: inceleme sırasında görülen, henüz kuyruğa alınmamış adaylar.
+- `candidates/`: aday üretiminin sayıları ve sıraları. Karar verilirken açılmaz; yalnız sonradan ölçüm için okunur.
 - `corrections/`: değiştirilen mevcut bağların eski hâli, yeni hâli ve gerekçesi. Doğrulayıcı yeni hâlin grafla aynı olduğunu denetler.
 - `samples/`: mevcut bağlardan alınan örneklem denetimi.
 - `audits/`: `npm run audit:graph -- --out <dosya>` çıktıları.
@@ -28,3 +29,20 @@ Her `queues/*.json` dosyası incelenecek çiftleri ve adayı getiren kanalları 
 `npm run validate:decisions` ve `npm test` şu durumlarda hata verir: kararsız aday, iki kez karara bağlanan çift, kuyrukta olmayan karar, grafta bulunmayan veya başka çifti bağlayan ilişki kimliği, ret edildiği hâlde grafta bağlı çift, kısa ya da başka çiftle aynı gerekçe, eksik ikinci kontrol.
 
 Kabul edilen bağların metni `data/meaning-seeds/cross-surah-*.json` paketlerindedir. Önermeler kendi sûre paketinde kalır; ortak aile yoksa önermenin yalnız `familyIds` listesine ekleme yapılır. Kaynak kaydı bulunan çiftte bağ, ancak kaynağın andığı konuyla aynı şeyi söylüyorsa `source_attributed` olur; başka bir yargı kuruyorsa kaynak URL'si taşısa da `editorial_reasoned` kalır.
+
+## Pilot: 100 çift (2026-12-23)
+
+Adaylar `research/hybrid-v6/export_cross_surah.py` ile üretildi. Sûreler arası anlam bağı olmayan 3.156 ayet tarandı, 13.764 tekil aday çift çıktı. 100 çift, 1.–5. sıraların her birinden 20 tane olmak üzere tohumlu kurayla seçildi; iyi görünen adaylar elle seçilmedi. BGE-M3 bu ortamda indirilemedi, yalnız sözcüksel ve yapısal kanallar kullanıldı.
+
+| Aday sırası | kabul | analitik | ret | beklemede |
+|---|---:|---:|---:|---:|
+| 1 | 8 | 3 | 6 | 3 |
+| 2 | 6 | 1 | 13 | 0 |
+| 3 | 2 | 2 | 15 | 1 |
+| 4 | 7 | 0 | 13 | 0 |
+| 5 | 7 | 1 | 11 | 1 |
+| Toplam | 30 | 7 | 58 | 5 |
+
+Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan her biri incelemeye değer görünüyor. Yirmişer çiftlik gruplar kesin sonuç için küçüktür.
+
+İkinci kontrol 100 çiftin 2'sinde ilk karara katılmadı ve bu çiftler beklemede kaldı. 35 çiftte ifade düzeltmesi istedi; bunların ikisinde bağın zayıf olduğu belirtildiği için çift beklemeye alındı, kalanların metni düzeltildi.

@@ -8,6 +8,8 @@ Bu dizin, [MEANING_METHOD_HYBRID_V6.md](../../docs/MEANING_METHOD_HYBRID_V6.md) 
 - `channels.py`: 5 bağımsız kanal (`ar_char_tfidf`, `ar_morph_bm25`, `tr_bm25`, `dense_ar/tr`, `ontology_struct`), uzman kanal kotalı birleşim + RRF, çoklu sinyal mutabakat kapısı ve uyarlanabilir rerank kesmesi.
 - `run.py`: `--profile colab-gpu` (`BAAI/bge-m3` + `BAAI/bge-reranker-v2-m3`) ve `--profile local-cpu` (ONNX `fastembed`) destekli, SQLite checkpoint’li sürdürülebilir CLI.
 - `export_queue.py`: Her tamamlanan sûre için Antigravity (Bölüm B) tarafından doğrudan incelenecek `surah-NNN.queue.json` aday kuyruğunu üretir.
+- `export_cross_surah.py`: Sûreler arası bağı olmayan ayetler için skorsuz aday kuyruğu üretir (`work/cross-surah/queues`). Embedding modeli gerektirmez.
+- `lexical_numpy.py`: `rank_bm25` ve `scikit-learn` kurulu değilse aynı formülleri numpy ile hesaplar.
 - `colab_part_a_discovery.ipynb`: Google Colab GPU (T4/L4/A100) üzerinde Google Drive checkpoint’li tek tıkla çalışan Bölüm A defteri.
 - `tests/test_hybrid_v6.py`: Korpus bütünlüğü, besmele ayrımı, QAC içerik-kökü filtresi, tam 43.645 karşılaştırma, çoklu sinyal kapısı ve uyarlanabilir kesme birim testleri.
 
