@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {validateDecisions,loadDecisionInputs,parseJsonl} from '../scripts/validate-decisions.mjs';
+import {validateCorrections,validateDecisions,loadDecisionInputs,parseJsonl} from '../scripts/validate-decisions.mjs';
 
 const verses=['1:1','1:2','2:1','2:2','3:1','3:2'].map(id=>({id}));
 const base=()=>({
@@ -50,9 +50,25 @@ test('gerekçe ve ikinci kontrol zorunludur; kalıp gerekçe ve çözülmemiş a
  assert.throws(()=>parseJsonl('{"a":1}\n{bozuk','d.jsonl'),/d\.jsonl:2/);
 });
 
+test('düzeltme kaydı eski ve yeni hâli taşır, yeni hâl grafla aynı olmalıdır',()=>{
+ const meaning=[{id:'m1',type:'complemented_by',bridgeTr:'yeni'}];
+ const ok={relationId:'m1',origin:'plan',before:{type:'cause_to_consequence',bridgeTr:'eski'},after:{type:'complemented_by',bridgeTr:'yeni'},reasonTr:'Metin iki ayet arasında bir sebep zinciri kurmaz.'};
+ const check=c=>validateCorrections({meaning,corrections:c}).join('\n');
+ assert.equal(check([ok]),'');
+ assert.match(check([{...ok,after:{...ok.after,bridgeTr:'başka'}}]),/bridgeTr grafla aynı değil/);
+ assert.match(check([{...ok,before:{type:'complemented_by',bridgeTr:'eski'}}]),/type değişmemiş/);
+ assert.match(check([{...ok,before:{bridgeTr:'eski'}}]),/eski hâli/);
+ assert.match(check([{...ok,reasonTr:'kısa'}]),/gerekçe yetersiz/);
+ assert.match(check([ok,ok]),/iki kez/);
+ assert.match(check([{...ok,relationId:'yok'}]),/grafta yok/);
+ assert.match(check([{...ok,after:null}]),/silindi denmiş ama grafta duruyor/);
+ assert.equal(check([{...ok,relationId:'yok',after:null}]),'');
+});
+
 test('depodaki karar defteri eksiksizdir ve tek bir kararın silinmesi yakalanır',async()=>{
  const input=await loadDecisionInputs();
  assert.deepEqual(validateDecisions(input).errors,[]);
+ assert.deepEqual(validateCorrections(input),[]);
  for(const q of input.queues){
   const i=input.decisions.findIndex(d=>d.queue===q.id);assert.ok(i>=0,q.id);
   const cut={...input,decisions:input.decisions.filter((_,j)=>j!==i)};

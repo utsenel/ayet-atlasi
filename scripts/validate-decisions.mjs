@@ -63,18 +63,41 @@ export function validateDecisions({verses,meaning,analytical,queues,decisions}){
  return {errors,queues:summary};
 }
 
+/** A changed relation keeps its old wording, its new wording and the reason. `after: null` records a removal. */
+export function validateCorrections({meaning,corrections}){
+ const errors=[],byId=new Map(meaning.map(r=>[r.id,r])),seen=new Set();
+ for(const c of corrections){
+  const r=byId.get(c.relationId),fail=m=>errors.push(`${c.relationId}: ${m}`);
+  if(seen.has(c.relationId))fail('iki kez düzeltilmiş');seen.add(c.relationId);
+  if((c.reasonTr?.trim()??'').length<30)fail('gerekçe yetersiz');
+  if(!c.origin)fail('düzeltmenin nereden çıktığı yazılmamış');
+  if(c.after===null){if(r)fail('silindi denmiş ama grafta duruyor');continue;}
+  if(!r){fail('düzeltilen bağ grafta yok');continue;}
+  const fields=Object.keys(c.after??{});
+  if(!fields.length||fields.join()!==Object.keys(c.before??{}).join())fail('eski hâli ve yeni hâli aynı alanları taşımalı');
+  for(const f of fields){
+   if(r[f]!==c.after[f])fail(`${f} grafla aynı değil`);
+   if(c.before?.[f]===c.after[f])fail(`${f} değişmemiş`);
+  }
+ }
+ return errors;
+}
+
 export async function loadDecisionInputs(){
  const read=async path=>JSON.parse(await readFile(resolve(ROOT,path),'utf8'));
  const files=async(dir,ext)=>(await readdir(resolve(ROOT,BASE,dir)).catch(e=>{if(e.code==='ENOENT')return [];throw e;})).filter(n=>n.endsWith(ext)).sort();
- const [corpus,meaning,network,queueFiles,decisionFiles]=await Promise.all([read('data/corpus.json'),read('data/meaning-graph.json'),read('data/surah-network.json'),files('queues','.json'),files('decisions','.jsonl')]);
+ const [corpus,meaning,network,queueFiles,decisionFiles,correctionFiles]=await Promise.all([read('data/corpus.json'),read('data/meaning-graph.json'),read('data/surah-network.json'),files('queues','.json'),files('decisions','.jsonl'),files('corrections','.jsonl')]);
  const queues=await Promise.all(queueFiles.map(n=>read(`${BASE}/queues/${n}`)));
- const decisions=(await Promise.all(decisionFiles.map(async n=>parseJsonl(await readFile(resolve(ROOT,BASE,'decisions',n),'utf8'),n)))).flat();
- return {verses:corpus.verses,meaning:meaning.relations,analytical:network.relations.filter(r=>r.layer==='analytical'),queues,decisions};
+ const lines=async(dir,names)=>(await Promise.all(names.map(async n=>parseJsonl(await readFile(resolve(ROOT,BASE,dir,n),'utf8'),n)))).flat();
+ const [decisions,corrections]=await Promise.all([lines('decisions',decisionFiles),lines('corrections',correctionFiles)]);
+ return {verses:corpus.verses,meaning:meaning.relations,analytical:network.relations.filter(r=>r.layer==='analytical'),queues,decisions,corrections};
 }
 
 if(process.argv[1]&&resolve(process.argv[1])===import.meta.filename){
- const {errors,queues}=validateDecisions(await loadDecisionInputs());
+ const input=await loadDecisionInputs(),{errors,queues}=validateDecisions(input);
+ errors.push(...validateCorrections(input));
  for(const q of queues)console.log(`${q.id}: ${q.total} aday · kabul ${q.kabul} · analitik ${q.analitik} · ret ${q.ret} · beklemede ${q.beklemede} · kararsız ${q.kararsiz}`);
+ console.log(`düzeltilen mevcut bağ: ${input.corrections.length}`);
  for(const e of errors)console.error('HATA '+e);
  if(errors.length)process.exitCode=1;else console.log('Karar defteri tutarlı.');
 }

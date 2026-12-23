@@ -4,6 +4,8 @@ Plan: [2026-12-23 ayet grafı iyileştirme](../../docs/superpowers/plans/2026-12
 
 - `lists/`: yalnız kapsaması izlenen çift listeleri. Bir çiftin listede olması bağ gerekçesi değildir.
 - `queues/`: karara bağlanması gereken adaylar. `decisions/`: kararlar. `follow-ups.md`: inceleme sırasında görülen, henüz kuyruğa alınmamış adaylar.
+- `corrections/`: değiştirilen mevcut bağların eski hâli, yeni hâli ve gerekçesi. Doğrulayıcı yeni hâlin grafla aynı olduğunu denetler.
+- `samples/`: mevcut bağlardan alınan örneklem denetimi.
 - `audits/`: `npm run audit:graph -- --out <dosya>` çıktıları.
 
 ## Plan ölçümüyle fark (2026-12-23, `fed19fc1402efe97`)
