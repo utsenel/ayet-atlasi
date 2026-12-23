@@ -117,7 +117,7 @@ Aynı konu (kapalı)
 
 - Kapsamdaki adayların %100'ü karara bağlanmış.
 - Mevcut Buhârî bağları ve Türkçedeki ayet atıfları ayrı ayrı raporlanır: kabul, ret, beklemede.
-- Pilotta kullanıcı 50 hadisi inceler. Bağların en az %95'i doğru ve anlamı değiştiren çeviri hatası sıfır değilse kurallar düzeltilir, pilot yinelenir.
+- Pilotta kullanıcı 50 hadisi inceler. Geçme ölçütü: bağların en az %95'i doğru ve anlamı değiştiren hiçbir çeviri hatası yok. Tutmazsa kurallar düzeltilir, pilot yinelenir.
 - Sonraki paketlerde rastgele %10 yeniden kontrol edilir.
 - `npm test`, `npm run build`, `npm run validate:worker` geçer.
 - Bağımsız uzman onayı alınmadıkça öyle sunulmaz.
