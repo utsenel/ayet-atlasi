@@ -12,7 +12,8 @@
     "pretest": "node scripts/prepare-data.mjs",
     "build:meaning": "node scripts/build-meaning.mjs",
     "progress:surahs": "node scripts/surah-progress.mjs",
-    "audit:graph": "node scripts/audit-meaning-graph.mjs"
+    "audit:graph": "node scripts/audit-meaning-graph.mjs",
+    "validate:decisions": "node scripts/validate-decisions.mjs"
   },
   "engines": {
     "node": ">=24"
