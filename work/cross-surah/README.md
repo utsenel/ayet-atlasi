@@ -27,7 +27,7 @@ Her `queues/*.json` dosyası incelenecek çiftleri ve adayı getiren kanalları 
 - `beklemede`: kaynak, gönderge veya yorum ayrımı çözülemedi ya da ikinci kontrol ilk kararla anlaşamadı (`check.result: anlasmazlik`).
 - `check` ikinci editoryal kontroldür; bağımsız uzman onayı değildir.
 
-`npm run validate:decisions` ve `npm test` şu durumlarda hata verir: kararsız aday, iki kez karara bağlanan çift, kuyrukta olmayan karar, grafta bulunmayan veya başka çifti bağlayan ilişki kimliği, ret edildiği hâlde grafta bağlı çift, kısa ya da başka çiftle aynı gerekçe, eksik ikinci kontrol.
+`npm run validate:decisions` ve `npm test` şu durumlarda hata verir: kararsız aday, iki kez karara bağlanan çift, kuyrukta olmayan karar, grafta bulunmayan veya başka çifti bağlayan ilişki kimliği, ret edildiği hâlde grafta bağlı çift, kısa ya da başka çiftle aynı gerekçe, eksik ikinci kontrol. Kuyrukta `secondCheck: "accepted"` yazıyorsa ikinci kontrol yalnız kabul ve analitik kayıtlarda zorunludur.
 
 Kabul edilen bağların metni `data/meaning-seeds/cross-surah-*.json` paketlerindedir. Önermeler kendi sûre paketinde kalır; ortak aile yoksa önermenin yalnız `familyIds` listesine ekleme yapılır. Kaynak kaydı bulunan çiftte bağ, ancak kaynağın andığı konuyla aynı şeyi söylüyorsa `source_attributed` olur; başka bir yargı kuruyorsa kaynak URL'si taşısa da `editorial_reasoned` kalır.
 
@@ -47,3 +47,14 @@ Adaylar `research/hybrid-v6/export_cross_surah.py` ile üretildi. Sûreler aras�
 Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan her biri incelemeye değer görünüyor. Yirmişer çiftlik gruplar kesin sonuç için küçüktür.
 
 İkinci kontrol 100 çiftin 2'sinde ilk karara katılmadı ve bu çiftler beklemede kaldı. 35 çiftte ifade düzeltmesi istedi; bunların ikisinde bağın zayıf olduğu belirtildiği için çift beklemeye alındı, kalanların metni düzeltildi.
+
+## Bütün Kur'an taraması (2026-12-23'te başladı)
+
+6.236 ayetin hepsi sorgu olarak kullanıldı; daha önce kararı verilmemiş ve grafta bağlı olmayan **23.689** sûreler arası çift çıktı (`candidates/tum-kuran.tsv`). 13.600'ü sûreler arası bağı olmayan 3.116 ayetten, 10.089'u zaten bağı olan ayetlerden gelir. Çekiliş yoktur: listedeki her çift okunup karara bağlanır. 22 ayet için (kesik harfler, çok kısa ayetler) aday çıkmadı.
+
+İlk kararda aday sırası ve skoru gösterilmez. Her kabul ve analitik kayıt bağımsız ikinci kontrolden geçer; anlaşmazlık `beklemede` kalır. Ret kararları ikinci kez okunmaz (`secondCheck: "accepted"`). Okumaları yapay zekâ yapar; uzman onayı değildir.
+
+| Paket | Çift | kabul | analitik | ret | beklemede |
+|---|---:|---:|---:|---:|---:|
+| tum-kuran-01 | 2.489 | 833 | 68 | 1.556 | 32 |
+| Bitti | 2.489 / 23.689 | 833 | 68 | 1.556 | 32 |

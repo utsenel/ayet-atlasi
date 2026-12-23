@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from channels import RetrievalChannels
-from export_cross_surah import candidates_for, pair_of, pick_even
+from export_cross_surah import candidates_for, format_rows, merge_queries, pair_of, pick_even
 from lexical_numpy import BM25Okapi, CharTfidf, char_wb_ngrams
 from normalize import load_corpus
 
@@ -65,6 +65,16 @@ class CandidateTests(unittest.TestCase):
         self.assertEqual(picked, pick_even(rows, 20, 7, 5))
         self.assertEqual([sum(p["rank"] == r for p in picked) for r in range(1, 6)], [4] * 5)
         self.assertEqual(len({p["queryVerse"] for p in picked}), 20)
+
+    def test_full_list_keeps_one_row_per_pair_and_marks_unlinked_queries(self) -> None:
+        rows = [
+            {"pair": ("2:1", "3:1"), "channels": ["x"], "queryVerse": "3:1", "rank": 4},
+            {"pair": ("2:1", "3:1"), "channels": ["y"], "queryVerse": "2:1", "rank": 2},
+            {"pair": ("1:9", "3:1"), "channels": ["x"], "queryVerse": "3:1", "rank": 1},
+        ]
+        merged = merge_queries(rows, linked={"3:1"})
+        self.assertEqual([(r["pair"], r["list"], r["rank"]) for r in merged], [(("1:9", "3:1"), 2, 1), (("2:1", "3:1"), 1, 2)])
+        self.assertEqual(format_rows(merged).splitlines()[2], "2:1\t3:1\t1\t2\tx,y")
 
 
 if __name__ == "__main__":

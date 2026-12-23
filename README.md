@@ -47,9 +47,9 @@ Bu kaynak snapshot'ının kapsamı:
 | Bu kayıtlar içinde açık kapsam | 0 ayet |
 | Henüz ilk inceleme kaydı bulunmayan | 0 ayet |
 | Sınırlı anlam önermesi | 10.936 |
-| Gerekçeli anlam ilişkisi | 7.871 |
-| Editoryal analitik ilişki | 681 |
-| Bağlantılı sûre çifti | 1.213 |
+| Gerekçeli anlam ilişkisi | 8.704 |
+| Editoryal analitik ilişki | 749 |
+| Bağlantılı sûre çifti | 1.302 |
 | Bağımsız uzman onayı | 0 ayet |
 
 114 sûrenin bütün ayetleri ilk editoryal turdan geçti; açık kapsam kaydı yoktur. İlk tur, bağların tamam veya hatasız olduğu anlamına gelmez. Sûreler arası adayların kararları, düzeltilen bağlar ve ölçümler [`work/cross-surah/`](work/cross-surah/README.md) içinde tutulur; bu çalışma sürüyor. Tablodaki sayılar `data/surah-progress.json` ve `data/surah-network.json` ile aynı olmak zorundadır, `npm test` bunu denetler.
@@ -72,7 +72,7 @@ Sûreler arası geçiş hedef sûrenin güncel grafını yükler. Mobilde dört,
 
 Sırayla `npm test`, `npm run build`, `npm run validate:worker` çalıştırılır. Arapça kaynak hash’i ve V3/V4 sürüm çizgisi korunur. Yeni kaynak paketleri gerekçeli bağlar ve yanlış çıkarım karşı örnekleriyle sınanır. İlk tur tamamlandığı için sıradaki iş sûreler arası adayların tek tek karara bağlanmasıdır. `npm run audit:graph` grafı ölçer, `npm run validate:decisions` karar defterini denetler.
 
-Bu public kaynak paketi 23 Aralık 2026'da Node.js **24.24.0** ile doğrulandı: **167 test geçti**, derleme ve derlenmiş Worker kontrolü başarıyla tamamlandı. Bu sonuç veri ve yazılım sözleşmelerini doğrular; bağımsız tefsir uzmanı onayı değildir.
+Bu public kaynak paketi 23 Aralık 2026'da Node.js **24.24.0** ile doğrulandı: **168 test geçti**, derleme ve derlenmiş Worker kontrolü başarıyla tamamlandı. Bu sonuç veri ve yazılım sözleşmelerini doğrular; bağımsız tefsir uzmanı onayı değildir.
 
 Önceki sürümün sayımları [V5 arşivinde](docs/README_V5_ARCHIVE.md) tarihsel kayıt olarak saklıdır. Güncel kapsamın kaynağı ilerleme manifestidir.
 

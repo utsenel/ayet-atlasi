@@ -18,6 +18,8 @@ export function parseJsonl(text,name){
 export function validateDecisions({verses,meaning,analytical,queues,decisions}){
  const errors=[],known=new Set(verses.map(v=>v.id)),byId=rows=>new Map(rows.map(r=>[r.id,r]));
  const meaningById=byId(meaning),analyticalById=byId(analytical),linked=new Set(meaning.map(r=>pairKey(r.fromVerseId,r.toVerseId)));
+ // A queue marked secondCheck:'accepted' only sends accepted links and analytical comparisons to the second reader.
+ const acceptedOnly=new Set(queues.filter(q=>q.secondCheck==='accepted').map(q=>q.id));
  const queued=new Map(),decided=new Map(),reasons=new Map();
  for(const q of queues)for(const {pair,channels} of q.pairs){
   const key=pairKey(...pair);
@@ -37,8 +39,9 @@ export function validateDecisions({verses,meaning,analytical,queues,decisions}){
   if(reason.length<30)fail('gerekçe yetersiz');
   else if(reasons.has(reason))fail(`${reasons.get(reason)} ile aynı gerekçe; her çift kendi gerekçesini taşır`);
   reasons.set(reason,key);
-  if(!CHECK_RESULTS.includes(d.check?.result)||!d.check?.noteTr?.trim())fail('ikinci kontrol sonucu ve notu gerekli');
-  else if(d.check.result==='anlasmazlik'&&d.decision!=='beklemede')fail('ikinci kontroldeki anlaşmazlık beklemede kalmalı');
+  const unchecked=!d.check&&acceptedOnly.has(d.queue)&&(d.decision==='ret'||d.decision==='beklemede');
+  if(!unchecked&&(!CHECK_RESULTS.includes(d.check?.result)||!d.check?.noteTr?.trim()))fail('ikinci kontrol sonucu ve notu gerekli');
+  else if(d.check?.result==='anlasmazlik'&&d.decision!=='beklemede')fail('ikinci kontroldeki anlaşmazlık beklemede kalmalı');
   const ids=d.relationIds??[];
   if(d.decision==='kabul'||d.decision==='analitik'){
    const layer=d.decision==='kabul'?meaningById:analyticalById;

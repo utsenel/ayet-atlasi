@@ -6,6 +6,11 @@ channel names but no scores or ranks: the first editorial decision must not see 
 separate origin file, so acceptance can be measured per rank after the decisions are written.
 
     python3 research/hybrid-v6/export_cross_surah.py --queue-id pilot-100 --pick 100 --seed 20261223
+
+With --all-verses nothing is drawn: every verse is a query, linked or not, and the whole candidate
+list goes to candidates/<queue-id>.tsv. Its pairs are then decided package by package.
+
+    python3 research/hybrid-v6/export_cross_surah.py --queue-id tum-kuran --all-verses
 """
 
 from __future__ import annotations
@@ -103,26 +108,60 @@ def pick_even(rows: List[dict], count: int, seed: int, per_verse: int) -> List[d
     return sorted(picked, key=lambda r: (order(r["pair"][0]), order(r["pair"][1])))
 
 
+def merge_queries(rows: List[dict], linked: Set[str]) -> List[dict]:
+    """One row per pair with its best rank. List 1: a verse without a cross-surah link asked for it."""
+    merged: Dict[Pair, dict] = {}
+    for row in rows:
+        kept = merged.setdefault(row["pair"], {"pair": row["pair"], "rank": row["rank"], "list": 2, "channels": set()})
+        kept["rank"] = min(kept["rank"], row["rank"])
+        kept["channels"] |= set(row["channels"])
+        if row["queryVerse"] not in linked:
+            kept["list"] = 1
+    return sorted(merged.values(), key=lambda r: (order(r["pair"][0]), order(r["pair"][1])))
+
+
+def format_rows(rows: List[dict]) -> str:
+    lines = ["\t".join([*r["pair"], str(r["list"]), str(r["rank"]), ",".join(sorted(r["channels"]))]) for r in rows]
+    return "\n".join(["a\tb\tlist\trank\tchannels", *lines]) + "\n"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--queue-id", required=True)
-    parser.add_argument("--pick", type=int, required=True)
-    parser.add_argument("--seed", type=int, required=True)
+    parser.add_argument("--pick", type=int)
+    parser.add_argument("--seed", type=int)
+    parser.add_argument("--all-verses", action="store_true")
     parser.add_argument("--per-verse", type=int, default=5)
     parser.add_argument("--jobs", type=int, default=4)
     args = parser.parse_args()
+    if not args.all_verses and (args.pick is None or args.seed is None):
+        parser.error("--pick and --seed are required unless --all-verses is given")
     queue_path = WORK / "queues" / f"{args.queue_id}.json"
-    if queue_path.exists():
-        raise SystemExit(f"{queue_path} already exists; a decided queue is not regenerated")
+    full_path = WORK / "candidates" / f"{args.queue_id}.tsv"
+    for path in (queue_path, full_path):
+        if path.exists():
+            raise SystemExit(f"{path} already exists; a decided queue is not regenerated")
 
     verses, corpus_hash = load_corpus(ROOT)
     channels = RetrievalChannels(verses, ROOT, ROOT / "research" / "hybrid-v6" / ".cache", corpus_hash, dense_backend="none")
     meaning, known = recorded_pairs()
     linked = {v for pair in meaning for v in pair}
-    open_verses = [v.index for v in verses if v.verse_id not in linked]
+    open_verses = [v.index for v in verses if args.all_verses or v.verse_id not in linked]
     _STATE.update(channels=channels, known=known, per_verse=args.per_verse)
     with Pool(args.jobs) as pool:  # fork: workers share the built indexes
         per_query = pool.map(_work, open_verses, chunksize=32)
+
+    if args.all_verses:
+        rows = merge_queries([r for rows in per_query for r in rows], linked)
+        full_path.write_text(format_rows(rows), "utf-8")
+        print(json.dumps({
+            "verses": len(open_verses),
+            "versesWithoutCandidates": sum(1 for r in per_query if not r),
+            "uniquePairs": len(rows),
+            "fromVersesWithoutLink": sum(1 for r in rows if r["list"] == 1),
+            "onlyFromLinkedVerses": sum(1 for r in rows if r["list"] == 2),
+        }, indent=1))
+        return
 
     unique: Dict[Pair, dict] = {}
     for row in (r for rows in per_query for r in rows):

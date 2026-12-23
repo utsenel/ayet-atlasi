@@ -50,6 +50,14 @@ test('gerekçe ve ikinci kontrol zorunludur; kalıp gerekçe ve çözülmemiş a
  assert.throws(()=>parseJsonl('{"a":1}\n{bozuk','d.jsonl'),/d\.jsonl:2/);
 });
 
+test('ikinci kontrolü yalnız kabullere yapan kuyrukta ret ve bekleyen kayıt kontrolsüz olabilir, kabul olamaz',()=>{
+ const only=mutate=>errors(x=>{x.queues[0].secondCheck='accepted';mutate(x);}).join('\n');
+ assert.equal(only(x=>{delete x.decisions[2].check;delete x.decisions[3].check;}),'');
+ assert.match(only(x=>{delete x.decisions[0].check;}),/1:1–2:1: ikinci kontrol/);
+ assert.match(only(x=>{delete x.decisions[1].check;}),/1:2–2:2: ikinci kontrol/);
+ assert.match(only(x=>{x.decisions[2].check={result:'uygun'};}),/ikinci kontrol/);
+});
+
 test('düzeltme kaydı eski ve yeni hâli taşır, yeni hâl grafla aynı olmalıdır',()=>{
  const meaning=[{id:'m1',type:'complemented_by',bridgeTr:'yeni'}];
  const ok={relationId:'m1',origin:'plan',before:{type:'cause_to_consequence',bridgeTr:'eski'},after:{type:'complemented_by',bridgeTr:'yeni'},reasonTr:'Metin iki ayet arasında bir sebep zinciri kurmaz.'};
