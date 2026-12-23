@@ -4,7 +4,7 @@ import {readFile,writeFile,readdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
 
 const ROOT=resolve(import.meta.dirname,'..');
-const LIST_DIR='work/cross-surah/lists';
+const LIST_DIRS=['work/cross-surah/lists','work/cross-surah/queues'];
 const verseOf=x=>typeof x==='string'?x:x?.verseId;
 const surahOf=id=>Number(id.split(':')[0]);
 export const compareVerses=(a,b)=>{const x=a.split(':').map(Number),y=b.split(':').map(Number);return x[0]-y[0]||x[1]-y[1];};
@@ -84,10 +84,19 @@ export function formatAudit(a){
  ].join('\n');
 }
 
+/** Tracked lists and review queues, both reduced to plain verse pairs. */
+export async function loadLists(){
+ const out=[];
+ for(const dir of LIST_DIRS)for(const n of (await readdir(resolve(ROOT,dir))).filter(n=>n.endsWith('.json')).sort()){
+  const list=JSON.parse(await readFile(resolve(ROOT,dir,n),'utf8'));
+  out.push({id:list.id,titleTr:list.titleTr,pairs:list.pairs.map(p=>p.pair??p)});
+ }
+ return out;
+}
+
 export async function runAudit(){
  const read=async path=>JSON.parse(await readFile(resolve(ROOT,path),'utf8'));
- const names=(await readdir(resolve(ROOT,LIST_DIR))).filter(n=>n.endsWith('.json')).sort();
- const [corpus,meaning,network,diyanet,tafsir,lists]=await Promise.all([read('data/corpus.json'),read('data/meaning-graph.json'),read('data/surah-network.json'),read('data/diyanet-relations-v2.json'),read('data/tafsir-insights-v4.json'),Promise.all(names.map(n=>read(`${LIST_DIR}/${n}`)))]);
+ const [corpus,meaning,network,diyanet,tafsir,lists]=await Promise.all([read('data/corpus.json'),read('data/meaning-graph.json'),read('data/surah-network.json'),read('data/diyanet-relations-v2.json'),read('data/tafsir-insights-v4.json'),loadLists()]);
  if(network.metadata.meaningSnapshotId!==meaning.metadata.snapshotId)throw Error('Sûre ağı ile anlam grafı farklı sürümde; önce derleyin.');
  return auditMeaningGraph({corpus,meaning,analytical:network.relations.filter(r=>r.layer==='analytical'),sourced:sourcedPairs(diyanet,tafsir),lists});
 }

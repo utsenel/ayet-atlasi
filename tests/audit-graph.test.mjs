@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {auditMeaningGraph,formatAudit,sourcedPairs} from '../scripts/audit-meaning-graph.mjs';
+import {auditMeaningGraph,formatAudit,loadLists,sourcedPairs} from '../scripts/audit-meaning-graph.mjs';
 
 const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
 const V=(id)=>({id,surah:Number(id.split(':')[0]),ayah:Number(id.split(':')[1]),arabic:'x',translation:'x'});
@@ -39,12 +39,12 @@ test('kaynaklı çiftler iki sicilden tekilleştirilir; editoryal karşılaştı
 });
 
 test('gerçek veri: sayımlar derlenmiş grafla ve ilerleme manifestiyle uyuşur, listeler planla aynı boydadır',async()=>{
- const [c,m,p,network,diyanet,tafsir,l1,l2]=await Promise.all(['data/corpus.json','data/meaning-graph.json','data/surah-progress.json','data/surah-network.json','data/diyanet-relations-v2.json','data/tafsir-insights-v4.json','work/cross-surah/lists/sourced-38.json','work/cross-surah/lists/development-30.json'].map(read));
+ const [c,m,p,network,diyanet,tafsir]=await Promise.all(['data/corpus.json','data/meaning-graph.json','data/surah-progress.json','data/surah-network.json','data/diyanet-relations-v2.json','data/tafsir-insights-v4.json'].map(read)),lists=await loadLists(),size=id=>lists.find(l=>l.id===id).pairs.length;
  assert.ok(network);
- const a=auditMeaningGraph({corpus:c,meaning:m,analytical:[],sourced:sourcedPairs(diyanet,tafsir),lists:[l1,l2]});
+ const a=auditMeaningGraph({corpus:c,meaning:m,analytical:[],sourced:sourcedPairs(diyanet,tafsir),lists});
  assert.equal(a.counts.propositions,p.metadata.counts.meaningPropositions);assert.equal(a.counts.relations,p.metadata.counts.meaningRelations);
  assert.equal(Object.values(a.types).reduce((n,t)=>n+t.total,0),a.counts.relations);
  assert.equal(a.surahs.reduce((n,s)=>n+s.withoutCrossSurah,0),a.counts.versesWithoutCrossSurahRelation);
- assert.equal(a.counts.sourcedPairs,62);assert.equal(l1.pairs.length,38);assert.equal(l2.pairs.length,30);
+ assert.equal(a.counts.sourcedPairs,62);assert.equal(size('sourced-38'),38);assert.equal(size('development-30'),30);
  const text=formatAudit(a);assert.match(text,/Sûreler arası bağ/);assert.ok(text.split('\n').length<60);
 });

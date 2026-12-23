@@ -2,7 +2,8 @@
 
 Plan: [2026-12-23 ayet grafı iyileştirme](../../docs/superpowers/plans/2026-12-23-ayet-grafi-iyilestirme.md). Bu dizin aday listelerini, kararları ve ölçümleri tutar; derlenen graf buradan üretilmez.
 
-- `lists/`: kapsaması izlenen çift listeleri. Bir çiftin listede olması bağ gerekçesi değildir.
+- `lists/`: yalnız kapsaması izlenen çift listeleri. Bir çiftin listede olması bağ gerekçesi değildir.
+- `queues/`: karara bağlanması gereken adaylar. `decisions/`: kararlar. `follow-ups.md`: inceleme sırasında görülen, henüz kuyruğa alınmamış adaylar.
 - `audits/`: `npm run audit:graph -- --out <dosya>` çıktıları.
 
 ## Plan ölçümüyle fark (2026-12-23, `fed19fc1402efe97`)
@@ -23,3 +24,5 @@ Her `queues/*.json` dosyası incelenecek çiftleri ve adayı getiren kanalları 
 - `check` ikinci editoryal kontroldür; bağımsız uzman onayı değildir.
 
 `npm run validate:decisions` ve `npm test` şu durumlarda hata verir: kararsız aday, iki kez karara bağlanan çift, kuyrukta olmayan karar, grafta bulunmayan veya başka çifti bağlayan ilişki kimliği, ret edildiği hâlde grafta bağlı çift, kısa ya da başka çiftle aynı gerekçe, eksik ikinci kontrol.
+
+Kabul edilen bağların metni `data/meaning-seeds/cross-surah-*.json` paketlerindedir. Önermeler kendi sûre paketinde kalır; ortak aile yoksa önermenin yalnız `familyIds` listesine ekleme yapılır. Kaynak kaydı bulunan çiftte bağ, ancak kaynağın andığı konuyla aynı şeyi söylüyorsa `source_attributed` olur; başka bir yargı kuruyorsa kaynak URL'si taşısa da `editorial_reasoned` kalır.
