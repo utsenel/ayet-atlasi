@@ -11,7 +11,8 @@
     "validate:worker": "node scripts/validate-worker.mjs",
     "pretest": "node scripts/prepare-data.mjs",
     "build:meaning": "node scripts/build-meaning.mjs",
-    "progress:surahs": "node scripts/surah-progress.mjs"
+    "progress:surahs": "node scripts/surah-progress.mjs",
+    "audit:graph": "node scripts/audit-meaning-graph.mjs"
   },
   "engines": {
     "node": ">=24"

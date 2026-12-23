@@ -1,0 +1,1012 @@
+{
+ "meaningSnapshotId": "2026.12.10.5-fed19fc1402efe97",
+ "counts": {
+  "propositions": 10936,
+  "relations": 7809,
+  "pairs": 7396,
+  "crossSurahRelations": 2478,
+  "crossSurahPairs": 2373,
+  "versesWithoutCrossSurahRelation": 3166,
+  "versesWithoutAnyRelation": 6,
+  "sourcedPairs": 62,
+  "sourcedPairsMissing": 40,
+  "complementedBy": 2235,
+  "sourceAttributed": 9,
+  "analyticalRelations": 674,
+  "crossSurahAnalytical": 70
+ },
+ "types": {
+  "complemented_by": {
+   "total": 2235,
+   "crossSurah": 727
+  },
+  "reformulated_by": {
+   "total": 1354,
+   "crossSurah": 1082
+  },
+  "specified_by": {
+   "total": 941,
+   "crossSurah": 172
+  },
+  "contrasted_with": {
+   "total": 857,
+   "crossSurah": 115
+  },
+  "supported_by": {
+   "total": 487,
+   "crossSurah": 137
+  },
+  "explained_by": {
+   "total": 463,
+   "crossSurah": 74
+  },
+  "narrative_resolved_by": {
+   "total": 428,
+   "crossSurah": 7
+  },
+  "cause_to_consequence": {
+   "total": 340,
+   "crossSurah": 7
+  },
+  "illustrated_by": {
+   "total": 263,
+   "crossSurah": 72
+  },
+  "conditioned_by": {
+   "total": 200,
+   "crossSurah": 26
+  },
+  "principle_applied_by": {
+   "total": 138,
+   "crossSurah": 51
+  },
+  "means_to_goal": {
+   "total": 103,
+   "crossSurah": 8
+  }
+ },
+ "sourcedMissing": [
+  "2:29–30:22",
+  "2:40–3:187",
+  "2:40–32:24",
+  "2:45–2:153",
+  "2:45–3:17",
+  "2:45–32:24",
+  "2:153–3:17",
+  "2:186–3:195",
+  "2:197–2:237",
+  "2:197–3:102",
+  "2:197–5:8",
+  "2:197–49:13",
+  "2:245–63:10",
+  "2:261–63:10",
+  "3:7–11:1",
+  "3:7–39:23",
+  "3:14–63:9",
+  "3:145–3:195",
+  "3:195–49:13",
+  "4:153–32:24",
+  "5:3–6:145",
+  "5:8–7:159",
+  "5:8–7:181",
+  "5:8–49:13",
+  "6:2–63:11",
+  "7:26–49:13",
+  "7:65–50:13",
+  "7:73–50:12",
+  "7:103–50:13",
+  "7:138–32:24",
+  "10:71–50:12",
+  "11:25–50:12",
+  "11:70–50:13",
+  "15:61–50:13",
+  "20:9–28:29",
+  "25:38–50:12",
+  "26:176–50:14",
+  "27:10–28:31",
+  "34:37–63:9",
+  "63:9–64:14"
+ ],
+ "lists": [
+  {
+   "id": "development-30",
+   "titleTr": "Geliştirme listesi",
+   "total": 30,
+   "inMeaningGraph": 0,
+   "analyticalOnly": 0,
+   "analytical": [],
+   "missing": [
+    "1:4–82:18",
+    "2:185–44:3",
+    "16:58–43:17",
+    "4:123–42:30",
+    "11:114–17:78",
+    "2:183–2:187",
+    "2:228–33:49",
+    "2:234–65:4",
+    "4:15–24:2",
+    "4:25–24:2",
+    "4:43–5:90",
+    "5:3–6:145",
+    "2:178–5:45",
+    "6:103–75:23",
+    "3:7–11:1",
+    "3:7–39:23",
+    "2:255–3:2",
+    "2:255–59:22",
+    "7:180–17:110",
+    "2:47–3:110",
+    "2:30–38:26",
+    "2:197–3:97",
+    "2:273–9:60",
+    "33:40–48:29",
+    "21:107–34:28",
+    "2:29–41:11",
+    "7:54–41:12",
+    "32:5–70:4",
+    "22:47–70:4",
+    "15:92–55:39"
+   ]
+  },
+  {
+   "id": "sourced-38",
+   "titleTr": "Kaynaklı olup anlam grafında bulunmayan çiftler",
+   "total": 38,
+   "inMeaningGraph": 0,
+   "analyticalOnly": 0,
+   "analytical": [],
+   "missing": [
+    "2:40–3:187",
+    "2:45–2:153",
+    "2:197–2:237",
+    "2:197–5:8",
+    "2:197–49:13",
+    "3:7–11:1",
+    "3:7–39:23",
+    "2:45–3:17",
+    "2:153–3:17",
+    "2:197–3:102",
+    "2:186–3:195",
+    "3:145–3:195",
+    "3:195–49:13",
+    "5:3–6:145",
+    "5:8–7:159",
+    "5:8–7:181",
+    "5:8–49:13",
+    "2:29–30:22",
+    "2:40–32:24",
+    "2:45–32:24",
+    "4:153–32:24",
+    "7:138–32:24",
+    "7:26–49:13",
+    "7:73–50:12",
+    "10:71–50:12",
+    "11:25–50:12",
+    "25:38–50:12",
+    "7:65–50:13",
+    "7:103–50:13",
+    "11:70–50:13",
+    "15:61–50:13",
+    "26:176–50:14",
+    "3:14–63:9",
+    "34:37–63:9",
+    "63:9–64:14",
+    "2:245–63:10",
+    "2:261–63:10",
+    "6:2–63:11"
+   ]
+  },
+  {
+   "id": "sourced-addendum-2",
+   "titleTr": "Planın 38'lik listesinde bulunmayan kaynaklı iki çift",
+   "total": 2,
+   "inMeaningGraph": 0,
+   "analyticalOnly": 0,
+   "analytical": [],
+   "missing": [
+    "20:9–28:29",
+    "27:10–28:31"
+   ]
+  }
+ ],
+ "surahs": [
+  {
+   "id": 1,
+   "name": "Fâtiha",
+   "verses": 7,
+   "withoutCrossSurah": 0,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 2,
+   "name": "Bakara",
+   "verses": 286,
+   "withoutCrossSurah": 149,
+   "withoutAnyRelation": 1
+  },
+  {
+   "id": 3,
+   "name": "Âl-i İmrân",
+   "verses": 200,
+   "withoutCrossSurah": 125,
+   "withoutAnyRelation": 1
+  },
+  {
+   "id": 4,
+   "name": "Nisâ",
+   "verses": 176,
+   "withoutCrossSurah": 102,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 5,
+   "name": "Mâide",
+   "verses": 120,
+   "withoutCrossSurah": 81,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 6,
+   "name": "En‘âm",
+   "verses": 165,
+   "withoutCrossSurah": 83,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 7,
+   "name": "A‘râf",
+   "verses": 206,
+   "withoutCrossSurah": 109,
+   "withoutAnyRelation": 1
+  },
+  {
+   "id": 8,
+   "name": "Enfâl",
+   "verses": 75,
+   "withoutCrossSurah": 49,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 9,
+   "name": "Tevbe",
+   "verses": 129,
+   "withoutCrossSurah": 94,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 10,
+   "name": "Yûnus",
+   "verses": 109,
+   "withoutCrossSurah": 75,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 11,
+   "name": "Hûd",
+   "verses": 123,
+   "withoutCrossSurah": 73,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 12,
+   "name": "Yûsuf",
+   "verses": 111,
+   "withoutCrossSurah": 94,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 13,
+   "name": "Ra‘d",
+   "verses": 43,
+   "withoutCrossSurah": 18,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 14,
+   "name": "İbrâhim",
+   "verses": 52,
+   "withoutCrossSurah": 28,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 15,
+   "name": "Hicr",
+   "verses": 99,
+   "withoutCrossSurah": 49,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 16,
+   "name": "Nahl",
+   "verses": 128,
+   "withoutCrossSurah": 76,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 17,
+   "name": "İsrâ",
+   "verses": 111,
+   "withoutCrossSurah": 58,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 18,
+   "name": "Kehf",
+   "verses": 110,
+   "withoutCrossSurah": 90,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 19,
+   "name": "Meryem",
+   "verses": 98,
+   "withoutCrossSurah": 64,
+   "withoutAnyRelation": 1
+  },
+  {
+   "id": 20,
+   "name": "Tâhâ",
+   "verses": 135,
+   "withoutCrossSurah": 87,
+   "withoutAnyRelation": 1
+  },
+  {
+   "id": 21,
+   "name": "Enbiyâ",
+   "verses": 112,
+   "withoutCrossSurah": 60,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 22,
+   "name": "Hac",
+   "verses": 78,
+   "withoutCrossSurah": 35,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 23,
+   "name": "Mü’minûn",
+   "verses": 118,
+   "withoutCrossSurah": 42,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 24,
+   "name": "Nûr",
+   "verses": 64,
+   "withoutCrossSurah": 23,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 25,
+   "name": "Furkân",
+   "verses": 77,
+   "withoutCrossSurah": 14,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 26,
+   "name": "Şuarâ",
+   "verses": 227,
+   "withoutCrossSurah": 90,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 27,
+   "name": "Neml",
+   "verses": 93,
+   "withoutCrossSurah": 41,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 28,
+   "name": "Kasas",
+   "verses": 88,
+   "withoutCrossSurah": 38,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 29,
+   "name": "Ankebût",
+   "verses": 69,
+   "withoutCrossSurah": 18,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 30,
+   "name": "Rûm",
+   "verses": 60,
+   "withoutCrossSurah": 28,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 31,
+   "name": "Lokman",
+   "verses": 34,
+   "withoutCrossSurah": 21,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 32,
+   "name": "Secde",
+   "verses": 30,
+   "withoutCrossSurah": 19,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 33,
+   "name": "Ahzâb",
+   "verses": 73,
+   "withoutCrossSurah": 31,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 34,
+   "name": "Sebe’",
+   "verses": 54,
+   "withoutCrossSurah": 23,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 35,
+   "name": "Fâtır",
+   "verses": 45,
+   "withoutCrossSurah": 18,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 36,
+   "name": "Yâsîn",
+   "verses": 83,
+   "withoutCrossSurah": 31,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 37,
+   "name": "Sâffât",
+   "verses": 182,
+   "withoutCrossSurah": 79,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 38,
+   "name": "Sâd",
+   "verses": 88,
+   "withoutCrossSurah": 35,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 39,
+   "name": "Zümer",
+   "verses": 75,
+   "withoutCrossSurah": 42,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 40,
+   "name": "Mü’min",
+   "verses": 85,
+   "withoutCrossSurah": 36,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 41,
+   "name": "Fussilet",
+   "verses": 54,
+   "withoutCrossSurah": 16,
+   "withoutAnyRelation": 1
+  },
+  {
+   "id": 42,
+   "name": "Şûrâ",
+   "verses": 53,
+   "withoutCrossSurah": 22,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 43,
+   "name": "Zuhruf",
+   "verses": 89,
+   "withoutCrossSurah": 35,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 44,
+   "name": "Duhân",
+   "verses": 59,
+   "withoutCrossSurah": 32,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 45,
+   "name": "Câsiye",
+   "verses": 37,
+   "withoutCrossSurah": 16,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 46,
+   "name": "Ahkâf",
+   "verses": 35,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 47,
+   "name": "Muhammed",
+   "verses": 38,
+   "withoutCrossSurah": 9,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 48,
+   "name": "Fetih",
+   "verses": 29,
+   "withoutCrossSurah": 16,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 49,
+   "name": "Hucurât",
+   "verses": 18,
+   "withoutCrossSurah": 10,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 50,
+   "name": "Kâf",
+   "verses": 45,
+   "withoutCrossSurah": 15,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 51,
+   "name": "Zâriyât",
+   "verses": 60,
+   "withoutCrossSurah": 27,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 52,
+   "name": "Tûr",
+   "verses": 49,
+   "withoutCrossSurah": 23,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 53,
+   "name": "Necm",
+   "verses": 62,
+   "withoutCrossSurah": 29,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 54,
+   "name": "Kamer",
+   "verses": 55,
+   "withoutCrossSurah": 12,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 55,
+   "name": "Rahmân",
+   "verses": 78,
+   "withoutCrossSurah": 48,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 56,
+   "name": "Vâkıa",
+   "verses": 96,
+   "withoutCrossSurah": 65,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 57,
+   "name": "Hadîd",
+   "verses": 29,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 58,
+   "name": "Mücâdele",
+   "verses": 22,
+   "withoutCrossSurah": 12,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 59,
+   "name": "Haşr",
+   "verses": 24,
+   "withoutCrossSurah": 11,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 60,
+   "name": "Mümtehine",
+   "verses": 13,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 61,
+   "name": "Saf",
+   "verses": 14,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 62,
+   "name": "Cuma",
+   "verses": 11,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 63,
+   "name": "Münâfikûn",
+   "verses": 11,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 64,
+   "name": "Tegābün",
+   "verses": 18,
+   "withoutCrossSurah": 7,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 65,
+   "name": "Talâk",
+   "verses": 12,
+   "withoutCrossSurah": 2,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 66,
+   "name": "Tahrîm",
+   "verses": 12,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 67,
+   "name": "Mülk",
+   "verses": 30,
+   "withoutCrossSurah": 13,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 68,
+   "name": "Kalem",
+   "verses": 52,
+   "withoutCrossSurah": 33,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 69,
+   "name": "Hâkka",
+   "verses": 52,
+   "withoutCrossSurah": 20,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 70,
+   "name": "Meâric",
+   "verses": 44,
+   "withoutCrossSurah": 19,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 71,
+   "name": "Nûh",
+   "verses": 28,
+   "withoutCrossSurah": 16,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 72,
+   "name": "Cin",
+   "verses": 28,
+   "withoutCrossSurah": 11,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 73,
+   "name": "Müzzemmil",
+   "verses": 20,
+   "withoutCrossSurah": 8,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 74,
+   "name": "Müddessir",
+   "verses": 56,
+   "withoutCrossSurah": 36,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 75,
+   "name": "Kıyâmet",
+   "verses": 40,
+   "withoutCrossSurah": 21,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 76,
+   "name": "İnsân",
+   "verses": 31,
+   "withoutCrossSurah": 8,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 77,
+   "name": "Mürselât",
+   "verses": 50,
+   "withoutCrossSurah": 27,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 78,
+   "name": "Nebe’",
+   "verses": 40,
+   "withoutCrossSurah": 18,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 79,
+   "name": "Nâziât",
+   "verses": 46,
+   "withoutCrossSurah": 27,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 80,
+   "name": "Abese",
+   "verses": 42,
+   "withoutCrossSurah": 28,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 81,
+   "name": "Tekvîr",
+   "verses": 29,
+   "withoutCrossSurah": 14,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 82,
+   "name": "İnfitâr",
+   "verses": 19,
+   "withoutCrossSurah": 7,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 83,
+   "name": "Mutaffifîn",
+   "verses": 36,
+   "withoutCrossSurah": 23,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 84,
+   "name": "İnşikāk",
+   "verses": 25,
+   "withoutCrossSurah": 13,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 85,
+   "name": "Bürûc",
+   "verses": 22,
+   "withoutCrossSurah": 12,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 86,
+   "name": "Târık",
+   "verses": 17,
+   "withoutCrossSurah": 11,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 87,
+   "name": "A‘lâ",
+   "verses": 19,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 88,
+   "name": "Gāşiye",
+   "verses": 26,
+   "withoutCrossSurah": 9,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 89,
+   "name": "Fecr",
+   "verses": 30,
+   "withoutCrossSurah": 21,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 90,
+   "name": "Beled",
+   "verses": 20,
+   "withoutCrossSurah": 12,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 91,
+   "name": "Şems",
+   "verses": 15,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 92,
+   "name": "Leyl",
+   "verses": 21,
+   "withoutCrossSurah": 10,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 93,
+   "name": "Duhâ",
+   "verses": 11,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 94,
+   "name": "İnşirâh",
+   "verses": 8,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 95,
+   "name": "Tîn",
+   "verses": 8,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 96,
+   "name": "Alak",
+   "verses": 19,
+   "withoutCrossSurah": 13,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 97,
+   "name": "Kadir",
+   "verses": 5,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 98,
+   "name": "Beyyine",
+   "verses": 8,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 99,
+   "name": "Zilzâl",
+   "verses": 8,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 100,
+   "name": "Âdiyât",
+   "verses": 11,
+   "withoutCrossSurah": 7,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 101,
+   "name": "Kāria",
+   "verses": 11,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 102,
+   "name": "Tekâsür",
+   "verses": 8,
+   "withoutCrossSurah": 3,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 103,
+   "name": "Asr",
+   "verses": 3,
+   "withoutCrossSurah": 1,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 104,
+   "name": "Hümeze",
+   "verses": 9,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 105,
+   "name": "Fîl",
+   "verses": 5,
+   "withoutCrossSurah": 1,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 106,
+   "name": "Kureyş",
+   "verses": 4,
+   "withoutCrossSurah": 1,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 107,
+   "name": "Mâûn",
+   "verses": 7,
+   "withoutCrossSurah": 0,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 108,
+   "name": "Kevser",
+   "verses": 3,
+   "withoutCrossSurah": 1,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 109,
+   "name": "Kâfirûn",
+   "verses": 6,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 110,
+   "name": "Nasr",
+   "verses": 3,
+   "withoutCrossSurah": 1,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 111,
+   "name": "Tebbet",
+   "verses": 5,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 112,
+   "name": "İhlâs",
+   "verses": 4,
+   "withoutCrossSurah": 1,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 113,
+   "name": "Felak",
+   "verses": 5,
+   "withoutCrossSurah": 4,
+   "withoutAnyRelation": 0
+  },
+  {
+   "id": 114,
+   "name": "Nâs",
+   "verses": 6,
+   "withoutCrossSurah": 5,
+   "withoutAnyRelation": 0
+  }
+ ]
+}
