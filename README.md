@@ -43,16 +43,16 @@ Bu kaynak snapshot'ının kapsamı:
 | Ölçüm | Sayı |
 |---|---:|
 | Arapça metin envanteri | 114 sûre / 6.236 ayet |
-| İlk editoryal inceleme kaydı | 789 ayet |
-| Bu kayıtlar içinde açık kapsam | 15 ayet |
-| Henüz ilk inceleme kaydı bulunmayan | 5.447 ayet |
-| Sınırlı anlam önermesi | 2.572 |
-| Gerekçeli anlam ilişkisi | 1.006 |
-| Editoryal analitik ilişki | 221 |
-| Bağlantılı sûre çifti | 121 |
+| İlk editoryal inceleme kaydı | 6.236 ayet |
+| Bu kayıtlar içinde açık kapsam | 0 ayet |
+| Henüz ilk inceleme kaydı bulunmayan | 0 ayet |
+| Sınırlı anlam önermesi | 10.936 |
+| Gerekçeli anlam ilişkisi | 7.841 |
+| Editoryal analitik ilişki | 674 |
+| Bağlantılı sûre çifti | 1.197 |
 | Bağımsız uzman onayı | 0 ayet |
 
-Fâtiha, Bakara, Âl-i İmrân, Nisâ ve Mâide'nin ayetleri ilk turdan geçti. Bakara'da 10 ve Âl-i İmrân'da 5 kapsam kaydı açıktır. En‘âm'ın araştırma checkpoint'leri `work/surah-006/` içindedir; henüz ayet inceleme sayacına eklenmez. Tam Kur’an'ın ayrıntılı anlam incelemesi devam eden bir editoryal çalışmadır.
+114 sûrenin bütün ayetleri ilk editoryal turdan geçti; açık kapsam kaydı yoktur. İlk tur, bağların tamam veya hatasız olduğu anlamına gelmez. Sûreler arası adayların kararları, düzeltilen bağlar ve ölçümler [`work/cross-surah/`](work/cross-surah/README.md) içinde tutulur; bu çalışma sürüyor. Tablodaki sayılar `data/surah-progress.json` ve `data/surah-network.json` ile aynı olmak zorundadır, `npm test` bunu denetler.
 
 - Anlam grafı: iki sınırlı önerme ve gerekçeli bağlantı.
 - Analitik graf: şart, istisna, söyleyen, zamir, kasıt ve ifade karşılaştırması.
@@ -70,9 +70,9 @@ Sûreler arası geçiş hedef sûrenin güncel grafını yükler. Mobilde dört,
 
 [Çalışma ve devam sözleşmesi](docs/SURAH_PROGRAM.md), [V5 veri sözleşmesi](docs/MEANING_CONTRACT_V5.md), [anlam yöntemi](docs/MEANING_METHOD_V5.md), [Fâtiha kaynak incelemesi](docs/SURAH_001_RESEARCH.md), [Nisâ raporu](docs/NISA_87_94_STUDY.md).
 
-Sırayla `npm test`, `npm run build`, `npm run validate:worker` çalıştırılır. Arapça kaynak hash’i ve V3/V4 sürüm çizgisi korunur. Yeni kaynak paketleri gerekçeli bağlar ve yanlış çıkarım karşı örnekleriyle sınanır. Önce incelenmemiş ayetler, ardından açık kapsam notları ele alınır.
+Sırayla `npm test`, `npm run build`, `npm run validate:worker` çalıştırılır. Arapça kaynak hash’i ve V3/V4 sürüm çizgisi korunur. Yeni kaynak paketleri gerekçeli bağlar ve yanlış çıkarım karşı örnekleriyle sınanır. İlk tur tamamlandığı için sıradaki iş sûreler arası adayların tek tek karara bağlanmasıdır. `npm run audit:graph` grafı ölçer, `npm run validate:decisions` karar defterini denetler.
 
-Bu public kaynak paketi 11 Aralık 2026'da Node.js **24.24.0** ile doğrulandı: **154 test geçti**, derleme ve derlenmiş Worker kontrolü başarıyla tamamlandı. Bu sonuç veri ve yazılım sözleşmelerini doğrular; bağımsız tefsir uzmanı onayı değildir.
+Bu public kaynak paketi 23 Aralık 2026'da Node.js **24.24.0** ile doğrulandı: **167 test geçti**, derleme ve derlenmiş Worker kontrolü başarıyla tamamlandı. Bu sonuç veri ve yazılım sözleşmelerini doğrular; bağımsız tefsir uzmanı onayı değildir.
 
 Önceki sürümün sayımları [V5 arşivinde](docs/README_V5_ARCHIVE.md) tarihsel kayıt olarak saklıdır. Güncel kapsamın kaynağı ilerleme manifestidir.
 
