@@ -60,6 +60,11 @@ test('düzeltme kaydı eski ve yeni hâli taşır, yeni hâl grafla aynı olmal�
  assert.match(check([{...ok,before:{bridgeTr:'eski'}}]),/eski hâli/);
  assert.match(check([{...ok,reasonTr:'kısa'}]),/gerekçe yetersiz/);
  assert.match(check([ok,ok]),/iki kez/);
+ // A later correction of the same link must start from the wording the earlier one left behind.
+ const first={...ok,after:{type:'complemented_by',bridgeTr:'ara'}},second={...ok,before:{bridgeTr:'ara'},after:{bridgeTr:'yeni'}};
+ assert.equal(check([first,second]),'');
+ assert.match(check([first,{...second,before:{bridgeTr:'eski'}}]),/iki kez/);
+ assert.match(check([first,{...second,after:{bridgeTr:'başka'}}]),/bridgeTr grafla aynı değil/);
  assert.match(check([{...ok,relationId:'yok'}]),/grafta yok/);
  assert.match(check([{...ok,after:null}]),/silindi denmiş ama grafta duruyor/);
  assert.equal(check([{...ok,relationId:'yok',after:null}]),'');

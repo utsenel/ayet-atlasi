@@ -65,10 +65,12 @@ export function validateDecisions({verses,meaning,analytical,queues,decisions}){
 
 /** A changed relation keeps its old wording, its new wording and the reason. `after: null` records a removal. */
 export function validateCorrections({meaning,corrections}){
- const errors=[],byId=new Map(meaning.map(r=>[r.id,r])),seen=new Set();
+ const errors=[],byId=new Map(meaning.map(r=>[r.id,r])),latest=new Map();
+ // Files are read in name order; when a field was corrected more than once, the last record states the current wording.
+ for(const c of corrections)for(const f of Object.keys(c.after??{}))latest.set(`${c.relationId} ${f}`,c);
+ const left=new Map();
  for(const c of corrections){
   const r=byId.get(c.relationId),fail=m=>errors.push(`${c.relationId}: ${m}`);
-  if(seen.has(c.relationId))fail('iki kez düzeltilmiş');seen.add(c.relationId);
   if((c.reasonTr?.trim()??'').length<30)fail('gerekçe yetersiz');
   if(!c.origin)fail('düzeltmenin nereden çıktığı yazılmamış');
   if(c.after===null){if(r)fail('silindi denmiş ama grafta duruyor');continue;}
@@ -76,7 +78,10 @@ export function validateCorrections({meaning,corrections}){
   const fields=Object.keys(c.after??{});
   if(!fields.length||fields.join()!==Object.keys(c.before??{}).join())fail('eski hâli ve yeni hâli aynı alanları taşımalı');
   for(const f of fields){
-   if(r[f]!==c.after[f])fail(`${f} grafla aynı değil`);
+   const key=`${c.relationId} ${f}`;
+   if(left.has(key)&&left.get(key)!==c.before?.[f])fail(`${f} iki kez düzeltilmiş ama ikinci kayıt ilkinin bıraktığı hâlden başlamıyor`);
+   left.set(key,c.after[f]);
+   if(latest.get(key)===c&&r[f]!==c.after[f])fail(`${f} grafla aynı değil`);
    if(c.before?.[f]===c.after[f])fail(`${f} değişmemiş`);
   }
  }

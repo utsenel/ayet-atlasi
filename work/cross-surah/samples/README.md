@@ -1,5 +1,7 @@
 # Mevcut bağ denetimi · 2026-12-23
 
+Bu sayfadaki örneklem ve tek türe ait denetim ilk iki adımdı. Bütün türleri kapsayan son denetim [`../full-audit/`](../full-audit/README.md) içindedir; güncel sayılar ve silme önerileri için oraya bakın.
+
 ## `complemented_by` örneklemi
 
 - **Evren:** işe başlamadan önceki graftaki 2.235 `complemented_by` bağı (aynı sûre içi ve sûreler arası), kimliğe göre sıralı.
