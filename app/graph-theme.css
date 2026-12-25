@@ -522,3 +522,73 @@ body:is(.atlas-graph, .atlas-research) {
     stroke-linejoin: round;
   }
 }
+
+/* Yöntem sayfası: derinlemesine bölüm ve geniş ekran düzeni */
+.method-lead { font-size: 1.15rem; max-width: 68ch; color: var(--ink); }
+.method-deep h3 { margin: 28px 0 10px; font-size: 1.3rem; letter-spacing: -.01em; }
+.method-deep h4 { margin: 0 0 8px; font-size: 1rem; }
+.channel-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); border-top: 2px solid var(--ink); }
+.channel-grid li { padding: 14px 14px 14px 0; border-bottom: 1px solid var(--line); }
+.channel-grid li + li { padding-left: 14px; }
+.channel-grid p { margin: 4px 0 0; color: var(--muted); font-size: .95rem; }
+.ch-n { display: block; font: 700 1.6rem/1 "Source Sans 3", system-ui, sans-serif; color: var(--indigo); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+.lab-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px 28px; }
+.lab-head { padding-bottom: 6px; border-bottom: 2px solid var(--copper); color: var(--copper); }
+.lab-head.real { border-color: var(--indigo); color: var(--indigo); }
+.lab-item { border-bottom: 1px solid var(--line); }
+.lab-item summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; min-height: 44px; padding-block: 10px; cursor: pointer; }
+.lab-ref { font-weight: 700; font-variant-numeric: tabular-nums; }
+.lab-tag { color: var(--muted); }
+.lab-item p { margin: 0 0 12px; padding: 10px 12px; background: var(--copper-tint); border-radius: 8px; max-width: 62ch; }
+.lab-item.real p { background: var(--indigo-tint); }
+.rel-bars { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 2px; }
+.rel-bars li { display: grid; grid-template-columns: minmax(120px, 190px) minmax(0, 1fr) 56px; align-items: center; gap: 12px; min-height: 32px; }
+.rel-bar { display: block; height: 10px; background: var(--indigo-tint); border-radius: 5px; overflow: hidden; }
+.rel-bar i { display: block; height: 100%; width: 0; background: var(--indigo); border-radius: 5px; transition: width .7s cubic-bezier(.2, .7, .2, 1); }
+.rel-count { text-align: end; font-variant-numeric: tabular-nums; color: var(--muted); }
+.audit-metrics dd { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.method-honesty { padding: 12px 14px; border-inline-start: 3px solid var(--copper); background: var(--copper-tint); border-radius: 0 8px 8px 0; max-width: 72ch; }
+@media (prefers-reduced-motion: reduce) { .rel-bar i { transition: none; } }
+@media (max-width: 520px) { .rel-bars li { grid-template-columns: 1fr 52px; } .rel-bar { grid-column: 1 / -1; grid-row: 2; } }
+
+@media (min-width: 1100px) {
+  #method-main { max-width: 1040px; }
+  #method-main .story-route { padding: 32px 36px; margin-top: 20px; }
+  #method-main h1 { margin-bottom: 14px; }
+  .method-flow { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; }
+  .method-flow li:not(:last-child)::before { display: none; }
+}
+
+/* Geniş ekran iyileştirmeleri (masaüstü) */
+.atlas-graph :is(select) {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-inline-end: 34px;
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2318243a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
+}
+.atlas-graph select:disabled { opacity: .55; }
+.atlas-graph :is(.story-steps a, .research-results-list a) { color: var(--indigo); text-decoration: none; }
+.atlas-graph .story-steps a:hover { background: var(--indigo-tint); }
+.atlas-graph :is(button, .button, .story-steps a) { transition: background-color .15s ease, border-color .15s ease, transform .15s ease; }
+@media (prefers-reduced-motion: reduce) { .atlas-graph :is(button, .button, .story-steps a) { transition: none; } }
+
+@media (min-width: 1100px) {
+  .atlas-shell-header { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(8px); background: color-mix(in srgb, var(--bg) 94%, transparent); }
+  .atlas-shell-header nav { gap: 0 8px; }
+  .atlas-shell-header nav a { padding-inline: 12px; border-radius: 8px; font-size: 16px; }
+  .atlas-shell-header nav a:hover { background: var(--indigo-tint); color: var(--indigo); }
+  .atlas-shell-header nav a[aria-current] { text-decoration: none; background: var(--indigo-tint); box-shadow: inset 0 -2px 0 var(--indigo); }
+  /* Okuma sayfaları üst çubukla aynı genişlikte hizalanır */
+  #stories-main, #method-main, .research-view { max-width: 1040px; }
+  .story-picker select { max-width: 520px; }
+  /* Sağ açıklama sütunu, grafla birlikte kaydırılır */
+  .atlas-graph .study-workspace { align-items: start; gap: 24px; }
+  .atlas-graph .study-workspace > aside { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; overscroll-behavior: contain; }
+  .atlas-graph .study-visual .network { min-height: 560px; }
+}
+@media (min-width: 1700px) {
+  .atlas-graph #study-main { max-width: 1520px; }
+  .atlas-shell-header { padding-inline: max(18px, calc((100vw - 1424px) / 2)); }
+  .atlas-graph .study-workspace { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+}
+@media (min-width: 900px) { .channel-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }

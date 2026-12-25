@@ -65,5 +65,15 @@ async function load() {
  }
 }
 
+const relBars=[...document.querySelectorAll('.rel-bar i')];
+if(relBars.length){
+ const max=Math.max(...relBars.map(bar=>Number(bar.dataset.w)));
+ const fill=()=>relBars.forEach(bar=>{bar.style.width=(Number(bar.dataset.w)/max*100)+'%';});
+ if('IntersectionObserver' in window){
+  const watcher=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)){fill();watcher.disconnect();}});
+  watcher.observe(relBars[0].closest('ul'));
+ }else fill();
+}
+
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 void load();
