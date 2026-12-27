@@ -57,4 +57,5 @@ Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan 
 | Paket | Çift | kabul | analitik | ret | beklemede |
 |---|---:|---:|---:|---:|---:|
 | tum-kuran-01 | 2.489 | 833 | 68 | 1.556 | 32 |
-| Bitti | 2.489 / 23.689 | 833 | 68 | 1.556 | 32 |
+| tum-kuran-02 | 1.238 | 474 | 34 | 722 | 8 |
+| Bitti | 3.727 / 23.689 | 1.307 | 102 | 2.278 | 40 |
