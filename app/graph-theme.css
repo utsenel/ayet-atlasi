@@ -583,7 +583,6 @@ body:is(.atlas-graph, .atlas-research) {
   .story-picker select { max-width: 520px; }
   /* Sağ açıklama sütunu, grafla birlikte kaydırılır */
   .atlas-graph .study-workspace { align-items: start; gap: 24px; }
-  .atlas-graph .study-workspace > aside { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; overscroll-behavior: contain; }
   .atlas-graph .study-visual .network { min-height: 560px; }
 }
 @media (min-width: 1700px) {
