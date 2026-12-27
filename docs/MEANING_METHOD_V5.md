@@ -89,6 +89,8 @@ Yeni editoryal turda izlenecek iş sırası:
 6. Derleyici, motor ve seçili içerik regresyonlarını çalıştır.
 7. Değişen sürümü yayımla; eski incelemeleri yeni modele otomatik uygulama.
 
+Sûreler arası adayların bulunması, dengeli paketlenmesi, kör okunması ve yanlılık ölçümü ayrı bir belgededir: [CROSS_SURAH_PROCEDURE.md](CROSS_SURAH_PROCEDURE.md).
+
 Bu sürüm tüm Kur’an’ın dil analizini korur; derin anlam incelemesinin bitmiş olduğu iddiasında bulunmaz. Kaynaklar ve bağımsız uzman incelemesi arttıkça yeni önermeler ve yeni sürümler eklenebilir.
 
 ## Teknik dayanaklar

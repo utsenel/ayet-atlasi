@@ -1,0 +1,194 @@
+{
+ "package": "tum-kuran-03",
+ "decisions": {
+  "ret": 575,
+  "kabul": 401,
+  "analitik": 17,
+  "beklemede": 17
+ },
+ "remainingCandidates": 38402,
+ "nearShare": {
+  "graphLinks": {
+   "pairs": 4245,
+   "near": 0.181
+  },
+  "candidates": {
+   "pairs": 43139,
+   "near": 0.145
+  },
+  "unread": {
+   "pairs": 38402,
+   "near": 0.137
+  },
+  "read": {
+   "pairs": 1010,
+   "near": 0.136
+  },
+  "accepted": {
+   "pairs": 401,
+   "near": 0.16
+  },
+  "baselineForGraph": {
+   "randomVerses": 0.082,
+   "sameVersesShuffled": 0.108
+  },
+  "baselineForRead": {
+   "randomVerses": 0.082,
+   "sameVersesShuffled": 0.088
+  }
+ },
+ "surahCoverage": {
+  "thisPackage": {
+   "surahsWithReadPairs": 114,
+   "lowest": [
+    0.007,
+    65
+   ],
+   "highest": [
+    0.11,
+    104
+   ],
+   "variationOverSurahsWith100Candidates": 0.38,
+   "sameIfReadAtRandom": 0.31
+  },
+  "allRead": {
+   "surahsWithReadPairs": 114,
+   "lowest": [
+    0.012,
+    76
+   ],
+   "highest": [
+    0.282,
+    10
+   ],
+   "variationOverSurahsWith100Candidates": 0.71,
+   "sameIfReadAtRandom": 0.14
+  }
+ },
+ "acceptedOfRead": {
+  "near": [
+   64,
+   137
+  ],
+  "far": [
+   337,
+   873
+  ]
+ },
+ "nearEffectAtEqualSimilarity": {
+  "logOdds": 0.25,
+  "standardError": 0.2,
+  "clear": false
+ },
+ "secondCheckDisagreement": {
+  "near": [
+   0,
+   66
+  ],
+  "far": [
+   10,
+   362
+  ]
+ },
+ "acceptedByList": {
+  "v1-open": [
+   78,
+   251
+  ],
+  "v1-linked": [
+   88,
+   223
+  ],
+  "v2": [
+   235,
+   536
+  ]
+ },
+ "acceptedByReader": {
+  "r03-01": [
+   38,
+   103
+  ],
+  "r03-02": [
+   49,
+   97
+  ],
+  "r03-03": [
+   42,
+   94
+  ],
+  "r03-04": [
+   34,
+   98
+  ],
+  "r03-05": [
+   38,
+   100
+  ],
+  "r03-06": [
+   44,
+   100
+  ],
+  "r03-07": [
+   39,
+   99
+  ],
+  "r03-08": [
+   29,
+   91
+  ],
+  "r03-09": [
+   33,
+   95
+  ],
+  "r03-10": [
+   34,
+   97
+  ],
+  "t03-01": [
+   21,
+   36
+  ]
+ },
+ "recall": {
+  "development-30": {
+   "pairs": 29,
+   "linked": 4,
+   "linkedOrListed": 15
+  }
+ },
+ "blindReading": {
+  "sameAnswer": {
+   "near": [
+    122,
+    137
+   ],
+   "far": [
+    781,
+    873
+   ]
+  },
+  "acceptedWithNames": {
+   "near": [
+    62,
+    137
+   ],
+   "far": [
+    345,
+    873
+   ]
+  },
+  "acceptedBlind": {
+   "near": [
+    57,
+    137
+   ],
+   "far": [
+    325,
+    873
+   ]
+  },
+  "firstRejectedBlindAccepted": 36,
+  "ofThoseLinkedAfterThirdReading": 21
+ }
+}

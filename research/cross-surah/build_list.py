@@ -18,7 +18,9 @@ from typing import Dict, List, Set
 import numpy as np
 
 import similarity
-from common import WORK, Pair, distance, load_candidates, load_decisions, load_graph, pair_of, pair_order, recorded_pairs
+from common import (
+    WORK, Pair, cross_links, distance, load_candidates, load_decisions, load_graph, pair_of, pair_order, read_json, recorded_pairs,
+)
 from logistic import auc, fit, predict, sigmoid
 
 FLOOR, STRONG, CAP = 5, 0.5, 15
@@ -40,9 +42,10 @@ def select(scores: np.ndarray, surahs: np.ndarray, floor: int, strong: float, ca
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--date", required=True)
+    parser.add_argument("--dry", action="store_true", help="print the measurement, write nothing")
     args = parser.parse_args()
     target = WORK / "candidates" / "tum-kuran-2.tsv"
-    if target.exists():
+    if target.exists() and not args.dry:
         raise SystemExit(f"{target} already exists; a list that is being read is not regenerated")
 
     graph = load_graph()
@@ -62,14 +65,23 @@ def main() -> None:
     model = fit(x, y)
 
     chosen = select(similarity.all_scores(vectors, lengths, model.coef, model.intercept), surahs, FLOOR, STRONG, CAP)
-    known: Set[Pair] = recorded_pairs(graph) | set(load_decisions()) | {c.pair for c in load_candidates()}
+    known: Set[Pair] = recorded_pairs(graph) | set(load_decisions()) | {c.pair for c in load_candidates() if c.source != "v2"}
     rows = sorted(
         ((pair_of(verses[a].verse_id, verses[b].verse_id), rank) for (a, b), rank in chosen.items()),
         key=lambda r: pair_order(r[0]),
     )
     fresh = [(p, rank) for p, rank in rows if p not in known]
-    target.write_text(
-        "a\tb\tlist\trank\tchannels\n" + "".join(f"{p[0]}\t{p[1]}\t3\t{rank}\tlearned_similarity\n" for p, rank in fresh), "utf-8"
+    outside = {
+        "tafsirSourcedLinks": [pair_of(r["fromVerseId"], r["toVerseId"]) for r in cross_links(graph) if r["evidenceStatus"] == "source_attributed"],
+        "developmentList": [pair_of(*p) for p in read_json(WORK / "lists" / "development-30.json")["pairs"]],
+    }
+    selected = {p for p, _ in rows}
+    recall = {}
+    for name, listed in outside.items():
+        across = {p for p in listed if distance(p)}
+        recall[name] = {"pairs": len(across), "foundByThisSelection": len(across & selected)}
+    text = (
+        "a\tb\tlist\trank\tchannels\n" + "".join(f"{p[0]}\t{p[1]}\t3\t{rank}\tlearned_similarity\n" for p, rank in fresh)
     )
     report = {
         "date": args.date,
@@ -84,7 +96,12 @@ def main() -> None:
         "selectedPairs": len(rows),
         "newPairs": len(fresh),
         "newPairsNearShare": round(sum(distance(p) <= 3 for p, _ in fresh) / len(fresh), 3),
+        "recallOfPairsNamedElsewhere": recall,
     }
+    if args.dry:
+        print(json.dumps(report, indent=1))
+        return
+    target.write_text(text, "utf-8")
     (WORK / "calibration" / f"{args.date}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(json.dumps(report, indent=1))
 

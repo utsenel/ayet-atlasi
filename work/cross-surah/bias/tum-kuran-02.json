@@ -1,0 +1,115 @@
+{
+ "package": "tum-kuran-02",
+ "decisions": {
+  "kabul": 474,
+  "ret": 722,
+  "analitik": 34,
+  "beklemede": 8
+ },
+ "remainingCandidates": 38402,
+ "nearShare": {
+  "graphLinks": {
+   "pairs": 4245,
+   "near": 0.181
+  },
+  "candidates": {
+   "pairs": 43139,
+   "near": 0.145
+  },
+  "unread": {
+   "pairs": 38402,
+   "near": 0.137
+  },
+  "read": {
+   "pairs": 1238,
+   "near": 0.145
+  },
+  "accepted": {
+   "pairs": 474,
+   "near": 0.148
+  },
+  "baselineForGraph": {
+   "randomVerses": 0.082,
+   "sameVersesShuffled": 0.108
+  },
+  "baselineForRead": {
+   "randomVerses": 0.082,
+   "sameVersesShuffled": 0.309
+  }
+ },
+ "surahCoverage": {
+  "thisPackage": {
+   "surahsWithReadPairs": 91,
+   "lowest": [
+    0.0,
+    76
+   ],
+   "highest": [
+    0.239,
+    10
+   ],
+   "variationOverSurahsWith100Candidates": 1.77,
+   "sameIfReadAtRandom": 0.28
+  },
+  "allRead": {
+   "surahsWithReadPairs": 114,
+   "lowest": [
+    0.012,
+    76
+   ],
+   "highest": [
+    0.282,
+    10
+   ],
+   "variationOverSurahsWith100Candidates": 0.71,
+   "sameIfReadAtRandom": 0.14
+  }
+ },
+ "acceptedOfRead": {
+  "near": [
+   70,
+   180
+  ],
+  "far": [
+   404,
+   1058
+  ]
+ },
+ "nearEffectAtEqualSimilarity": {
+  "logOdds": -0.1,
+  "standardError": 0.19,
+  "clear": false
+ },
+ "secondCheckDisagreement": {
+  "near": [
+   1,
+   83
+  ],
+  "far": [
+   2,
+   428
+  ]
+ },
+ "acceptedByList": {
+  "v1-open": [
+   474,
+   1238
+  ],
+  "v1-linked": [
+   0,
+   0
+  ],
+  "v2": [
+   0,
+   0
+  ]
+ },
+ "acceptedByReader": {},
+ "recall": {
+  "development-30": {
+   "pairs": 29,
+   "linked": 4,
+   "linkedOrListed": 15
+  }
+ }
+}

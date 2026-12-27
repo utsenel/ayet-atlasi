@@ -80,3 +80,7 @@ README hâlâ 789 incelenen ayet, 2.572 önerme ve 1.006 ilişki yazıyor. Sayı
 ## Sıra ve doğrulama
 
 1 → 2 → 3 → 4 → 7 → 5 (pilot) → **dur** → 6 ve kalan paketler. Her görev ayrı commit. Her görev sonunda `npm test`, `npm run build`, `npm run validate:worker`. Node 24 beklenir.
+
+## Güncelleme: yöntem denetimi (2026-12-27)
+
+Görev 5'in 1. ve 5. maddeleri değişti; güncel yöntem [CROSS_SURAH_PROCEDURE.md](../../CROSS_SURAH_PROCEDURE.md) belgesidir. Ayet başına sabit 5 aday yerine iki liste (43.139 çift), mushaf sırasıyla kesilen paketler yerine her biri bütün sûrelere yayılan dengeli paketler, yalnız kabullerin kontrolü yerine her çiftin ayrıca kör okunması geçerlidir. Paket 03 bu yöntemle okundu. Kalan 38 paket (38.402 çift) kullanıcı onayı bekler.

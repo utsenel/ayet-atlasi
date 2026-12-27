@@ -4,7 +4,8 @@ Plan: [2026-12-23 ayet grafı iyileştirme](../../docs/superpowers/plans/2026-12
 
 - `lists/`: yalnız kapsaması izlenen çift listeleri. Bir çiftin listede olması bağ gerekçesi değildir.
 - `queues/`: karara bağlanması gereken adaylar. `decisions/`: kararlar. `follow-ups.md`: inceleme sırasında görülen, henüz kuyruğa alınmamış adaylar.
-- `candidates/`: aday üretiminin sayıları ve sıraları. Karar verilirken açılmaz; yalnız sonradan ölçüm için okunur.
+- `candidates/`: aday listeleri, sıraları ve paket planı. Karar verilirken açılmaz; yalnız paketleme ve ölçüm için okunur.
+- `briefs/`: okuyuculara verilen kurallar. `blind/`: sûre adı ve numara gösterilmeden yapılan ikinci okuma. `bias/`: her paketin yanlılık ölçümü. `calibration/`: ikinci aday listesinin nasıl seçildiği.
 - `corrections/`: değiştirilen mevcut bağların eski hâli, yeni hâli ve gerekçesi. Doğrulayıcı yeni hâlin grafla aynı olduğunu denetler. Aynı bağ sonra yeniden düzeltilirse ikinci kayıt ilkinin bıraktığı metinden başlar; dosyalar ad sırasıyla okunur.
 - `samples/`: ilk örneklem ve `complemented_by` denetimi.
 - `full-audit/`: graftaki bütün bağların iki okumalı denetimi, kararları ve silme önerileri.
@@ -52,10 +53,13 @@ Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan 
 
 6.236 ayetin hepsi sorgu olarak kullanıldı; daha önce kararı verilmemiş ve grafta bağlı olmayan **23.689** sûreler arası çift çıktı (`candidates/tum-kuran.tsv`). 13.600'ü sûreler arası bağı olmayan 3.116 ayetten, 10.089'u zaten bağı olan ayetlerden gelir. Çekiliş yoktur: listedeki her çift okunup karara bağlanır. 22 ayet için (kesik harfler, çok kısa ayetler) aday çıkmadı.
 
-İlk kararda aday sırası ve skoru gösterilmez. Her kabul ve analitik kayıt bağımsız ikinci kontrolden geçer; anlaşmazlık `beklemede` kalır. Ret kararları ikinci kez okunmaz (`secondCheck: "accepted"`). Okumaları yapay zekâ yapar; uzman onayı değildir.
+2026-12-27 denetimi bu listenin dar, ilk iki paketin de baştaki sûrelere yığılmış olduğunu gösterdi. **19.450** çiftlik ikinci liste eklendi (`candidates/tum-kuran-2.tsv`); toplam 43.139 aday var ve adaysız ayet kalmadı. Kalan bütün çiftler, her biri Kur'an'ın tamamına yayılan paketlere bölündü (`candidates/paket-plani.tsv`, paket 03–41). Yöntem, denetim ve ölçümler: [docs/CROSS_SURAH_PROCEDURE.md](../../docs/CROSS_SURAH_PROCEDURE.md).
+
+İlk kararda aday sırası ve skoru gösterilmez. Her kabul ve analitik kayıt bağımsız ikinci kontrolden geçer; anlaşmazlık `beklemede` kalır. İlk iki pakette ret kararları ikinci kez okunmadı (`secondCheck: "accepted"`); 3. paketten itibaren her çift ayrıca sûre adı ve ayet numarası gösterilmeden okunur, reddedilip kör okumada bağ görünen çift üçüncü kez okunur. Okumaları yapay zekâ yapar; uzman onayı değildir.
 
 | Paket | Çift | kabul | analitik | ret | beklemede |
 |---|---:|---:|---:|---:|---:|
 | tum-kuran-01 | 2.489 | 833 | 68 | 1.556 | 32 |
 | tum-kuran-02 | 1.238 | 474 | 34 | 722 | 8 |
-| Bitti | 3.727 / 23.689 | 1.307 | 102 | 2.278 | 40 |
+| tum-kuran-03 | 1.010 | 401 | 17 | 575 | 17 |
+| Bitti | 4.737 / 43.139 | 1.708 | 119 | 2.853 | 57 |

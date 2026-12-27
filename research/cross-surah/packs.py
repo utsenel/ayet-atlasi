@@ -26,7 +26,7 @@ TYPES = (
     "explained_by specified_by conditioned_by illustrated_by supported_by complemented_by contrasted_with "
     "narrative_resolved_by means_to_goal cause_to_consequence principle_applied_by reformulated_by"
 ).split()
-FORBIDDEN = re.compile(r"\b(s\d{3}[a-z]?-|aday\w*|paket|önerme)|—|m[ae]m[ae]\w* yasa", re.I)
+FORBIDDEN = re.compile(r"\b(s\d{3}[a-z]?-|aday\w*|paket|önerme(?!me))|—|m[ae]m[ae]\w* yasa", re.I)
 
 
 class Book:
