@@ -1,0 +1,242 @@
+{
+ "package": "tum-kuran-13",
+ "decisions": {
+  "ret": 469,
+  "kabul": 487,
+  "beklemede": 17,
+  "analitik": 28
+ },
+ "remainingCandidates": 25106,
+ "nearShare": {
+  "graphLinks": {
+   "pairs": 8232,
+   "acrossSurahs": 8232,
+   "near": 0.164
+  },
+  "candidates": {
+   "pairs": 39864,
+   "acrossSurahs": 36361,
+   "near": 0.144
+  },
+  "unread": {
+   "pairs": 25106,
+   "acrossSurahs": 22853,
+   "near": 0.131
+  },
+  "read": {
+   "pairs": 1001,
+   "acrossSurahs": 885,
+   "near": 0.131
+  },
+  "accepted": {
+   "pairs": 487,
+   "acrossSurahs": 399,
+   "near": 0.138
+  },
+  "baselineForGraph": {
+   "randomVerses": 0.082,
+   "sameVersesShuffled": 0.096
+  },
+  "baselineForRead": {
+   "randomVerses": 0.082,
+   "sameVersesShuffled": 0.081
+  }
+ },
+ "surahCoverage": {
+  "thisPackage": {
+   "surahsWithReadPairs": 105,
+   "lowest": [
+    0.0,
+    61
+   ],
+   "highest": [
+    0.129,
+    108
+   ],
+   "variationOverSurahsWith100Candidates": 0.41,
+   "sameIfReadAtRandom": 0.32
+  },
+  "allRead": {
+   "surahsWithReadPairs": 114,
+   "lowest": [
+    0.231,
+    111
+   ],
+   "highest": [
+    0.517,
+    10
+   ],
+   "variationOverSurahsWith100Candidates": 0.14,
+   "sameIfReadAtRandom": 0.07
+  }
+ },
+ "acceptedOfRead": {
+  "sameSurah": [
+   88,
+   116
+  ],
+  "near": [
+   55,
+   116
+  ],
+  "far": [
+   344,
+   769
+  ]
+ },
+ "nearEffectAtEqualSimilarity": {
+  "near": {
+   "logOdds": -0.04,
+   "standardError": 0.23,
+   "clear": false
+  },
+  "sameSurah": {
+   "logOdds": 1.27,
+   "standardError": 0.28,
+   "clear": true
+  }
+ },
+ "nearEffectAllBalancedPackages": {
+  "near": {
+   "logOdds": -0.09,
+   "standardError": 0.07,
+   "clear": false
+  },
+  "sameSurah": {
+   "logOdds": 0.41,
+   "standardError": 0.08,
+   "clear": true
+  }
+ },
+ "secondCheckDisagreement": {
+  "sameSurah": [
+   0,
+   93
+  ],
+  "near": [
+   0,
+   59
+  ],
+  "far": [
+   9,
+   372
+  ]
+ },
+ "acceptedByList": {
+  "v1-open": [
+   0,
+   0
+  ],
+  "v1-linked": [
+   0,
+   0
+  ],
+  "v2": [
+   0,
+   0
+  ],
+  "vektor": [
+   487,
+   1001
+  ]
+ },
+ "acceptedByReader": {
+  "r13-01": [
+   47,
+   94
+  ],
+  "r13-02": [
+   56,
+   103
+  ],
+  "r13-03": [
+   43,
+   95
+  ],
+  "r13-04": [
+   42,
+   99
+  ],
+  "r13-05": [
+   39,
+   98
+  ],
+  "r13-06": [
+   46,
+   95
+  ],
+  "r13-07": [
+   53,
+   99
+  ],
+  "r13-08": [
+   53,
+   102
+  ],
+  "r13-09": [
+   44,
+   92
+  ],
+  "r13-10": [
+   46,
+   101
+  ],
+  "t13-01": [
+   18,
+   23
+  ]
+ },
+ "recall": {
+  "development-30": {
+   "pairs": 29,
+   "linked": 10,
+   "linkedOrListed": 13
+  }
+ },
+ "blindReading": {
+  "sameAnswer": {
+   "sameSurah": [
+    103,
+    116
+   ],
+   "near": [
+    103,
+    116
+   ],
+   "far": [
+    717,
+    769
+   ]
+  },
+  "acceptedWithNames": {
+   "sameSurah": [
+    87,
+    116
+   ],
+   "near": [
+    56,
+    116
+   ],
+   "far": [
+    361,
+    769
+   ]
+  },
+  "acceptedBlind": {
+   "sameSurah": [
+    86,
+    116
+   ],
+   "near": [
+    51,
+    116
+   ],
+   "far": [
+    343,
+    769
+   ]
+  },
+  "firstRejectedBlindAccepted": 23,
+  "ofThoseLinkedAfterThirdReading": 18
+ }
+}
