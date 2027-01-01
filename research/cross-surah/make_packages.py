@@ -5,7 +5,10 @@ surahs looked closer than they are. Here pairs that share a verse stay together 
 reader then judges them with one measure), the groups are laid out in mushaf order and every run of consecutive
 groups is dealt to different packages. Any package, read alone, is therefore spread over the whole Quran.
 
-    python3 research/cross-surah/make_packages.py --first 3 --size 1000 --seed 20261227
+The list is read in two rounds: first each verse's five nearest verses, then its sixth to tenth. Each round is dealt by
+itself, so the strongest relations of the whole Quran come first and reading can stop after any package.
+
+    python3 research/cross-surah/make_packages.py --first 4 --size 1000 --seed 20270101
 """
 
 from __future__ import annotations
@@ -16,9 +19,10 @@ import random
 from collections import Counter, defaultdict
 from typing import Dict, List, Sequence, Tuple
 
-from common import NEAR, WORK, Pair, distance, load_candidates, load_decisions, order, pair_order, surah
+from common import NEAR, WORK, Pair, distance, load_decisions, order, pair_order, surah
 
 GROUP = 8
+FIRST_ROUND = 5
 PLAN = WORK / "candidates" / "paket-plani.tsv"
 Group = Tuple[str, List[Pair]]
 
@@ -83,10 +87,18 @@ def main() -> None:
     if PLAN.exists():
         raise SystemExit(f"{PLAN} already exists; pairs are not moved between packages once reading has begun")
     decided = load_decisions()
-    pairs = [c.pair for c in load_candidates() if c.pair not in decided]
-    count = round(len(pairs) / args.size)
-    packages = deal(group_by_shared_verse(pairs), count, args.seed)
-    cover_all_surahs(packages)
+    places = {}
+    for line in (WORK / "candidates" / "vektor.tsv").read_text("utf-8").splitlines()[1:]:
+        a, b, _, place, _ = line.split("\t")
+        if (a, b) not in decided:
+            places[a, b] = int(place)
+    pairs = list(places)
+    packages = []
+    for chosen in ([p for p in pairs if places[p] <= FIRST_ROUND], [p for p in pairs if places[p] > FIRST_ROUND]):
+        dealt = deal(group_by_shared_verse(chosen), round(len(chosen) / args.size), args.seed)
+        cover_all_surahs(dealt)
+        packages += dealt
+    count = len(packages)
     rng = random.Random(args.seed + 1)
     lines = ["package\tgroup\tshared\ta\tb"]
     for n, groups in enumerate(packages, args.first):

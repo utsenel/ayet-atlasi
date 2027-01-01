@@ -19,15 +19,15 @@ Son satır yüzünden hedef %8 değildir. Hedef, her sûrenin aynı oranda okunm
 
 ## Yöntem
 
-1. **Aday listesi.** İlk liste (`tum-kuran.tsv`, 23.689 çift) olduğu gibi kalır ve sonuna kadar okunur. `build_list.py` ikinci listeyi ekler (`tum-kuran-2.tsv`, 19.450 çift). Verilmiş kararlardan hangi benzerliğin bağa götürdüğünü öğrenir, bütün sûreler arası ayet çiftlerini puanlar, her ayetin en iyi 5 çiftini ve kabul beklentisi yarıdan yüksek olanlardan ayet başına 15'e kadarını alır. Sûre numarası ve mesafe hesaba girmez. Artık adayı olmayan ayet yoktur. Puan yalnız neyin okunacağını seçer; okuyucuya gösterilmez, bağ gerekçesi olmaz.
-2. **Paketler.** `make_packages.py` kalan bütün çiftleri yaklaşık 1.010 çiftlik paketlere böler (`paket-plani.tsv`). Ortak ayeti olan en çok 8 çift bir arada kalır; mushafta yan yana duran gruplar farklı paketlere dağıtılır. Her paket Kur'an'ın tamamına yayılır. Paketlerin toplamı listelerin tamamıdır: çekiliş ve dışarıda kalan çift yoktur.
-3. **İlk okuma.** Okuyucu iki ayetin Arapçasını, mealini, komşu ayetlerini ve önermelerini okur, dört karardan birini gerekçesiyle yazar (`briefs/ilk-karar.md`).
+1. **Aday listesi: anlam vektörleri.** Her ayet tek başına BGE-M3 ile vektöre çevrilir (`embed.py`); komşu ayet, sûre adı ve numara modele verilmez. Üç ayrı vektör vardır: harekesiz Arapça, Türkçe meal ve ayetin her anlam önermesi. `vectors.py` 6.236 ayetin hepsini birbiriyle karşılaştırır (19.440.730 çift), her şeye benzeyen genel ayetlerin payını düşer, üç puanı eşit ağırlıkla birleştirir. `build_vector_list.py` her ayete en yakın 10 ayeti verir (`vektor.tsv`). Sûre numarası, mesafe, ortak kelime ve eski kararlar hesaba girmez. Puan yalnız neyin okunacağını seçer; okuyucuya gösterilmez, bağ gerekçesi olmaz.
+2. **Paketler.** `make_packages.py` listeyi yaklaşık 1.000 çiftlik paketlere böler (`paket-plani.tsv`): önce her ayetin en yakın beşi (paket 04–20), sonra altıncıdan onuncuya kadar olanlar (21–38). Ortak ayeti olan en çok 8 çift bir arada kalır; mushafta yan yana duran gruplar farklı paketlere dağıtılır. Her paket Kur'an'ın tamamına yayılır, hiçbir çift dışarıda kalmaz.
+3. **İlk okuma.** Okuyucu iki ayetin Arapçasını, mealini, komşu ayetlerini ve önermelerini okur, dört karardan birini gerekçesiyle yazar (`briefs/ilk-karar.md`). Komşu ayetler yalnız kimin konuştuğunu ve zamirleri anlamak içindir; bağ gerekçesi olmaz.
 4. **Kör okuma.** Başka bir okuyucu aynı çiftleri sûre adı, ayet numarası ve ilk karar olmadan okur (`briefs/kor-okuma.md`). İlk okuyucunun reddettiği, kör okuyucunun bağ gördüğü çift üçüncü kez, baştan okunur.
 5. **İkinci kontrol.** Her kabul ve analitik kayıt bağımsız kontrolden geçer (`briefs/ikinci-kontrol.md`). Anlaşmazlık `beklemede` kalır.
 6. **Yazma ve sınama.** `apply.py` kararları ve bağları yazar; var olan bağa ve önermeye dokunmaz, yalnız gerekirse aile kimliği ekler. Ardından derleme ve testler çalışır.
 7. **Ölçüm.** `measure_bias.py` her paketten sonra aynı ölçümü üretir (`bias/<paket>.json`): sûre başına okunma payı, yakın çift payı ve üç karşılaştırma tabanı, benzerlik eşitlenmiş yakınlık etkisi, kör okumayla uyum, okuyucu farkları, bağımsız listelerin kapsaması.
 
-Durdurma ölçüsü: 3. paketten o pakete kadar okunan bütün çiftlerde yakınlık etkisi hata payının iki katını aşarsa ya da kör okumada yakın çiftlerin uyumu uzaklardan belirgin ayrılırsa sonraki paket okunmadan nedeni aranır. Tek paketin ölçümü de yazılır; 38 pakette birkaç tanesinin yalnız rastlantıyla sınırı aşması beklendiği için tek başına durdurma sebebi değildir (bu ayrım 4. paket okunmadan önce kondu).
+Durdurma ölçüsü: 3. paketten o pakete kadar okunan bütün çiftlerde yakınlık etkisi hata payının iki katını aşarsa ya da kör okumada yakın çiftlerin uyumu uzaklardan belirgin ayrılırsa sonraki paket okunmadan nedeni aranır. Tek paketin ölçümü de yazılır; 35 pakette birkaç tanesinin yalnız rastlantıyla sınırı aşması beklendiği için tek başına durdurma sebebi değildir (bu ayrım 4. paket okunmadan önce kondu).
 
 ```bash
 python3 research/cross-surah/packs.py read  04 --dir /tmp/atlas-04   # ilk okuma paketleri
@@ -42,7 +42,7 @@ npm test && npm run build && npm run validate:worker && npm run validate:decisio
 python3 -m unittest discover research/cross-surah/tests
 ```
 
-`tests/cross-surah-packages.test.mjs` şunu zorunlu tutar: her aday ya karara bağlanmıştır ya da tek bir pakettedir; başlanan paket eksiksizdir; paketler aynı boyda, aynı yakınlık payında ve en az 95 sûreye yayılmıştır.
+`tests/cross-surah-packages.test.mjs` şunu zorunlu tutar: vektör listesindeki her aday tek bir pakettedir; başlanan paket eksiksizdir; paketler aynı boyda, kendi turunda aynı yakınlık payında ve en az 100 sûreye yayılmıştır.
 
 ## Kanıt paketi: tum-kuran-03
 
@@ -61,8 +61,39 @@ python3 -m unittest discover research/cross-surah/tests
 - **Yeni liste daha verimli:** yeni adayların 536'sından 235'i (%44), eski listeden kalanların 474'ünden 166'sı (%35) kabul edildi.
 - **İkinci kontrol:** 428 kayıttan 338'i olduğu gibi geçti, 80'inin metni düzeltildi, 10'u anlaşmazlıkla beklemeye alındı.
 
+Paket 03 bir önceki listeden, kelime ve kök benzerliğiyle seçilmiş çiftlerden okundu. Okuma, paketleme ve ölçüm adımları aynıdır; aday kaynağı o tarihten sonra değişti.
+
+## Aday kaynağı neden değişti (2027-01-01)
+
+İlk iki liste (`tum-kuran.tsv`, `tum-kuran-2.tsv`, 43.139 çift) yalnız kelime, kök ve önerme benzerliğiyle üretilmişti; anlam vektörü yoktu, ikinci listenin bir kanalı da komşu ayetleri katıyordu. Proje sahibi gerçek anlam vektörü istedi. Listeler kayıt olarak durur, okunmaları bırakıldı; verilmiş 4.737 karar geçerlidir.
+
+| | Sayı |
+|---|---:|
+| Karşılaştırılan ayet çifti | 19.440.730 |
+| Her ayetin en yakın 10 ayetinden çıkan çift | 38.739 |
+| Zaten grafta bağlı | 3.157 |
+| Okunacak yeni çift (sözü aynı 76 farklı sûre çiftiyle) | 35.127 |
+| Bunların farklı sûrelerden olanı | 31.624 |
+| Eski iki listede hiç bulunmayanı | 27.336 |
+
+- **Vektör isabetli:** daha önce okunmuş çiftlerden vektörün ilk beşe koyduğu 943'ün 600'ü (%64), altı ile on arasına koyduğu 384'ün 196'sı (%51) kabul edilmişti. Okunan bütün çiftlerde bu %36.
+- **Arapça yazım önemli:** harekeli metin modelde dört kat fazla parçaya bölünüyor. Küçük bir denemede bilinen 57 bağın ortanca sırası harekeli yazımda 10, harekesizde 4 çıktı; harekesiz yazım kullanıldı.
+- **Besmele ayıklandı:** metin dosyası 112 sûrenin ilk ayetinin başına besmeleyi yazıyor. Çıkarılmasa bu ayetlerin hepsi birbirine benzerdi.
+- **Aynı sözlü ayetler** (182 tekrar) birbirinin yerini doldurmaz; karşılaştırmaya ilk geçtikleri yer girer.
+- **Konu kümeleri işe yaramadı:** 150 kümede 148.944 çift çıkıyor, bilinen 66 çiftten en yakın 10 listesinin kaçırdığı yalnız 3 tanesini ekliyordu.
+
+Model sürümü ve dosya özetleri `work/cross-surah/calibration/bge-m3.json`, listenin ölçümleri `calibration/vektor.json` içindedir. Vektör dosyaları (yaklaşık 96 MB) depoya konmadı; şu komutlarla 4 çekirdekli işlemcide yaklaşık 20 dakikada yeniden üretilir:
+
+```bash
+python3 -m pip install onnxruntime "tokenizers<1"
+python3 research/cross-surah/embed.py fetch --dir /tmp/bge-m3
+python3 research/cross-surah/embed.py check --dir /tmp/bge-m3
+python3 research/cross-surah/embed.py run --dir /tmp/bge-m3
+python3 research/cross-surah/build_vector_list.py --dir /tmp/bge-m3 --dry
+```
+
 ## Sınırlar
 
-- Yeni seçim bağımsız listelerin yarısından azını buluyor: tefsir kaynaklı 31 çiftin 11'i, geliştirme listesindeki 29 çiftin 14'ü. İki liste ve bugünkü graf birlikte geliştirme listesinin 15'ini kapsıyor. Kelime ortaklığı olmayan bağlar için anlam vektörü modeli (BGE-M3) gerekir; bu ortamda indirilemedi. "Bütün adaylar okundu" demek "bütün bağlar bulundu" demek değildir.
-- Puan modeli yapay zekâ kararlarından öğrenir. Bu yüzden taban sınır her ayete puandan bağımsız 5 aday verir ve kapsama, öğrenmede kullanılmayan listelerle ölçülür.
+- Vektör de bütün bağları bulmuyor. Her ayetin en yakın 10'u, tefsirlerin açıkça bağladığı 39 çiftin 12'sini ve 30 çiftlik geliştirme listesinin 12'sini içeriyor; en yakın 50'ye çıkınca 19 ve 20. Bir ayetin bir yargısını başka ayetin bir ayrıntısına bağlayan tefsir bağları genel anlam benzerliğinde geride kalıyor.
+- Önceki karar oranları kelime ortaklığı da olan çiftlerden geliyor. Ortak kelimesi olmayan yeni çiftlerde kabul oranı ilk paket okununca görülecek.
 - Okuyucuların hepsi aynı aileden yapay zekâdır. Kör okuma sûre adının etkisini ölçer, ortak bir okuma hatasını yakalamaz.

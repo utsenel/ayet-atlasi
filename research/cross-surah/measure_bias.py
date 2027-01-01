@@ -20,15 +20,21 @@ from typing import Dict, List, Sequence
 import numpy as np
 
 import similarity
-from common import NEAR, WORK, Pair, cross_links, distance, load_candidates, load_decisions, load_graph, load_verses, pair_of, read_json, surah
+from common import NEAR, WORK, Pair, active_candidates, cross_links, distance, load_decisions, load_graph, load_verses, pair_of, read_json, surah
 from logistic import fit
 
 BALANCED_FROM = "tum-kuran-03"  # first package dealt over the whole Quran
 LINKED = ("kabul", "analitik")
 
 
+def is_near(pair: Pair) -> bool:
+    return 0 < distance(pair) <= NEAR
+
+
 def share(pairs: Sequence[Pair]) -> dict:
-    return {"pairs": len(pairs), "near": round(sum(distance(p) <= NEAR for p in pairs) / max(1, len(pairs)), 3)}
+    """Near share among pairs of two different surahs; the vector list also holds pairs inside one surah."""
+    across = [p for p in pairs if distance(p)]
+    return {"pairs": len(pairs), "acrossSurahs": len(across), "near": round(sum(map(is_near, across)) / max(1, len(across)), 3)}
 
 
 def baselines(verse_ids: Sequence[str], pairs: Sequence[Pair], seed: int = 1) -> dict:
@@ -62,7 +68,8 @@ def rate(rows: Sequence[dict], test) -> List[int]:
 
 
 def by_distance(rows: Sequence[dict], test) -> dict:
-    return {name: rate([r for r in rows if (distance(pair_of(*r["pair"])) <= NEAR) == flag], test) for name, flag in (("near", True), ("far", False))}
+    apart = [(distance(pair_of(*r["pair"])), r) for r in rows]
+    return {name: rate([r for d, r in apart if low <= d <= high], test) for name, low, high in (("sameSurah", 0, 0), ("near", 1, NEAR), ("far", NEAR + 1, 113))}
 
 
 def distance_effect(rows: Sequence[dict], graph: dict) -> dict:
@@ -97,7 +104,7 @@ def report(queue: str) -> dict:
     if not rows:
         raise SystemExit(f"{queue}: karar yok")
     scan = load_decisions("tum-kuran-")
-    lists = load_candidates()
+    lists = active_candidates()
     candidates = [c.pair for c in lists]
     source = {c.pair: c.source for c in lists}
     here = list(rows.values())
@@ -122,7 +129,7 @@ def report(queue: str) -> dict:
         "nearEffectAllBalancedPackages": distance_effect([r for r in scan.values() if BALANCED_FROM <= r["queue"] <= queue], graph)
         if queue >= BALANCED_FROM else None,
         "secondCheckDisagreement": by_distance(checked, lambda r: r["check"]["result"] == "anlasmazlik"),
-        "acceptedByList": {s: rate([r for p, r in rows.items() if source.get(p) == s], lambda r: r["decision"] == "kabul") for s in ("v1-open", "v1-linked", "v2")},
+        "acceptedByList": {s: rate([r for p, r in rows.items() if source.get(p) == s], lambda r: r["decision"] == "kabul") for s in ("v1-open", "v1-linked", "v2", "vektor")},
         "acceptedByReader": {k: rate(v, lambda r: r["decision"] == "kabul") for k, v in sorted(readers.items())},
         "recall": recall(graph, candidates),
     }

@@ -6,26 +6,31 @@
   "analitik": 17,
   "beklemede": 17
  },
- "remainingCandidates": 38402,
+ "remainingCandidates": 35127,
  "nearShare": {
   "graphLinks": {
    "pairs": 4245,
+   "acrossSurahs": 4245,
    "near": 0.181
   },
   "candidates": {
-   "pairs": 43139,
-   "near": 0.145
+   "pairs": 39864,
+   "acrossSurahs": 36361,
+   "near": 0.144
   },
   "unread": {
-   "pairs": 38402,
-   "near": 0.137
+   "pairs": 35127,
+   "acrossSurahs": 31624,
+   "near": 0.133
   },
   "read": {
    "pairs": 1010,
+   "acrossSurahs": 1010,
    "near": 0.136
   },
   "accepted": {
    "pairs": 401,
+   "acrossSurahs": 401,
    "near": 0.16
   },
   "baselineForGraph": {
@@ -41,31 +46,35 @@
   "thisPackage": {
    "surahsWithReadPairs": 114,
    "lowest": [
-    0.007,
-    65
+    0.006,
+    75
    ],
    "highest": [
-    0.11,
-    104
+    0.099,
+    61
    ],
-   "variationOverSurahsWith100Candidates": 0.38,
+   "variationOverSurahsWith100Candidates": 0.5,
    "sameIfReadAtRandom": 0.31
   },
   "allRead": {
    "surahsWithReadPairs": 114,
    "lowest": [
-    0.012,
+    0.011,
     76
    ],
    "highest": [
-    0.282,
+    0.323,
     10
    ],
-   "variationOverSurahsWith100Candidates": 0.71,
-   "sameIfReadAtRandom": 0.14
+   "variationOverSurahsWith100Candidates": 0.76,
+   "sameIfReadAtRandom": 0.13
   }
  },
  "acceptedOfRead": {
+  "sameSurah": [
+   0,
+   0
+  ],
   "near": [
    64,
    137
@@ -86,6 +95,10 @@
   "clear": false
  },
  "secondCheckDisagreement": {
+  "sameSurah": [
+   0,
+   0
+  ],
   "near": [
    0,
    66
@@ -107,6 +120,10 @@
   "v2": [
    235,
    536
+  ],
+  "vektor": [
+   0,
+   0
   ]
  },
  "acceptedByReader": {
@@ -159,11 +176,15 @@
   "development-30": {
    "pairs": 29,
    "linked": 4,
-   "linkedOrListed": 15
+   "linkedOrListed": 13
   }
  },
  "blindReading": {
   "sameAnswer": {
+   "sameSurah": [
+    0,
+    0
+   ],
    "near": [
     122,
     137
@@ -174,6 +195,10 @@
    ]
   },
   "acceptedWithNames": {
+   "sameSurah": [
+    0,
+    0
+   ],
    "near": [
     62,
     137
@@ -184,6 +209,10 @@
    ]
   },
   "acceptedBlind": {
+   "sameSurah": [
+    0,
+    0
+   ],
    "near": [
     57,
     137

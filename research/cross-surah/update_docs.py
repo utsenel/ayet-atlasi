@@ -6,7 +6,7 @@ import json
 import re
 from collections import Counter
 
-from common import ROOT, WORK, load_candidates, read_json
+from common import ROOT, WORK, active_candidates, read_json
 
 NAMES = {
     "complemented_by": "Tamamlayıcı", "reformulated_by": "Yeniden ifade", "contrasted_with": "Karşıtlık", "specified_by": "Belirginleştirme",
@@ -27,7 +27,7 @@ def once(pattern: str, replacement, text: str, flags: int = 0) -> str:
 
 
 def main() -> None:
-    total = len(load_candidates())
+    total = len(active_candidates())
     rows, whole = "", Counter()
     for path in sorted((WORK / "decisions").glob("tum-kuran-*.jsonl")):
         c = Counter(json.loads(line)["decision"] for line in path.read_text("utf-8").splitlines())

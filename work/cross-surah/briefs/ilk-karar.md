@@ -21,6 +21,7 @@ Eşik ölçüleri (bütün okuyucular için aynı)
 - Farklı peygamberlerin veya kavimlerin aynı sözü söylemesi, aynı tepkiyi görmesi, sözler gerçekten örtüşüyorsa kabuldür.
 - İki hüküm aynı konudaysa ama şartları veya muhatapları ayrıysa bir hükmü ötekine taşıma; ilişki sınır veya karşılaştırmaysa bunu açıkça yaz, değilse ret.
 - "İkisi de azaptan, imandan, kıyametten söz ediyor" yetmez.
+- Parantez içindeki önceki ve sonraki ayet yalnız kimin konuştuğunu ve zamirin kimi gösterdiğini anlamak içindir. Bağ, iki ayetin kendi sözünden kurulur; komşu ayette geçen bir ortaklık gerekçe olmaz.
 - Sûrelerin mushaftaki yeri ölçü değildir: komşu sûrelerde olmak bağı güçlendirmez, uzak olmak zayıflatmaz. Aynı ortaklığa yakın çiftte ne diyorsan uzak çiftte de onu de.
 - Tereddütte zorlayarak bağ kurma; ret de. Ama sağlam bir bağı da "adaylar çoğu zaman boştur" diye geçme.
 

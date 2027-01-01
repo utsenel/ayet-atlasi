@@ -53,7 +53,9 @@ Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan 
 
 6.236 ayetin hepsi sorgu olarak kullanıldı; daha önce kararı verilmemiş ve grafta bağlı olmayan **23.689** sûreler arası çift çıktı (`candidates/tum-kuran.tsv`). 13.600'ü sûreler arası bağı olmayan 3.116 ayetten, 10.089'u zaten bağı olan ayetlerden gelir. Çekiliş yoktur: listedeki her çift okunup karara bağlanır. 22 ayet için (kesik harfler, çok kısa ayetler) aday çıkmadı.
 
-2026-12-27 denetimi bu listenin dar, ilk iki paketin de baştaki sûrelere yığılmış olduğunu gösterdi. **19.450** çiftlik ikinci liste eklendi (`candidates/tum-kuran-2.tsv`); toplam 43.139 aday var ve adaysız ayet kalmadı. Kalan bütün çiftler, her biri Kur'an'ın tamamına yayılan paketlere bölündü (`candidates/paket-plani.tsv`, paket 03–41). Yöntem, denetim ve ölçümler: [docs/CROSS_SURAH_PROCEDURE.md](../../docs/CROSS_SURAH_PROCEDURE.md).
+2026-12-27 denetimi bu listenin dar, ilk iki paketin de baştaki sûrelere yığılmış olduğunu gösterdi. **19.450** çiftlik ikinci liste eklendi (`candidates/tum-kuran-2.tsv`); paket 03 bu iki listeden okundu (`candidates/paket-plani-eski.tsv`).
+
+2027-01-01'den itibaren adaylar kelime benzerliğinden değil **BGE-M3 anlam vektörlerinden** gelir: her ayet tek başına vektöre çevrildi, bütün ayetlerle karşılaştırıldı ve en yakın 10 ayeti alındı. Okunacak 35.127 çift (`candidates/vektor.tsv`) 35 dengeli pakettedir (`candidates/paket-plani.tsv`, 04–38). Eski iki listenin okunmamış çiftleri kayıt olarak durur, okunmaz. Yöntem, denetim ve ölçümler: [docs/CROSS_SURAH_PROCEDURE.md](../../docs/CROSS_SURAH_PROCEDURE.md).
 
 İlk kararda aday sırası ve skoru gösterilmez. Her kabul ve analitik kayıt bağımsız ikinci kontrolden geçer; anlaşmazlık `beklemede` kalır. İlk iki pakette ret kararları ikinci kez okunmadı (`secondCheck: "accepted"`); 3. paketten itibaren her çift ayrıca sûre adı ve ayet numarası gösterilmeden okunur, reddedilip kör okumada bağ görünen çift üçüncü kez okunur. Okumaları yapay zekâ yapar; uzman onayı değildir.
 
@@ -62,4 +64,4 @@ Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan 
 | tum-kuran-01 | 2.489 | 833 | 68 | 1.556 | 32 |
 | tum-kuran-02 | 1.238 | 474 | 34 | 722 | 8 |
 | tum-kuran-03 | 1.010 | 401 | 17 | 575 | 17 |
-| Bitti | 4.737 / 43.139 | 1.708 | 119 | 2.853 | 57 |
+| Bitti | 4.737 / 39.864 | 1.708 | 119 | 2.853 | 57 |

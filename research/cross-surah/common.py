@@ -17,7 +17,7 @@ NEAR = 3  # surahs apart; the distance the nearby-surah question is measured at
 
 class Candidate(NamedTuple):
     pair: Pair
-    source: str  # "v1-open", "v1-linked", "v2"
+    source: str  # "v1-open", "v1-linked", "v2", "vektor"
     channels: Tuple[str, ...]
 
 
@@ -67,17 +67,24 @@ def load_decisions(prefix: str = "") -> Dict[Pair, dict]:
 
 
 def load_candidates() -> List[Candidate]:
-    """The frozen first list and, when it exists, the second list. A pair is in one of them only."""
+    """Every list ever made. The vector list may repeat a pair of the older two; then the later row is the one in use."""
     rows: List[Candidate] = []
-    for name, version in (("tum-kuran.tsv", 1), ("tum-kuran-2.tsv", 2)):
+    for name, version in (("tum-kuran.tsv", 1), ("tum-kuran-2.tsv", 2), ("vektor.tsv", 3)):
         path = WORK / "candidates" / name
         if not path.exists():
             continue
         for line in path.read_text("utf-8").splitlines()[1:]:
             a, b, part, _rank, channels = line.split("\t")
-            source = "v2" if version == 2 else ("v1-open" if part == "1" else "v1-linked")
+            source = "vektor" if version == 3 else "v2" if version == 2 else ("v1-open" if part == "1" else "v1-linked")
             rows.append(Candidate((a, b), source, tuple(channels.split(","))))
     return rows
+
+
+def active_candidates() -> List[Candidate]:
+    """What the scan consists of now: pairs already decided in it, and the vector list. The older lists are kept but no longer read."""
+    decided = load_decisions("tum-kuran-")
+    rows = {c.pair: c for c in load_candidates()}
+    return [c for c in rows.values() if c.source == "vektor" or c.pair in decided]
 
 
 def cross_links(graph: dict) -> List[dict]:
