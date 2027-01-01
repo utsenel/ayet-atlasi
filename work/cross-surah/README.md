@@ -69,4 +69,5 @@ Sıra yükseldikçe kabul oranı düzenli biçimde artmıyor; ilk beş sıradan 
 | tum-kuran-06 | 1.004 | 485 | 21 | 480 | 18 |
 | tum-kuran-07 | 1.001 | 500 | 15 | 475 | 11 |
 | tum-kuran-08 | 1.003 | 444 | 15 | 524 | 20 |
-| Bitti | 9.751 / 39.864 | 4.048 | 207 | 5.368 | 128 |
+| tum-kuran-09 | 1.002 | 469 | 20 | 503 | 10 |
+| Bitti | 10.753 / 39.864 | 4.517 | 227 | 5.871 | 138 |
