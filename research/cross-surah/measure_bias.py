@@ -23,6 +23,7 @@ import similarity
 from common import NEAR, WORK, Pair, cross_links, distance, load_candidates, load_decisions, load_graph, load_verses, pair_of, read_json, surah
 from logistic import fit
 
+BALANCED_FROM = "tum-kuran-03"  # first package dealt over the whole Quran
 LINKED = ("kabul", "analitik")
 
 
@@ -118,6 +119,8 @@ def report(queue: str) -> dict:
         "surahCoverage": coverage(candidates, scan, list(rows)),
         "acceptedOfRead": by_distance(here, lambda r: r["decision"] == "kabul"),
         "nearEffectAtEqualSimilarity": distance_effect(here, graph),
+        "nearEffectAllBalancedPackages": distance_effect([r for r in scan.values() if BALANCED_FROM <= r["queue"] <= queue], graph)
+        if queue >= BALANCED_FROM else None,
         "secondCheckDisagreement": by_distance(checked, lambda r: r["check"]["result"] == "anlasmazlik"),
         "acceptedByList": {s: rate([r for p, r in rows.items() if source.get(p) == s], lambda r: r["decision"] == "kabul") for s in ("v1-open", "v1-linked", "v2")},
         "acceptedByReader": {k: rate(v, lambda r: r["decision"] == "kabul") for k, v in sorted(readers.items())},

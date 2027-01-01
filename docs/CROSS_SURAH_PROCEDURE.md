@@ -27,7 +27,7 @@ Son satır yüzünden hedef %8 değildir. Hedef, her sûrenin aynı oranda okunm
 6. **Yazma ve sınama.** `apply.py` kararları ve bağları yazar; var olan bağa ve önermeye dokunmaz, yalnız gerekirse aile kimliği ekler. Ardından derleme ve testler çalışır.
 7. **Ölçüm.** `measure_bias.py` her paketten sonra aynı ölçümü üretir (`bias/<paket>.json`): sûre başına okunma payı, yakın çift payı ve üç karşılaştırma tabanı, benzerlik eşitlenmiş yakınlık etkisi, kör okumayla uyum, okuyucu farkları, bağımsız listelerin kapsaması.
 
-Paket durdurma ölçüsü: yakınlık etkisi hata payının iki katını aşarsa ya da kör okumada yakın çiftlerin uyumu uzaklardan belirgin ayrılırsa sonraki paket okunmadan nedeni aranır.
+Durdurma ölçüsü: 3. paketten o pakete kadar okunan bütün çiftlerde yakınlık etkisi hata payının iki katını aşarsa ya da kör okumada yakın çiftlerin uyumu uzaklardan belirgin ayrılırsa sonraki paket okunmadan nedeni aranır. Tek paketin ölçümü de yazılır; 38 pakette birkaç tanesinin yalnız rastlantıyla sınırı aşması beklendiği için tek başına durdurma sebebi değildir (bu ayrım 4. paket okunmadan önce kondu).
 
 ```bash
 python3 research/cross-surah/packs.py read  04 --dir /tmp/atlas-04   # ilk okuma paketleri
