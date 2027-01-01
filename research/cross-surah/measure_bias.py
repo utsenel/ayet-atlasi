@@ -79,10 +79,15 @@ def distance_effect(rows: Sequence[dict], graph: dict) -> dict:
     lengths = np.array([len(v.arabic_search_raw.split()) for v in verses])
     pairs = [pair_of(*r["pair"]) for r in rows]
     i, j = (np.array([index[p[s]] for p in pairs]) for s in (0, 1))
-    near = np.array([[float(distance(p) <= NEAR)] for p in pairs])
-    model = fit(np.hstack([similarity.features(vectors, lengths, i, j), near]), np.array([float(r["decision"] == "kabul") for r in rows]))
-    effect, error = float(model.coef[-1]), float(model.error[-1])
-    return {"logOdds": round(effect, 2), "standardError": round(error, 2), "clear": bool(abs(effect) > 2 * error)}
+    apart = np.array([distance(p) for p in pairs])
+    groups = {"near": (apart > 0) & (apart <= NEAR), "sameSurah": apart == 0}
+    groups = {name: inside for name, inside in groups.items() if inside.any()}
+    x = np.hstack([similarity.features(vectors, lengths, i, j), np.stack(list(groups.values()), 1).astype(float)])
+    model = fit(x, np.array([float(r["decision"] == "kabul") for r in rows]))
+    out = {}
+    for name, effect, error in zip(groups, model.coef[-len(groups):], model.error[-len(groups):]):
+        out[name] = {"logOdds": round(float(effect), 2), "standardError": round(float(error), 2), "clear": bool(abs(effect) > 2 * error)}
+    return out
 
 
 def recall(graph: dict, candidates: Sequence[Pair]) -> dict:

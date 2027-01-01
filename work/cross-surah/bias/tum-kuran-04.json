@@ -85,14 +85,28 @@
   ]
  },
  "nearEffectAtEqualSimilarity": {
-  "logOdds": -0.05,
-  "standardError": 0.17,
-  "clear": false
+  "near": {
+   "logOdds": -0.27,
+   "standardError": 0.21,
+   "clear": false
+  },
+  "sameSurah": {
+   "logOdds": 0.25,
+   "standardError": 0.24,
+   "clear": false
+  }
  },
  "nearEffectAllBalancedPackages": {
-  "logOdds": 0.21,
-  "standardError": 0.12,
-  "clear": false
+  "near": {
+   "logOdds": 0.03,
+   "standardError": 0.14,
+   "clear": false
+  },
+  "sameSurah": {
+   "logOdds": 0.66,
+   "standardError": 0.22,
+   "clear": true
+  }
  },
  "secondCheckDisagreement": {
   "sameSurah": [
