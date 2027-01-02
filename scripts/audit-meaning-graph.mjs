@@ -61,6 +61,14 @@ export function auditMeaningGraph({corpus,meaning,analytical=[],sourced=[],lists
  };
 }
 
+/** The whole-Qur'an packages share one summary line, so the summary stays short however many are read. */
+function foldPackages(lists){
+ const isPackage=l=>/^tum-kuran-\d+$/.test(l.id),packages=lists.filter(isPackage);
+ if(packages.length<2)return lists;
+ const sum=key=>packages.reduce((n,l)=>n+l[key],0);
+ return [...lists.filter(l=>!isPackage(l)),{id:`tum-kuran (${packages.length} paket)`,inMeaningGraph:sum('inMeaningGraph'),analyticalOnly:sum('analyticalOnly'),missing:packages.flatMap(l=>l.missing),total:sum('total')}];
+}
+
 export function formatAudit(a){
  const c=a.counts,n=x=>x.toLocaleString('tr-TR'),pct=(x,y)=>`%${y?Math.round(100*x/y):0}`;
  const row=(label,value)=>`${label.padEnd(44)} ${value}`;
@@ -78,7 +86,7 @@ export function formatAudit(a){
   'Tür dağılımı (toplam / sûreler arası)',
   ...Object.entries(a.types).map(([t,v])=>`  ${row(t,`${n(v.total)} / ${n(v.crossSurah)}`)}`),'',
   'Liste kapsaması (anlam grafı / yalnız analitik / yok)',
-  ...a.lists.map(l=>`  ${row(l.id,`${l.inMeaningGraph} / ${l.analyticalOnly} / ${l.missing.length}  (toplam ${l.total})`)}`),'',
+  ...foldPackages(a.lists).map(l=>`  ${row(l.id,`${l.inMeaningGraph} / ${l.analyticalOnly} / ${l.missing.length}  (toplam ${l.total})`)}`),'',
   'Sûreler arası bağı olmayan ayeti en çok olan sûreler',
   ...[...a.surahs].sort((x,y)=>y.withoutCrossSurah-x.withoutCrossSurah||x.id-y.id).slice(0,10).map(s=>`  ${row(`${s.id} ${s.name}`,`${s.withoutCrossSurah} / ${s.verses}`)}`)
  ].join('\n');
