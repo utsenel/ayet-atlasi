@@ -47,9 +47,9 @@ Bu kaynak snapshot'ının kapsamı:
 | Bu kayıtlar içinde açık kapsam | 0 ayet |
 | Henüz ilk inceleme kaydı bulunmayan | 0 ayet |
 | Sınırlı anlam önermesi | 10.936 |
-| Gerekçeli anlam ilişkisi | 17.730 |
-| Editoryal analitik ilişki | 1.200 |
-| Bağlantılı sûre çifti | 2.550 |
+| Gerekçeli anlam ilişkisi | 18.105 |
+| Editoryal analitik ilişki | 1.218 |
+| Bağlantılı sûre çifti | 2.575 |
 | Bağımsız uzman onayı | 0 ayet |
 
 114 sûrenin bütün ayetleri ilk editoryal turdan geçti; açık kapsam kaydı yoktur. İlk tur, bağların tamam veya hatasız olduğu anlamına gelmez. Sûreler arası adayların kararları, düzeltilen bağlar ve ölçümler [`work/cross-surah/`](work/cross-surah/README.md) içinde tutulur; bu çalışma sürüyor. Tablodaki sayılar `data/surah-progress.json` ve `data/surah-network.json` ile aynı olmak zorundadır, `npm test` bunu denetler.
